@@ -5,6 +5,7 @@ export interface Category {
   romanName: string;
   description: string;
   displayOrder: number;
+  bhajanCount?: number;
   updatedAt: string;
 }
 
