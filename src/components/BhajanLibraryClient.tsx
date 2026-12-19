@@ -10,6 +10,8 @@ import {
   BookOpen,
   Filter,
   Check,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
 import { SearchRecord, Category } from "@/lib/types";
 import { filterAndRankBhajans, FilterState } from "@/lib/search";
@@ -153,10 +155,40 @@ export default function BhajanLibraryClient({
     filters.script !== "all" ||
     filters.sortBy !== "relevance";
 
+  const ITEMS_PER_PAGE = 24;
+  const [currentPage, setCurrentPage] = useState<number>(1);
+
   // Filter and rank results
   const filteredResults = useMemo(() => {
     return filterAndRankBhajans(initialRecords, filters);
   }, [initialRecords, filters]);
+
+  // Reset to first page whenever search query or filters change
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [filters]);
+
+  const totalPages = Math.max(1, Math.ceil(filteredResults.length / ITEMS_PER_PAGE));
+
+  const paginatedResults = useMemo(() => {
+    const start = (currentPage - 1) * ITEMS_PER_PAGE;
+    return filteredResults.slice(start, start + ITEMS_PER_PAGE);
+  }, [filteredResults, currentPage]);
+
+  const handlePageChange = (newPage: number) => {
+    setCurrentPage(newPage);
+    if (typeof window !== "undefined") {
+      const el = document.getElementById("bhajan-results-top");
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+      } else {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    }
+  };
+
+  const startIndex = (currentPage - 1) * ITEMS_PER_PAGE + 1;
+  const endIndex = Math.min(currentPage * ITEMS_PER_PAGE, filteredResults.length);
 
   return (
     <div className="space-y-6">
@@ -203,8 +235,14 @@ export default function BhajanLibraryClient({
             </button>
 
             <span className="text-stone-600 font-medium">
-              <strong className="text-stone-900">{filteredResults.length}</strong>{" "}
-              {filteredResults.length === 1 ? "bhajan found" : "bhajans found"}
+              {filteredResults.length === 0 ? (
+                <span>0 bhajans found</span>
+              ) : (
+                <span>
+                  Showing <strong className="text-stone-900">{startIndex}–{endIndex}</strong> of{" "}
+                  <strong className="text-stone-900">{filteredResults.length}</strong>
+                </span>
+              )}
             </span>
           </div>
 
@@ -361,13 +399,96 @@ export default function BhajanLibraryClient({
         </aside>
 
         {/* Results Grid */}
-        <section className="lg:col-span-3 space-y-4" aria-label="Search and Filter Results">
+        <section id="bhajan-results-top" className="lg:col-span-3 space-y-6" aria-label="Search and Filter Results">
           {filteredResults.length > 0 ? (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {filteredResults.map(({ record }) => (
-                <BhajanCard key={record.id} bhajan={record} />
-              ))}
-            </div>
+            <>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {paginatedResults.map(({ record }) => (
+                  <BhajanCard key={record.id} bhajan={record} />
+                ))}
+              </div>
+
+              {/* Accessible Pagination Navigation */}
+              {totalPages > 1 && (
+                <nav
+                  className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-stone-200"
+                  aria-label="Bhajan library pagination"
+                >
+                  <p className="text-xs sm:text-sm text-stone-500 order-2 sm:order-1">
+                    Showing <span className="font-semibold text-stone-800">{startIndex}</span> to{" "}
+                    <span className="font-semibold text-stone-800">{endIndex}</span> of{" "}
+                    <span className="font-semibold text-stone-800">{filteredResults.length}</span> bhajans
+                  </p>
+
+                  <div className="inline-flex items-center gap-1.5 order-1 sm:order-2">
+                    <button
+                      type="button"
+                      onClick={() => handlePageChange(currentPage - 1)}
+                      disabled={currentPage <= 1}
+                      className="inline-flex items-center gap-1 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-stone-300 bg-white text-stone-700 hover:bg-stone-50 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+                      aria-label="Go to previous page"
+                    >
+                      <ChevronLeft className="w-4 h-4" aria-hidden="true" />
+                      <span>Prev</span>
+                    </button>
+
+                    {/* Compact page buttons */}
+                    <div className="flex items-center gap-1">
+                      {Array.from({ length: totalPages }, (_, i) => i + 1)
+                        .filter((p) => {
+                          if (totalPages <= 7) return true;
+                          if (p === 1 || p === totalPages) return true;
+                          return Math.abs(p - currentPage) <= 1;
+                        })
+                        .reduce<(number | string)[]>((acc, p, idx, arr) => {
+                          if (idx > 0 && typeof p === "number" && typeof arr[idx - 1] === "number" && (p as number) - (arr[idx - 1] as number) > 1) {
+                            acc.push("...");
+                          }
+                          acc.push(p);
+                          return acc;
+                        }, [])
+                        .map((pageItem, pIdx) => {
+                          if (pageItem === "...") {
+                            return (
+                              <span key={`ellipsis-${pIdx}`} className="px-2 text-xs text-stone-400 select-none">
+                                …
+                              </span>
+                            );
+                          }
+                          const pageNum = pageItem as number;
+                          const isCurrent = pageNum === currentPage;
+                          return (
+                            <button
+                              key={`page-${pageNum}`}
+                              type="button"
+                              onClick={() => handlePageChange(pageNum)}
+                              aria-current={isCurrent ? "page" : undefined}
+                              className={`min-w-[36px] h-9 px-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all ${
+                                isCurrent
+                                  ? "bg-amber-700 text-white shadow-xs"
+                                  : "bg-white border border-stone-200 text-stone-700 hover:bg-stone-100 hover:border-stone-300"
+                              }`}
+                            >
+                              {pageNum}
+                            </button>
+                          );
+                        })}
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={() => handlePageChange(currentPage + 1)}
+                      disabled={currentPage >= totalPages}
+                      className="inline-flex items-center gap-1 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-stone-300 bg-white text-stone-700 hover:bg-stone-50 disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+                      aria-label="Go to next page"
+                    >
+                      <span>Next</span>
+                      <ChevronRight className="w-4 h-4" aria-hidden="true" />
+                    </button>
+                  </div>
+                </nav>
+              )}
+            </>
           ) : (
             <div className="bg-white rounded-2xl p-8 sm:p-12 text-center border border-dashed border-stone-300">
               <div className="w-12 h-12 rounded-full bg-amber-50 text-amber-700 flex items-center justify-center mx-auto mb-4">

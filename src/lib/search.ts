@@ -99,7 +99,7 @@ export function normalizePhonetic(text: string): string {
     if (/^(hari|haree|hare)$/.test(w)) return "hari";
     if (/^(bhajan|bhajana|bhajanu)$/.test(w)) return "bhajan";
     if (/^(raag|rag|raaga)$/.test(w)) return "raag";
-    if (/^(jnyaan|gyan|giyan|dhyan)$/.test(w)) return "gyan";
+    if (/^(jnyaan|gyaan|gyan|giyan|dhyan)$/.test(w)) return "gyan";
     if (/^(prabhu|parbhu)$/.test(w)) return "prabhu";
     if (/^(sant|santo|santon|saadho|sadho)$/.test(w)) return "sant";
     if (/^(naam|nam|naamu)$/.test(w)) return "naam";
@@ -141,7 +141,7 @@ export function normalizeSearchText(text: string): string {
   return text
     .normalize("NFKD")
     .toLowerCase()
-    .replace(/[^\p{L}\p{N}\s]/gu, " ")
+    .replace(/[^\p{L}\p{M}\p{N}\s]/gu, " ")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -157,6 +157,47 @@ export interface FilterState {
 export interface SearchResultItem {
   record: SearchRecord;
   score: number;
+}
+
+interface PrecomputedSearchFields {
+  normTitle: string;
+  normRomanTitle: string;
+  normFirstLine: string;
+  normAliases: string[];
+  pAliases: string[];
+  normTags: string[];
+  pTags: string[];
+  normFullLyrics: string;
+  pTitle: string;
+  pRomanTitle: string;
+  pFirstLine: string;
+  pLyrics: string;
+}
+
+const searchFieldCache = new WeakMap<SearchRecord, PrecomputedSearchFields>();
+
+function getPrecomputedFields(record: SearchRecord): PrecomputedSearchFields {
+  const cached = searchFieldCache.get(record);
+  if (cached) return cached;
+
+  const fullLyrics = `${record.fullLyricsText || ""} ${record.fullRomanLyricsText || ""} ${record.normalizedLyricsSnippet || ""}`;
+  const computed: PrecomputedSearchFields = {
+    normTitle: normalizeSearchText(record.title),
+    normRomanTitle: normalizeSearchText(record.romanTitle),
+    normFirstLine: normalizeSearchText(record.firstLine),
+    normAliases: record.alternateSpellings.map((a) => normalizeSearchText(a)),
+    pAliases: record.alternateSpellings.map((a) => normalizePhonetic(a)),
+    normTags: record.tags.map((t) => normalizeSearchText(t)),
+    pTags: record.tags.map((t) => normalizePhonetic(t)),
+    normFullLyrics: normalizeSearchText(fullLyrics),
+    pTitle: normalizePhonetic(record.title),
+    pRomanTitle: normalizePhonetic(record.romanTitle),
+    pFirstLine: normalizePhonetic(record.firstLine),
+    pLyrics: normalizePhonetic(fullLyrics),
+  };
+
+  searchFieldCache.set(record, computed);
+  return computed;
 }
 
 /**
@@ -204,18 +245,20 @@ export function filterAndRankBhajans(
     let score = 0;
 
     if (queryTokens.length > 0 || phoneticTokens.length > 0) {
-      const normTitle = normalizeSearchText(record.title);
-      const normRomanTitle = normalizeSearchText(record.romanTitle);
-      const normFirstLine = normalizeSearchText(record.firstLine);
-      const normAliases = record.alternateSpellings.map((a) => normalizeSearchText(a));
-      const normTags = record.tags.map((t) => normalizeSearchText(t));
-      const fullLyrics = `${record.fullLyricsText || ""} ${record.fullRomanLyricsText || ""} ${record.normalizedLyricsSnippet || ""}`;
-      const normFullLyrics = normalizeSearchText(fullLyrics);
-
-      const pTitle = normalizePhonetic(record.title);
-      const pRomanTitle = normalizePhonetic(record.romanTitle);
-      const pFirstLine = normalizePhonetic(record.firstLine);
-      const pLyrics = normalizePhonetic(fullLyrics);
+      const {
+        normTitle,
+        normRomanTitle,
+        normFirstLine,
+        normAliases,
+        pAliases,
+        normTags,
+        pTags,
+        normFullLyrics,
+        pTitle,
+        pRomanTitle,
+        pFirstLine,
+        pLyrics,
+      } = getPrecomputedFields(record);
 
       // Exact matches
       if (normTitle === normQuery || normRomanTitle === normQuery || pTitle === phoneticQuery || pRomanTitle === phoneticQuery) {
@@ -230,7 +273,7 @@ export function filterAndRankBhajans(
       }
 
       // Aliases
-      if (normAliases.some((a) => a.includes(normQuery) || normalizePhonetic(a).includes(phoneticQuery))) {
+      if (normAliases.some((a) => a.includes(normQuery)) || pAliases.some((pa) => pa.includes(phoneticQuery))) {
         score += 250;
       }
 
@@ -240,7 +283,7 @@ export function filterAndRankBhajans(
       }
 
       // Tags
-      if (normTags.some((t) => t.includes(normQuery) || normalizePhonetic(t).includes(phoneticQuery))) {
+      if (normTags.some((t) => t.includes(normQuery)) || pTags.some((pt) => pt.includes(phoneticQuery))) {
         score += 150;
       }
 
