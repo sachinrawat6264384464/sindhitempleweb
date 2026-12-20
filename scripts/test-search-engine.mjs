@@ -1,0 +1,145 @@
+import { register } from "node:module";
+import assert from "node:assert/strict";
+import path from "node:path";
+import { pathToFileURL } from "node:url";
+
+register(pathToFileURL(path.join(process.cwd(), "scripts", "ts-loader.mjs")).href);
+
+const { normalizeSearchQuery } = await import("../src/lib/search-engine/normalizer.ts");
+const { damerauLevenshteinDistance, ngramJaccardSimilarity, tokenOverlapRatio } = await import(
+  "../src/lib/search-engine/fuzzy.ts"
+);
+const { computeBm25Scores, computeIdf } = await import("../src/lib/search-engine/bm25.ts");
+const { computeRrfScore, buildRankMap } = await import("../src/lib/search-engine/rrf.ts");
+const { correctSpellingWithVocab } = await import("../src/lib/search-engine/spell-checker.ts");
+const { getAutocompleteSuggestions } = await import("../src/lib/search-engine/autocomplete.ts");
+const { executeIntelligentSearch } = await import("../src/lib/search-engine/engine.ts");
+const { getPool } = await import("../src/lib/db.ts");
+
+let passed = 0;
+let failed = 0;
+
+async function test(name, fn) {
+  try {
+    await fn();
+    passed += 1;
+    console.log(`PASS: ${name}`);
+  } catch (err) {
+    failed += 1;
+    console.error(`FAIL: ${name}`);
+    console.error(err instanceof Error ? err.stack || err.message : err);
+  }
+}
+
+// --- Unit Tests (Pure Algorithms) ---
+await test("Normalization: preserves original query, detects Devanagari/Roman, extracts phrases", () => {
+  const n1 = normalizeSearchQuery('  "Satguru   Dev"   krpaaaa  ');
+  assert.equal(n1.originalQuery, '  "Satguru   Dev"   krpaaaa  ');
+  assert.equal(n1.detectedLanguage, "roman");
+  assert.deepEqual(n1.phrases, ["satguru dev"]);
+  assert.ok(n1.tokens.includes("krpaa"));
+
+  const n2 = normalizeSearchQuery("सद्गुरु तेऊँराम");
+  assert.equal(n2.detectedLanguage, "hi");
+  assert.equal(n2.normalizedQuery, "सद्गुरु तेऊँराम");
+});
+
+await test("Fuzzy: Damerau-Levenshtein detects transposition as distance 1", () => {
+  assert.equal(damerauLevenshteinDistance("satguru", "satgruu"), 1); // adjacent transposition r<->u
+  assert.equal(damerauLevenshteinDistance("satguru", "staguru"), 1); // adjacent transposition a<->t
+  assert.equal(damerauLevenshteinDistance("bhairav", "bharav"), 1); // missing i
+  assert.ok(ngramJaccardSimilarity("satguru", "satguru", 2) === 1);
+  assert.ok(tokenOverlapRatio(["satguru", "prem"], ["satguru", "dayal", "prem"]) === 1);
+});
+
+await test("BM25: higher term frequency & shorter doc length yield higher score", () => {
+  const corpus = { totalDocs: 919, avgDocLength: 170, totalTerms: 156230, vocabSize: 28000, lastReindexedAt: null };
+  const dfMap = new Map([["satguru", 50]]);
+  const scores = computeBm25Scores(
+    ["satguru"],
+    [
+      { bhajanId: "d1", titleText: "satguru", bodyText: "satguru prem", docLength: 60 },
+      { bhajanId: "d2", titleText: "other", bodyText: "satguru only once inside long text", docLength: 400 },
+    ],
+    corpus,
+    dfMap
+  );
+  assert.ok((scores.get("d1") ?? 0) > (scores.get("d2") ?? 0));
+  assert.ok(computeIdf(919, 5) > computeIdf(919, 500));
+});
+
+await test("RRF: computes weighted reciprocal rank fusion & deduplicates", () => {
+  const r1 = buildRankMap([
+    { id: "a", score: 10 },
+    { id: "b", score: 5 },
+  ]);
+  const r2 = buildRankMap([
+    { id: "b", score: 9 },
+    { id: "a", score: 1 },
+  ]);
+  const scoreA = computeRrfScore({ exact: r1.get("a") ?? null, bm25: r2.get("a") ?? null });
+  const scoreB = computeRrfScore({ exact: r1.get("b") ?? null, bm25: r2.get("b") ?? null });
+  assert.ok(scoreA > scoreB);
+});
+
+// --- Live Neon DB Integration Tests ---
+await test("Spell Correction: corrects misspelled Hinglish word using DB vocabulary & leaves valid words intact", async () => {
+  const normTypo = normalizeSearchQuery("staguru");
+  const corrTypo = await correctSpellingWithVocab(normTypo);
+  assert.equal(corrTypo.correctedQuery, "satguru");
+  assert.ok(corrTypo.overallConfidence >= 0.78);
+
+  const normValid = normalizeSearchQuery("teunram");
+  const corrValid = await correctSpellingWithVocab(normValid);
+  assert.equal(corrValid.wasModified, false);
+  assert.equal(corrValid.correctedQuery, "teunram");
+});
+
+await test("Multi-Stage Search: exact Hindi, Hinglish, phonetic & typo recovery return real DB results", async () => {
+  const hi = await executeIntelligentSearch({ query: "सद्गुरु", limit: 5, skipAnalytics: true });
+  assert.ok(hi.total > 10, `Expected >10 results for सद्गुरु, got ${hi.total}`);
+
+  const hinglish = await executeIntelligentSearch({ query: "satguru", limit: 5, skipAnalytics: true });
+  assert.ok(hinglish.total > 10, `Expected >10 results for satguru, got ${hinglish.total}`);
+
+  const typo = await executeIntelligentSearch({ query: "staguru", limit: 5, skipAnalytics: true });
+  assert.equal(typo.correction.applied, true);
+  assert.equal(typo.correction.showingResultsFor, "satguru");
+  assert.equal(typo.correction.searchInsteadFor, "staguru");
+  assert.ok(typo.total > 10);
+
+  const noCorr = await executeIntelligentSearch({
+    query: "staguru",
+    limit: 5,
+    noCorrect: true,
+    skipAnalytics: true,
+  });
+  assert.equal(noCorr.correction.applied, false);
+});
+
+await test("Autocomplete: returns grounded DB titles, categories, and phrases", async () => {
+  const ac = await getAutocompleteSuggestions("satg", { limit: 6 });
+  assert.ok(ac.suggestions.length >= 1);
+  assert.ok(ac.suggestions.some((s) => s.normalized.includes("satg")));
+});
+
+await test("Security: handles SQL injection & tsquery special syntax safely without error", async () => {
+  const evil = await executeIntelligentSearch({
+    query: "'; DROP TABLE bhajans; -- () & | ! :*",
+    limit: 5,
+    skipAnalytics: true,
+  });
+  assert.equal(typeof evil.total, "number");
+});
+
+await test("Database Integrity: existing 1 book, 25 categories, 919 bhajans strictly untouched", async () => {
+  const pool = getPool();
+  const res = await pool.query(
+    `SELECT (SELECT count(*)::int FROM books) AS books, (SELECT count(*)::int FROM categories) AS categories, (SELECT count(*)::int FROM bhajans) AS bhajans`
+  );
+  assert.deepEqual(res.rows[0], { books: 1, categories: 25, bhajans: 919 });
+  await pool.end();
+});
+
+console.log(`\nSUMMARY: ${passed} passed, ${failed} failed.`);
+if (failed > 0) process.exit(1);
