@@ -1,16 +1,29 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowRight, BookOpen, Tag } from "lucide-react";
 import { SearchRecord, Bhajan } from "@/lib/types";
+import { HighlightText } from "./HighlightText";
 
 interface BhajanCardProps {
   bhajan: SearchRecord | Bhajan;
   categorySlug?: string;
   categoryName?: string;
+  snippet?: string;
+  matchedTerms?: string[];
+  onCardClick?: (bhajanId: string) => void;
 }
 
-export default function BhajanCard({ bhajan, categoryName }: BhajanCardProps) {
+export default function BhajanCard({
+  bhajan,
+  categoryName,
+  snippet,
+  matchedTerms = [],
+  onCardClick,
+}: BhajanCardProps) {
   const displayCategory =
     categoryName || ("categoryName" in bhajan ? bhajan.categoryName : bhajan.categoryId);
+  const previewText = snippet || bhajan.firstLine;
 
   return (
     <article className="group bg-white rounded-2xl p-6 border border-[#e5be8d]/50 shadow-xs hover:shadow-md hover:border-[#f9d5a6] transition-all flex flex-col justify-between">
@@ -33,19 +46,25 @@ export default function BhajanCard({ bhajan, categoryName }: BhajanCardProps) {
 
         {/* Title */}
         <h3 className="font-serif text-xl sm:text-2xl font-bold text-stone-900 group-hover:text-amber-900 transition-colors mb-1 leading-snug">
-          <Link href={`/bhajans/${bhajan.slug}`} className="focus:outline-none focus:underline">
-            {bhajan.title}
+          <Link
+            href={`/bhajans/${bhajan.slug}`}
+            onClick={() => onCardClick?.(bhajan.id)}
+            className="focus:outline-none focus:underline"
+          >
+            <HighlightText text={bhajan.title} terms={matchedTerms} />
           </Link>
         </h3>
 
         {/* Roman Title */}
         <p className="text-sm font-medium text-stone-600 mb-3 italic">
-          {bhajan.romanTitle}
+          <HighlightText text={bhajan.romanTitle} terms={matchedTerms} />
         </p>
 
-        {/* First Line Quote Preview */}
-        <blockquote className="text-sm text-stone-700 bg-[#f9d5a6]/10 p-3 rounded-lg border-l-3 border-[#e5be8d] mb-4 font-serif leading-relaxed">
-          &ldquo;{bhajan.firstLine}&rdquo;
+        {/* First Line or Matched Lyrics Snippet Quote Preview */}
+        <blockquote className="text-sm text-stone-700 bg-[#f9d5a6]/10 p-3 rounded-lg border-l-3 border-[#e5be8d] mb-4 font-serif leading-relaxed line-clamp-3">
+          &ldquo;
+          <HighlightText text={previewText} terms={matchedTerms} />
+          &rdquo;
         </blockquote>
 
         {/* Tags */}
@@ -74,6 +93,7 @@ export default function BhajanCard({ bhajan, categoryName }: BhajanCardProps) {
         <span className="text-[11px] text-[#8a4b12] font-medium">Shri Amarapur Vaani</span>
         <Link
           href={`/bhajans/${bhajan.slug}`}
+          onClick={() => onCardClick?.(bhajan.id)}
           className="inline-flex items-center gap-1 group-hover:translate-x-0.5 transition-transform"
         >
           <span>Read lyrics</span>

@@ -1,24 +1,33 @@
 "use client";
 
-import { useState, useMemo, useEffect, useCallback } from "react";
+import { useState, useMemo, useEffect, useCallback, useRef } from "react";
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import {
   Search,
   X,
   SlidersHorizontal,
   RotateCcw,
-  BookOpen,
   Filter,
   Check,
+  ChevronLeft,
+  ChevronRight,
+  Loader2,
+  Sparkles,
 } from "lucide-react";
 import { SearchRecord, Category } from "@/lib/types";
 import { filterAndRankBhajans, FilterState } from "@/lib/search";
+import type {
+  AutocompleteSuggestion,
+  SearchApiResponse,
+} from "@/lib/search-engine/types";
 import BhajanCard from "./BhajanCard";
 
 interface BhajanLibraryClientProps {
   initialRecords: SearchRecord[];
   categories: Category[];
 }
+
+const PAGE_SIZE = 20;
 
 export default function BhajanLibraryClient({
   initialRecords,
@@ -36,7 +45,10 @@ export default function BhajanLibraryClient({
   }, [initialRecords]);
 
   // Read initial filter values from URL searchParams
-  const getInitialFilters = useCallback((): FilterState => {
+  const getInitialFilters = useCallback((): FilterState & {
+    page: number;
+    noCorrect: boolean;
+  } => {
     const q = searchParams.get("q") || "";
     const catParam = searchParams.get("categories");
     const categoriesList = catParam ? catParam.split(",").filter(Boolean) : [];
@@ -44,6 +56,9 @@ export default function BhajanLibraryClient({
     const tagsList = tagParam ? tagParam.split(",").filter(Boolean) : [];
     const scriptParam = (searchParams.get("script") || "all") as FilterState["script"];
     const sortParam = (searchParams.get("sort") || "relevance") as FilterState["sortBy"];
+    const pageNum = Math.max(1, Number.parseInt(searchParams.get("page") || "1", 10) || 1);
+    const noCorrect =
+      searchParams.get("noCorrect") === "1" || searchParams.get("noCorrect") === "true";
 
     return {
       query: q,
@@ -51,20 +66,44 @@ export default function BhajanLibraryClient({
       tags: tagsList,
       script: ["all", "hindi", "roman", "both"].includes(scriptParam) ? scriptParam : "all",
       sortBy: ["relevance", "title", "order"].includes(sortParam) ? sortParam : "relevance",
+      page: pageNum,
+      noCorrect,
     };
   }, [searchParams]);
 
-  const [filters, setFilters] = useState<FilterState>(getInitialFilters);
+  const [filters, setFilters] = useState(getInitialFilters);
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
+
+  // Server Neon search + autocomplete state
+  const [apiResponse, setApiResponse] = useState<SearchApiResponse | null>(null);
+  const [isSearching, setIsSearching] = useState(false);
+  const [autocompleteOpen, setAutocompleteOpen] = useState(false);
+  const [autocompleteItems, setAutocompleteItems] = useState<AutocompleteSuggestion[]>([]);
+  const [acActiveIndex, setAcActiveIndex] = useState(-1);
+
+  const searchBoxRef = useRef<HTMLDivElement>(null);
+  const searchInputRef = useRef<HTMLInputElement>(null);
 
   // Synchronize state when browser back/forward changes URL search parameters
   useEffect(() => {
     setFilters(getInitialFilters());
   }, [getInitialFilters]);
 
+  // Close autocomplete on outside click
+  useEffect(() => {
+    function handleOutside(e: MouseEvent) {
+      if (searchBoxRef.current && !searchBoxRef.current.contains(e.target as Node)) {
+        setAutocompleteOpen(false);
+        setAcActiveIndex(-1);
+      }
+    }
+    document.addEventListener("mousedown", handleOutside);
+    return () => document.removeEventListener("mousedown", handleOutside);
+  }, []);
+
   // Update URL search parameters when filters change
   const updateUrl = useCallback(
-    (newFilters: FilterState) => {
+    (newFilters: FilterState & { page: number; noCorrect: boolean }) => {
       const params = new URLSearchParams();
 
       if (newFilters.query.trim()) {
@@ -82,6 +121,12 @@ export default function BhajanLibraryClient({
       if (newFilters.sortBy !== "relevance") {
         params.set("sort", newFilters.sortBy);
       }
+      if (newFilters.page > 1) {
+        params.set("page", String(newFilters.page));
+      }
+      if (newFilters.noCorrect && newFilters.query.trim()) {
+        params.set("noCorrect", "1");
+      }
 
       const queryString = params.toString();
       const newUrl = queryString ? `${pathname}?${queryString}` : pathname;
@@ -90,14 +135,115 @@ export default function BhajanLibraryClient({
     [pathname, router]
   );
 
-  const handleQueryChange = (q: string) => {
-    const next = { ...filters, query: q };
+  const hasTextQuery = filters.query.trim().length > 0;
+
+  // Query Neon PostgreSQL Search Engine API whenever a text query is active
+  useEffect(() => {
+    const trimmed = filters.query.trim();
+    if (!trimmed) {
+      setApiResponse(null);
+      setIsSearching(false);
+      return;
+    }
+
+    const controller = new AbortController();
+    setIsSearching(true);
+
+    const timer = setTimeout(async () => {
+      try {
+        const params = new URLSearchParams({
+          q: trimmed,
+          page: String(filters.page),
+          limit: String(PAGE_SIZE),
+          script: filters.script,
+          sort: filters.sortBy,
+        });
+        if (filters.categories.length > 0) {
+          params.set("categories", filters.categories.join(","));
+        }
+        if (filters.tags.length > 0) {
+          params.set("tags", filters.tags.join(","));
+        }
+        if (filters.noCorrect) {
+          params.set("noCorrect", "1");
+        }
+
+        const res = await fetch(`/api/search?${params.toString()}`, {
+          signal: controller.signal,
+        });
+        if (!res.ok) throw new Error("Search API failed");
+        const data = (await res.json()) as SearchApiResponse;
+        if (!controller.signal.aborted) {
+          setApiResponse(data);
+        }
+      } catch (err) {
+        if ((err as Error)?.name !== "AbortError") {
+          setApiResponse(null);
+        }
+      } finally {
+        if (!controller.signal.aborted) {
+          setIsSearching(false);
+        }
+      }
+    }, 180);
+
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [
+    filters.query,
+    filters.categories,
+    filters.tags,
+    filters.script,
+    filters.sortBy,
+    filters.page,
+    filters.noCorrect,
+  ]);
+
+  // Autocomplete API fetch with AbortController
+  useEffect(() => {
+    const trimmed = filters.query.trim();
+    if (trimmed.length < 2) {
+      setAutocompleteItems([]);
+      return;
+    }
+
+    const controller = new AbortController();
+    const timer = setTimeout(async () => {
+      try {
+        const catParam =
+          filters.categories.length > 0
+            ? `&categories=${encodeURIComponent(filters.categories.join(","))}`
+            : "";
+        const res = await fetch(
+          `/api/search/autocomplete?q=${encodeURIComponent(trimmed)}&limit=6${catParam}`,
+          { signal: controller.signal }
+        );
+        if (!res.ok) return;
+        const data = (await res.json()) as { suggestions?: AutocompleteSuggestion[] };
+        if (!controller.signal.aborted) {
+          setAutocompleteItems(data.suggestions ?? []);
+        }
+      } catch {
+        // ignore abort/network hiccups during typing
+      }
+    }, 130);
+
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [filters.query, filters.categories]);
+
+  const handleQueryChange = (q: string, forceNoCorrect = false) => {
+    const next = { ...filters, query: q, page: 1, noCorrect: forceNoCorrect };
     setFilters(next);
     updateUrl(next);
   };
 
   const handleClearQuery = () => {
-    const next = { ...filters, query: "" };
+    const next = { ...filters, query: "", page: 1, noCorrect: false };
     setFilters(next);
     updateUrl(next);
   };
@@ -107,7 +253,7 @@ export default function BhajanLibraryClient({
     const updated = exists
       ? filters.categories.filter((c) => c !== catId)
       : [...filters.categories, catId];
-    const next = { ...filters, categories: updated };
+    const next = { ...filters, categories: updated, page: 1 };
     setFilters(next);
     updateUrl(next);
   };
@@ -117,34 +263,62 @@ export default function BhajanLibraryClient({
     const updated = exists
       ? filters.tags.filter((t) => t !== tag)
       : [...filters.tags, tag];
-    const next = { ...filters, tags: updated };
+    const next = { ...filters, tags: updated, page: 1 };
     setFilters(next);
     updateUrl(next);
   };
 
   const handleScriptChange = (script: FilterState["script"]) => {
-    const next = { ...filters, script };
+    const next = { ...filters, script, page: 1 };
     setFilters(next);
     updateUrl(next);
   };
 
   const handleSortChange = (sortBy: FilterState["sortBy"]) => {
-    const next = { ...filters, sortBy };
+    const next = { ...filters, sortBy, page: 1 };
     setFilters(next);
     updateUrl(next);
   };
 
+  const handlePageChange = (newPage: number) => {
+    const next = { ...filters, page: newPage };
+    setFilters(next);
+    updateUrl(next);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   const handleResetAll = () => {
-    const clean: FilterState = {
+    const clean = {
       query: "",
       categories: [],
       tags: [],
-      script: "all",
-      sortBy: "relevance",
+      script: "all" as const,
+      sortBy: "relevance" as const,
+      page: 1,
+      noCorrect: false,
     };
     setFilters(clean);
     updateUrl(clean);
   };
+
+  const trackClick = useCallback(
+    (bhajanId: string) => {
+      if (!filters.query.trim()) return;
+      fetch("/api/search/analytics", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        keepalive: true,
+        body: JSON.stringify({
+          originalQuery: filters.query.trim(),
+          correctedQuery: apiResponse?.correction.showingResultsFor ?? null,
+          selectedBhajanId: bhajanId,
+          resultCount: apiResponse?.total ?? 0,
+          correctionAccepted: apiResponse?.correction.applied ? !filters.noCorrect : null,
+        }),
+      }).catch(() => {});
+    },
+    [filters.query, filters.noCorrect, apiResponse]
+  );
 
   const isFiltered =
     Boolean(filters.query) ||
@@ -153,29 +327,133 @@ export default function BhajanLibraryClient({
     filters.script !== "all" ||
     filters.sortBy !== "relevance";
 
-  // Filter and rank results
-  const filteredResults = useMemo(() => {
+  // Lookup map from initialRecords so API results render rich BhajanCard metadata seamlessly
+  const recordById = useMemo(() => {
+    const map = new Map<string, SearchRecord>();
+    for (const r of initialRecords) map.set(r.id, r);
+    return map;
+  }, [initialRecords]);
+
+  // Local client filtering used when browsing without a query (or as instant fallback before API returns)
+  const localFilteredResults = useMemo(() => {
     return filterAndRankBhajans(initialRecords, filters);
   }, [initialRecords, filters]);
+
+  const useServerResults = hasTextQuery && apiResponse !== null;
+
+  const totalCount = useServerResults
+    ? apiResponse.total
+    : localFilteredResults.length;
+  const totalPages = useServerResults
+    ? apiResponse.totalPages
+    : Math.max(1, Math.ceil(localFilteredResults.length / PAGE_SIZE));
+  const currentPage = Math.min(filters.page, totalPages);
+
+  const displayCards = useMemo(() => {
+    if (useServerResults) {
+      return apiResponse.results.map((item) => {
+        const base = recordById.get(item.id);
+        const record: SearchRecord = base || {
+          id: item.id,
+          slug: item.slug,
+          categoryId: item.categoryId,
+          categoryName: item.categoryName,
+          title: item.title,
+          romanTitle: item.romanTitle,
+          firstLine: item.firstLine,
+          alternateSpellings: [],
+          tags: item.tags,
+          normalizedLyricsSnippet: item.snippet,
+          fullLyricsText: "",
+          fullRomanLyricsText: "",
+          hasHindi: item.hasHindi,
+          hasRoman: item.hasRoman,
+          displayOrder: 0,
+          isDemo: false,
+        };
+        return {
+          record,
+          snippet: item.snippet,
+          matchedTerms: item.matchedTerms,
+        };
+      });
+    }
+
+    const start = (currentPage - 1) * PAGE_SIZE;
+    return localFilteredResults.slice(start, start + PAGE_SIZE).map(({ record }) => ({
+      record,
+      snippet: undefined as string | undefined,
+      matchedTerms: [] as string[],
+    }));
+  }, [useServerResults, apiResponse, recordById, localFilteredResults, currentPage]);
+
+  const handleKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === "Escape") {
+      setAutocompleteOpen(false);
+      setAcActiveIndex(-1);
+      return;
+    }
+    if (e.key === "ArrowDown" && autocompleteItems.length > 0) {
+      e.preventDefault();
+      setAutocompleteOpen(true);
+      setAcActiveIndex((prev) => (prev + 1) % autocompleteItems.length);
+      return;
+    }
+    if (e.key === "ArrowUp" && autocompleteItems.length > 0) {
+      e.preventDefault();
+      setAcActiveIndex((prev) =>
+        prev <= 0 ? autocompleteItems.length - 1 : prev - 1
+      );
+      return;
+    }
+    if (e.key === "Enter" && autocompleteOpen && acActiveIndex >= 0) {
+      const picked = autocompleteItems[acActiveIndex];
+      if (picked) {
+        e.preventDefault();
+        setAutocompleteOpen(false);
+        setAcActiveIndex(-1);
+        if (picked.type === "title" && picked.slug) {
+          router.push(`/bhajans/${picked.slug}`);
+        } else {
+          handleQueryChange(picked.text, false);
+        }
+      }
+    }
+  };
+
+  const correction = apiResponse?.correction;
+  const suggestions = apiResponse?.suggestions;
 
   return (
     <div className="space-y-6">
       {/* Search Header Bar */}
       <div className="bg-white p-4 sm:p-6 rounded-2xl border border-stone-200/90 shadow-sm space-y-4">
-        <div className="relative">
+        <div ref={searchBoxRef} className="relative">
           <label htmlFor="bhajan-search-input" className="sr-only">
             Search bhajans by title, Roman title, lyrics, alternate spellings, or tags
           </label>
           <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
-            <Search className="h-5 w-5 text-stone-400" aria-hidden="true" />
+            {isSearching ? (
+              <Loader2 className="h-5 w-5 text-amber-600 animate-spin" aria-hidden="true" />
+            ) : (
+              <Search className="h-5 w-5 text-stone-400" aria-hidden="true" />
+            )}
           </div>
           <input
+            ref={searchInputRef}
             id="bhajan-search-input"
             type="search"
             value={filters.query}
-            onChange={(e) => handleQueryChange(e.target.value)}
+            onChange={(e) => {
+              handleQueryChange(e.target.value, false);
+              setAutocompleteOpen(true);
+              setAcActiveIndex(-1);
+            }}
+            onFocus={() => setAutocompleteOpen(true)}
+            onKeyDown={handleKeyDown}
             placeholder="Search by title (हिंदी / Roman), first line, lyrics, or tags..."
             className="block w-full pl-11 pr-10 py-3 text-stone-900 bg-stone-50/70 border border-stone-200 rounded-xl text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-amber-500 focus:bg-white placeholder-stone-400 transition-colors"
+            autoComplete="off"
           />
           {filters.query && (
             <button
@@ -187,7 +465,82 @@ export default function BhajanLibraryClient({
               <X className="h-5 w-5" aria-hidden="true" />
             </button>
           )}
+
+          {/* Autocomplete Dropdown */}
+          {autocompleteOpen &&
+            filters.query.trim().length >= 2 &&
+            autocompleteItems.length > 0 && (
+              <div className="absolute left-0 right-0 top-full mt-1.5 z-40 bg-white rounded-xl border border-stone-200 shadow-xl overflow-hidden divide-y divide-stone-100">
+                {autocompleteItems.map((ac, idx) => {
+                  const active = idx === acActiveIndex;
+                  return (
+                    <button
+                      key={`${ac.type}-${ac.normalized}`}
+                      type="button"
+                      onClick={() => {
+                        setAutocompleteOpen(false);
+                        setAcActiveIndex(-1);
+                        if (ac.type === "title" && ac.slug) {
+                          router.push(`/bhajans/${ac.slug}`);
+                        } else {
+                          handleQueryChange(ac.text, false);
+                        }
+                      }}
+                      className={`w-full px-4 py-2.5 text-left text-sm flex items-center justify-between transition-colors ${
+                        active
+                          ? "bg-amber-50 text-amber-950 font-semibold"
+                          : "hover:bg-stone-50 text-stone-800"
+                      }`}
+                    >
+                      <span className="flex items-center gap-2 truncate">
+                        <Search className="w-3.5 h-3.5 text-stone-400 shrink-0" />
+                        <span className="truncate">{ac.text}</span>
+                      </span>
+                      {ac.subtitle && (
+                        <span className="text-[11px] text-stone-400 shrink-0 ml-2">
+                          {ac.subtitle}
+                        </span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            )}
         </div>
+
+        {/* Google-Style Spell Correction / Did You Mean Banner */}
+        {useServerResults && correction?.applied && correction.showingResultsFor && (
+          <div className="px-4 py-2.5 rounded-xl bg-amber-50/90 border border-amber-200/80 text-xs sm:text-sm flex flex-wrap items-center gap-x-5 gap-y-1">
+            <span className="text-stone-800">
+              Showing results for{" "}
+              <strong className="text-amber-950 font-bold">
+                {correction.showingResultsFor}
+              </strong>
+            </span>
+            {correction.searchInsteadFor && (
+              <button
+                type="button"
+                onClick={() => handleQueryChange(correction.searchInsteadFor!, true)}
+                className="text-amber-800 hover:underline font-medium"
+              >
+                Search instead for &ldquo;{correction.searchInsteadFor}&rdquo;
+              </button>
+            )}
+          </div>
+        )}
+
+        {useServerResults && !correction?.applied && correction?.didYouMean && (
+          <div className="px-4 py-2 rounded-xl bg-amber-50/60 border border-amber-200/60 text-xs sm:text-sm flex items-center gap-2">
+            <span className="text-stone-600">Did you mean:</span>
+            <button
+              type="button"
+              onClick={() => handleQueryChange(correction.didYouMean!, false)}
+              className="font-bold italic text-amber-900 hover:underline"
+            >
+              {correction.didYouMean}
+            </button>
+          </div>
+        )}
 
         {/* Quick controls bar */}
         <div className="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-stone-100 text-xs sm:text-sm">
@@ -203,8 +556,13 @@ export default function BhajanLibraryClient({
             </button>
 
             <span className="text-stone-600 font-medium">
-              <strong className="text-stone-900">{filteredResults.length}</strong>{" "}
-              {filteredResults.length === 1 ? "bhajan found" : "bhajans found"}
+              <strong className="text-stone-900">{totalCount}</strong>{" "}
+              {totalCount === 1 ? "bhajan found" : "bhajans found"}
+              {totalPages > 1 && (
+                <span className="text-stone-400 font-normal ml-1.5">
+                  (Page {currentPage} of {totalPages})
+                </span>
+              )}
             </span>
           </div>
 
@@ -281,6 +639,12 @@ export default function BhajanLibraryClient({
                     }`}
                   >
                     <div className="flex items-center gap-2">
+                      <input
+                        type="checkbox"
+                        checked={checked}
+                        onChange={() => toggleCategory(cat.id)}
+                        className="sr-only"
+                      />
                       <div
                         className={`w-4 h-4 rounded flex items-center justify-center border transition-colors ${
                           checked
@@ -361,13 +725,98 @@ export default function BhajanLibraryClient({
         </aside>
 
         {/* Results Grid */}
-        <section className="lg:col-span-3 space-y-4" aria-label="Search and Filter Results">
-          {filteredResults.length > 0 ? (
+        <section className="lg:col-span-3 space-y-5" aria-label="Search and Filter Results">
+          {/* Loading Skeleton */}
+          {isSearching && displayCards.length === 0 ? (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {filteredResults.map(({ record }) => (
-                <BhajanCard key={record.id} bhajan={record} />
+              {[1, 2, 3, 4].map((n) => (
+                <div
+                  key={n}
+                  className="bg-white rounded-2xl p-6 border border-stone-200 animate-pulse space-y-3"
+                >
+                  <div className="h-4 bg-stone-200 rounded w-1/3" />
+                  <div className="h-6 bg-stone-200 rounded w-3/4" />
+                  <div className="h-14 bg-stone-100 rounded w-full" />
+                </div>
               ))}
             </div>
+          ) : displayCards.length > 0 ? (
+            <>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {displayCards.map(({ record, snippet, matchedTerms }) => (
+                  <BhajanCard
+                    key={record.id}
+                    bhajan={record}
+                    snippet={snippet}
+                    matchedTerms={matchedTerms}
+                    onCardClick={trackClick}
+                  />
+                ))}
+              </div>
+
+              {/* Google-Style Related Searches Strip */}
+              {useServerResults &&
+                suggestions &&
+                (suggestions.relatedQueries.length > 0 ||
+                  suggestions.alternativeSpellings.length > 0) && (
+                  <div className="bg-white rounded-2xl p-4 border border-stone-200/90 shadow-xs space-y-2">
+                    <div className="flex items-center gap-1.5 text-xs font-semibold text-stone-600 uppercase tracking-wider">
+                      <Sparkles className="w-3.5 h-3.5 text-amber-600" />
+                      <span>Related Devotional Searches</span>
+                    </div>
+                    <div className="flex flex-wrap gap-2">
+                      {Array.from(
+                        new Set([
+                          ...suggestions.alternativeSpellings,
+                          ...suggestions.relatedQueries,
+                        ])
+                      )
+                        .slice(0, 6)
+                        .map((rel) => (
+                          <button
+                            key={rel}
+                            type="button"
+                            onClick={() => handleQueryChange(rel, false)}
+                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium bg-stone-50 hover:bg-amber-50 text-stone-700 hover:text-amber-950 border border-stone-200 hover:border-amber-300 transition-colors"
+                          >
+                            <Search className="w-3 h-3 text-stone-400" />
+                            <span>{rel}</span>
+                          </button>
+                        ))}
+                    </div>
+                  </div>
+                )}
+
+              {/* Pagination Controls */}
+              {totalPages > 1 && (
+                <div className="flex items-center justify-between bg-white px-4 py-3 rounded-xl border border-stone-200 text-xs sm:text-sm">
+                  <button
+                    type="button"
+                    disabled={currentPage <= 1}
+                    onClick={() => handlePageChange(currentPage - 1)}
+                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-stone-200 font-medium text-stone-700 hover:bg-stone-50 disabled:opacity-40 disabled:pointer-events-none"
+                  >
+                    <ChevronLeft className="w-4 h-4" />
+                    <span>Previous</span>
+                  </button>
+
+                  <span className="text-stone-600 font-medium">
+                    Page <strong className="text-stone-900">{currentPage}</strong> of{" "}
+                    <strong className="text-stone-900">{totalPages}</strong>
+                  </span>
+
+                  <button
+                    type="button"
+                    disabled={currentPage >= totalPages}
+                    onClick={() => handlePageChange(currentPage + 1)}
+                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-stone-200 font-medium text-stone-700 hover:bg-stone-50 disabled:opacity-40 disabled:pointer-events-none"
+                  >
+                    <span>Next</span>
+                    <ChevronRight className="w-4 h-4" />
+                  </button>
+                </div>
+              )}
+            </>
           ) : (
             <div className="bg-white rounded-2xl p-8 sm:p-12 text-center border border-dashed border-stone-300">
               <div className="w-12 h-12 rounded-full bg-amber-50 text-amber-700 flex items-center justify-center mx-auto mb-4">
@@ -376,10 +825,33 @@ export default function BhajanLibraryClient({
               <h3 className="text-lg font-serif font-bold text-stone-900 mb-2">
                 No devotional bhajans found
               </h3>
-              <p className="text-sm text-stone-500 max-w-md mx-auto mb-6">
+              <p className="text-sm text-stone-500 max-w-md mx-auto mb-4">
                 We couldn&apos;t find any bhajans matching your current search query and filters.
-                Try relaxing your filter criteria or clearing the search terms.
               </p>
+
+              {/* Zero-result alternatives */}
+              {useServerResults &&
+                suggestions?.zeroResultAlternatives &&
+                suggestions.zeroResultAlternatives.length > 0 && (
+                  <div className="mb-6 space-y-2">
+                    <p className="text-xs font-semibold text-stone-600">
+                      Try one of these database terms instead:
+                    </p>
+                    <div className="flex flex-wrap justify-center gap-2">
+                      {suggestions.zeroResultAlternatives.map((alt) => (
+                        <button
+                          key={alt}
+                          type="button"
+                          onClick={() => handleQueryChange(alt, false)}
+                          className="px-3 py-1.5 rounded-full text-xs font-medium bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200"
+                        >
+                          {alt}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
               <button
                 type="button"
                 onClick={handleResetAll}
