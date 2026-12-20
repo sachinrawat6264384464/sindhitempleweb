@@ -1,112 +1,236 @@
-import fs from "fs";
-import path from "path";
-import { Category, Bhajan, CategoryWithBhajans, SearchRecord } from "./types";
+import { query } from "./db";
+import { Category, Bhajan, CategoryWithBhajans, SearchRecord, BhajanVerse } from "./types";
 
-const contentDir = path.join(process.cwd(), "content");
-const categoriesFilePath = path.join(contentDir, "categories.json");
-const bhajansDirPath = path.join(contentDir, "bhajans");
+interface CategoryRow {
+  id: string;
+  book_id: string;
+  slug: string;
+  name: string;
+  roman_name: string;
+  description: string;
+  display_order: number;
+  bhajan_count: number;
+  updated_at: string;
+}
 
-// In-memory cache for static read efficiency within Node runtime
-let cachedCategories: Category[] | null = null;
-let cachedBhajans: Bhajan[] | null = null;
+interface BhajanRow {
+  id: string;
+  book_id: string;
+  category_id: string;
+  category_name?: string;
+  roman_category_name?: string;
+  category_slug?: string;
+  slug: string;
+  title: string;
+  roman_title: string;
+  first_line: string;
+  heading: string;
+  tek: string[];
+  roman_tek: string[];
+  verses: BhajanVerse[];
+  lyrics: string[][];
+  roman_lyrics: string[][];
+  alternate_spellings: string[];
+  tags: string[];
+  display_order: number;
+  overall_order: number | null;
+  is_demo: boolean;
+  source: string;
+  updated_at: string;
+  full_lyrics_text: string;
+  full_roman_lyrics_text: string;
+}
+
+function mapCategoryRow(row: CategoryRow): Category {
+  return {
+    id: row.id,
+    slug: row.slug,
+    name: row.name,
+    romanName: row.roman_name,
+    description: row.description,
+    displayOrder: row.display_order,
+    updatedAt: row.updated_at,
+  };
+}
+
+function mapBhajanRow(row: BhajanRow): Bhajan {
+  return {
+    id: row.id,
+    slug: row.slug,
+    categoryId: row.category_id,
+    categoryName: row.category_name,
+    romanCategoryName: row.roman_category_name,
+    title: row.title,
+    romanTitle: row.roman_title,
+    firstLine: row.first_line,
+    heading: row.heading,
+    tek: Array.isArray(row.tek) ? row.tek : [],
+    romanTek: Array.isArray(row.roman_tek) ? row.roman_tek : [],
+    verses: Array.isArray(row.verses) ? row.verses : [],
+    lyrics: Array.isArray(row.lyrics) ? row.lyrics : [],
+    romanLyrics: Array.isArray(row.roman_lyrics) ? row.roman_lyrics : [],
+    alternateSpellings: Array.isArray(row.alternate_spellings) ? row.alternate_spellings : [],
+    tags: Array.isArray(row.tags) ? row.tags : [],
+    displayOrder: row.display_order,
+    overallOrder: row.overall_order ?? undefined,
+    isDemo: Boolean(row.is_demo),
+    source: row.source,
+    updatedAt: row.updated_at,
+  };
+}
+
+// Short TTL cache (60s) so SSG build & ISR requests avoid redundant Neon round-trips
+const CACHE_TTL_MS = 60_000;
+
+interface BhajanCache {
+  data: Bhajan[];
+  bySlug: Map<string, Bhajan>;
+  byCategory: Map<string, Bhajan[]>;
+  searchIndex: SearchRecord[];
+  expiresAt: number;
+}
+
+let cachedCategories: { data: Category[]; expiresAt: number } | null = null;
+let cachedBhajans: BhajanCache | null = null;
+let inflightCategories: Promise<Category[]> | null = null;
+let inflightBhajans: Promise<BhajanCache> | null = null;
 
 /**
- * Reusable function to fetch all categories.
- * Can be swapped with a database query without changing UI consumers.
+ * Fetch all categories from Neon PostgreSQL ordered by display_order.
  */
 export async function getAllCategories(): Promise<Category[]> {
-  if (cachedCategories) {
-    return cachedCategories;
+  const now = Date.now();
+  if (cachedCategories && cachedCategories.expiresAt > now) {
+    return cachedCategories.data;
   }
-  const fileContent = fs.readFileSync(categoriesFilePath, "utf-8");
-  const categories: Category[] = JSON.parse(fileContent);
-  categories.sort((a, b) => a.displayOrder - b.displayOrder);
-  cachedCategories = categories;
-  return categories;
+  if (!inflightCategories) {
+    inflightCategories = query<CategoryRow & Record<string, unknown>>(
+      `SELECT id, book_id, slug, name, roman_name, description, display_order, bhajan_count, updated_at
+       FROM categories
+       ORDER BY display_order ASC`
+    )
+      .then((rows) => {
+        const data = rows.map(mapCategoryRow);
+        cachedCategories = { data, expiresAt: Date.now() + CACHE_TTL_MS };
+        inflightCategories = null;
+        return data;
+      })
+      .catch((err) => {
+        inflightCategories = null;
+        throw err;
+      });
+  }
+  return inflightCategories;
+}
+
+async function loadAllBhajanData(): Promise<BhajanCache> {
+  const now = Date.now();
+  if (cachedBhajans && cachedBhajans.expiresAt > now) {
+    return cachedBhajans;
+  }
+  if (!inflightBhajans) {
+    inflightBhajans = query<BhajanRow & Record<string, unknown>>(
+      `SELECT b.id, b.book_id, b.category_id, c.name AS category_name, c.roman_name AS roman_category_name, c.slug AS category_slug,
+              b.slug, b.title, b.roman_title, b.first_line, b.heading,
+              b.tek, b.roman_tek, b.verses, b.lyrics, b.roman_lyrics,
+              b.alternate_spellings, b.tags, b.display_order, b.overall_order,
+              b.is_demo, b.source, b.updated_at,
+              b.full_lyrics_text, b.full_roman_lyrics_text
+       FROM bhajans b
+       JOIN categories c ON c.id = b.category_id
+       ORDER BY b.display_order ASC, b.overall_order ASC`
+    )
+      .then((rows) => {
+        const data: Bhajan[] = [];
+        const bySlug = new Map<string, Bhajan>();
+        const byCategory = new Map<string, Bhajan[]>();
+        const searchIndex: SearchRecord[] = [];
+
+        for (const row of rows) {
+          const bhajan = mapBhajanRow(row);
+          data.push(bhajan);
+          bySlug.set(bhajan.slug, bhajan);
+
+          if (!byCategory.has(bhajan.categoryId)) {
+            byCategory.set(bhajan.categoryId, []);
+          }
+          byCategory.get(bhajan.categoryId)!.push(bhajan);
+
+          const fullLyricsText = row.full_lyrics_text || "";
+          const fullRomanLyricsText = row.full_roman_lyrics_text || "";
+          searchIndex.push({
+            id: bhajan.id,
+            slug: bhajan.slug,
+            categoryId: bhajan.categoryId,
+            categoryName: row.category_name || bhajan.categoryId,
+            categorySlug: row.category_slug || bhajan.categoryId,
+            title: bhajan.title,
+            romanTitle: bhajan.romanTitle,
+            firstLine: bhajan.firstLine,
+            alternateSpellings: bhajan.alternateSpellings,
+            tags: bhajan.tags,
+            normalizedLyricsSnippet: `${fullLyricsText} ${fullRomanLyricsText}`.replace(/\s+/g, " ").slice(0, 400),
+            fullLyricsText,
+            fullRomanLyricsText,
+            hasHindi: bhajan.lyrics.length > 0,
+            hasRoman: bhajan.romanLyrics.length > 0,
+            displayOrder: bhajan.displayOrder,
+            isDemo: bhajan.isDemo,
+          });
+        }
+
+        cachedBhajans = {
+          data,
+          bySlug,
+          byCategory,
+          searchIndex,
+          expiresAt: Date.now() + CACHE_TTL_MS,
+        };
+        inflightBhajans = null;
+        return cachedBhajans;
+      })
+      .catch((err) => {
+        inflightBhajans = null;
+        throw err;
+      });
+  }
+  return inflightBhajans;
 }
 
 /**
- * Get category by its slug
+ * Get a single category by slug from Neon PostgreSQL.
  */
 export async function getCategoryBySlug(slug: string): Promise<Category | null> {
   const categories = await getAllCategories();
-  const found = categories.find((c) => c.slug === slug);
-  return found || null;
+  return categories.find((c) => c.slug === slug) || null;
 }
 
 /**
- * Reusable function to fetch all bhajans.
- * In production or with a DB, this can be swapped directly.
+ * Fetch all bhajans from Neon PostgreSQL.
  */
 export async function getAllBhajans(): Promise<Bhajan[]> {
-  if (cachedBhajans) {
-    return cachedBhajans;
-  }
-  if (!fs.existsSync(bhajansDirPath)) {
-    return [];
-  }
-  const files = fs.readdirSync(bhajansDirPath).filter((f) => f.endsWith(".json"));
-  const bhajans: Bhajan[] = [];
-
-  for (const file of files) {
-    const raw = fs.readFileSync(path.join(bhajansDirPath, file), "utf-8");
-    const parsed = JSON.parse(raw) as Bhajan;
-    bhajans.push(parsed);
-  }
-
-  bhajans.sort((a, b) => a.displayOrder - b.displayOrder);
-  cachedBhajans = bhajans;
-  return bhajans;
+  const loaded = await loadAllBhajanData();
+  return loaded.data;
 }
 
 /**
- * Get bhajan by slug directly from file
+ * Get a single bhajan by slug from Neon PostgreSQL.
  */
 export async function getBhajanBySlug(slug: string): Promise<Bhajan | null> {
-  const filePath = path.join(bhajansDirPath, `${slug}.json`);
-  if (fs.existsSync(filePath)) {
-    try {
-      const raw = fs.readFileSync(filePath, "utf-8");
-      return JSON.parse(raw) as Bhajan;
-    } catch (e) {
-      console.error(`Error reading bhajan file ${filePath}:`, e);
-    }
-  }
-  const bhajans = await getAllBhajans();
-  const found = bhajans.find((b) => b.slug === slug);
-  return found || null;
+  const loaded = await loadAllBhajanData();
+  return loaded.bySlug.get(slug) || null;
 }
 
-// Category map cache
-let cachedCategoryBhajanMap: Map<string, Bhajan[]> | null = null;
-
 /**
- * Get all bhajans belonging to a specific category ID
+ * Get all bhajans belonging to a specific category ID from Neon PostgreSQL.
  */
 export async function getBhajansByCategory(categoryId: string): Promise<Bhajan[]> {
-  if (cachedCategoryBhajanMap && cachedCategoryBhajanMap.has(categoryId)) {
-    return cachedCategoryBhajanMap.get(categoryId)!;
-  }
-
-  const bhajans = await getAllBhajans();
-  if (!cachedCategoryBhajanMap) {
-    cachedCategoryBhajanMap = new Map();
-    for (const b of bhajans) {
-      if (!cachedCategoryBhajanMap.has(b.categoryId)) {
-        cachedCategoryBhajanMap.set(b.categoryId, []);
-      }
-      cachedCategoryBhajanMap.get(b.categoryId)!.push(b);
-    }
-    for (const list of cachedCategoryBhajanMap.values()) {
-      list.sort((a, b) => a.displayOrder - b.displayOrder);
-    }
-  }
-
-  return cachedCategoryBhajanMap.get(categoryId) || [];
+  const loaded = await loadAllBhajanData();
+  return loaded.byCategory.get(categoryId) || [];
 }
 
 /**
- * Get category with its bhajans populated
+ * Get category with its bhajans populated from Neon PostgreSQL.
  */
 export async function getCategoryWithBhajans(slug: string): Promise<CategoryWithBhajans | null> {
   const category = await getCategoryBySlug(slug);
@@ -119,7 +243,7 @@ export async function getCategoryWithBhajans(slug: string): Promise<CategoryWith
 }
 
 /**
- * Get previous and next bhajans within the same category for navigation
+ * Get previous and next bhajans within the same category from Neon PostgreSQL.
  */
 export async function getAdjacentBhajansInCategory(
   bhajanId: string,
@@ -133,54 +257,24 @@ export async function getAdjacentBhajansInCategory(
   }
 
   const prev = currentIndex > 0 ? categoryBhajans[currentIndex - 1] : null;
-  const next = currentIndex < categoryBhajans.length - 1 ? categoryBhajans[currentIndex + 1] : null;
+  const next =
+    currentIndex < categoryBhajans.length - 1 ? categoryBhajans[currentIndex + 1] : null;
 
   return { prev, next };
 }
 
 /**
- * Get related bhajans sharing category (excluding current)
+ * Get related bhajans sharing category from Neon PostgreSQL (excluding current).
  */
 export async function getRelatedBhajans(currentBhajan: Bhajan, limit: number = 3): Promise<Bhajan[]> {
   const categoryBhajans = await getBhajansByCategory(currentBhajan.categoryId);
-  const others = categoryBhajans.filter((b) => b.id !== currentBhajan.id);
-  return others.slice(0, limit);
+  return categoryBhajans.filter((b) => b.id !== currentBhajan.id).slice(0, limit);
 }
 
 /**
- * Generate lightweight search index for in-browser client searching
+ * Generate full search index from Neon PostgreSQL for library & search views.
  */
 export async function getSearchIndex(): Promise<SearchRecord[]> {
-  const bhajans = await getAllBhajans();
-  const categories = await getAllCategories();
-  const categoryMap = new Map<string, { name: string; slug: string }>();
-  for (const c of categories) {
-    categoryMap.set(c.id, { name: c.name, slug: c.slug });
-  }
-
-  return bhajans.map((b) => {
-    // Flatten lyrics to a searchable snippet
-    const flattenedLyrics = b.lyrics.map((st) => st.join(" ")).join(" ");
-    const flattenedRoman = b.romanLyrics.map((st) => st.join(" ")).join(" ");
-    const snippet = (flattenedLyrics + " " + flattenedRoman).slice(0, 400);
-    const catInfo = categoryMap.get(b.categoryId);
-
-    return {
-      id: b.id,
-      slug: b.slug,
-      categoryId: b.categoryId,
-      categoryName: catInfo?.name || b.categoryId,
-      categorySlug: catInfo?.slug || b.categoryId,
-      title: b.title,
-      romanTitle: b.romanTitle,
-      firstLine: b.firstLine,
-      alternateSpellings: b.alternateSpellings || [],
-      tags: b.tags || [],
-      normalizedLyricsSnippet: snippet,
-      hasHindi: Array.isArray(b.lyrics) && b.lyrics.length > 0,
-      hasRoman: Array.isArray(b.romanLyrics) && b.romanLyrics.length > 0,
-      displayOrder: b.displayOrder,
-      isDemo: b.isDemo,
-    };
-  });
+  const loaded = await loadAllBhajanData();
+  return loaded.searchIndex;
 }
