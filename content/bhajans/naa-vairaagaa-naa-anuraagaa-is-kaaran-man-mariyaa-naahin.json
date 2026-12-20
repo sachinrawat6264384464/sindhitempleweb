@@ -29,12 +29,12 @@
     {
       "verseNumber": 2,
       "lines": [
-        "सूक्ष्म अहम्‌ को नाहिं त्यागा, आत्म पद में ना चित लागा ।",
+        "सूक्ष्म अहम् को नाहिं त्यागा, आत्म पद में ना चित लागा ।",
         "जीउ न जागा श्रम न भागा, इस कारण मन ठरिया नाहीं ॥२ ॥"
       ],
       "romanLines": [
-        "Sukshm Aham‌ Ko Naahin Tyaagaa, Aatm Pad Men Naa Chit Laagaa.",
-        "Jiu Na Jaagaa Shram Na Bhaagaa, Is Kaaran Man Thariyaa Naahin || 2 ||"
+        "Sookshm Aham Ko Naahin Tyaagaa, Aatm Pad Mein Naa Chit Laagaa.",
+        "Jeeu Na Jaagaa Shram Na Bhaagaa, Is Kaaran Man Thariyaa Naahin || 2 ||"
       ]
     },
     {
@@ -44,7 +44,7 @@
         "हरि ना ध्याया मोह्मा माया, इस कारण भव तरिया नाहीं ॥३ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Guru Gyaan Na Paayaa, Santani Sang Men Naa Kab Aayaa.",
+        "Kahe Teun Guru Gyaan Na Paayaa, Santani Sang Mein Naa Kab Aayaa.",
         "Hari Naa Dhyaayaa Mohmaa Maayaa, Is Kaaran Bhav Tariyaa Naahin || 3 ||"
       ]
     }
@@ -55,7 +55,7 @@
       "जग की आसा भई ना नासा, इस कर कारज सरिया नाहीं ॥१ ॥"
     ],
     [
-      "सूक्ष्म अहम्‌ को नाहिं त्यागा, आत्म पद में ना चित लागा ।",
+      "सूक्ष्म अहम् को नाहिं त्यागा, आत्म पद में ना चित लागा ।",
       "जीउ न जागा श्रम न भागा, इस कारण मन ठरिया नाहीं ॥२ ॥"
     ],
     [
@@ -69,11 +69,11 @@
       "Jag Ki Aasaa Bhai Naa Naasaa, Is Kar Kaaraj Sariyaa Naahin || 1 ||"
     ],
     [
-      "Sukshm Aham‌ Ko Naahin Tyaagaa, Aatm Pad Men Naa Chit Laagaa.",
-      "Jiu Na Jaagaa Shram Na Bhaagaa, Is Kaaran Man Thariyaa Naahin || 2 ||"
+      "Sookshm Aham Ko Naahin Tyaagaa, Aatm Pad Mein Naa Chit Laagaa.",
+      "Jeeu Na Jaagaa Shram Na Bhaagaa, Is Kaaran Man Thariyaa Naahin || 2 ||"
     ],
     [
-      "Kahe Teun Guru Gyaan Na Paayaa, Santani Sang Men Naa Kab Aayaa.",
+      "Kahe Teun Guru Gyaan Na Paayaa, Santani Sang Mein Naa Kab Aayaa.",
       "Hari Naa Dhyaayaa Mohmaa Maayaa, Is Kaaran Bhav Tariyaa Naahin || 3 ||"
     ]
   ],
@@ -93,5 +93,5 @@
   "overallOrder": 343,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 204",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

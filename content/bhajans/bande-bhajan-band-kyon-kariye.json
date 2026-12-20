@@ -29,12 +29,12 @@
     {
       "verseNumber": 2,
       "lines": [
-        "बैर राम से राखा रावण गर्व कुट्म्ब पर धरिये ।",
+        "बैर राम से राखा रावण गर्व कुटुम्ब पर धरिये ।",
         "तिस रावण घर दीप न बाती कूकां कर कर मरिये ॥२ ॥"
       ],
       "romanLines": [
-        "Bair Raam Se Raakhaa Raavan Garv Kutmb Par Dhariye.",
-        "Tis Raavan Ghar Dip Na Baati Kukaan Kar Kar Mariye || 2 ||"
+        "Bair Raam Se Raakhaa Raavan Garv Kutumb Par Dhariye.",
+        "Tis Raavan Ghar Deep Na Baati Kookaan Kar Kar Mariye || 2 ||"
       ]
     },
     {
@@ -44,18 +44,18 @@
         "पल में नष्ट होय गये सारे करिये का फल भरिये ॥३ ॥"
       ],
       "romanLines": [
-        "Hari Se Bemukh Kaurav Kansaa Paapon Men Je Pariye.",
-        "Pal Men Nasht Hoy Gaye Saare Kariye Kaa Phal Bhariye || 3 ||"
+        "Hari Se Bemukh Kaurav Kansaa Paapon Mein Je Pariye.",
+        "Pal Mein Nasht Hoy Gaye Saare Kariye Kaa Phal Bhariye || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "आदि अन्त सत्‌नाम संगी है तांते ताहिं उच्चरिये ।",
+        "आदि अन्त सत्नाम संगी है तांते ताहिं उच्चरिये ।",
         "कहे टेऊँ चढ़ नाम की नौका भवसागर से तरिये ॥४ ॥"
       ],
       "romanLines": [
-        "Aadi Ant Sat‌Naam Sangi Hai Taante Taahin Uchchariye.",
+        "Aadi Ant Satnam Sangi Hai Taante Taahin Uchchariye.",
         "Kahe Teun Charh Naam Ki Naukaa Bhavsaagar Se Tariye || 4 ||"
       ]
     }
@@ -66,7 +66,7 @@
       "लाज प्रहलाद की नरसिंह राखी हरणाकशिपु बिदरिये ॥१ ॥"
     ],
     [
-      "बैर राम से राखा रावण गर्व कुट्म्ब पर धरिये ।",
+      "बैर राम से राखा रावण गर्व कुटुम्ब पर धरिये ।",
       "तिस रावण घर दीप न बाती कूकां कर कर मरिये ॥२ ॥"
     ],
     [
@@ -74,7 +74,7 @@
       "पल में नष्ट होय गये सारे करिये का फल भरिये ॥३ ॥"
     ],
     [
-      "आदि अन्त सत्‌नाम संगी है तांते ताहिं उच्चरिये ।",
+      "आदि अन्त सत्नाम संगी है तांते ताहिं उच्चरिये ।",
       "कहे टेऊँ चढ़ नाम की नौका भवसागर से तरिये ॥४ ॥"
     ]
   ],
@@ -84,15 +84,15 @@
       "Laaj Prahlaad Ki Narsinh Raakhi Harnaakshipu Bidriye || 1 ||"
     ],
     [
-      "Bair Raam Se Raakhaa Raavan Garv Kutmb Par Dhariye.",
-      "Tis Raavan Ghar Dip Na Baati Kukaan Kar Kar Mariye || 2 ||"
+      "Bair Raam Se Raakhaa Raavan Garv Kutumb Par Dhariye.",
+      "Tis Raavan Ghar Deep Na Baati Kookaan Kar Kar Mariye || 2 ||"
     ],
     [
-      "Hari Se Bemukh Kaurav Kansaa Paapon Men Je Pariye.",
-      "Pal Men Nasht Hoy Gaye Saare Kariye Kaa Phal Bhariye || 3 ||"
+      "Hari Se Bemukh Kaurav Kansaa Paapon Mein Je Pariye.",
+      "Pal Mein Nasht Hoy Gaye Saare Kariye Kaa Phal Bhariye || 3 ||"
     ],
     [
-      "Aadi Ant Sat‌Naam Sangi Hai Taante Taahin Uchchariye.",
+      "Aadi Ant Satnam Sangi Hai Taante Taahin Uchchariye.",
       "Kahe Teun Charh Naam Ki Naukaa Bhavsaagar Se Tariye || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 572,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 312",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

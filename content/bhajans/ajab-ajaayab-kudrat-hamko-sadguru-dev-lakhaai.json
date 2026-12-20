@@ -4,16 +4,16 @@
   "categoryId": "raag-prabhaati",
   "categoryName": "राग प्रभाती",
   "romanCategoryName": "Raag Prabhaati",
-  "title": "अजब अजायब कुदरत हमको, सद्‌गुरु देव लखाई",
-  "romanTitle": "Ajab Ajaayab Kudrat Hamko, Sad‌Guru Dev Lakhaai",
-  "firstLine": "Ajab Ajaayab Kudrat Hamko, Sad‌Guru Dev Lakhaai.",
+  "title": "अजब अजायब कुदरत हमको, सद्गुरु देव लखाई",
+  "romanTitle": "Ajab Ajaayab Kudrat Hamko, Sadguru Dev Lakhaai",
+  "firstLine": "Ajab Ajaayab Kudrat Hamko, Sadguru Dev Lakhaai.",
   "heading": "।। राग प्रभाती भजन ।। १० ।। ४२॥।",
   "tek": [
-    "अजब अजायब कुदरत हमको, सद्‌गुरु देव लखाई ।",
+    "अजब अजायब कुदरत हमको, सद्गुरु देव लखाई ।",
     "इस कुदरत को जो जन जाने, सो मेरा गुरु भाई ॥ टेक ॥"
   ],
   "romanTek": [
-    "Ajab Ajaayab Kudrat Hamko, Sad‌Guru Dev Lakhaai.",
+    "Ajab Ajaayab Kudrat Hamko, Sadguru Dev Lakhaai.",
     "Is Kudrat Ko Jo Jan Jaane, So Meraa Guru Bhaai (Tek)."
   ],
   "verses": [
@@ -25,7 +25,7 @@
       ],
       "romanLines": [
         "Svaas Maas Bin Panchhi Pinjre, Dekhat Rahat Udaasi.",
-        "Phute Pinjar Nahin Kahan Jaave, Achal Rahe Avinaasi || 1 ||"
+        "Phoote Pinjar Nahin Kahan Jaave, Achal Rahe Avinaasi || 1 ||"
       ]
     },
     {
@@ -36,7 +36,7 @@
       ],
       "romanLines": [
         "Ek Vriksh Par Sam Do Panchhi, Naam Kaam Bhinn Jaanke.",
-        "Uthat Samay Ek Ho Jaate, Bhed Mitat Sab Taanke || 2 ||"
+        "Oothat Samay Ek Ho Jaate, Bhed Mitat Sab Taanke || 2 ||"
       ]
     },
     {
@@ -46,19 +46,19 @@
         "तामें नित इक पंछी खेलत, धरके तीन स्वरूपा ॥३ ॥"
       ],
       "romanLines": [
-        "Upar Mul Daar Hai Niche, Taruvar Ek Anupaa.",
-        "Taamen Nit Ik Panchhi Khelat, Dharke Tin Svarupaa || 3 ||"
+        "Oopar Mool Daar Hai Neeche, Taruvar Ek Anoopaa.",
+        "Taamen Nit Ik Panchhi Khelat, Dharke Teen Svaroopaa || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
         "एक बाग में चार वृक्ष हैं, तां पर पंछी एका ।",
-        "वृक्ष वृक्ष पर भिन्‍न-भिन्‍न वपु धर, करते केल अनेका ॥४ ॥"
+        "वृक्ष वृक्ष पर भिन्न-भिन्न वपु धर, करते केल अनेका ॥४ ॥"
       ],
       "romanLines": [
-        "Ek Baag Men Chaar Vriksh Hain, Taan Par Panchhi Ekaa.",
-        "Vriksh Vriksh Par Bhin‍Na-Bhin‍Na Vapu Dhar, Karte Kel Anekaa || 4 ||"
+        "Ek Baag Mein Chaar Vriksh Hain, Taan Par Panchhi Ekaa.",
+        "Vriksh Vriksh Par Bhinn-Bhinn Vapu Dhar, Karte Kel Anekaa || 4 ||"
       ]
     },
     {
@@ -70,15 +70,6 @@
       "romanLines": [
         "Kahe Teun Bin Par Ik Panchhi, Aat Jaat Nabh Maahin.",
         "Paanch Naam Dhar Paanch Kaam Kar, Dekhat Nain Na Taahin || 5 ||"
-      ]
-    },
-    {
-      "verseNumber": 6,
-      "lines": [
-        "द्द"
-      ],
-      "romanLines": [
-        "Dd"
       ]
     }
   ],
@@ -97,44 +88,38 @@
     ],
     [
       "एक बाग में चार वृक्ष हैं, तां पर पंछी एका ।",
-      "वृक्ष वृक्ष पर भिन्‍न-भिन्‍न वपु धर, करते केल अनेका ॥४ ॥"
+      "वृक्ष वृक्ष पर भिन्न-भिन्न वपु धर, करते केल अनेका ॥४ ॥"
     ],
     [
       "कहे टेऊँ बिन पर इक पंछी, आत जात नभ माहीं ।",
       "पांच नाम धर पांच काम कर, देखत नैन न ताहीं ॥५ ॥"
-    ],
-    [
-      "द्द"
     ]
   ],
   "romanLyrics": [
     [
       "Svaas Maas Bin Panchhi Pinjre, Dekhat Rahat Udaasi.",
-      "Phute Pinjar Nahin Kahan Jaave, Achal Rahe Avinaasi || 1 ||"
+      "Phoote Pinjar Nahin Kahan Jaave, Achal Rahe Avinaasi || 1 ||"
     ],
     [
       "Ek Vriksh Par Sam Do Panchhi, Naam Kaam Bhinn Jaanke.",
-      "Uthat Samay Ek Ho Jaate, Bhed Mitat Sab Taanke || 2 ||"
+      "Oothat Samay Ek Ho Jaate, Bhed Mitat Sab Taanke || 2 ||"
     ],
     [
-      "Upar Mul Daar Hai Niche, Taruvar Ek Anupaa.",
-      "Taamen Nit Ik Panchhi Khelat, Dharke Tin Svarupaa || 3 ||"
+      "Oopar Mool Daar Hai Neeche, Taruvar Ek Anoopaa.",
+      "Taamen Nit Ik Panchhi Khelat, Dharke Teen Svaroopaa || 3 ||"
     ],
     [
-      "Ek Baag Men Chaar Vriksh Hain, Taan Par Panchhi Ekaa.",
-      "Vriksh Vriksh Par Bhin‍Na-Bhin‍Na Vapu Dhar, Karte Kel Anekaa || 4 ||"
+      "Ek Baag Mein Chaar Vriksh Hain, Taan Par Panchhi Ekaa.",
+      "Vriksh Vriksh Par Bhinn-Bhinn Vapu Dhar, Karte Kel Anekaa || 4 ||"
     ],
     [
       "Kahe Teun Bin Par Ik Panchhi, Aat Jaat Nabh Maahin.",
       "Paanch Naam Dhar Paanch Kaam Kar, Dekhat Nain Na Taahin || 5 ||"
-    ],
-    [
-      "Dd"
     ]
   ],
   "alternateSpellings": [
-    "अजब अजायब कुदरत हमको, सद्‌गुरु देव लखाई",
-    "Ajab Ajaayab Kudrat Hamko, Sad‌Guru Dev Lakhaai",
+    "अजब अजायब कुदरत हमको, सद्गुरु देव लखाई",
+    "Ajab Ajaayab Kudrat Hamko, Sadguru Dev Lakhaai",
     "राग प्रभाती भजन 10",
     "Raag Prabhaati Bhajan 10"
   ],
@@ -148,5 +133,5 @@
   "overallOrder": 42,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 46",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

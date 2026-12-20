@@ -19,11 +19,11 @@
       "verseNumber": 1,
       "lines": [
         "दुख सागर में जीव अपारे, डूब रहे ना लगे किनारे ।",
-        "ऊँचे स्वर से तोहि पुकारे, अब तिनको आन तराओ ॥8 ॥"
+        "ऊँचे स्वर से तोहि पुकारे, अब तिनको आन तराओ ॥१ ॥"
       ],
       "romanLines": [
-        "Dukh Saagar Men Jiv Apaare, Dub Rahe Naa Lage Kinaare.",
-        "Unche Svar Se Tohi Pukaare, Ab Tinko Aan Taraao || 8 ||"
+        "Dukh Saagar Mein Jeev Apaare, Doob Rahe Naa Lage Kinaare.",
+        "Oonche Svar Se Tohi Pukaare, Ab Tinko Aan Taraao || 1 ||"
       ]
     },
     {
@@ -33,82 +33,67 @@
         "रोदन कर सब तोहि पुकारे, अब तिनकी तप्त बुझाओ ॥२ ॥"
       ],
       "romanLines": [
-        "Shok Agni Se Jiv Bichaare, Rain Divas Hi Jalte Saare.",
+        "Shok Agni Se Jeev Bichaare, Rain Divas Hi Jalte Saare.",
         "Rodan Kar Sab Tohi Pukaare, Ab Tinki Tapt Bujhaao || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "इस जग रूपी झंगल मंजझारे, भूल पड़े हैं जीव गँवारे ।",
+        "इस जग रूपी झंगल मँझारे, भूल पड़े हैं जीव गँवारे ।",
         "राह न सूझत जिनहिं मुरारे, अब तिनको राह लगाओ ॥३ ॥"
       ],
       "romanLines": [
-        "Is Jag Rupi Jhangal Manjjhaare, Bhul Pare Hain Jiv Ganvaare.",
-        "Raah Na Sujhat Jinhin Muraare, Ab Tinko Raah Lagaao || 3 ||"
+        "Is Jag Roopi Jhangal Manjhaare, Bhool Pare Hain Jeev Ganvaare.",
+        "Raah Na Soojhat Jinhin Muraare, Ab Tinko Raah Lagaao || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ सुन सत्‌ कर्तारि, थर थर कम्पत जीव तुम्हारे ।",
+        "कहे टेऊँ सुन सत् कर्तारि, थर थर कम्पत जीव तुम्हारे ।",
         "तुम बिन कोई ना रखवारे, अब आकर उन्हें बचाओ ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Sun Sat‌ Kartaari, Thar Thar Kampat Jiv Tumhaare.",
+        "Kahe Teun Sun Sat Kartaari, Thar Thar Kampat Jeev Tumhaare.",
         "Tum Bin Koi Naa Rakhvaare, Ab Aakar Unhen Bachaao || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द््ग"
-      ],
-      "romanLines": [
-        "Dg"
       ]
     }
   ],
   "lyrics": [
     [
       "दुख सागर में जीव अपारे, डूब रहे ना लगे किनारे ।",
-      "ऊँचे स्वर से तोहि पुकारे, अब तिनको आन तराओ ॥8 ॥"
+      "ऊँचे स्वर से तोहि पुकारे, अब तिनको आन तराओ ॥१ ॥"
     ],
     [
       "शोक अग्नि से जीव बिचारे, रैन दिवस ही जलते सारे ।",
       "रोदन कर सब तोहि पुकारे, अब तिनकी तप्त बुझाओ ॥२ ॥"
     ],
     [
-      "इस जग रूपी झंगल मंजझारे, भूल पड़े हैं जीव गँवारे ।",
+      "इस जग रूपी झंगल मँझारे, भूल पड़े हैं जीव गँवारे ।",
       "राह न सूझत जिनहिं मुरारे, अब तिनको राह लगाओ ॥३ ॥"
     ],
     [
-      "कहे टेऊँ सुन सत्‌ कर्तारि, थर थर कम्पत जीव तुम्हारे ।",
+      "कहे टेऊँ सुन सत् कर्तारि, थर थर कम्पत जीव तुम्हारे ।",
       "तुम बिन कोई ना रखवारे, अब आकर उन्हें बचाओ ॥४ ॥"
-    ],
-    [
-      "द््ग"
     ]
   ],
   "romanLyrics": [
     [
-      "Dukh Saagar Men Jiv Apaare, Dub Rahe Naa Lage Kinaare.",
-      "Unche Svar Se Tohi Pukaare, Ab Tinko Aan Taraao || 8 ||"
+      "Dukh Saagar Mein Jeev Apaare, Doob Rahe Naa Lage Kinaare.",
+      "Oonche Svar Se Tohi Pukaare, Ab Tinko Aan Taraao || 1 ||"
     ],
     [
-      "Shok Agni Se Jiv Bichaare, Rain Divas Hi Jalte Saare.",
+      "Shok Agni Se Jeev Bichaare, Rain Divas Hi Jalte Saare.",
       "Rodan Kar Sab Tohi Pukaare, Ab Tinki Tapt Bujhaao || 2 ||"
     ],
     [
-      "Is Jag Rupi Jhangal Manjjhaare, Bhul Pare Hain Jiv Ganvaare.",
-      "Raah Na Sujhat Jinhin Muraare, Ab Tinko Raah Lagaao || 3 ||"
+      "Is Jag Roopi Jhangal Manjhaare, Bhool Pare Hain Jeev Ganvaare.",
+      "Raah Na Soojhat Jinhin Muraare, Ab Tinko Raah Lagaao || 3 ||"
     ],
     [
-      "Kahe Teun Sun Sat‌ Kartaari, Thar Thar Kampat Jiv Tumhaare.",
+      "Kahe Teun Sun Sat Kartaari, Thar Thar Kampat Jeev Tumhaare.",
       "Tum Bin Koi Naa Rakhvaare, Ab Aakar Unhen Bachaao || 4 ||"
-    ],
-    [
-      "Dg"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 403,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 235",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

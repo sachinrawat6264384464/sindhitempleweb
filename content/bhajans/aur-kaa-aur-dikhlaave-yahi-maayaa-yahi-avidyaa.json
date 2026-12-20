@@ -22,19 +22,19 @@
         "उसी तन अहं बुद्धि लावे, यही माया यही अविद्या ॥१ ॥"
       ],
       "romanLines": [
-        "Badan Upjaa Tatvon Se Jo, Tatvon Kaa Rup Hai Soi.",
+        "Badan Upjaa Tatvon Se Jo, Tatvon Kaa Roop Hai Soi.",
         "Usi Tan Ahan Buddhi Laave, Yahi Maayaa Yahi Avidyaa || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "बना जो जगत माया से, असत्‌ स्वरूप है तांते ।",
-        "तिसे सत्‌ रूप दरसावे, यही माया यही अविद्या ॥२ ॥"
+        "बना जो जगत माया से, असत् स्वरूप है तांते ।",
+        "तिसे सत् रूप दरसावे, यही माया यही अविद्या ॥२ ॥"
       ],
       "romanLines": [
-        "Banaa Jo Jagat Maayaa Se, Asat‌ Svarup Hai Taante.",
-        "Tise Sat‌ Rup Darsaave, Yahi Maayaa Yahi Avidyaa || 2 ||"
+        "Banaa Jo Jagat Maayaa Se, Asat Svaroop Hai Taante.",
+        "Tise Sat Roop Darsaave, Yahi Maayaa Yahi Avidyaa || 2 ||"
       ]
     },
     {
@@ -44,17 +44,8 @@
         "कहे टेऊँ भिन्न बतलावे, यही माया यही अविद्या ॥३ ॥"
       ],
       "romanLines": [
-        "Brahmaa Kaa Ansh Hai Jivaa, Brahm Kaa Rup Hai Taante.",
+        "Brahmaa Kaa Ansh Hai Jeevaa, Brahm Kaa Roop Hai Taante.",
         "Kahe Teun Bhinn Batlaave, Yahi Maayaa Yahi Avidyaa || 3 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "गद्य"
-      ],
-      "romanLines": [
-        "Gady"
       ]
     }
   ],
@@ -64,32 +55,26 @@
       "उसी तन अहं बुद्धि लावे, यही माया यही अविद्या ॥१ ॥"
     ],
     [
-      "बना जो जगत माया से, असत्‌ स्वरूप है तांते ।",
-      "तिसे सत्‌ रूप दरसावे, यही माया यही अविद्या ॥२ ॥"
+      "बना जो जगत माया से, असत् स्वरूप है तांते ।",
+      "तिसे सत् रूप दरसावे, यही माया यही अविद्या ॥२ ॥"
     ],
     [
       "ब्रह्मा का अंश है जीवा, ब्रह्म का रूप है तांते ।",
       "कहे टेऊँ भिन्न बतलावे, यही माया यही अविद्या ॥३ ॥"
-    ],
-    [
-      "गद्य"
     ]
   ],
   "romanLyrics": [
     [
-      "Badan Upjaa Tatvon Se Jo, Tatvon Kaa Rup Hai Soi.",
+      "Badan Upjaa Tatvon Se Jo, Tatvon Kaa Roop Hai Soi.",
       "Usi Tan Ahan Buddhi Laave, Yahi Maayaa Yahi Avidyaa || 1 ||"
     ],
     [
-      "Banaa Jo Jagat Maayaa Se, Asat‌ Svarup Hai Taante.",
-      "Tise Sat‌ Rup Darsaave, Yahi Maayaa Yahi Avidyaa || 2 ||"
+      "Banaa Jo Jagat Maayaa Se, Asat Svaroop Hai Taante.",
+      "Tise Sat Roop Darsaave, Yahi Maayaa Yahi Avidyaa || 2 ||"
     ],
     [
-      "Brahmaa Kaa Ansh Hai Jivaa, Brahm Kaa Rup Hai Taante.",
+      "Brahmaa Kaa Ansh Hai Jeevaa, Brahm Kaa Roop Hai Taante.",
       "Kahe Teun Bhinn Batlaave, Yahi Maayaa Yahi Avidyaa || 3 ||"
-    ],
-    [
-      "Gady"
     ]
   ],
   "alternateSpellings": [
@@ -108,5 +93,5 @@
   "overallOrder": 254,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 158",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

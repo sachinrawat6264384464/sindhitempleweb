@@ -10,22 +10,20 @@
   "heading": "।। राग तिलंग भजन ।। ६ ।। ३७०",
   "tek": [
     "हरी के भजन बिन मानुष, जन्म पाया तो क्या होया ।",
-    "प्रभू के प्रीति बिन तुझको , कुटुम्ब भाया तो क्‍या होया ॥ टेक ॥"
+    "प्रभू के प्रीति बिन तुझको , कुटुम्ब भाया तो क्या होया ॥ टेक ॥"
   ],
   "romanTek": [
     "Hari Ke Bhajan Bin Maanush, Janm Paayaa To Kyaa Hoyaa.",
-    "Prabhu Ke Priti Bin Tujhko, Kutumb Bhaayaa To Ka‍Yaa Hoyaa (Tek)."
+    "Prabhu Ke Preeti Bin Tujhko, Kutumb Bhaayaa To Kyaa Hoyaa (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
-        "गद्य",
         "हरी के नाम जपने हित, मिली यह मानुषा देही ।",
         "बहुत रस भोग से पालन, करी काया तो क्या होया ॥१ ॥"
       ],
       "romanLines": [
-        "Gady",
         "Hari Ke Naam Japne Hit, Mili Yah Maanushaa Dehi.",
         "Bahut Ras Bhog Se Paalan, Kari Kaayaa To Kyaa Hoyaa || 1 ||"
       ]
@@ -38,7 +36,7 @@
       ],
       "romanLines": [
         "Ati Bal Chhal Kapat Karke, Kari Duniyaa Kathi Tumne.",
-        "Diyaa Nahin Daan Dinon Ko, Dhari Maayaa To Kyaa Hoyaa || 2 ||"
+        "Diyaa Nahin Daan Deenon Ko, Dhari Maayaa To Kyaa Hoyaa || 2 ||"
       ]
     },
     {
@@ -49,7 +47,7 @@
       ],
       "romanLines": [
         "Guru Se Gyaan Aatam Kaa, Kare Sevaa Nahin Paayaa.",
-        "Brahm Ke Gyaan Bin Tumko, Putr Jaayaa To Kyaa Hoyaa || 3 ||"
+        "Brahm Ke Gyaan Bin Tumko, Putra Jaayaa To Kyaa Hoyaa || 3 ||"
       ]
     },
     {
@@ -59,14 +57,13 @@
         "भजन बिन सीस तेरे पर, छत्र छाया तो क्या होया ॥४ ॥"
       ],
       "romanLines": [
-        "Kahat Teun Jagat Men Jo, Chakravarti Bano Raajaa.",
-        "Bhajan Bin Sis Tere Par, Chhatr Chhaayaa To Kyaa Hoyaa || 4 ||"
+        "Kahat Teun Jagat Mein Jo, Chakravarti Bano Raajaa.",
+        "Bhajan Bin Sees Tere Par, Chhatra Chhaayaa To Kyaa Hoyaa || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "गद्य",
       "हरी के नाम जपने हित, मिली यह मानुषा देही ।",
       "बहुत रस भोग से पालन, करी काया तो क्या होया ॥१ ॥"
     ],
@@ -85,21 +82,20 @@
   ],
   "romanLyrics": [
     [
-      "Gady",
       "Hari Ke Naam Japne Hit, Mili Yah Maanushaa Dehi.",
       "Bahut Ras Bhog Se Paalan, Kari Kaayaa To Kyaa Hoyaa || 1 ||"
     ],
     [
       "Ati Bal Chhal Kapat Karke, Kari Duniyaa Kathi Tumne.",
-      "Diyaa Nahin Daan Dinon Ko, Dhari Maayaa To Kyaa Hoyaa || 2 ||"
+      "Diyaa Nahin Daan Deenon Ko, Dhari Maayaa To Kyaa Hoyaa || 2 ||"
     ],
     [
       "Guru Se Gyaan Aatam Kaa, Kare Sevaa Nahin Paayaa.",
-      "Brahm Ke Gyaan Bin Tumko, Putr Jaayaa To Kyaa Hoyaa || 3 ||"
+      "Brahm Ke Gyaan Bin Tumko, Putra Jaayaa To Kyaa Hoyaa || 3 ||"
     ],
     [
-      "Kahat Teun Jagat Men Jo, Chakravarti Bano Raajaa.",
-      "Bhajan Bin Sis Tere Par, Chhatr Chhaayaa To Kyaa Hoyaa || 4 ||"
+      "Kahat Teun Jagat Mein Jo, Chakravarti Bano Raajaa.",
+      "Bhajan Bin Sees Tere Par, Chhatra Chhaayaa To Kyaa Hoyaa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -118,5 +114,5 @@
   "overallOrder": 369,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 218",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

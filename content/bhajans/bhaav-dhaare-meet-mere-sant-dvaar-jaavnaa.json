@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0180",
+  "slug": "bhaav-dhaare-meet-mere-sant-dvaar-jaavnaa",
+  "categoryId": "raag-vihaag",
+  "categoryName": "राग विहाग",
+  "romanCategoryName": "Raag Vihaag",
+  "title": "भाव धारे मीत मेरे सन्त द्वार जावना",
+  "romanTitle": "Bhaav Dhaare Meet Mere Sant Dvaar Jaavnaa",
+  "firstLine": "Bhaav Dhaare Meet Mere Sant Dvaar Jaavnaa (Tek).",
+  "heading": "।। राग विहाग भजन ।। २२ ।। १८०।।",
+  "tek": [
+    "भाव धारे मीत मेरे सन्त द्वार जावना ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Bhaav Dhaare Meet Mere Sant Dvaar Jaavnaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सिन्धु सत्संग मार डुबकी, शुक्ति ले सत् शब्द की ।",
+        "अर्थ मोती को निकाले, हार हृदय पावना ॥१ ॥"
+      ],
+      "romanLines": [
+        "Sindhu Satsang Maar Dubki, Shukti Le Sat Shabd Ki.",
+        "Arth Moti Ko Nikaale, Haar Hriday Paavnaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बाग़ सत्संग माहिं तरु सम सन्त सारे हैं फले ।",
+        "प्रेम कर से तां हिलाके, वचन फल ले खावना ॥२ ॥"
+      ],
+      "romanLines": [
+        "Baagh Satsang Maahin Taru Sam Sant Saare Hain Phale.",
+        "Prem Kar Se Taan Hilaake, Vachan Phal Le Khaavnaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "साध संग सुर धाम सम है सन्त सुरवर ताहिं में ।",
+        "ज्ञान अमृत पी उन्हों संग, ब्रह्मा आनन्द रावना ॥३ ॥"
+      ],
+      "romanLines": [
+        "Saadh Sang Sur Dhaam Sam Hai Sant Survar Taahin Mein.",
+        "Gyaan Amrit Pi Unhon Sang, Brahmaa Aanand Raavnaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहत टेऊँ साध संग का वेद यश नित गावते ।",
+        "जीव को निज ब्रह्म कर हैं, सन्त संग सम बावना ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahat Teun Saadh Sang Kaa Ved Yash Nit Gaavte.",
+        "Jeev Ko Nij Brahm Kar Hain, Sant Sang Sam Baavnaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सिन्धु सत्संग मार डुबकी, शुक्ति ले सत् शब्द की ।",
+      "अर्थ मोती को निकाले, हार हृदय पावना ॥१ ॥"
+    ],
+    [
+      "बाग़ सत्संग माहिं तरु सम सन्त सारे हैं फले ।",
+      "प्रेम कर से तां हिलाके, वचन फल ले खावना ॥२ ॥"
+    ],
+    [
+      "साध संग सुर धाम सम है सन्त सुरवर ताहिं में ।",
+      "ज्ञान अमृत पी उन्हों संग, ब्रह्मा आनन्द रावना ॥३ ॥"
+    ],
+    [
+      "कहत टेऊँ साध संग का वेद यश नित गावते ।",
+      "जीव को निज ब्रह्म कर हैं, सन्त संग सम बावना ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sindhu Satsang Maar Dubki, Shukti Le Sat Shabd Ki.",
+      "Arth Moti Ko Nikaale, Haar Hriday Paavnaa || 1 ||"
+    ],
+    [
+      "Baagh Satsang Maahin Taru Sam Sant Saare Hain Phale.",
+      "Prem Kar Se Taan Hilaake, Vachan Phal Le Khaavnaa || 2 ||"
+    ],
+    [
+      "Saadh Sang Sur Dhaam Sam Hai Sant Survar Taahin Mein.",
+      "Gyaan Amrit Pi Unhon Sang, Brahmaa Aanand Raavnaa || 3 ||"
+    ],
+    [
+      "Kahat Teun Saadh Sang Kaa Ved Yash Nit Gaavte.",
+      "Jeev Ko Nij Brahm Kar Hain, Sant Sang Sam Baavnaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "भाव धारे मीत मेरे सन्त द्वार जावना",
+    "Bhaav Dhaare Meet Mere Sant Dvaar Jaavnaa",
+    "राग विहाग भजन 22",
+    "Raag Vihaag Bhajan 22"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-vihaag",
+    "bhajan"
+  ],
+  "displayOrder": 22,
+  "overallOrder": 180,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 119",
+  "updatedAt": "2026-12-20"
+}

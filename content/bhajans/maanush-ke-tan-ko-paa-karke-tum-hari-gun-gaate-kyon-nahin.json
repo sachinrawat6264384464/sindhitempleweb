@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Maanush Ke Tan Ko Paa Karke, Tum Hari Gun Gaate Kyon Nahin.",
-    "Santon Ke Sang Men Jaa Karke,Tan Saphal Banaate Kyon Nahin (Tek)."
+    "Santon Ke Sang Mein Jaa Karke,Tan Saphal Banaate Kyon Nahin (Tek)."
   ],
   "verses": [
     {
@@ -24,8 +24,8 @@
         "विषयों से हटा करके मन को ,हरि भजन में लाते क्यों नहीं ॥१ ॥"
       ],
       "romanLines": [
-        "Yah Hiraa Amolak Nar Tan Hai, Kyon Kauri Badle Ganvaate Ho.",
-        "Vishyon Se Hataa Karke Man Ko,Hari Bhajan Men Laate Kyon Nahin || 1 ||"
+        "Yah Heeraa Amolak Nar Tan Hai, Kyon Kauri Badle Ganvaate Ho.",
+        "Vishyon Se Hataa Karke Man Ko,Hari Bhajan Mein Laate Kyon Nahin || 1 ||"
       ]
     },
     {
@@ -35,7 +35,7 @@
         "अब शान्ती सुख के पाने हित, शुभ कर्म कमाते क्यों नहीं ॥२ ॥"
       ],
       "romanLines": [
-        "Paapon Men Par Karke Tumne, Kitne Hi Kasht Uthaaye Hain.",
+        "Paapon Mein Par Karke Tumne, Kitne Hi Kasht Uthaaye Hain.",
         "Ab Shaanti Sukh Ke Paane Hit, Shubh Karm Kamaate Kyon Nahin || 2 ||"
       ]
     },
@@ -48,15 +48,6 @@
       "romanLines": [
         "Nit Pet Kutumb Ke Paalan Hit, Kyon Svaas Amol Lutaate Ho.",
         "Kah Teun Aak Ke Phal Chhore, Tum Aam Ko Khaate Kyon Nahin || 3 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "ग्द"
-      ],
-      "romanLines": [
-        "Gd"
       ]
     }
   ],
@@ -72,26 +63,20 @@
     [
       "नित पेट कुटुम्ब के पालन हित, क्यों स्वास अमोल लुटाते हो ।",
       "कह टेऊँ आक के फल छोड़े, तुम आम को खाते क्यों नहीं ॥३ ॥"
-    ],
-    [
-      "ग्द"
     ]
   ],
   "romanLyrics": [
     [
-      "Yah Hiraa Amolak Nar Tan Hai, Kyon Kauri Badle Ganvaate Ho.",
-      "Vishyon Se Hataa Karke Man Ko,Hari Bhajan Men Laate Kyon Nahin || 1 ||"
+      "Yah Heeraa Amolak Nar Tan Hai, Kyon Kauri Badle Ganvaate Ho.",
+      "Vishyon Se Hataa Karke Man Ko,Hari Bhajan Mein Laate Kyon Nahin || 1 ||"
     ],
     [
-      "Paapon Men Par Karke Tumne, Kitne Hi Kasht Uthaaye Hain.",
+      "Paapon Mein Par Karke Tumne, Kitne Hi Kasht Uthaaye Hain.",
       "Ab Shaanti Sukh Ke Paane Hit, Shubh Karm Kamaate Kyon Nahin || 2 ||"
     ],
     [
       "Nit Pet Kutumb Ke Paalan Hit, Kyon Svaas Amol Lutaate Ho.",
       "Kah Teun Aak Ke Phal Chhore, Tum Aam Ko Khaate Kyon Nahin || 3 ||"
-    ],
-    [
-      "Gd"
     ]
   ],
   "alternateSpellings": [
@@ -110,5 +95,5 @@
   "overallOrder": 81,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 66",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

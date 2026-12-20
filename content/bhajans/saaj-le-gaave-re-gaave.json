@@ -22,7 +22,7 @@
         "लेकर सितार शारद गावे, विष्णू शंख सुनावे ॥१ ॥"
       ],
       "romanLines": [
-        "Lekar Vinaa Naarad Gaave, Shankar Lekar Damru.",
+        "Lekar Veenaa Naarad Gaave, Shankar Lekar Damru.",
         "Lekar Sitaar Shaarad Gaave, Vishnu Shankh Sunaave || 1 ||"
       ]
     },
@@ -33,7 +33,7 @@
         "शेषनाग भी सहसर मुख से, सहस नाम धुनि लावे ॥२ ॥"
       ],
       "romanLines": [
-        "Divy Saaj Le Surpati Gaavat, Le Pustak Shuk Vyaasaa.",
+        "Divya Saaj Le Surpati Gaavat, Le Pustak Shuk Vyaasaa.",
         "Sheshnaag Bhi Sahsar Mukh Se, Sahas Naam Dhuni Laave || 2 ||"
       ]
     },
@@ -41,11 +41,11 @@
       "verseNumber": 3,
       "lines": [
         "लेकर मुरली मोहन गाया, गोपी गोप बुलाके ।",
-        "किन्नर गन्धर्व रिलमिल गावत, मृदंग मेघ बजावे ॥ ३े ॥"
+        "किन्नर गन्धर्व रिलमिल गावत, मृदंग मेघ बजावे ॥३ ॥"
       ],
       "romanLines": [
         "Lekar Murli Mohan Gaayaa, Gopi Gop Bulaake.",
-        "Kinnar Gandharv Rilmil Gaavat, Mridang Megh Bajaave || 3E ||"
+        "Kinnar Gandharv Rilmil Gaavat, Mridang Megh Bajaave || 3 ||"
       ]
     },
     {
@@ -55,8 +55,8 @@
         "लेकर तंबूर कबीर गाया, नामा झांझ झुनावे ॥४ ॥"
       ],
       "romanLines": [
-        "Lekar Khanjri Gorakh Gaayaa, Miraa Le Kartaaraa.",
-        "Lekar Tambur Kabir Gaayaa, Naamaa Jhaanjh Jhunaave || 4 ||"
+        "Lekar Khanjri Gorakh Gaayaa, Meeraa Le Kartaaraa.",
+        "Lekar Tamboor Kabeer Gaayaa, Naamaa Jhaanjh Jhunaave || 4 ||"
       ]
     },
     {
@@ -66,7 +66,7 @@
         "ले रबाब म्दाने गाया, नानक नाम जपावे ॥५ ॥"
       ],
       "romanLines": [
-        "Surdaas Le Kanjhiyaan Gaayaa, Tulsi Maalaa Pheri.",
+        "Soordaas Le Kanjhiyaan Gaayaa, Tulsi Maalaa Pheri.",
         "Le Rabaab Mdaane Gaayaa, Naanak Naam Japaave || 5 ||"
       ]
     },
@@ -78,27 +78,18 @@
       ],
       "romanLines": [
         "Lekar Dholak Narsi Gaayaa, Jaydev Le Chautaaraa.",
-        "Dhol Bajaakar Pipe Gaayaa, Naabhaa Nupar Paave || 6 ||"
+        "Dhol Bajaakar Peepe Gaayaa, Naabhaa Noopar Paave || 6 ||"
       ]
     },
     {
       "verseNumber": 7,
       "lines": [
         "ऐसे जिन जिन हरिगुन गाया, तां पर मैं बलिहारी ।",
-        "दास टेऊँ भी ले इकतारा, गावत धूम मचावे ।७ ।+ ।"
+        "दास टेऊँ भी ले इकतारा, गावत धूम मचावे ॥७ ॥"
       ],
       "romanLines": [
         "Aise Jin Jin Harigun Gaayaa, Taan Par Main Balihaari.",
-        "Daas Teun Bhi Le Iktaaraa, Gaavat Dhum Machaave.7.+."
-      ]
-    },
-    {
-      "verseNumber": 8,
-      "lines": [
-        "गर्ग"
-      ],
-      "romanLines": [
-        "Garg"
+        "Daas Teun Bhi Le Iktaaraa, Gaavat Dhoom Machaave || 7 ||"
       ]
     }
   ],
@@ -113,7 +104,7 @@
     ],
     [
       "लेकर मुरली मोहन गाया, गोपी गोप बुलाके ।",
-      "किन्नर गन्धर्व रिलमिल गावत, मृदंग मेघ बजावे ॥ ३े ॥"
+      "किन्नर गन्धर्व रिलमिल गावत, मृदंग मेघ बजावे ॥३ ॥"
     ],
     [
       "लेकर खंजरी गोरख गाया, मीरा ले कर्तारा ।",
@@ -129,43 +120,37 @@
     ],
     [
       "ऐसे जिन जिन हरिगुन गाया, तां पर मैं बलिहारी ।",
-      "दास टेऊँ भी ले इकतारा, गावत धूम मचावे ।७ ।+ ।"
-    ],
-    [
-      "गर्ग"
+      "दास टेऊँ भी ले इकतारा, गावत धूम मचावे ॥७ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Lekar Vinaa Naarad Gaave, Shankar Lekar Damru.",
+      "Lekar Veenaa Naarad Gaave, Shankar Lekar Damru.",
       "Lekar Sitaar Shaarad Gaave, Vishnu Shankh Sunaave || 1 ||"
     ],
     [
-      "Divy Saaj Le Surpati Gaavat, Le Pustak Shuk Vyaasaa.",
+      "Divya Saaj Le Surpati Gaavat, Le Pustak Shuk Vyaasaa.",
       "Sheshnaag Bhi Sahsar Mukh Se, Sahas Naam Dhuni Laave || 2 ||"
     ],
     [
       "Lekar Murli Mohan Gaayaa, Gopi Gop Bulaake.",
-      "Kinnar Gandharv Rilmil Gaavat, Mridang Megh Bajaave || 3E ||"
+      "Kinnar Gandharv Rilmil Gaavat, Mridang Megh Bajaave || 3 ||"
     ],
     [
-      "Lekar Khanjri Gorakh Gaayaa, Miraa Le Kartaaraa.",
-      "Lekar Tambur Kabir Gaayaa, Naamaa Jhaanjh Jhunaave || 4 ||"
+      "Lekar Khanjri Gorakh Gaayaa, Meeraa Le Kartaaraa.",
+      "Lekar Tamboor Kabeer Gaayaa, Naamaa Jhaanjh Jhunaave || 4 ||"
     ],
     [
-      "Surdaas Le Kanjhiyaan Gaayaa, Tulsi Maalaa Pheri.",
+      "Soordaas Le Kanjhiyaan Gaayaa, Tulsi Maalaa Pheri.",
       "Le Rabaab Mdaane Gaayaa, Naanak Naam Japaave || 5 ||"
     ],
     [
       "Lekar Dholak Narsi Gaayaa, Jaydev Le Chautaaraa.",
-      "Dhol Bajaakar Pipe Gaayaa, Naabhaa Nupar Paave || 6 ||"
+      "Dhol Bajaakar Peepe Gaayaa, Naabhaa Noopar Paave || 6 ||"
     ],
     [
       "Aise Jin Jin Harigun Gaayaa, Taan Par Main Balihaari.",
-      "Daas Teun Bhi Le Iktaaraa, Gaavat Dhum Machaave.7.+."
-    ],
-    [
-      "Garg"
+      "Daas Teun Bhi Le Iktaaraa, Gaavat Dhoom Machaave || 7 ||"
     ]
   ],
   "alternateSpellings": [
@@ -184,5 +169,5 @@
   "overallOrder": 896,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 473",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

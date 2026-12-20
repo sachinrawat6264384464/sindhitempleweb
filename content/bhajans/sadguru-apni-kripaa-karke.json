@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Sadguru Apni Kripaa Karke,",
-    "Dinaa Pur Kar Pyaalaa, Vahdat Vaalaa (Tek)."
+    "Deenaa Pur Kar Pyaalaa, Vahdat Vaalaa (Tek)."
   ],
   "verses": [
     {
@@ -25,7 +25,7 @@
       ],
       "romanLines": [
         "Hardam Khud Masti Ke Andar,",
-        "Mast Bhayaa Mativaalaa, Rahun Niraalaa || 1 ||"
+        "Mast Bhayaa Mativaalaa, Rahoon Niraalaa || 1 ||"
       ]
     },
     {
@@ -35,7 +35,7 @@
         "हट गया काल कराला, जम जैँजाला ॥२ ॥"
       ],
       "romanLines": [
-        "Dharmaraay Kaa Lekhaa Chukaa,",
+        "Dharmaraay Kaa Lekhaa Chookaa,",
         "Hat Gayaa Kaal Karaalaa, Jam Jainjaalaa || 2 ||"
       ]
     },
@@ -46,8 +46,8 @@
         "देखा दीन दयाला, भया निहाला ॥३ ॥"
       ],
       "romanLines": [
-        "Amar Desh Men Vaasaa Kiyaa,",
-        "Dekhaa Din Dayaalaa, Bhayaa Nihaalaa || 3 ||"
+        "Amar Desh Mein Vaasaa Kiyaa,",
+        "Dekhaa Deen Dayaalaa, Bhayaa Nihaalaa || 3 ||"
       ]
     },
     {
@@ -83,15 +83,15 @@
   "romanLyrics": [
     [
       "Hardam Khud Masti Ke Andar,",
-      "Mast Bhayaa Mativaalaa, Rahun Niraalaa || 1 ||"
+      "Mast Bhayaa Mativaalaa, Rahoon Niraalaa || 1 ||"
     ],
     [
-      "Dharmaraay Kaa Lekhaa Chukaa,",
+      "Dharmaraay Kaa Lekhaa Chookaa,",
       "Hat Gayaa Kaal Karaalaa, Jam Jainjaalaa || 2 ||"
     ],
     [
-      "Amar Desh Men Vaasaa Kiyaa,",
-      "Dekhaa Din Dayaalaa, Bhayaa Nihaalaa || 3 ||"
+      "Amar Desh Mein Vaasaa Kiyaa,",
+      "Dekhaa Deen Dayaalaa, Bhayaa Nihaalaa || 3 ||"
     ],
     [
       "Kahtaa Teun Guru Prasaade,",
@@ -114,5 +114,5 @@
   "overallOrder": 486,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 272",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

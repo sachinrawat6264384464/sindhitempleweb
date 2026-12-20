@@ -18,10 +18,10 @@
     {
       "verseNumber": 1,
       "lines": [
-        "सद्गरु से ले सत्‌ उपदेशा, श्रुती शब्द मिलाना रे ॥१ ॥"
+        "सद्गुरु से ले सत् उपदेशा, श्रुती शब्द मिलाना रे ॥१ ॥"
       ],
       "romanLines": [
-        "Sadgaru Se Le Sat‌ Updeshaa, Shruti Shabd Milaanaa Re || 1 ||"
+        "Sadguru Se Le Sat Updeshaa, Shruti Shabd Milaanaa Re || 1 ||"
       ]
     },
     {
@@ -36,12 +36,10 @@
     {
       "verseNumber": 3,
       "lines": [
-        "द्गय",
-        "ब्रह्मजज्ञान की ज्योति जगाये, मेटो तम अज्ञाना रे ॥३ ॥"
+        "ब्रह्मज्ञान की ज्योति जगाये, मेटो तम अज्ञाना रे ॥३ ॥"
       ],
       "romanLines": [
-        "Dgay",
-        "Brahmajajnyaan Ki Jyoti Jagaaye, Meto Tam Ajnyaanaa Re || 3 ||"
+        "Brahmagyaan Ki Jyoti Jagaaye, Meto Tam Agyaanaa Re || 3 ||"
       ]
     },
     {
@@ -56,14 +54,13 @@
   ],
   "lyrics": [
     [
-      "सद्गरु से ले सत्‌ उपदेशा, श्रुती शब्द मिलाना रे ॥१ ॥"
+      "सद्गुरु से ले सत् उपदेशा, श्रुती शब्द मिलाना रे ॥१ ॥"
     ],
     [
       "अन्तर्मुख हो कर अभ्यासा, आत्म रस को पाना रे ॥२ ॥"
     ],
     [
-      "द्गय",
-      "ब्रह्मजज्ञान की ज्योति जगाये, मेटो तम अज्ञाना रे ॥३ ॥"
+      "ब्रह्मज्ञान की ज्योति जगाये, मेटो तम अज्ञाना रे ॥३ ॥"
     ],
     [
       "कहे टेऊँ सब बन्धन काटे, पाओ पद निर्बाना रे ॥४ ॥"
@@ -71,14 +68,13 @@
   ],
   "romanLyrics": [
     [
-      "Sadgaru Se Le Sat‌ Updeshaa, Shruti Shabd Milaanaa Re || 1 ||"
+      "Sadguru Se Le Sat Updeshaa, Shruti Shabd Milaanaa Re || 1 ||"
     ],
     [
       "Antarmukh Ho Kar Abhyaasaa, Aatm Ras Ko Paanaa Re || 2 ||"
     ],
     [
-      "Dgay",
-      "Brahmajajnyaan Ki Jyoti Jagaaye, Meto Tam Ajnyaanaa Re || 3 ||"
+      "Brahmagyaan Ki Jyoti Jagaaye, Meto Tam Agyaanaa Re || 3 ||"
     ],
     [
       "Kahe Teun Sab Bandhan Kaate, Paao Pad Nirbaanaa Re || 4 ||"
@@ -100,5 +96,5 @@
   "overallOrder": 410,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 238",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

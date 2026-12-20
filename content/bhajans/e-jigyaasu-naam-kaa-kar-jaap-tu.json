@@ -1,0 +1,107 @@
+{
+  "id": "bhajan-0196",
+  "slug": "e-jigyaasu-naam-kaa-kar-jaap-tu",
+  "categoryId": "raag-tori",
+  "categoryName": "राग तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "ए जिज्ञासू नाम का कर जाप तूं",
+  "romanTitle": "E Jigyaasu Naam Kaa Kar Jaap Tu",
+  "firstLine": "E Jigyaasu Naam Kaa Kar Jaap Tu.",
+  "heading": "।। राग टोड़ी भजन ।। ४ ।। १९६।॥।",
+  "tek": [
+    "ए जिज्ञासू नाम का कर जाप तूं ।",
+    "पाय मन आराम मेटे ताप तूं ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "E Jigyaasu Naam Kaa Kar Jaap Tu.",
+    "Paay Man Aaraam Mete Taap Tu (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "त्याग माया मोह ममता मान को,",
+        "दान तीर्थ व्रत से हर पाप तूं ॥१ ॥"
+      ],
+      "romanLines": [
+        "Tyaag Maayaa Moh Mamtaa Maan Ko,",
+        "Daan Teerth Vrat Se Har Paap Tu || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ना बढ़ाओ वैर विरोध विषाद को,",
+        "इस जगत में है मुसाफिर आप तूं ॥२ ॥"
+      ],
+      "romanLines": [
+        "Naa Barhaao Vair Virodh Vishaad Ko,",
+        "Is Jagat Mein Hai Musaaphir Aap Tu || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "को नहीं किसका संगी संसार में,",
+        "जान झूठे सुत त्रिया माँ बाप तूं ॥ े ॥",
+        "कहत टेऊँ पाय आत्म ज्ञान को,",
+        "मेट श्रान्ती भेद संशय साप तूं ॥४ ॥"
+      ],
+      "romanLines": [
+        "Ko Nahin Kiskaa Sangi Sansaar Mein,",
+        "Jaan Jhoothe Sut Triyaa Maan Baap Tu || E ||",
+        "Kahat Teun Paay Aatm Gyaan Ko,",
+        "Met Shraanti Bhed Sanshay Saap Tu || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "त्याग माया मोह ममता मान को,",
+      "दान तीर्थ व्रत से हर पाप तूं ॥१ ॥"
+    ],
+    [
+      "ना बढ़ाओ वैर विरोध विषाद को,",
+      "इस जगत में है मुसाफिर आप तूं ॥२ ॥"
+    ],
+    [
+      "को नहीं किसका संगी संसार में,",
+      "जान झूठे सुत त्रिया माँ बाप तूं ॥ े ॥",
+      "कहत टेऊँ पाय आत्म ज्ञान को,",
+      "मेट श्रान्ती भेद संशय साप तूं ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tyaag Maayaa Moh Mamtaa Maan Ko,",
+      "Daan Teerth Vrat Se Har Paap Tu || 1 ||"
+    ],
+    [
+      "Naa Barhaao Vair Virodh Vishaad Ko,",
+      "Is Jagat Mein Hai Musaaphir Aap Tu || 2 ||"
+    ],
+    [
+      "Ko Nahin Kiskaa Sangi Sansaar Mein,",
+      "Jaan Jhoothe Sut Triyaa Maan Baap Tu || E ||",
+      "Kahat Teun Paay Aatm Gyaan Ko,",
+      "Met Shraanti Bhed Sanshay Saap Tu || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "ए जिज्ञासू नाम का कर जाप तूं",
+    "E Jigyaasu Naam Kaa Kar Jaap Tu",
+    "राग तोड़ी भजन 4",
+    "Raag Tori Bhajan 4"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tori",
+    "bhajan"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 196,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 126",
+  "updatedAt": "2026-12-20"
+}

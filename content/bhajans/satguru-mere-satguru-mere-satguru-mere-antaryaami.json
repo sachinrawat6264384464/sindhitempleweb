@@ -4,15 +4,15 @@
   "categoryId": "raag-pilaa",
   "categoryName": "राग पीला",
   "romanCategoryName": "Raag Pilaa",
-  "title": "सत्‌गुरु मेरे सत्‌गुरु मेरे, सत्‌गुरु मेरे अन्तर्यामी",
-  "romanTitle": "Sat‌Guru Mere Sat‌Guru Mere, Sat‌Guru Mere Antaryaami",
-  "firstLine": "Sat‌Guru Mere Sat‌Guru Mere, Sat‌Guru Mere Antaryaami (Tek).",
+  "title": "सत्गुरु मेरे सत्गुरु मेरे, सत्गुरु मेरे अन्तर्यामी",
+  "romanTitle": "Satguru Mere Satguru Mere, Satguru Mere Antaryaami",
+  "firstLine": "Satguru Mere Satguru Mere, Satguru Mere Antaryaami (Tek).",
   "heading": "।। राग पीला भजन ॥। ५३ ॥। ७७५।।",
   "tek": [
-    "सत्‌गुरु मेरे सत्‌गुरु मेरे, सत्‌गुरु मेरे अन्तर्यामी ॥ टेक ॥"
+    "सत्गुरु मेरे सत्गुरु मेरे, सत्गुरु मेरे अन्तर्यामी ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sat‌Guru Mere Sat‌Guru Mere, Sat‌Guru Mere Antaryaami (Tek)."
+    "Satguru Mere Satguru Mere, Satguru Mere Antaryaami (Tek)."
   ],
   "verses": [
     {
@@ -22,8 +22,8 @@
         "दर्शन पाऊँ हरि गुन गाऊँ, चरन ध्याऊँ करूं नमामी ॥१ ॥"
       ],
       "romanLines": [
-        "Tere Dar Par Main Bhikhaari, Maangun Premaa Bhakti Pyaari.",
-        "Darshan Paaun Hari Gun Gaaun, Charan Dhyaaun Karun Namaami || 1 ||"
+        "Tere Dar Par Main Bheekhaari, Maangoon Premaa Bhakti Pyaari.",
+        "Darshan Paaun Hari Gun Gaaun, Charan Dhyaaun Karoon Namaami || 1 ||"
       ]
     },
     {
@@ -33,18 +33,18 @@
         "बालक जानी कर महिरबानी , नाम निशानी दे सुखधामी ॥२ ॥"
       ],
       "romanLines": [
-        "He Guru Jnyaani Aatm Dhyaani, Sarv Gunon Ki Ho Tum Khaani.",
+        "He Guru Gyaani Aatm Dhyaani, Sarv Gunon Ki Ho Tum Khaani.",
         "Baalak Jaani Kar Mahirbaani, Naam Nishaani De Sukhdhaami || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "तुम हो सत्‌गुरु नित अवतारी, जगत उद्धारी पर उपकारी ।",
+        "तुम हो सत्गुरु नित अवतारी, जगत उद्धारी पर उपकारी ।",
         "भवजल भारी तार मुरारी, विनय हमारी सुनले स्वामी ॥३ ॥"
       ],
       "romanLines": [
-        "Tum Ho Sat‌Guru Nit Avtaari, Jagat Uddhaari Par Upkaari.",
+        "Tum Ho Satguru Nit Avtaari, Jagat Uddhaari Par Upkaari.",
         "Bhavjal Bhaari Taar Muraari, Vinay Hamaari Sunle Svaami || 3 ||"
       ]
     },
@@ -55,17 +55,8 @@
         "अविद्या वाला तोड़े ताला, करो उजाला पार ग्रामी ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Guru Din Dayaalaa, Bhar Kar Devo Prem Pyaalaa.",
+        "Kahe Teun Guru Deen Dayaalaa, Bhar Kar Devo Prem Pyaalaa.",
         "Avidyaa Vaalaa Tore Taalaa, Karo Ujaalaa Paar Graami || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "नग्न"
-      ],
-      "romanLines": [
-        "Nagn"
       ]
     }
   ],
@@ -79,41 +70,35 @@
       "बालक जानी कर महिरबानी , नाम निशानी दे सुखधामी ॥२ ॥"
     ],
     [
-      "तुम हो सत्‌गुरु नित अवतारी, जगत उद्धारी पर उपकारी ।",
+      "तुम हो सत्गुरु नित अवतारी, जगत उद्धारी पर उपकारी ।",
       "भवजल भारी तार मुरारी, विनय हमारी सुनले स्वामी ॥३ ॥"
     ],
     [
       "कहे टेऊँ गुरु दीन दयाला, भर कर देवो प्रेम प्याला ।",
       "अविद्या वाला तोड़े ताला, करो उजाला पार ग्रामी ॥४ ॥"
-    ],
-    [
-      "नग्न"
     ]
   ],
   "romanLyrics": [
     [
-      "Tere Dar Par Main Bhikhaari, Maangun Premaa Bhakti Pyaari.",
-      "Darshan Paaun Hari Gun Gaaun, Charan Dhyaaun Karun Namaami || 1 ||"
+      "Tere Dar Par Main Bheekhaari, Maangoon Premaa Bhakti Pyaari.",
+      "Darshan Paaun Hari Gun Gaaun, Charan Dhyaaun Karoon Namaami || 1 ||"
     ],
     [
-      "He Guru Jnyaani Aatm Dhyaani, Sarv Gunon Ki Ho Tum Khaani.",
+      "He Guru Gyaani Aatm Dhyaani, Sarv Gunon Ki Ho Tum Khaani.",
       "Baalak Jaani Kar Mahirbaani, Naam Nishaani De Sukhdhaami || 2 ||"
     ],
     [
-      "Tum Ho Sat‌Guru Nit Avtaari, Jagat Uddhaari Par Upkaari.",
+      "Tum Ho Satguru Nit Avtaari, Jagat Uddhaari Par Upkaari.",
       "Bhavjal Bhaari Taar Muraari, Vinay Hamaari Sunle Svaami || 3 ||"
     ],
     [
-      "Kahe Teun Guru Din Dayaalaa, Bhar Kar Devo Prem Pyaalaa.",
+      "Kahe Teun Guru Deen Dayaalaa, Bhar Kar Devo Prem Pyaalaa.",
       "Avidyaa Vaalaa Tore Taalaa, Karo Ujaalaa Paar Graami || 4 ||"
-    ],
-    [
-      "Nagn"
     ]
   ],
   "alternateSpellings": [
-    "सत्‌गुरु मेरे सत्‌गुरु मेरे, सत्‌गुरु मेरे अन्तर्यामी",
-    "Sat‌Guru Mere Sat‌Guru Mere, Sat‌Guru Mere Antaryaami",
+    "सत्गुरु मेरे सत्गुरु मेरे, सत्गुरु मेरे अन्तर्यामी",
+    "Satguru Mere Satguru Mere, Satguru Mere Antaryaami",
     "राग पीला भजन 52",
     "Raag Pilaa Bhajan 52"
   ],
@@ -127,5 +112,5 @@
   "overallOrder": 773,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 409",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

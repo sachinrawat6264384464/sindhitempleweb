@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0702",
+  "slug": "saadh-sangati-ke-dvaar-shaanti-paavo-re",
+  "categoryId": "raag-pahaari",
+  "categoryName": "राग पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "साध संगति के द्वार, शान्ती पावो रे",
+  "romanTitle": "Saadh Sangati Ke Dvaar, Shaanti Paavo Re",
+  "firstLine": "Saadh Sangati Ke Dvaar, Shaanti Paavo Re (Tek).",
+  "heading": "।। राग पहाड़ी भजन ।। ५५ ।। ७० ३॥।",
+  "tek": [
+    "साध संगति के द्वार, शान्ती पावो रे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Saadh Sangati Ke Dvaar, Shaanti Paavo Re (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "साध संगति में बैठ प्यारा, सन्त वचन सुन कर वीचारा ।",
+        "संसा सकल निवार, शान्ती पावो रे ॥4 ॥१ ॥"
+      ],
+      "romanLines": [
+        "Saadh Sangati Mein Baith Pyaaraa, Sant Vachan Sun Kar Veechaaraa.",
+        "Sansaa Sakal Nivaar, Shaanti Paavo Re || 4 || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "साध संगति की करके सेवा, पाये पूरण आतम देवा ।",
+        "लेखा यम का वार, शान्ती पावो रे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Saadh Sangati Ki Karke Sevaa, Paaye Pooran Aatam Devaa.",
+        "Lekhaa Yam Kaa Vaar, Shaanti Paavo Re || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "साध संगति है गंग समाना, तांमें डुबकी मार सुजाना ।",
+        "पापनि मैल उतार, शान्ती पावो रे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Saadh Sangati Hai Gang Samaanaa, Taanmen Dubki Maar Sujaanaa.",
+        "Paapni Mail Utaar, Shaanti Paavo Re || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "साध संगति की बड़ी बड़ाई, कहे टेऊँ सन्तों ने गाई ।",
+        "तांमें श्रद्धा धार, शान्ती पावो रे ॥४ ॥"
+      ],
+      "romanLines": [
+        "Saadh Sangati Ki Bari Baraai, Kahe Teun Santon Ne Gaai.",
+        "Taanmen Shraddhaa Dhaar, Shaanti Paavo Re || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साध संगति में बैठ प्यारा, सन्त वचन सुन कर वीचारा ।",
+      "संसा सकल निवार, शान्ती पावो रे ॥4 ॥१ ॥"
+    ],
+    [
+      "साध संगति की करके सेवा, पाये पूरण आतम देवा ।",
+      "लेखा यम का वार, शान्ती पावो रे ॥२ ॥"
+    ],
+    [
+      "साध संगति है गंग समाना, तांमें डुबकी मार सुजाना ।",
+      "पापनि मैल उतार, शान्ती पावो रे ॥३ ॥"
+    ],
+    [
+      "साध संगति की बड़ी बड़ाई, कहे टेऊँ सन्तों ने गाई ।",
+      "तांमें श्रद्धा धार, शान्ती पावो रे ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saadh Sangati Mein Baith Pyaaraa, Sant Vachan Sun Kar Veechaaraa.",
+      "Sansaa Sakal Nivaar, Shaanti Paavo Re || 4 || 1 ||"
+    ],
+    [
+      "Saadh Sangati Ki Karke Sevaa, Paaye Pooran Aatam Devaa.",
+      "Lekhaa Yam Kaa Vaar, Shaanti Paavo Re || 2 ||"
+    ],
+    [
+      "Saadh Sangati Hai Gang Samaanaa, Taanmen Dubki Maar Sujaanaa.",
+      "Paapni Mail Utaar, Shaanti Paavo Re || 3 ||"
+    ],
+    [
+      "Saadh Sangati Ki Bari Baraai, Kahe Teun Santon Ne Gaai.",
+      "Taanmen Shraddhaa Dhaar, Shaanti Paavo Re || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "साध संगति के द्वार, शान्ती पावो रे",
+    "Saadh Sangati Ke Dvaar, Shaanti Paavo Re",
+    "राग पहाड़ी भजन 55",
+    "Raag Pahaari Bhajan 55"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pahaari",
+    "bhajan"
+  ],
+  "displayOrder": 55,
+  "overallOrder": 702,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 373",
+  "updatedAt": "2026-12-20"
+}

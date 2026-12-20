@@ -22,7 +22,7 @@
         "भोग विषय की गंदगी से तुम, गाफिल कर ना गंदा ॥१ ॥"
       ],
       "romanLines": [
-        "Maanush Tan Hai Kanchan Bartan, Hiraa Taamen Paao.",
+        "Maanush Tan Hai Kanchan Bartan, Heeraa Taamen Paao.",
         "Bhog Vishay Ki Gandgi Se Tum, Gaaphil Kar Naa Gandaa || 1 ||"
       ]
     },
@@ -34,7 +34,7 @@
       ],
       "romanLines": [
         "Maanush Tan Hai Mandir Ke Sam, Taamen Hari Bithlaao.",
-        "Kaam Krodh Kukar Baithaaye, Mailaa Kar Naa Mandaa || 2 ||"
+        "Kaam Krodh Kookar Baithaaye, Mailaa Kar Naa Mandaa || 2 ||"
       ]
     },
     {
@@ -44,8 +44,8 @@
         "तोड़ फोड़ कर विषयों में तुम, फेंक न देना अन्धा ॥३ ॥"
       ],
       "romanLines": [
-        "Maanush Tan Hai Phulon Ke Sam, Hari Charnon Men Raakho.",
-        "Tor Phor Kar Vishyon Men Tum, Phenk Na Denaa Andhaa || 3 ||"
+        "Maanush Tan Hai Phoolon Ke Sam, Hari Charnon Mein Raakho.",
+        "Tor Phor Kar Vishyon Mein Tum, Phenk Na Denaa Andhaa || 3 ||"
       ]
     },
     {
@@ -55,17 +55,8 @@
         "कहे टेऊँ हरि स्मरण करके, काटो यम का फंदा ॥४ ॥"
       ],
       "romanLines": [
-        "Maanush Tan Men Sarv Kaam Taj, Bhajan Karo Ik Hari Kaa.",
+        "Maanush Tan Mein Sarv Kaam Taj, Bhajan Karo Ik Hari Kaa.",
         "Kahe Teun Hari Smaran Karke, Kaato Yam Kaa Phandaa || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ग््"
-      ],
-      "romanLines": [
-        "Ga"
       ]
     }
   ],
@@ -85,30 +76,24 @@
     [
       "मानुष तन में सर्व काम तज, भजन करो इक हरि का ।",
       "कहे टेऊँ हरि स्मरण करके, काटो यम का फंदा ॥४ ॥"
-    ],
-    [
-      "ग््"
     ]
   ],
   "romanLyrics": [
     [
-      "Maanush Tan Hai Kanchan Bartan, Hiraa Taamen Paao.",
+      "Maanush Tan Hai Kanchan Bartan, Heeraa Taamen Paao.",
       "Bhog Vishay Ki Gandgi Se Tum, Gaaphil Kar Naa Gandaa || 1 ||"
     ],
     [
       "Maanush Tan Hai Mandir Ke Sam, Taamen Hari Bithlaao.",
-      "Kaam Krodh Kukar Baithaaye, Mailaa Kar Naa Mandaa || 2 ||"
+      "Kaam Krodh Kookar Baithaaye, Mailaa Kar Naa Mandaa || 2 ||"
     ],
     [
-      "Maanush Tan Hai Phulon Ke Sam, Hari Charnon Men Raakho.",
-      "Tor Phor Kar Vishyon Men Tum, Phenk Na Denaa Andhaa || 3 ||"
+      "Maanush Tan Hai Phoolon Ke Sam, Hari Charnon Mein Raakho.",
+      "Tor Phor Kar Vishyon Mein Tum, Phenk Na Denaa Andhaa || 3 ||"
     ],
     [
-      "Maanush Tan Men Sarv Kaam Taj, Bhajan Karo Ik Hari Kaa.",
+      "Maanush Tan Mein Sarv Kaam Taj, Bhajan Karo Ik Hari Kaa.",
       "Kahe Teun Hari Smaran Karke, Kaato Yam Kaa Phandaa || 4 ||"
-    ],
-    [
-      "Ga"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 911,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 479",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

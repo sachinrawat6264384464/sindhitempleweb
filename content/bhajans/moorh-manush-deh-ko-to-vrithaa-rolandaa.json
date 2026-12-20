@@ -1,0 +1,109 @@
+{
+  "id": "bhajan-0075",
+  "slug": "moorh-manush-deh-ko-to-vrithaa-rolandaa",
+  "categoryId": "raag-aasaa",
+  "categoryName": "राग आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "मूढ़ मनुष देह को तो वृथा रोलन्दा",
+  "romanTitle": "Moorh Manush Deh Ko To Vrithaa Rolandaa",
+  "firstLine": "Moorh Manush Deh Ko To Vrithaa Rolandaa (Tek).",
+  "heading": "।। राग आसा भजन ।। १३ ।। ७५।।",
+  "tek": [
+    "मूढ़ मनुष देह को तो वृथा रोलन्दा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Moorh Manush Deh Ko To Vrithaa Rolandaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "साध संग माहिं कभी नाहिं आवंदा,",
+        "मूण्ठनि के संग दिन रैन धावंदा ।",
+        "मुख से न कभी राम नाम बोलंदा ॥१ ॥"
+      ],
+      "romanLines": [
+        "Saadh Sang Maahin Kabhi Naahin Aavandaa,",
+        "Moonthani Ke Sang Din Rain Dhaavandaa.",
+        "Mukh Se Na Kabhi Raam Naam Bolandaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पाप की कमाई कर पेट पालंदा,",
+        "धर्म की न राह माहिं नेक चालंदा ।",
+        "आठों याम औरों के ही ऐब खोलंदा ॥२ ॥"
+      ],
+      "romanLines": [
+        "Paap Ki Kamaai Kar Pet Paalandaa,",
+        "Dharm Ki Na Raah Maahin Nek Chaalandaa.",
+        "Aathon Yaam Auron Ke Hi Aib Kholandaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "काम क्रोध लोभ मोह माहिं घारंदा,",
+        "शील शौच ज्ञान ध्यान नाहिं धारंदा ।",
+        "कहे टेऊँ साच झूठ नाहिं तोलंदा ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kaam Krodh Lobh Moh Maahin Ghaarandaa,",
+        "Sheel Shauch Gyaan Dhyaan Naahin Dhaarandaa.",
+        "Kahe Teun Saach Jhooth Naahin Tolandaa || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साध संग माहिं कभी नाहिं आवंदा,",
+      "मूण्ठनि के संग दिन रैन धावंदा ।",
+      "मुख से न कभी राम नाम बोलंदा ॥१ ॥"
+    ],
+    [
+      "पाप की कमाई कर पेट पालंदा,",
+      "धर्म की न राह माहिं नेक चालंदा ।",
+      "आठों याम औरों के ही ऐब खोलंदा ॥२ ॥"
+    ],
+    [
+      "काम क्रोध लोभ मोह माहिं घारंदा,",
+      "शील शौच ज्ञान ध्यान नाहिं धारंदा ।",
+      "कहे टेऊँ साच झूठ नाहिं तोलंदा ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saadh Sang Maahin Kabhi Naahin Aavandaa,",
+      "Moonthani Ke Sang Din Rain Dhaavandaa.",
+      "Mukh Se Na Kabhi Raam Naam Bolandaa || 1 ||"
+    ],
+    [
+      "Paap Ki Kamaai Kar Pet Paalandaa,",
+      "Dharm Ki Na Raah Maahin Nek Chaalandaa.",
+      "Aathon Yaam Auron Ke Hi Aib Kholandaa || 2 ||"
+    ],
+    [
+      "Kaam Krodh Lobh Moh Maahin Ghaarandaa,",
+      "Sheel Shauch Gyaan Dhyaan Naahin Dhaarandaa.",
+      "Kahe Teun Saach Jhooth Naahin Tolandaa || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "मूढ़ मनुष देह को तो वृथा रोलन्दा",
+    "Moorh Manush Deh Ko To Vrithaa Rolandaa",
+    "राग आसा भजन 13",
+    "Raag Aasaa Bhajan 13"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-aasaa",
+    "bhajan"
+  ],
+  "displayOrder": 13,
+  "overallOrder": 75,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 63",
+  "updatedAt": "2026-12-20"
+}

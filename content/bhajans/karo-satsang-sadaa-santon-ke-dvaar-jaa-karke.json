@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Karo Satsang Sadaa, Santon Ke Dvaar Jaa Karke,",
-    "Hriday Men Prem Paa Karke (Tek)."
+    "Hriday Mein Prem Paa Karke (Tek)."
   ],
   "verses": [
     {
@@ -24,19 +24,17 @@
         "सेवा करो सिर निवा करके ॥१ ॥"
       ],
       "romanLines": [
-        "Shraddhaa Man Dhaaro Yahi, Sant Hari Rup Sahi.",
+        "Shraddhaa Man Dhaaro Yahi, Sant Hari Roop Sahi.",
         "Sevaa Karo Sir Nivaa Karke || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "व्यय",
         "भोग विषयों से हटो, सन्त संग नाम रटो ।",
         "पाओ सुख मन मिला करके ॥२ ॥"
       ],
       "romanLines": [
-        "Vyay",
         "Bhog Vishyon Se Hato, Sant Sang Naam Rato.",
         "Paao Sukh Man Milaa Karke || 2 ||"
       ]
@@ -48,7 +46,7 @@
         "चलो यह लाभ उठा करके ॥३ ॥"
       ],
       "romanLines": [
-        "Santon Se Gyaan Suno, Taanko Hriday Men Guno.",
+        "Santon Se Gyaan Suno, Taanko Hriday Mein Guno.",
         "Chalo Yah Laabh Uthaa Karke || 3 ||"
       ]
     },
@@ -70,7 +68,6 @@
       "सेवा करो सिर निवा करके ॥१ ॥"
     ],
     [
-      "व्यय",
       "भोग विषयों से हटो, सन्त संग नाम रटो ।",
       "पाओ सुख मन मिला करके ॥२ ॥"
     ],
@@ -85,16 +82,15 @@
   ],
   "romanLyrics": [
     [
-      "Shraddhaa Man Dhaaro Yahi, Sant Hari Rup Sahi.",
+      "Shraddhaa Man Dhaaro Yahi, Sant Hari Roop Sahi.",
       "Sevaa Karo Sir Nivaa Karke || 1 ||"
     ],
     [
-      "Vyay",
       "Bhog Vishyon Se Hato, Sant Sang Naam Rato.",
       "Paao Sukh Man Milaa Karke || 2 ||"
     ],
     [
-      "Santon Se Gyaan Suno, Taanko Hriday Men Guno.",
+      "Santon Se Gyaan Suno, Taanko Hriday Mein Guno.",
       "Chalo Yah Laabh Uthaa Karke || 3 ||"
     ],
     [
@@ -118,5 +114,5 @@
   "overallOrder": 693,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 368",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

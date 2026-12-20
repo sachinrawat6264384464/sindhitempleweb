@@ -25,17 +25,17 @@
       ],
       "romanLines": [
         "Parhit Kaaran Dhar Avtaaraa,",
-        "Sab Jivon Kaa Karat Sudhaaraa, Aaye Par Upkaari || 1 ||"
+        "Sab Jeevon Kaa Karat Sudhaaraa, Aaye Par Upkaari || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "ब्रह्नज्ञान का कर प्रकाशा,",
+        "ब्रह्मज्ञान का कर प्रकाशा,",
         "पांच श्रम का करके नाशा, काटत जम की जारी ॥२ ॥"
       ],
       "romanLines": [
-        "Brahnajnyaan Kaa Kar Prakaashaa,",
+        "Brahmagyaan Kaa Kar Prakaashaa,",
         "Paanch Shram Kaa Karke Naashaa, Kaatat Jam Ki Jaari || 2 ||"
       ]
     },
@@ -58,7 +58,7 @@
       ],
       "romanLines": [
         "Kahe Teun Ati Kripaa Dhaare,",
-        "Aaj Mere Ghar Sant Padhaare, Puran Purush Udaari || 4 ||"
+        "Aaj Mere Ghar Sant Padhaare, Pooran Purush Udaari || 4 ||"
       ]
     }
   ],
@@ -68,7 +68,7 @@
       "सब जीवों का करत सुधारा, आये पर उपकारी ॥१ ॥"
     ],
     [
-      "ब्रह्नज्ञान का कर प्रकाशा,",
+      "ब्रह्मज्ञान का कर प्रकाशा,",
       "पांच श्रम का करके नाशा, काटत जम की जारी ॥२ ॥"
     ],
     [
@@ -83,10 +83,10 @@
   "romanLyrics": [
     [
       "Parhit Kaaran Dhar Avtaaraa,",
-      "Sab Jivon Kaa Karat Sudhaaraa, Aaye Par Upkaari || 1 ||"
+      "Sab Jeevon Kaa Karat Sudhaaraa, Aaye Par Upkaari || 1 ||"
     ],
     [
-      "Brahnajnyaan Kaa Kar Prakaashaa,",
+      "Brahmagyaan Kaa Kar Prakaashaa,",
       "Paanch Shram Kaa Karke Naashaa, Kaatat Jam Ki Jaari || 2 ||"
     ],
     [
@@ -95,7 +95,7 @@
     ],
     [
       "Kahe Teun Ati Kripaa Dhaare,",
-      "Aaj Mere Ghar Sant Padhaare, Puran Purush Udaari || 4 ||"
+      "Aaj Mere Ghar Sant Padhaare, Pooran Purush Udaari || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 516,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 285",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

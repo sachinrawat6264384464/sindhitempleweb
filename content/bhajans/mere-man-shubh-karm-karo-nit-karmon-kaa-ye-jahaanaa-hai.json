@@ -59,15 +59,6 @@
       "romanLines": [
         "Kahtaa Teun Nishchay Kariye, Karm Bahut Balvaanaa Hai || 5 ||"
       ]
-    },
-    {
-      "verseNumber": 6,
-      "lines": [
-        "तर्द्"
-      ],
-      "romanLines": [
-        "Tard"
-      ]
     }
   ],
   "lyrics": [
@@ -85,9 +76,6 @@
     ],
     [
       "कहता टेऊँ निश्चय करिये, कर्म बहुत बलवाना है ॥५ ॥"
-    ],
-    [
-      "तर्द्"
     ]
   ],
   "romanLyrics": [
@@ -105,9 +93,6 @@
     ],
     [
       "Kahtaa Teun Nishchay Kariye, Karm Bahut Balvaanaa Hai || 5 ||"
-    ],
-    [
-      "Tard"
     ]
   ],
   "alternateSpellings": [
@@ -126,5 +111,5 @@
   "overallOrder": 446,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 252",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

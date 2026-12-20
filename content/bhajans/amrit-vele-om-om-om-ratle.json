@@ -24,7 +24,7 @@
       ],
       "romanLines": [
         "Brahmaa Vishnu Shankar Aadi Om Se Upje.",
-        "Ved Shaastr Puraan Saare Om Se Nipje.",
+        "Ved Shaastra Puraan Saare Om Se Nipje.",
         "Om Se Saari Srishti Bhai Pustak Parhle || 1 ||"
       ]
     },
@@ -36,7 +36,7 @@
         "ओम ईश का नाम अनादी हृदय डटले ॥२ ॥"
       ],
       "romanLines": [
-        "Tin Maatraa Om Men Hai Shaastr Sunaate.",
+        "Teen Maatraa Om Mein Hai Shaastra Sunaate.",
         "Akaar Ukaar Makaar Arth Bindu Bataate.",
         "Om Ish Kaa Naam Anaadi Hriday Datle || 2 ||"
       ]
@@ -62,8 +62,8 @@
         "गुरु द्वारा ओम जपे यम फासी कटले ॥४ ॥"
       ],
       "romanLines": [
-        "Om Muniyon Kaa Gupt Khazaanaa Mul Mantr Hai.",
-        "Kahe Teun Ye Man Jitan Kaa Tez Tantr Hai.",
+        "Om Muniyon Kaa Gupt Khazaanaa Mool Mantra Hai.",
+        "Kahe Teun Ye Man Jeetan Kaa Tez Tantra Hai.",
         "Guru Dvaaraa Om Jape Yam Phaasi Katle || 4 ||"
       ]
     }
@@ -93,11 +93,11 @@
   "romanLyrics": [
     [
       "Brahmaa Vishnu Shankar Aadi Om Se Upje.",
-      "Ved Shaastr Puraan Saare Om Se Nipje.",
+      "Ved Shaastra Puraan Saare Om Se Nipje.",
       "Om Se Saari Srishti Bhai Pustak Parhle || 1 ||"
     ],
     [
-      "Tin Maatraa Om Men Hai Shaastr Sunaate.",
+      "Teen Maatraa Om Mein Hai Shaastra Sunaate.",
       "Akaar Ukaar Makaar Arth Bindu Bataate.",
       "Om Ish Kaa Naam Anaadi Hriday Datle || 2 ||"
     ],
@@ -107,8 +107,8 @@
       "Chatur Bhaanti Se Om Smare Baazi Khatle || 3 ||"
     ],
     [
-      "Om Muniyon Kaa Gupt Khazaanaa Mul Mantr Hai.",
-      "Kahe Teun Ye Man Jitan Kaa Tez Tantr Hai.",
+      "Om Muniyon Kaa Gupt Khazaanaa Mool Mantra Hai.",
+      "Kahe Teun Ye Man Jeetan Kaa Tez Tantra Hai.",
       "Guru Dvaaraa Om Jape Yam Phaasi Katle || 4 ||"
     ]
   ],
@@ -128,5 +128,5 @@
   "overallOrder": 156,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 107",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

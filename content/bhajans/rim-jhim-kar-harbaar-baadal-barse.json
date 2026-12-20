@@ -29,11 +29,11 @@
     {
       "verseNumber": 2,
       "lines": [
-        "चौदिश होई अति हरियाली, अवनि भयी अदृभुत उजियाली ।",
+        "चौदिश होई अति हरियाली, अवनि भयी अद्भुत उजियाली ।",
         "चिमन खिड़ी गुलिज़ार ॥२ ॥"
       ],
       "romanLines": [
-        "Chaudish Hoi Ati Hariyaali, Avni Bhayi Adribhut Ujiyaali.",
+        "Chaudish Hoi Ati Hariyaali, Avni Bhayi Adbhut Ujiyaali.",
         "Chiman Khiri Gulizaar || 2 ||"
       ]
     },
@@ -41,11 +41,11 @@
       "verseNumber": 3,
       "lines": [
         "बुलबुल पपिहा नाचत मोरा, कोयल मैना गूंजत भौरा ।",
-        "मधुर करे झनकार ॥३े ।"
+        "मधुर करे झनकार ॥३ ॥"
       ],
       "romanLines": [
-        "Bulbul Papihaa Naachat Moraa, Koyal Mainaa Gunjat Bhauraa.",
-        "Madhur Kare Jhankaar || 3E."
+        "Bulbul Papihaa Naachat Moraa, Koyal Mainaa Goonjat Bhauraa.",
+        "Madhur Kare Jhankaar || 3 ||"
       ]
     },
     {
@@ -66,12 +66,12 @@
       "बिजली कर चिमकार ॥१ ॥"
     ],
     [
-      "चौदिश होई अति हरियाली, अवनि भयी अदृभुत उजियाली ।",
+      "चौदिश होई अति हरियाली, अवनि भयी अद्भुत उजियाली ।",
       "चिमन खिड़ी गुलिज़ार ॥२ ॥"
     ],
     [
       "बुलबुल पपिहा नाचत मोरा, कोयल मैना गूंजत भौरा ।",
-      "मधुर करे झनकार ॥३े ।"
+      "मधुर करे झनकार ॥३ ॥"
     ],
     [
       "सरवर नदियां नाला भरिया, कहे टेऊँ सब कारज सरिया ।",
@@ -84,12 +84,12 @@
       "Bijli Kar Chimkaar || 1 ||"
     ],
     [
-      "Chaudish Hoi Ati Hariyaali, Avni Bhayi Adribhut Ujiyaali.",
+      "Chaudish Hoi Ati Hariyaali, Avni Bhayi Adbhut Ujiyaali.",
       "Chiman Khiri Gulizaar || 2 ||"
     ],
     [
-      "Bulbul Papihaa Naachat Moraa, Koyal Mainaa Gunjat Bhauraa.",
-      "Madhur Kare Jhankaar || 3E."
+      "Bulbul Papihaa Naachat Moraa, Koyal Mainaa Goonjat Bhauraa.",
+      "Madhur Kare Jhankaar || 3 ||"
     ],
     [
       "Sarvar Nadiyaan Naalaa Bhariyaa, Kahe Teun Sab Kaaraj Sariyaa.",
@@ -112,5 +112,5 @@
   "overallOrder": 585,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 318",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

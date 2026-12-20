@@ -19,11 +19,11 @@
       "verseNumber": 1,
       "lines": [
         "गुरु मूरत में नृत्ती लाओ, गुरु शब्द से श्रुति मिलाओ ।",
-        "खोलो अनुभव ख्याल रे मन ॥8 ॥"
+        "खोलो अनुभव ख्याल रे मन ॥१ ॥"
       ],
       "romanLines": [
-        "Guru Murat Men Nritti Laao, Guru Shabd Se Shruti Milaao.",
-        "Kholo Anubhav Khyaal Re Man || 8 ||"
+        "Guru Moorat Mein Nritti Laao, Guru Shabd Se Shruti Milaao.",
+        "Kholo Anubhav Khyaal Re Man || 1 ||"
       ]
     },
     {
@@ -52,7 +52,7 @@
   "lyrics": [
     [
       "गुरु मूरत में नृत्ती लाओ, गुरु शब्द से श्रुति मिलाओ ।",
-      "खोलो अनुभव ख्याल रे मन ॥8 ॥"
+      "खोलो अनुभव ख्याल रे मन ॥१ ॥"
     ],
     [
       "दसम द्वार दम दमाये, अमर देव का दर्शन पाये ।",
@@ -65,8 +65,8 @@
   ],
   "romanLyrics": [
     [
-      "Guru Murat Men Nritti Laao, Guru Shabd Se Shruti Milaao.",
-      "Kholo Anubhav Khyaal Re Man || 8 ||"
+      "Guru Moorat Mein Nritti Laao, Guru Shabd Se Shruti Milaao.",
+      "Kholo Anubhav Khyaal Re Man || 1 ||"
     ],
     [
       "Dasam Dvaar Dam Damaaye, Amar Dev Kaa Darshan Paaye.",
@@ -93,5 +93,5 @@
   "overallOrder": 61,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 56",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

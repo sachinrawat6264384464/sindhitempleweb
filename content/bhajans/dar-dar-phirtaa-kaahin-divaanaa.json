@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Dar Dar Phirtaa Kaahin Divaanaa,",
-    "Antar Hai Israaraa, Kar Didaaraa (Tek)."
+    "Antar Hai Israaraa, Kar Deedaaraa (Tek)."
   ],
   "verses": [
     {
@@ -23,7 +23,7 @@
         "अन्तर सूर्य अन्तर चन्दा, अन्तर लाखों तारा ॥१ ॥"
       ],
       "romanLines": [
-        "Antar Sury Antar Chandaa, Antar Laakhon Taaraa || 1 ||"
+        "Antar Soorya Antar Chandaa, Antar Laakhon Taaraa || 1 ||"
       ]
     },
     {
@@ -32,7 +32,7 @@
         "अन्तर अठसठ तीर्थ सारे, अन्तर हरि का द्वारा ॥२ ॥"
       ],
       "romanLines": [
-        "Antar Athsath Tirth Saare, Antar Hari Kaa Dvaaraa || 2 ||"
+        "Antar Athsath Teerth Saare, Antar Hari Kaa Dvaaraa || 2 ||"
       ]
     },
     {
@@ -41,16 +41,16 @@
         "अन्तर बाजा बीन सितारा, अन्तर है चौतारा ॥३ ॥"
       ],
       "romanLines": [
-        "Antar Baajaa Bin Sitaaraa, Antar Hai Chautaaraa || 3 ||"
+        "Antar Baajaa Been Sitaaraa, Antar Hai Chautaaraa || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "अन्तर ब्रह्मा विष्णु महेशा, अन्तर ओडउड्डारा ॥४ ॥"
+        "अन्तर ब्रह्मा विष्णु महेशा, अन्तर ओंकारा ॥४ ॥"
       ],
       "romanLines": [
-        "Antar Brahmaa Vishnu Maheshaa, Antar Oduddaaraa || 4 ||"
+        "Antar Brahmaa Vishnu Maheshaa, Antar Omkaaraa || 4 ||"
       ]
     },
     {
@@ -59,7 +59,7 @@
         "कहता टेऊँ शिर को सोझो, शिर में सिरजणहारा ॥५ ॥"
       ],
       "romanLines": [
-        "Kahtaa Teun Shir Ko Sojho, Shir Men Sirjanhaaraa || 5 ||"
+        "Kahtaa Teun Shir Ko Sojho, Shir Mein Sirjanhaaraa || 5 ||"
       ]
     }
   ],
@@ -74,7 +74,7 @@
       "अन्तर बाजा बीन सितारा, अन्तर है चौतारा ॥३ ॥"
     ],
     [
-      "अन्तर ब्रह्मा विष्णु महेशा, अन्तर ओडउड्डारा ॥४ ॥"
+      "अन्तर ब्रह्मा विष्णु महेशा, अन्तर ओंकारा ॥४ ॥"
     ],
     [
       "कहता टेऊँ शिर को सोझो, शिर में सिरजणहारा ॥५ ॥"
@@ -82,19 +82,19 @@
   ],
   "romanLyrics": [
     [
-      "Antar Sury Antar Chandaa, Antar Laakhon Taaraa || 1 ||"
+      "Antar Soorya Antar Chandaa, Antar Laakhon Taaraa || 1 ||"
     ],
     [
-      "Antar Athsath Tirth Saare, Antar Hari Kaa Dvaaraa || 2 ||"
+      "Antar Athsath Teerth Saare, Antar Hari Kaa Dvaaraa || 2 ||"
     ],
     [
-      "Antar Baajaa Bin Sitaaraa, Antar Hai Chautaaraa || 3 ||"
+      "Antar Baajaa Been Sitaaraa, Antar Hai Chautaaraa || 3 ||"
     ],
     [
-      "Antar Brahmaa Vishnu Maheshaa, Antar Oduddaaraa || 4 ||"
+      "Antar Brahmaa Vishnu Maheshaa, Antar Omkaaraa || 4 ||"
     ],
     [
-      "Kahtaa Teun Shir Ko Sojho, Shir Men Sirjanhaaraa || 5 ||"
+      "Kahtaa Teun Shir Ko Sojho, Shir Mein Sirjanhaaraa || 5 ||"
     ]
   ],
   "alternateSpellings": [
@@ -113,5 +113,5 @@
   "overallOrder": 499,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 279",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

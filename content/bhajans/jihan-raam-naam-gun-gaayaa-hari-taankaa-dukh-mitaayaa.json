@@ -41,13 +41,13 @@
       "verseNumber": 3,
       "lines": [
         "राम नाम शबरी ने लीना, प्रेम जटायू हरि से कीना ।",
-        "हरि तिनको धाम पठाया ॥डे ॥",
+        "हरि तिनको धाम पठाया ॥३ ॥",
         "कहे टेऊँ तुम भी हरि ध्यावो, हरि सुमरण से सब सुख पावो ।",
         "यह करले सफली काया ॥४ ॥"
       ],
       "romanLines": [
-        "Raam Naam Shabri Ne Linaa, Prem Jataayu Hari Se Kinaa.",
-        "Hari Tinko Dhaam Pathaayaa || De ||",
+        "Raam Naam Shabri Ne Leenaa, Prem Jataayu Hari Se Keenaa.",
+        "Hari Tinko Dhaam Pathaayaa || 3 ||",
         "Kahe Teun Tum Bhi Hari Dhyaavo, Hari Sumran Se Sab Sukh Paavo.",
         "Yah Karle Saphli Kaayaa || 4 ||"
       ]
@@ -64,7 +64,7 @@
     ],
     [
       "राम नाम शबरी ने लीना, प्रेम जटायू हरि से कीना ।",
-      "हरि तिनको धाम पठाया ॥डे ॥",
+      "हरि तिनको धाम पठाया ॥३ ॥",
       "कहे टेऊँ तुम भी हरि ध्यावो, हरि सुमरण से सब सुख पावो ।",
       "यह करले सफली काया ॥४ ॥"
     ]
@@ -79,8 +79,8 @@
       "Hari Taanko Mukti Karaayaa || 2 ||"
     ],
     [
-      "Raam Naam Shabri Ne Linaa, Prem Jataayu Hari Se Kinaa.",
-      "Hari Tinko Dhaam Pathaayaa || De ||",
+      "Raam Naam Shabri Ne Leenaa, Prem Jataayu Hari Se Keenaa.",
+      "Hari Tinko Dhaam Pathaayaa || 3 ||",
       "Kahe Teun Tum Bhi Hari Dhyaavo, Hari Sumran Se Sab Sukh Paavo.",
       "Yah Karle Saphli Kaayaa || 4 ||"
     ]
@@ -101,5 +101,5 @@
   "overallOrder": 94,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 72",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

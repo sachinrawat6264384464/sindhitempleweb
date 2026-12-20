@@ -33,7 +33,7 @@
         "दुख भज्जन सुखकार ॥२ ॥"
       ],
       "romanLines": [
-        "Tin Kaal Ke Jaannahaare, Nirveri Nishkaami Nyaare.",
+        "Teen Kaal Ke Jaananhaare, Nirveri Nishkaami Nyaare.",
         "Dukh Bhajjan Sukhkaar || 2 ||"
       ]
     },
@@ -44,8 +44,8 @@
         "दीनबन्धू . दातार ॥३ ॥"
       ],
       "romanLines": [
-        "Jivan Muktaa Brahmajnyaani, Dhirjadhaari Aatm Dhyaani.",
-        "Dinbandhu. Daataar || 3 ||"
+        "Jeevan Muktaa Brahmagyaani, Dheerajdhaari Aatm Dhyaani.",
+        "Deenbandhu. Daataar || 3 ||"
       ]
     },
     {
@@ -56,7 +56,7 @@
       ],
       "romanLines": [
         "Prem Prakaashi Par Upkaari, Indriy Jit Nit Dharmaachaari.",
-        "Puran Purush Udaar || 4 ||"
+        "Pooran Purush Udaar || 4 ||"
       ]
     },
     {
@@ -68,15 +68,6 @@
       "romanLines": [
         "Kahe Teun Bar Bhaag Hamaare, Darshan Se Bhaye Anand Apaare.",
         "Bhakti Gyaan Bhandaar || 5 ||"
-      ]
-    },
-    {
-      "verseNumber": 6,
-      "lines": [
-        "दर्द"
-      ],
-      "romanLines": [
-        "Dard"
       ]
     }
   ],
@@ -100,9 +91,6 @@
     [
       "कहे टेऊँ बड़ भाग हमारे, दर्शन से भये अनन्द अपारे ।",
       "भक्ती ज्ञान भण्डार ॥५ ॥"
-    ],
-    [
-      "दर्द"
     ]
   ],
   "romanLyrics": [
@@ -111,23 +99,20 @@
       "Nirmal... Nirhankaar || 1 ||"
     ],
     [
-      "Tin Kaal Ke Jaannahaare, Nirveri Nishkaami Nyaare.",
+      "Teen Kaal Ke Jaananhaare, Nirveri Nishkaami Nyaare.",
       "Dukh Bhajjan Sukhkaar || 2 ||"
     ],
     [
-      "Jivan Muktaa Brahmajnyaani, Dhirjadhaari Aatm Dhyaani.",
-      "Dinbandhu. Daataar || 3 ||"
+      "Jeevan Muktaa Brahmagyaani, Dheerajdhaari Aatm Dhyaani.",
+      "Deenbandhu. Daataar || 3 ||"
     ],
     [
       "Prem Prakaashi Par Upkaari, Indriy Jit Nit Dharmaachaari.",
-      "Puran Purush Udaar || 4 ||"
+      "Pooran Purush Udaar || 4 ||"
     ],
     [
       "Kahe Teun Bar Bhaag Hamaare, Darshan Se Bhaye Anand Apaare.",
       "Bhakti Gyaan Bhandaar || 5 ||"
-    ],
-    [
-      "Dard"
     ]
   ],
   "alternateSpellings": [
@@ -146,5 +131,5 @@
   "overallOrder": 437,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 248",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

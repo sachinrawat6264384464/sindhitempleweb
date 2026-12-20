@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0826",
+  "slug": "bhaiyaa-mere-raam-naam-mukh-leejejanam-saphal-yah-keeje",
+  "categoryId": "raag-maanjh",
+  "categoryName": "राग मांझ",
+  "romanCategoryName": "Raag Maanjh",
+  "title": "भैया मेरे राम नाम मुख लीजे ,जनम सफल यह कीजे",
+  "romanTitle": "Bhaiyaa Mere Raam Naam Mukh Leeje,Janam Saphal Yah Keeje",
+  "firstLine": "Bhaiyaa Mere Raam Naam Mukh Leeje,Janam Saphal Yah Keeje (Tek).",
+  "heading": "।। राग मांझ भजन ।। १५ ।। ८२८।॥।",
+  "tek": [
+    "भैया मेरे राम नाम मुख लीजे ,जनम सफल यह कीजे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Bhaiyaa Mere Raam Naam Mukh Leeje,Janam Saphal Yah Keeje (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "राम नाम का वखर विहाना, राम नाम का समर उठाना ।",
+        "जांसे सब दुख छीजे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Raam Naam Kaa Vakhar Vihaanaa, Raam Naam Kaa Samar Uthaanaa.",
+        "Jaanse Sab Dukh Chheeje || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम नाम सम साधन नाहीं, ऐसे लिखा है वेदों माहीं ।",
+        "ताहीं में चित्त दीजे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Raam Naam Sam Saadhan Naahin, Aise Likhaa Hai Vedon Maahin.",
+        "Taahin Mein Chitt Deeje || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "राम नाम सब कर्महिं मूला, जांके सुमरे हरि अनुकूला ।",
+        "राम अमृत को पीजे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Raam Naam Sab Karmahin Moolaa, Jaanke Sumre Hari Anukoolaa.",
+        "Raam Amrit Ko Peeje || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ तुम राम उचारे, पाप ताप सन्ताप निवारे ।",
+        "आवागमन हरीजे ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Tum Raam Uchaare, Paap Taap Santaap Nivaare.",
+        "Aavaagaman Hareeje || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "राम नाम का वखर विहाना, राम नाम का समर उठाना ।",
+      "जांसे सब दुख छीजे ॥१ ॥"
+    ],
+    [
+      "राम नाम सम साधन नाहीं, ऐसे लिखा है वेदों माहीं ।",
+      "ताहीं में चित्त दीजे ॥२ ॥"
+    ],
+    [
+      "राम नाम सब कर्महिं मूला, जांके सुमरे हरि अनुकूला ।",
+      "राम अमृत को पीजे ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ तुम राम उचारे, पाप ताप सन्ताप निवारे ।",
+      "आवागमन हरीजे ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Raam Naam Kaa Vakhar Vihaanaa, Raam Naam Kaa Samar Uthaanaa.",
+      "Jaanse Sab Dukh Chheeje || 1 ||"
+    ],
+    [
+      "Raam Naam Sam Saadhan Naahin, Aise Likhaa Hai Vedon Maahin.",
+      "Taahin Mein Chitt Deeje || 2 ||"
+    ],
+    [
+      "Raam Naam Sab Karmahin Moolaa, Jaanke Sumre Hari Anukoolaa.",
+      "Raam Amrit Ko Peeje || 3 ||"
+    ],
+    [
+      "Kahe Teun Tum Raam Uchaare, Paap Taap Santaap Nivaare.",
+      "Aavaagaman Hareeje || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "भैया मेरे राम नाम मुख लीजे ,जनम सफल यह कीजे",
+    "Bhaiyaa Mere Raam Naam Mukh Leeje,Janam Saphal Yah Keeje",
+    "राग मांझ भजन 15",
+    "Raag Maanjh Bhajan 15"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-maanjh",
+    "bhajan"
+  ],
+  "displayOrder": 15,
+  "overallOrder": 826,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 439",
+  "updatedAt": "2026-12-20"
+}

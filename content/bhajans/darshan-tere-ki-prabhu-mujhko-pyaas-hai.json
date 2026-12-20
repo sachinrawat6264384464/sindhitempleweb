@@ -22,7 +22,7 @@
         "और न स्वाद भावे, तुम्हरी खुबाश है ॥१ ॥"
       ],
       "romanLines": [
-        "Prem Aavesh Aave, Nainon Se Nir Jaave.",
+        "Prem Aavesh Aave, Nainon Se Neer Jaave.",
         "Aur Na Svaad Bhaave, Tumhari Khubaash Hai || 1 ||"
       ]
     },
@@ -33,8 +33,8 @@
         "मोहि न आवे धीरा, मनुवा उदास है ॥२ ॥"
       ],
       "romanLines": [
-        "Prem Tere Ki Piraa, Laagat Jaise Tiraa.",
-        "Mohi Na Aave Dhiraa, Manuvaa Udaas Hai || 2 ||"
+        "Prem Tere Ki Peeraa, Laagat Jaise Teeraa.",
+        "Mohi Na Aave Dheeraa, Manuvaa Udaas Hai || 2 ||"
       ]
     },
     {
@@ -44,8 +44,8 @@
         "बालक को खीर जैसे, तैसे अभिलाष है ॥३ ॥"
       ],
       "romanLines": [
-        "Dubte Ko Tir Jaise, Pyaase Ko Nir Jaise.",
-        "Baalak Ko Khir Jaise, Taise Abhilaash Hai || 3 ||"
+        "Dubte Ko Teer Jaise, Pyaase Ko Neer Jaise.",
+        "Baalak Ko Kheer Jaise, Taise Abhilaash Hai || 3 ||"
       ]
     },
     {
@@ -80,16 +80,16 @@
   ],
   "romanLyrics": [
     [
-      "Prem Aavesh Aave, Nainon Se Nir Jaave.",
+      "Prem Aavesh Aave, Nainon Se Neer Jaave.",
       "Aur Na Svaad Bhaave, Tumhari Khubaash Hai || 1 ||"
     ],
     [
-      "Prem Tere Ki Piraa, Laagat Jaise Tiraa.",
-      "Mohi Na Aave Dhiraa, Manuvaa Udaas Hai || 2 ||"
+      "Prem Tere Ki Peeraa, Laagat Jaise Teeraa.",
+      "Mohi Na Aave Dheeraa, Manuvaa Udaas Hai || 2 ||"
     ],
     [
-      "Dubte Ko Tir Jaise, Pyaase Ko Nir Jaise.",
-      "Baalak Ko Khir Jaise, Taise Abhilaash Hai || 3 ||"
+      "Dubte Ko Teer Jaise, Pyaase Ko Neer Jaise.",
+      "Baalak Ko Kheer Jaise, Taise Abhilaash Hai || 3 ||"
     ],
     [
       "Kahe Teun Panchhi Hovaan, Urkar Darshan Jovaan.",
@@ -112,5 +112,5 @@
   "overallOrder": 723,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 384",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,105 @@
+{
+  "id": "bhajan-0007",
+  "slug": "kyon-karte-ho-meraa-meraa-jag-mein-koi-nahin-hai-teraa",
+  "categoryId": "raag-bhairav",
+  "categoryName": "राग भैरव",
+  "romanCategoryName": "Raag Bhairav",
+  "title": "क्यों करते हो मेरा मेरा, जग में कोई नहीं है तेरा",
+  "romanTitle": "Kyon Karte Ho Meraa Meraa, Jag Mein Koi Nahin Hai Teraa",
+  "firstLine": "Kyon Karte Ho Meraa Meraa, Jag Mein Koi Nahin Hai Teraa (Tek).",
+  "heading": "।। राग भैरव भजन ।। ७ ॥।",
+  "tek": [
+    "क्यों करते हो मेरा मेरा, जग में कोई नहीं है तेरा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Kyon Karte Ho Meraa Meraa, Jag Mein Koi Nahin Hai Teraa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सब झूठे जगत के हैं नाते, क्यों तां पर तुम इतराते ।",
+        "जानो पंछी ज्यों वृक्ष बसेरा ॥१ ॥",
+        "जांको अपना कहत हो प्यारे, अन्त छोड़ जायेंगे सारे ।",
+        "जब काल ने आयके घेरा ॥२ ॥"
+      ],
+      "romanLines": [
+        "Sab Jhoothe Jagat Ke Hain Naate, Kyon Taan Par Tum Itraate.",
+        "Jaano Panchhi Jyon Vriksh Baseraa || 1 ||",
+        "Jaanko Apnaa Kahat Ho Pyaare, Ant Chhor Jaayenge Saare.",
+        "Jab Kaal Ne Aayke Gheraa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मैं मेरा जिसीने है कीना, जम फास तिसे गल दीना ।",
+        "यह सन्त जनों ने टेरा ॥३ ॥"
+      ],
+      "romanLines": [
+        "Main Meraa Jiseene Hai Keenaa, Jam Phaas Tise Gal Deenaa.",
+        "Yah Sant Janon Ne Teraa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ अभी भी संभालो, मैं मेरे को मन से निकालो ।",
+        "मिटे जनम मरण का फेरा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Abhi Bhi Sambhaalo, Main Mere Ko Man Se Nikaalo.",
+        "Mite Janam Maran Kaa Pheraa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सब झूठे जगत के हैं नाते, क्यों तां पर तुम इतराते ।",
+      "जानो पंछी ज्यों वृक्ष बसेरा ॥१ ॥",
+      "जांको अपना कहत हो प्यारे, अन्त छोड़ जायेंगे सारे ।",
+      "जब काल ने आयके घेरा ॥२ ॥"
+    ],
+    [
+      "मैं मेरा जिसीने है कीना, जम फास तिसे गल दीना ।",
+      "यह सन्त जनों ने टेरा ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ अभी भी संभालो, मैं मेरे को मन से निकालो ।",
+      "मिटे जनम मरण का फेरा ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sab Jhoothe Jagat Ke Hain Naate, Kyon Taan Par Tum Itraate.",
+      "Jaano Panchhi Jyon Vriksh Baseraa || 1 ||",
+      "Jaanko Apnaa Kahat Ho Pyaare, Ant Chhor Jaayenge Saare.",
+      "Jab Kaal Ne Aayke Gheraa || 2 ||"
+    ],
+    [
+      "Main Meraa Jiseene Hai Keenaa, Jam Phaas Tise Gal Deenaa.",
+      "Yah Sant Janon Ne Teraa || 3 ||"
+    ],
+    [
+      "Kahe Teun Abhi Bhi Sambhaalo, Main Mere Ko Man Se Nikaalo.",
+      "Mite Janam Maran Kaa Pheraa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "क्यों करते हो मेरा मेरा, जग में कोई नहीं है तेरा",
+    "Kyon Karte Ho Meraa Meraa, Jag Mein Koi Nahin Hai Teraa",
+    "राग भैरव भजन 7",
+    "Raag Bhairav Bhajan 7"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-bhairav",
+    "bhajan"
+  ],
+  "displayOrder": 7,
+  "overallOrder": 7,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 29",
+  "updatedAt": "2026-12-20"
+}

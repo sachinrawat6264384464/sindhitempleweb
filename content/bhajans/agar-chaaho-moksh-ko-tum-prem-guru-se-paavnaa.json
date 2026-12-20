@@ -23,7 +23,7 @@
       ],
       "romanLines": [
         "Raakh Vritti Vivek Maahin Shruti Shabde Joriye.",
-        "Nritti Guru Murti Men Raakho Charan Chitt Men Dhyaavnaa || 1 ||"
+        "Nritti Guru Moorti Mein Raakho Charan Chitt Mein Dhyaavnaa || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "ज्ञान गुरु का धार हृदय वाच से गुण गावना ॥२ ॥"
       ],
       "romanLines": [
-        "Maan Aajnyaa Pag Uthaao Haath Se Sevaa Karo.",
+        "Maan Aagyaa Pag Uthaao Haath Se Sevaa Karo.",
         "Gyaan Guru Kaa Dhaar Hriday Vaach Se Gun Gaavnaa || 2 ||"
       ]
     },
@@ -44,7 +44,7 @@
         "कान से गुरु बैन सुनिये पकड़ गुरु की दावना ॥३ ॥"
       ],
       "romanLines": [
-        "Shvaas Se Guru Naam Lije Dhan Lutaao Sev Men.",
+        "Shvaas Se Guru Naam Leeje Dhan Lutaao Sev Mein.",
         "Kaan Se Guru Bain Suniye Pakar Guru Ki Daavnaa || 3 ||"
       ]
     },
@@ -81,14 +81,14 @@
   "romanLyrics": [
     [
       "Raakh Vritti Vivek Maahin Shruti Shabde Joriye.",
-      "Nritti Guru Murti Men Raakho Charan Chitt Men Dhyaavnaa || 1 ||"
+      "Nritti Guru Moorti Mein Raakho Charan Chitt Mein Dhyaavnaa || 1 ||"
     ],
     [
-      "Maan Aajnyaa Pag Uthaao Haath Se Sevaa Karo.",
+      "Maan Aagyaa Pag Uthaao Haath Se Sevaa Karo.",
       "Gyaan Guru Kaa Dhaar Hriday Vaach Se Gun Gaavnaa || 2 ||"
     ],
     [
-      "Shvaas Se Guru Naam Lije Dhan Lutaao Sev Men.",
+      "Shvaas Se Guru Naam Leeje Dhan Lutaao Sev Mein.",
       "Kaan Se Guru Bain Suniye Pakar Guru Ki Daavnaa || 3 ||"
     ],
     [
@@ -112,5 +112,5 @@
   "overallOrder": 179,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 119",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

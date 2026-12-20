@@ -21,11 +21,11 @@
       "verseNumber": 1,
       "lines": [
         "जिस करने को वेद उच्चारे, सो कर्म करो तुम प्यारे ।",
-        "जान धर्म वही, सत्‌कर्म वही, गुणकारी ॥१ ॥"
+        "जान धर्म वही, सत्कर्म वही, गुणकारी ॥१ ॥"
       ],
       "romanLines": [
         "Jis Karne Ko Ved Uchchaare, So Karm Karo Tum Pyaare.",
-        "Jaan Dharm Vahi, Sat‌Karm Vahi, Gunkaari || 1 ||"
+        "Jaan Dharm Vahi, Satkarm Vahi, Gunkaari || 1 ||"
       ]
     },
     {
@@ -46,7 +46,7 @@
         "तुम जाओ जहां , यश पाओ तहां, सुखकारी ॥३ ॥"
       ],
       "romanLines": [
-        "Teri Shobhaa Dharm Barhaave, Puni Kirti Sab Jan Gaave.",
+        "Teri Shobhaa Dharm Barhaave, Puni Keerti Sab Jan Gaave.",
         "Tum Jaao Jahaan, Yash Paao Tahaan, Sukhkaari || 3 ||"
       ]
     },
@@ -57,15 +57,15 @@
         "दुख हो न कदा, सुख होवे सदा, पुण्य भारी ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Na Kije Buraai, Karo Sarv Se Aap Bhalaai.",
-        "Dukh Ho Na Kadaa, Sukh Hove Sadaa, Puny Bhaari || 4 ||"
+        "Kahe Teun Na Keeje Buraai, Karo Sarv Se Aap Bhalaai.",
+        "Dukh Ho Na Kadaa, Sukh Hove Sadaa, Punya Bhaari || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
       "जिस करने को वेद उच्चारे, सो कर्म करो तुम प्यारे ।",
-      "जान धर्म वही, सत्‌कर्म वही, गुणकारी ॥१ ॥"
+      "जान धर्म वही, सत्कर्म वही, गुणकारी ॥१ ॥"
     ],
     [
       "जिस करने से निगम निवारे, सो कर्म करो न गंवारे ।",
@@ -83,19 +83,19 @@
   "romanLyrics": [
     [
       "Jis Karne Ko Ved Uchchaare, So Karm Karo Tum Pyaare.",
-      "Jaan Dharm Vahi, Sat‌Karm Vahi, Gunkaari || 1 ||"
+      "Jaan Dharm Vahi, Satkarm Vahi, Gunkaari || 1 ||"
     ],
     [
       "Jis Karne Se Nigam Nivaare, So Karm Karo Na Ganvaare.",
       "Jaan Paap Vahi, Santaap Vahi, Bhaykaari || 2 ||"
     ],
     [
-      "Teri Shobhaa Dharm Barhaave, Puni Kirti Sab Jan Gaave.",
+      "Teri Shobhaa Dharm Barhaave, Puni Keerti Sab Jan Gaave.",
       "Tum Jaao Jahaan, Yash Paao Tahaan, Sukhkaari || 3 ||"
     ],
     [
-      "Kahe Teun Na Kije Buraai, Karo Sarv Se Aap Bhalaai.",
-      "Dukh Ho Na Kadaa, Sukh Hove Sadaa, Puny Bhaari || 4 ||"
+      "Kahe Teun Na Keeje Buraai, Karo Sarv Se Aap Bhalaai.",
+      "Dukh Ho Na Kadaa, Sukh Hove Sadaa, Punya Bhaari || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 811,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 430",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

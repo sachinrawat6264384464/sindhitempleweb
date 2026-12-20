@@ -4,25 +4,25 @@
   "categoryId": "raag-bhairav",
   "categoryName": "राग भैरव",
   "romanCategoryName": "Raag Bhairav",
-  "title": "सत्‌गुरु दान दे, स्वामी दान दे",
-  "romanTitle": "Sat‌Guru Daan De, Svaami Daan De",
-  "firstLine": "Sat‌Guru Daan De, Svaami Daan De (Tek).",
+  "title": "सत्गुरु दान दे, स्वामी दान दे",
+  "romanTitle": "Satguru Daan De, Svaami Daan De",
+  "firstLine": "Satguru Daan De, Svaami Daan De (Tek).",
   "heading": "।। राग भैरव भजन ।। ५ ॥।",
   "tek": [
-    "सत्‌गुरु दान दे, स्वामी दान दे ॥ टेक ॥"
+    "सत्गुरु दान दे, स्वामी दान दे ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sat‌Guru Daan De, Svaami Daan De (Tek)."
+    "Satguru Daan De, Svaami Daan De (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
-        "नाम दान दे सत्‌गुरु साईं और नहीं मुझ आसा ।",
+        "नाम दान दे सत्गुरु साईं और नहीं मुझ आसा ।",
         "नाम तुम्हारा तेग धार ज्यों काटे जम की फासा ॥१ ॥"
       ],
       "romanLines": [
-        "Naam Daan De Sat‌Guru Saain Aur Nahin Mujh Aasaa.",
+        "Naam Daan De Satguru Saain Aur Nahin Mujh Aasaa.",
         "Naam Tumhaaraa Teg Dhaar Jyon Kaate Jam Ki Phaasaa || 1 ||"
       ]
     },
@@ -33,8 +33,8 @@
         "सत्संग शुभमति ज्ञान ध्यान अरु प्रेम भगति मन भीजे ॥२ ॥"
       ],
       "romanLines": [
-        "Maitri Karunaa Muditaa Aadik Shaanti Shakti Puni Dije.",
-        "Satsang Shubhmati Gyaan Dhyaan Aru Prem Bhagti Man Bhije || 2 ||"
+        "Maitri Karunaa Muditaa Aadik Shaanti Shakti Puni Deeje.",
+        "Satsang Shubhmati Gyaan Dhyaan Aru Prem Bhagati Man Bheeje || 2 ||"
       ]
     },
     {
@@ -44,14 +44,14 @@
         "राम नाम में लगन लगे नित भेद भ्रम भय भागे ॥३ ॥"
       ],
       "romanLines": [
-        "Kahtaa Teun Maangat Hun Yah Saty Dharm Chitt Laage.",
-        "Raam Naam Men Lagan Lage Nit Bhed Bhram Bhay Bhaage || 3 ||"
+        "Kahtaa Teun Maangat Hoon Yah Satya Dharm Chitt Laage.",
+        "Raam Naam Mein Lagan Lage Nit Bhed Bhram Bhay Bhaage || 3 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "नाम दान दे सत्‌गुरु साईं और नहीं मुझ आसा ।",
+      "नाम दान दे सत्गुरु साईं और नहीं मुझ आसा ।",
       "नाम तुम्हारा तेग धार ज्यों काटे जम की फासा ॥१ ॥"
     ],
     [
@@ -65,21 +65,21 @@
   ],
   "romanLyrics": [
     [
-      "Naam Daan De Sat‌Guru Saain Aur Nahin Mujh Aasaa.",
+      "Naam Daan De Satguru Saain Aur Nahin Mujh Aasaa.",
       "Naam Tumhaaraa Teg Dhaar Jyon Kaate Jam Ki Phaasaa || 1 ||"
     ],
     [
-      "Maitri Karunaa Muditaa Aadik Shaanti Shakti Puni Dije.",
-      "Satsang Shubhmati Gyaan Dhyaan Aru Prem Bhagti Man Bhije || 2 ||"
+      "Maitri Karunaa Muditaa Aadik Shaanti Shakti Puni Deeje.",
+      "Satsang Shubhmati Gyaan Dhyaan Aru Prem Bhagati Man Bheeje || 2 ||"
     ],
     [
-      "Kahtaa Teun Maangat Hun Yah Saty Dharm Chitt Laage.",
-      "Raam Naam Men Lagan Lage Nit Bhed Bhram Bhay Bhaage || 3 ||"
+      "Kahtaa Teun Maangat Hoon Yah Satya Dharm Chitt Laage.",
+      "Raam Naam Mein Lagan Lage Nit Bhed Bhram Bhay Bhaage || 3 ||"
     ]
   ],
   "alternateSpellings": [
-    "सत्‌गुरु दान दे, स्वामी दान दे",
-    "Sat‌Guru Daan De, Svaami Daan De",
+    "सत्गुरु दान दे, स्वामी दान दे",
+    "Satguru Daan De, Svaami Daan De",
     "राग भैरव भजन 5",
     "Raag Bhairav Bhajan 5"
   ],
@@ -93,5 +93,5 @@
   "overallOrder": 5,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 28",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

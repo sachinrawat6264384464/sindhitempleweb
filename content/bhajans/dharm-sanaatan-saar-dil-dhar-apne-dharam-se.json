@@ -22,8 +22,8 @@
         "गीता ज्ञान विचार, रहिये अपने शरम से ॥१ ॥"
       ],
       "romanLines": [
-        "Aur Dharm Se Chit Hataake, Apne Dharm Se Dil Ko Laake.",
-        "Gitaa Gyaan Vichaar, Rahiye Apne Sharam Se || 1 ||"
+        "Aur Dharm Se Cheet Hataake, Apne Dharm Se Dil Ko Laake.",
+        "Geetaa Gyaan Vichaar, Rahiye Apne Sharam Se || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "धर्म हेत शिर डार, मोह न कर अपने चरम से ॥२ ॥"
       ],
       "romanLines": [
-        "Dharm Jisi Men Tan Hai Dhaaraa, Dharm Usi Ko Dharle Pyaaraa.",
+        "Dharm Jisi Mein Tan Hai Dhaaraa, Dharm Usi Ko Dharle Pyaaraa.",
         "Dharm Het Shir Daar, Moh Na Kar Apne Charam Se || 2 ||"
       ]
     },
@@ -80,11 +80,11 @@
   ],
   "romanLyrics": [
     [
-      "Aur Dharm Se Chit Hataake, Apne Dharm Se Dil Ko Laake.",
-      "Gitaa Gyaan Vichaar, Rahiye Apne Sharam Se || 1 ||"
+      "Aur Dharm Se Cheet Hataake, Apne Dharm Se Dil Ko Laake.",
+      "Geetaa Gyaan Vichaar, Rahiye Apne Sharam Se || 1 ||"
     ],
     [
-      "Dharm Jisi Men Tan Hai Dhaaraa, Dharm Usi Ko Dharle Pyaaraa.",
+      "Dharm Jisi Mein Tan Hai Dhaaraa, Dharm Usi Ko Dharle Pyaaraa.",
       "Dharm Het Shir Daar, Moh Na Kar Apne Charam Se || 2 ||"
     ],
     [
@@ -112,5 +112,5 @@
   "overallOrder": 684,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 364",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

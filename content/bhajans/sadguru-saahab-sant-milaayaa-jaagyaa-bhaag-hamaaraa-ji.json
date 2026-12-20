@@ -4,15 +4,15 @@
   "categoryId": "raag-basant",
   "categoryName": "राग बसंत",
   "romanCategoryName": "Raag Basant",
-  "title": "सद्‌गुरु साहब सन्त मिलाया, जाग्या भाग हमारा जी",
-  "romanTitle": "Sad‌Guru Saahab Sant Milaayaa, Jaagyaa Bhaag Hamaaraa Ji",
-  "firstLine": "Sad‌Guru Saahab Sant Milaayaa, Jaagyaa Bhaag Hamaaraa Ji (Tek).",
+  "title": "सद्गुरु साहब सन्त मिलाया, जाग्या भाग हमारा जी",
+  "romanTitle": "Sadguru Saahab Sant Milaayaa, Jaagyaa Bhaag Hamaaraa Ji",
+  "firstLine": "Sadguru Saahab Sant Milaayaa, Jaagyaa Bhaag Hamaaraa Ji (Tek).",
   "heading": "।। राग बसन्त भजन ।। २ ।। रेड ।।",
   "tek": [
-    "सद्‌गुरु साहब सन्त मिलाया, जाग्या भाग हमारा जी ॥ टेक ॥"
+    "सद्गुरु साहब सन्त मिलाया, जाग्या भाग हमारा जी ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sad‌Guru Saahab Sant Milaayaa, Jaagyaa Bhaag Hamaaraa Ji (Tek)."
+    "Sadguru Saahab Sant Milaayaa, Jaagyaa Bhaag Hamaaraa Ji (Tek)."
   ],
   "verses": [
     {
@@ -34,18 +34,18 @@
       ],
       "romanLines": [
         "Dvait Binaa Je Sant Videhi, Prakat Naam Sunaavhin Sei.",
-        "Harat Ajnyaan Andhaaraa Ji || 2 ||"
+        "Harat Agyaan Andhaaraa Ji || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "जो घर बिछुड़ा सो घर पाया, हर सनतों को सीस निवाया ।",
-        "भव सागर जिन तारा जी ॥ ।३े ॥"
+        "जो घर बिछुड़ा सो घर पाया, हर सन्तों को सीस निवाया ।",
+        "भव सागर जिन तारा जी ॥३ ॥"
       ],
       "romanLines": [
-        "Jo Ghar Bichhuraa So Ghar Paayaa, Har Santon Ko Sis Nivaayaa.",
-        "Bhav Saagar Jin Taaraa Ji || 3E ||"
+        "Jo Ghar Bichhuraa So Ghar Paayaa, Har Santon Ko Sees Nivaayaa.",
+        "Bhav Saagar Jin Taaraa Ji || 3 ||"
       ]
     },
     {
@@ -55,7 +55,7 @@
         "वर्ष अमृत धारा जी ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Puny Purv Phaliyaa, Sant Sajjan Man Meli Miliyaa.",
+        "Kahe Teun Punya Poorv Phaliyaa, Sant Sajjan Man Meli Miliyaa.",
         "Varsh Amrit Dhaaraa Ji || 4 ||"
       ]
     }
@@ -70,8 +70,8 @@
       "हरत अज्ञान अन्धारा जी ॥२ ॥"
     ],
     [
-      "जो घर बिछुड़ा सो घर पाया, हर सनतों को सीस निवाया ।",
-      "भव सागर जिन तारा जी ॥ ।३े ॥"
+      "जो घर बिछुड़ा सो घर पाया, हर सन्तों को सीस निवाया ।",
+      "भव सागर जिन तारा जी ॥३ ॥"
     ],
     [
       "कहे टेऊँ पुण्य पूर्व फलिया , सन्त सज्जन मन मेली मिलिया ।",
@@ -85,20 +85,20 @@
     ],
     [
       "Dvait Binaa Je Sant Videhi, Prakat Naam Sunaavhin Sei.",
-      "Harat Ajnyaan Andhaaraa Ji || 2 ||"
+      "Harat Agyaan Andhaaraa Ji || 2 ||"
     ],
     [
-      "Jo Ghar Bichhuraa So Ghar Paayaa, Har Santon Ko Sis Nivaayaa.",
-      "Bhav Saagar Jin Taaraa Ji || 3E ||"
+      "Jo Ghar Bichhuraa So Ghar Paayaa, Har Santon Ko Sees Nivaayaa.",
+      "Bhav Saagar Jin Taaraa Ji || 3 ||"
     ],
     [
-      "Kahe Teun Puny Purv Phaliyaa, Sant Sajjan Man Meli Miliyaa.",
+      "Kahe Teun Punya Poorv Phaliyaa, Sant Sajjan Man Meli Miliyaa.",
       "Varsh Amrit Dhaaraa Ji || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "सद्‌गुरु साहब सन्त मिलाया, जाग्या भाग हमारा जी",
-    "Sad‌Guru Saahab Sant Milaayaa, Jaagyaa Bhaag Hamaaraa Ji",
+    "सद्गुरु साहब सन्त मिलाया, जाग्या भाग हमारा जी",
+    "Sadguru Saahab Sant Milaayaa, Jaagyaa Bhaag Hamaaraa Ji",
     "राग बसंत भजन 2",
     "Raag Basant Bhajan 2"
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 345,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 205",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

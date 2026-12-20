@@ -19,11 +19,11 @@
       "verseNumber": 1,
       "lines": [
         "जो कछु हरि ने रच कर राखा, अवश्य बनेगा सोई ।",
-        "न्यून अधिक कछु ना होवेगा, वृूथा है तब रोना ॥१ ॥"
+        "न्यून अधिक कछु ना होवेगा, वृथा है तब रोना ॥१ ॥"
       ],
       "romanLines": [
-        "Jo Kachhu Hari Ne Rach Kar Raakhaa, Avashy Banegaa Soi.",
-        "Nyun Adhik Kachhu Naa Hovegaa, Vriuthaa Hai Tab Ronaa || 1 ||"
+        "Jo Kachhu Hari Ne Rach Kar Raakhaa, Avashya Banegaa Soi.",
+        "Nyoon Adhik Kachhu Naa Hovegaa, Vrithaa Hai Tab Ronaa || 1 ||"
       ]
     },
     {
@@ -44,8 +44,8 @@
         "यह वीचारे राम भरोसे, पांव पसारे सोना ॥३ ॥"
       ],
       "romanLines": [
-        "Hari Ichchhaa Hai Prabal Jaisi, Jiv Ichchhaa Naa Taisi.",
-        "Yah Vichaare Raam Bharose, Paanv Pasaare Sonaa || 3 ||"
+        "Hari Ichchhaa Hai Prabal Jaisi, Jeev Ichchhaa Naa Taisi.",
+        "Yah Veechaare Raam Bharose, Paanv Pasaare Sonaa || 3 ||"
       ]
     },
     {
@@ -58,21 +58,12 @@
         "Bhoge Bin Naa Bhaavi Bhaage, Kitnaa Bhi Bal Laave.",
         "Kahe Teun Hari Sumro Taante, Baith Sabr Ke Konaa || 4 ||"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "गर्ग"
-      ],
-      "romanLines": [
-        "Garg"
-      ]
     }
   ],
   "lyrics": [
     [
       "जो कछु हरि ने रच कर राखा, अवश्य बनेगा सोई ।",
-      "न्यून अधिक कछु ना होवेगा, वृूथा है तब रोना ॥१ ॥"
+      "न्यून अधिक कछु ना होवेगा, वृथा है तब रोना ॥१ ॥"
     ],
     [
       "जोय बना है सोय बनेगा, और नहीं कछु होगा ।",
@@ -85,30 +76,24 @@
     [
       "भोगे बिन ना भावी भागे, कितना भी बल लावे ।",
       "कहे टेऊँ हरि सुमरो तांते, बैठ सब्र के कोना ॥४ ॥"
-    ],
-    [
-      "गर्ग"
     ]
   ],
   "romanLyrics": [
     [
-      "Jo Kachhu Hari Ne Rach Kar Raakhaa, Avashy Banegaa Soi.",
-      "Nyun Adhik Kachhu Naa Hovegaa, Vriuthaa Hai Tab Ronaa || 1 ||"
+      "Jo Kachhu Hari Ne Rach Kar Raakhaa, Avashya Banegaa Soi.",
+      "Nyoon Adhik Kachhu Naa Hovegaa, Vrithaa Hai Tab Ronaa || 1 ||"
     ],
     [
       "Joy Banaa Hai Soy Banegaa, Aur Nahin Kachhu Hogaa.",
       "Ismen Apni Tark Chalaanaa, Hai Avsar Ko Khonaa || 2 ||"
     ],
     [
-      "Hari Ichchhaa Hai Prabal Jaisi, Jiv Ichchhaa Naa Taisi.",
-      "Yah Vichaare Raam Bharose, Paanv Pasaare Sonaa || 3 ||"
+      "Hari Ichchhaa Hai Prabal Jaisi, Jeev Ichchhaa Naa Taisi.",
+      "Yah Veechaare Raam Bharose, Paanv Pasaare Sonaa || 3 ||"
     ],
     [
       "Bhoge Bin Naa Bhaavi Bhaage, Kitnaa Bhi Bal Laave.",
       "Kahe Teun Hari Sumro Taante, Baith Sabr Ke Konaa || 4 ||"
-    ],
-    [
-      "Garg"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 891,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 470",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

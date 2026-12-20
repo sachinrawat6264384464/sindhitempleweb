@@ -1,0 +1,118 @@
+{
+  "id": "bhajan-0860",
+  "slug": "brahmagyaan-sahit-dhyaan-dayaavaan-sant-jan",
+  "categoryId": "raag-jog",
+  "categoryName": "राग जोग",
+  "romanCategoryName": "Raag Jog",
+  "title": "ब्रह्मज्ञान सहित ध्यान दयावान सन्त जन",
+  "romanTitle": "Brahmagyaan Sahit Dhyaan Dayaavaan Sant Jan",
+  "firstLine": "Brahmagyaan Sahit Dhyaan Dayaavaan Sant Jan.",
+  "heading": "।। राग जोग भजन ।। ३२ ।। ८६२।॥।",
+  "tek": [
+    "ब्रह्मज्ञान सहित ध्यान दयावान सन्त जन ।",
+    "रहतिवान बिगरमान वे सुजान संत जन ॥ । टेक ॥"
+  ],
+  "romanTek": [
+    "Brahmagyaan Sahit Dhyaan Dayaavaan Sant Jan.",
+    "Rahtivaan Bigarmaan Ve Sujaan Sant Jan (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "उपकार धर्म धार, गहत सार सर्व से ।",
+        "सत्कार तिरस्कार में, इकसार सन्त जन ॥१ ॥"
+      ],
+      "romanLines": [
+        "Upkaar Dharm Dhaar, Gahat Saar Sarv Se.",
+        "Satkaar Tiraskaar Mein, Iksaar Sant Jan || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भव भोग से अरोग, रहत जोग में सदा ।",
+        "संयोग पुनि वियोग में, निरोग सन्त जन ॥२ ॥"
+      ],
+      "romanLines": [
+        "Bhav Bhog Se Arog, Rahat Jog Mein Sadaa.",
+        "Sanyog Puni Viyog Mein, Nirog Sant Jan || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जग जाल कटे काल, सदा लाल रहत हैं ।",
+        "रखपाल सर्वकाल, नित निहाल सन्त जन ॥३ ॥"
+      ],
+      "romanLines": [
+        "Jag Jaal Kate Kaal, Sadaa Laal Rahat Hain.",
+        "Rakhpaal Sarvakaal, Nit Nihaal Sant Jan || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "निष्काम गुणनि धाम, जपत नाम सर्वदा ।",
+        "अलिकाम सुन्दर श्याम, टेऊँ राम सन्त जन ॥४ ॥"
+      ],
+      "romanLines": [
+        "Nishkaam Gunni Dhaam, Japat Naam Sarvadaa.",
+        "Alikaam Sundar Shyaam, Teun Raam Sant Jan || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "उपकार धर्म धार, गहत सार सर्व से ।",
+      "सत्कार तिरस्कार में, इकसार सन्त जन ॥१ ॥"
+    ],
+    [
+      "भव भोग से अरोग, रहत जोग में सदा ।",
+      "संयोग पुनि वियोग में, निरोग सन्त जन ॥२ ॥"
+    ],
+    [
+      "जग जाल कटे काल, सदा लाल रहत हैं ।",
+      "रखपाल सर्वकाल, नित निहाल सन्त जन ॥३ ॥"
+    ],
+    [
+      "निष्काम गुणनि धाम, जपत नाम सर्वदा ।",
+      "अलिकाम सुन्दर श्याम, टेऊँ राम सन्त जन ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Upkaar Dharm Dhaar, Gahat Saar Sarv Se.",
+      "Satkaar Tiraskaar Mein, Iksaar Sant Jan || 1 ||"
+    ],
+    [
+      "Bhav Bhog Se Arog, Rahat Jog Mein Sadaa.",
+      "Sanyog Puni Viyog Mein, Nirog Sant Jan || 2 ||"
+    ],
+    [
+      "Jag Jaal Kate Kaal, Sadaa Laal Rahat Hain.",
+      "Rakhpaal Sarvakaal, Nit Nihaal Sant Jan || 3 ||"
+    ],
+    [
+      "Nishkaam Gunni Dhaam, Japat Naam Sarvadaa.",
+      "Alikaam Sundar Shyaam, Teun Raam Sant Jan || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "ब्रह्मज्ञान सहित ध्यान दयावान सन्त जन",
+    "Brahmagyaan Sahit Dhyaan Dayaavaan Sant Jan",
+    "राग जोग भजन 32",
+    "Raag Jog Bhajan 32"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-jog",
+    "bhajan"
+  ],
+  "displayOrder": 32,
+  "overallOrder": 860,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 454",
+  "updatedAt": "2026-12-20"
+}

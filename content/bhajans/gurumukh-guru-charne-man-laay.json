@@ -24,7 +24,7 @@
         "पापनि मैल मिटाय ॥१ ॥"
       ],
       "romanLines": [
-        "Nishkaami Ho Sev Kamaao, Nirmal Apnaa Chit Banaao.",
+        "Nishkaami Ho Sev Kamaao, Nirmal Apnaa Cheet Banaao.",
         "Paapni Mail Mitaay || 1 ||"
       ]
     },
@@ -34,13 +34,13 @@
         "सफल करो ये मानुष चोला, सुमरे गुरु का शब्द अमोला ।",
         "मन को शान्त बनाय । ॥? ॥२ ॥",
         "गुरु भक्ती को हृदय धारो, आज्ञा गुरु की कबहुं न टारो ।",
-        "गुरु के गुण नित गाय । ॥ ।३े ॥"
+        "गुरु के गुण नित गाय ॥३ ॥"
       ],
       "romanLines": [
         "Saphal Karo Ye Maanush Cholaa, Sumre Guru Kaa Shabd Amolaa.",
         "Man Ko Shaant Banaay || ? || 2 ||",
-        "Guru Bhakti Ko Hriday Dhaaro, Aajnyaa Guru Ki Kabhun Na Taaro.",
-        "Guru Ke Gun Nit Gaay || 3E ||"
+        "Guru Bhakti Ko Hriday Dhaaro, Aagyaa Guru Ki Kabhun Na Taaro.",
+        "Guru Ke Gun Nit Gaay || 3 ||"
       ]
     },
     {
@@ -50,7 +50,7 @@
         "भव सिन्धु से तर जाय ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Le Guru Se Jnyaanaa, Paao Aatam Sukh Mahaanaa.",
+        "Kahe Teun Le Guru Se Gyaanaa, Paao Aatam Sukh Mahaanaa.",
         "Bhav Sindhu Se Tar Jaay || 4 ||"
       ]
     }
@@ -64,7 +64,7 @@
       "सफल करो ये मानुष चोला, सुमरे गुरु का शब्द अमोला ।",
       "मन को शान्त बनाय । ॥? ॥२ ॥",
       "गुरु भक्ती को हृदय धारो, आज्ञा गुरु की कबहुं न टारो ।",
-      "गुरु के गुण नित गाय । ॥ ।३े ॥"
+      "गुरु के गुण नित गाय ॥३ ॥"
     ],
     [
       "कहे टेऊँ ले गुरु से ज्ञाना, पाओ आतम सूख महाना ।",
@@ -73,17 +73,17 @@
   ],
   "romanLyrics": [
     [
-      "Nishkaami Ho Sev Kamaao, Nirmal Apnaa Chit Banaao.",
+      "Nishkaami Ho Sev Kamaao, Nirmal Apnaa Cheet Banaao.",
       "Paapni Mail Mitaay || 1 ||"
     ],
     [
       "Saphal Karo Ye Maanush Cholaa, Sumre Guru Kaa Shabd Amolaa.",
       "Man Ko Shaant Banaay || ? || 2 ||",
-      "Guru Bhakti Ko Hriday Dhaaro, Aajnyaa Guru Ki Kabhun Na Taaro.",
-      "Guru Ke Gun Nit Gaay || 3E ||"
+      "Guru Bhakti Ko Hriday Dhaaro, Aagyaa Guru Ki Kabhun Na Taaro.",
+      "Guru Ke Gun Nit Gaay || 3 ||"
     ],
     [
-      "Kahe Teun Le Guru Se Jnyaanaa, Paao Aatam Sukh Mahaanaa.",
+      "Kahe Teun Le Guru Se Gyaanaa, Paao Aatam Sukh Mahaanaa.",
       "Bhav Sindhu Se Tar Jaay || 4 ||"
     ]
   ],
@@ -103,5 +103,5 @@
   "overallOrder": 625,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 335",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

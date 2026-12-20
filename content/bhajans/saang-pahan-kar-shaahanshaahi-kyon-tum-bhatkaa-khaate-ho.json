@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0414",
+  "slug": "saang-pahan-kar-shaahanshaahi-kyon-tum-bhatkaa-khaate-ho",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "सांग पहन कर शाहनशाही , क्यों तुम भटका खाते हो",
+  "romanTitle": "Saang Pahan Kar Shaahanshaahi, Kyon Tum Bhatkaa Khaate Ho",
+  "firstLine": "Saang Pahan Kar Shaahanshaahi, Kyon Tum Bhatkaa Khaate Ho (Tek).",
+  "heading": "।। राग तिलंग भजन ।। ५१ ।। ४१५७।।",
+  "tek": [
+    "सांग पहन कर शाहनशाही , क्यों तुम भटका खाते हो ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Saang Pahan Kar Shaahanshaahi, Kyon Tum Bhatkaa Khaate Ho (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सांध धार कर शेरों का क्यों, स्यालों से डर जाते हो ॥१ ॥"
+      ],
+      "romanLines": [
+        "Saandh Dhaar Kar Sheron Kaa Kyon, Syaalon Se Dar Jaate Ho || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सांग पहन कर अवधूतों का, क्यों धन में लपटाते हो ॥२ ॥"
+      ],
+      "romanLines": [
+        "Saang Pahan Kar Avdhooton Kaa, Kyon Dhan Mein Laptaate Ho || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सांग बनाकर मुड़दे केरा, क्यों मुख बात चलाते हो ॥३ ॥"
+      ],
+      "romanLines": [
+        "Saang Banaakar Murde Keraa, Kyon Mukh Baat Chalaate Ho || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ धर भेष फकीरी, क्यों तुम ढोंग बनाते हो ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Dhar Bhesh Phakeeri, Kyon Tum Dhong Banaate Ho || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सांध धार कर शेरों का क्यों, स्यालों से डर जाते हो ॥१ ॥"
+    ],
+    [
+      "सांग पहन कर अवधूतों का, क्यों धन में लपटाते हो ॥२ ॥"
+    ],
+    [
+      "सांग बनाकर मुड़दे केरा, क्यों मुख बात चलाते हो ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ धर भेष फकीरी, क्यों तुम ढोंग बनाते हो ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saandh Dhaar Kar Sheron Kaa Kyon, Syaalon Se Dar Jaate Ho || 1 ||"
+    ],
+    [
+      "Saang Pahan Kar Avdhooton Kaa, Kyon Dhan Mein Laptaate Ho || 2 ||"
+    ],
+    [
+      "Saang Banaakar Murde Keraa, Kyon Mukh Baat Chalaate Ho || 3 ||"
+    ],
+    [
+      "Kahe Teun Dhar Bhesh Phakeeri, Kyon Tum Dhong Banaate Ho || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सांग पहन कर शाहनशाही , क्यों तुम भटका खाते हो",
+    "Saang Pahan Kar Shaahanshaahi, Kyon Tum Bhatkaa Khaate Ho",
+    "राग तिलंग भजन 51",
+    "Raag Tilang Bhajan 51"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 51,
+  "overallOrder": 414,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 240",
+  "updatedAt": "2026-12-20"
+}

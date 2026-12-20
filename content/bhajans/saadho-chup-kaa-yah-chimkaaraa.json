@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Saadho Chup Kaa Yah Chimkaaraa.",
-    "Kyaa Kahun Kuchh Kah Na Sakat Hun, Adubhut Hai Israaraa (Tek)."
+    "Kyaa Kahoon Kuchh Kah Na Sakat Hoon, Adoobhut Hai Israaraa (Tek)."
   ],
   "verses": [
     {
@@ -25,7 +25,7 @@
       ],
       "romanLines": [
         "Dharni Chup Hai Gagnaa Chup Hai, Chup Hai Saagar Bhaaraa.",
-        "Pavnaa Paavak Sury Chup Hai, Chup Hai Chandr Taaraa || 1 ||"
+        "Pavnaa Paavak Soorya Chup Hai, Chup Hai Chandra Taaraa || 1 ||"
       ]
     },
     {
@@ -47,7 +47,7 @@
       ],
       "romanLines": [
         "Antar Chup Hai Baahar Chup Hai, Chup Hai Jag Jinsaaraa.",
-        "Pahle Chup Hai Pichhe Chup Hai, Chup Hai Sakal Pasaaraa || 3 ||"
+        "Pahle Chup Hai Peechhe Chup Hai, Chup Hai Sakal Pasaaraa || 3 ||"
       ]
     },
     {
@@ -58,16 +58,7 @@
       ],
       "romanLines": [
         "Tum Bhi Chup Hai, Ham Bhi Chup Hai, Chup Hai Sirjan Haaraa.",
-        "Kahtaa Teun Chup Men Chup Ho, Chup Kaa Dekh Nizaaraa || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "दया"
-      ],
-      "romanLines": [
-        "Dayaa"
+        "Kahtaa Teun Chup Mein Chup Ho, Chup Kaa Dekh Nizaaraa || 4 ||"
       ]
     }
   ],
@@ -87,15 +78,12 @@
     [
       "तुम भी चुप है, हम भी चुप है, चुप है सिरजन हारा ।",
       "कहता टेऊँ चुप में चुप हो, चुप का देख निज़ारा ॥४ ॥"
-    ],
-    [
-      "दया"
     ]
   ],
   "romanLyrics": [
     [
       "Dharni Chup Hai Gagnaa Chup Hai, Chup Hai Saagar Bhaaraa.",
-      "Pavnaa Paavak Sury Chup Hai, Chup Hai Chandr Taaraa || 1 ||"
+      "Pavnaa Paavak Soorya Chup Hai, Chup Hai Chandra Taaraa || 1 ||"
     ],
     [
       "Brahmaa Chup Hai Shankar Chup Hai, Chup Hai Hari Avtaaraa.",
@@ -103,14 +91,11 @@
     ],
     [
       "Antar Chup Hai Baahar Chup Hai, Chup Hai Jag Jinsaaraa.",
-      "Pahle Chup Hai Pichhe Chup Hai, Chup Hai Sakal Pasaaraa || 3 ||"
+      "Pahle Chup Hai Peechhe Chup Hai, Chup Hai Sakal Pasaaraa || 3 ||"
     ],
     [
       "Tum Bhi Chup Hai, Ham Bhi Chup Hai, Chup Hai Sirjan Haaraa.",
-      "Kahtaa Teun Chup Men Chup Ho, Chup Kaa Dekh Nizaaraa || 4 ||"
-    ],
-    [
-      "Dayaa"
+      "Kahtaa Teun Chup Mein Chup Ho, Chup Kaa Dekh Nizaaraa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 479,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 268",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

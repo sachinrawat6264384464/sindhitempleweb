@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Abhi Tum Chetle Praani, Uttam Yah Deh Paai Hai.",
-    "Karm Naa Nek Ko Kinaa, Umr Vrithaa Ganvaai Hai (Tek)."
+    "Karm Naa Nek Ko Keenaa, Umr Vrithaa Ganvaai Hai (Tek)."
   ],
   "verses": [
     {
@@ -24,8 +24,8 @@
         "तजो रस भोग की प्रीती, इसी में तब भलाई है ॥१ ॥"
       ],
       "romanLines": [
-        "Vishay Ras Bhog Men Par Kar, Harsh Puni Shok Kyon Kartaa.",
-        "Tajo Ras Bhog Ki Priti, Isi Men Tab Bhalaai Hai || 1 ||"
+        "Vishay Ras Bhog Mein Par Kar, Harsh Puni Shok Kyon Kartaa.",
+        "Tajo Ras Bhog Ki Preeti, Isi Mein Tab Bhalaai Hai || 1 ||"
       ]
     },
     {
@@ -35,7 +35,7 @@
         "करो अब संग सन्तों का, सदा जो तव सहाई है ॥२ ॥"
       ],
       "romanLines": [
-        "Jagat Ke Jaal Men Phas Kar, Bhayaa Mastaan Tu Nishdin.",
+        "Jagat Ke Jaal Mein Phas Kar, Bhayaa Mastaan Tu Nishdin.",
         "Karo Ab Sang Santon Kaa, Sadaa Jo Tav Sahaai Hai || 2 ||"
       ]
     },
@@ -46,7 +46,7 @@
         "कुटुम्ब को छोड़ भज हरि जो, करत रक्षा सदाई है ॥३ ॥"
       ],
       "romanLines": [
-        "Samajh Kar Dekhle Man Men, Nahin Ko Ant Hai Saathi.",
+        "Samajh Kar Dekhle Man Mein, Nahin Ko Ant Hai Saathi.",
         "Kutumb Ko Chhor Bhaj Hari Jo, Karat Rakshaa Sadaai Hai || 3 ||"
       ]
     },
@@ -82,15 +82,15 @@
   ],
   "romanLyrics": [
     [
-      "Vishay Ras Bhog Men Par Kar, Harsh Puni Shok Kyon Kartaa.",
-      "Tajo Ras Bhog Ki Priti, Isi Men Tab Bhalaai Hai || 1 ||"
+      "Vishay Ras Bhog Mein Par Kar, Harsh Puni Shok Kyon Kartaa.",
+      "Tajo Ras Bhog Ki Preeti, Isi Mein Tab Bhalaai Hai || 1 ||"
     ],
     [
-      "Jagat Ke Jaal Men Phas Kar, Bhayaa Mastaan Tu Nishdin.",
+      "Jagat Ke Jaal Mein Phas Kar, Bhayaa Mastaan Tu Nishdin.",
       "Karo Ab Sang Santon Kaa, Sadaa Jo Tav Sahaai Hai || 2 ||"
     ],
     [
-      "Samajh Kar Dekhle Man Men, Nahin Ko Ant Hai Saathi.",
+      "Samajh Kar Dekhle Man Mein, Nahin Ko Ant Hai Saathi.",
       "Kutumb Ko Chhor Bhaj Hari Jo, Karat Rakshaa Sadaai Hai || 3 ||"
     ],
     [
@@ -114,5 +114,5 @@
   "overallOrder": 558,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 305",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

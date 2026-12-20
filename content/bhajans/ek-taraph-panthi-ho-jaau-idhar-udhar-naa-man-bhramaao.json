@@ -19,11 +19,11 @@
       "verseNumber": 1,
       "lines": [
         "राह बीच जो खड़े रहोगे, ठोकर लगते दूख सहोगे ।",
-        "वृूथा ठोकर ना तुम खाउ,यह शिक्षा मन माहिं हण्डाओ ॥१ ॥"
+        "वृथा ठोकर ना तुम खाउ,यह शिक्षा मन माहिं हण्डाओ ॥१ ॥"
       ],
       "romanLines": [
-        "Raah Bich Jo Khare Rahoge, Thokar Lagte Dukh Sahoge.",
-        "Vriuthaa Thokar Naa Tum Khaau,Yah Shikshaa Man Maahin Handaao || 1 ||"
+        "Raah Beech Jo Khare Rahoge, Thokar Lagte Dukh Sahoge.",
+        "Vrithaa Thokar Naa Tum Khaau,Yah Shikshaa Man Maahin Handaao || 1 ||"
       ]
     },
     {
@@ -33,8 +33,8 @@
         "बीच धार है अति दुखदाउ, तामें पड़कर ना दुख पाओ ॥२ ॥"
       ],
       "romanLines": [
-        "Saritaa Ke Hain Ubhay Kinaare, Ek Tir Par Chaliye Pyaare.",
-        "Bich Dhaar Hai Ati Dukhdaau, Taamen Parkar Naa Dukh Paao || 2 ||"
+        "Saritaa Ke Hain Ubhay Kinaare, Ek Teer Par Chaliye Pyaare.",
+        "Beech Dhaar Hai Ati Dukhdaau, Taamen Parkar Naa Dukh Paao || 2 ||"
       ]
     },
     {
@@ -55,24 +55,15 @@
         "कहे टेऊँ मन धर इक भाउ,विषय भोग तज जोग कमाओ ॥४ ॥"
       ],
       "romanLines": [
-        "Do Naari Kaa Kant Dukhaari, Do Gaj Bich Pare Dukh Bhaari.",
+        "Do Naari Kaa Kant Dukhaari, Do Gaj Beech Pare Dukh Bhaari.",
         "Kahe Teun Man Dhar Ik Bhaau,Vishay Bhog Taj Jog Kamaao || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ग््दठ"
-      ],
-      "romanLines": [
-        "Gdath"
       ]
     }
   ],
   "lyrics": [
     [
       "राह बीच जो खड़े रहोगे, ठोकर लगते दूख सहोगे ।",
-      "वृूथा ठोकर ना तुम खाउ,यह शिक्षा मन माहिं हण्डाओ ॥१ ॥"
+      "वृथा ठोकर ना तुम खाउ,यह शिक्षा मन माहिं हण्डाओ ॥१ ॥"
     ],
     [
       "सरिता के हैं उभय किनारे, एक तीर पर चलिये प्यारे ।",
@@ -85,30 +76,24 @@
     [
       "दो नारी का कन्त दुखारी, दो गज बीच पड़े दुख भारी ।",
       "कहे टेऊँ मन धर इक भाउ,विषय भोग तज जोग कमाओ ॥४ ॥"
-    ],
-    [
-      "ग््दठ"
     ]
   ],
   "romanLyrics": [
     [
-      "Raah Bich Jo Khare Rahoge, Thokar Lagte Dukh Sahoge.",
-      "Vriuthaa Thokar Naa Tum Khaau,Yah Shikshaa Man Maahin Handaao || 1 ||"
+      "Raah Beech Jo Khare Rahoge, Thokar Lagte Dukh Sahoge.",
+      "Vrithaa Thokar Naa Tum Khaau,Yah Shikshaa Man Maahin Handaao || 1 ||"
     ],
     [
-      "Saritaa Ke Hain Ubhay Kinaare, Ek Tir Par Chaliye Pyaare.",
-      "Bich Dhaar Hai Ati Dukhdaau, Taamen Parkar Naa Dukh Paao || 2 ||"
+      "Saritaa Ke Hain Ubhay Kinaare, Ek Teer Par Chaliye Pyaare.",
+      "Beech Dhaar Hai Ati Dukhdaau, Taamen Parkar Naa Dukh Paao || 2 ||"
     ],
     [
       "Do Kishti Par Jo Pag Dhartaa, Nishchay Jaano So Dub Martaa.",
       "Ik Kishti Par Dharke Paanu, Jald Paar Ho Jaan Bachaao || 3 ||"
     ],
     [
-      "Do Naari Kaa Kant Dukhaari, Do Gaj Bich Pare Dukh Bhaari.",
+      "Do Naari Kaa Kant Dukhaari, Do Gaj Beech Pare Dukh Bhaari.",
       "Kahe Teun Man Dhar Ik Bhaau,Vishay Bhog Taj Jog Kamaao || 4 ||"
-    ],
-    [
-      "Gdath"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 866,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 457",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

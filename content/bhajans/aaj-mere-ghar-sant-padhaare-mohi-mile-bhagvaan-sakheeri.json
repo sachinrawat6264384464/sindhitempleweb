@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0192",
+  "slug": "aaj-mere-ghar-sant-padhaare-mohi-mile-bhagvaan-sakheeri",
+  "categoryId": "raag-dhanaashri",
+  "categoryName": "राग धनाश्री",
+  "romanCategoryName": "Raag Dhanaashri",
+  "title": "आज मेरे घर सन्त पधारे, मोहि मिले भगवान सखीरी",
+  "romanTitle": "Aaj Mere Ghar Sant Padhaare, Mohi Mile Bhagvaan Sakheeri",
+  "firstLine": "Aaj Mere Ghar Sant Padhaare, Mohi Mile Bhagvaan Sakheeri (Tek).",
+  "heading": "।। राग धनाश्री भजन ।। १२ ।। १९२।।",
+  "tek": [
+    "आज मेरे घर सन्त पधारे, मोहि मिले भगवान सखीरी ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Aaj Mere Ghar Sant Padhaare, Mohi Mile Bhagvaan Sakheeri (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पर उपकारी धीरज धारी, पूर्ण पुरुष सुजान सखीरी ॥१ ॥"
+      ],
+      "romanLines": [
+        "Par Upkaari Dheeraj Dhaari, Poorn Purush Sujaan Sakheeri || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "निष्कामी निर्मोही निर्मल, निर्द्दोही निर्मान सखीरी ॥२ ॥"
+      ],
+      "romanLines": [
+        "Nishkaami Nirmohi Nirmal, Nirddohi Nirmaan Sakheeri || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सहनशील समदर्शी शीतल, सर्व सुखों की खान सखीरी ॥३ ॥"
+      ],
+      "romanLines": [
+        "Sahnasheel Samdarshi Sheetal, Sarv Sukhon Ki Khaan Sakheeri || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कृपा कर आये, ज्ञानवान गुणवान सखीरी ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Kripaa Kar Aaye, Gyaanvaan Gunvaan Sakheeri || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पर उपकारी धीरज धारी, पूर्ण पुरुष सुजान सखीरी ॥१ ॥"
+    ],
+    [
+      "निष्कामी निर्मोही निर्मल, निर्द्दोही निर्मान सखीरी ॥२ ॥"
+    ],
+    [
+      "सहनशील समदर्शी शीतल, सर्व सुखों की खान सखीरी ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ कृपा कर आये, ज्ञानवान गुणवान सखीरी ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Par Upkaari Dheeraj Dhaari, Poorn Purush Sujaan Sakheeri || 1 ||"
+    ],
+    [
+      "Nishkaami Nirmohi Nirmal, Nirddohi Nirmaan Sakheeri || 2 ||"
+    ],
+    [
+      "Sahnasheel Samdarshi Sheetal, Sarv Sukhon Ki Khaan Sakheeri || 3 ||"
+    ],
+    [
+      "Kahe Teun Kripaa Kar Aaye, Gyaanvaan Gunvaan Sakheeri || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "आज मेरे घर सन्त पधारे, मोहि मिले भगवान सखीरी",
+    "Aaj Mere Ghar Sant Padhaare, Mohi Mile Bhagvaan Sakheeri",
+    "राग धनाश्री भजन 12",
+    "Raag Dhanaashri Bhajan 12"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-dhanaashri",
+    "bhajan"
+  ],
+  "displayOrder": 12,
+  "overallOrder": 192,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 124",
+  "updatedAt": "2026-12-20"
+}

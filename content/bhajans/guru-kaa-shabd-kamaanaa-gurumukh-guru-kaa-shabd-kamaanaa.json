@@ -29,14 +29,12 @@
     {
       "verseNumber": 2,
       "lines": [
-        "ग्र्द्ठ",
         "शब्द गुरू का निशदिन सुमरे, नित निर्मल मन को कीजे ।",
         "तुम अमृत रस को पीजे, दुख आवागमन मिटाना ॥२ ॥"
       ],
       "romanLines": [
-        "Grdth",
-        "Shabd Guru Kaa Nishdin Sumre, Nit Nirmal Man Ko Kije.",
-        "Tum Amrit Ras Ko Pije, Dukh Aavaagman Mitaanaa || 2 ||"
+        "Shabd Guru Kaa Nishdin Sumre, Nit Nirmal Man Ko Keeje.",
+        "Tum Amrit Ras Ko Peeje, Dukh Aavaagaman Mitaanaa || 2 ||"
       ]
     },
     {
@@ -46,8 +44,8 @@
         "नहिं चौरासी में जावे, पुनि पावे पद निर्बाना ॥३ ॥"
       ],
       "romanLines": [
-        "Shabd Guru Kaa Jo Vichaare, So Sansaa Shram Mitaave.",
-        "Nahin Chauraasi Men Jaave, Puni Paave Pad Nirbaanaa || 3 ||"
+        "Shabd Guru Kaa Jo Veechaare, So Sansaa Shram Mitaave.",
+        "Nahin Chauraasi Mein Jaave, Puni Paave Pad Nirbaanaa || 3 ||"
       ]
     },
     {
@@ -57,8 +55,8 @@
         "सब पाप ताप हर लीजे, कर आतम घर स्थाना ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Jag Bandhan Tore, Guru Mantr Jaap Japije.",
-        "Sab Paap Taap Har Lije, Kar Aatam Ghar Sthaanaa || 4 ||"
+        "Kahe Teun Jag Bandhan Tore, Guru Mantra Jaap Japeeje.",
+        "Sab Paap Taap Har Leeje, Kar Aatam Ghar Sthaanaa || 4 ||"
       ]
     }
   ],
@@ -68,7 +66,6 @@
       "जो गुरु की सेव कमावे, तज तन मन का अभिमाना ॥१ ॥"
     ],
     [
-      "ग्र्द्ठ",
       "शब्द गुरू का निशदिन सुमरे, नित निर्मल मन को कीजे ।",
       "तुम अमृत रस को पीजे, दुख आवागमन मिटाना ॥२ ॥"
     ],
@@ -87,17 +84,16 @@
       "Jo Guru Ki Sev Kamaave, Taj Tan Man Kaa Abhimaanaa || 1 ||"
     ],
     [
-      "Grdth",
-      "Shabd Guru Kaa Nishdin Sumre, Nit Nirmal Man Ko Kije.",
-      "Tum Amrit Ras Ko Pije, Dukh Aavaagman Mitaanaa || 2 ||"
+      "Shabd Guru Kaa Nishdin Sumre, Nit Nirmal Man Ko Keeje.",
+      "Tum Amrit Ras Ko Peeje, Dukh Aavaagaman Mitaanaa || 2 ||"
     ],
     [
-      "Shabd Guru Kaa Jo Vichaare, So Sansaa Shram Mitaave.",
-      "Nahin Chauraasi Men Jaave, Puni Paave Pad Nirbaanaa || 3 ||"
+      "Shabd Guru Kaa Jo Veechaare, So Sansaa Shram Mitaave.",
+      "Nahin Chauraasi Mein Jaave, Puni Paave Pad Nirbaanaa || 3 ||"
     ],
     [
-      "Kahe Teun Jag Bandhan Tore, Guru Mantr Jaap Japije.",
-      "Sab Paap Taap Har Lije, Kar Aatam Ghar Sthaanaa || 4 ||"
+      "Kahe Teun Jag Bandhan Tore, Guru Mantra Jaap Japeeje.",
+      "Sab Paap Taap Har Leeje, Kar Aatam Ghar Sthaanaa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -116,5 +112,5 @@
   "overallOrder": 861,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 454",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

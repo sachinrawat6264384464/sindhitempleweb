@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Sadguru Miliyaa Pardaa Khuliyaa Ang Ang Phuliyaa Saaraa,",
-    "Pritam Pyaaraa (Tek)."
+    "Preetam Pyaaraa (Tek)."
   ],
   "verses": [
     {
@@ -43,11 +43,11 @@
       "verseNumber": 3,
       "lines": [
         "चित चेतन में निशदिन लागा, मनुवा मोह नींद से जागा ।",
-        "बुद्धि वेदान्त विचारा ॥ ।३े ॥"
+        "बुद्धि वेदान्त विचारा ॥३ ॥"
       ],
       "romanLines": [
-        "Chit Chetan Men Nishdin Laagaa, Manuvaa Moh Nind Se Jaagaa.",
-        "Buddhi Vedaant Vichaaraa || 3E ||"
+        "Chit Chetan Mein Nishdin Laagaa, Manuvaa Moh Neend Se Jaagaa.",
+        "Buddhi Vedaant Vichaaraa || 3 ||"
       ]
     },
     {
@@ -58,7 +58,7 @@
       ],
       "romanLines": [
         "Kahe Teun Ahan Brahvaasmi, Bhed Bhram Bhayaa Sab Bhasmi.",
-        "Jiv Brahm Nirdhaaraa || 4 ||"
+        "Jeev Brahm Nirdhaaraa || 4 ||"
       ]
     }
   ],
@@ -73,7 +73,7 @@
     ],
     [
       "चित चेतन में निशदिन लागा, मनुवा मोह नींद से जागा ।",
-      "बुद्धि वेदान्त विचारा ॥ ।३े ॥"
+      "बुद्धि वेदान्त विचारा ॥३ ॥"
     ],
     [
       "कहे टेऊँ अहं ब्रह्वास्मी, भेद भ्रम भया सब भस्मी ।",
@@ -90,12 +90,12 @@
       "Paayaa Aanand Apaaraa || 2 ||"
     ],
     [
-      "Chit Chetan Men Nishdin Laagaa, Manuvaa Moh Nind Se Jaagaa.",
-      "Buddhi Vedaant Vichaaraa || 3E ||"
+      "Chit Chetan Mein Nishdin Laagaa, Manuvaa Moh Neend Se Jaagaa.",
+      "Buddhi Vedaant Vichaaraa || 3 ||"
     ],
     [
       "Kahe Teun Ahan Brahvaasmi, Bhed Bhram Bhayaa Sab Bhasmi.",
-      "Jiv Brahm Nirdhaaraa || 4 ||"
+      "Jeev Brahm Nirdhaaraa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 497,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 278",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

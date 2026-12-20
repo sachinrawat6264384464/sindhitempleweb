@@ -27,7 +27,7 @@
       ],
       "romanLines": [
         "Paanv Pasaare Nindraa Maahin Saari Rain Guzaari.",
-        "Din Hone Par Bhi Tum Murkh Aankhen Naahin Ughaari.",
+        "Din Hone Par Bhi Tum Moorkh Aankhen Naahin Ughaari.",
         "Aankhen Ab Khol Khol, Raam Naam Bol Bol,",
         "Vatan Naa Visaar Le || 1 ||"
       ]
@@ -41,10 +41,10 @@
         "मन में विचार ले ॥२ ॥"
       ],
       "romanLines": [
-        "Manzil Dur Musaaphir Teri Aalas Ko Taj Dije.",
-        "Aur Bakhere Sarv Tyaage Apnaa Maarg Lije.",
+        "Manzil Door Musaaphir Teri Aalas Ko Taj Deeje.",
+        "Aur Bakhere Sarv Tyaage Apnaa Maarg Leeje.",
         "Apne Kah Joy Joy, Tere Nahin Soy Soy,",
-        "Man Men Vichaar Le || 2 ||"
+        "Man Mein Vichaar Le || 2 ||"
       ]
     },
     {
@@ -107,15 +107,15 @@
   "romanLyrics": [
     [
       "Paanv Pasaare Nindraa Maahin Saari Rain Guzaari.",
-      "Din Hone Par Bhi Tum Murkh Aankhen Naahin Ughaari.",
+      "Din Hone Par Bhi Tum Moorkh Aankhen Naahin Ughaari.",
       "Aankhen Ab Khol Khol, Raam Naam Bol Bol,",
       "Vatan Naa Visaar Le || 1 ||"
     ],
     [
-      "Manzil Dur Musaaphir Teri Aalas Ko Taj Dije.",
-      "Aur Bakhere Sarv Tyaage Apnaa Maarg Lije.",
+      "Manzil Door Musaaphir Teri Aalas Ko Taj Deeje.",
+      "Aur Bakhere Sarv Tyaage Apnaa Maarg Leeje.",
       "Apne Kah Joy Joy, Tere Nahin Soy Soy,",
-      "Man Men Vichaar Le || 2 ||"
+      "Man Mein Vichaar Le || 2 ||"
     ],
     [
       "Kete Aate Chal Chal Jaate Kiskaa Yah Na Thikaanaa.",
@@ -146,5 +146,5 @@
   "overallOrder": 588,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 320",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

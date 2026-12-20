@@ -4,16 +4,16 @@
   "categoryId": "raag-kohiyaari",
   "categoryName": "राग कोहियारी",
   "romanCategoryName": "Raag Kohiyaari",
-  "title": "सद्‌गुरु से ले योग युक्ति मैं,",
-  "romanTitle": "Sad‌Guru Se Le Yog Yukti Main,",
-  "firstLine": "Sad‌Guru Se Le Yog Yukti Main,",
+  "title": "सद्गुरु से ले योग युक्ति मैं,",
+  "romanTitle": "Sadguru Se Le Yog Yukti Main,",
+  "firstLine": "Sadguru Se Le Yog Yukti Main,",
   "heading": "।। राग कोह्यारी भजन ।। ३४ ।। ५१४।।",
   "tek": [
-    "सद्‌गुरु से ले योग युक्ति मैं,",
+    "सद्गुरु से ले योग युक्ति मैं,",
     "सहज समाधि लगाई, सुरति समाई ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sad‌Guru Se Le Yog Yukti Main,",
+    "Sadguru Se Le Yog Yukti Main,",
     "Sahaj Samaadhi Lagaai, Surti Samaai (Tek)."
   ],
   "verses": [
@@ -32,7 +32,7 @@
         "पीकर प्याला प्रेम अगम का, अनुभव ज्योति जगाई ॥२ ॥"
       ],
       "romanLines": [
-        "Pikar Pyaalaa Prem Agam Kaa, Anubhav Jyoti Jagaai || 2 ||"
+        "Peekar Pyaalaa Prem Agam Kaa, Anubhav Jyoti Jagaai || 2 ||"
       ]
     },
     {
@@ -73,7 +73,7 @@
       "Shvaas Shvaas Se Saar Shabd Ke, Sumran Se Linv Laai || 1 ||"
     ],
     [
-      "Pikar Pyaalaa Prem Agam Kaa, Anubhav Jyoti Jagaai || 2 ||"
+      "Peekar Pyaalaa Prem Agam Kaa, Anubhav Jyoti Jagaai || 2 ||"
     ],
     [
       "Desh Dayal Se Aage Chalkar, Amraapuri Basaai || 3 ||"
@@ -83,8 +83,8 @@
     ]
   ],
   "alternateSpellings": [
-    "सद्‌गुरु से ले योग युक्ति मैं,",
-    "Sad‌Guru Se Le Yog Yukti Main,",
+    "सद्गुरु से ले योग युक्ति मैं,",
+    "Sadguru Se Le Yog Yukti Main,",
     "राग कोहियारी भजन 34",
     "Raag Kohiyaari Bhajan 34"
   ],
@@ -98,5 +98,5 @@
   "overallOrder": 513,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 284",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -19,22 +19,22 @@
       "verseNumber": 1,
       "lines": [
         "श्रद्धा से गुरु मन्त्र सुमरो, भारी भव सागर से उधरो ।",
-        "गुरु बिन जानो जन्म असारा ॥8 ॥"
+        "गुरु बिन जानो जन्म असारा ॥१ ॥"
       ],
       "romanLines": [
-        "Shraddhaa Se Guru Mantr Sumro, Bhaari Bhav Saagar Se Udhro.",
-        "Guru Bin Jaano Janm Asaaraa || 8 ||"
+        "Shraddhaa Se Guru Mantra Sumro, Bhaari Bhav Saagar Se Udhro.",
+        "Guru Bin Jaano Janm Asaaraa || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "सत्‌गुरु माया चलन न देती, कण्टक डारे हरि मग केती ।",
+        "सत्गुरु माया चलन न देती, कण्टक डारे हरि मग केती ।",
         "किस विधि देखूं हरि दर्बारा ॥२ ॥"
       ],
       "romanLines": [
-        "Sat‌Guru Maayaa Chalan Na Deti, Kantak Daare Hari Mag Keti.",
-        "Kis Vidhi Dekhun Hari Darbaaraa || 2 ||"
+        "Satguru Maayaa Chalan Na Deti, Kantak Daare Hari Mag Keti.",
+        "Kis Vidhi Dekhoon Hari Darbaaraa || 2 ||"
       ]
     },
     {
@@ -44,8 +44,8 @@
         "इस विधि होवे हरि दीदारा ॥३ ॥"
       ],
       "romanLines": [
-        "Avichal Hari Ki Bhakti Kije, Aur Taraph Naa Drishti Dije.",
-        "Is Vidhi Hove Hari Didaaraa || 3 ||"
+        "Avichal Hari Ki Bhakti Keeje, Aur Taraph Naa Drishti Deeje.",
+        "Is Vidhi Hove Hari Deedaaraa || 3 ||"
       ]
     },
     {
@@ -63,10 +63,10 @@
   "lyrics": [
     [
       "श्रद्धा से गुरु मन्त्र सुमरो, भारी भव सागर से उधरो ।",
-      "गुरु बिन जानो जन्म असारा ॥8 ॥"
+      "गुरु बिन जानो जन्म असारा ॥१ ॥"
     ],
     [
-      "सत्‌गुरु माया चलन न देती, कण्टक डारे हरि मग केती ।",
+      "सत्गुरु माया चलन न देती, कण्टक डारे हरि मग केती ।",
       "किस विधि देखूं हरि दर्बारा ॥२ ॥"
     ],
     [
@@ -80,16 +80,16 @@
   ],
   "romanLyrics": [
     [
-      "Shraddhaa Se Guru Mantr Sumro, Bhaari Bhav Saagar Se Udhro.",
-      "Guru Bin Jaano Janm Asaaraa || 8 ||"
+      "Shraddhaa Se Guru Mantra Sumro, Bhaari Bhav Saagar Se Udhro.",
+      "Guru Bin Jaano Janm Asaaraa || 1 ||"
     ],
     [
-      "Sat‌Guru Maayaa Chalan Na Deti, Kantak Daare Hari Mag Keti.",
-      "Kis Vidhi Dekhun Hari Darbaaraa || 2 ||"
+      "Satguru Maayaa Chalan Na Deti, Kantak Daare Hari Mag Keti.",
+      "Kis Vidhi Dekhoon Hari Darbaaraa || 2 ||"
     ],
     [
-      "Avichal Hari Ki Bhakti Kije, Aur Taraph Naa Drishti Dije.",
-      "Is Vidhi Hove Hari Didaaraa || 3 ||"
+      "Avichal Hari Ki Bhakti Keeje, Aur Taraph Naa Drishti Deeje.",
+      "Is Vidhi Hove Hari Deedaaraa || 3 ||"
     ],
     [
       "Kahe Teun Guru Kahiye Yukti, Kaise Praapt Ho Hari Bhakto.",
@@ -112,5 +112,5 @@
   "overallOrder": 517,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 286",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -23,7 +23,7 @@
       ],
       "romanLines": [
         "Paap Karan Se Dukh Milat Bahu, Paapi Kahe Sab Koi.",
-        "Shukar Kukar Joni Paavat, Taanse Tum Hat Jaao || 1 ||"
+        "Shookar Kookar Joni Paavat, Taanse Tum Hat Jaao || 1 ||"
       ]
     },
     {
@@ -33,8 +33,8 @@
         "मगर काल की फास न टूटे, तामें चीत न लाओ ॥२ ॥"
       ],
       "romanLines": [
-        "Karm Sakaami Se Sukh Sampati, Kirti Jag Men Hove.",
-        "Magar Kaal Ki Phaas Na Tute, Taamen Chit Na Laao || 2 ||"
+        "Karm Sakaami Se Sukh Sampati, Keerti Jag Mein Hove.",
+        "Magar Kaal Ki Phaas Na Toote, Taamen Cheet Na Laao || 2 ||"
       ]
     },
     {
@@ -44,7 +44,7 @@
         "सर्व वासना क्षय हो जांसे, तांसे नेह लगाओ ॥३ ॥"
       ],
       "romanLines": [
-        "Karm Akaami Se Buddhi Nirmal, Hove Aatam Jnyaanaa.",
+        "Karm Akaami Se Buddhi Nirmal, Hove Aatam Gyaanaa.",
         "Sarv Vaasnaa Kshay Ho Jaanse, Taanse Neh Lagaao || 3 ||"
       ]
     },
@@ -57,15 +57,6 @@
       "romanLines": [
         "Ahantaa Mamtaa Tajkar Hardam, Karm Akaami Kariye.",
         "Kahe Teun Hari Arpan Karke, Sahje Brahmaa Samaao || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ग््ठ"
-      ],
-      "romanLines": [
-        "Gth"
       ]
     }
   ],
@@ -85,30 +76,24 @@
     [
       "अहंता ममता तजकर हरदम, कर्म अकामी करिये ।",
       "कहे टेऊँ हरि अर्पण करके, सहजे ब्रह्मा समाओ ॥४ ॥"
-    ],
-    [
-      "ग््ठ"
     ]
   ],
   "romanLyrics": [
     [
       "Paap Karan Se Dukh Milat Bahu, Paapi Kahe Sab Koi.",
-      "Shukar Kukar Joni Paavat, Taanse Tum Hat Jaao || 1 ||"
+      "Shookar Kookar Joni Paavat, Taanse Tum Hat Jaao || 1 ||"
     ],
     [
-      "Karm Sakaami Se Sukh Sampati, Kirti Jag Men Hove.",
-      "Magar Kaal Ki Phaas Na Tute, Taamen Chit Na Laao || 2 ||"
+      "Karm Sakaami Se Sukh Sampati, Keerti Jag Mein Hove.",
+      "Magar Kaal Ki Phaas Na Toote, Taamen Cheet Na Laao || 2 ||"
     ],
     [
-      "Karm Akaami Se Buddhi Nirmal, Hove Aatam Jnyaanaa.",
+      "Karm Akaami Se Buddhi Nirmal, Hove Aatam Gyaanaa.",
       "Sarv Vaasnaa Kshay Ho Jaanse, Taanse Neh Lagaao || 3 ||"
     ],
     [
       "Ahantaa Mamtaa Tajkar Hardam, Karm Akaami Kariye.",
       "Kahe Teun Hari Arpan Karke, Sahje Brahmaa Samaao || 4 ||"
-    ],
-    [
-      "Gth"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 273,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 167",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

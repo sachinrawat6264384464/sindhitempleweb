@@ -1,0 +1,97 @@
+{
+  "id": "bhajan-0033",
+  "slug": "paarbrahm-hai-agam-agochar-saakshi-svayan-prakaashi",
+  "categoryId": "raag-prabhaati",
+  "categoryName": "राग प्रभाती",
+  "romanCategoryName": "Raag Prabhaati",
+  "title": "पारब्रह्म है अगम अगोचर , साक्षी स्वयं प्रकाशी",
+  "romanTitle": "Paarbrahm Hai Agam Agochar, Saakshi Svayan Prakaashi",
+  "firstLine": "Paarbrahm Hai Agam Agochar, Saakshi Svayan Prakaashi (Tek).",
+  "heading": "।। राग प्रभाती भजन ॥।। १ ।। ३३",
+  "tek": [
+    "पारब्रह्म है अगम अगोचर , साक्षी स्वयं प्रकाशी ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Paarbrahm Hai Agam Agochar, Saakshi Svayan Prakaashi (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "नाना विधि जग माहिं रचाई, अदूभुत जोनि चुरासी ।",
+        "तामें रहता आप व्यापक, अलख पुरुष अविनाशी ॥१ ॥"
+      ],
+      "romanLines": [
+        "Naanaa Vidhi Jag Maahin Rachaai, Adoobhut Joni Churaasi.",
+        "Taamen Rahtaa Aap Vyaapak, Alakh Purush Avinaashi || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ब्रह्मा विष्णू शंकर गणपति, यती सती संन्यासी ।",
+        "गाय गाय तिहँ पार न पावत, सर्व मौन रह जासी ॥२ ॥"
+      ],
+      "romanLines": [
+        "Brahmaa Vishnu Shankar Ganpati, Yati Sati Sannyaasi.",
+        "Gaay Gaay Tihan Paar Na Paavat, Sarv Maun Rah Jaasi || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ सो मंगल दाता, दुःख भञ्जन सुख रासी ।",
+        "जो तिस ध्यावै मुक्ती पावै, टूटे तां यम फासी ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun So Mangal Daataa, Dukh Bhanjan Sukh Raasi.",
+        "Jo Tis Dhyaavai Mukti Paavai, Toote Taan Yam Phaasi || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "नाना विधि जग माहिं रचाई, अदूभुत जोनि चुरासी ।",
+      "तामें रहता आप व्यापक, अलख पुरुष अविनाशी ॥१ ॥"
+    ],
+    [
+      "ब्रह्मा विष्णू शंकर गणपति, यती सती संन्यासी ।",
+      "गाय गाय तिहँ पार न पावत, सर्व मौन रह जासी ॥२ ॥"
+    ],
+    [
+      "कहे टेऊँ सो मंगल दाता, दुःख भञ्जन सुख रासी ।",
+      "जो तिस ध्यावै मुक्ती पावै, टूटे तां यम फासी ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Naanaa Vidhi Jag Maahin Rachaai, Adoobhut Joni Churaasi.",
+      "Taamen Rahtaa Aap Vyaapak, Alakh Purush Avinaashi || 1 ||"
+    ],
+    [
+      "Brahmaa Vishnu Shankar Ganpati, Yati Sati Sannyaasi.",
+      "Gaay Gaay Tihan Paar Na Paavat, Sarv Maun Rah Jaasi || 2 ||"
+    ],
+    [
+      "Kahe Teun So Mangal Daataa, Dukh Bhanjan Sukh Raasi.",
+      "Jo Tis Dhyaavai Mukti Paavai, Toote Taan Yam Phaasi || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "पारब्रह्म है अगम अगोचर , साक्षी स्वयं प्रकाशी",
+    "Paarbrahm Hai Agam Agochar, Saakshi Svayan Prakaashi",
+    "राग प्रभाती भजन 1",
+    "Raag Prabhaati Bhajan 1"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-prabhaati",
+    "bhajan"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 33,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 42",
+  "updatedAt": "2026-12-20"
+}

@@ -34,18 +34,18 @@
       ],
       "romanLines": [
         "Jab Duhshaasan Dropdaa Tan Nagan Karne Ko Lagaa.",
-        "Shyaam Sharni Se Bhaye Tab, Taahin Chir Apaar Ji || 2 ||"
+        "Shyaam Sharni Se Bhaye Tab, Taahin Cheer Apaar Ji || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
         "बाज़ तरु पर बधिक नीचे तीतर बैठा बीच में ।",
-        "सांप से दोनों मरे लव, बचा हरि आधार जी ॥ ३े ॥"
+        "सांप से दोनों मरे लव, बचा हरि आधार जी ॥३ ॥"
       ],
       "romanLines": [
-        "Baaz Taru Par Badhik Niche Titar Baithaa Bich Men.",
-        "Saanp Se Donon Mare Lav, Bachaa Hari Aadhaar Ji || 3E ||"
+        "Baaz Taru Par Badhik Neeche Teetar Baithaa Beech Mein.",
+        "Saanp Se Donon Mare Lav, Bachaa Hari Aadhaar Ji || 3 ||"
       ]
     },
     {
@@ -55,17 +55,8 @@
         "कहत टेऊँ लोक तीनों, तां करत सत्कार जी ॥४ ॥"
       ],
       "romanLines": [
-        "Raam Ki Jin Ot Lini Dukh Naa Tin Paaiyaa.",
-        "Kahat Teun Lok Tinon, Taan Karat Satkaar Ji || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द्य"
-      ],
-      "romanLines": [
-        "Dy"
+        "Raam Ki Jin Ot Leeni Dukh Naa Tin Paaiyaa.",
+        "Kahat Teun Lok Teenon, Taan Karat Satkaar Ji || 4 ||"
       ]
     }
   ],
@@ -80,14 +71,11 @@
     ],
     [
       "बाज़ तरु पर बधिक नीचे तीतर बैठा बीच में ।",
-      "सांप से दोनों मरे लव, बचा हरि आधार जी ॥ ३े ॥"
+      "सांप से दोनों मरे लव, बचा हरि आधार जी ॥३ ॥"
     ],
     [
       "राम की जिन ओट लीनी दूख ना तिन पाइया ।",
       "कहत टेऊँ लोक तीनों, तां करत सत्कार जी ॥४ ॥"
-    ],
-    [
-      "द्य"
     ]
   ],
   "romanLyrics": [
@@ -97,18 +85,15 @@
     ],
     [
       "Jab Duhshaasan Dropdaa Tan Nagan Karne Ko Lagaa.",
-      "Shyaam Sharni Se Bhaye Tab, Taahin Chir Apaar Ji || 2 ||"
+      "Shyaam Sharni Se Bhaye Tab, Taahin Cheer Apaar Ji || 2 ||"
     ],
     [
-      "Baaz Taru Par Badhik Niche Titar Baithaa Bich Men.",
-      "Saanp Se Donon Mare Lav, Bachaa Hari Aadhaar Ji || 3E ||"
+      "Baaz Taru Par Badhik Neeche Teetar Baithaa Beech Mein.",
+      "Saanp Se Donon Mare Lav, Bachaa Hari Aadhaar Ji || 3 ||"
     ],
     [
-      "Raam Ki Jin Ot Lini Dukh Naa Tin Paaiyaa.",
-      "Kahat Teun Lok Tinon, Taan Karat Satkaar Ji || 4 ||"
-    ],
-    [
-      "Dy"
+      "Raam Ki Jin Ot Leeni Dukh Naa Tin Paaiyaa.",
+      "Kahat Teun Lok Teenon, Taan Karat Satkaar Ji || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 178,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 118",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

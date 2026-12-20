@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0654",
+  "slug": "sadguru-shabd-sunaao-dikhaao-mainnoon-darshan-aapnaa",
+  "categoryId": "raag-pahaari",
+  "categoryName": "राग पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "सद्गुरु शब्द सुनाओ, दिखाओ मैंनूं दर्शन आपना",
+  "romanTitle": "Sadguru Shabd Sunaao, Dikhaao Mainnoon Darshan Aapnaa",
+  "firstLine": "Sadguru Shabd Sunaao, Dikhaao Mainnoon Darshan Aapnaa (Tek).",
+  "heading": "।। राग पहाड़ी भजन ।। ७ ।। ६५५।।",
+  "tek": [
+    "सद्गुरु शब्द सुनाओ, दिखाओ मैंनूं दर्शन आपना ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Sadguru Shabd Sunaao, Dikhaao Mainnoon Darshan Aapnaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मैं हूं बालक सदूगुरु तेरा, तुमहो मात पिता गुरु मेरा ।",
+        "सिर पर हाथ झुलाओ ॥१ ॥"
+      ],
+      "romanLines": [
+        "Main Hoon Baalak Sadooguru Teraa, Tumho Maat Pitaa Guru Meraa.",
+        "Sir Par Haath Jhulaao || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मैं हूं मू्ख मूृण्ड अज्ञानी, तुमहों पूर्ण ब्रह्म ज्ञानी ।",
+        "ब्रह्म का ज्ञान बताओ ॥२ ॥"
+      ],
+      "romanLines": [
+        "Main Hoon Mookh Moorind Agyaani, Tumhon Poorn Brahm Gyaani.",
+        "Brahm Kaa Gyaan Bataao || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मैं हूं मंगता मांगनहारा, तुमहो दाता देवनहारा ।",
+        "भक्ती दान दिलाओ ॥३ ॥"
+      ],
+      "romanLines": [
+        "Main Hoon Mangtaa Maanganhaaraa, Tumho Daataa Devanhaaraa.",
+        "Bhakti Daan Dilaao || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कर जोड़ अरदासा, तव दर्शन की बहुत प्यासा ।",
+        "मन की प्यास बुझाओ ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Jor Ardaasaa, Tav Darshan Ki Bahut Pyaasaa.",
+        "Man Ki Pyaas Bujhaao || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मैं हूं बालक सदूगुरु तेरा, तुमहो मात पिता गुरु मेरा ।",
+      "सिर पर हाथ झुलाओ ॥१ ॥"
+    ],
+    [
+      "मैं हूं मू्ख मूृण्ड अज्ञानी, तुमहों पूर्ण ब्रह्म ज्ञानी ।",
+      "ब्रह्म का ज्ञान बताओ ॥२ ॥"
+    ],
+    [
+      "मैं हूं मंगता मांगनहारा, तुमहो दाता देवनहारा ।",
+      "भक्ती दान दिलाओ ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ कर जोड़ अरदासा, तव दर्शन की बहुत प्यासा ।",
+      "मन की प्यास बुझाओ ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Main Hoon Baalak Sadooguru Teraa, Tumho Maat Pitaa Guru Meraa.",
+      "Sir Par Haath Jhulaao || 1 ||"
+    ],
+    [
+      "Main Hoon Mookh Moorind Agyaani, Tumhon Poorn Brahm Gyaani.",
+      "Brahm Kaa Gyaan Bataao || 2 ||"
+    ],
+    [
+      "Main Hoon Mangtaa Maanganhaaraa, Tumho Daataa Devanhaaraa.",
+      "Bhakti Daan Dilaao || 3 ||"
+    ],
+    [
+      "Kahe Teun Kar Jor Ardaasaa, Tav Darshan Ki Bahut Pyaasaa.",
+      "Man Ki Pyaas Bujhaao || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सद्गुरु शब्द सुनाओ, दिखाओ मैंनूं दर्शन आपना",
+    "Sadguru Shabd Sunaao, Dikhaao Mainnoon Darshan Aapnaa",
+    "राग पहाड़ी भजन 7",
+    "Raag Pahaari Bhajan 7"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pahaari",
+    "bhajan"
+  ],
+  "displayOrder": 7,
+  "overallOrder": 654,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 349",
+  "updatedAt": "2026-12-20"
+}

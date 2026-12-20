@@ -30,24 +30,22 @@
       "verseNumber": 2,
       "lines": [
         "पूरण पुरुष अनादि अरूपा, अस्ति भाति पुनि प्रिय स्वरूपा ।",
-        "सत्‌ चित्‌ आनन्द रासी ॥२ ॥"
+        "सत् चित् आनन्द रासी ॥२ ॥"
       ],
       "romanLines": [
-        "Puran Purush Anaadi Arupaa, Asti Bhaati Puni Priy Svarupaa.",
-        "Sat‌ Chit‌ Aanand Raasi || 2 ||"
+        "Pooran Purush Anaadi Aroopaa, Asti Bhaati Puni Priy Svaroopaa.",
+        "Sat Chit Aanand Raasi || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "उ्ठह",
         "सर्व व्यापक अखण्ड अडोला,अचल अमल है अतुल अतोला ।",
         "सूक्ष्म सर्व निवासी ॥३ ॥"
       ],
       "romanLines": [
-        "Uthah",
         "Sarv Vyaapak Akhand Adolaa,Achal Amal Hai Atul Atolaa.",
-        "Sukshm Sarv Nivaasi || 3 ||"
+        "Sookshm Sarv Nivaasi || 3 ||"
       ]
     },
     {
@@ -69,10 +67,9 @@
     ],
     [
       "पूरण पुरुष अनादि अरूपा, अस्ति भाति पुनि प्रिय स्वरूपा ।",
-      "सत्‌ चित्‌ आनन्द रासी ॥२ ॥"
+      "सत् चित् आनन्द रासी ॥२ ॥"
     ],
     [
-      "उ्ठह",
       "सर्व व्यापक अखण्ड अडोला,अचल अमल है अतुल अतोला ।",
       "सूक्ष्म सर्व निवासी ॥३ ॥"
     ],
@@ -87,13 +84,12 @@
       "Chidughan Chiduaakaasi || 1 ||"
     ],
     [
-      "Puran Purush Anaadi Arupaa, Asti Bhaati Puni Priy Svarupaa.",
-      "Sat‌ Chit‌ Aanand Raasi || 2 ||"
+      "Pooran Purush Anaadi Aroopaa, Asti Bhaati Puni Priy Svaroopaa.",
+      "Sat Chit Aanand Raasi || 2 ||"
     ],
     [
-      "Uthah",
       "Sarv Vyaapak Akhand Adolaa,Achal Amal Hai Atul Atolaa.",
-      "Sukshm Sarv Nivaasi || 3 ||"
+      "Sookshm Sarv Nivaasi || 3 ||"
     ],
     [
       "Kahe Teun Jab Guru Samjhaayaa, Aisaa Aatm Tab Main Paayaa.",
@@ -116,5 +112,5 @@
   "overallOrder": 616,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 330",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -22,8 +22,8 @@
         "मीठी लागी माया ॥१ ॥"
       ],
       "romanLines": [
-        "Maat Garbh Men Kar Ikraaraa, Baahar Niksaa Naam Bisaaraa.",
-        "Mithi Laagi Maayaa || 1 ||"
+        "Maat Garbh Mein Kar Ikraaraa, Baahar Niksaa Naam Bisaaraa.",
+        "Meethi Laagi Maayaa || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "सोच बिना दुख पाया ॥२ ॥"
       ],
       "romanLines": [
-        "Baalaapan Khelan Men Khoyaa, Kabhun Hasiyaa Kabhun Royaa.",
+        "Baalaapan Khelan Mein Khoyaa, Kabhoon Hasiyaa Kabhoon Royaa.",
         "Soch Binaa Dukh Paayaa || 2 ||"
       ]
     },
@@ -44,7 +44,7 @@
         "कर्म न नेक कमाया ॥३ ॥"
       ],
       "romanLines": [
-        "Joban Men Priy Laagi Naari, Taan Hit Paap Kiyaa Bahu Bhaari.",
+        "Joban Mein Priy Laagi Naari, Taan Hit Paap Kiyaa Bahu Bhaari.",
         "Karm Na Nek Kamaayaa || 3 ||"
       ]
     },
@@ -55,7 +55,7 @@
         "बहुता लोभ बढ़ाया ॥४ ॥"
       ],
       "romanLines": [
-        "Burhaapan Men Hoy Adhinaa, Kahe Teun Hari Bhajan Na Kinaa.",
+        "Boorhaapan Mein Hoy Adheenaa, Kahe Teun Hari Bhajan Na Keenaa.",
         "Bahutaa Lobh Barhaayaa || 4 ||"
       ]
     }
@@ -80,19 +80,19 @@
   ],
   "romanLyrics": [
     [
-      "Maat Garbh Men Kar Ikraaraa, Baahar Niksaa Naam Bisaaraa.",
-      "Mithi Laagi Maayaa || 1 ||"
+      "Maat Garbh Mein Kar Ikraaraa, Baahar Niksaa Naam Bisaaraa.",
+      "Meethi Laagi Maayaa || 1 ||"
     ],
     [
-      "Baalaapan Khelan Men Khoyaa, Kabhun Hasiyaa Kabhun Royaa.",
+      "Baalaapan Khelan Mein Khoyaa, Kabhoon Hasiyaa Kabhoon Royaa.",
       "Soch Binaa Dukh Paayaa || 2 ||"
     ],
     [
-      "Joban Men Priy Laagi Naari, Taan Hit Paap Kiyaa Bahu Bhaari.",
+      "Joban Mein Priy Laagi Naari, Taan Hit Paap Kiyaa Bahu Bhaari.",
       "Karm Na Nek Kamaayaa || 3 ||"
     ],
     [
-      "Burhaapan Men Hoy Adhinaa, Kahe Teun Hari Bhajan Na Kinaa.",
+      "Boorhaapan Mein Hoy Adheenaa, Kahe Teun Hari Bhajan Na Keenaa.",
       "Bahutaa Lobh Barhaayaa || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 729,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 388",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

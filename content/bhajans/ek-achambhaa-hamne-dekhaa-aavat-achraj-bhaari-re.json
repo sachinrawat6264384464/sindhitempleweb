@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Ek Achambhaa Hamne Dekhaa, Aavat Achraj Bhaari Re.",
-    "Maat Pitaa Ko Sut Ne Janiyaa, Jaayaa Put Kunvaari Re (Tek)."
+    "Maat Pitaa Ko Sut Ne Janiyaa, Jaayaa Poot Kunvaari Re (Tek)."
   ],
   "verses": [
     {
@@ -24,7 +24,7 @@
         "तासु नगर इक धाम न देखा, रहत बहुत नर नारी रे ॥१ ॥"
       ],
       "romanLines": [
-        "Ek Nagar Bhumi Bin Dekhaa, Jaamen Rang Apaari Re.",
+        "Ek Nagar Bhoomi Bin Dekhaa, Jaamen Rang Apaari Re.",
         "Taasu Nagar Ik Dhaam Na Dekhaa, Rahat Bahut Nar Naari Re || 1 ||"
       ]
     },
@@ -35,8 +35,8 @@
         "पकड़ बाज को चिड़िया मारा, मारी मूस मंझारी रे ॥२ ॥"
       ],
       "romanLines": [
-        "Ajaa Kasaai Ko Gahi Maaraa, Chhuri Sis Taan Daari Re.",
-        "Pakar Baaj Ko Chiriyaa Maaraa, Maari Mus Manjhaari Re || 2 ||"
+        "Ajaa Kasaai Ko Gahi Maaraa, Chhuri Sees Taan Daari Re.",
+        "Pakar Baaj Ko Chiriyaa Maaraa, Maari Moos Manjhaari Re || 2 ||"
       ]
     },
     {
@@ -46,7 +46,7 @@
         "पानी बिन इक नौका चलती, अग्नी जारत वारी रे ॥३ ॥"
       ],
       "romanLines": [
-        "Paahan Tarte Paani Maahin, Tunbaa Dubat Dhaari Re.",
+        "Paahan Tarte Paani Maahin, Toonbaa Doobat Dhaari Re.",
         "Paani Bin Ik Naukaa Chalti, Agni Jaarat Vaari Re || 3 ||"
       ]
     },
@@ -57,8 +57,8 @@
         "अन्धा देखहिं बहुरा सुनहैं, गूंगे बात उच्चारी रे ॥४ ॥"
       ],
       "romanLines": [
-        "Pinglaa Parvat Upar Charhiyaa, Thunth Bajaavat Taari Re.",
-        "Andhaa Dekhhin Bahuraa Sunhain, Gunge Baat Uchchaari Re || 4 ||"
+        "Pinglaa Parvat Oopar Charhiyaa, Thoonth Bajaavat Taari Re.",
+        "Andhaa Dekhhin Bahuraa Sunhain, Goonge Baat Uchchaari Re || 4 ||"
       ]
     },
     {
@@ -97,20 +97,20 @@
   ],
   "romanLyrics": [
     [
-      "Ek Nagar Bhumi Bin Dekhaa, Jaamen Rang Apaari Re.",
+      "Ek Nagar Bhoomi Bin Dekhaa, Jaamen Rang Apaari Re.",
       "Taasu Nagar Ik Dhaam Na Dekhaa, Rahat Bahut Nar Naari Re || 1 ||"
     ],
     [
-      "Ajaa Kasaai Ko Gahi Maaraa, Chhuri Sis Taan Daari Re.",
-      "Pakar Baaj Ko Chiriyaa Maaraa, Maari Mus Manjhaari Re || 2 ||"
+      "Ajaa Kasaai Ko Gahi Maaraa, Chhuri Sees Taan Daari Re.",
+      "Pakar Baaj Ko Chiriyaa Maaraa, Maari Moos Manjhaari Re || 2 ||"
     ],
     [
-      "Paahan Tarte Paani Maahin, Tunbaa Dubat Dhaari Re.",
+      "Paahan Tarte Paani Maahin, Toonbaa Doobat Dhaari Re.",
       "Paani Bin Ik Naukaa Chalti, Agni Jaarat Vaari Re || 3 ||"
     ],
     [
-      "Pinglaa Parvat Upar Charhiyaa, Thunth Bajaavat Taari Re.",
-      "Andhaa Dekhhin Bahuraa Sunhain, Gunge Baat Uchchaari Re || 4 ||"
+      "Pinglaa Parvat Oopar Charhiyaa, Thoonth Bajaavat Taari Re.",
+      "Andhaa Dekhhin Bahuraa Sunhain, Goonge Baat Uchchaari Re || 4 ||"
     ],
     [
       "Arth Isi Kaa Jo Jan Jaane, So Vidvaan Vichaari Re.",
@@ -133,5 +133,5 @@
   "overallOrder": 319,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 191",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

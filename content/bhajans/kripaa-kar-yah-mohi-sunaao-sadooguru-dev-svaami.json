@@ -1,0 +1,96 @@
+{
+  "id": "bhajan-0243",
+  "slug": "kripaa-kar-yah-mohi-sunaao-sadooguru-dev-svaami",
+  "categoryId": "raag-bhairvi",
+  "categoryName": "राग भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "कृपा कर यह मोहि सुनाओ, सदूगुरु देव स्वामी",
+  "romanTitle": "Kripaa Kar Yah Mohi Sunaao, Sadooguru Dev Svaami",
+  "firstLine": "Kripaa Kar Yah Mohi Sunaao, Sadooguru Dev Svaami.",
+  "heading": "।। राग भैरवी भजन ।। २८ ।। २४३।।",
+  "tek": [
+    "कृपा कर यह मोहि सुनाओ, सदूगुरु देव स्वामी ।",
+    "कहं रहता है कैसे मिलता, प्रभू अन्तर्यामी ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Kripaa Kar Yah Mohi Sunaao, Sadooguru Dev Svaami.",
+    "Kahan Rahtaa Hai Kaise Miltaa, Prabhu Antaryaami (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "उत्तर इसी का सावधान हो सुन हे शिष्य सुचाली ।",
+        "ज्यों मेंदी के पात पात में रहती है नित लाली ।",
+        "तेल तिलों में घृत दूध में मीठा इंख रसाली ।",
+        "त्यों घट घट में रम रहिया है पूरण पारगामी ॥१ ॥"
+      ],
+      "romanLines": [
+        "Uttar Isi Kaa Saavdhaan Ho Sun He Shishya Suchaali.",
+        "Jyon Mendi Ke Paat Paat Mein Rahti Hai Nit Laali.",
+        "Tel Tilon Mein Ghrit Doodh Mein Meethaa Inkh Rasaali.",
+        "Tyon Ghat Ghat Mein Ram Rahiyaa Hai Pooran Paargaami || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कहे टेऊँ जो प्रेम सचे से जहँ जहँ सुमरन करता ।",
+        "तहूँ तहँ प्रकट हो कर तिसको दर्शन दे दुख हरता ।",
+        "भाव भक्ति का भगवत भूखा और न मन में धरता ।",
+        "तांते प्रेम करो तुम हरि से जग की छोड़ गुलामी ॥२ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Jo Prem Sache Se Jahan Jahan Sumran Kartaa.",
+        "Tahoon Tahan Prakat Ho Kar Tisko Darshan De Dukh Hartaa.",
+        "Bhaav Bhakti Kaa Bhagvat Bhookhaa Aur Na Man Mein Dhartaa.",
+        "Taante Prem Karo Tum Hari Se Jag Ki Chhor Gulaami || 2 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "उत्तर इसी का सावधान हो सुन हे शिष्य सुचाली ।",
+      "ज्यों मेंदी के पात पात में रहती है नित लाली ।",
+      "तेल तिलों में घृत दूध में मीठा इंख रसाली ।",
+      "त्यों घट घट में रम रहिया है पूरण पारगामी ॥१ ॥"
+    ],
+    [
+      "कहे टेऊँ जो प्रेम सचे से जहँ जहँ सुमरन करता ।",
+      "तहूँ तहँ प्रकट हो कर तिसको दर्शन दे दुख हरता ।",
+      "भाव भक्ति का भगवत भूखा और न मन में धरता ।",
+      "तांते प्रेम करो तुम हरि से जग की छोड़ गुलामी ॥२ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Uttar Isi Kaa Saavdhaan Ho Sun He Shishya Suchaali.",
+      "Jyon Mendi Ke Paat Paat Mein Rahti Hai Nit Laali.",
+      "Tel Tilon Mein Ghrit Doodh Mein Meethaa Inkh Rasaali.",
+      "Tyon Ghat Ghat Mein Ram Rahiyaa Hai Pooran Paargaami || 1 ||"
+    ],
+    [
+      "Kahe Teun Jo Prem Sache Se Jahan Jahan Sumran Kartaa.",
+      "Tahoon Tahan Prakat Ho Kar Tisko Darshan De Dukh Hartaa.",
+      "Bhaav Bhakti Kaa Bhagvat Bhookhaa Aur Na Man Mein Dhartaa.",
+      "Taante Prem Karo Tum Hari Se Jag Ki Chhor Gulaami || 2 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "कृपा कर यह मोहि सुनाओ, सदूगुरु देव स्वामी",
+    "Kripaa Kar Yah Mohi Sunaao, Sadooguru Dev Svaami",
+    "राग भैरवी भजन 28",
+    "Raag Bhairvi Bhajan 28"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-bhairvi",
+    "bhajan"
+  ],
+  "displayOrder": 28,
+  "overallOrder": 243,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 150",
+  "updatedAt": "2026-12-20"
+}

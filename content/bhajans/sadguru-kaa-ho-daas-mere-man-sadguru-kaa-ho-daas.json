@@ -4,15 +4,15 @@
   "categoryId": "raag-dhanaashri",
   "categoryName": "राग धनाश्री",
   "romanCategoryName": "Raag Dhanaashri",
-  "title": "सद्‌गुरु का हो दास मेरे मन, सद्‌गुरु का हो दास",
-  "romanTitle": "Sad‌Guru Kaa Ho Daas Mere Man, Sad‌Guru Kaa Ho Daas",
-  "firstLine": "Sad‌Guru Kaa Ho Daas Mere Man, Sad‌Guru Kaa Ho Daas (Tek).",
+  "title": "सद्गुरु का हो दास मेरे मन, सद्गुरु का हो दास",
+  "romanTitle": "Sadguru Kaa Ho Daas Mere Man, Sadguru Kaa Ho Daas",
+  "firstLine": "Sadguru Kaa Ho Daas Mere Man, Sadguru Kaa Ho Daas (Tek).",
   "heading": "।। राग धनाश्री भजन ।। ८ ।। १८८॥।",
   "tek": [
-    "सद्‌गुरु का हो दास मेरे मन, सद्‌गुरु का हो दास ॥ टेक ॥"
+    "सद्गुरु का हो दास मेरे मन, सद्गुरु का हो दास ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sad‌Guru Kaa Ho Daas Mere Man, Sad‌Guru Kaa Ho Daas (Tek)."
+    "Sadguru Kaa Ho Daas Mere Man, Sadguru Kaa Ho Daas (Tek)."
   ],
   "verses": [
     {
@@ -30,7 +30,7 @@
         "गुरु आज्ञा से काम करो सब, धारे उर विश्वास मेरे मन ॥२ ॥"
       ],
       "romanLines": [
-        "Guru Aajnyaa Se Kaam Karo Sab, Dhaare Ur Vishvaas Mere Man || 2 ||"
+        "Guru Aagyaa Se Kaam Karo Sab, Dhaare Ur Vishvaas Mere Man || 2 ||"
       ]
     },
     {
@@ -39,7 +39,7 @@
         "श्रद्धा से गुरु मन्त्र लेके, तांका कर अभ्यास मेरे मन ॥३ ॥"
       ],
       "romanLines": [
-        "Shraddhaa Se Guru Mantr Leke, Taankaa Kar Abhyaas Mere Man || 3 ||"
+        "Shraddhaa Se Guru Mantra Leke, Taankaa Kar Abhyaas Mere Man || 3 ||"
       ]
     },
     {
@@ -71,18 +71,18 @@
       "Idhar Udhar Kaa Chhor Bhatkanaa, Guru Charne Kar Vaas Mere Man || 1 ||"
     ],
     [
-      "Guru Aajnyaa Se Kaam Karo Sab, Dhaare Ur Vishvaas Mere Man || 2 ||"
+      "Guru Aagyaa Se Kaam Karo Sab, Dhaare Ur Vishvaas Mere Man || 2 ||"
     ],
     [
-      "Shraddhaa Se Guru Mantr Leke, Taankaa Kar Abhyaas Mere Man || 3 ||"
+      "Shraddhaa Se Guru Mantra Leke, Taankaa Kar Abhyaas Mere Man || 3 ||"
     ],
     [
       "Kahe Teun Guru Kripaa Se Sab, Kaaraj Hovhin Raas Mere Man || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "सद्‌गुरु का हो दास मेरे मन, सद्‌गुरु का हो दास",
-    "Sad‌Guru Kaa Ho Daas Mere Man, Sad‌Guru Kaa Ho Daas",
+    "सद्गुरु का हो दास मेरे मन, सद्गुरु का हो दास",
+    "Sadguru Kaa Ho Daas Mere Man, Sadguru Kaa Ho Daas",
     "राग धनाश्री भजन 8",
     "Raag Dhanaashri Bhajan 8"
   ],
@@ -96,5 +96,5 @@
   "overallOrder": 188,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 123",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

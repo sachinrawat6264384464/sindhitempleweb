@@ -1,0 +1,118 @@
+{
+  "id": "bhajan-0667",
+  "slug": "updesh-suno-pyaare-kyon-aaye-ho-jag-mein",
+  "categoryId": "raag-pahaari",
+  "categoryName": "राग पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "उपदेश सुनो प्यारे, क्यों आये हो जग में,",
+  "romanTitle": "Updesh Suno Pyaare, Kyon Aaye Ho Jag Mein,",
+  "firstLine": "Updesh Suno Pyaare, Kyon Aaye Ho Jag Mein,",
+  "heading": "।। राग पहाड़ी भजन ।। २० ।। ६६८।॥।",
+  "tek": [
+    "उपदेश सुनो प्यारे, क्यों आये हो जग में,",
+    "तुम देखो वीचारे ॥ । टेक ॥"
+  ],
+  "romanTek": [
+    "Updesh Suno Pyaare, Kyon Aaye Ho Jag Mein,",
+    "Tum Dekho Veechaare (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "यहं लेने को आया, सो लाल नहीं लीया,",
+        "तुम कौड़ी को पाया ॥१ ॥"
+      ],
+      "romanLines": [
+        "Yahan Lene Ko Aayaa, So Laal Nahin Liyaa,",
+        "Tum Kauri Ko Paayaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "यहं अमृत था पीना, वो तुमने नाहिं पिया,",
+        "विष विषयों रस लीना ॥२ ॥"
+      ],
+      "romanLines": [
+        "Yahan Amrit Thaa Peenaa, Vo Tumne Naahin Piyaa,",
+        "Vish Vishyon Ras Leenaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "यहं चन्दन था बोना, तुम कीकर को बोया,",
+        "पड़ा अन्त तुम्हें रोना ॥३ ॥"
+      ],
+      "romanLines": [
+        "Yahan Chandan Thaa Bonaa, Tum Keekar Ko Boyaa,",
+        "Paraa Ant Tumhen Ronaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "यहं जो कछु था करना, कहे टेऊँ सो न किया,",
+        "पड़े जाल जन्म मरना ॥४ ॥"
+      ],
+      "romanLines": [
+        "Yahan Jo Kachhu Thaa Karnaa, Kahe Teun So Na Kiyaa,",
+        "Pare Jaal Janm Marnaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "यहं लेने को आया, सो लाल नहीं लीया,",
+      "तुम कौड़ी को पाया ॥१ ॥"
+    ],
+    [
+      "यहं अमृत था पीना, वो तुमने नाहिं पिया,",
+      "विष विषयों रस लीना ॥२ ॥"
+    ],
+    [
+      "यहं चन्दन था बोना, तुम कीकर को बोया,",
+      "पड़ा अन्त तुम्हें रोना ॥३ ॥"
+    ],
+    [
+      "यहं जो कछु था करना, कहे टेऊँ सो न किया,",
+      "पड़े जाल जन्म मरना ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Yahan Lene Ko Aayaa, So Laal Nahin Liyaa,",
+      "Tum Kauri Ko Paayaa || 1 ||"
+    ],
+    [
+      "Yahan Amrit Thaa Peenaa, Vo Tumne Naahin Piyaa,",
+      "Vish Vishyon Ras Leenaa || 2 ||"
+    ],
+    [
+      "Yahan Chandan Thaa Bonaa, Tum Keekar Ko Boyaa,",
+      "Paraa Ant Tumhen Ronaa || 3 ||"
+    ],
+    [
+      "Yahan Jo Kachhu Thaa Karnaa, Kahe Teun So Na Kiyaa,",
+      "Pare Jaal Janm Marnaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "उपदेश सुनो प्यारे, क्यों आये हो जग में,",
+    "Updesh Suno Pyaare, Kyon Aaye Ho Jag Mein,",
+    "राग पहाड़ी भजन 20",
+    "Raag Pahaari Bhajan 20"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pahaari",
+    "bhajan"
+  ],
+  "displayOrder": 20,
+  "overallOrder": 667,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 355",
+  "updatedAt": "2026-12-20"
+}

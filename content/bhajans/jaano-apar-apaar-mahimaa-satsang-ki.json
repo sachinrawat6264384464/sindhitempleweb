@@ -22,7 +22,7 @@
         "हरि ने कहा पुकार ॥१ ॥"
       ],
       "romanLines": [
-        "Jahan Jahan Santon Kaa Hai Vaasaa, Tahan Tahan Naarad Karun Nivaasaa.",
+        "Jahan Jahan Santon Kaa Hai Vaasaa, Tahan Tahan Naarad Karoon Nivaasaa.",
         "Hari Ne Kahaa Pukaar || 1 ||"
       ]
     },
@@ -40,11 +40,11 @@
     {
       "verseNumber": 3,
       "lines": [
-        "तप से जान बड़ा सत्‌्संगा, प्रगट ऋषियों का प्रसंगा ।",
+        "तप से जान बड़ा सत्संगा, प्रगट ऋषियों का प्रसंगा ।",
         "शेष कीया आचार ॥३ ॥"
       ],
       "romanLines": [
-        "Tap Se Jaan Baraa Sat‌Sangaa, Pragat Rishiyon Kaa Prasangaa.",
+        "Tap Se Jaan Baraa Satsangaa, Pragat Rishiyon Kaa Prasangaa.",
         "Shesh Kiyaa Aachaar || 3 ||"
       ]
     },
@@ -58,15 +58,6 @@
         "Kahe Teun Jag Saadhan Jete, Saadh Sang Sam Naa Hain Tete.",
         "Karte Ved Uchaar || 4 ||"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "न्न्ट"
-      ],
-      "romanLines": [
-        "Nnt"
-      ]
     }
   ],
   "lyrics": [
@@ -79,20 +70,17 @@
       "जाते सन्त द्वार ॥२ ॥"
     ],
     [
-      "तप से जान बड़ा सत्‌्संगा, प्रगट ऋषियों का प्रसंगा ।",
+      "तप से जान बड़ा सत्संगा, प्रगट ऋषियों का प्रसंगा ।",
       "शेष कीया आचार ॥३ ॥"
     ],
     [
       "कहे टेऊँ जग साधन जेते, साध संग सम ना हैं तेते ।",
       "करते वेद उचार ॥४ ॥"
-    ],
-    [
-      "न्न्ट"
     ]
   ],
   "romanLyrics": [
     [
-      "Jahan Jahan Santon Kaa Hai Vaasaa, Tahan Tahan Naarad Karun Nivaasaa.",
+      "Jahan Jahan Santon Kaa Hai Vaasaa, Tahan Tahan Naarad Karoon Nivaasaa.",
       "Hari Ne Kahaa Pukaar || 1 ||"
     ],
     [
@@ -100,15 +88,12 @@
       "Jaate Sant Dvaar || 2 ||"
     ],
     [
-      "Tap Se Jaan Baraa Sat‌Sangaa, Pragat Rishiyon Kaa Prasangaa.",
+      "Tap Se Jaan Baraa Satsangaa, Pragat Rishiyon Kaa Prasangaa.",
       "Shesh Kiyaa Aachaar || 3 ||"
     ],
     [
       "Kahe Teun Jag Saadhan Jete, Saadh Sang Sam Naa Hain Tete.",
       "Karte Ved Uchaar || 4 ||"
-    ],
-    [
-      "Nnt"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 751,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 398",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

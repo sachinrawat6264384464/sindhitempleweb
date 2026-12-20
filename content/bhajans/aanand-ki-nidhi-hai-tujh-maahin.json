@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Aanand Ki Nidhi Hai Tujh Maahin,",
-    "Baahar Sukh Naa Dhundh Ajaanaa (Tek)."
+    "Baahar Sukh Naa Dhoondh Ajaanaa (Tek)."
   ],
   "verses": [
     {
@@ -35,7 +35,7 @@
         "रंचक दुख तव परसे नाहिं ॥२ ॥"
       ],
       "romanLines": [
-        "Jaise Amrit Mithaa Saaraa, Taise Aanand Rup Tumhaaraa.",
+        "Jaise Amrit Meethaa Saaraa, Taise Aanand Roop Tumhaaraa.",
         "Ranchak Dukh Tav Parse Naahin || 2 ||"
       ]
     },
@@ -46,19 +46,19 @@
         "योगी ज्ञानी जानत ताहिं ॥३ ॥"
       ],
       "romanLines": [
-        "Aanand Ko Tum Chaahat Taante, Aanand Murti Hai Tum Jaante.",
-        "Yogi Jnyaani Jaanat Taahin || 3 ||"
+        "Aanand Ko Tum Chaahat Taante, Aanand Moorti Hai Tum Jaante.",
+        "Yogi Gyaani Jaanat Taahin || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
         "अन्तर्मुख जब हो जाओगे, कहे टेऊँ तब सुख पाओगे ।",
-        "वृूथा जग में भटकत काहिं ॥४ ॥"
+        "वृथा जग में भटकत काहिं ॥४ ॥"
       ],
       "romanLines": [
         "Antarmukh Jab Ho Jaaoge, Kahe Teun Tab Sukh Paaoge.",
-        "Vriuthaa Jag Men Bhatkat Kaahin || 4 ||"
+        "Vrithaa Jag Mein Bhatkat Kaahin || 4 ||"
       ]
     }
   ],
@@ -77,7 +77,7 @@
     ],
     [
       "अन्तर्मुख जब हो जाओगे, कहे टेऊँ तब सुख पाओगे ।",
-      "वृूथा जग में भटकत काहिं ॥४ ॥"
+      "वृथा जग में भटकत काहिं ॥४ ॥"
     ]
   ],
   "romanLyrics": [
@@ -86,16 +86,16 @@
       "Jaaoge Phir Aanand Maahin || 1 ||"
     ],
     [
-      "Jaise Amrit Mithaa Saaraa, Taise Aanand Rup Tumhaaraa.",
+      "Jaise Amrit Meethaa Saaraa, Taise Aanand Roop Tumhaaraa.",
       "Ranchak Dukh Tav Parse Naahin || 2 ||"
     ],
     [
-      "Aanand Ko Tum Chaahat Taante, Aanand Murti Hai Tum Jaante.",
-      "Yogi Jnyaani Jaanat Taahin || 3 ||"
+      "Aanand Ko Tum Chaahat Taante, Aanand Moorti Hai Tum Jaante.",
+      "Yogi Gyaani Jaanat Taahin || 3 ||"
     ],
     [
       "Antarmukh Jab Ho Jaaoge, Kahe Teun Tab Sukh Paaoge.",
-      "Vriuthaa Jag Men Bhatkat Kaahin || 4 ||"
+      "Vrithaa Jag Mein Bhatkat Kaahin || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 916,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 482",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

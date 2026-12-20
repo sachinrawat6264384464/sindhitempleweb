@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Bolo Prem Se Pyaare, Baani Raam Ki.",
-    "Kabhi Bhulo Naa Udaare, Baani Raam Ki (Tek)."
+    "Kabhi Bhoolo Naa Udaare, Baani Raam Ki (Tek)."
   ],
   "verses": [
     {
@@ -35,7 +35,7 @@
         "तेरी लावे नाव किनारे, बाणी राम की ॥२ ॥"
       ],
       "romanLines": [
-        "Raam Naam Ki Baani Bolo, Bhav Saagar Men Kabhi Na Dolo.",
+        "Raam Naam Ki Baani Bolo, Bhav Saagar Mein Kabhi Na Dolo.",
         "Teri Laave Naav Kinaare, Baani Raam Ki || 2 ||"
       ]
     },
@@ -60,15 +60,6 @@
         "Raam Naam Ki Amrit Baani, Sarv Sukhon Ki Hai Yah Khaani.",
         "Kahe Teun Vipdaa Taare, Baani Raam Ki || 4 ||"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "शान"
-      ],
-      "romanLines": [
-        "Shaan"
-      ]
     }
   ],
   "lyrics": [
@@ -87,9 +78,6 @@
     [
       "राम नाम की अमृत बाणी, सर्व सुखों की है यह खाणी ।",
       "कहे टेऊँ विपदा टारे, बाणी राम की ॥४ ॥"
-    ],
-    [
-      "शान"
     ]
   ],
   "romanLyrics": [
@@ -98,7 +86,7 @@
       "Sab Dushman Dukh Vidaare, Baani Raam Ki || 1 ||"
     ],
     [
-      "Raam Naam Ki Baani Bolo, Bhav Saagar Men Kabhi Na Dolo.",
+      "Raam Naam Ki Baani Bolo, Bhav Saagar Mein Kabhi Na Dolo.",
       "Teri Laave Naav Kinaare, Baani Raam Ki || 2 ||"
     ],
     [
@@ -108,9 +96,6 @@
     [
       "Raam Naam Ki Amrit Baani, Sarv Sukhon Ki Hai Yah Khaani.",
       "Kahe Teun Vipdaa Taare, Baani Raam Ki || 4 ||"
-    ],
-    [
-      "Shaan"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 229,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 143",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

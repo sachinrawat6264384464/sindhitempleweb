@@ -20,12 +20,12 @@
     {
       "verseNumber": 1,
       "lines": [
-        "कुट्म्ब के मोह को त्यागे, करो नित सड्ट सन्तों का ।",
-        "वचन गुरुदेव का धारे, चलो निज धर्म का चारा ॥8 ॥१ ॥"
+        "कुटुम्ब के मोह को त्यागे, करो नित संग सन्तों का ।",
+        "वचन गुरुदेव का धारे, चलो निज धर्म का चारा ॥१ ॥"
       ],
       "romanLines": [
-        "Kutmb Ke Moh Ko Tyaage, Karo Nit Sadt Santon Kaa.",
-        "Vachan Gurudev Kaa Dhaare, Chalo Nij Dharm Kaa Chaaraa || 8 || 1 ||"
+        "Kutumb Ke Moh Ko Tyaage, Karo Nit Sang Santon Kaa.",
+        "Vachan Gurudev Kaa Dhaare, Chalo Nij Dharm Kaa Chaaraa || 1 ||"
       ]
     },
     {
@@ -46,8 +46,8 @@
         "ब्रह्म के ज्ञान को लेकर, हरो अज्ञान दुख भारा ॥३ ॥"
       ],
       "romanLines": [
-        "Guru Ki Sharan Men Jaakar, Dharo Dhan Sis Ki Dakshinaa.",
-        "Brahm Ke Gyaan Ko Lekar, Haro Ajnyaan Dukh Bhaaraa || 3 ||"
+        "Guru Ki Sharan Mein Jaakar, Dharo Dhan Sees Ki Dakshinaa.",
+        "Brahm Ke Gyaan Ko Lekar, Haro Agyaan Dukh Bhaaraa || 3 ||"
       ]
     },
     {
@@ -58,14 +58,14 @@
       ],
       "romanLines": [
         "Kahe Teun Suno Saajan, Karo Kalyaan Ab Apnaa.",
-        "Mile Naa Pher Tan Maanush, Isimen Paa Mukti Dvaaraa || 4 ||"
+        "Mile Naa Pher Tan Maanush, Iseemen Paa Mukti Dvaaraa || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "कुट्म्ब के मोह को त्यागे, करो नित सड्ट सन्तों का ।",
-      "वचन गुरुदेव का धारे, चलो निज धर्म का चारा ॥8 ॥१ ॥"
+      "कुटुम्ब के मोह को त्यागे, करो नित संग सन्तों का ।",
+      "वचन गुरुदेव का धारे, चलो निज धर्म का चारा ॥१ ॥"
     ],
     [
       "इन्द्रिय मन को सदा रोको, विषय रस भोग आशा से ।",
@@ -82,20 +82,20 @@
   ],
   "romanLyrics": [
     [
-      "Kutmb Ke Moh Ko Tyaage, Karo Nit Sadt Santon Kaa.",
-      "Vachan Gurudev Kaa Dhaare, Chalo Nij Dharm Kaa Chaaraa || 8 || 1 ||"
+      "Kutumb Ke Moh Ko Tyaage, Karo Nit Sang Santon Kaa.",
+      "Vachan Gurudev Kaa Dhaare, Chalo Nij Dharm Kaa Chaaraa || 1 ||"
     ],
     [
       "Indriy Man Ko Sadaa Roko, Vishay Ras Bhog Aashaa Se.",
       "Kare Vash Paanch Dushman Ko, Raho Nit Shok Te Nyaaraa || 2 ||"
     ],
     [
-      "Guru Ki Sharan Men Jaakar, Dharo Dhan Sis Ki Dakshinaa.",
-      "Brahm Ke Gyaan Ko Lekar, Haro Ajnyaan Dukh Bhaaraa || 3 ||"
+      "Guru Ki Sharan Mein Jaakar, Dharo Dhan Sees Ki Dakshinaa.",
+      "Brahm Ke Gyaan Ko Lekar, Haro Agyaan Dukh Bhaaraa || 3 ||"
     ],
     [
       "Kahe Teun Suno Saajan, Karo Kalyaan Ab Apnaa.",
-      "Mile Naa Pher Tan Maanush, Isimen Paa Mukti Dvaaraa || 4 ||"
+      "Mile Naa Pher Tan Maanush, Iseemen Paa Mukti Dvaaraa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 370,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 219",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

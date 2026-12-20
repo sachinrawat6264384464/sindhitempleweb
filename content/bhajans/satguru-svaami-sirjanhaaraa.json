@@ -20,12 +20,12 @@
     {
       "verseNumber": 1,
       "lines": [
-        "सनतों का संग होवे, कथा प्रसंग होवे ।",
+        "सन्तों का संग होवे, कथा प्रसंग होवे ।",
         "मन में उमंग होवे, चिन्ता परिहारा ॥१ ॥"
       ],
       "romanLines": [
         "Santon Kaa Sang Hove, Kathaa Prasang Hove.",
-        "Man Men Umang Hove, Chintaa Parihaaraa || 1 ||"
+        "Man Mein Umang Hove, Chintaa Parihaaraa || 1 ||"
       ]
     },
     {
@@ -36,7 +36,7 @@
       ],
       "romanLines": [
         "Rahne Ko Jhaari Hove, Aage Phulvaari Hove.",
-        "Chandr Ujyaari Hove, Giri Kaa Nizaaraa || 2 ||"
+        "Chandra Ujyaari Hove, Giri Kaa Nizaaraa || 2 ||"
       ]
     },
     {
@@ -46,7 +46,7 @@
         "स्मरण ज़ाती होवे, ओम उच्चारा ॥३ ॥"
       ],
       "romanLines": [
-        "Mahaa Ekaanti Hove, Man Men Shaanti Hove.",
+        "Mahaa Ekaanti Hove, Man Mein Shaanti Hove.",
         "Smaran Zaati Hove, Om Uchchaaraa || 3 ||"
       ]
     },
@@ -57,14 +57,14 @@
         "कहे टेऊँ काटो मेरा, मोह विकारा ॥४ ॥"
       ],
       "romanLines": [
-        "Jaano Mujh Apnaa Cheraa, Hriday Men Karlo Deraa.",
+        "Jaano Mujh Apnaa Cheraa, Hriday Mein Karlo Deraa.",
         "Kahe Teun Kaato Meraa, Moh Vikaaraa || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "सनतों का संग होवे, कथा प्रसंग होवे ।",
+      "सन्तों का संग होवे, कथा प्रसंग होवे ।",
       "मन में उमंग होवे, चिन्ता परिहारा ॥१ ॥"
     ],
     [
@@ -83,18 +83,18 @@
   "romanLyrics": [
     [
       "Santon Kaa Sang Hove, Kathaa Prasang Hove.",
-      "Man Men Umang Hove, Chintaa Parihaaraa || 1 ||"
+      "Man Mein Umang Hove, Chintaa Parihaaraa || 1 ||"
     ],
     [
       "Rahne Ko Jhaari Hove, Aage Phulvaari Hove.",
-      "Chandr Ujyaari Hove, Giri Kaa Nizaaraa || 2 ||"
+      "Chandra Ujyaari Hove, Giri Kaa Nizaaraa || 2 ||"
     ],
     [
-      "Mahaa Ekaanti Hove, Man Men Shaanti Hove.",
+      "Mahaa Ekaanti Hove, Man Mein Shaanti Hove.",
       "Smaran Zaati Hove, Om Uchchaaraa || 3 ||"
     ],
     [
-      "Jaano Mujh Apnaa Cheraa, Hriday Men Karlo Deraa.",
+      "Jaano Mujh Apnaa Cheraa, Hriday Mein Karlo Deraa.",
       "Kahe Teun Kaato Meraa, Moh Vikaaraa || 4 ||"
     ]
   ],
@@ -114,5 +114,5 @@
   "overallOrder": 146,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 102",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

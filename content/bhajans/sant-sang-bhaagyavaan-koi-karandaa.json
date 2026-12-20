@@ -25,7 +25,7 @@
       "romanLines": [
         "Sant Sabhaa Sajjan Jahaan Aay Jurandi,",
         "Amritmay Gyaan Kathaa Taahin Turandi.",
-        "Santani Daa Vaaky Sun Bhram Tarandaa || 1 ||"
+        "Santani Daa Vaakya Sun Bhram Tarandaa || 1 ||"
       ]
     },
     {
@@ -36,23 +36,21 @@
         "सन्तनि दे संग माहिं रंग चढ़न्दा ॥२ ॥"
       ],
       "romanLines": [
-        "Gaam Sabhaa Raaj Sabhaa Dev Sabhaa Men,",
-        "Ehaa Na Vichaar Jehaa Sant Sabhaa Men.",
+        "Gaam Sabhaa Raaj Sabhaa Dev Sabhaa Mein,",
+        "Ehaa Na Vichaar Jehaa Sant Sabhaa Mein.",
         "Santani De Sang Maahin Rang Charhandaa || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "ठ्ह",
         "इन्द्र लोक विष्णु लोक ब्रह्म लोक में,",
         "एहा सुख नाहिं जेहा सन्त ओक में ।",
         "सन्तनि के दर्शन से नैन ठरन्दा ॥३ ॥"
       ],
       "romanLines": [
-        "Thh",
-        "Indr Lok Vishnu Lok Brahm Lok Men,",
-        "Ehaa Sukh Naahin Jehaa Sant Ok Men.",
+        "Indra Lok Vishnu Lok Brahm Lok Mein,",
+        "Ehaa Sukh Naahin Jehaa Sant Ok Mein.",
         "Santani Ke Darshan Se Nain Tharandaa || 3 ||"
       ]
     },
@@ -82,7 +80,6 @@
       "सन्तनि दे संग माहिं रंग चढ़न्दा ॥२ ॥"
     ],
     [
-      "ठ्ह",
       "इन्द्र लोक विष्णु लोक ब्रह्म लोक में,",
       "एहा सुख नाहिं जेहा सन्त ओक में ।",
       "सन्तनि के दर्शन से नैन ठरन्दा ॥३ ॥"
@@ -97,17 +94,16 @@
     [
       "Sant Sabhaa Sajjan Jahaan Aay Jurandi,",
       "Amritmay Gyaan Kathaa Taahin Turandi.",
-      "Santani Daa Vaaky Sun Bhram Tarandaa || 1 ||"
+      "Santani Daa Vaakya Sun Bhram Tarandaa || 1 ||"
     ],
     [
-      "Gaam Sabhaa Raaj Sabhaa Dev Sabhaa Men,",
-      "Ehaa Na Vichaar Jehaa Sant Sabhaa Men.",
+      "Gaam Sabhaa Raaj Sabhaa Dev Sabhaa Mein,",
+      "Ehaa Na Vichaar Jehaa Sant Sabhaa Mein.",
       "Santani De Sang Maahin Rang Charhandaa || 2 ||"
     ],
     [
-      "Thh",
-      "Indr Lok Vishnu Lok Brahm Lok Men,",
-      "Ehaa Sukh Naahin Jehaa Sant Ok Men.",
+      "Indra Lok Vishnu Lok Brahm Lok Mein,",
+      "Ehaa Sukh Naahin Jehaa Sant Ok Mein.",
       "Santani Ke Darshan Se Nain Tharandaa || 3 ||"
     ],
     [
@@ -132,5 +128,5 @@
   "overallOrder": 71,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 60",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -55,17 +55,8 @@
         "ज्ञान ध्यान गुलिज़ार, मानुष चोला है ॥४ ॥"
       ],
       "romanLines": [
-        "Maanush Tan Men Aap Pachhaano, Teun Bhed Bhram Ko Bhaano.",
+        "Maanush Tan Mein Aap Pachhaano, Teun Bhed Bhram Ko Bhaano.",
         "Gyaan Dhyaan Gulizaar, Maanush Cholaa Hai || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द्ठ्ठ"
-      ],
-      "romanLines": [
-        "Dthth"
       ]
     }
   ],
@@ -85,9 +76,6 @@
     [
       "मानुष तन में आप पछानो, टेऊँ भेद भ्रम को भानो ।",
       "ज्ञान ध्यान गुलिज़ार, मानुष चोला है ॥४ ॥"
-    ],
-    [
-      "द्ठ्ठ"
     ]
   ],
   "romanLyrics": [
@@ -104,11 +92,8 @@
       "Bhakti Kaa Bhandaar, Maanush Cholaa Hai || 3 ||"
     ],
     [
-      "Maanush Tan Men Aap Pachhaano, Teun Bhed Bhram Ko Bhaano.",
+      "Maanush Tan Mein Aap Pachhaano, Teun Bhed Bhram Ko Bhaano.",
       "Gyaan Dhyaan Gulizaar, Maanush Cholaa Hai || 4 ||"
-    ],
-    [
-      "Dthth"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 704,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 374",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

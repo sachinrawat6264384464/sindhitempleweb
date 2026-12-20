@@ -14,18 +14,18 @@
   ],
   "romanTek": [
     "Agar Hai Aas Aanand Ki, Jaao Gurudev Ki Sharnaa.",
-    "Abhay Jnyaanaa Le Aatm Kaa, Sarv Bhay Dukh Ko Harnaa (Tek)."
+    "Abhay Gyaanaa Le Aatm Kaa, Sarv Bhay Dukh Ko Harnaa (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
         "तजे तुम लोक की लाजा, करो अपना तुरत काजा ।",
-        "बजे शिर काल का बाजा, उठो दम देर ना करता ॥8 ॥"
+        "बजे शिर काल का बाजा, उठो दम देर ना करता ॥१ ॥"
       ],
       "romanLines": [
         "Taje Tum Lok Ki Laajaa, Karo Apnaa Turat Kaajaa.",
-        "Baje Shir Kaal Kaa Baajaa, Utho Dam Der Naa Kartaa || 8 ||"
+        "Baje Shir Kaal Kaa Baajaa, Utho Dam Der Naa Kartaa || 1 ||"
       ]
     },
     {
@@ -58,14 +58,14 @@
       ],
       "romanLines": [
         "Mitaaye Moh Tan Keraa, Basaao Brahm Kaa Deraa.",
-        "Kahe Teun Kate Pheraa, Jagat Men Mukt Ho Charnaa || 4 ||"
+        "Kahe Teun Kate Pheraa, Jagat Mein Mukt Ho Charnaa || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
       "तजे तुम लोक की लाजा, करो अपना तुरत काजा ।",
-      "बजे शिर काल का बाजा, उठो दम देर ना करता ॥8 ॥"
+      "बजे शिर काल का बाजा, उठो दम देर ना करता ॥१ ॥"
     ],
     [
       "अभी हरि मिलन की वारी, तजे गफ़्लत करो तयारी ।",
@@ -83,7 +83,7 @@
   "romanLyrics": [
     [
       "Taje Tum Lok Ki Laajaa, Karo Apnaa Turat Kaajaa.",
-      "Baje Shir Kaal Kaa Baajaa, Utho Dam Der Naa Kartaa || 8 ||"
+      "Baje Shir Kaal Kaa Baajaa, Utho Dam Der Naa Kartaa || 1 ||"
     ],
     [
       "Abhi Hari Milan Ki Vaari, Taje Gaflat Karo Tayaari.",
@@ -95,7 +95,7 @@
     ],
     [
       "Mitaaye Moh Tan Keraa, Basaao Brahm Kaa Deraa.",
-      "Kahe Teun Kate Pheraa, Jagat Men Mukt Ho Charnaa || 4 ||"
+      "Kahe Teun Kate Pheraa, Jagat Mein Mukt Ho Charnaa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 637,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 341",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

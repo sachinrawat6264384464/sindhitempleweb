@@ -1,0 +1,97 @@
+{
+  "id": "bhajan-0453",
+  "slug": "man-raajaa-ne-apne-bal-se-jeet-liyaa-jag-saaraa-hai",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "मन राजा ने अपने बल से, जीत लिया जग सारा है",
+  "romanTitle": "Man Raajaa Ne Apne Bal Se, Jeet Liyaa Jag Saaraa Hai",
+  "firstLine": "Man Raajaa Ne Apne Bal Se, Jeet Liyaa Jag Saaraa Hai (Tek).",
+  "heading": "।। राग तिलंग भजन ।। ९० ।। ४५४",
+  "tek": [
+    "मन राजा ने अपने बल से, जीत लिया जग सारा है ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Man Raajaa Ne Apne Bal Se, Jeet Liyaa Jag Saaraa Hai (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रावण कुम्भकर्ण पुनि बाली, हरनाकस जैसे बलशाली ।",
+        "ऐसे सर्व संहारा है ॥१ ॥"
+      ],
+      "romanLines": [
+        "Raavan Kumbhakarn Puni Baali, Harnaakas Jaise Balshaali.",
+        "Aise Sarv Sanhaaraa Hai || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तपसी त्यागी धर्मी दाता, पण्डित पाठी वेद विज्ञाता ।",
+        "बहुत गुनिन को गारा है ॥२ ॥"
+      ],
+      "romanLines": [
+        "Tapsi Tyaagi Dharmi Daataa, Pandit Paathi Ved Vigyaataa.",
+        "Bahut Gunin Ko Gaaraa Hai || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ मन सकल डराया, को जन निर्भय नज़री आया ।",
+        "जो सत्गुरु का प्यारा है ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Man Sakal Daraayaa, Ko Jan Nirbhay Nazri Aayaa.",
+        "Jo Satguru Kaa Pyaaraa Hai || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "रावण कुम्भकर्ण पुनि बाली, हरनाकस जैसे बलशाली ।",
+      "ऐसे सर्व संहारा है ॥१ ॥"
+    ],
+    [
+      "तपसी त्यागी धर्मी दाता, पण्डित पाठी वेद विज्ञाता ।",
+      "बहुत गुनिन को गारा है ॥२ ॥"
+    ],
+    [
+      "कहे टेऊँ मन सकल डराया, को जन निर्भय नज़री आया ।",
+      "जो सत्गुरु का प्यारा है ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Raavan Kumbhakarn Puni Baali, Harnaakas Jaise Balshaali.",
+      "Aise Sarv Sanhaaraa Hai || 1 ||"
+    ],
+    [
+      "Tapsi Tyaagi Dharmi Daataa, Pandit Paathi Ved Vigyaataa.",
+      "Bahut Gunin Ko Gaaraa Hai || 2 ||"
+    ],
+    [
+      "Kahe Teun Man Sakal Daraayaa, Ko Jan Nirbhay Nazri Aayaa.",
+      "Jo Satguru Kaa Pyaaraa Hai || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "मन राजा ने अपने बल से, जीत लिया जग सारा है",
+    "Man Raajaa Ne Apne Bal Se, Jeet Liyaa Jag Saaraa Hai",
+    "राग तिलंग भजन 90",
+    "Raag Tilang Bhajan 90"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 90,
+  "overallOrder": 453,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 255",
+  "updatedAt": "2026-12-20"
+}

@@ -24,7 +24,7 @@
         "भाग्यवान रति तांसे करी ॥१ ॥"
       ],
       "romanLines": [
-        "Hari Kaa Naam Amolak Hiraa,",
+        "Hari Kaa Naam Amolak Heeraa,",
         "Bhaagyavaan Rati Taanse Kari || 1 ||"
       ]
     },
@@ -36,7 +36,7 @@
       ],
       "romanLines": [
         "Hari Jap Paapi Ajaamil Tariyaa,",
-        "Hari Hari Japti Ganikaa Tari || 2 ||"
+        "Hari Hari Japati Ganikaa Tari || 2 ||"
       ]
     },
     {
@@ -58,16 +58,7 @@
       ],
       "romanLines": [
         "Kahe Teun Le Guru Updeshaa,",
-        "Kari Sudhaaras Pile Zari || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द्द्"
-      ],
-      "romanLines": [
-        "Dd"
+        "Kari Sudhaaras Peele Zari || 4 ||"
       ]
     }
   ],
@@ -87,19 +78,16 @@
     [
       "कहे टेऊँ ले गुरु उपदेशा,",
       "करी सुधारस पीले ज़री ॥४ ॥"
-    ],
-    [
-      "द्द्"
     ]
   ],
   "romanLyrics": [
     [
-      "Hari Kaa Naam Amolak Hiraa,",
+      "Hari Kaa Naam Amolak Heeraa,",
       "Bhaagyavaan Rati Taanse Kari || 1 ||"
     ],
     [
       "Hari Jap Paapi Ajaamil Tariyaa,",
-      "Hari Hari Japti Ganikaa Tari || 2 ||"
+      "Hari Hari Japati Ganikaa Tari || 2 ||"
     ],
     [
       "Koti Janm Agh Hari Jap Naashat,",
@@ -107,10 +95,7 @@
     ],
     [
       "Kahe Teun Le Guru Updeshaa,",
-      "Kari Sudhaaras Pile Zari || 4 ||"
-    ],
-    [
-      "Dd"
+      "Kari Sudhaaras Peele Zari || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 663,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 353",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -20,12 +20,12 @@
       "lines": [
         "राम दा भजन करे सोई बन्दिया,",
         "राम दे भजन बिन जानो गन्दिया ।",
-        "राम दा भजन भव पार उतारे ॥9 ॥"
+        "राम दा भजन भव पार उतारे ॥१ ॥"
       ],
       "romanLines": [
         "Raam Daa Bhajan Kare Soi Bandiyaa,",
         "Raam De Bhajan Bin Jaano Gandiyaa.",
-        "Raam Daa Bhajan Bhav Paar Utaare || 9 ||"
+        "Raam Daa Bhajan Bhav Paar Utaare || 1 ||"
       ]
     },
     {
@@ -36,7 +36,7 @@
         "राम भजन से ही यश होय अपारे ॥२ ॥"
       ],
       "romanLines": [
-        "Phul Khushbud Binaa Nahin Mohandaa,",
+        "Phool Khushbood Binaa Nahin Mohandaa,",
         "Manush Tyon Bhajan Bin Nahin Sohandaa.",
         "Raam Bhajan Se Hi Yash Hoy Apaare || 2 ||"
       ]
@@ -72,7 +72,7 @@
     [
       "राम दा भजन करे सोई बन्दिया,",
       "राम दे भजन बिन जानो गन्दिया ।",
-      "राम दा भजन भव पार उतारे ॥9 ॥"
+      "राम दा भजन भव पार उतारे ॥१ ॥"
     ],
     [
       "फूल खुशबूड बिना नहीं मोहन्दा,",
@@ -94,10 +94,10 @@
     [
       "Raam Daa Bhajan Kare Soi Bandiyaa,",
       "Raam De Bhajan Bin Jaano Gandiyaa.",
-      "Raam Daa Bhajan Bhav Paar Utaare || 9 ||"
+      "Raam Daa Bhajan Bhav Paar Utaare || 1 ||"
     ],
     [
-      "Phul Khushbud Binaa Nahin Mohandaa,",
+      "Phool Khushbood Binaa Nahin Mohandaa,",
       "Manush Tyon Bhajan Bin Nahin Sohandaa.",
       "Raam Bhajan Se Hi Yash Hoy Apaare || 2 ||"
     ],
@@ -128,5 +128,5 @@
   "overallOrder": 73,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 62",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

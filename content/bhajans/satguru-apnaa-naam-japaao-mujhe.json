@@ -4,29 +4,29 @@
   "categoryId": "raag-pilaa",
   "categoryName": "राग पीला",
   "romanCategoryName": "Raag Pilaa",
-  "title": "सत्‌गुरु अपना नाम जपाओ मुझे,",
-  "romanTitle": "Sat‌Guru Apnaa Naam Japaao Mujhe,",
-  "firstLine": "Sat‌Guru Apnaa Naam Japaao Mujhe,",
+  "title": "सत्गुरु अपना नाम जपाओ मुझे,",
+  "romanTitle": "Satguru Apnaa Naam Japaao Mujhe,",
+  "firstLine": "Satguru Apnaa Naam Japaao Mujhe,",
   "heading": "।। राग पीला भजन ।। ७३ ।। ७९५।।",
   "tek": [
-    "सत्‌गुरु अपना नाम जपाओ मुझे,",
+    "सत्गुरु अपना नाम जपाओ मुझे,",
     "भर कर प्रेम का प्याला पिलाओ मुझे ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sat‌Guru Apnaa Naam Japaao Mujhe,",
+    "Satguru Apnaa Naam Japaao Mujhe,",
     "Bhar Kar Prem Kaa Pyaalaa Pilaao Mujhe (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
-        "मूण्ठ मति हूं अति अज्ञानी, बहु बुरा बदकार मैं ।",
+        "मूढ़ मति हूं अति अज्ञानी, बहु बुरा बदकार मैं ।",
         "काम आदिक में उलझ कर, ना कीया वीचार मैं ।",
         "पांचों दुष्टों से आप बचाओ मुझे ॥१ ॥"
       ],
       "romanLines": [
-        "Munth Mati Hun Ati Ajnyaani, Bahu Buraa Badkaar Main.",
-        "Kaam Aadik Men Ulajh Kar, Naa Kiyaa Vichaar Main.",
+        "Moorh Mati Hoon Ati Agyaani, Bahu Buraa Badkaar Main.",
+        "Kaam Aadik Mein Ulajh Kar, Naa Kiyaa Veechaar Main.",
         "Paanchon Dushton Se Aap Bachaao Mujhe || 1 ||"
       ]
     },
@@ -38,8 +38,8 @@
         "कृपा करके मोक्ष मिलाओ मुझे ॥२ ॥"
       ],
       "romanLines": [
-        "Sumti Sampati Bhaav Bhakti, Jog Jugti Dijiye.",
-        "Brahm Kaa Nij Gyaan Deke, Bhram Sab Har Lijiye.",
+        "Sumati Sampati Bhaav Bhakti, Jog Jugti Deejiye.",
+        "Brahm Kaa Nij Gyaan Deke, Bhram Sab Har Leejiye.",
         "Kripaa Karke Moksh Milaao Mujhe || 2 ||"
       ]
     },
@@ -52,23 +52,14 @@
       ],
       "romanLines": [
         "Kahat Teun Naath Meri, Sun Yahi Ardaas Ji.",
-        "Daas Ko Din Raat Dije, Charan Maahin Nivaas Ji.",
+        "Daas Ko Din Raat Deeje, Charan Maahin Nivaas Ji.",
         "Apne Man Se Naahin Bhulaao Mujhe || 3 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "द््ठ"
-      ],
-      "romanLines": [
-        "Dth"
       ]
     }
   ],
   "lyrics": [
     [
-      "मूण्ठ मति हूं अति अज्ञानी, बहु बुरा बदकार मैं ।",
+      "मूढ़ मति हूं अति अज्ञानी, बहु बुरा बदकार मैं ।",
       "काम आदिक में उलझ कर, ना कीया वीचार मैं ।",
       "पांचों दुष्टों से आप बचाओ मुझे ॥१ ॥"
     ],
@@ -81,34 +72,28 @@
       "कहत टेऊँ नाथ मेरी, सुन यही अरदास जी ।",
       "दास को दिन रात दीजे, चरण माहिं निवास जी ।",
       "अपने मन से नाहिं भुलाओ मुझे ॥३ ॥"
-    ],
-    [
-      "द््ठ"
     ]
   ],
   "romanLyrics": [
     [
-      "Munth Mati Hun Ati Ajnyaani, Bahu Buraa Badkaar Main.",
-      "Kaam Aadik Men Ulajh Kar, Naa Kiyaa Vichaar Main.",
+      "Moorh Mati Hoon Ati Agyaani, Bahu Buraa Badkaar Main.",
+      "Kaam Aadik Mein Ulajh Kar, Naa Kiyaa Veechaar Main.",
       "Paanchon Dushton Se Aap Bachaao Mujhe || 1 ||"
     ],
     [
-      "Sumti Sampati Bhaav Bhakti, Jog Jugti Dijiye.",
-      "Brahm Kaa Nij Gyaan Deke, Bhram Sab Har Lijiye.",
+      "Sumati Sampati Bhaav Bhakti, Jog Jugti Deejiye.",
+      "Brahm Kaa Nij Gyaan Deke, Bhram Sab Har Leejiye.",
       "Kripaa Karke Moksh Milaao Mujhe || 2 ||"
     ],
     [
       "Kahat Teun Naath Meri, Sun Yahi Ardaas Ji.",
-      "Daas Ko Din Raat Dije, Charan Maahin Nivaas Ji.",
+      "Daas Ko Din Raat Deeje, Charan Maahin Nivaas Ji.",
       "Apne Man Se Naahin Bhulaao Mujhe || 3 ||"
-    ],
-    [
-      "Dth"
     ]
   ],
   "alternateSpellings": [
-    "सत्‌गुरु अपना नाम जपाओ मुझे,",
-    "Sat‌Guru Apnaa Naam Japaao Mujhe,",
+    "सत्गुरु अपना नाम जपाओ मुझे,",
+    "Satguru Apnaa Naam Japaao Mujhe,",
     "राग पीला भजन 72",
     "Raag Pilaa Bhajan 72"
   ],
@@ -122,5 +107,5 @@
   "overallOrder": 793,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 420",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

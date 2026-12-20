@@ -22,7 +22,7 @@
         "तन की सुध बिसराई रे ॥१ ॥"
       ],
       "romanLines": [
-        "Bhanvraa Jaavat Gul Sthaanaa, Hovat Phulon Par Mastaanaa.",
+        "Bhanvraa Jaavat Gul Sthaanaa, Hovat Phoolon Par Mastaanaa.",
         "Tan Ki Sudh Bisraai Re || 1 ||"
       ]
     },
@@ -44,7 +44,7 @@
         "जहं तहं सुगन्धी छाई रे ॥३ ॥"
       ],
       "romanLines": [
-        "Basant Ritu Amrit Ko Sinche, Phule Tan Man Baag Bagiche.",
+        "Basant Ritu Amrit Ko Seenche, Phoole Tan Man Baag Bageeche.",
         "Jahan Tahan Sugandhi Chhaai Re || 3 ||"
       ]
     },
@@ -57,15 +57,6 @@
       "romanLines": [
         "Basant Ritu Ki Mahimaa Bhaari, Kahe Teun Mujh Laagat Pyaari.",
         "Taan Par Main Bali Jaai Re || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "गह्"
-      ],
-      "romanLines": [
-        "Gah"
       ]
     }
   ],
@@ -85,14 +76,11 @@
     [
       "बसन्त ऋतु की महिमा भारी, कहे टेऊँ मुझ लागत प्यारी ।",
       "तां पर मैं बलि जाई रे ॥४ ॥"
-    ],
-    [
-      "गह्"
     ]
   ],
   "romanLyrics": [
     [
-      "Bhanvraa Jaavat Gul Sthaanaa, Hovat Phulon Par Mastaanaa.",
+      "Bhanvraa Jaavat Gul Sthaanaa, Hovat Phoolon Par Mastaanaa.",
       "Tan Ki Sudh Bisraai Re || 1 ||"
     ],
     [
@@ -100,15 +88,12 @@
       "Paanchon Ritu Sharmaai Re || 2 ||"
     ],
     [
-      "Basant Ritu Amrit Ko Sinche, Phule Tan Man Baag Bagiche.",
+      "Basant Ritu Amrit Ko Seenche, Phoole Tan Man Baag Bageeche.",
       "Jahan Tahan Sugandhi Chhaai Re || 3 ||"
     ],
     [
       "Basant Ritu Ki Mahimaa Bhaari, Kahe Teun Mujh Laagat Pyaari.",
       "Taan Par Main Bali Jaai Re || 4 ||"
-    ],
-    [
-      "Gah"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 348,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 206",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

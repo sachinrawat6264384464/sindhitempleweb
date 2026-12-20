@@ -20,12 +20,12 @@
       "lines": [
         "जैसे ताल नीर पहले सरित रलंदा,",
         "नदी केरा नीर जाय सिन्धु मिलंदा ।",
-        "सिन्धु से मिलाने वाला नदी अंग है ॥१ ॥१ ॥"
+        "सिन्धु से मिलाने वाला नदी अंग है ॥१ ॥"
       ],
       "romanLines": [
-        "Jaise Taal Nir Pahle Sarit Ralandaa,",
-        "Nadi Keraa Nir Jaay Sindhu Milandaa.",
-        "Sindhu Se Milaane Vaalaa Nadi Ang Hai || 1 || 1 ||"
+        "Jaise Taal Neer Pahle Sarit Ralandaa,",
+        "Nadi Keraa Neer Jaay Sindhu Milandaa.",
+        "Sindhu Se Milaane Vaalaa Nadi Ang Hai || 1 ||"
       ]
     },
     {
@@ -36,9 +36,9 @@
         "नूप से मिलाने वाला मन्त्री ढंग है ॥२ ॥"
       ],
       "romanLines": [
-        "Jaise Nar Pahle Jaa Bavzir Bhetandaa,",
-        "Bhup Se Vazir Mel Dukh Metandaa.",
-        "Nup Se Milaane Vaalaa Mantri Dhang Hai || 2 ||"
+        "Jaise Nar Pahle Jaa Bavzeer Bhetandaa,",
+        "Bhoop Se Vazeer Mel Dukh Metandaa.",
+        "Noop Se Milaane Vaalaa Mantri Dhang Hai || 2 ||"
       ]
     },
     {
@@ -46,12 +46,12 @@
       "lines": [
         "जैसे फूल बीच जाय चींटी बैठंदी ,",
         "फूल संग जाय फिर ठाकुर चढ़ंदी ।",
-        "ठाकुर से मिलाने वाला पुष्प पंग है ॥ ३े ॥ ।"
+        "ठाकुर से मिलाने वाला पुष्प पंग है ॥३ ॥"
       ],
       "romanLines": [
-        "Jaise Phul Bich Jaay Chinti Baithandi,",
-        "Phul Sang Jaay Phir Thaakur Charhandi.",
-        "Thaakur Se Milaane Vaalaa Pushp Pang Hai || 3E ||"
+        "Jaise Phool Beech Jaay Cheenti Baithandi,",
+        "Phool Sang Jaay Phir Thaakur Charhandi.",
+        "Thaakur Se Milaane Vaalaa Pushp Pang Hai || 3 ||"
       ]
     },
     {
@@ -72,7 +72,7 @@
     [
       "जैसे ताल नीर पहले सरित रलंदा,",
       "नदी केरा नीर जाय सिन्धु मिलंदा ।",
-      "सिन्धु से मिलाने वाला नदी अंग है ॥१ ॥१ ॥"
+      "सिन्धु से मिलाने वाला नदी अंग है ॥१ ॥"
     ],
     [
       "जैसे नर पहले जा बवज़ीर भेटंदा,",
@@ -82,7 +82,7 @@
     [
       "जैसे फूल बीच जाय चींटी बैठंदी ,",
       "फूल संग जाय फिर ठाकुर चढ़ंदी ।",
-      "ठाकुर से मिलाने वाला पुष्प पंग है ॥ ३े ॥ ।"
+      "ठाकुर से मिलाने वाला पुष्प पंग है ॥३ ॥"
     ],
     [
       "कहे टेऊँ तैसे साध संग करले,",
@@ -92,19 +92,19 @@
   ],
   "romanLyrics": [
     [
-      "Jaise Taal Nir Pahle Sarit Ralandaa,",
-      "Nadi Keraa Nir Jaay Sindhu Milandaa.",
-      "Sindhu Se Milaane Vaalaa Nadi Ang Hai || 1 || 1 ||"
+      "Jaise Taal Neer Pahle Sarit Ralandaa,",
+      "Nadi Keraa Neer Jaay Sindhu Milandaa.",
+      "Sindhu Se Milaane Vaalaa Nadi Ang Hai || 1 ||"
     ],
     [
-      "Jaise Nar Pahle Jaa Bavzir Bhetandaa,",
-      "Bhup Se Vazir Mel Dukh Metandaa.",
-      "Nup Se Milaane Vaalaa Mantri Dhang Hai || 2 ||"
+      "Jaise Nar Pahle Jaa Bavzeer Bhetandaa,",
+      "Bhoop Se Vazeer Mel Dukh Metandaa.",
+      "Noop Se Milaane Vaalaa Mantri Dhang Hai || 2 ||"
     ],
     [
-      "Jaise Phul Bich Jaay Chinti Baithandi,",
-      "Phul Sang Jaay Phir Thaakur Charhandi.",
-      "Thaakur Se Milaane Vaalaa Pushp Pang Hai || 3E ||"
+      "Jaise Phool Beech Jaay Cheenti Baithandi,",
+      "Phool Sang Jaay Phir Thaakur Charhandi.",
+      "Thaakur Se Milaane Vaalaa Pushp Pang Hai || 3 ||"
     ],
     [
       "Kahe Teun Taise Saadh Sang Karle,",
@@ -128,5 +128,5 @@
   "overallOrder": 78,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 65",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

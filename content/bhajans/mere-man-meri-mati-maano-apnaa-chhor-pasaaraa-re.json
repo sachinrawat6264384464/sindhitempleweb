@@ -19,11 +19,11 @@
       "verseNumber": 1,
       "lines": [
         "फुरना छोड़ अफुर घर आओ , ब्रह्म भवन तज बहर न जाओ ।",
-        "बाहर दूख अपारा रे ॥8 ॥"
+        "बाहर दूख अपारा रे ॥१ ॥"
       ],
       "romanLines": [
         "Phurnaa Chhor Aphur Ghar Aao, Brahm Bhavan Taj Bahar Na Jaao.",
-        "Baahar Dukh Apaaraa Re || 8 ||"
+        "Baahar Dukh Apaaraa Re || 1 ||"
       ]
     },
     {
@@ -55,7 +55,7 @@
         "गुरु का ले आधारा रे ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Ab Shaanti Dhaare, Apne Ghar Men Aavo Pyaare.",
+        "Kahe Teun Ab Shaanti Dhaare, Apne Ghar Mein Aavo Pyaare.",
         "Guru Kaa Le Aadhaaraa Re || 4 ||"
       ]
     }
@@ -63,7 +63,7 @@
   "lyrics": [
     [
       "फुरना छोड़ अफुर घर आओ , ब्रह्म भवन तज बहर न जाओ ।",
-      "बाहर दूख अपारा रे ॥8 ॥"
+      "बाहर दूख अपारा रे ॥१ ॥"
     ],
     [
       "पाखहा से होकर न्यारे, कलना कल्पी बहु प्रकारे ।",
@@ -81,7 +81,7 @@
   "romanLyrics": [
     [
       "Phurnaa Chhor Aphur Ghar Aao, Brahm Bhavan Taj Bahar Na Jaao.",
-      "Baahar Dukh Apaaraa Re || 8 ||"
+      "Baahar Dukh Apaaraa Re || 1 ||"
     ],
     [
       "Paakhhaa Se Hokar Nyaare, Kalnaa Kalpi Bahu Prakaare.",
@@ -92,7 +92,7 @@
       "Sharm Zaraa Nahin Dhaaraa Re || 3 ||"
     ],
     [
-      "Kahe Teun Ab Shaanti Dhaare, Apne Ghar Men Aavo Pyaare.",
+      "Kahe Teun Ab Shaanti Dhaare, Apne Ghar Mein Aavo Pyaare.",
       "Guru Kaa Le Aadhaaraa Re || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 844,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 448",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -24,7 +24,7 @@
         "सर्व कामना छोड़ जगत की निष्कामी बन जाना ॥१ ॥"
       ],
       "romanLines": [
-        "Shubh Kamon Se Priti Lagaake Paap Se Chit Hataanaa.",
+        "Shubh Kamon Se Preeti Lagaake Paap Se Cheet Hataanaa.",
         "Sarv Kaamnaa Chhor Jagat Ki Nishkaami Ban Jaanaa || 1 ||"
       ]
     },
@@ -36,7 +36,7 @@
       ],
       "romanLines": [
         "Aath Pahar Harinaam Uchchaare Man Kaa Moh Mitaanaa.",
-        "Saadh Sangti Ki Sevaa Karke Chaar Padaarth Paanaa || 2 ||"
+        "Saadh Sangati Ki Sevaa Karke Chaar Padaarth Paanaa || 2 ||"
       ]
     },
     {
@@ -46,17 +46,8 @@
         "कहता टेऊँ काट चौरासी पाओ पद निर्बाना ॥३ ॥"
       ],
       "romanLines": [
-        "Hari Sumran Men Surti Lagaake Man Ko Achal Banaanaa.",
+        "Hari Sumran Mein Surti Lagaake Man Ko Achal Banaanaa.",
         "Kahtaa Teun Kaat Chauraasi Paao Pad Nirbaanaa || 3 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "त्र्यठ"
-      ],
-      "romanLines": [
-        "Tryath"
       ]
     }
   ],
@@ -72,26 +63,20 @@
     [
       "हरि सुमरन में सुरति लगाके मन को अचल बनाना ।",
       "कहता टेऊँ काट चौरासी पाओ पद निर्बाना ॥३ ॥"
-    ],
-    [
-      "त्र्यठ"
     ]
   ],
   "romanLyrics": [
     [
-      "Shubh Kamon Se Priti Lagaake Paap Se Chit Hataanaa.",
+      "Shubh Kamon Se Preeti Lagaake Paap Se Cheet Hataanaa.",
       "Sarv Kaamnaa Chhor Jagat Ki Nishkaami Ban Jaanaa || 1 ||"
     ],
     [
       "Aath Pahar Harinaam Uchchaare Man Kaa Moh Mitaanaa.",
-      "Saadh Sangti Ki Sevaa Karke Chaar Padaarth Paanaa || 2 ||"
+      "Saadh Sangati Ki Sevaa Karke Chaar Padaarth Paanaa || 2 ||"
     ],
     [
-      "Hari Sumran Men Surti Lagaake Man Ko Achal Banaanaa.",
+      "Hari Sumran Mein Surti Lagaake Man Ko Achal Banaanaa.",
       "Kahtaa Teun Kaat Chauraasi Paao Pad Nirbaanaa || 3 ||"
-    ],
-    [
-      "Tryath"
     ]
   ],
   "alternateSpellings": [
@@ -110,5 +95,5 @@
   "overallOrder": 471,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 264",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

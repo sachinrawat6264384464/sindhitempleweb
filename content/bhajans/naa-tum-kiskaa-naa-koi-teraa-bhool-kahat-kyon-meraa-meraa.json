@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0834",
+  "slug": "naa-tum-kiskaa-naa-koi-teraa-bhool-kahat-kyon-meraa-meraa",
+  "categoryId": "raag-jog",
+  "categoryName": "राग जोग",
+  "romanCategoryName": "Raag Jog",
+  "title": "ना तुम किसका ना कोई तेरा, भूल कहत क्यों मेरा मेरा",
+  "romanTitle": "Naa Tum Kiskaa Naa Koi Teraa, Bhool Kahat Kyon Meraa Meraa",
+  "firstLine": "Naa Tum Kiskaa Naa Koi Teraa, Bhool Kahat Kyon Meraa Meraa (Tek).",
+  "heading": "।। राग जोग भजन ।। ६ ।। ८ ३६।॥।",
+  "tek": [
+    "ना तुम किसका ना कोई तेरा, भूल कहत क्यों मेरा मेरा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Naa Tum Kiskaa Naa Koi Teraa, Bhool Kahat Kyon Meraa Meraa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जनम समय को साथ न लाया, यहां आय बहु मित्र बनाया ।",
+        "मोह महा तम तुझको घेरा ॥१ ॥"
+      ],
+      "romanLines": [
+        "Janam Samay Ko Saath Na Laayaa, Yahaan Aay Bahu Mitra Banaayaa.",
+        "Moh Mahaa Tam Tujhko Gheraa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मात पिता सुत पुनि परिवारा, जान मुसाफिर यह संसारा ।",
+        "कूच करेंगे सब तज डेरा ॥२ ॥"
+      ],
+      "romanLines": [
+        "Maat Pitaa Sut Puni Parivaaraa, Jaan Musaaphir Yah Sansaaraa.",
+        "Kooch Karenge Sab Taj Deraa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हृदय अन्दर उपशम धारे, देखो मेरा वचन विचारे ।",
+        "दूर करो तुम भ्रम अन्धेरा ॥३ ॥"
+      ],
+      "romanLines": [
+        "Hriday Andar Upsham Dhaare, Dekho Meraa Vachan Vichaare.",
+        "Door Karo Tum Bhram Andheraa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहता टेऊँ तुम अविनाशी, असंग अलेपा है सुखराशी ।",
+        "सब सन्तों ने ऐसे टेरा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahtaa Teun Tum Avinaashi, Asang Alepaa Hai Sukhraashi.",
+        "Sab Santon Ne Aise Teraa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जनम समय को साथ न लाया, यहां आय बहु मित्र बनाया ।",
+      "मोह महा तम तुझको घेरा ॥१ ॥"
+    ],
+    [
+      "मात पिता सुत पुनि परिवारा, जान मुसाफिर यह संसारा ।",
+      "कूच करेंगे सब तज डेरा ॥२ ॥"
+    ],
+    [
+      "हृदय अन्दर उपशम धारे, देखो मेरा वचन विचारे ।",
+      "दूर करो तुम भ्रम अन्धेरा ॥३ ॥"
+    ],
+    [
+      "कहता टेऊँ तुम अविनाशी, असंग अलेपा है सुखराशी ।",
+      "सब सन्तों ने ऐसे टेरा ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Janam Samay Ko Saath Na Laayaa, Yahaan Aay Bahu Mitra Banaayaa.",
+      "Moh Mahaa Tam Tujhko Gheraa || 1 ||"
+    ],
+    [
+      "Maat Pitaa Sut Puni Parivaaraa, Jaan Musaaphir Yah Sansaaraa.",
+      "Kooch Karenge Sab Taj Deraa || 2 ||"
+    ],
+    [
+      "Hriday Andar Upsham Dhaare, Dekho Meraa Vachan Vichaare.",
+      "Door Karo Tum Bhram Andheraa || 3 ||"
+    ],
+    [
+      "Kahtaa Teun Tum Avinaashi, Asang Alepaa Hai Sukhraashi.",
+      "Sab Santon Ne Aise Teraa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "ना तुम किसका ना कोई तेरा, भूल कहत क्यों मेरा मेरा",
+    "Naa Tum Kiskaa Naa Koi Teraa, Bhool Kahat Kyon Meraa Meraa",
+    "राग जोग भजन 6",
+    "Raag Jog Bhajan 6"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-jog",
+    "bhajan"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 834,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 443",
+  "updatedAt": "2026-12-20"
+}

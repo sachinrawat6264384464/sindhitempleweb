@@ -22,8 +22,8 @@
         "दीनी गति तिहँ बाप समाना ॥१ ॥"
       ],
       "romanLines": [
-        "Gidh Jataayu Aru Sampaati, Rup Vidyaa Nahin Panchhi Zaati.",
-        "Dini Gati Tihan Baap Samaanaa || 1 ||"
+        "Geedh Jataayu Aru Sampaati, Roop Vidyaa Nahin Panchhi Zaati.",
+        "Deeni Gati Tihan Baap Samaanaa || 1 ||"
       ]
     },
     {
@@ -34,7 +34,7 @@
       ],
       "romanLines": [
         "Bhaalu Baanar Raavan Bhaai, Adham Deh Nahin Kachhu Thakuraai.",
-        "Taan Nij Mantri Kin Pradhaanaa || 2 ||"
+        "Taan Nij Mantri Keen Pradhaanaa || 2 ||"
       ]
     },
     {
@@ -44,7 +44,7 @@
         "भाई सम तांको सन्माना ॥३ ॥"
       ],
       "romanLines": [
-        "Kol Jaat Puni Bhil Kiraate, Karm Na Shubh Ko Nich Kahaate.",
+        "Kol Jaat Puni Bheel Kiraate, Karm Na Shubh Ko Neech Kahaate.",
         "Bhaai Sam Taanko Sanmaanaa || 3 ||"
       ]
     },
@@ -55,17 +55,8 @@
         "निश्चय कर यह जान सुजाना ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Hari Man Ko Dekhe, Tan Ke Rup Rang Naa Pekhe,",
+        "Kahe Teun Hari Man Ko Dekhe, Tan Ke Roop Rang Naa Pekhe,",
         "Nishchay Kar Yah Jaan Sujaanaa || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "तरह"
-      ],
-      "romanLines": [
-        "Tarah"
       ]
     }
   ],
@@ -85,30 +76,24 @@
     [
       "कहे टेऊँ हरि मन को देखे, तन के रूप रंग ना पेखे,",
       "निश्चय कर यह जान सुजाना ॥४ ॥"
-    ],
-    [
-      "तरह"
     ]
   ],
   "romanLyrics": [
     [
-      "Gidh Jataayu Aru Sampaati, Rup Vidyaa Nahin Panchhi Zaati.",
-      "Dini Gati Tihan Baap Samaanaa || 1 ||"
+      "Geedh Jataayu Aru Sampaati, Roop Vidyaa Nahin Panchhi Zaati.",
+      "Deeni Gati Tihan Baap Samaanaa || 1 ||"
     ],
     [
       "Bhaalu Baanar Raavan Bhaai, Adham Deh Nahin Kachhu Thakuraai.",
-      "Taan Nij Mantri Kin Pradhaanaa || 2 ||"
+      "Taan Nij Mantri Keen Pradhaanaa || 2 ||"
     ],
     [
-      "Kol Jaat Puni Bhil Kiraate, Karm Na Shubh Ko Nich Kahaate.",
+      "Kol Jaat Puni Bheel Kiraate, Karm Na Shubh Ko Neech Kahaate.",
       "Bhaai Sam Taanko Sanmaanaa || 3 ||"
     ],
     [
-      "Kahe Teun Hari Man Ko Dekhe, Tan Ke Rup Rang Naa Pekhe,",
+      "Kahe Teun Hari Man Ko Dekhe, Tan Ke Roop Rang Naa Pekhe,",
       "Nishchay Kar Yah Jaan Sujaanaa || 4 ||"
-    ],
-    [
-      "Tarah"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 518,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 286",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

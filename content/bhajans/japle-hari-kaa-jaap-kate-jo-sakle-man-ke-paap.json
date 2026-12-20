@@ -17,7 +17,7 @@
   "romanTek": [
     "Japle Hari Kaa Jaap, Kate Jo Sakle Man Ke Paap,",
     "Yahi Harijan Kahte.",
-    "Saachi Hari Ki Priti, Jagat Ki Jhuthi Hai Sab Riti,",
+    "Saachi Hari Ki Preeti, Jagat Ki Jhoothi Hai Sab Reeti,",
     "Yahi Harijan Kahte (Tek)."
   ],
   "verses": [
@@ -28,18 +28,18 @@
         "तांको जप दिन रात, चहत हो जे तुम नित कुशलात ॥१ ॥"
       ],
       "romanLines": [
-        "Hari Naam Bin Ko Hai Na Tumhaaraa, Ant Men Hai Hari Naam Adhaaraa.",
+        "Hari Naam Bin Ko Hai Na Tumhaaraa, Ant Mein Hai Hari Naam Adhaaraa.",
         "Taanko Jap Din Raat, Chahat Ho Je Tum Nit Kushlaat || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "हरी नाम है सुख शान्ति भण्डारा, जो सुमरे पाय मो क्ष द्वारा ।",
+        "हरी नाम है सुख शान्ति भण्डारा, जो सुमरे पाय मोक्ष द्वारा ।",
         "तांसे लाओ हेत, सदा जो मन वांछित फल देत ॥२ ॥"
       ],
       "romanLines": [
-        "Hari Naam Hai Sukh Shaanti Bhandaaraa, Jo Sumre Paay Mo Ksh Dvaaraa.",
+        "Hari Naam Hai Sukh Shaanti Bhandaaraa, Jo Sumre Paay Moksh Dvaaraa.",
         "Taanse Laao Het, Sadaa Jo Man Vaanchhit Phal Det || 2 ||"
       ]
     },
@@ -47,20 +47,11 @@
       "verseNumber": 3,
       "lines": [
         "हरी नाम सम धन और न कोई, कहे टेऊँ यह पावे जोई ।",
-        "जग में सो प्रधान, मिले तिह॑ं हरि दरगह में मान ॥३ ॥"
+        "जग में सो प्रधान, मिले तिहं हरि दरगह में मान ॥३ ॥"
       ],
       "romanLines": [
         "Hari Naam Sam Dhan Aur Na Koi, Kahe Teun Yah Paave Joi.",
-        "Jag Men So Pradhaan, Mile Tihn Hari Dargah Men Maan || 3 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "द्हठ"
-      ],
-      "romanLines": [
-        "Dhath"
+        "Jag Mein So Pradhaan, Mile Tihan Hari Dargah Mein Maan || 3 ||"
       ]
     }
   ],
@@ -70,32 +61,26 @@
       "तांको जप दिन रात, चहत हो जे तुम नित कुशलात ॥१ ॥"
     ],
     [
-      "हरी नाम है सुख शान्ति भण्डारा, जो सुमरे पाय मो क्ष द्वारा ।",
+      "हरी नाम है सुख शान्ति भण्डारा, जो सुमरे पाय मोक्ष द्वारा ।",
       "तांसे लाओ हेत, सदा जो मन वांछित फल देत ॥२ ॥"
     ],
     [
       "हरी नाम सम धन और न कोई, कहे टेऊँ यह पावे जोई ।",
-      "जग में सो प्रधान, मिले तिह॑ं हरि दरगह में मान ॥३ ॥"
-    ],
-    [
-      "द्हठ"
+      "जग में सो प्रधान, मिले तिहं हरि दरगह में मान ॥३ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Hari Naam Bin Ko Hai Na Tumhaaraa, Ant Men Hai Hari Naam Adhaaraa.",
+      "Hari Naam Bin Ko Hai Na Tumhaaraa, Ant Mein Hai Hari Naam Adhaaraa.",
       "Taanko Jap Din Raat, Chahat Ho Je Tum Nit Kushlaat || 1 ||"
     ],
     [
-      "Hari Naam Hai Sukh Shaanti Bhandaaraa, Jo Sumre Paay Mo Ksh Dvaaraa.",
+      "Hari Naam Hai Sukh Shaanti Bhandaaraa, Jo Sumre Paay Moksh Dvaaraa.",
       "Taanse Laao Het, Sadaa Jo Man Vaanchhit Phal Det || 2 ||"
     ],
     [
       "Hari Naam Sam Dhan Aur Na Koi, Kahe Teun Yah Paave Joi.",
-      "Jag Men So Pradhaan, Mile Tihn Hari Dargah Men Maan || 3 ||"
-    ],
-    [
-      "Dhath"
+      "Jag Mein So Pradhaan, Mile Tihan Hari Dargah Mein Maan || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +99,5 @@
   "overallOrder": 769,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 407",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

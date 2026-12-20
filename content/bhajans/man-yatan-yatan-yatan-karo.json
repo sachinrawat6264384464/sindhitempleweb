@@ -20,22 +20,22 @@
     {
       "verseNumber": 1,
       "lines": [
-        "ब्रह्जज्ञान आतम दशवि, ज्ञान वही गुरुदेव बतावे ।",
-        "सत्‌गुरु श्रद्धा देख सुनावे, श्रवन गुरु के वचन करो ॥१ ॥"
+        "ब्रह्मज्ञान आतम दशवि, ज्ञान वही गुरुदेव बतावे ।",
+        "सत्गुरु श्रद्धा देख सुनावे, श्रवन गुरु के वचन करो ॥१ ॥"
       ],
       "romanLines": [
-        "Brahjajnyaan Aatam Dashvi, Gyaan Vahi Gurudev Bataave.",
-        "Sat‌Guru Shraddhaa Dekh Sunaave, Shravan Guru Ke Vachan Karo || 1 ||"
+        "Brahmagyaan Aatam Dashvi, Gyaan Vahi Gurudev Bataave.",
+        "Satguru Shraddhaa Dekh Sunaave, Shravan Guru Ke Vachan Karo || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "ब्रह्मातम को देखन हारा, सत्‌ शास्त्रों को जानन हारा ।",
+        "ब्रह्मातम को देखन हारा, सत् शास्त्रों को जानन हारा ।",
         "ऐसे गुरु के संग प्यारा, सफला नर तन रतन करो ॥२ ॥"
       ],
       "romanLines": [
-        "Brahmaatam Ko Dekhan Haaraa, Sat‌ Shaastron Ko Jaanan Haaraa.",
+        "Brahmaatam Ko Dekhan Haaraa, Sat Shaastron Ko Jaanan Haaraa.",
         "Aise Guru Ke Sang Pyaaraa, Saphlaa Nar Tan Ratan Karo || 2 ||"
       ]
     },
@@ -43,40 +43,40 @@
       "verseNumber": 3,
       "lines": [
         "और यतन जे जगत मंझारे, भव सागर में भेजनहारे ।",
-        "कहे टेऊँ निज रूप निहारे, जन्म मरण दुख भज्जन करो ॥ ३े ॥"
+        "कहे टेऊँ निज रूप निहारे, जन्म मरण दुख भज्जन करो ॥३ ॥"
       ],
       "romanLines": [
-        "Aur Yatan Je Jagat Manjhaare, Bhav Saagar Men Bhejnahaare.",
-        "Kahe Teun Nij Rup Nihaare, Janm Maran Dukh Bhajjan Karo || 3E ||"
+        "Aur Yatan Je Jagat Manjhaare, Bhav Saagar Mein Bhejanhaare.",
+        "Kahe Teun Nij Roop Nihaare, Janm Maran Dukh Bhajjan Karo || 3 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "ब्रह्जज्ञान आतम दशवि, ज्ञान वही गुरुदेव बतावे ।",
-      "सत्‌गुरु श्रद्धा देख सुनावे, श्रवन गुरु के वचन करो ॥१ ॥"
+      "ब्रह्मज्ञान आतम दशवि, ज्ञान वही गुरुदेव बतावे ।",
+      "सत्गुरु श्रद्धा देख सुनावे, श्रवन गुरु के वचन करो ॥१ ॥"
     ],
     [
-      "ब्रह्मातम को देखन हारा, सत्‌ शास्त्रों को जानन हारा ।",
+      "ब्रह्मातम को देखन हारा, सत् शास्त्रों को जानन हारा ।",
       "ऐसे गुरु के संग प्यारा, सफला नर तन रतन करो ॥२ ॥"
     ],
     [
       "और यतन जे जगत मंझारे, भव सागर में भेजनहारे ।",
-      "कहे टेऊँ निज रूप निहारे, जन्म मरण दुख भज्जन करो ॥ ३े ॥"
+      "कहे टेऊँ निज रूप निहारे, जन्म मरण दुख भज्जन करो ॥३ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Brahjajnyaan Aatam Dashvi, Gyaan Vahi Gurudev Bataave.",
-      "Sat‌Guru Shraddhaa Dekh Sunaave, Shravan Guru Ke Vachan Karo || 1 ||"
+      "Brahmagyaan Aatam Dashvi, Gyaan Vahi Gurudev Bataave.",
+      "Satguru Shraddhaa Dekh Sunaave, Shravan Guru Ke Vachan Karo || 1 ||"
     ],
     [
-      "Brahmaatam Ko Dekhan Haaraa, Sat‌ Shaastron Ko Jaanan Haaraa.",
+      "Brahmaatam Ko Dekhan Haaraa, Sat Shaastron Ko Jaanan Haaraa.",
       "Aise Guru Ke Sang Pyaaraa, Saphlaa Nar Tan Ratan Karo || 2 ||"
     ],
     [
-      "Aur Yatan Je Jagat Manjhaare, Bhav Saagar Men Bhejnahaare.",
-      "Kahe Teun Nij Rup Nihaare, Janm Maran Dukh Bhajjan Karo || 3E ||"
+      "Aur Yatan Je Jagat Manjhaare, Bhav Saagar Mein Bhejanhaare.",
+      "Kahe Teun Nij Roop Nihaare, Janm Maran Dukh Bhajjan Karo || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -95,5 +95,5 @@
   "overallOrder": 133,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 93",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

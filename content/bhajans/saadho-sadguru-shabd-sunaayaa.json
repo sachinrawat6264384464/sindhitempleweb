@@ -4,49 +4,49 @@
   "categoryId": "raag-huseni",
   "categoryName": "राग हुसैनी",
   "romanCategoryName": "Raag Huseni",
-  "title": "साधो सद्‌गुरु शब्द सुनाया",
-  "romanTitle": "Saadho Sad‌Guru Shabd Sunaayaa",
-  "firstLine": "Saadho Sad‌Guru Shabd Sunaayaa.",
+  "title": "साधो सद्गुरु शब्द सुनाया",
+  "romanTitle": "Saadho Sadguru Shabd Sunaayaa",
+  "firstLine": "Saadho Sadguru Shabd Sunaayaa.",
   "heading": "।। राग हुसेनी भजन ।। २ ।। ४६४।।",
   "tek": [
-    "साधो सद्‌गुरु शब्द सुनाया ।",
+    "साधो सद्गुरु शब्द सुनाया ।",
     "परम यथार्थ अर्थ उसी का भिन्न भिन्न कर समझाया ॥ टेक ॥"
   ],
   "romanTek": [
-    "Saadho Sad‌Guru Shabd Sunaayaa.",
+    "Saadho Sadguru Shabd Sunaayaa.",
     "Param Yathaarth Arth Usi Kaa Bhinn Bhinn Kar Samjhaayaa (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
-        "सत्‌ कर्मों की शिक्षा देके सकले पाप मिटाया ।",
+        "सत् कर्मों की शिक्षा देके सकले पाप मिटाया ।",
         "भूत बराबर चंचल मन को हरि मूरत ठहराया ॥१ ॥"
       ],
       "romanLines": [
-        "Sat‌ Karmon Ki Shikshaa Deke Sakle Paap Mitaayaa.",
-        "Bhut Baraabar Chanchal Man Ko Hari Murat Thahraayaa || 1 ||"
+        "Sat Karmon Ki Shikshaa Deke Sakle Paap Mitaayaa.",
+        "Bhoot Baraabar Chanchal Man Ko Hari Moorat Thahraayaa || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
         "अहंता ममता चित्त की मेटे अजपा जाप जपाया ।",
-        "सत्‌ असत्‌ का दे वीचारा संशय भ्रम भुलाया ॥२ ॥"
+        "सत् असत् का दे वीचारा संशय भ्रम भुलाया ॥२ ॥"
       ],
       "romanLines": [
         "Ahantaa Mamtaa Chitt Ki Mete Ajpaa Jaap Japaayaa.",
-        "Sat‌ Asat‌ Kaa De Vichaaraa Sanshay Bhram Bhulaayaa || 2 ||"
+        "Sat Asat Kaa De Veechaaraa Sanshay Bhram Bhulaayaa || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "ब्रह्जज्ञान का कर प्रकाशा देह अध्यास नसाया ।",
+        "ब्रह्मज्ञान का कर प्रकाशा देह अध्यास नसाया ।",
         "अन्तर बाहर व्यापक प्रभू प्रकट कर दिखलाया ॥३ ॥"
       ],
       "romanLines": [
-        "Brahjajnyaan Kaa Kar Prakaashaa Deh Adhyaas Nasaayaa.",
+        "Brahmagyaan Kaa Kar Prakaashaa Deh Adhyaas Nasaayaa.",
         "Antar Baahar Vyaapak Prabhu Prakat Kar Dikhlaayaa || 3 ||"
       ]
     },
@@ -58,64 +58,49 @@
       ],
       "romanLines": [
         "Kahe Teun Guru Kripaa Karke Apnaa Aap Lakhaayaa.",
-        "Janm Maran Kaa Bandhan Kaate Jivan Mukti Banaayaa || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "तर्ठ्ह"
-      ],
-      "romanLines": [
-        "Tarthh"
+        "Janm Maran Kaa Bandhan Kaate Jeevan Mukti Banaayaa || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "सत्‌ कर्मों की शिक्षा देके सकले पाप मिटाया ।",
+      "सत् कर्मों की शिक्षा देके सकले पाप मिटाया ।",
       "भूत बराबर चंचल मन को हरि मूरत ठहराया ॥१ ॥"
     ],
     [
       "अहंता ममता चित्त की मेटे अजपा जाप जपाया ।",
-      "सत्‌ असत्‌ का दे वीचारा संशय भ्रम भुलाया ॥२ ॥"
+      "सत् असत् का दे वीचारा संशय भ्रम भुलाया ॥२ ॥"
     ],
     [
-      "ब्रह्जज्ञान का कर प्रकाशा देह अध्यास नसाया ।",
+      "ब्रह्मज्ञान का कर प्रकाशा देह अध्यास नसाया ।",
       "अन्तर बाहर व्यापक प्रभू प्रकट कर दिखलाया ॥३ ॥"
     ],
     [
       "कहे टेऊँ गुरु कृपा करके अपना आप लखाया ।",
       "जन्म मरण का बन्धन काटे जीवन मुक्ति बनाया ॥४ ॥"
-    ],
-    [
-      "तर्ठ्ह"
     ]
   ],
   "romanLyrics": [
     [
-      "Sat‌ Karmon Ki Shikshaa Deke Sakle Paap Mitaayaa.",
-      "Bhut Baraabar Chanchal Man Ko Hari Murat Thahraayaa || 1 ||"
+      "Sat Karmon Ki Shikshaa Deke Sakle Paap Mitaayaa.",
+      "Bhoot Baraabar Chanchal Man Ko Hari Moorat Thahraayaa || 1 ||"
     ],
     [
       "Ahantaa Mamtaa Chitt Ki Mete Ajpaa Jaap Japaayaa.",
-      "Sat‌ Asat‌ Kaa De Vichaaraa Sanshay Bhram Bhulaayaa || 2 ||"
+      "Sat Asat Kaa De Veechaaraa Sanshay Bhram Bhulaayaa || 2 ||"
     ],
     [
-      "Brahjajnyaan Kaa Kar Prakaashaa Deh Adhyaas Nasaayaa.",
+      "Brahmagyaan Kaa Kar Prakaashaa Deh Adhyaas Nasaayaa.",
       "Antar Baahar Vyaapak Prabhu Prakat Kar Dikhlaayaa || 3 ||"
     ],
     [
       "Kahe Teun Guru Kripaa Karke Apnaa Aap Lakhaayaa.",
-      "Janm Maran Kaa Bandhan Kaate Jivan Mukti Banaayaa || 4 ||"
-    ],
-    [
-      "Tarthh"
+      "Janm Maran Kaa Bandhan Kaate Jeevan Mukti Banaayaa || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "साधो सद्‌गुरु शब्द सुनाया",
-    "Saadho Sad‌Guru Shabd Sunaayaa",
+    "साधो सद्गुरु शब्द सुनाया",
+    "Saadho Sadguru Shabd Sunaayaa",
     "राग हुसैनी भजन 2",
     "Raag Huseni Bhajan 2"
   ],
@@ -129,5 +114,5 @@
   "overallOrder": 463,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 260",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

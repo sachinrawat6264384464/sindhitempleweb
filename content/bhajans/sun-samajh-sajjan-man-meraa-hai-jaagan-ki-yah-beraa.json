@@ -21,13 +21,13 @@
         "धरे गुरु चरणों का ध्याना, हरे तन मन का अभिमाना ।",
         "पाय पूरण पद निर्बाना ।",
         "रही निष्काम, सुमर गुरु नाम, लहो सुखधाम,",
-        "कटे जम फेरा ॥१ ॥१ ॥"
+        "कटे जम फेरा ॥१ ॥"
       ],
       "romanLines": [
         "Dhare Guru Charnon Kaa Dhyaanaa, Hare Tan Man Kaa Abhimaanaa.",
-        "Paay Puran Pad Nirbaanaa.",
+        "Paay Pooran Pad Nirbaanaa.",
         "Rahi Nishkaam, Sumar Guru Naam, Laho Sukhdhaam,",
-        "Kate Jam Pheraa || 1 || 1 ||"
+        "Kate Jam Pheraa || 1 ||"
       ]
     },
     {
@@ -39,9 +39,9 @@
         "पाओ निज डेरा ॥२ ॥"
       ],
       "romanLines": [
-        "Paae Apne Ur Men Jhaati, Kar Apne Ko Isbaati,",
+        "Paae Apne Ur Mein Jhaati, Kar Apne Ko Isbaati,",
         "Har Paanchon Bhed Shraanti.",
-        "Dhare Hari Dhyaan, Gahi Guru Gyaan, Kate Ajnyaan,",
+        "Dhare Hari Dhyaan, Gahi Guru Gyaan, Kate Agyaan,",
         "Paao Nij Deraa || 2 ||"
       ]
     },
@@ -55,7 +55,7 @@
       ],
       "romanLines": [
         "Kahe Teun Guru Prasaadi, Laay Antar Sahaj Samaadhi,",
-        "Taj Jhuthi Jagat Upaadhi.",
+        "Taj Jhoothi Jagat Upaadhi.",
         "Jape Guru Jaap, Lakhe Nij Aap, Haro Santaap,",
         "Turat Tan Keraa || 3 ||"
       ]
@@ -66,7 +66,7 @@
       "धरे गुरु चरणों का ध्याना, हरे तन मन का अभिमाना ।",
       "पाय पूरण पद निर्बाना ।",
       "रही निष्काम, सुमर गुरु नाम, लहो सुखधाम,",
-      "कटे जम फेरा ॥१ ॥१ ॥"
+      "कटे जम फेरा ॥१ ॥"
     ],
     [
       "पाए अपने उर में झाती, कर अपने को इस्बाती,",
@@ -84,19 +84,19 @@
   "romanLyrics": [
     [
       "Dhare Guru Charnon Kaa Dhyaanaa, Hare Tan Man Kaa Abhimaanaa.",
-      "Paay Puran Pad Nirbaanaa.",
+      "Paay Pooran Pad Nirbaanaa.",
       "Rahi Nishkaam, Sumar Guru Naam, Laho Sukhdhaam,",
-      "Kate Jam Pheraa || 1 || 1 ||"
+      "Kate Jam Pheraa || 1 ||"
     ],
     [
-      "Paae Apne Ur Men Jhaati, Kar Apne Ko Isbaati,",
+      "Paae Apne Ur Mein Jhaati, Kar Apne Ko Isbaati,",
       "Har Paanchon Bhed Shraanti.",
-      "Dhare Hari Dhyaan, Gahi Guru Gyaan, Kate Ajnyaan,",
+      "Dhare Hari Dhyaan, Gahi Guru Gyaan, Kate Agyaan,",
       "Paao Nij Deraa || 2 ||"
     ],
     [
       "Kahe Teun Guru Prasaadi, Laay Antar Sahaj Samaadhi,",
-      "Taj Jhuthi Jagat Upaadhi.",
+      "Taj Jhoothi Jagat Upaadhi.",
       "Jape Guru Jaap, Lakhe Nij Aap, Haro Santaap,",
       "Turat Tan Keraa || 3 ||"
     ]
@@ -117,5 +117,5 @@
   "overallOrder": 251,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 156",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -29,7 +29,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "सनतों की मैं करके सेवा, देखा अन्तर आत्म देवा ।",
+        "सन्तों की मैं करके सेवा, देखा अन्तर आत्म देवा ।",
         "मुक्ति पदार्थ पाया ॥२ ॥"
       ],
       "romanLines": [
@@ -40,11 +40,11 @@
     {
       "verseNumber": 3,
       "lines": [
-        "सनतों की मैं सुन कर बानी, पाया पूरन पद निर्बानी ।",
+        "सन्तों की मैं सुन कर बानी, पाया पूरन पद निर्बानी ।",
         "जन्म मरन दुख जाया ॥३ ॥"
       ],
       "romanLines": [
-        "Santon Ki Main Sun Kar Baani, Paayaa Puran Pad Nirbaani.",
+        "Santon Ki Main Sun Kar Baani, Paayaa Pooran Pad Nirbaani.",
         "Janm Maran Dukh Jaayaa || 3 ||"
       ]
     },
@@ -56,16 +56,7 @@
       ],
       "romanLines": [
         "Kahe Teun Dhan Bhaag Hamaare, Aaj Mere Ghar Sant Padhaare.",
-        "Ur Men Aanand Chhaayaa || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ठ्ह्य"
-      ],
-      "romanLines": [
-        "Thhy"
+        "Ur Mein Aanand Chhaayaa || 4 ||"
       ]
     }
   ],
@@ -75,19 +66,16 @@
       "ले हरि नाम ध्याया ॥१ ॥"
     ],
     [
-      "सनतों की मैं करके सेवा, देखा अन्तर आत्म देवा ।",
+      "सन्तों की मैं करके सेवा, देखा अन्तर आत्म देवा ।",
       "मुक्ति पदार्थ पाया ॥२ ॥"
     ],
     [
-      "सनतों की मैं सुन कर बानी, पाया पूरन पद निर्बानी ।",
+      "सन्तों की मैं सुन कर बानी, पाया पूरन पद निर्बानी ।",
       "जन्म मरन दुख जाया ॥३ ॥"
     ],
     [
       "कहे टेऊँ धन भाग हमारे, आज मेरे घर सन्त पधारे ।",
       "उर में आनन्द छाया ॥४ ॥"
-    ],
-    [
-      "ठ्ह्य"
     ]
   ],
   "romanLyrics": [
@@ -100,15 +88,12 @@
       "Mukti Padaarth Paayaa || 2 ||"
     ],
     [
-      "Santon Ki Main Sun Kar Baani, Paayaa Puran Pad Nirbaani.",
+      "Santon Ki Main Sun Kar Baani, Paayaa Pooran Pad Nirbaani.",
       "Janm Maran Dukh Jaayaa || 3 ||"
     ],
     [
       "Kahe Teun Dhan Bhaag Hamaare, Aaj Mere Ghar Sant Padhaare.",
-      "Ur Men Aanand Chhaayaa || 4 ||"
-    ],
-    [
-      "Thhy"
+      "Ur Mein Aanand Chhaayaa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 730,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 388",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

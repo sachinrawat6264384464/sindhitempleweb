@@ -1,0 +1,105 @@
+{
+  "id": "bhajan-0833",
+  "slug": "re-man-meraa-samajh-pyaaraa-jag-mein-ko-nahin-mitra-tumhaaraa",
+  "categoryId": "raag-jog",
+  "categoryName": "राग जोग",
+  "romanCategoryName": "Raag Jog",
+  "title": "रे मन मेरा समझ प्यारा, जग में को नहिं मित्र तुम्हारा",
+  "romanTitle": "Re Man Meraa Samajh Pyaaraa, Jag Mein Ko Nahin Mitra Tumhaaraa",
+  "firstLine": "Re Man Meraa Samajh Pyaaraa, Jag Mein Ko Nahin Mitra Tumhaaraa (Tek).",
+  "heading": "।। राग जोग भजन ।। ५ ।। ८३५।।",
+  "tek": [
+    "रे मन मेरा समझ प्यारा, जग में को नहिं मित्र तुम्हारा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Re Man Meraa Samajh Pyaaraa, Jag Mein Ko Nahin Mitra Tumhaaraa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "स्वार्थ से सबहीं गल लावत, बिन स्वार्थ को निकट न आवत ।",
+        "मतलब का है सब संसारा ॥१ ॥"
+      ],
+      "romanLines": [
+        "Svaarth Se Sabhin Gal Laavat, Bin Svaarth Ko Nikat Na Aavat.",
+        "Matlab Kaa Hai Sab Sansaaraa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "काम दाम हित राखे नाता, तां बिन कोय न किसको भाता ।",
+        "ऐसा है जग का व्यवहारा ॥? ॥",
+        "जिन कारण तुम पाप कमाते, देश छोड़ परदेशहिं जाते ।",
+        "अन्त समय वे करत किनारा ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kaam Daam Hit Raakhe Naataa, Taan Bin Koy Na Kisko Bhaataa.",
+        "Aisaa Hai Jag Kaa Vyavhaaraa || ? ||",
+        "Jin Kaaran Tum Paap Kamaate, Desh Chhor Pardeshhin Jaate.",
+        "Ant Samay Ve Karat Kinaaraa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ जग प्रीती तजिये, भाव भक्ति से हरि को भजिये ।",
+        "इस विधि तेरा होय उद्धारा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Jag Preeti Tajiye, Bhaav Bhakti Se Hari Ko Bhajiye.",
+        "Is Vidhi Teraa Hoy Uddhaaraa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "स्वार्थ से सबहीं गल लावत, बिन स्वार्थ को निकट न आवत ।",
+      "मतलब का है सब संसारा ॥१ ॥"
+    ],
+    [
+      "काम दाम हित राखे नाता, तां बिन कोय न किसको भाता ।",
+      "ऐसा है जग का व्यवहारा ॥? ॥",
+      "जिन कारण तुम पाप कमाते, देश छोड़ परदेशहिं जाते ।",
+      "अन्त समय वे करत किनारा ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ जग प्रीती तजिये, भाव भक्ति से हरि को भजिये ।",
+      "इस विधि तेरा होय उद्धारा ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Svaarth Se Sabhin Gal Laavat, Bin Svaarth Ko Nikat Na Aavat.",
+      "Matlab Kaa Hai Sab Sansaaraa || 1 ||"
+    ],
+    [
+      "Kaam Daam Hit Raakhe Naataa, Taan Bin Koy Na Kisko Bhaataa.",
+      "Aisaa Hai Jag Kaa Vyavhaaraa || ? ||",
+      "Jin Kaaran Tum Paap Kamaate, Desh Chhor Pardeshhin Jaate.",
+      "Ant Samay Ve Karat Kinaaraa || 3 ||"
+    ],
+    [
+      "Kahe Teun Jag Preeti Tajiye, Bhaav Bhakti Se Hari Ko Bhajiye.",
+      "Is Vidhi Teraa Hoy Uddhaaraa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "रे मन मेरा समझ प्यारा, जग में को नहिं मित्र तुम्हारा",
+    "Re Man Meraa Samajh Pyaaraa, Jag Mein Ko Nahin Mitra Tumhaaraa",
+    "राग जोग भजन 5",
+    "Raag Jog Bhajan 5"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-jog",
+    "bhajan"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 833,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 442",
+  "updatedAt": "2026-12-20"
+}

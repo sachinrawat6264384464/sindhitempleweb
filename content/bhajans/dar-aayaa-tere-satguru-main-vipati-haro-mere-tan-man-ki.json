@@ -1,0 +1,97 @@
+{
+  "id": "bhajan-0295",
+  "slug": "dar-aayaa-tere-satguru-main-vipati-haro-mere-tan-man-ki",
+  "categoryId": "raag-bhairvi",
+  "categoryName": "राग भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "दर आया तेरे सत्गुरु मैं, विपति हरो मेरे तन मन की",
+  "romanTitle": "Dar Aayaa Tere Satguru Main, Vipati Haro Mere Tan Man Ki",
+  "firstLine": "Dar Aayaa Tere Satguru Main, Vipati Haro Mere Tan Man Ki (Tek).",
+  "heading": "।। राग भैरवी भजन ।। ८० ।। २९५।।",
+  "tek": [
+    "दर आया तेरे सत्गुरु मैं, विपति हरो मेरे तन मन की ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Dar Aayaa Tere Satguru Main, Vipati Haro Mere Tan Man Ki (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हम पापी अधम अआज्ञानी है, तुम पूर्ण ब्रह्मज्ञानी है ।",
+        "दे खान ज्ञान गुण रतनन की ॥१ ॥"
+      ],
+      "romanLines": [
+        "Ham Paapi Adham Aagyaani Hai, Tum Poorn Brahmagyaani Hai.",
+        "De Khaan Gyaan Gun Ratnan Ki || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मैं जम से हरदम डरता हैँ, पुनि जग में जमता मरता हैँ ।",
+        "अब चौरासी कट निज जन की ॥२ ॥"
+      ],
+      "romanLines": [
+        "Main Jam Se Hardam Dartaa Hain, Puni Jag Mein Jamtaa Martaa Hain.",
+        "Ab Chauraasi Kat Nij Jan Ki || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "टेऊँ सब जग देखा मैं, तुम जैसा ना पेखा मैं ।",
+        "ओट गही तेरे चरनन की ॥३ ॥"
+      ],
+      "romanLines": [
+        "Teun Sab Jag Dekhaa Main, Tum Jaisaa Naa Pekhaa Main.",
+        "Ot Gahi Tere Charnan Ki || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हम पापी अधम अआज्ञानी है, तुम पूर्ण ब्रह्मज्ञानी है ।",
+      "दे खान ज्ञान गुण रतनन की ॥१ ॥"
+    ],
+    [
+      "मैं जम से हरदम डरता हैँ, पुनि जग में जमता मरता हैँ ।",
+      "अब चौरासी कट निज जन की ॥२ ॥"
+    ],
+    [
+      "टेऊँ सब जग देखा मैं, तुम जैसा ना पेखा मैं ।",
+      "ओट गही तेरे चरनन की ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ham Paapi Adham Aagyaani Hai, Tum Poorn Brahmagyaani Hai.",
+      "De Khaan Gyaan Gun Ratnan Ki || 1 ||"
+    ],
+    [
+      "Main Jam Se Hardam Dartaa Hain, Puni Jag Mein Jamtaa Martaa Hain.",
+      "Ab Chauraasi Kat Nij Jan Ki || 2 ||"
+    ],
+    [
+      "Teun Sab Jag Dekhaa Main, Tum Jaisaa Naa Pekhaa Main.",
+      "Ot Gahi Tere Charnan Ki || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "दर आया तेरे सत्गुरु मैं, विपति हरो मेरे तन मन की",
+    "Dar Aayaa Tere Satguru Main, Vipati Haro Mere Tan Man Ki",
+    "राग भैरवी भजन 80",
+    "Raag Bhairvi Bhajan 80"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-bhairvi",
+    "bhajan"
+  ],
+  "displayOrder": 80,
+  "overallOrder": 295,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 178",
+  "updatedAt": "2026-12-20"
+}

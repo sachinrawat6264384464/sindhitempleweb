@@ -22,7 +22,7 @@
         "भक्त जनों का इष्ट नारायण, नारायण को हृदय धरिये ॥१ ॥"
       ],
       "romanLines": [
-        "Brahm Jnyaanin Ki Jnyey Naaraayan, Dhyaanin Ki Hai Dhyey Naaraayan.",
+        "Brahm Gyaanin Ki Gyey Naaraayan, Dhyaanin Ki Hai Dhyey Naaraayan.",
         "Bhakt Janon Kaa Isht Naaraayan, Naaraayan Ko Hriday Dhariye || 1 ||"
       ]
     },
@@ -34,19 +34,17 @@
       ],
       "romanLines": [
         "Sab Dharmon Kaa Phal Naaraayan, Sab Karmon Kaa Bal Naaraayan.",
-        "Santajnon Kaa Dhan Naaraayan, Naaraayan Se Jiu Jakriye || 2 ||"
+        "Santajnon Kaa Dhan Naaraayan, Naaraayan Se Jeeu Jakriye || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "्त्त",
         "आदि नारायण, अन्त नारायण, मध्य नारायण नित्य नारायण ।",
         "यहां नारायण वहां नारायण, नारायण के पांव पकड़िये ॥३ ॥"
       ],
       "romanLines": [
-        "Tt",
-        "Aadi Naaraayan, Ant Naaraayan, Madhy Naaraayan Nity Naaraayan.",
+        "Aadi Naaraayan, Ant Naaraayan, Madhya Naaraayan Nitya Naaraayan.",
         "Yahaan Naaraayan Vahaan Naaraayan, Naaraayan Ke Paanv Pakriye || 3 ||"
       ]
     },
@@ -72,7 +70,6 @@
       "सन्तजनों का धन नारायण, नारायण से जीउ जकड़िये ॥२ ॥"
     ],
     [
-      "्त्त",
       "आदि नारायण, अन्त नारायण, मध्य नारायण नित्य नारायण ।",
       "यहां नारायण वहां नारायण, नारायण के पांव पकड़िये ॥३ ॥"
     ],
@@ -83,16 +80,15 @@
   ],
   "romanLyrics": [
     [
-      "Brahm Jnyaanin Ki Jnyey Naaraayan, Dhyaanin Ki Hai Dhyey Naaraayan.",
+      "Brahm Gyaanin Ki Gyey Naaraayan, Dhyaanin Ki Hai Dhyey Naaraayan.",
       "Bhakt Janon Kaa Isht Naaraayan, Naaraayan Ko Hriday Dhariye || 1 ||"
     ],
     [
       "Sab Dharmon Kaa Phal Naaraayan, Sab Karmon Kaa Bal Naaraayan.",
-      "Santajnon Kaa Dhan Naaraayan, Naaraayan Se Jiu Jakriye || 2 ||"
+      "Santajnon Kaa Dhan Naaraayan, Naaraayan Se Jeeu Jakriye || 2 ||"
     ],
     [
-      "Tt",
-      "Aadi Naaraayan, Ant Naaraayan, Madhy Naaraayan Nity Naaraayan.",
+      "Aadi Naaraayan, Ant Naaraayan, Madhya Naaraayan Nitya Naaraayan.",
       "Yahaan Naaraayan Vahaan Naaraayan, Naaraayan Ke Paanv Pakriye || 3 ||"
     ],
     [
@@ -116,5 +112,5 @@
   "overallOrder": 338,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 201",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

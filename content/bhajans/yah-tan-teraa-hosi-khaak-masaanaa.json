@@ -26,10 +26,10 @@
         "भोर नखट पते बून्द न ठाना ॥२ ॥"
       ],
       "romanLines": [
-        "Bij Dhanush Jyon Mrig Jal Maayaa, Taruvar Baadal Dhupr Chhaayaa.",
+        "Beej Dhanush Jyon Mrig Jal Maayaa, Taruvar Baadal Dhoopra Chhaayaa.",
         "Steshan Par Pal Ghari Thikaanaa || 1 ||",
-        "Khel Madaari Jyon Sansaaraa, Aadity Olaa Urhain Paaraa.",
-        "Bhor Nakhat Pate Bund Na Thaanaa || 2 ||"
+        "Khel Madaari Jyon Sansaaraa, Aaditya Olaa Urhain Paaraa.",
+        "Bhor Nakhat Pate Boond Na Thaanaa || 2 ||"
       ]
     },
     {
@@ -40,20 +40,18 @@
       ],
       "romanLines": [
         "Maat Pitaa Sut Bandhu Lugaai, Saath Chale Naa Dhan Ik Paai.",
-        "Sukhe Vriksh Jyon Panchhi Uraanaa || 3 ||"
+        "Sookhe Vriksh Jyon Panchhi Uraanaa || 3 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "द््य्",
         "पापी जग में पाप कमावे, जाकर नरकें दुख को पावे ।",
         "तांते भूल न पाप कमाना ॥४ ॥"
       ],
       "romanLines": [
-        "Dy",
-        "Paapi Jag Men Paap Kamaave, Jaakar Narken Dukh Ko Paave.",
-        "Taante Bhul Na Paap Kamaanaa || 4 ||"
+        "Paapi Jag Mein Paap Kamaave, Jaakar Narken Dukh Ko Paave.",
+        "Taante Bhool Na Paap Kamaanaa || 4 ||"
       ]
     },
     {
@@ -63,7 +61,7 @@
         "फेर न होवे उसका आना ॥५ ॥"
       ],
       "romanLines": [
-        "Dharmi Puny Kar Svarg Jaave, Jnyaani Shuddh Svarup Samaave.",
+        "Dharmi Punya Kar Svarg Jaave, Gyaani Shuddh Svaroop Samaave.",
         "Pher Na Hove Uskaa Aanaa || 5 ||"
       ]
     },
@@ -74,7 +72,7 @@
         "तन मन धन का तज अभिमाना ॥६ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Tore Tinon Pardaa, Guru Bhakti Kaa Karle Saudaa.",
+        "Kahe Teun Tore Teenon Pardaa, Guru Bhakti Kaa Karle Saudaa.",
         "Tan Man Dhan Kaa Taj Abhimaanaa || 6 ||"
       ]
     }
@@ -91,7 +89,6 @@
       "सूखे वृक्ष ज्यों पंछी उड़ाना ॥३ ॥"
     ],
     [
-      "द््य्",
       "पापी जग में पाप कमावे, जाकर नरकें दुख को पावे ।",
       "तांते भूल न पाप कमाना ॥४ ॥"
     ],
@@ -106,26 +103,25 @@
   ],
   "romanLyrics": [
     [
-      "Bij Dhanush Jyon Mrig Jal Maayaa, Taruvar Baadal Dhupr Chhaayaa.",
+      "Beej Dhanush Jyon Mrig Jal Maayaa, Taruvar Baadal Dhoopra Chhaayaa.",
       "Steshan Par Pal Ghari Thikaanaa || 1 ||",
-      "Khel Madaari Jyon Sansaaraa, Aadity Olaa Urhain Paaraa.",
-      "Bhor Nakhat Pate Bund Na Thaanaa || 2 ||"
+      "Khel Madaari Jyon Sansaaraa, Aaditya Olaa Urhain Paaraa.",
+      "Bhor Nakhat Pate Boond Na Thaanaa || 2 ||"
     ],
     [
       "Maat Pitaa Sut Bandhu Lugaai, Saath Chale Naa Dhan Ik Paai.",
-      "Sukhe Vriksh Jyon Panchhi Uraanaa || 3 ||"
+      "Sookhe Vriksh Jyon Panchhi Uraanaa || 3 ||"
     ],
     [
-      "Dy",
-      "Paapi Jag Men Paap Kamaave, Jaakar Narken Dukh Ko Paave.",
-      "Taante Bhul Na Paap Kamaanaa || 4 ||"
+      "Paapi Jag Mein Paap Kamaave, Jaakar Narken Dukh Ko Paave.",
+      "Taante Bhool Na Paap Kamaanaa || 4 ||"
     ],
     [
-      "Dharmi Puny Kar Svarg Jaave, Jnyaani Shuddh Svarup Samaave.",
+      "Dharmi Punya Kar Svarg Jaave, Gyaani Shuddh Svaroop Samaave.",
       "Pher Na Hove Uskaa Aanaa || 5 ||"
     ],
     [
-      "Kahe Teun Tore Tinon Pardaa, Guru Bhakti Kaa Karle Saudaa.",
+      "Kahe Teun Tore Teenon Pardaa, Guru Bhakti Kaa Karle Saudaa.",
       "Tan Man Dhan Kaa Taj Abhimaanaa || 6 ||"
     ]
   ],
@@ -145,5 +141,5 @@
   "overallOrder": 481,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 269",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

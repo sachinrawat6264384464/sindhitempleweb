@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Man Shaanti Shaanti Shaanti Gaho.",
-    "Kalnaa Men Bahu Janm Ganvaayaa, Ab To Puran Shaanti Gaho (Tek)."
+    "Kalnaa Mein Bahu Janm Ganvaayaa, Ab To Pooran Shaanti Gaho (Tek)."
   ],
   "verses": [
     {
@@ -24,8 +24,8 @@
         "जीव भाव से भय कर भागों, ब्रह्म भाव निर्भान्ति गहो ॥१ ॥"
       ],
       "romanLines": [
-        "Sankalp Vikalp Malin Tyaago, Aatam Chintan Men Nit Laago.",
-        "Jiv Bhaav Se Bhay Kar Bhaagon, Brahm Bhaav Nirbhaanti Gaho || 1 ||"
+        "Sankalp Vikalp Malin Tyaago, Aatam Chintan Mein Nit Laago.",
+        "Jeev Bhaav Se Bhay Kar Bhaagon, Brahm Bhaav Nirbhaanti Gaho || 1 ||"
       ]
     },
     {
@@ -43,15 +43,15 @@
       "verseNumber": 3,
       "lines": [
         "अपने घर से भूल अजाना, जग में स्वांग धरे तुम नाना ।",
-        "पशु पंछी कब भये इन्साना, अब तो अपनी क्रान्ति गहो ॥ डे ॥",
+        "पशु पंछी कब भये इन्साना, अब तो अपनी क्रान्ति गहो ॥३ ॥",
         "कहता टेऊँ सुन मन मेरे, जग में तुमने बहु दुख हेरे ।",
         "अब तो स्थित हो निज डेरे, पूरण गुरु की पान्ति गहो ॥४ ॥"
       ],
       "romanLines": [
-        "Apne Ghar Se Bhul Ajaanaa, Jag Men Svaang Dhare Tum Naanaa.",
-        "Pashu Panchhi Kab Bhaye Insaanaa, Ab To Apni Kraanti Gaho || De ||",
-        "Kahtaa Teun Sun Man Mere, Jag Men Tumne Bahu Dukh Here.",
-        "Ab To Sthit Ho Nij Dere, Puran Guru Ki Paanti Gaho || 4 ||"
+        "Apne Ghar Se Bhool Ajaanaa, Jag Mein Svaang Dhare Tum Naanaa.",
+        "Pashu Panchhi Kab Bhaye Insaanaa, Ab To Apni Kraanti Gaho || 3 ||",
+        "Kahtaa Teun Sun Man Mere, Jag Mein Tumne Bahu Dukh Here.",
+        "Ab To Sthit Ho Nij Dere, Pooran Guru Ki Paanti Gaho || 4 ||"
       ]
     }
   ],
@@ -66,25 +66,25 @@
     ],
     [
       "अपने घर से भूल अजाना, जग में स्वांग धरे तुम नाना ।",
-      "पशु पंछी कब भये इन्साना, अब तो अपनी क्रान्ति गहो ॥ डे ॥",
+      "पशु पंछी कब भये इन्साना, अब तो अपनी क्रान्ति गहो ॥३ ॥",
       "कहता टेऊँ सुन मन मेरे, जग में तुमने बहु दुख हेरे ।",
       "अब तो स्थित हो निज डेरे, पूरण गुरु की पान्ति गहो ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Sankalp Vikalp Malin Tyaago, Aatam Chintan Men Nit Laago.",
-      "Jiv Bhaav Se Bhay Kar Bhaagon, Brahm Bhaav Nirbhaanti Gaho || 1 ||"
+      "Sankalp Vikalp Malin Tyaago, Aatam Chintan Mein Nit Laago.",
+      "Jeev Bhaav Se Bhay Kar Bhaagon, Brahm Bhaav Nirbhaanti Gaho || 1 ||"
     ],
     [
       "Avidyaa Se Mil Jagat Pasaaraa, Rachiyaa Tumne Baarambaaraa.",
       "Ab To Lay Kar Sab Vistaaraa, Aphur Bhavan Is Bhaanti Gaho || 2 ||"
     ],
     [
-      "Apne Ghar Se Bhul Ajaanaa, Jag Men Svaang Dhare Tum Naanaa.",
-      "Pashu Panchhi Kab Bhaye Insaanaa, Ab To Apni Kraanti Gaho || De ||",
-      "Kahtaa Teun Sun Man Mere, Jag Men Tumne Bahu Dukh Here.",
-      "Ab To Sthit Ho Nij Dere, Puran Guru Ki Paanti Gaho || 4 ||"
+      "Apne Ghar Se Bhool Ajaanaa, Jag Mein Svaang Dhare Tum Naanaa.",
+      "Pashu Panchhi Kab Bhaye Insaanaa, Ab To Apni Kraanti Gaho || 3 ||",
+      "Kahtaa Teun Sun Man Mere, Jag Mein Tumne Bahu Dukh Here.",
+      "Ab To Sthit Ho Nij Dere, Pooran Guru Ki Paanti Gaho || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -103,5 +103,5 @@
   "overallOrder": 131,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 92",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

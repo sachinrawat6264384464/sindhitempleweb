@@ -22,7 +22,7 @@
         "शब्द गुरू का याद करन से, निकट नहीं वे आवत हैं ॥१ ॥"
       ],
       "romanLines": [
-        "Antakaal Men Aakar Jabhin, Yam Ke Dut Daraavat Hain.",
+        "Antakaal Mein Aakar Jabhin, Yam Ke Doot Daraavat Hain.",
         "Shabd Guru Kaa Yaad Karan Se, Nikat Nahin Ve Aavat Hain || 1 ||"
       ]
     },
@@ -41,14 +41,14 @@
       "verseNumber": 3,
       "lines": [
         "घोर झंगल में मारन हित जब, दुश्मन घेरा लावत है ।",
-        "शब्द गुरू का याद करन से, वैरी सब क्षय पावत है ॥ डे ॥",
+        "शब्द गुरू का याद करन से, वैरी सब क्षय पावत है ॥३ ॥",
         "तांते गुरु का शब्द न भूलो, सन्त सभी समझावत है ।",
         "कहता टेऊँ शब्द गुरू का, हरदम लाज बचावत है ॥४ ॥"
       ],
       "romanLines": [
-        "Ghor Jhangal Men Maaran Hit Jab, Dushman Gheraa Laavat Hai.",
-        "Shabd Guru Kaa Yaad Karan Se, Vairi Sab Kshay Paavat Hai || De ||",
-        "Taante Guru Kaa Shabd Na Bhulo, Sant Sabhi Samjhaavat Hai.",
+        "Ghor Jhangal Mein Maaran Hit Jab, Dushman Gheraa Laavat Hai.",
+        "Shabd Guru Kaa Yaad Karan Se, Vairi Sab Kshay Paavat Hai || 3 ||",
+        "Taante Guru Kaa Shabd Na Bhoolo, Sant Sabhi Samjhaavat Hai.",
         "Kahtaa Teun Shabd Guru Kaa, Hardam Laaj Bachaavat Hai || 4 ||"
       ]
     }
@@ -64,14 +64,14 @@
     ],
     [
       "घोर झंगल में मारन हित जब, दुश्मन घेरा लावत है ।",
-      "शब्द गुरू का याद करन से, वैरी सब क्षय पावत है ॥ डे ॥",
+      "शब्द गुरू का याद करन से, वैरी सब क्षय पावत है ॥३ ॥",
       "तांते गुरु का शब्द न भूलो, सन्त सभी समझावत है ।",
       "कहता टेऊँ शब्द गुरू का, हरदम लाज बचावत है ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Antakaal Men Aakar Jabhin, Yam Ke Dut Daraavat Hain.",
+      "Antakaal Mein Aakar Jabhin, Yam Ke Doot Daraavat Hain.",
       "Shabd Guru Kaa Yaad Karan Se, Nikat Nahin Ve Aavat Hain || 1 ||"
     ],
     [
@@ -79,9 +79,9 @@
       "Shabd Guru Kaa Yaad Karan Se, Beraa So Tar Jaavat Hai || 2 ||"
     ],
     [
-      "Ghor Jhangal Men Maaran Hit Jab, Dushman Gheraa Laavat Hai.",
-      "Shabd Guru Kaa Yaad Karan Se, Vairi Sab Kshay Paavat Hai || De ||",
-      "Taante Guru Kaa Shabd Na Bhulo, Sant Sabhi Samjhaavat Hai.",
+      "Ghor Jhangal Mein Maaran Hit Jab, Dushman Gheraa Laavat Hai.",
+      "Shabd Guru Kaa Yaad Karan Se, Vairi Sab Kshay Paavat Hai || 3 ||",
+      "Taante Guru Kaa Shabd Na Bhoolo, Sant Sabhi Samjhaavat Hai.",
       "Kahtaa Teun Shabd Guru Kaa, Hardam Laaj Bachaavat Hai || 4 ||"
     ]
   ],
@@ -101,5 +101,5 @@
   "overallOrder": 45,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 48",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

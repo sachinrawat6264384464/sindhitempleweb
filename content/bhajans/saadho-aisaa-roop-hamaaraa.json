@@ -1,0 +1,118 @@
+{
+  "id": "bhajan-0464",
+  "slug": "saadho-aisaa-roop-hamaaraa",
+  "categoryId": "raag-huseni",
+  "categoryName": "राग हुसैनी",
+  "romanCategoryName": "Raag Huseni",
+  "title": "साधो ऐसा रूप हमारा",
+  "romanTitle": "Saadho Aisaa Roop Hamaaraa",
+  "firstLine": "Saadho Aisaa Roop Hamaaraa.",
+  "heading": "।। राग हुसेनी भजन ।। ३ ।। ४६५।।",
+  "tek": [
+    "साधो ऐसा रूप हमारा ।",
+    "जाग्रत स्वप्न सुषोप्ति का जो साक्षी सिरजणहारा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Saadho Aisaa Roop Hamaaraa.",
+    "Jaagrat Svapna Sushopti Kaa Jo Saakshi Sirjanhaaraa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "धोला पीला नाहीं नीला लाल नहीं है कारा ।",
+        "रंग रूप नहिं धूप न छाया ना को अंग अकारा ॥१ ॥"
+      ],
+      "romanLines": [
+        "Dholaa Peelaa Naahin Neelaa Laal Nahin Hai Kaaraa.",
+        "Rang Roop Nahin Dhoop Na Chhaayaa Naa Ko Ang Akaaraa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "चार वेद तिहँ जानत नाहीं ना पुनि पुराण अठारा ।",
+        "योगी पण्डित पार न पावत है सो अगम अपारा ॥२ ॥"
+      ],
+      "romanLines": [
+        "Chaar Ved Tihan Jaanat Naahin Naa Puni Puraan Athaaraa.",
+        "Yogi Pandit Paar Na Paavat Hai So Agam Apaaraa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ऊँच नीच नहिं छोटा लंबा हलका नाहीं भारा ।",
+        "भेष पन्थ नहिं वर्ण न ज़ाती तीन गुणों से न्यारा ॥३ ॥"
+      ],
+      "romanLines": [
+        "Oonch Neech Nahin Chhotaa Lambaa Halkaa Naahin Bhaaraa.",
+        "Bhesh Panth Nahin Varn Na Zaati Teen Gunon Se Nyaaraa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहता टेऊँ अज अविनाशी निर्गुण निरहंकारा ।",
+        "चींटी कुंचर माहिं व्यापक सच्चित् आनन्द सारा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahtaa Teun Aj Avinaashi Nirgun Nirhankaaraa.",
+        "Cheenti Kunchar Maahin Vyaapak Sachchit Aanand Saaraa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "धोला पीला नाहीं नीला लाल नहीं है कारा ।",
+      "रंग रूप नहिं धूप न छाया ना को अंग अकारा ॥१ ॥"
+    ],
+    [
+      "चार वेद तिहँ जानत नाहीं ना पुनि पुराण अठारा ।",
+      "योगी पण्डित पार न पावत है सो अगम अपारा ॥२ ॥"
+    ],
+    [
+      "ऊँच नीच नहिं छोटा लंबा हलका नाहीं भारा ।",
+      "भेष पन्थ नहिं वर्ण न ज़ाती तीन गुणों से न्यारा ॥३ ॥"
+    ],
+    [
+      "कहता टेऊँ अज अविनाशी निर्गुण निरहंकारा ।",
+      "चींटी कुंचर माहिं व्यापक सच्चित् आनन्द सारा ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dholaa Peelaa Naahin Neelaa Laal Nahin Hai Kaaraa.",
+      "Rang Roop Nahin Dhoop Na Chhaayaa Naa Ko Ang Akaaraa || 1 ||"
+    ],
+    [
+      "Chaar Ved Tihan Jaanat Naahin Naa Puni Puraan Athaaraa.",
+      "Yogi Pandit Paar Na Paavat Hai So Agam Apaaraa || 2 ||"
+    ],
+    [
+      "Oonch Neech Nahin Chhotaa Lambaa Halkaa Naahin Bhaaraa.",
+      "Bhesh Panth Nahin Varn Na Zaati Teen Gunon Se Nyaaraa || 3 ||"
+    ],
+    [
+      "Kahtaa Teun Aj Avinaashi Nirgun Nirhankaaraa.",
+      "Cheenti Kunchar Maahin Vyaapak Sachchit Aanand Saaraa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "साधो ऐसा रूप हमारा",
+    "Saadho Aisaa Roop Hamaaraa",
+    "राग हुसैनी भजन 3",
+    "Raag Huseni Bhajan 3"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-huseni",
+    "bhajan"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 464,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 261",
+  "updatedAt": "2026-12-20"
+}

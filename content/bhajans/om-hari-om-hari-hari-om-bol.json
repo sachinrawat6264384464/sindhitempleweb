@@ -24,19 +24,19 @@
         "अन्तर बाहर ओम व्यापक हृदय माहीं तोल ॥१ ॥"
       ],
       "romanLines": [
-        "Om Mul Vedon Kaa Mantr, Om Vash Karne Kaa Jantr.",
+        "Om Mool Vedon Kaa Mantra, Om Vash Karne Kaa Jantra.",
         "Antar Baahar Om Vyaapak Hriday Maahin Tol || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "ओम गणपति सूर्य चन्द्र है, ओम शकक्‍ती हरि शंकर है ।",
+        "ओम गणपति सूर्य चन्द्र है, ओम शक्ती हरि शंकर है ।",
         "ओम निर्गुण सगुण रूप है देखो शास्त्र खोल ॥२ ॥"
       ],
       "romanLines": [
-        "Om Ganpati Sury Chandr Hai, Om Shakak‍Ti Hari Shankar Hai.",
-        "Om Nirgun Sagun Rup Hai Dekho Shaastr Khol || 2 ||"
+        "Om Ganpati Soorya Chandra Hai, Om Shakti Hari Shankar Hai.",
+        "Om Nirgun Sagun Roop Hai Dekho Shaastra Khol || 2 ||"
       ]
     },
     {
@@ -47,7 +47,7 @@
       ],
       "romanLines": [
         "Om Aatam Brahm Anaadi, Ek Jaan Kat Bhed Upaadhi.",
-        "Gyaan Dhyaan Vijnyaan Svarupaa Jaano Om Amol || 3 ||"
+        "Gyaan Dhyaan Vigyaan Svaroopaa Jaano Om Amol || 3 ||"
       ]
     },
     {
@@ -60,15 +60,6 @@
         "Om Akshar Ko Sumre Joi, Man Vaanchhit Phal Paave Soi.",
         "Kahtaa Teun Om Jaap Se Paao Dhaam Adol || 4 ||"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ठ्ह"
-      ],
-      "romanLines": [
-        "Thh"
-      ]
     }
   ],
   "lyrics": [
@@ -77,7 +68,7 @@
       "अन्तर बाहर ओम व्यापक हृदय माहीं तोल ॥१ ॥"
     ],
     [
-      "ओम गणपति सूर्य चन्द्र है, ओम शकक्‍ती हरि शंकर है ।",
+      "ओम गणपति सूर्य चन्द्र है, ओम शक्ती हरि शंकर है ।",
       "ओम निर्गुण सगुण रूप है देखो शास्त्र खोल ॥२ ॥"
     ],
     [
@@ -87,30 +78,24 @@
     [
       "ओम अक्षर को सुमरे जोई, मन वांछित फल पावे सोई ।",
       "कहता टेऊँ ओम जाप से पाओ धाम अडोल ॥४ ॥"
-    ],
-    [
-      "ठ्ह"
     ]
   ],
   "romanLyrics": [
     [
-      "Om Mul Vedon Kaa Mantr, Om Vash Karne Kaa Jantr.",
+      "Om Mool Vedon Kaa Mantra, Om Vash Karne Kaa Jantra.",
       "Antar Baahar Om Vyaapak Hriday Maahin Tol || 1 ||"
     ],
     [
-      "Om Ganpati Sury Chandr Hai, Om Shakak‍Ti Hari Shankar Hai.",
-      "Om Nirgun Sagun Rup Hai Dekho Shaastr Khol || 2 ||"
+      "Om Ganpati Soorya Chandra Hai, Om Shakti Hari Shankar Hai.",
+      "Om Nirgun Sagun Roop Hai Dekho Shaastra Khol || 2 ||"
     ],
     [
       "Om Aatam Brahm Anaadi, Ek Jaan Kat Bhed Upaadhi.",
-      "Gyaan Dhyaan Vijnyaan Svarupaa Jaano Om Amol || 3 ||"
+      "Gyaan Dhyaan Vigyaan Svaroopaa Jaano Om Amol || 3 ||"
     ],
     [
       "Om Akshar Ko Sumre Joi, Man Vaanchhit Phal Paave Soi.",
       "Kahtaa Teun Om Jaap Se Paao Dhaam Adol || 4 ||"
-    ],
-    [
-      "Thh"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 109,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 80",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

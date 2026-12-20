@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0755",
+  "slug": "jeevan-vrithaa-jaan-hari-ke-prem-binaa",
+  "categoryId": "raag-pilaa",
+  "categoryName": "राग पीला",
+  "romanCategoryName": "Raag Pilaa",
+  "title": "जीवन वृथा जान, हरि के प्रेम बिना",
+  "romanTitle": "Jeevan Vrithaa Jaan, Hari Ke Prem Binaa",
+  "firstLine": "Jeevan Vrithaa Jaan, Hari Ke Prem Binaa (Tek).",
+  "heading": "।। राग पीला भजन ।। ३५ ।। ७५७।।",
+  "tek": [
+    "जीवन वृथा जान, हरि के प्रेम बिना ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Jeevan Vrithaa Jaan, Hari Ke Prem Binaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "प्रेम बिना मन ठौर न पावे, प्रेम बिना बहु भटका खातवे ।",
+        "देखे दूख महान ॥१ ॥"
+      ],
+      "romanLines": [
+        "Prem Binaa Man Thaur Na Paave, Prem Binaa Bahu Bhatkaa Khaatve.",
+        "Dekhe Dukh Mahaan || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "प्रेम बिना प्रतीत न आवे, प्रेम बिना हरि चीत न आतवे ।",
+        "रीझे ना भगवान ॥२ ॥"
+      ],
+      "romanLines": [
+        "Prem Binaa Prateet Na Aave, Prem Binaa Hari Cheet Na Aatve.",
+        "Reejhe Naa Bhagvaan || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "प्रेम बिना होवत नहिं ज्ञाना, प्रेम बिना नहिं लागे ध्याना ।",
+        "मिले न पद निर्बान ॥३ ॥"
+      ],
+      "romanLines": [
+        "Prem Binaa Hovat Nahin Gyaanaa, Prem Binaa Nahin Laage Dhyaanaa.",
+        "Mile Na Pad Nirbaan || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सब सन्त सुनावे, प्रेम बिना कछु हरि ना भावे ।",
+        "कबहूं न हो कल्यान ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Sab Sant Sunaave, Prem Binaa Kachhu Hari Naa Bhaave.",
+        "Kabhoon Na Ho Kalyaan || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रेम बिना मन ठौर न पावे, प्रेम बिना बहु भटका खातवे ।",
+      "देखे दूख महान ॥१ ॥"
+    ],
+    [
+      "प्रेम बिना प्रतीत न आवे, प्रेम बिना हरि चीत न आतवे ।",
+      "रीझे ना भगवान ॥२ ॥"
+    ],
+    [
+      "प्रेम बिना होवत नहिं ज्ञाना, प्रेम बिना नहिं लागे ध्याना ।",
+      "मिले न पद निर्बान ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ सब सन्त सुनावे, प्रेम बिना कछु हरि ना भावे ।",
+      "कबहूं न हो कल्यान ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Prem Binaa Man Thaur Na Paave, Prem Binaa Bahu Bhatkaa Khaatve.",
+      "Dekhe Dukh Mahaan || 1 ||"
+    ],
+    [
+      "Prem Binaa Prateet Na Aave, Prem Binaa Hari Cheet Na Aatve.",
+      "Reejhe Naa Bhagvaan || 2 ||"
+    ],
+    [
+      "Prem Binaa Hovat Nahin Gyaanaa, Prem Binaa Nahin Laage Dhyaanaa.",
+      "Mile Na Pad Nirbaan || 3 ||"
+    ],
+    [
+      "Kahe Teun Sab Sant Sunaave, Prem Binaa Kachhu Hari Naa Bhaave.",
+      "Kabhoon Na Ho Kalyaan || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "जीवन वृथा जान, हरि के प्रेम बिना",
+    "Jeevan Vrithaa Jaan, Hari Ke Prem Binaa",
+    "राग पीला भजन 34",
+    "Raag Pilaa Bhajan 34"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pilaa",
+    "bhajan"
+  ],
+  "displayOrder": 34,
+  "overallOrder": 755,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 400",
+  "updatedAt": "2026-12-20"
+}

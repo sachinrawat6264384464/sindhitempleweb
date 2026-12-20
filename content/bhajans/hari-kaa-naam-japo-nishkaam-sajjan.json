@@ -33,16 +33,14 @@
     {
       "verseNumber": 2,
       "lines": [
-        "द्द्ह",
         "नाम हरि का गड़ जल है, ताहिं में नित नाइये ।",
         "मैल मन की दूर करके, पाप ताप मिटाइये ।",
         "पीवो नाम का भरकर जाम सज्जन ॥२ ॥"
       ],
       "romanLines": [
-        "Ddh",
-        "Naam Hari Kaa Gar Jal Hai, Taahin Men Nit Naaiye.",
-        "Mail Man Ki Dur Karke, Paap Taap Mitaaiye.",
-        "Pivo Naam Kaa Bharkar Jaam Sajjan || 2 ||"
+        "Naam Hari Kaa Gar Jal Hai, Taahin Mein Nit Naaiye.",
+        "Mail Man Ki Door Karke, Paap Taap Mitaaiye.",
+        "Peevo Naam Kaa Bharkar Jaam Sajjan || 2 ||"
       ]
     },
     {
@@ -50,12 +48,12 @@
       "lines": [
         "नाम हरि का कल्पतरु सम, करत पूरण काज को ।",
         "सेवते जो ताहिं को नित, पाय सो स्वराज को ।",
-        "तांते सुमरो आठों याम सज्जन ॥ ।३े ॥"
+        "तांते सुमरो आठों याम सज्जन ॥३ ॥"
       ],
       "romanLines": [
-        "Naam Hari Kaa Kalpatru Sam, Karat Puran Kaaj Ko.",
+        "Naam Hari Kaa Kalpatru Sam, Karat Pooran Kaaj Ko.",
         "Sevte Jo Taahin Ko Nit, Paay So Svaraaj Ko.",
-        "Taante Sumro Aathon Yaam Sajjan || 3E ||"
+        "Taante Sumro Aathon Yaam Sajjan || 3 ||"
       ]
     },
     {
@@ -67,7 +65,7 @@
       ],
       "romanLines": [
         "Kahat Teun Saaph Tujhko, Vishay Ras Ko Tyaagiye.",
-        "Bahut Soyaa Nind Men Tum, Ab To Uthkar Jaagiye.",
+        "Bahut Soyaa Neend Mein Tum, Ab To Uthkar Jaagiye.",
         "Japle Svaas Svaas Harinaam Sajjan || 4 ||"
       ]
     }
@@ -79,7 +77,6 @@
       "देवे भक्तों को निज धाम सज्जन ॥१ ॥"
     ],
     [
-      "द्द्ह",
       "नाम हरि का गड़ जल है, ताहिं में नित नाइये ।",
       "मैल मन की दूर करके, पाप ताप मिटाइये ।",
       "पीवो नाम का भरकर जाम सज्जन ॥२ ॥"
@@ -87,7 +84,7 @@
     [
       "नाम हरि का कल्पतरु सम, करत पूरण काज को ।",
       "सेवते जो ताहिं को नित, पाय सो स्वराज को ।",
-      "तांते सुमरो आठों याम सज्जन ॥ ।३े ॥"
+      "तांते सुमरो आठों याम सज्जन ॥३ ॥"
     ],
     [
       "कहत टेऊँ साफ तुझको, विषय रस को त्यागिये ।",
@@ -102,19 +99,18 @@
       "Deve Bhakton Ko Nij Dhaam Sajjan || 1 ||"
     ],
     [
-      "Ddh",
-      "Naam Hari Kaa Gar Jal Hai, Taahin Men Nit Naaiye.",
-      "Mail Man Ki Dur Karke, Paap Taap Mitaaiye.",
-      "Pivo Naam Kaa Bharkar Jaam Sajjan || 2 ||"
+      "Naam Hari Kaa Gar Jal Hai, Taahin Mein Nit Naaiye.",
+      "Mail Man Ki Door Karke, Paap Taap Mitaaiye.",
+      "Peevo Naam Kaa Bharkar Jaam Sajjan || 2 ||"
     ],
     [
-      "Naam Hari Kaa Kalpatru Sam, Karat Puran Kaaj Ko.",
+      "Naam Hari Kaa Kalpatru Sam, Karat Pooran Kaaj Ko.",
       "Sevte Jo Taahin Ko Nit, Paay So Svaraaj Ko.",
-      "Taante Sumro Aathon Yaam Sajjan || 3E ||"
+      "Taante Sumro Aathon Yaam Sajjan || 3 ||"
     ],
     [
       "Kahat Teun Saaph Tujhko, Vishay Ras Ko Tyaagiye.",
-      "Bahut Soyaa Nind Men Tum, Ab To Uthkar Jaagiye.",
+      "Bahut Soyaa Neend Mein Tum, Ab To Uthkar Jaagiye.",
       "Japle Svaas Svaas Harinaam Sajjan || 4 ||"
     ]
   ],
@@ -134,5 +130,5 @@
   "overallOrder": 792,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 419",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

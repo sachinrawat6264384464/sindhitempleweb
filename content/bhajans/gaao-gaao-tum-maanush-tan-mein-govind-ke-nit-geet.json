@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0262",
+  "slug": "gaao-gaao-tum-maanush-tan-mein-govind-ke-nit-geet",
+  "categoryId": "raag-bhairvi",
+  "categoryName": "राग भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "गाओ गाओ तुम मानुष तन में गोविन्द के नित गीत",
+  "romanTitle": "Gaao Gaao Tum Maanush Tan Mein Govind Ke Nit Geet",
+  "firstLine": "Gaao Gaao Tum Maanush Tan Mein Govind Ke Nit Geet (Tek).",
+  "heading": "।। राग भैरवी भजन ।। ४७ ।। २६२।।",
+  "tek": [
+    "गाओ गाओ तुम मानुष तन में गोविन्द के नित गीत ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Gaao Gaao Tum Maanush Tan Mein Govind Ke Nit Geet (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मानुष देही हरि भक्ती में सफल करो तुम मीत ।",
+        "झूठा नाता जग का तोड़े राखो हरि से प्रीत ॥१ ॥"
+      ],
+      "romanLines": [
+        "Maanush Dehi Hari Bhakti Mein Saphal Karo Tum Meet.",
+        "Jhoothaa Naataa Jag Kaa Tore Raakho Hari Se Preet || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सतपुरुषों के वचनों में तुम पूरन कर प्रतीत ।",
+        "सत् शास्त्र की शिक्षा सुनकर चलो धर्म की नीत ॥२ ॥"
+      ],
+      "romanLines": [
+        "Satpurushon Ke Vachnon Mein Tum Pooran Kar Prateet.",
+        "Sat Shaastra Ki Shikshaa Sunkar Chalo Dharm Ki Neet || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "गुरु के चरन कमल में करले स्थित अपना चीत ।",
+        "गुरु मन्त्र का सुमरण करके मन दुश्मन को जीत ॥३ ॥"
+      ],
+      "romanLines": [
+        "Guru Ke Charan Kamal Mein Karle Sthit Apnaa Cheet.",
+        "Guru Mantra Kaa Sumran Karke Man Dushman Ko Jeet || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "ब्रह्म ज्ञान को उर में धारे हरो भ्रम की भीत ।",
+        "कहे टेऊँ परमानन्द पाओ जग से होय अतीत ॥४ ॥"
+      ],
+      "romanLines": [
+        "Brahm Gyaan Ko Ur Mein Dhaare Haro Bhram Ki Bheet.",
+        "Kahe Teun Parmaanand Paao Jag Se Hoy Ateet || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मानुष देही हरि भक्ती में सफल करो तुम मीत ।",
+      "झूठा नाता जग का तोड़े राखो हरि से प्रीत ॥१ ॥"
+    ],
+    [
+      "सतपुरुषों के वचनों में तुम पूरन कर प्रतीत ।",
+      "सत् शास्त्र की शिक्षा सुनकर चलो धर्म की नीत ॥२ ॥"
+    ],
+    [
+      "गुरु के चरन कमल में करले स्थित अपना चीत ।",
+      "गुरु मन्त्र का सुमरण करके मन दुश्मन को जीत ॥३ ॥"
+    ],
+    [
+      "ब्रह्म ज्ञान को उर में धारे हरो भ्रम की भीत ।",
+      "कहे टेऊँ परमानन्द पाओ जग से होय अतीत ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Maanush Dehi Hari Bhakti Mein Saphal Karo Tum Meet.",
+      "Jhoothaa Naataa Jag Kaa Tore Raakho Hari Se Preet || 1 ||"
+    ],
+    [
+      "Satpurushon Ke Vachnon Mein Tum Pooran Kar Prateet.",
+      "Sat Shaastra Ki Shikshaa Sunkar Chalo Dharm Ki Neet || 2 ||"
+    ],
+    [
+      "Guru Ke Charan Kamal Mein Karle Sthit Apnaa Cheet.",
+      "Guru Mantra Kaa Sumran Karke Man Dushman Ko Jeet || 3 ||"
+    ],
+    [
+      "Brahm Gyaan Ko Ur Mein Dhaare Haro Bhram Ki Bheet.",
+      "Kahe Teun Parmaanand Paao Jag Se Hoy Ateet || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "गाओ गाओ तुम मानुष तन में गोविन्द के नित गीत",
+    "Gaao Gaao Tum Maanush Tan Mein Govind Ke Nit Geet",
+    "राग भैरवी भजन 47",
+    "Raag Bhairvi Bhajan 47"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-bhairvi",
+    "bhajan"
+  ],
+  "displayOrder": 47,
+  "overallOrder": 262,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 162",
+  "updatedAt": "2026-12-20"
+}

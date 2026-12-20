@@ -20,12 +20,12 @@
     {
       "verseNumber": 1,
       "lines": [
-        "और नशे सब झूठे ही जानो, प्रेम नशे को सत्‌ पहिचानो ।",
+        "और नशे सब झूठे ही जानो, प्रेम नशे को सत् पहिचानो ।",
         "प्रेम जाम को पीकर जग में, हो जाओ मस्ताना ॥१ ॥"
       ],
       "romanLines": [
-        "Aur Nashe Sab Jhuthe Hi Jaano, Prem Nashe Ko Sat‌ Pahichaano.",
-        "Prem Jaam Ko Pikar Jag Men, Ho Jaao Mastaanaa || 1 ||"
+        "Aur Nashe Sab Jhoothe Hi Jaano, Prem Nashe Ko Sat Pahichaano.",
+        "Prem Jaam Ko Peekar Jag Mein, Ho Jaao Mastaanaa || 1 ||"
       ]
     },
     {
@@ -35,7 +35,7 @@
         "प्रेम शमा पर तन अर्पन कर, ज्यों करता परवाना ॥२ ॥"
       ],
       "romanLines": [
-        "Prem Maarg Men Jis Pag Diyaa, Usne Janm Saphal Kar Liyaa.",
+        "Prem Maarg Mein Jis Pag Diyaa, Usne Janm Saphal Kar Liyaa.",
         "Prem Shamaa Par Tan Arpan Kar, Jyon Kartaa Parvaanaa || 2 ||"
       ]
     },
@@ -46,7 +46,7 @@
         "प्रभू पाने के लीये तुम, हो जा प्रेम दिवाना ॥३ ॥"
       ],
       "romanLines": [
-        "Prem Padaarth Hari Ko Bhaave, Prem Se Man Vash Men Ho Jaave.",
+        "Prem Padaarth Hari Ko Bhaave, Prem Se Man Vash Mein Ho Jaave.",
         "Prabhu Paane Ke Liye Tum, Ho Jaa Prem Divaanaa || 3 ||"
       ]
     },
@@ -58,13 +58,13 @@
       ],
       "romanLines": [
         "Prem Se Jo Hari Ke Gun Gaave, Tis Jan Ko Prabhu Apnaave.",
-        "Kahe Teun Tum Man Mandir Men, Prem Ki Jyoti Jagaanaa || 4 ||"
+        "Kahe Teun Tum Man Mandir Mein, Prem Ki Jyoti Jagaanaa || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "और नशे सब झूठे ही जानो, प्रेम नशे को सत्‌ पहिचानो ।",
+      "और नशे सब झूठे ही जानो, प्रेम नशे को सत् पहिचानो ।",
       "प्रेम जाम को पीकर जग में, हो जाओ मस्ताना ॥१ ॥"
     ],
     [
@@ -82,20 +82,20 @@
   ],
   "romanLyrics": [
     [
-      "Aur Nashe Sab Jhuthe Hi Jaano, Prem Nashe Ko Sat‌ Pahichaano.",
-      "Prem Jaam Ko Pikar Jag Men, Ho Jaao Mastaanaa || 1 ||"
+      "Aur Nashe Sab Jhoothe Hi Jaano, Prem Nashe Ko Sat Pahichaano.",
+      "Prem Jaam Ko Peekar Jag Mein, Ho Jaao Mastaanaa || 1 ||"
     ],
     [
-      "Prem Maarg Men Jis Pag Diyaa, Usne Janm Saphal Kar Liyaa.",
+      "Prem Maarg Mein Jis Pag Diyaa, Usne Janm Saphal Kar Liyaa.",
       "Prem Shamaa Par Tan Arpan Kar, Jyon Kartaa Parvaanaa || 2 ||"
     ],
     [
-      "Prem Padaarth Hari Ko Bhaave, Prem Se Man Vash Men Ho Jaave.",
+      "Prem Padaarth Hari Ko Bhaave, Prem Se Man Vash Mein Ho Jaave.",
       "Prabhu Paane Ke Liye Tum, Ho Jaa Prem Divaanaa || 3 ||"
     ],
     [
       "Prem Se Jo Hari Ke Gun Gaave, Tis Jan Ko Prabhu Apnaave.",
-      "Kahe Teun Tum Man Mandir Men, Prem Ki Jyoti Jagaanaa || 4 ||"
+      "Kahe Teun Tum Man Mandir Mein, Prem Ki Jyoti Jagaanaa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 137,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 95",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

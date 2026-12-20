@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0801",
+  "slug": "man-karle-hari-bhajan-karle-shri-raam-sadaa-tu-sumarle",
+  "categoryId": "raag-pilaa",
+  "categoryName": "राग पीला",
+  "romanCategoryName": "Raag Pilaa",
+  "title": "मन करले हरी भजन करले, श्री राम सदा तूं सुमरले",
+  "romanTitle": "Man Karle Hari Bhajan Karle, Shri Raam Sadaa Tu Sumarle",
+  "firstLine": "Man Karle Hari Bhajan Karle, Shri Raam Sadaa Tu Sumarle (Tek).",
+  "heading": "।। राग पीला भजन ॥।। ८१ ।। ८०३ ॥।",
+  "tek": [
+    "मन करले हरी भजन करले, श्री राम सदा तूं सुमरले ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Man Karle Hari Bhajan Karle, Shri Raam Sadaa Tu Sumarle (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "तुम मानुष चोला पाया, क्यों विषयों में वृथा गंवाया,",
+        "तुझे शर्म जरा नहीं आया ॥१ ॥"
+      ],
+      "romanLines": [
+        "Tum Maanush Cholaa Paayaa, Kyon Vishyon Mein Vrithaa Ganvaayaa,",
+        "Tujhe Sharm Jaraa Nahin Aayaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "नहिं साथ चले कछु माया, ना थिर ही रहेगी काया,",
+        "क्यों मोह जगत से बढ़ाया ॥२ ॥"
+      ],
+      "romanLines": [
+        "Nahin Saath Chale Kachhu Maayaa, Naa Thir Hi Rahegi Kaayaa,",
+        "Kyon Moh Jagat Se Barhaayaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "तुम दो दिन का महिमाना, क्यों गाफ़िल करत गुमाना,",
+        "है तुझको अकेला जाना ॥३ ॥"
+      ],
+      "romanLines": [
+        "Tum Do Din Kaa Mahimaanaa, Kyon Gaafil Karat Gumaanaa,",
+        "Hai Tujhko Akelaa Jaanaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जे हित चाहो, जा सत्संग में हरि गुन गाओ,",
+        "उर ज्ञान की ज्योति जगाओ ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Je Hit Chaaho, Jaa Satsang Mein Hari Gun Gaao,",
+        "Ur Gyaan Ki Jyoti Jagaao || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "तुम मानुष चोला पाया, क्यों विषयों में वृथा गंवाया,",
+      "तुझे शर्म जरा नहीं आया ॥१ ॥"
+    ],
+    [
+      "नहिं साथ चले कछु माया, ना थिर ही रहेगी काया,",
+      "क्यों मोह जगत से बढ़ाया ॥२ ॥"
+    ],
+    [
+      "तुम दो दिन का महिमाना, क्यों गाफ़िल करत गुमाना,",
+      "है तुझको अकेला जाना ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ जे हित चाहो, जा सत्संग में हरि गुन गाओ,",
+      "उर ज्ञान की ज्योति जगाओ ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tum Maanush Cholaa Paayaa, Kyon Vishyon Mein Vrithaa Ganvaayaa,",
+      "Tujhe Sharm Jaraa Nahin Aayaa || 1 ||"
+    ],
+    [
+      "Nahin Saath Chale Kachhu Maayaa, Naa Thir Hi Rahegi Kaayaa,",
+      "Kyon Moh Jagat Se Barhaayaa || 2 ||"
+    ],
+    [
+      "Tum Do Din Kaa Mahimaanaa, Kyon Gaafil Karat Gumaanaa,",
+      "Hai Tujhko Akelaa Jaanaa || 3 ||"
+    ],
+    [
+      "Kahe Teun Je Hit Chaaho, Jaa Satsang Mein Hari Gun Gaao,",
+      "Ur Gyaan Ki Jyoti Jagaao || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "मन करले हरी भजन करले, श्री राम सदा तूं सुमरले",
+    "Man Karle Hari Bhajan Karle, Shri Raam Sadaa Tu Sumarle",
+    "राग पीला भजन 80",
+    "Raag Pilaa Bhajan 80"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pilaa",
+    "bhajan"
+  ],
+  "displayOrder": 80,
+  "overallOrder": 801,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 425",
+  "updatedAt": "2026-12-20"
+}

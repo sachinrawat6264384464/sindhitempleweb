@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Maan Gyaan Gyaan Gyaan Gaho.",
-    "Shraddhaa Dhaare Purn Guru Se, Nij Aatm Kaa Gyaan Gaho (Tek)."
+    "Shraddhaa Dhaare Poorn Guru Se, Nij Aatm Kaa Gyaan Gaho (Tek)."
   ],
   "verses": [
     {
@@ -24,8 +24,8 @@
         "भ्रमत है सो चारों खानी, तांते ना अज्ञान गहो ॥१ ॥"
       ],
       "romanLines": [
-        "Gyaan Binaa Nar Hai Ajnyaani, Ajnyaani Nar Pashu Samaani.",
-        "Bhramat Hai So Chaaron Khaani, Taante Naa Ajnyaan Gaho || 1 ||"
+        "Gyaan Binaa Nar Hai Agyaani, Agyaani Nar Pashu Samaani.",
+        "Bhramat Hai So Chaaron Khaani, Taante Naa Agyaan Gaho || 1 ||"
       ]
     },
     {
@@ -36,7 +36,7 @@
       ],
       "romanLines": [
         "Gyaan Binaa Naa Hove Mukti, Gyaan Binaa Naa Yukti Ukti.",
-        "Gyaan Binaa Nahin Shakti Bhakti, Ye Shaastr Pramaan Gaho || 2 ||"
+        "Gyaan Binaa Nahin Shakti Bhakti, Ye Shaastra Pramaan Gaho || 2 ||"
       ]
     },
     {
@@ -46,8 +46,8 @@
         "लेवन देवन सेवन वृथा, तांते ब्रह्म विज्ञान गहो ॥३ ॥"
       ],
       "romanLines": [
-        "Gyaan Binaa Hai Jivan Vrithaa, Ann Khaavan Jal Pivan Vrithaa.",
-        "Levan Devan Sevan Vrithaa, Taante Brahm Vijnyaan Gaho || 3 ||"
+        "Gyaan Binaa Hai Jeevan Vrithaa, Ann Khaavan Jal Peevan Vrithaa.",
+        "Levan Devan Sevan Vrithaa, Taante Brahm Vigyaan Gaho || 3 ||"
       ]
     },
     {
@@ -57,7 +57,7 @@
         "ज्ञान बिना मन सुख ना लहता , तांते ज्ञान सुजान गहो ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Kyon Sankat Sahtaa, Jaataa Bhav Jal Men Kyon Bahtaa.",
+        "Kahe Teun Kyon Sankat Sahtaa, Jaataa Bhav Jal Mein Kyon Bahtaa.",
         "Gyaan Binaa Man Sukh Naa Lahtaa, Taante Gyaan Sujaan Gaho || 4 ||"
       ]
     }
@@ -82,19 +82,19 @@
   ],
   "romanLyrics": [
     [
-      "Gyaan Binaa Nar Hai Ajnyaani, Ajnyaani Nar Pashu Samaani.",
-      "Bhramat Hai So Chaaron Khaani, Taante Naa Ajnyaan Gaho || 1 ||"
+      "Gyaan Binaa Nar Hai Agyaani, Agyaani Nar Pashu Samaani.",
+      "Bhramat Hai So Chaaron Khaani, Taante Naa Agyaan Gaho || 1 ||"
     ],
     [
       "Gyaan Binaa Naa Hove Mukti, Gyaan Binaa Naa Yukti Ukti.",
-      "Gyaan Binaa Nahin Shakti Bhakti, Ye Shaastr Pramaan Gaho || 2 ||"
+      "Gyaan Binaa Nahin Shakti Bhakti, Ye Shaastra Pramaan Gaho || 2 ||"
     ],
     [
-      "Gyaan Binaa Hai Jivan Vrithaa, Ann Khaavan Jal Pivan Vrithaa.",
-      "Levan Devan Sevan Vrithaa, Taante Brahm Vijnyaan Gaho || 3 ||"
+      "Gyaan Binaa Hai Jeevan Vrithaa, Ann Khaavan Jal Peevan Vrithaa.",
+      "Levan Devan Sevan Vrithaa, Taante Brahm Vigyaan Gaho || 3 ||"
     ],
     [
-      "Kahe Teun Kyon Sankat Sahtaa, Jaataa Bhav Jal Men Kyon Bahtaa.",
+      "Kahe Teun Kyon Sankat Sahtaa, Jaataa Bhav Jal Mein Kyon Bahtaa.",
       "Gyaan Binaa Man Sukh Naa Lahtaa, Taante Gyaan Sujaan Gaho || 4 ||"
     ]
   ],
@@ -114,5 +114,5 @@
   "overallOrder": 125,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 89",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -22,7 +22,7 @@
         "रंग रचाया मैं वो मैं ॥१ ॥"
       ],
       "romanLines": [
-        "Brahmaa Hokar Jagat Banaaye, Paanch Tattv Gun Tin Milaaye.",
+        "Brahmaa Hokar Jagat Banaaye, Paanch Tattva Gun Teen Milaaye.",
         "Rang Rachaayaa Main Vo Main || 1 ||"
       ]
     },
@@ -33,7 +33,7 @@
         "नाच नचाया मैं वो मैं ॥२ ॥"
       ],
       "romanLines": [
-        "Baazigar Ban Baazi Laaye, Bekhud Vaali Bin Bajaaye.",
+        "Baazeegar Ban Baazi Laaye, Bekhud Vaali Been Bajaaye.",
         "Naach Nachaayaa Main Vo Main || 2 ||"
       ]
     },
@@ -51,13 +51,11 @@
     {
       "verseNumber": 4,
       "lines": [
-        "गाल",
         "पण्डित बन कर पुस्तक लीना, व्रत नेम को स्थित कीना ।",
         "कर्म कमाया मैं वो मैं ॥४ ॥"
       ],
       "romanLines": [
-        "Gaal",
-        "Pandit Ban Kar Pustak Linaa, Vrat Nem Ko Sthit Kinaa.",
+        "Pandit Ban Kar Pustak Leenaa, Vrat Nem Ko Sthit Keenaa.",
         "Karm Kamaayaa Main Vo Main || 4 ||"
       ]
     },
@@ -87,7 +85,6 @@
       "हुक्म चलाया मैं वो मैं ॥३ ॥"
     ],
     [
-      "गाल",
       "पण्डित बन कर पुस्तक लीना, व्रत नेम को स्थित कीना ।",
       "कर्म कमाया मैं वो मैं ॥४ ॥"
     ],
@@ -98,11 +95,11 @@
   ],
   "romanLyrics": [
     [
-      "Brahmaa Hokar Jagat Banaaye, Paanch Tattv Gun Tin Milaaye.",
+      "Brahmaa Hokar Jagat Banaaye, Paanch Tattva Gun Teen Milaaye.",
       "Rang Rachaayaa Main Vo Main || 1 ||"
     ],
     [
-      "Baazigar Ban Baazi Laaye, Bekhud Vaali Bin Bajaaye.",
+      "Baazeegar Ban Baazi Laaye, Bekhud Vaali Been Bajaaye.",
       "Naach Nachaayaa Main Vo Main || 2 ||"
     ],
     [
@@ -110,8 +107,7 @@
       "Hukm Chalaayaa Main Vo Main || 3 ||"
     ],
     [
-      "Gaal",
-      "Pandit Ban Kar Pustak Linaa, Vrat Nem Ko Sthit Kinaa.",
+      "Pandit Ban Kar Pustak Leenaa, Vrat Nem Ko Sthit Keenaa.",
       "Karm Kamaayaa Main Vo Main || 4 ||"
     ],
     [
@@ -135,5 +131,5 @@
   "overallOrder": 407,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 237",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

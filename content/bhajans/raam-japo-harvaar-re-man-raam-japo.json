@@ -22,25 +22,23 @@
         "दिया दैत्य को मार ॥१ ॥"
       ],
       "romanLines": [
-        "Bhakt Prahlaad Ne Raam Sambhaaraa, Narsinh Rup Hari Tab Dhaaraa.",
-        "Diyaa Daity Ko Maar || 1 ||"
+        "Bhakt Prahlaad Ne Raam Sambhaaraa, Narsinh Roop Hari Tab Dhaaraa.",
+        "Diyaa Daitya Ko Maar || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "द्त्ठ",
         "राम नाम को उल्टा गाये, बालमीक जा ब्रह्म समाये ।",
         "जानत सब संसार ॥? ॥२ ॥",
         "अजामेल पापी हत्यारा, अन्त समय हरिनाम उचारा ।",
         "यमदूत गये हार ॥३ ॥"
       ],
       "romanLines": [
-        "Dtth",
-        "Raam Naam Ko Ultaa Gaaye, Baalmik Jaa Brahm Samaaye.",
+        "Raam Naam Ko Ultaa Gaaye, Baalmeek Jaa Brahm Samaaye.",
         "Jaanat Sab Sansaar || ? || 2 ||",
         "Ajaamel Paapi Hatyaaraa, Ant Samay Harinaam Uchaaraa.",
-        "Yamdut Gaye Haar || 3 ||"
+        "Yamdoot Gaye Haar || 3 ||"
       ]
     },
     {
@@ -83,7 +81,6 @@
       "दिया दैत्य को मार ॥१ ॥"
     ],
     [
-      "द्त्ठ",
       "राम नाम को उल्टा गाये, बालमीक जा ब्रह्म समाये ।",
       "जानत सब संसार ॥? ॥२ ॥",
       "अजामेल पापी हत्यारा, अन्त समय हरिनाम उचारा ।",
@@ -104,15 +101,14 @@
   ],
   "romanLyrics": [
     [
-      "Bhakt Prahlaad Ne Raam Sambhaaraa, Narsinh Rup Hari Tab Dhaaraa.",
-      "Diyaa Daity Ko Maar || 1 ||"
+      "Bhakt Prahlaad Ne Raam Sambhaaraa, Narsinh Roop Hari Tab Dhaaraa.",
+      "Diyaa Daitya Ko Maar || 1 ||"
     ],
     [
-      "Dtth",
-      "Raam Naam Ko Ultaa Gaaye, Baalmik Jaa Brahm Samaaye.",
+      "Raam Naam Ko Ultaa Gaaye, Baalmeek Jaa Brahm Samaaye.",
       "Jaanat Sab Sansaar || ? || 2 ||",
       "Ajaamel Paapi Hatyaaraa, Ant Samay Harinaam Uchaaraa.",
-      "Yamdut Gaye Haar || 3 ||"
+      "Yamdoot Gaye Haar || 3 ||"
     ],
     [
       "Shuk Ganikaa Ko Raam Parhaayaa, Taanko Sumar Sumar Sukh Paayaa.",
@@ -143,5 +139,5 @@
   "overallOrder": 750,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 397",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

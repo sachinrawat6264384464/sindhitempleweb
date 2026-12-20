@@ -4,15 +4,15 @@
   "categoryId": "raag-kanso",
   "categoryName": "राग कंसो",
   "romanCategoryName": "Raag Kanso",
-  "title": "काटो जम की फासी सत्‌गुरु, काटो जम की फासी",
-  "romanTitle": "Kaato Jam Ki Phaasi Sat‌Guru, Kaato Jam Ki Phaasi",
-  "firstLine": "Kaato Jam Ki Phaasi Sat‌Guru, Kaato Jam Ki Phaasi (Tek).",
+  "title": "काटो जम की फासी सत्गुरु, काटो जम की फासी",
+  "romanTitle": "Kaato Jam Ki Phaasi Satguru, Kaato Jam Ki Phaasi",
+  "firstLine": "Kaato Jam Ki Phaasi Satguru, Kaato Jam Ki Phaasi (Tek).",
   "heading": "।। राग कंसो भजन ।। ११ ।। ६४१।।",
   "tek": [
-    "काटो जम की फासी सत्‌गुरु, काटो जम की फासी ॥ टेक ॥"
+    "काटो जम की फासी सत्गुरु, काटो जम की फासी ॥ टेक ॥"
   ],
   "romanTek": [
-    "Kaato Jam Ki Phaasi Sat‌Guru, Kaato Jam Ki Phaasi (Tek)."
+    "Kaato Jam Ki Phaasi Satguru, Kaato Jam Ki Phaasi (Tek)."
   ],
   "verses": [
     {
@@ -23,7 +23,7 @@
       ],
       "romanLines": [
         "Mere Ur Ki Avidyaa Meto, Tum Guru Gyaan Prakaashi.",
-        "Mere Man Ke Paap Haro Sab, Tum Guru Tirth Kaashi || 1 ||"
+        "Mere Man Ke Paap Haro Sab, Tum Guru Teerth Kaashi || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "कहे टेऊँ जग बन्धन काटे, मुक्त करो सुखरासी ॥२ ॥"
       ],
       "romanLines": [
-        "Jis Ghar Se Bichhuraa Bhramat Hun, Kar Ho Tis Ghar Vaasi.",
+        "Jis Ghar Se Bichhuraa Bhramat Hoon, Kar Ho Tis Ghar Vaasi.",
         "Kahe Teun Jag Bandhan Kaate, Mukt Karo Sukhraasi || 2 ||"
       ]
     }
@@ -51,16 +51,16 @@
   "romanLyrics": [
     [
       "Mere Ur Ki Avidyaa Meto, Tum Guru Gyaan Prakaashi.",
-      "Mere Man Ke Paap Haro Sab, Tum Guru Tirth Kaashi || 1 ||"
+      "Mere Man Ke Paap Haro Sab, Tum Guru Teerth Kaashi || 1 ||"
     ],
     [
-      "Jis Ghar Se Bichhuraa Bhramat Hun, Kar Ho Tis Ghar Vaasi.",
+      "Jis Ghar Se Bichhuraa Bhramat Hoon, Kar Ho Tis Ghar Vaasi.",
       "Kahe Teun Jag Bandhan Kaate, Mukt Karo Sukhraasi || 2 ||"
     ]
   ],
   "alternateSpellings": [
-    "काटो जम की फासी सत्‌गुरु, काटो जम की फासी",
-    "Kaato Jam Ki Phaasi Sat‌Guru, Kaato Jam Ki Phaasi",
+    "काटो जम की फासी सत्गुरु, काटो जम की फासी",
+    "Kaato Jam Ki Phaasi Satguru, Kaato Jam Ki Phaasi",
     "राग कंसो भजन 11",
     "Raag Kanso Bhajan 11"
   ],
@@ -74,5 +74,5 @@
   "overallOrder": 640,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 343",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

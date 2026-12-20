@@ -1,0 +1,97 @@
+{
+  "id": "bhajan-0267",
+  "slug": "aaye-aaye-ab-mere-ghar-mein-saadhu-sadguru-raam",
+  "categoryId": "raag-bhairvi",
+  "categoryName": "राग भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "आये आये अब मेरे घर में साधू सद्गुरु राम",
+  "romanTitle": "Aaye Aaye Ab Mere Ghar Mein Saadhu Sadguru Raam",
+  "firstLine": "Aaye Aaye Ab Mere Ghar Mein Saadhu Sadguru Raam (Tek).",
+  "heading": "।। राग भैरवी भजन ।। ५२ ।। २६७।।",
+  "tek": [
+    "आये आये अब मेरे घर में साधू सद्गुरु राम ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Aaye Aaye Ab Mere Ghar Mein Saadhu Sadguru Raam (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सन्तों से मैं सद्गुरु पाया सद्गुरु से श्रीराम ।",
+        "राम दरस से मुक्ती पाई तीनों को प्रणाम ॥१ ॥"
+      ],
+      "romanLines": [
+        "Santon Se Main Sadguru Paayaa Sadguru Se Shriraam.",
+        "Raam Daras Se Mukti Paai Teenon Ko Pranaam || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दर्शन करके प्रसन्न होया दर्द भये सब दूर ।",
+        "तन मन शीतल भया हमारा पाया मन आराम ॥२ ॥"
+      ],
+      "romanLines": [
+        "Darshan Karke Prasann Hoyaa Dard Bhaye Sab Door.",
+        "Tan Man Sheetal Bhayaa Hamaaraa Paayaa Man Aaraam || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सन्त वचन सुन पाप गये सब उपजा आतम ज्ञान ।",
+        "कहे टेऊँ सब संसा मेटे पाया पूरण धाम ॥३ ॥"
+      ],
+      "romanLines": [
+        "Sant Vachan Sun Paap Gaye Sab Upjaa Aatam Gyaan.",
+        "Kahe Teun Sab Sansaa Mete Paayaa Pooran Dhaam || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सन्तों से मैं सद्गुरु पाया सद्गुरु से श्रीराम ।",
+      "राम दरस से मुक्ती पाई तीनों को प्रणाम ॥१ ॥"
+    ],
+    [
+      "दर्शन करके प्रसन्न होया दर्द भये सब दूर ।",
+      "तन मन शीतल भया हमारा पाया मन आराम ॥२ ॥"
+    ],
+    [
+      "सन्त वचन सुन पाप गये सब उपजा आतम ज्ञान ।",
+      "कहे टेऊँ सब संसा मेटे पाया पूरण धाम ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santon Se Main Sadguru Paayaa Sadguru Se Shriraam.",
+      "Raam Daras Se Mukti Paai Teenon Ko Pranaam || 1 ||"
+    ],
+    [
+      "Darshan Karke Prasann Hoyaa Dard Bhaye Sab Door.",
+      "Tan Man Sheetal Bhayaa Hamaaraa Paayaa Man Aaraam || 2 ||"
+    ],
+    [
+      "Sant Vachan Sun Paap Gaye Sab Upjaa Aatam Gyaan.",
+      "Kahe Teun Sab Sansaa Mete Paayaa Pooran Dhaam || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "आये आये अब मेरे घर में साधू सद्गुरु राम",
+    "Aaye Aaye Ab Mere Ghar Mein Saadhu Sadguru Raam",
+    "राग भैरवी भजन 52",
+    "Raag Bhairvi Bhajan 52"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-bhairvi",
+    "bhajan"
+  ],
+  "displayOrder": 52,
+  "overallOrder": 267,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 164",
+  "updatedAt": "2026-12-20"
+}

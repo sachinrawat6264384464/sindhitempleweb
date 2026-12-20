@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0713",
+  "slug": "jyon-saritaa-saagar-jaasi-tyon-brahm-bhajo-jigyaasi",
+  "categoryId": "raag-pahaari",
+  "categoryName": "राग पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "ज्यों सरिता सागर जासी , त्यों ब्रह्म भजो जिज्ञासी",
+  "romanTitle": "Jyon Saritaa Saagar Jaasi, Tyon Brahm Bhajo Jigyaasi",
+  "firstLine": "Jyon Saritaa Saagar Jaasi, Tyon Brahm Bhajo Jigyaasi (Tek).",
+  "heading": "।। राग पहाड़ी भजन ।। ६६ ।। ७१४।।",
+  "tek": [
+    "ज्यों सरिता सागर जासी , त्यों ब्रह्म भजो जिज्ञासी ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Jyon Saritaa Saagar Jaasi, Tyon Brahm Bhajo Jigyaasi (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "चकोर चाहत जैसे चन्द को , ज्यों मीना जल की रासी ॥१ ॥"
+      ],
+      "romanLines": [
+        "Chakor Chaahat Jaise Chand Ko, Jyon Meenaa Jal Ki Raasi || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भौंरा चाहत ज्यों फूलों को, ज्यों पपीहा बूंद प्यासी ॥२ ॥"
+      ],
+      "romanLines": [
+        "Bhaunraa Chaahat Jyon Phoolon Ko, Jyon Papeehaa Boond Pyaasi || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मृग चहत ज्यों नाद ध्वनि को , ज्यों पतंग दीप पर आसी ॥३ ॥"
+      ],
+      "romanLines": [
+        "Mrig Chahat Jyon Naad Dhvani Ko, Jyon Patang Deep Par Aasi || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहता टेऊँ घन को मोरा, ज्यों चाहत बारह मासी ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahtaa Teun Ghan Ko Moraa, Jyon Chaahat Baarah Maasi || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "चकोर चाहत जैसे चन्द को , ज्यों मीना जल की रासी ॥१ ॥"
+    ],
+    [
+      "भौंरा चाहत ज्यों फूलों को, ज्यों पपीहा बूंद प्यासी ॥२ ॥"
+    ],
+    [
+      "मृग चहत ज्यों नाद ध्वनि को , ज्यों पतंग दीप पर आसी ॥३ ॥"
+    ],
+    [
+      "कहता टेऊँ घन को मोरा, ज्यों चाहत बारह मासी ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Chakor Chaahat Jaise Chand Ko, Jyon Meenaa Jal Ki Raasi || 1 ||"
+    ],
+    [
+      "Bhaunraa Chaahat Jyon Phoolon Ko, Jyon Papeehaa Boond Pyaasi || 2 ||"
+    ],
+    [
+      "Mrig Chahat Jyon Naad Dhvani Ko, Jyon Patang Deep Par Aasi || 3 ||"
+    ],
+    [
+      "Kahtaa Teun Ghan Ko Moraa, Jyon Chaahat Baarah Maasi || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "ज्यों सरिता सागर जासी , त्यों ब्रह्म भजो जिज्ञासी",
+    "Jyon Saritaa Saagar Jaasi, Tyon Brahm Bhajo Jigyaasi",
+    "राग पहाड़ी भजन 66",
+    "Raag Pahaari Bhajan 66"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pahaari",
+    "bhajan"
+  ],
+  "displayOrder": 66,
+  "overallOrder": 713,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 378",
+  "updatedAt": "2026-12-20"
+}

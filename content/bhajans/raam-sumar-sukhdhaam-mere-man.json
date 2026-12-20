@@ -14,18 +14,18 @@
   ],
   "romanTek": [
     "Raam Sumar Sukhdhaam Mere Man.",
-    "Hovain Purn Kaam Mere Man (Tek)."
+    "Hovain Poorn Kaam Mere Man (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
         "मात पिता सुत मित अर्धंगी, अन्त काल में होय न संगी ।",
-        "सब कहते जप राम मेरे मन ॥8 ॥१ ॥"
+        "सब कहते जप राम मेरे मन ॥१ ॥"
       ],
       "romanLines": [
-        "Maat Pitaa Sut Mit Ardhangi, Ant Kaal Men Hoy Na Sangi.",
-        "Sab Kahte Jap Raam Mere Man || 8 || 1 ||"
+        "Maat Pitaa Sut Mit Ardhangi, Ant Kaal Mein Hoy Na Sangi.",
+        "Sab Kahte Jap Raam Mere Man || 1 ||"
       ]
     },
     {
@@ -65,7 +65,7 @@
   "lyrics": [
     [
       "मात पिता सुत मित अर्धंगी, अन्त काल में होय न संगी ।",
-      "सब कहते जप राम मेरे मन ॥8 ॥१ ॥"
+      "सब कहते जप राम मेरे मन ॥१ ॥"
     ],
     [
       "राम नाम जप केते उधरे, नामा सधना सैना सुधरे ।",
@@ -82,8 +82,8 @@
   ],
   "romanLyrics": [
     [
-      "Maat Pitaa Sut Mit Ardhangi, Ant Kaal Men Hoy Na Sangi.",
-      "Sab Kahte Jap Raam Mere Man || 8 || 1 ||"
+      "Maat Pitaa Sut Mit Ardhangi, Ant Kaal Mein Hoy Na Sangi.",
+      "Sab Kahte Jap Raam Mere Man || 1 ||"
     ],
     [
       "Raam Naam Jap Kete Udhre, Naamaa Sadhnaa Sainaa Sudhre.",
@@ -114,5 +114,5 @@
   "overallOrder": 184,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 121",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0281",
+  "slug": "man-peevo-prem-pyaalaa-chhore-jag-janjaalaa",
+  "categoryId": "raag-bhairvi",
+  "categoryName": "राग भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "मन पीवो प्रेम प्याला, छोड़े जग जंजाला ॥",
+  "romanTitle": "Man Peevo Prem Pyaalaa, Chhore Jag Janjaalaa",
+  "firstLine": "Man Peevo Prem Pyaalaa, Chhore Jag Janjaalaa (Tek).",
+  "heading": "।। राग भैरवी भजन ।। ६६ ।। २८१।।",
+  "tek": [
+    "मन पीवो प्रेम प्याला, छोड़े जग जंजाला ॥ । टेक ॥"
+  ],
+  "romanTek": [
+    "Man Peevo Prem Pyaalaa, Chhore Jag Janjaalaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "इस प्याले को सुर नर मुनिजन, खोज खोज कर हारे ।",
+        "गुरु कृपा बिन किसे न मिलता, भावें हो भूपाला ॥१ ॥"
+      ],
+      "romanLines": [
+        "Is Pyaale Ko Sur Nar Munijan, Khoj Khoj Kar Haare.",
+        "Guru Kripaa Bin Kise Na Miltaa, Bhaaven Ho Bhoopaalaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "और प्याला सर्व त्यागो, कालकूट सम जानी ।",
+        "प्रेम सुधारस अतिशय मीठा, पीकर होय निहाला ॥२ ॥"
+      ],
+      "romanLines": [
+        "Aur Pyaalaa Sarv Tyaago, Kaalkoot Sam Jaani.",
+        "Prem Sudhaaras Atishay Meethaa, Peekar Hoy Nihaalaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सर्व रसों को इकठा करके, सार खींच तिहं लीजे ।",
+        "प्रेम सुधा सम होय न तो भी, जैसे आक रसाला ॥३ ॥"
+      ],
+      "romanLines": [
+        "Sarv Rason Ko Ikthaa Karke, Saar Kheench Tihan Leeje.",
+        "Prem Sudhaa Sam Hoy Na To Bhi, Jaise Aak Rasaalaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ यह प्रेम प्याला, पीवत को बड़भागी ।",
+        "जो पीवत सो राम रंग में, सदा रहत मतवाला ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Yah Prem Pyaalaa, Peevat Ko Barbhaagi.",
+        "Jo Peevat So Raam Rang Mein, Sadaa Rahat Matvaalaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "इस प्याले को सुर नर मुनिजन, खोज खोज कर हारे ।",
+      "गुरु कृपा बिन किसे न मिलता, भावें हो भूपाला ॥१ ॥"
+    ],
+    [
+      "और प्याला सर्व त्यागो, कालकूट सम जानी ।",
+      "प्रेम सुधारस अतिशय मीठा, पीकर होय निहाला ॥२ ॥"
+    ],
+    [
+      "सर्व रसों को इकठा करके, सार खींच तिहं लीजे ।",
+      "प्रेम सुधा सम होय न तो भी, जैसे आक रसाला ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ यह प्रेम प्याला, पीवत को बड़भागी ।",
+      "जो पीवत सो राम रंग में, सदा रहत मतवाला ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Is Pyaale Ko Sur Nar Munijan, Khoj Khoj Kar Haare.",
+      "Guru Kripaa Bin Kise Na Miltaa, Bhaaven Ho Bhoopaalaa || 1 ||"
+    ],
+    [
+      "Aur Pyaalaa Sarv Tyaago, Kaalkoot Sam Jaani.",
+      "Prem Sudhaaras Atishay Meethaa, Peekar Hoy Nihaalaa || 2 ||"
+    ],
+    [
+      "Sarv Rason Ko Ikthaa Karke, Saar Kheench Tihan Leeje.",
+      "Prem Sudhaa Sam Hoy Na To Bhi, Jaise Aak Rasaalaa || 3 ||"
+    ],
+    [
+      "Kahe Teun Yah Prem Pyaalaa, Peevat Ko Barbhaagi.",
+      "Jo Peevat So Raam Rang Mein, Sadaa Rahat Matvaalaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "मन पीवो प्रेम प्याला, छोड़े जग जंजाला ॥",
+    "Man Peevo Prem Pyaalaa, Chhore Jag Janjaalaa",
+    "राग भैरवी भजन 66",
+    "Raag Bhairvi Bhajan 66"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-bhairvi",
+    "bhajan"
+  ],
+  "displayOrder": 66,
+  "overallOrder": 281,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 171",
+  "updatedAt": "2026-12-20"
+}

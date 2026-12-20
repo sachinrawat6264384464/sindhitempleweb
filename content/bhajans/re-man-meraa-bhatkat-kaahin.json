@@ -24,8 +24,8 @@
         "खोजत बन में मिलत न ताहीं ॥१ ॥"
       ],
       "romanLines": [
-        "Mrig Ke Naabhi Hai Kasturi, Apne Se Vah Jaanat Duri.",
-        "Khojat Ban Men Milat Na Taahin || 1 ||"
+        "Mrig Ke Naabhi Hai Kastoori, Apne Se Vah Jaanat Doori.",
+        "Khojat Ban Mein Milat Na Taahin || 1 ||"
       ]
     },
     {
@@ -35,19 +35,19 @@
         "सो परमानन्द नाहिं पराहीं ॥२ ॥"
       ],
       "romanLines": [
-        "Antarmukh Bin Shaanti Na Aavat, Ved Jnyaate Muni Yah Gaavat.",
+        "Antarmukh Bin Shaanti Na Aavat, Ved Gyaate Muni Yah Gaavat.",
         "So Parmaanand Naahin Paraahin || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "मान वचन सत्‌ मेरा भैया, यह जग जानो भूल भुलैया ।",
+        "मान वचन सत् मेरा भैया, यह जग जानो भूल भुलैया ।",
         "जो भूला सो निकसत नाहीं ॥३ ॥"
       ],
       "romanLines": [
-        "Maan Vachan Sat‌ Meraa Bhaiyaa, Yah Jag Jaano Bhul Bhulaiyaa.",
-        "Jo Bhulaa So Niksat Naahin || 3 ||"
+        "Maan Vachan Sat Meraa Bhaiyaa, Yah Jag Jaano Bhool Bhulaiyaa.",
+        "Jo Bhoolaa So Niksat Naahin || 3 ||"
       ]
     },
     {
@@ -57,17 +57,8 @@
         "जनम मरन दुख है नहिं जाहीं ॥४ ॥"
       ],
       "romanLines": [
-        "Kahtaa Teun Abhin Jaago, Apne Aatam Men Anuraago.",
+        "Kahtaa Teun Abhin Jaago, Apne Aatam Mein Anuraago.",
         "Janam Maran Dukh Hai Nahin Jaahin || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ग््गव"
-      ],
-      "romanLines": [
-        "Ggav"
       ]
     }
   ],
@@ -81,36 +72,30 @@
       "सो परमानन्द नाहिं पराहीं ॥२ ॥"
     ],
     [
-      "मान वचन सत्‌ मेरा भैया, यह जग जानो भूल भुलैया ।",
+      "मान वचन सत् मेरा भैया, यह जग जानो भूल भुलैया ।",
       "जो भूला सो निकसत नाहीं ॥३ ॥"
     ],
     [
       "कहता टेऊँ अबहीं जागो, अपने आतम में अनुरागो ।",
       "जनम मरन दुख है नहिं जाहीं ॥४ ॥"
-    ],
-    [
-      "ग््गव"
     ]
   ],
   "romanLyrics": [
     [
-      "Mrig Ke Naabhi Hai Kasturi, Apne Se Vah Jaanat Duri.",
-      "Khojat Ban Men Milat Na Taahin || 1 ||"
+      "Mrig Ke Naabhi Hai Kastoori, Apne Se Vah Jaanat Doori.",
+      "Khojat Ban Mein Milat Na Taahin || 1 ||"
     ],
     [
-      "Antarmukh Bin Shaanti Na Aavat, Ved Jnyaate Muni Yah Gaavat.",
+      "Antarmukh Bin Shaanti Na Aavat, Ved Gyaate Muni Yah Gaavat.",
       "So Parmaanand Naahin Paraahin || 2 ||"
     ],
     [
-      "Maan Vachan Sat‌ Meraa Bhaiyaa, Yah Jag Jaano Bhul Bhulaiyaa.",
-      "Jo Bhulaa So Niksat Naahin || 3 ||"
+      "Maan Vachan Sat Meraa Bhaiyaa, Yah Jag Jaano Bhool Bhulaiyaa.",
+      "Jo Bhoolaa So Niksat Naahin || 3 ||"
     ],
     [
-      "Kahtaa Teun Abhin Jaago, Apne Aatam Men Anuraago.",
+      "Kahtaa Teun Abhin Jaago, Apne Aatam Mein Anuraago.",
       "Janam Maran Dukh Hai Nahin Jaahin || 4 ||"
-    ],
-    [
-      "Ggav"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 835,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 443",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

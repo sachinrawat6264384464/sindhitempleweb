@@ -1,0 +1,115 @@
+{
+  "id": "bhajan-0591",
+  "slug": "poorab-desh-kaa-main-hoon-vaasi-poorab-mein-meraa-sthaan",
+  "categoryId": "raag-purab",
+  "categoryName": "राग पूरब",
+  "romanCategoryName": "Raag Purab",
+  "title": "पूरब देश का मैं हूं वासी, पूरब में मेरा स्थान",
+  "romanTitle": "Poorab Desh Kaa Main Hoon Vaasi, Poorab Mein Meraa Sthaan",
+  "firstLine": "Poorab Desh Kaa Main Hoon Vaasi, Poorab Mein Meraa Sthaan (Tek).",
+  "heading": "।। राग पूरब भजन ।। १ ।। ५९२।।",
+  "tek": [
+    "पूरब देश का मैं हूं वासी, पूरब में मेरा स्थान ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Poorab Desh Kaa Main Hoon Vaasi, Poorab Mein Meraa Sthaan (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पूरब देश सम देश न दूजा, पूरब है सब ते प्रधान ॥१ ॥"
+      ],
+      "romanLines": [
+        "Poorab Desh Sam Desh Na Doojaa, Poorab Hai Sab Te Pradhaan || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पूरब देश में भेद न कोई, पूरब का है ऊँचा शान ॥२ ॥"
+      ],
+      "romanLines": [
+        "Poorab Desh Mein Bhed Na Koi, Poorab Kaa Hai Oonchaa Shaan || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पूरब देश में तिमिर नहीं है, पूरब में प्रकाशत भान ॥३ ॥"
+      ],
+      "romanLines": [
+        "Poorab Desh Mein Timir Nahin Hai, Poorab Mein Prakaashat Bhaan || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "पूरब देश में नहिं को मरता , पूरब नित अविनाशी जान ॥४ ॥"
+      ],
+      "romanLines": [
+        "Poorab Desh Mein Nahin Ko Martaa, Poorab Nit Avinaashi Jaan || 4 ||"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "पूरब देश में ग़म ना कोई, कहे टेऊँ है मोद महान ॥५ ॥"
+      ],
+      "romanLines": [
+        "Poorab Desh Mein Gham Naa Koi, Kahe Teun Hai Mod Mahaan || 5 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पूरब देश सम देश न दूजा, पूरब है सब ते प्रधान ॥१ ॥"
+    ],
+    [
+      "पूरब देश में भेद न कोई, पूरब का है ऊँचा शान ॥२ ॥"
+    ],
+    [
+      "पूरब देश में तिमिर नहीं है, पूरब में प्रकाशत भान ॥३ ॥"
+    ],
+    [
+      "पूरब देश में नहिं को मरता , पूरब नित अविनाशी जान ॥४ ॥"
+    ],
+    [
+      "पूरब देश में ग़म ना कोई, कहे टेऊँ है मोद महान ॥५ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Poorab Desh Sam Desh Na Doojaa, Poorab Hai Sab Te Pradhaan || 1 ||"
+    ],
+    [
+      "Poorab Desh Mein Bhed Na Koi, Poorab Kaa Hai Oonchaa Shaan || 2 ||"
+    ],
+    [
+      "Poorab Desh Mein Timir Nahin Hai, Poorab Mein Prakaashat Bhaan || 3 ||"
+    ],
+    [
+      "Poorab Desh Mein Nahin Ko Martaa, Poorab Nit Avinaashi Jaan || 4 ||"
+    ],
+    [
+      "Poorab Desh Mein Gham Naa Koi, Kahe Teun Hai Mod Mahaan || 5 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "पूरब देश का मैं हूं वासी, पूरब में मेरा स्थान",
+    "Poorab Desh Kaa Main Hoon Vaasi, Poorab Mein Meraa Sthaan",
+    "राग पूरब भजन 1",
+    "Raag Purab Bhajan 1"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-purab",
+    "bhajan"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 591,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 322",
+  "updatedAt": "2026-12-20"
+}

@@ -14,19 +14,17 @@
   ],
   "romanTek": [
     "Bandaa Maayaa Se Man Mor.",
-    "Maayaa Bijli Ke Sam Chanchal, Taankaa Pichhaa Chhor (Tek)."
+    "Maayaa Bijli Ke Sam Chanchal, Taankaa Peechhaa Chhor (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
-        "द्ठ्ह",
         "माया डाकिन के सम भाई, तांकी संगति है दुखदाई ।",
         "सिर को देवे फोड़ ॥१ ॥"
       ],
       "romanLines": [
-        "Dthh",
-        "Maayaa Daakin Ke Sam Bhaai, Taanki Sangti Hai Dukhdaai.",
+        "Maayaa Daakin Ke Sam Bhaai, Taanki Sangati Hai Dukhdaai.",
         "Sir Ko Deve Phor || 1 ||"
       ]
     },
@@ -37,7 +35,7 @@
         "तन को देवे तोड़ ॥२ ॥"
       ],
       "romanLines": [
-        "Maayaa Kaanton Ki Hai Shaiyaa, Taan Par Bhul Na Baitho Bhaiyaa.",
+        "Maayaa Kaanton Ki Hai Shaiyaa, Taan Par Bhool Na Baitho Bhaiyaa.",
         "Tan Ko Deve Tor || 2 ||"
       ]
     },
@@ -48,7 +46,7 @@
         "लेवे श्वास निचोड़ ॥३ ॥"
       ],
       "romanLines": [
-        "Maayaa Saanpin Samajh Sujaanaa, Taanko Bhul Na Haath Lagaanaa.",
+        "Maayaa Saanpin Samajh Sujaanaa, Taanko Bhool Na Haath Lagaanaa.",
         "Leve Shvaas Nichor || 3 ||"
       ]
     },
@@ -60,13 +58,12 @@
       ],
       "romanLines": [
         "Kahe Teun Jo Hit Ko Chaaho, Maayaa Ko Guru Charan Lagaao.",
-        "Jiv Brahm Se Jor || 4 ||"
+        "Jeev Brahm Se Jor || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "द्ठ्ह",
       "माया डाकिन के सम भाई, तांकी संगति है दुखदाई ।",
       "सिर को देवे फोड़ ॥१ ॥"
     ],
@@ -85,21 +82,20 @@
   ],
   "romanLyrics": [
     [
-      "Dthh",
-      "Maayaa Daakin Ke Sam Bhaai, Taanki Sangti Hai Dukhdaai.",
+      "Maayaa Daakin Ke Sam Bhaai, Taanki Sangati Hai Dukhdaai.",
       "Sir Ko Deve Phor || 1 ||"
     ],
     [
-      "Maayaa Kaanton Ki Hai Shaiyaa, Taan Par Bhul Na Baitho Bhaiyaa.",
+      "Maayaa Kaanton Ki Hai Shaiyaa, Taan Par Bhool Na Baitho Bhaiyaa.",
       "Tan Ko Deve Tor || 2 ||"
     ],
     [
-      "Maayaa Saanpin Samajh Sujaanaa, Taanko Bhul Na Haath Lagaanaa.",
+      "Maayaa Saanpin Samajh Sujaanaa, Taanko Bhool Na Haath Lagaanaa.",
       "Leve Shvaas Nichor || 3 ||"
     ],
     [
       "Kahe Teun Jo Hit Ko Chaaho, Maayaa Ko Guru Charan Lagaao.",
-      "Jiv Brahm Se Jor || 4 ||"
+      "Jeev Brahm Se Jor || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -118,5 +114,5 @@
   "overallOrder": 620,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 332",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

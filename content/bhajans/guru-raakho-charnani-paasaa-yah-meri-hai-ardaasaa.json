@@ -19,11 +19,11 @@
       "verseNumber": 1,
       "lines": [
         "पानी भरके लकड़ी लाऊं, झाड़ दे घर साफ बनाऊँ ।",
-        "सेवहूँं बारह मासा ॥१ ॥"
+        "सेवहूँ बारह मासा ॥१ ॥"
       ],
       "romanLines": [
         "Paani Bharke Lakri Laaun, Jhaar De Ghar Saaph Banaaun.",
-        "Sevhunn Baarah Maasaa || 1 ||"
+        "Sevhoon Baarah Maasaa || 1 ||"
       ]
     },
     {
@@ -33,8 +33,8 @@
         "चन्दन का दूं वासा ॥२ ॥"
       ],
       "romanLines": [
-        "Phulon Ki Main Sej Sajaake, Taan Par Tumko Shayan Karaake.",
-        "Chandan Kaa Dun Vaasaa || 2 ||"
+        "Phoolon Ki Main Sej Sajaake, Taan Par Tumko Shayan Karaake.",
+        "Chandan Kaa Doon Vaasaa || 2 ||"
       ]
     },
     {
@@ -44,8 +44,8 @@
         "धारूँ उर विश्वासा ॥३ ॥"
       ],
       "romanLines": [
-        "Gangaajal Se Charan Pakhaarun, Paan Kare Main Paap Nivaarun.",
-        "Dhaarun Ur Vishvaasaa || 3 ||"
+        "Gangaajal Se Charan Pakhaaroon, Paan Kare Main Paap Nivaaroon.",
+        "Dhaaroon Ur Vishvaasaa || 3 ||"
       ]
     },
     {
@@ -63,7 +63,7 @@
   "lyrics": [
     [
       "पानी भरके लकड़ी लाऊं, झाड़ दे घर साफ बनाऊँ ।",
-      "सेवहूँं बारह मासा ॥१ ॥"
+      "सेवहूँ बारह मासा ॥१ ॥"
     ],
     [
       "फूलों की मैं सेज सजाके, तां पर तुमको शयन कराके ।",
@@ -81,15 +81,15 @@
   "romanLyrics": [
     [
       "Paani Bharke Lakri Laaun, Jhaar De Ghar Saaph Banaaun.",
-      "Sevhunn Baarah Maasaa || 1 ||"
+      "Sevhoon Baarah Maasaa || 1 ||"
     ],
     [
-      "Phulon Ki Main Sej Sajaake, Taan Par Tumko Shayan Karaake.",
-      "Chandan Kaa Dun Vaasaa || 2 ||"
+      "Phoolon Ki Main Sej Sajaake, Taan Par Tumko Shayan Karaake.",
+      "Chandan Kaa Doon Vaasaa || 2 ||"
     ],
     [
-      "Gangaajal Se Charan Pakhaarun, Paan Kare Main Paap Nivaarun.",
-      "Dhaarun Ur Vishvaasaa || 3 ||"
+      "Gangaajal Se Charan Pakhaaroon, Paan Kare Main Paap Nivaaroon.",
+      "Dhaaroon Ur Vishvaasaa || 3 ||"
     ],
     [
       "Kar Jore Kar Kahtaa Teun, Jyon Tum Chaaho Tyon Main Seun.",
@@ -112,5 +112,5 @@
   "overallOrder": 86,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 69",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

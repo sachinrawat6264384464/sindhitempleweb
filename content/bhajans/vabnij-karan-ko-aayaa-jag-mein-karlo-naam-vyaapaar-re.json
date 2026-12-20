@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0842",
+  "slug": "vabnij-karan-ko-aayaa-jag-mein-karlo-naam-vyaapaar-re",
+  "categoryId": "raag-jog",
+  "categoryName": "राग जोग",
+  "romanCategoryName": "Raag Jog",
+  "title": "वबणिज करन को आया जग में, करलो नाम व्यापार रे",
+  "romanTitle": "Vabnij Karan Ko Aayaa Jag Mein, Karlo Naam Vyaapaar Re",
+  "firstLine": "Vabnij Karan Ko Aayaa Jag Mein, Karlo Naam Vyaapaar Re (Tek).",
+  "heading": "।। राग जोग भजन ।। १४ ।। ८४४ं।।",
+  "tek": [
+    "वबणिज करन को आया जग में, करलो नाम व्यापार रे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Vabnij Karan Ko Aayaa Jag Mein, Karlo Naam Vyaapaar Re (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "और पदार्थ जग में जेते, मिथ्या क्षणभंग जानो तेते ।",
+        "दुख को देवन हारा रे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Aur Padaarth Jag Mein Jete, Mithyaa Kshanbhang Jaano Tete.",
+        "Dukh Ko Devan Haaraa Re || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम नाम का सौदा जोई, सन्त हाट से मिलता सोई ।",
+        "उससे ले वणजारा रे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Raam Naam Kaa Saudaa Joi, Sant Haat Se Miltaa Soi.",
+        "Usse Le Vanjaaraa Re || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "यह सौदा ना कबहूं खूटे, भावें कितना निशदिन लूटे ।",
+        "दिन दिन होत अपारा रे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Yah Saudaa Naa Kabhoon Khoote, Bhaaven Kitnaa Nishdin Loote.",
+        "Din Din Hot Apaaraa Re || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जो यह सौदा लेवे प्यारा, कहे टेऊँ सो धन वणजारा ।",
+        "अपना कुल तिहं तारा रे ॥४ ॥"
+      ],
+      "romanLines": [
+        "Jo Yah Saudaa Leve Pyaaraa, Kahe Teun So Dhan Vanjaaraa.",
+        "Apnaa Kul Tihan Taaraa Re || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "और पदार्थ जग में जेते, मिथ्या क्षणभंग जानो तेते ।",
+      "दुख को देवन हारा रे ॥१ ॥"
+    ],
+    [
+      "राम नाम का सौदा जोई, सन्त हाट से मिलता सोई ।",
+      "उससे ले वणजारा रे ॥२ ॥"
+    ],
+    [
+      "यह सौदा ना कबहूं खूटे, भावें कितना निशदिन लूटे ।",
+      "दिन दिन होत अपारा रे ॥३ ॥"
+    ],
+    [
+      "जो यह सौदा लेवे प्यारा, कहे टेऊँ सो धन वणजारा ।",
+      "अपना कुल तिहं तारा रे ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aur Padaarth Jag Mein Jete, Mithyaa Kshanbhang Jaano Tete.",
+      "Dukh Ko Devan Haaraa Re || 1 ||"
+    ],
+    [
+      "Raam Naam Kaa Saudaa Joi, Sant Haat Se Miltaa Soi.",
+      "Usse Le Vanjaaraa Re || 2 ||"
+    ],
+    [
+      "Yah Saudaa Naa Kabhoon Khoote, Bhaaven Kitnaa Nishdin Loote.",
+      "Din Din Hot Apaaraa Re || 3 ||"
+    ],
+    [
+      "Jo Yah Saudaa Leve Pyaaraa, Kahe Teun So Dhan Vanjaaraa.",
+      "Apnaa Kul Tihan Taaraa Re || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "वबणिज करन को आया जग में, करलो नाम व्यापार रे",
+    "Vabnij Karan Ko Aayaa Jag Mein, Karlo Naam Vyaapaar Re",
+    "राग जोग भजन 14",
+    "Raag Jog Bhajan 14"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-jog",
+    "bhajan"
+  ],
+  "displayOrder": 14,
+  "overallOrder": 842,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 447",
+  "updatedAt": "2026-12-20"
+}

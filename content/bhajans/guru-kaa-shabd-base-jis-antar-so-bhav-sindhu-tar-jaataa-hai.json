@@ -22,8 +22,8 @@
         "पूर्ण पद पहुँचाता है ॥१ ॥"
       ],
       "romanLines": [
-        "Guru Kaa Shabd Kate Ajnyaanaa, Nishchay Devat Aatam Jnyaanaa.",
-        "Purn Pad Pahunchaataa Hai || 1 ||"
+        "Guru Kaa Shabd Kate Agyaanaa, Nishchay Devat Aatam Gyaanaa.",
+        "Poorn Pad Pahunchaataa Hai || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "बड़भागी कहलाता है ॥२ ॥"
       ],
       "romanLines": [
-        "Guru Shabde Taankaa Man Laage, Jaanke Purab Ke Puny Jaage.",
+        "Guru Shabde Taankaa Man Laage, Jaanke Poorab Ke Punya Jaage.",
         "Barbhaagi Kahlaataa Hai || 2 ||"
       ]
     },
@@ -41,11 +41,11 @@
       "verseNumber": 3,
       "lines": [
         "जो गुरु शब्द जपे दिन राती, मेटे पांचों भेद श्रान्ती ।",
-        "आतम रंग सो राता है ॥ ।३े ॥ ।"
+        "आतम रंग सो राता है ॥३ ॥"
       ],
       "romanLines": [
         "Jo Guru Shabd Jape Din Raati, Mete Paanchon Bhed Shraanti.",
-        "Aatam Rang So Raataa Hai || 3E ||"
+        "Aatam Rang So Raataa Hai || 3 ||"
       ]
     },
     {
@@ -55,8 +55,8 @@
         "आवागमन मिटाता है ॥४ ॥"
       ],
       "romanLines": [
-        "Jo Guru Shabd Kare Vichaaraa, Kahe Teun Paay Moksh Dvaaraa.",
-        "Aavaagman Mitaataa Hai || 4 ||"
+        "Jo Guru Shabd Kare Veechaaraa, Kahe Teun Paay Moksh Dvaaraa.",
+        "Aavaagaman Mitaataa Hai || 4 ||"
       ]
     }
   ],
@@ -71,7 +71,7 @@
     ],
     [
       "जो गुरु शब्द जपे दिन राती, मेटे पांचों भेद श्रान्ती ।",
-      "आतम रंग सो राता है ॥ ।३े ॥ ।"
+      "आतम रंग सो राता है ॥३ ॥"
     ],
     [
       "जो गुरु शब्द करे वीचारा, कहे टेऊँ पाय मोक्ष द्वारा ।",
@@ -80,20 +80,20 @@
   ],
   "romanLyrics": [
     [
-      "Guru Kaa Shabd Kate Ajnyaanaa, Nishchay Devat Aatam Jnyaanaa.",
-      "Purn Pad Pahunchaataa Hai || 1 ||"
+      "Guru Kaa Shabd Kate Agyaanaa, Nishchay Devat Aatam Gyaanaa.",
+      "Poorn Pad Pahunchaataa Hai || 1 ||"
     ],
     [
-      "Guru Shabde Taankaa Man Laage, Jaanke Purab Ke Puny Jaage.",
+      "Guru Shabde Taankaa Man Laage, Jaanke Poorab Ke Punya Jaage.",
       "Barbhaagi Kahlaataa Hai || 2 ||"
     ],
     [
       "Jo Guru Shabd Jape Din Raati, Mete Paanchon Bhed Shraanti.",
-      "Aatam Rang So Raataa Hai || 3E ||"
+      "Aatam Rang So Raataa Hai || 3 ||"
     ],
     [
-      "Jo Guru Shabd Kare Vichaaraa, Kahe Teun Paay Moksh Dvaaraa.",
-      "Aavaagman Mitaataa Hai || 4 ||"
+      "Jo Guru Shabd Kare Veechaaraa, Kahe Teun Paay Moksh Dvaaraa.",
+      "Aavaagaman Mitaataa Hai || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -112,5 +112,5 @@
   "overallOrder": 353,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 209",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

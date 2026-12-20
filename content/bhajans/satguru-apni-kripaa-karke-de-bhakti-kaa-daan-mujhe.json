@@ -4,15 +4,15 @@
   "categoryId": "raag-tilang",
   "categoryName": "राग तिलंग",
   "romanCategoryName": "Raag Tilang",
-  "title": "सत्‌गुरु अपनी कृपा करके, दे भक्ती का दान मुझे",
-  "romanTitle": "Sat‌Guru Apni Kripaa Karke, De Bhakti Kaa Daan Mujhe",
-  "firstLine": "Sat‌Guru Apni Kripaa Karke, De Bhakti Kaa Daan Mujhe (Tek).",
+  "title": "सत्गुरु अपनी कृपा करके, दे भक्ती का दान मुझे",
+  "romanTitle": "Satguru Apni Kripaa Karke, De Bhakti Kaa Daan Mujhe",
+  "firstLine": "Satguru Apni Kripaa Karke, De Bhakti Kaa Daan Mujhe (Tek).",
   "heading": "।। राग तिलंग भजन ।। ६८ ।। ४३२।।",
   "tek": [
-    "सत्‌गुरु अपनी कृपा करके, दे भक्ती का दान मुझे ॥ टेक ॥"
+    "सत्गुरु अपनी कृपा करके, दे भक्ती का दान मुझे ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sat‌Guru Apni Kripaa Karke, De Bhakti Kaa Daan Mujhe (Tek)."
+    "Satguru Apni Kripaa Karke, De Bhakti Kaa Daan Mujhe (Tek)."
   ],
   "verses": [
     {
@@ -39,7 +39,7 @@
         "दीन दयालू अति कृपालू, दे हरि प्रेम प्रधान मुझे ॥३ ॥"
       ],
       "romanLines": [
-        "Din Dayaalu Ati Kripaalu, De Hari Prem Pradhaan Mujhe || 3 ||"
+        "Deen Dayaalu Ati Kripaalu, De Hari Prem Pradhaan Mujhe || 3 ||"
       ]
     },
     {
@@ -49,15 +49,6 @@
       ],
       "romanLines": [
         "Kahe Teun Kar Jor Pukaare, De Nij Aatam Gyaan Mujhe || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "त्र्दन"
-      ],
-      "romanLines": [
-        "Trdan"
       ]
     }
   ],
@@ -73,9 +64,6 @@
     ],
     [
       "कहे टेऊँ कर जोड़ पुकारे, दे निज आतम ज्ञान मुझे ॥४ ॥"
-    ],
-    [
-      "त्र्दन"
     ]
   ],
   "romanLyrics": [
@@ -86,18 +74,15 @@
       "Raaj Kaaj Nahin Chaahat Hain Main, De Charnon Kaa Dhyaan Mujhe || 2 ||"
     ],
     [
-      "Din Dayaalu Ati Kripaalu, De Hari Prem Pradhaan Mujhe || 3 ||"
+      "Deen Dayaalu Ati Kripaalu, De Hari Prem Pradhaan Mujhe || 3 ||"
     ],
     [
       "Kahe Teun Kar Jor Pukaare, De Nij Aatam Gyaan Mujhe || 4 ||"
-    ],
-    [
-      "Trdan"
     ]
   ],
   "alternateSpellings": [
-    "सत्‌गुरु अपनी कृपा करके, दे भक्ती का दान मुझे",
-    "Sat‌Guru Apni Kripaa Karke, De Bhakti Kaa Daan Mujhe",
+    "सत्गुरु अपनी कृपा करके, दे भक्ती का दान मुझे",
+    "Satguru Apni Kripaa Karke, De Bhakti Kaa Daan Mujhe",
     "राग तिलंग भजन 68",
     "Raag Tilang Bhajan 68"
   ],
@@ -111,5 +96,5 @@
   "overallOrder": 431,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 245",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -4,15 +4,15 @@
   "categoryId": "raag-bhairvi",
   "categoryName": "राग भैरवी",
   "romanCategoryName": "Raag Bhairvi",
-  "title": "सद्‌गुरु तुम दर्शन दे, दर्शन दे, दर्शन दे",
-  "romanTitle": "Sad‌Guru Tum Darshan De, Darshan De, Darshan De",
-  "firstLine": "Sad‌Guru Tum Darshan De, Darshan De, Darshan De (Tek).",
+  "title": "सद्गुरु तुम दर्शन दे, दर्शन दे, दर्शन दे",
+  "romanTitle": "Sadguru Tum Darshan De, Darshan De, Darshan De",
+  "firstLine": "Sadguru Tum Darshan De, Darshan De, Darshan De (Tek).",
   "heading": "।। राग भैरवी भजन ।। २२ ।। २३७।।",
   "tek": [
-    "सद्‌गुरु तुम दर्शन दे, दर्शन दे, दर्शन दे ॥ टेक ॥"
+    "सद्गुरु तुम दर्शन दे, दर्शन दे, दर्शन दे ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sad‌Guru Tum Darshan De, Darshan De, Darshan De (Tek)."
+    "Sadguru Tum Darshan De, Darshan De, Darshan De (Tek)."
   ],
   "verses": [
     {
@@ -23,8 +23,8 @@
         "त्यों तुम बिन ना मैं रहत सुखी ॥१ ॥"
       ],
       "romanLines": [
-        "Nir Binaa Jyon Min Rahat Dukhi,",
-        "Chandr Binaa Jyon Kabj Chandramukhi.",
+        "Neer Binaa Jyon Meen Rahat Dukhi,",
+        "Chandra Binaa Jyon Kabj Chandramukhi.",
         "Tyon Tum Bin Naa Main Rahat Sukhi || 1 ||"
       ]
     },
@@ -36,9 +36,9 @@
         "त्यों मैं तुम्हारे हूँ प्रेम में पगी ॥२ ॥"
       ],
       "romanLines": [
-        "Dip Se Patang Ki Jyon Priti Jagi,",
-        "Chand Se Chakor Ki Jyon Priti Lagi.",
-        "Tyon Main Tumhaare Hun Prem Men Pagi || 2 ||"
+        "Deep Se Patang Ki Jyon Preeti Jagi,",
+        "Chand Se Chakor Ki Jyon Preeti Lagi.",
+        "Tyon Main Tumhaare Hoon Prem Mein Pagi || 2 ||"
       ]
     },
     {
@@ -49,7 +49,7 @@
         "कहे टेऊँ त्यों तेरी प्यास घनी ॥३ ॥"
       ],
       "romanLines": [
-        "Jyon Mor Ki Ghan Se Priti Bani,",
+        "Jyon Mor Ki Ghan Se Preeti Bani,",
         "Jyon Nishdin Chaahat Sarp Mani.",
         "Kahe Teun Tyon Teri Pyaas Ghani || 3 ||"
       ]
@@ -74,24 +74,24 @@
   ],
   "romanLyrics": [
     [
-      "Nir Binaa Jyon Min Rahat Dukhi,",
-      "Chandr Binaa Jyon Kabj Chandramukhi.",
+      "Neer Binaa Jyon Meen Rahat Dukhi,",
+      "Chandra Binaa Jyon Kabj Chandramukhi.",
       "Tyon Tum Bin Naa Main Rahat Sukhi || 1 ||"
     ],
     [
-      "Dip Se Patang Ki Jyon Priti Jagi,",
-      "Chand Se Chakor Ki Jyon Priti Lagi.",
-      "Tyon Main Tumhaare Hun Prem Men Pagi || 2 ||"
+      "Deep Se Patang Ki Jyon Preeti Jagi,",
+      "Chand Se Chakor Ki Jyon Preeti Lagi.",
+      "Tyon Main Tumhaare Hoon Prem Mein Pagi || 2 ||"
     ],
     [
-      "Jyon Mor Ki Ghan Se Priti Bani,",
+      "Jyon Mor Ki Ghan Se Preeti Bani,",
       "Jyon Nishdin Chaahat Sarp Mani.",
       "Kahe Teun Tyon Teri Pyaas Ghani || 3 ||"
     ]
   ],
   "alternateSpellings": [
-    "सद्‌गुरु तुम दर्शन दे, दर्शन दे, दर्शन दे",
-    "Sad‌Guru Tum Darshan De, Darshan De, Darshan De",
+    "सद्गुरु तुम दर्शन दे, दर्शन दे, दर्शन दे",
+    "Sadguru Tum Darshan De, Darshan De, Darshan De",
     "राग भैरवी भजन 22",
     "Raag Bhairvi Bhajan 22"
   ],
@@ -105,5 +105,5 @@
   "overallOrder": 237,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 147",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

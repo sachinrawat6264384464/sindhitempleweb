@@ -25,7 +25,7 @@
       ],
       "romanLines": [
         "Bhakt Prahlaad Ne Sumran Kiyaa, Sarv Kutumb Ko Ubaar Liyaa.",
-        "Sumran Kar Bhayaa Janak Jnyaani, Sumran Bin Chhutkaar Nahin || 1 ||"
+        "Sumran Kar Bhayaa Janak Gyaani, Sumran Bin Chhutkaar Nahin || 1 ||"
       ]
     },
     {
@@ -35,8 +35,8 @@
         "भूप परी क्षित नाम सुमरिया, सुमरण बिन जयकार नहीं ॥२ ॥"
       ],
       "romanLines": [
-        "Sumran Vyaas Putr Ne Kinaa, Bhagvat Ras Men Ahnish Bhinaa.",
-        "Bhup Pari Kshit Naam Sumriyaa, Sumran Bin Jaykaar Nahin || 2 ||"
+        "Sumran Vyaas Putra Ne Keenaa, Bhagvat Ras Mein Ahnish Bheenaa.",
+        "Bhoop Pari Kshit Naam Sumriyaa, Sumran Bin Jaykaar Nahin || 2 ||"
       ]
     },
     {
@@ -46,8 +46,8 @@
         "नारद सुमरे दर्शन पाया, सुमरण बिन दीदार नहीं ॥३ ॥"
       ],
       "romanLines": [
-        "Vaalmik Sumre Hari Joyaa, Tin Kaal Kaa Jnyaataa Hoyaa.",
-        "Naarad Sumre Darshan Paayaa, Sumran Bin Didaar Nahin || 3 ||"
+        "Vaalmeek Sumre Hari Joyaa, Teen Kaal Kaa Gyaataa Hoyaa.",
+        "Naarad Sumre Darshan Paayaa, Sumran Bin Deedaar Nahin || 3 ||"
       ]
     },
     {
@@ -83,15 +83,15 @@
   "romanLyrics": [
     [
       "Bhakt Prahlaad Ne Sumran Kiyaa, Sarv Kutumb Ko Ubaar Liyaa.",
-      "Sumran Kar Bhayaa Janak Jnyaani, Sumran Bin Chhutkaar Nahin || 1 ||"
+      "Sumran Kar Bhayaa Janak Gyaani, Sumran Bin Chhutkaar Nahin || 1 ||"
     ],
     [
-      "Sumran Vyaas Putr Ne Kinaa, Bhagvat Ras Men Ahnish Bhinaa.",
-      "Bhup Pari Kshit Naam Sumriyaa, Sumran Bin Jaykaar Nahin || 2 ||"
+      "Sumran Vyaas Putra Ne Keenaa, Bhagvat Ras Mein Ahnish Bheenaa.",
+      "Bhoop Pari Kshit Naam Sumriyaa, Sumran Bin Jaykaar Nahin || 2 ||"
     ],
     [
-      "Vaalmik Sumre Hari Joyaa, Tin Kaal Kaa Jnyaataa Hoyaa.",
-      "Naarad Sumre Darshan Paayaa, Sumran Bin Didaar Nahin || 3 ||"
+      "Vaalmeek Sumre Hari Joyaa, Teen Kaal Kaa Gyaataa Hoyaa.",
+      "Naarad Sumre Darshan Paayaa, Sumran Bin Deedaar Nahin || 3 ||"
     ],
     [
       "Kahe Teun Hari Sumran Karke, Bahute Tar Gaye Bandhan Harke.",
@@ -114,5 +114,5 @@
   "overallOrder": 324,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 194",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -22,8 +22,8 @@
         "कब पांव तले नहिं धरते, तिनको भी भूमि गिराया ॥१ ॥"
       ],
       "romanLines": [
-        "Je Jog Kalaa Se Urte, Jaa Nabh Men Tap Ko Karte.",
-        "Kab Paanv Tale Nahin Dharte, Tinko Bhi Bhumi Giraayaa || 1 ||"
+        "Je Jog Kalaa Se Urte, Jaa Nabh Mein Tap Ko Karte.",
+        "Kab Paanv Tale Nahin Dharte, Tinko Bhi Bhoomi Giraayaa || 1 ||"
       ]
     },
     {
@@ -34,7 +34,7 @@
       ],
       "romanLines": [
         "Je Vedon Ko Parh Gaate, Sab Bhinn Bhinn Kar Samjhaate.",
-        "Ko Shank Na Karne Paate, Tinko Bhi Mund Banaayaa || 2 ||"
+        "Ko Shank Na Karne Paate, Tinko Bhi Moond Banaayaa || 2 ||"
       ]
     },
     {
@@ -44,7 +44,7 @@
         "कछु जग की रही न आसा, तिनको भी मोह लगाया ॥३ ॥"
       ],
       "romanLines": [
-        "Jin Kinaa Jhangal Vaasaa, Puni Paayaa Bhesh Sannyaasaa.",
+        "Jin Keenaa Jhangal Vaasaa, Puni Paayaa Bhesh Sannyaasaa.",
         "Kachhu Jag Ki Rahi Na Aasaa, Tinko Bhi Moh Lagaayaa || 3 ||"
       ]
     },
@@ -55,17 +55,8 @@
         "इक तुम हो रक्षा करता, भज शरण तुम्हारी आया ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Main Bhi Dartaa, Kachhu Dhir Na Hriday Dhartaa.",
+        "Kahe Teun Main Bhi Dartaa, Kachhu Dheer Na Hriday Dhartaa.",
         "Ik Tum Ho Rakshaa Kartaa, Bhaj Sharan Tumhaari Aayaa || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "गठ्ह"
-      ],
-      "romanLines": [
-        "Gathh"
       ]
     }
   ],
@@ -85,30 +76,24 @@
     [
       "कहे टेऊँ मैं भी डरता, कछु धीर न हृदय धरता ।",
       "इक तुम हो रक्षा करता, भज शरण तुम्हारी आया ॥४ ॥"
-    ],
-    [
-      "गठ्ह"
     ]
   ],
   "romanLyrics": [
     [
-      "Je Jog Kalaa Se Urte, Jaa Nabh Men Tap Ko Karte.",
-      "Kab Paanv Tale Nahin Dharte, Tinko Bhi Bhumi Giraayaa || 1 ||"
+      "Je Jog Kalaa Se Urte, Jaa Nabh Mein Tap Ko Karte.",
+      "Kab Paanv Tale Nahin Dharte, Tinko Bhi Bhoomi Giraayaa || 1 ||"
     ],
     [
       "Je Vedon Ko Parh Gaate, Sab Bhinn Bhinn Kar Samjhaate.",
-      "Ko Shank Na Karne Paate, Tinko Bhi Mund Banaayaa || 2 ||"
+      "Ko Shank Na Karne Paate, Tinko Bhi Moond Banaayaa || 2 ||"
     ],
     [
-      "Jin Kinaa Jhangal Vaasaa, Puni Paayaa Bhesh Sannyaasaa.",
+      "Jin Keenaa Jhangal Vaasaa, Puni Paayaa Bhesh Sannyaasaa.",
       "Kachhu Jag Ki Rahi Na Aasaa, Tinko Bhi Moh Lagaayaa || 3 ||"
     ],
     [
-      "Kahe Teun Main Bhi Dartaa, Kachhu Dhir Na Hriday Dhartaa.",
+      "Kahe Teun Main Bhi Dartaa, Kachhu Dheer Na Hriday Dhartaa.",
       "Ik Tum Ho Rakshaa Kartaa, Bhaj Sharan Tumhaari Aayaa || 4 ||"
-    ],
-    [
-      "Gathh"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 258,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 160",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

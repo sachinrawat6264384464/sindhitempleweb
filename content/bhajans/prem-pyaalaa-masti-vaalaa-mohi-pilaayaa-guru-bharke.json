@@ -29,11 +29,11 @@
     {
       "verseNumber": 2,
       "lines": [
-        "सद्‌गुरु हृदय दीप जगाया, श्रम अन्धेरा दूर भगाया ।",
+        "सद्गुरु हृदय दीप जगाया, श्रम अन्धेरा दूर भगाया ।",
         "निर्भय कीया भय हरके ॥२ ॥"
       ],
       "romanLines": [
-        "Sad‌Guru Hriday Dip Jagaayaa, Shram Andheraa Dur Bhagaayaa.",
+        "Sadguru Hriday Deep Jagaayaa, Shram Andheraa Door Bhagaayaa.",
         "Nirbhay Kiyaa Bhay Harke || 2 ||"
       ]
     },
@@ -44,8 +44,8 @@
         "जीवित होया मैं मरके ॥३ ॥"
       ],
       "romanLines": [
-        "Sadguru Sam Ki Aushdhi Dini, Dvidhaa Vyaadhi Man Ki Chhini.",
-        "Jivit Hoyaa Main Marke || 3 ||"
+        "Sadguru Sam Ki Aushdhi Deeni, Dvidhaa Vyaadhi Man Ki Chheeni.",
+        "Jeevit Hoyaa Main Marke || 3 ||"
       ]
     },
     {
@@ -55,7 +55,7 @@
         "पार गया भव सिन्धु तरके ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Guru Dhyaan Bataayaa, Sab Ghat Nij Svarup Lakhaayaa.",
+        "Kahe Teun Guru Dhyaan Bataayaa, Sab Ghat Nij Svaroop Lakhaayaa.",
         "Paar Gayaa Bhav Sindhu Tarke || 4 ||"
       ]
     }
@@ -66,7 +66,7 @@
       "भाग चले सबहीं डरके ॥१ ॥"
     ],
     [
-      "सद्‌गुरु हृदय दीप जगाया, श्रम अन्धेरा दूर भगाया ।",
+      "सद्गुरु हृदय दीप जगाया, श्रम अन्धेरा दूर भगाया ।",
       "निर्भय कीया भय हरके ॥२ ॥"
     ],
     [
@@ -84,15 +84,15 @@
       "Bhaag Chale Sabhin Darke || 1 ||"
     ],
     [
-      "Sad‌Guru Hriday Dip Jagaayaa, Shram Andheraa Dur Bhagaayaa.",
+      "Sadguru Hriday Deep Jagaayaa, Shram Andheraa Door Bhagaayaa.",
       "Nirbhay Kiyaa Bhay Harke || 2 ||"
     ],
     [
-      "Sadguru Sam Ki Aushdhi Dini, Dvidhaa Vyaadhi Man Ki Chhini.",
-      "Jivit Hoyaa Main Marke || 3 ||"
+      "Sadguru Sam Ki Aushdhi Deeni, Dvidhaa Vyaadhi Man Ki Chheeni.",
+      "Jeevit Hoyaa Main Marke || 3 ||"
     ],
     [
-      "Kahe Teun Guru Dhyaan Bataayaa, Sab Ghat Nij Svarup Lakhaayaa.",
+      "Kahe Teun Guru Dhyaan Bataayaa, Sab Ghat Nij Svaroop Lakhaayaa.",
       "Paar Gayaa Bhav Sindhu Tarke || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 432,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 246",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

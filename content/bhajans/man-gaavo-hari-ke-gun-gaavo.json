@@ -14,29 +14,27 @@
   ],
   "romanTek": [
     "Man Gaavo Hari Ke Gun Gaavo,",
-    "Yah Jivan Saphal Banaao (Tek)."
+    "Yah Jeevan Saphal Banaao (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
         "जो हरि के गुन नित गावे, सो भव सिन्धु से तर जावे,",
-        "यह वेद पुरान बतावे ॥8 ॥१ ॥"
+        "यह वेद पुरान बतावे ॥१ ॥"
       ],
       "romanLines": [
         "Jo Hari Ke Gun Nit Gaave, So Bhav Sindhu Se Tar Jaave,",
-        "Yah Ved Puraan Bataave || 8 || 1 ||"
+        "Yah Ved Puraan Bataave || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "न्त",
         "जो हरि का नाम भुलावे, सो वृथा जनम गंवावे,",
         "फिर अन्त समय पछतावे ॥२ ॥"
       ],
       "romanLines": [
-        "Nt",
         "Jo Hari Kaa Naam Bhulaave, So Vrithaa Janam Ganvaave,",
         "Phir Ant Samay Pachhtaave || 2 ||"
       ]
@@ -45,14 +43,14 @@
       "verseNumber": 3,
       "lines": [
         "है कलूकाल यह भारी, नहिं और करे रखवारी ,",
-        "हरी नाम है पाप निवारी ॥ डे ॥",
+        "हरी नाम है पाप निवारी ॥३ ॥",
         "जब जम के दूत सतावे, तब हरि का नाम छुड़ावे,",
         "कहे टेऊँ प्रभू अपनावे ॥४ ॥"
       ],
       "romanLines": [
-        "Hai Kalukaal Yah Bhaari, Nahin Aur Kare Rakhvaari,",
-        "Hari Naam Hai Paap Nivaari || De ||",
-        "Jab Jam Ke Dut Sataave, Tab Hari Kaa Naam Chhuraave,",
+        "Hai Kalookaal Yah Bhaari, Nahin Aur Kare Rakhvaari,",
+        "Hari Naam Hai Paap Nivaari || 3 ||",
+        "Jab Jam Ke Doot Sataave, Tab Hari Kaa Naam Chhuraave,",
         "Kahe Teun Prabhu Apnaave || 4 ||"
       ]
     }
@@ -60,16 +58,15 @@
   "lyrics": [
     [
       "जो हरि के गुन नित गावे, सो भव सिन्धु से तर जावे,",
-      "यह वेद पुरान बतावे ॥8 ॥१ ॥"
+      "यह वेद पुरान बतावे ॥१ ॥"
     ],
     [
-      "न्त",
       "जो हरि का नाम भुलावे, सो वृथा जनम गंवावे,",
       "फिर अन्त समय पछतावे ॥२ ॥"
     ],
     [
       "है कलूकाल यह भारी, नहिं और करे रखवारी ,",
-      "हरी नाम है पाप निवारी ॥ डे ॥",
+      "हरी नाम है पाप निवारी ॥३ ॥",
       "जब जम के दूत सतावे, तब हरि का नाम छुड़ावे,",
       "कहे टेऊँ प्रभू अपनावे ॥४ ॥"
     ]
@@ -77,17 +74,16 @@
   "romanLyrics": [
     [
       "Jo Hari Ke Gun Nit Gaave, So Bhav Sindhu Se Tar Jaave,",
-      "Yah Ved Puraan Bataave || 8 || 1 ||"
+      "Yah Ved Puraan Bataave || 1 ||"
     ],
     [
-      "Nt",
       "Jo Hari Kaa Naam Bhulaave, So Vrithaa Janam Ganvaave,",
       "Phir Ant Samay Pachhtaave || 2 ||"
     ],
     [
-      "Hai Kalukaal Yah Bhaari, Nahin Aur Kare Rakhvaari,",
-      "Hari Naam Hai Paap Nivaari || De ||",
-      "Jab Jam Ke Dut Sataave, Tab Hari Kaa Naam Chhuraave,",
+      "Hai Kalookaal Yah Bhaari, Nahin Aur Kare Rakhvaari,",
+      "Hari Naam Hai Paap Nivaari || 3 ||",
+      "Jab Jam Ke Doot Sataave, Tab Hari Kaa Naam Chhuraave,",
       "Kahe Teun Prabhu Apnaave || 4 ||"
     ]
   ],
@@ -107,5 +103,5 @@
   "overallOrder": 800,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 424",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -4,26 +4,26 @@
   "categoryId": "raag-raamkali",
   "categoryName": "राग रामकली",
   "romanCategoryName": "Raag Raamkali",
-  "title": "सद्‌गुरु के संग गुरुमुख जागी ,हरदम हरि गुन गाओ रे",
-  "romanTitle": "Sad‌Guru Ke Sang Gurumukh Jaagi,Hardam Hari Gun Gaao Re",
-  "firstLine": "Sad‌Guru Ke Sang Gurumukh Jaagi,Hardam Hari Gun Gaao Re (Tek).",
+  "title": "सद्गुरु के संग गुरुमुख जागी ,हरदम हरि गुन गाओ रे",
+  "romanTitle": "Sadguru Ke Sang Gurumukh Jaagi,Hardam Hari Gun Gaao Re",
+  "firstLine": "Sadguru Ke Sang Gurumukh Jaagi,Hardam Hari Gun Gaao Re (Tek).",
   "heading": "।। राग रामकली भजन ।। ५।। १७।।",
   "tek": [
-    "सद्‌गुरु के संग गुरुमुख जागी ,हरदम हरि गुन गाओ रे ॥ टेक ॥"
+    "सद्गुरु के संग गुरुमुख जागी ,हरदम हरि गुन गाओ रे ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sad‌Guru Ke Sang Gurumukh Jaagi,Hardam Hari Gun Gaao Re (Tek)."
+    "Sadguru Ke Sang Gurumukh Jaagi,Hardam Hari Gun Gaao Re (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
-        "सद्‌गुरु की नित सेवा करके दिल को साफ बनाओ रे ।",
+        "सद्गुरु की नित सेवा करके दिल को साफ बनाओ रे ।",
         "पूर्ण श्रद्धा से उर अन्तर गुरु के चरण ध्याओ रे ।8 ॥१ ॥"
       ],
       "romanLines": [
-        "Sad‌Guru Ki Nit Sevaa Karke Dil Ko Saaph Banaao Re.",
-        "Purn Shraddhaa Se Ur Antar Guru Ke Charan Dhyaao Re.8 || 1 ||"
+        "Sadguru Ki Nit Sevaa Karke Dil Ko Saaph Banaao Re.",
+        "Poorn Shraddhaa Se Ur Antar Guru Ke Charan Dhyaao Re.8 || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "चल कर मोक्ष मन्दिर के माहीं आत्म दर्शन पाओ रे ॥२ ॥"
       ],
       "romanLines": [
-        "Satsang Sam Santosh Vichaaraa Inse Priti Lagaao Re.",
+        "Satsang Sam Santosh Vichaaraa Inse Preeti Lagaao Re.",
         "Chal Kar Moksh Mandir Ke Maahin Aatm Darshan Paao Re || 2 ||"
       ]
     },
@@ -45,7 +45,7 @@
       ],
       "romanLines": [
         "Baith Akelaa Aasan Maare Surti Shabd Milaao Re.",
-        "Anany Abhyaas Kare Nishvaasar Anubhav Jyoti Jagaao Re || 3 ||"
+        "Ananya Abhyaas Kare Nishvaasar Anubhav Jyoti Jagaao Re || 3 ||"
       ]
     },
     {
@@ -55,14 +55,14 @@
         "मन के फुरने सर्व मिटाये अपने घर में आओ रे ॥४ ॥"
       ],
       "romanLines": [
-        "Kahtaa Teun Guru Prasaade Sunn Men Sahaj Samaao Re.",
-        "Man Ke Phurne Sarv Mitaaye Apne Ghar Men Aao Re || 4 ||"
+        "Kahtaa Teun Guru Prasaade Sunn Mein Sahaj Samaao Re.",
+        "Man Ke Phurne Sarv Mitaaye Apne Ghar Mein Aao Re || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "सद्‌गुरु की नित सेवा करके दिल को साफ बनाओ रे ।",
+      "सद्गुरु की नित सेवा करके दिल को साफ बनाओ रे ।",
       "पूर्ण श्रद्धा से उर अन्तर गुरु के चरण ध्याओ रे ।8 ॥१ ॥"
     ],
     [
@@ -80,25 +80,25 @@
   ],
   "romanLyrics": [
     [
-      "Sad‌Guru Ki Nit Sevaa Karke Dil Ko Saaph Banaao Re.",
-      "Purn Shraddhaa Se Ur Antar Guru Ke Charan Dhyaao Re.8 || 1 ||"
+      "Sadguru Ki Nit Sevaa Karke Dil Ko Saaph Banaao Re.",
+      "Poorn Shraddhaa Se Ur Antar Guru Ke Charan Dhyaao Re.8 || 1 ||"
     ],
     [
-      "Satsang Sam Santosh Vichaaraa Inse Priti Lagaao Re.",
+      "Satsang Sam Santosh Vichaaraa Inse Preeti Lagaao Re.",
       "Chal Kar Moksh Mandir Ke Maahin Aatm Darshan Paao Re || 2 ||"
     ],
     [
       "Baith Akelaa Aasan Maare Surti Shabd Milaao Re.",
-      "Anany Abhyaas Kare Nishvaasar Anubhav Jyoti Jagaao Re || 3 ||"
+      "Ananya Abhyaas Kare Nishvaasar Anubhav Jyoti Jagaao Re || 3 ||"
     ],
     [
-      "Kahtaa Teun Guru Prasaade Sunn Men Sahaj Samaao Re.",
-      "Man Ke Phurne Sarv Mitaaye Apne Ghar Men Aao Re || 4 ||"
+      "Kahtaa Teun Guru Prasaade Sunn Mein Sahaj Samaao Re.",
+      "Man Ke Phurne Sarv Mitaaye Apne Ghar Mein Aao Re || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "सद्‌गुरु के संग गुरुमुख जागी ,हरदम हरि गुन गाओ रे",
-    "Sad‌Guru Ke Sang Gurumukh Jaagi,Hardam Hari Gun Gaao Re",
+    "सद्गुरु के संग गुरुमुख जागी ,हरदम हरि गुन गाओ रे",
+    "Sadguru Ke Sang Gurumukh Jaagi,Hardam Hari Gun Gaao Re",
     "राग रामकली भजन 5",
     "Raag Raamkali Bhajan 5"
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 17,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 34",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,113 @@
+{
+  "id": "bhajan-0097",
+  "slug": "main-aay-paraa-hoon-dvaar-sharan-mein-raakhle-prabhu",
+  "categoryId": "raag-aasaa",
+  "categoryName": "राग आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "मैं आय पड़ा हूँ द्वार, शरण में राखले प्रभू",
+  "romanTitle": "Main Aay Paraa Hoon Dvaar, Sharan Mein Raakhle Prabhu",
+  "firstLine": "Main Aay Paraa Hoon Dvaar, Sharan Mein Raakhle Prabhu.",
+  "heading": "।। राग आसा भजन ।। ३५ ।। ९७।।",
+  "tek": [
+    "मैं आय पड़ा हूँ द्वार, शरण में राखले प्रभू ।",
+    "तुम दीन बन्धू दातार, करो यह विनय मेरी स्वीकार,",
+    "शरण में राखले प्रभू ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Main Aay Paraa Hoon Dvaar, Sharan Mein Raakhle Prabhu.",
+    "Tum Deen Bandhu Daataar, Karo Yah Vinay Meri Sveekaar,",
+    "Sharan Mein Raakhle Prabhu (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "तुम हो सब गुण सम्पन्न स्वामी , मैं हूँ अवगुन खानी ।",
+        "तेरे दर का मैं भीखारी, तुम हो पूर्ण दानी ।",
+        "तुम सब जग पालनहार, मुझे है तेरा नित आधार ॥१ ॥"
+      ],
+      "romanLines": [
+        "Tum Ho Sab Gun Sampann Svaami, Main Hoon Avgun Khaani.",
+        "Tere Dar Kaa Main Bheekhaari, Tum Ho Poorn Daani.",
+        "Tum Sab Jag Paalanhaar, Mujhe Hai Teraa Nit Aadhaar || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "महिमा तेरी है अति भारी, पार नहीं मैं पाऊँ ।",
+        "मैं अल्पज्ञ तुम सर्वज्ञ स्वामी , कैसे तब गुन गाऊँ ।",
+        "तुम हो अलख अपार, नेति नेति कहते वेद पुकार ॥२ ॥"
+      ],
+      "romanLines": [
+        "Mahimaa Teri Hai Ati Bhaari, Paar Nahin Main Paaun.",
+        "Main Alpagy Tum Sarvagy Svaami, Kaise Tab Gun Gaaun.",
+        "Tum Ho Alakh Apaar, Neti Neti Kahte Ved Pukaar || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सर्व ओर से होय निरासा, शरन तुम्हारी आया ।",
+        "तेरी शरण निर्भय पद देती, संतों ने यह गाया ।",
+        "कहे टेऊँ करो रखवार, देहि मोहि निर्भय पद निर्धार ॥३ ॥"
+      ],
+      "romanLines": [
+        "Sarv Or Se Hoy Niraasaa, Sharan Tumhaari Aayaa.",
+        "Teri Sharan Nirbhay Pad Deti, Santon Ne Yah Gaayaa.",
+        "Kahe Teun Karo Rakhvaar, Dehi Mohi Nirbhay Pad Nirdhaar || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "तुम हो सब गुण सम्पन्न स्वामी , मैं हूँ अवगुन खानी ।",
+      "तेरे दर का मैं भीखारी, तुम हो पूर्ण दानी ।",
+      "तुम सब जग पालनहार, मुझे है तेरा नित आधार ॥१ ॥"
+    ],
+    [
+      "महिमा तेरी है अति भारी, पार नहीं मैं पाऊँ ।",
+      "मैं अल्पज्ञ तुम सर्वज्ञ स्वामी , कैसे तब गुन गाऊँ ।",
+      "तुम हो अलख अपार, नेति नेति कहते वेद पुकार ॥२ ॥"
+    ],
+    [
+      "सर्व ओर से होय निरासा, शरन तुम्हारी आया ।",
+      "तेरी शरण निर्भय पद देती, संतों ने यह गाया ।",
+      "कहे टेऊँ करो रखवार, देहि मोहि निर्भय पद निर्धार ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tum Ho Sab Gun Sampann Svaami, Main Hoon Avgun Khaani.",
+      "Tere Dar Kaa Main Bheekhaari, Tum Ho Poorn Daani.",
+      "Tum Sab Jag Paalanhaar, Mujhe Hai Teraa Nit Aadhaar || 1 ||"
+    ],
+    [
+      "Mahimaa Teri Hai Ati Bhaari, Paar Nahin Main Paaun.",
+      "Main Alpagy Tum Sarvagy Svaami, Kaise Tab Gun Gaaun.",
+      "Tum Ho Alakh Apaar, Neti Neti Kahte Ved Pukaar || 2 ||"
+    ],
+    [
+      "Sarv Or Se Hoy Niraasaa, Sharan Tumhaari Aayaa.",
+      "Teri Sharan Nirbhay Pad Deti, Santon Ne Yah Gaayaa.",
+      "Kahe Teun Karo Rakhvaar, Dehi Mohi Nirbhay Pad Nirdhaar || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "मैं आय पड़ा हूँ द्वार, शरण में राखले प्रभू",
+    "Main Aay Paraa Hoon Dvaar, Sharan Mein Raakhle Prabhu",
+    "राग आसा भजन 35",
+    "Raag Aasaa Bhajan 35"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-aasaa",
+    "bhajan"
+  ],
+  "displayOrder": 35,
+  "overallOrder": 97,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 74",
+  "updatedAt": "2026-12-20"
+}

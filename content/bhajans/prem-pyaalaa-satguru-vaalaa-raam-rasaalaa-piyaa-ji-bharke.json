@@ -4,15 +4,15 @@
   "categoryId": "raag-vihaag",
   "categoryName": "राग विहाग",
   "romanCategoryName": "Raag Vihaag",
-  "title": "प्रेम प्याला सत्‌गुरु वाला, राम रसाला पीया जी भरके",
-  "romanTitle": "Prem Pyaalaa Sat‌Guru Vaalaa, Raam Rasaalaa Piyaa Ji Bharke",
-  "firstLine": "Prem Pyaalaa Sat‌Guru Vaalaa, Raam Rasaalaa Piyaa Ji Bharke (Tek).",
+  "title": "प्रेम प्याला सत्गुरु वाला, राम रसाला पीया जी भरके",
+  "romanTitle": "Prem Pyaalaa Satguru Vaalaa, Raam Rasaalaa Piyaa Ji Bharke",
+  "firstLine": "Prem Pyaalaa Satguru Vaalaa, Raam Rasaalaa Piyaa Ji Bharke (Tek).",
   "heading": "।। राग विहाग भजन ।। १ ।। १५९।।",
   "tek": [
-    "प्रेम प्याला सत्‌गुरु वाला, राम रसाला पीया जी भरके ॥ टेक ॥"
+    "प्रेम प्याला सत्गुरु वाला, राम रसाला पीया जी भरके ॥ टेक ॥"
   ],
   "romanTek": [
-    "Prem Pyaalaa Sat‌Guru Vaalaa, Raam Rasaalaa Piyaa Ji Bharke (Tek)."
+    "Prem Pyaalaa Satguru Vaalaa, Raam Rasaalaa Piyaa Ji Bharke (Tek)."
   ],
   "verses": [
     {
@@ -22,7 +22,7 @@
         "विषय वासना विष रस त्यागे ,भया उजाला जीया जी मरके ॥१ ॥"
       ],
       "romanLines": [
-        "Tan Man Bhet Dharaa Guru Aage, Duvidhaa Dur Bhed Sab Bhaage.",
+        "Tan Man Bhet Dharaa Guru Aage, Duvidhaa Door Bhed Sab Bhaage.",
         "Vishay Vaasnaa Vish Ras Tyaage,Bhayaa Ujaalaa Jiyaa Ji Marke || 1 ||"
       ]
     },
@@ -33,7 +33,7 @@
         "मिट गया सब काल का फेरा,खुल गया ताला पीया जी घर के ॥२ ॥"
       ],
       "romanLines": [
-        "Pivat Pangu Bhayaa Man Meraa, Bhul Gayaa Sab Meraa Teraa.",
+        "Peevat Pangu Bhayaa Man Meraa, Bhool Gayaa Sab Meraa Teraa.",
         "Mit Gayaa Sab Kaal Kaa Pheraa,Khul Gayaa Taalaa Piyaa Ji Ghar Ke || 2 ||"
       ]
     },
@@ -41,11 +41,11 @@
       "verseNumber": 3,
       "lines": [
         "जीव इश की गयी उपाधी, हट गयी सब वाद विवादी ।",
-        "लाई पूरण ब्रह्म समाधी , भया सुखाला सोडहम्‌ सुमरके ॥३ ॥"
+        "लाई पूरण ब्रह्म समाधी , भया सुखाला सोऽहम् सुमरके ॥३ ॥"
       ],
       "romanLines": [
-        "Jiv Ish Ki Gayi Upaadhi, Hat Gayi Sab Vaad Vivaadi.",
-        "Laai Puran Brahm Samaadhi, Bhayaa Sukhaalaa Sodham‌ Sumrake || 3 ||"
+        "Jeev Ish Ki Gayi Upaadhi, Hat Gayi Sab Vaad Vivaadi.",
+        "Laai Pooran Brahm Samaadhi, Bhayaa Sukhaalaa Soham Sumarke || 3 ||"
       ]
     },
     {
@@ -55,7 +55,7 @@
         "ज्ञान नशे गुम हो मस्ती तर, भया निहाला नियाज़ करके ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Is Kaayaa Bhitar, Laagi Vritti Aatam Antar.",
+        "Kahe Teun Is Kaayaa Bheetar, Laagi Vritti Aatam Antar.",
         "Gyaan Nashe Gum Ho Masti Tar, Bhayaa Nihaalaa Niyaaz Karke || 4 ||"
       ]
     }
@@ -71,7 +71,7 @@
     ],
     [
       "जीव इश की गयी उपाधी, हट गयी सब वाद विवादी ।",
-      "लाई पूरण ब्रह्म समाधी , भया सुखाला सोडहम्‌ सुमरके ॥३ ॥"
+      "लाई पूरण ब्रह्म समाधी , भया सुखाला सोऽहम् सुमरके ॥३ ॥"
     ],
     [
       "कहे टेऊँ इस काया भीतर, लागी वृत्ती आतम अन्तर ।",
@@ -80,25 +80,25 @@
   ],
   "romanLyrics": [
     [
-      "Tan Man Bhet Dharaa Guru Aage, Duvidhaa Dur Bhed Sab Bhaage.",
+      "Tan Man Bhet Dharaa Guru Aage, Duvidhaa Door Bhed Sab Bhaage.",
       "Vishay Vaasnaa Vish Ras Tyaage,Bhayaa Ujaalaa Jiyaa Ji Marke || 1 ||"
     ],
     [
-      "Pivat Pangu Bhayaa Man Meraa, Bhul Gayaa Sab Meraa Teraa.",
+      "Peevat Pangu Bhayaa Man Meraa, Bhool Gayaa Sab Meraa Teraa.",
       "Mit Gayaa Sab Kaal Kaa Pheraa,Khul Gayaa Taalaa Piyaa Ji Ghar Ke || 2 ||"
     ],
     [
-      "Jiv Ish Ki Gayi Upaadhi, Hat Gayi Sab Vaad Vivaadi.",
-      "Laai Puran Brahm Samaadhi, Bhayaa Sukhaalaa Sodham‌ Sumrake || 3 ||"
+      "Jeev Ish Ki Gayi Upaadhi, Hat Gayi Sab Vaad Vivaadi.",
+      "Laai Pooran Brahm Samaadhi, Bhayaa Sukhaalaa Soham Sumarke || 3 ||"
     ],
     [
-      "Kahe Teun Is Kaayaa Bhitar, Laagi Vritti Aatam Antar.",
+      "Kahe Teun Is Kaayaa Bheetar, Laagi Vritti Aatam Antar.",
       "Gyaan Nashe Gum Ho Masti Tar, Bhayaa Nihaalaa Niyaaz Karke || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "प्रेम प्याला सत्‌गुरु वाला, राम रसाला पीया जी भरके",
-    "Prem Pyaalaa Sat‌Guru Vaalaa, Raam Rasaalaa Piyaa Ji Bharke",
+    "प्रेम प्याला सत्गुरु वाला, राम रसाला पीया जी भरके",
+    "Prem Pyaalaa Satguru Vaalaa, Raam Rasaalaa Piyaa Ji Bharke",
     "राग विहाग भजन 1",
     "Raag Vihaag Bhajan 1"
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 159,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 109",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

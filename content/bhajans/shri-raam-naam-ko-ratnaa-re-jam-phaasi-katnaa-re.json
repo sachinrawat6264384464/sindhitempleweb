@@ -33,17 +33,17 @@
       "lines": [
         "भाव किसीसे भी तुम जग में, राम रटो दिन राती ।",
         "राम तुम्हारे पाप हरेंगे, यह गुन तिसमें जाती ।",
-        "हरि सुमरन से नहीं हटना रे ॥र ॥२ ॥",
+        "हरि सुमरन से नहीं हटना रे ॥२ ॥",
         "समय समय अन साधन बदले, मुक्ती देने वाले ।",
         "राम नाम ना कबहूँ बदले, समझ लेहु मतिवाले ।",
         "हरि सुमरे बाज़ी खटना रे ॥३ ॥"
       ],
       "romanLines": [
-        "Bhaav Kisise Bhi Tum Jag Men, Raam Rato Din Raati.",
+        "Bhaav Kiseese Bhi Tum Jag Mein, Raam Rato Din Raati.",
         "Raam Tumhaare Paap Harenge, Yah Gun Tismen Jaati.",
-        "Hari Sumran Se Nahin Hatnaa Re || Ra || 2 ||",
+        "Hari Sumran Se Nahin Hatnaa Re || 2 ||",
         "Samay Samay An Saadhan Badle, Mukti Dene Vaale.",
-        "Raam Naam Naa Kabhun Badle, Samajh Lehu Mativaale.",
+        "Raam Naam Naa Kabhoon Badle, Samajh Lehu Mativaale.",
         "Hari Sumre Baazi Khatnaa Re || 3 ||"
       ]
     },
@@ -51,12 +51,12 @@
       "verseNumber": 3,
       "lines": [
         "कहे टेऊँ जे चाहो मेरा, भव से हो निस्तारा ।",
-        "तो सनतों के संग में रहकर, सुमरो राम उदारा ।",
+        "तो सन्तों के संग में रहकर, सुमरो राम उदारा ।",
         "जड़ पापों की तुम पटना रे ॥४ ॥"
       ],
       "romanLines": [
         "Kahe Teun Je Chaaho Meraa, Bhav Se Ho Nistaaraa.",
-        "To Santon Ke Sang Men Rahkar, Sumro Raam Udaaraa.",
+        "To Santon Ke Sang Mein Rahkar, Sumro Raam Udaaraa.",
         "Jar Paapon Ki Tum Patnaa Re || 4 ||"
       ]
     }
@@ -70,14 +70,14 @@
     [
       "भाव किसीसे भी तुम जग में, राम रटो दिन राती ।",
       "राम तुम्हारे पाप हरेंगे, यह गुन तिसमें जाती ।",
-      "हरि सुमरन से नहीं हटना रे ॥र ॥२ ॥",
+      "हरि सुमरन से नहीं हटना रे ॥२ ॥",
       "समय समय अन साधन बदले, मुक्ती देने वाले ।",
       "राम नाम ना कबहूँ बदले, समझ लेहु मतिवाले ।",
       "हरि सुमरे बाज़ी खटना रे ॥३ ॥"
     ],
     [
       "कहे टेऊँ जे चाहो मेरा, भव से हो निस्तारा ।",
-      "तो सनतों के संग में रहकर, सुमरो राम उदारा ।",
+      "तो सन्तों के संग में रहकर, सुमरो राम उदारा ।",
       "जड़ पापों की तुम पटना रे ॥४ ॥"
     ]
   ],
@@ -88,16 +88,16 @@
       "Hari Sumran Se Dukh Ghatnaa Re || 1 ||"
     ],
     [
-      "Bhaav Kisise Bhi Tum Jag Men, Raam Rato Din Raati.",
+      "Bhaav Kiseese Bhi Tum Jag Mein, Raam Rato Din Raati.",
       "Raam Tumhaare Paap Harenge, Yah Gun Tismen Jaati.",
-      "Hari Sumran Se Nahin Hatnaa Re || Ra || 2 ||",
+      "Hari Sumran Se Nahin Hatnaa Re || 2 ||",
       "Samay Samay An Saadhan Badle, Mukti Dene Vaale.",
-      "Raam Naam Naa Kabhun Badle, Samajh Lehu Mativaale.",
+      "Raam Naam Naa Kabhoon Badle, Samajh Lehu Mativaale.",
       "Hari Sumre Baazi Khatnaa Re || 3 ||"
     ],
     [
       "Kahe Teun Je Chaaho Meraa, Bhav Se Ho Nistaaraa.",
-      "To Santon Ke Sang Men Rahkar, Sumro Raam Udaaraa.",
+      "To Santon Ke Sang Mein Rahkar, Sumro Raam Udaaraa.",
       "Jar Paapon Ki Tum Patnaa Re || 4 ||"
     ]
   ],
@@ -117,5 +117,5 @@
   "overallOrder": 356,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 210",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

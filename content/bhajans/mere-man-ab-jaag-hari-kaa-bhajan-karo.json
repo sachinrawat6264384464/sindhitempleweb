@@ -19,11 +19,11 @@
       "verseNumber": 1,
       "lines": [
         "जागन का यह अवसर आया, मानुष तन तुम पुण्य ते पाया ।",
-        "सत्‌गुरु के संग लाग ॥१ ॥"
+        "सत्गुरु के संग लाग ॥१ ॥"
       ],
       "romanLines": [
-        "Jaagan Kaa Yah Avsar Aayaa, Maanush Tan Tum Puny Te Paayaa.",
-        "Sat‌Guru Ke Sang Laag || 1 ||"
+        "Jaagan Kaa Yah Avsar Aayaa, Maanush Tan Tum Punya Te Paayaa.",
+        "Satguru Ke Sang Laag || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "करे सर्व का त्याग ॥२ ॥"
       ],
       "romanLines": [
-        "Jhuthe Jag Ke Naate Tore, Jagatpati Se Jiy Ko Jore.",
+        "Jhoothe Jag Ke Naate Tore, Jagatpati Se Jiy Ko Jore.",
         "Kare Sarv Kaa Tyaag || 2 ||"
       ]
     },
@@ -52,7 +52,7 @@
   "lyrics": [
     [
       "जागन का यह अवसर आया, मानुष तन तुम पुण्य ते पाया ।",
-      "सत्‌गुरु के संग लाग ॥१ ॥"
+      "सत्गुरु के संग लाग ॥१ ॥"
     ],
     [
       "झूठे जग के नाते तोड़े, जगतपती से जिय को जोड़े ।",
@@ -65,11 +65,11 @@
   ],
   "romanLyrics": [
     [
-      "Jaagan Kaa Yah Avsar Aayaa, Maanush Tan Tum Puny Te Paayaa.",
-      "Sat‌Guru Ke Sang Laag || 1 ||"
+      "Jaagan Kaa Yah Avsar Aayaa, Maanush Tan Tum Punya Te Paayaa.",
+      "Satguru Ke Sang Laag || 1 ||"
     ],
     [
-      "Jhuthe Jag Ke Naate Tore, Jagatpati Se Jiy Ko Jore.",
+      "Jhoothe Jag Ke Naate Tore, Jagatpati Se Jiy Ko Jore.",
       "Kare Sarv Kaa Tyaag || 2 ||"
     ],
     [
@@ -93,5 +93,5 @@
   "overallOrder": 711,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 378",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0416",
+  "slug": "sadguru-poore-kripaa-karke-apnaa-naam-japaayaa-hai",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "सद्गुरु पूरे कृपा करके, अपना नाम जपाया है",
+  "romanTitle": "Sadguru Poore Kripaa Karke, Apnaa Naam Japaayaa Hai",
+  "firstLine": "Sadguru Poore Kripaa Karke, Apnaa Naam Japaayaa Hai (Tek).",
+  "heading": "।। राग तिलंग भजन ।। ५३ ।। ४१७।।",
+  "tek": [
+    "सद्गुरु पूरे कृपा करके, अपना नाम जपाया है ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Sadguru Poore Kripaa Karke, Apnaa Naam Japaayaa Hai (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ज्ञान भानु उर माहिं उदय कर, तम अज्ञान मिटाया है ॥१ ॥"
+      ],
+      "romanLines": [
+        "Gyaan Bhaanu Ur Maahin Uday Kar, Tam Agyaan Mitaayaa Hai || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जन्म मरन का फेरा मेटे, निज घर माहिं समाया है ॥२ ॥"
+      ],
+      "romanLines": [
+        "Janm Maran Kaa Pheraa Mete, Nij Ghar Maahin Samaayaa Hai || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जीव ईश की कटे उपाधी, एको ब्रह्मा लखाया है ॥३ ॥"
+      ],
+      "romanLines": [
+        "Jeev Ish Ki Kate Upaadhi, Eko Brahmaa Lakhaayaa Hai || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुरु पै बलिहारी, जिसने भ्रम नसाया है ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Guru Pai Balihaari, Jisne Bhram Nasaayaa Hai || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "ज्ञान भानु उर माहिं उदय कर, तम अज्ञान मिटाया है ॥१ ॥"
+    ],
+    [
+      "जन्म मरन का फेरा मेटे, निज घर माहिं समाया है ॥२ ॥"
+    ],
+    [
+      "जीव ईश की कटे उपाधी, एको ब्रह्मा लखाया है ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ गुरु पै बलिहारी, जिसने भ्रम नसाया है ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Gyaan Bhaanu Ur Maahin Uday Kar, Tam Agyaan Mitaayaa Hai || 1 ||"
+    ],
+    [
+      "Janm Maran Kaa Pheraa Mete, Nij Ghar Maahin Samaayaa Hai || 2 ||"
+    ],
+    [
+      "Jeev Ish Ki Kate Upaadhi, Eko Brahmaa Lakhaayaa Hai || 3 ||"
+    ],
+    [
+      "Kahe Teun Guru Pai Balihaari, Jisne Bhram Nasaayaa Hai || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सद्गुरु पूरे कृपा करके, अपना नाम जपाया है",
+    "Sadguru Poore Kripaa Karke, Apnaa Naam Japaayaa Hai",
+    "राग तिलंग भजन 53",
+    "Raag Tilang Bhajan 53"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 53,
+  "overallOrder": 416,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 240",
+  "updatedAt": "2026-12-20"
+}

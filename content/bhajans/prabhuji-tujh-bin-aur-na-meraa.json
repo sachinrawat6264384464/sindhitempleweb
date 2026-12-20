@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Prabhuji Tujh Bin Aur Na Meraa.",
-    "Din Dayal Sadaa Kripaalaa Mohi Aasraa Teraa (Tek)."
+    "Deen Dayal Sadaa Kripaalaa Mohi Aasraa Teraa (Tek)."
   ],
   "verses": [
     {
@@ -25,7 +25,7 @@
       ],
       "romanLines": [
         "Maat Pitaa Jyon Tum Pratipaalak Nishdin Saanjh Saberaa.",
-        "Main Hun Sharan Tumhaari Svaami Jaan Aapnaa Cheraa || 1 ||"
+        "Main Hoon Sharan Tumhaari Svaami Jaan Aapnaa Cheraa || 1 ||"
       ]
     },
     {
@@ -35,8 +35,8 @@
         "कृपा कर मोहि ज्ञान सुनाके मेट अज्ञान अंधेरा ॥२ ॥"
       ],
       "romanLines": [
-        "Main Ajnyaani Kachhu Nahin Jaanat Paraa Aapke Deraa.",
-        "Kripaa Kar Mohi Gyaan Sunaake Met Ajnyaan Andheraa || 2 ||"
+        "Main Agyaani Kachhu Nahin Jaanat Paraa Aapke Deraa.",
+        "Kripaa Kar Mohi Gyaan Sunaake Met Agyaan Andheraa || 2 ||"
       ]
     },
     {
@@ -46,8 +46,8 @@
         "ऐसी दया दास पर कीजे मिट जावे जम फेरा ॥३ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Main Vinay Karat Hun Sunle Meri Teraa.",
-        "Aisi Dayaa Daas Par Kije Mit Jaave Jam Pheraa || 3 ||"
+        "Kahe Teun Main Vinay Karat Hoon Sunle Meri Teraa.",
+        "Aisi Dayaa Daas Par Keeje Mit Jaave Jam Pheraa || 3 ||"
       ]
     }
   ],
@@ -68,15 +68,15 @@
   "romanLyrics": [
     [
       "Maat Pitaa Jyon Tum Pratipaalak Nishdin Saanjh Saberaa.",
-      "Main Hun Sharan Tumhaari Svaami Jaan Aapnaa Cheraa || 1 ||"
+      "Main Hoon Sharan Tumhaari Svaami Jaan Aapnaa Cheraa || 1 ||"
     ],
     [
-      "Main Ajnyaani Kachhu Nahin Jaanat Paraa Aapke Deraa.",
-      "Kripaa Kar Mohi Gyaan Sunaake Met Ajnyaan Andheraa || 2 ||"
+      "Main Agyaani Kachhu Nahin Jaanat Paraa Aapke Deraa.",
+      "Kripaa Kar Mohi Gyaan Sunaake Met Agyaan Andheraa || 2 ||"
     ],
     [
-      "Kahe Teun Main Vinay Karat Hun Sunle Meri Teraa.",
-      "Aisi Dayaa Daas Par Kije Mit Jaave Jam Pheraa || 3 ||"
+      "Kahe Teun Main Vinay Karat Hoon Sunle Meri Teraa.",
+      "Aisi Dayaa Daas Par Keeje Mit Jaave Jam Pheraa || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -95,5 +95,5 @@
   "overallOrder": 470,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 264",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

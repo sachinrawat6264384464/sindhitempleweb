@@ -21,11 +21,11 @@
       "verseNumber": 1,
       "lines": [
         "हरि सुमरन बिन नहिं निस्तारा, सन्त वेद नित करत पुकारा ।",
-        "छोड़ो झूठे काम, मनुवा प्रेम लगाके ॥8 ॥"
+        "छोड़ो झूठे काम, मनुवा प्रेम लगाके ॥१ ॥"
       ],
       "romanLines": [
         "Hari Sumran Bin Nahin Nistaaraa, Sant Ved Nit Karat Pukaaraa.",
-        "Chhoro Jhuthe Kaam, Manuvaa Prem Lagaake || 8 ||"
+        "Chhoro Jhoothe Kaam, Manuvaa Prem Lagaake || 1 ||"
       ]
     },
     {
@@ -46,7 +46,7 @@
         "पाया मुक्ती धाम, मनुवा प्रेम लगाके ॥३ ॥"
       ],
       "romanLines": [
-        "Jisne Prem Prabhu Se Laayaa, Aanand Men Vo Sahaj Samaayaa.",
+        "Jisne Prem Prabhu Se Laayaa, Aanand Mein Vo Sahaj Samaayaa.",
         "Paayaa Mukti Dhaam, Manuvaa Prem Lagaake || 3 ||"
       ]
     },
@@ -57,7 +57,7 @@
         "तांको कर प्रणाम, मनुवा प्रेम लगाके ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Dhany Taankaa Jivan, Jisne Hari Kaa Kinaa Sumran.",
+        "Kahe Teun Dhanya Taankaa Jeevan, Jisne Hari Kaa Keenaa Sumran.",
         "Taanko Kar Pranaam, Manuvaa Prem Lagaake || 4 ||"
       ]
     }
@@ -65,7 +65,7 @@
   "lyrics": [
     [
       "हरि सुमरन बिन नहिं निस्तारा, सन्त वेद नित करत पुकारा ।",
-      "छोड़ो झूठे काम, मनुवा प्रेम लगाके ॥8 ॥"
+      "छोड़ो झूठे काम, मनुवा प्रेम लगाके ॥१ ॥"
     ],
     [
       "हरि सुमरन है अति सुखदाई, माया का संग बहु दुखदाई ।",
@@ -83,18 +83,18 @@
   "romanLyrics": [
     [
       "Hari Sumran Bin Nahin Nistaaraa, Sant Ved Nit Karat Pukaaraa.",
-      "Chhoro Jhuthe Kaam, Manuvaa Prem Lagaake || 8 ||"
+      "Chhoro Jhoothe Kaam, Manuvaa Prem Lagaake || 1 ||"
     ],
     [
       "Hari Sumran Hai Ati Sukhdaai, Maayaa Kaa Sang Bahu Dukhdaai.",
       "Levo Hari Ki Shaam, Manuvaa Prem Lagaake || 2 ||"
     ],
     [
-      "Jisne Prem Prabhu Se Laayaa, Aanand Men Vo Sahaj Samaayaa.",
+      "Jisne Prem Prabhu Se Laayaa, Aanand Mein Vo Sahaj Samaayaa.",
       "Paayaa Mukti Dhaam, Manuvaa Prem Lagaake || 3 ||"
     ],
     [
-      "Kahe Teun Dhany Taankaa Jivan, Jisne Hari Kaa Kinaa Sumran.",
+      "Kahe Teun Dhanya Taankaa Jeevan, Jisne Hari Kaa Keenaa Sumran.",
       "Taanko Kar Pranaam, Manuvaa Prem Lagaake || 4 ||"
     ]
   ],
@@ -114,5 +114,5 @@
   "overallOrder": 548,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 300",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -18,12 +18,12 @@
     {
       "verseNumber": 1,
       "lines": [
-        "सनतों के संग हरि को सुमरे, सा मति सब से ऊंची ।",
+        "सन्तों के संग हरि को सुमरे, सा मति सब से ऊंची ।",
         "मूर्ख के संग माया चितवे, सा मति जानो काची ॥१ ॥"
       ],
       "romanLines": [
-        "Santon Ke Sang Hari Ko Sumre, Saa Mati Sab Se Unchi.",
-        "Murkh Ke Sang Maayaa Chitve, Saa Mati Jaano Kaachi || 1 ||"
+        "Santon Ke Sang Hari Ko Sumre, Saa Mati Sab Se Oonchi.",
+        "Moorkh Ke Sang Maayaa Chitve, Saa Mati Jaano Kaachi || 1 ||"
       ]
     },
     {
@@ -44,8 +44,8 @@
         "अहं और है ब्रह्मा और है, मूण्डनि यह मति माची ॥३ ॥"
       ],
       "romanLines": [
-        "Ahan Brahm Hai Jihan Mati Bhaase, Saa Mati Jnyaanini Dhaari.",
-        "Ahan Aur Hai Brahmaa Aur Hai, Mundani Yah Mati Maachi || 3 ||"
+        "Ahan Brahm Hai Jihan Mati Bhaase, Saa Mati Gyaanini Dhaari.",
+        "Ahan Aur Hai Brahmaa Aur Hai, Moondani Yah Mati Maachi || 3 ||"
       ]
     },
     {
@@ -55,14 +55,14 @@
         "कहे टेऊँ सा मिले न गुरु बिन, ली मैं गुरु से याची ॥४ ॥"
       ],
       "romanLines": [
-        "Jitni Mati Hai Jag Ke Bhitar, Unchi Hari Mati Taamen.",
+        "Jitni Mati Hai Jag Ke Bheetar, Oonchi Hari Mati Taamen.",
         "Kahe Teun Saa Mile Na Guru Bin, Li Main Guru Se Yaachi || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "सनतों के संग हरि को सुमरे, सा मति सब से ऊंची ।",
+      "सन्तों के संग हरि को सुमरे, सा मति सब से ऊंची ।",
       "मूर्ख के संग माया चितवे, सा मति जानो काची ॥१ ॥"
     ],
     [
@@ -80,19 +80,19 @@
   ],
   "romanLyrics": [
     [
-      "Santon Ke Sang Hari Ko Sumre, Saa Mati Sab Se Unchi.",
-      "Murkh Ke Sang Maayaa Chitve, Saa Mati Jaano Kaachi || 1 ||"
+      "Santon Ke Sang Hari Ko Sumre, Saa Mati Sab Se Oonchi.",
+      "Moorkh Ke Sang Maayaa Chitve, Saa Mati Jaano Kaachi || 1 ||"
     ],
     [
       "Paap Nasaave Dharm Barhaave, Saa Mati Sant Saraavhin.",
       "Gun Ko Tyaage Avgun Leve, Saa Mati Narke Naachi || 2 ||"
     ],
     [
-      "Ahan Brahm Hai Jihan Mati Bhaase, Saa Mati Jnyaanini Dhaari.",
-      "Ahan Aur Hai Brahmaa Aur Hai, Mundani Yah Mati Maachi || 3 ||"
+      "Ahan Brahm Hai Jihan Mati Bhaase, Saa Mati Gyaanini Dhaari.",
+      "Ahan Aur Hai Brahmaa Aur Hai, Moondani Yah Mati Maachi || 3 ||"
     ],
     [
-      "Jitni Mati Hai Jag Ke Bhitar, Unchi Hari Mati Taamen.",
+      "Jitni Mati Hai Jag Ke Bheetar, Oonchi Hari Mati Taamen.",
       "Kahe Teun Saa Mile Na Guru Bin, Li Main Guru Se Yaachi || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 888,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 469",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

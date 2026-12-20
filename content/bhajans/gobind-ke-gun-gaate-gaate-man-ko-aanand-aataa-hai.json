@@ -22,8 +22,8 @@
         "भूखे को बहु आनन्द आता, ज्यों ज्यों भोजन खाता है ॥१ ॥"
       ],
       "romanLines": [
-        "Machhli Ko Jyon Aanand Aataa, Sadaiv Gahre Paani Men.",
-        "Bhukhe Ko Bahu Aanand Aataa, Jyon Jyon Bhojan Khaataa Hai || 1 ||"
+        "Machhli Ko Jyon Aanand Aataa, Sadaiv Gahre Paani Mein.",
+        "Bhookhe Ko Bahu Aanand Aataa, Jyon Jyon Bhojan Khaataa Hai || 1 ||"
       ]
     },
     {
@@ -33,8 +33,8 @@
         "दानवीर को आनन्द आता, ज्यों ज्यों द्रव्य लुटाता है ॥२ ॥"
       ],
       "romanLines": [
-        "Muzi Ko Jyon Aanand Aataa, Maayaa Ke Bahu Joran Se.",
-        "Daanvir Ko Aanand Aataa, Jyon Jyon Dravy Lutaataa Hai || 2 ||"
+        "Moozi Ko Jyon Aanand Aataa, Maayaa Ke Bahu Joran Se.",
+        "Daanveer Ko Aanand Aataa, Jyon Jyon Dravya Lutaataa Hai || 2 ||"
       ]
     },
     {
@@ -46,15 +46,6 @@
       "romanLines": [
         "Kahe Teun Ruchi Jaanki Jaanse, Aanand Unse Aataa Hai.",
         "Bhakton Ko Tyon Aanand Aataa, Jyon Jyon Harigun Gaataa Hai || 3 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "ठ्ठ"
-      ],
-      "romanLines": [
-        "Thth"
       ]
     }
   ],
@@ -70,26 +61,20 @@
     [
       "कहे टेऊँ रुचि जांकी जांसे, आनन्द उनसे आता है ।",
       "भक्तों को त्यों आनन्द आता, ज्यों ज्यों हरिगुण गाता है ॥३ ॥"
-    ],
-    [
-      "ठ्ठ"
     ]
   ],
   "romanLyrics": [
     [
-      "Machhli Ko Jyon Aanand Aataa, Sadaiv Gahre Paani Men.",
-      "Bhukhe Ko Bahu Aanand Aataa, Jyon Jyon Bhojan Khaataa Hai || 1 ||"
+      "Machhli Ko Jyon Aanand Aataa, Sadaiv Gahre Paani Mein.",
+      "Bhookhe Ko Bahu Aanand Aataa, Jyon Jyon Bhojan Khaataa Hai || 1 ||"
     ],
     [
-      "Muzi Ko Jyon Aanand Aataa, Maayaa Ke Bahu Joran Se.",
-      "Daanvir Ko Aanand Aataa, Jyon Jyon Dravy Lutaataa Hai || 2 ||"
+      "Moozi Ko Jyon Aanand Aataa, Maayaa Ke Bahu Joran Se.",
+      "Daanveer Ko Aanand Aataa, Jyon Jyon Dravya Lutaataa Hai || 2 ||"
     ],
     [
       "Kahe Teun Ruchi Jaanki Jaanse, Aanand Unse Aataa Hai.",
       "Bhakton Ko Tyon Aanand Aataa, Jyon Jyon Harigun Gaataa Hai || 3 ||"
-    ],
-    [
-      "Thth"
     ]
   ],
   "alternateSpellings": [
@@ -108,5 +93,5 @@
   "overallOrder": 58,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 54",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

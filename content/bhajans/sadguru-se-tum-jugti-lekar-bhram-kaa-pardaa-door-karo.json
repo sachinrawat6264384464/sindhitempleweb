@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0851",
+  "slug": "sadguru-se-tum-jugti-lekar-bhram-kaa-pardaa-door-karo",
+  "categoryId": "raag-jog",
+  "categoryName": "राग जोग",
+  "romanCategoryName": "Raag Jog",
+  "title": "सद्गुरु से तुम जुगती लेकर , भ्रम का पड़दा दूर करो",
+  "romanTitle": "Sadguru Se Tum Jugti Lekar, Bhram Kaa Pardaa Door Karo",
+  "firstLine": "Sadguru Se Tum Jugti Lekar, Bhram Kaa Pardaa Door Karo (Tek).",
+  "heading": "।। राग जोग भजन ।। २३ ।। ८५३।।",
+  "tek": [
+    "सद्गुरु से तुम जुगती लेकर , भ्रम का पड़दा दूर करो ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Sadguru Se Tum Jugti Lekar, Bhram Kaa Pardaa Door Karo (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सद्गुरु की तुम सेवा करके, अपने मन की मैल हरो ॥१ ॥"
+      ],
+      "romanLines": [
+        "Sadguru Ki Tum Sevaa Karke, Apne Man Ki Mail Haro || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "गुरु का नाम उच्चारो अन्तर, गुरु मूरत का ध्यान धरो ॥२ ॥"
+      ],
+      "romanLines": [
+        "Guru Kaa Naam Uchchaaro Antar, Guru Moorat Kaa Dhyaan Dharo || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "गुरु से ब्रह्म ज्ञान को पाये, जग में जीवन मुक्ति चरो ॥३ ॥"
+      ],
+      "romanLines": [
+        "Guru Se Brahm Gyaan Ko Paaye, Jag Mein Jeevan Mukti Charo || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुरु पूर्ण के संग, भव सागर से पार तरो ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Guru Poorn Ke Sang, Bhav Saagar Se Paar Taro || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सद्गुरु की तुम सेवा करके, अपने मन की मैल हरो ॥१ ॥"
+    ],
+    [
+      "गुरु का नाम उच्चारो अन्तर, गुरु मूरत का ध्यान धरो ॥२ ॥"
+    ],
+    [
+      "गुरु से ब्रह्म ज्ञान को पाये, जग में जीवन मुक्ति चरो ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ गुरु पूर्ण के संग, भव सागर से पार तरो ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sadguru Ki Tum Sevaa Karke, Apne Man Ki Mail Haro || 1 ||"
+    ],
+    [
+      "Guru Kaa Naam Uchchaaro Antar, Guru Moorat Kaa Dhyaan Dharo || 2 ||"
+    ],
+    [
+      "Guru Se Brahm Gyaan Ko Paaye, Jag Mein Jeevan Mukti Charo || 3 ||"
+    ],
+    [
+      "Kahe Teun Guru Poorn Ke Sang, Bhav Saagar Se Paar Taro || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सद्गुरु से तुम जुगती लेकर , भ्रम का पड़दा दूर करो",
+    "Sadguru Se Tum Jugti Lekar, Bhram Kaa Pardaa Door Karo",
+    "राग जोग भजन 23",
+    "Raag Jog Bhajan 23"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-jog",
+    "bhajan"
+  ],
+  "displayOrder": 23,
+  "overallOrder": 851,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 451",
+  "updatedAt": "2026-12-20"
+}

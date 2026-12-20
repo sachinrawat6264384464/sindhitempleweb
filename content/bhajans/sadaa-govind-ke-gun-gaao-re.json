@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Sadaa Govind Ke Gun Gaao Re,",
-    "Hari Kaa Naam Hriday Men Dhyaao Re (Tek)."
+    "Hari Kaa Naam Hriday Mein Dhyaao Re (Tek)."
   ],
   "verses": [
     {
@@ -24,8 +24,8 @@
         "भोग जगत के रोग जानके तांसे चीत हटाओ रे ॥१ ॥"
       ],
       "romanLines": [
-        "Jhuthe Jag Men Mamtaa Karke Apne Ko Na Phasaao Re.",
-        "Bhog Jagat Ke Rog Jaanke Taanse Chit Hataao Re || 1 ||"
+        "Jhoothe Jag Mein Mamtaa Karke Apne Ko Na Phasaao Re.",
+        "Bhog Jagat Ke Rog Jaanke Taanse Cheet Hataao Re || 1 ||"
       ]
     },
     {
@@ -47,16 +47,7 @@
       ],
       "romanLines": [
         "Kahtaa Teun Avgun Tyaage Sabse Saar Uthaao Re.",
-        "Uthat Baithat Sobvat Jaagat Naam Jape Sukh Paao Re || 3 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "्ठो"
-      ],
-      "romanLines": [
-        "Tho"
+        "Oothat Baithat Sobvat Jaagat Naam Jape Sukh Paao Re || 3 ||"
       ]
     }
   ],
@@ -72,15 +63,12 @@
     [
       "कहता टेऊँ अवगुन त्यागे सबसे सार उठाओ रे ।",
       "ऊठत बैठत सोबवत जागत नाम जपे सुख पाओ रे ॥३ ॥"
-    ],
-    [
-      "्ठो"
     ]
   ],
   "romanLyrics": [
     [
-      "Jhuthe Jag Men Mamtaa Karke Apne Ko Na Phasaao Re.",
-      "Bhog Jagat Ke Rog Jaanke Taanse Chit Hataao Re || 1 ||"
+      "Jhoothe Jag Mein Mamtaa Karke Apne Ko Na Phasaao Re.",
+      "Bhog Jagat Ke Rog Jaanke Taanse Cheet Hataao Re || 1 ||"
     ],
     [
       "Svaarth Kaa Parivaar Sabhoi Taanse Naa Man Laao Re.",
@@ -88,10 +76,7 @@
     ],
     [
       "Kahtaa Teun Avgun Tyaage Sabse Saar Uthaao Re.",
-      "Uthat Baithat Sobvat Jaagat Naam Jape Sukh Paao Re || 3 ||"
-    ],
-    [
-      "Tho"
+      "Oothat Baithat Sobvat Jaagat Naam Jape Sukh Paao Re || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -110,5 +95,5 @@
   "overallOrder": 194,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 125",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

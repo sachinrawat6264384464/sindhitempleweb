@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0413",
+  "slug": "des-chhor-pardesh-mein-aaye-saachaa-vanij-vihaanaa-re",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "देस छोड़ परदेश में आये, साचा वणिज विहाना रे",
+  "romanTitle": "Des Chhor Pardesh Mein Aaye, Saachaa Vanij Vihaanaa Re",
+  "firstLine": "Des Chhor Pardesh Mein Aaye, Saachaa Vanij Vihaanaa Re (Tek).",
+  "heading": "।। राग तिलंग भजन ।। ५० ॥। ४१४।॥।",
+  "tek": [
+    "देस छोड़ परदेश में आये, साचा वणिज विहाना रे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Des Chhor Pardesh Mein Aaye, Saachaa Vanij Vihaanaa Re (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ऊठ मुसाफिर जागो जल्दी, नींद न कर नादाना रे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Ooth Musaaphir Jaago Jaldi, Neend Na Kar Naadaanaa Re || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "इस जग की बाज़ार मँझारे, सत्संग खुला दुकाना रे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Is Jag Ki Baazaar Manjhaare, Satsang Khulaa Dukaanaa Re || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सन्त जनां की सेवा करके, हरि का दर्शन पाना रे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Sant Janaan Ki Sevaa Karke, Hari Kaa Darshan Paanaa Re || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सत्गुरु प्रसादे, पावो पद निर्बाना रे ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Satguru Prasaade, Paavo Pad Nirbaanaa Re || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "ऊठ मुसाफिर जागो जल्दी, नींद न कर नादाना रे ॥१ ॥"
+    ],
+    [
+      "इस जग की बाज़ार मँझारे, सत्संग खुला दुकाना रे ॥२ ॥"
+    ],
+    [
+      "सन्त जनां की सेवा करके, हरि का दर्शन पाना रे ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ सत्गुरु प्रसादे, पावो पद निर्बाना रे ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ooth Musaaphir Jaago Jaldi, Neend Na Kar Naadaanaa Re || 1 ||"
+    ],
+    [
+      "Is Jag Ki Baazaar Manjhaare, Satsang Khulaa Dukaanaa Re || 2 ||"
+    ],
+    [
+      "Sant Janaan Ki Sevaa Karke, Hari Kaa Darshan Paanaa Re || 3 ||"
+    ],
+    [
+      "Kahe Teun Satguru Prasaade, Paavo Pad Nirbaanaa Re || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "देस छोड़ परदेश में आये, साचा वणिज विहाना रे",
+    "Des Chhor Pardesh Mein Aaye, Saachaa Vanij Vihaanaa Re",
+    "राग तिलंग भजन 50",
+    "Raag Tilang Bhajan 50"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 50,
+  "overallOrder": 413,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 239",
+  "updatedAt": "2026-12-20"
+}

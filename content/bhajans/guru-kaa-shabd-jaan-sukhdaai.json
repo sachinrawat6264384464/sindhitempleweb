@@ -16,18 +16,18 @@
   "romanTek": [
     "Guru Kaa Shabd Jaan Sukhdaai.",
     "Jo Jan Guru Kaa Shabd Kamaave, Jahaan Tahaan So Sukh Ko Paave.",
-    "Sahje Nij Svarup Samaave, Santani Saakh Sunaai (Tek)."
+    "Sahje Nij Svaroop Samaave, Santani Saakh Sunaai (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
         "गुरु का शब्द करे प्रकाशा, अविद्या तम का करत विनाशा ।",
-        "भेद भ्रम का होवत नाशा, संशय रहे न राई ॥8 ॥"
+        "भेद भ्रम का होवत नाशा, संशय रहे न राई ॥१ ॥"
       ],
       "romanLines": [
         "Guru Kaa Shabd Kare Prakaashaa, Avidyaa Tam Kaa Karat Vinaashaa.",
-        "Bhed Bhram Kaa Hovat Naashaa, Sanshay Rahe Na Raai || 8 ||"
+        "Bhed Bhram Kaa Hovat Naashaa, Sanshay Rahe Na Raai || 1 ||"
       ]
     },
     {
@@ -37,7 +37,7 @@
         "विषय वासना सो सब त्यागे, साची करत कमाई ॥२ ॥"
       ],
       "romanLines": [
-        "Guru Shabde Taankaa Man Laage, Jaanke Purab Ke Puny Jaage.",
+        "Guru Shabde Taankaa Man Laage, Jaanke Poorab Ke Punya Jaage.",
         "Vishay Vaasnaa So Sab Tyaage, Saachi Karat Kamaai || 2 ||"
       ]
     },
@@ -56,7 +56,7 @@
   "lyrics": [
     [
       "गुरु का शब्द करे प्रकाशा, अविद्या तम का करत विनाशा ।",
-      "भेद भ्रम का होवत नाशा, संशय रहे न राई ॥8 ॥"
+      "भेद भ्रम का होवत नाशा, संशय रहे न राई ॥१ ॥"
     ],
     [
       "गुरु शब्दे तांका मन लागे, जांके पूरब के पुण्य जागे ।",
@@ -70,10 +70,10 @@
   "romanLyrics": [
     [
       "Guru Kaa Shabd Kare Prakaashaa, Avidyaa Tam Kaa Karat Vinaashaa.",
-      "Bhed Bhram Kaa Hovat Naashaa, Sanshay Rahe Na Raai || 8 ||"
+      "Bhed Bhram Kaa Hovat Naashaa, Sanshay Rahe Na Raai || 1 ||"
     ],
     [
-      "Guru Shabde Taankaa Man Laage, Jaanke Purab Ke Puny Jaage.",
+      "Guru Shabde Taankaa Man Laage, Jaanke Poorab Ke Punya Jaage.",
       "Vishay Vaasnaa So Sab Tyaage, Saachi Karat Kamaai || 2 ||"
     ],
     [
@@ -97,5 +97,5 @@
   "overallOrder": 385,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 226",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

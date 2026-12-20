@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0602",
+  "slug": "moh-neend-mein-sab-jag-soyaa-jaagat-brahm-gyaani-re",
+  "categoryId": "raag-kaamol",
+  "categoryName": "राग कामोल",
+  "romanCategoryName": "Raag Kaamol",
+  "title": "मोह नींद में सब जग सोया, जागत ब्रह्म ज्ञानी रे",
+  "romanTitle": "Moh Neend Mein Sab Jag Soyaa, Jaagat Brahm Gyaani Re",
+  "firstLine": "Moh Neend Mein Sab Jag Soyaa, Jaagat Brahm Gyaani Re (Tek).",
+  "heading": "।। राग कामोल भजन ।। ५ ।। ६०३।।",
+  "tek": [
+    "मोह नींद में सब जग सोया, जागत ब्रह्म ज्ञानी रे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Moh Neend Mein Sab Jag Soyaa, Jaagat Brahm Gyaani Re (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जग स्वप्ने को सत्य समझ कर, सोय रहा अज्ञानी रे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Jag Svapne Ko Satya Samajh Kar, Soy Rahaa Agyaani Re || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ज्ञानी जग को असत् समझता, दृष्टा आपहिं जानी रे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Gyaani Jag Ko Asat Samjhataa, Drishtaa Aaphin Jaani Re || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हानि लाभ और हर्ष शोक कर, रोबत तन अभिमानी रे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Haani Laabh Aur Harsh Shok Kar, Robat Tan Abhimaani Re || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहता टेऊँ इन्द्व बाद में, रहते सम विज्ञानी रे ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahtaa Teun Indva Baad Mein, Rahte Sam Vigyaani Re || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जग स्वप्ने को सत्य समझ कर, सोय रहा अज्ञानी रे ॥१ ॥"
+    ],
+    [
+      "ज्ञानी जग को असत् समझता, दृष्टा आपहिं जानी रे ॥२ ॥"
+    ],
+    [
+      "हानि लाभ और हर्ष शोक कर, रोबत तन अभिमानी रे ॥३ ॥"
+    ],
+    [
+      "कहता टेऊँ इन्द्व बाद में, रहते सम विज्ञानी रे ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jag Svapne Ko Satya Samajh Kar, Soy Rahaa Agyaani Re || 1 ||"
+    ],
+    [
+      "Gyaani Jag Ko Asat Samjhataa, Drishtaa Aaphin Jaani Re || 2 ||"
+    ],
+    [
+      "Haani Laabh Aur Harsh Shok Kar, Robat Tan Abhimaani Re || 3 ||"
+    ],
+    [
+      "Kahtaa Teun Indva Baad Mein, Rahte Sam Vigyaani Re || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "मोह नींद में सब जग सोया, जागत ब्रह्म ज्ञानी रे",
+    "Moh Neend Mein Sab Jag Soyaa, Jaagat Brahm Gyaani Re",
+    "राग कामोल भजन 5",
+    "Raag Kaamol Bhajan 5"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-kaamol",
+    "bhajan"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 602,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 325",
+  "updatedAt": "2026-12-20"
+}

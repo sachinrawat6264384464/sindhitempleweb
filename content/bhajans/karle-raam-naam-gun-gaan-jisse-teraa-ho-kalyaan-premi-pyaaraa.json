@@ -22,12 +22,12 @@
       "lines": [
         "मनुष जन्म का लाभ यही है गोबिन्द के गुण गाओ ।",
         "भोग विषय से चीत हटाके हरी चरण में लाओ ।",
-        "यह है वेदों का फरमान, सुनलो देके दोनों कान ॥8 ॥"
+        "यह है वेदों का फरमान, सुनलो देके दोनों कान ॥१ ॥"
       ],
       "romanLines": [
         "Manush Janm Kaa Laabh Yahi Hai Gobind Ke Gun Gaao.",
-        "Bhog Vishay Se Chit Hataake Hari Charan Men Laao.",
-        "Yah Hai Vedon Kaa Pharmaan, Sunlo Deke Donon Kaan || 8 ||"
+        "Bhog Vishay Se Cheet Hataake Hari Charan Mein Laao.",
+        "Yah Hai Vedon Kaa Pharmaan, Sunlo Deke Donon Kaan || 1 ||"
       ]
     },
     {
@@ -38,9 +38,9 @@
         "लेकर गुरु से निर्मल ज्ञान, पाओ पूर्ण पद निर्बान ॥२ ॥"
       ],
       "romanLines": [
-        "Saadh Sangti Se Milkar Gaao Raam Naam Gun Bhaai.",
+        "Saadh Sangati Se Milkar Gaao Raam Naam Gun Bhaai.",
         "Avidyaa Aalas Chhore Bolo Hari Naam Sukhdaai.",
-        "Lekar Guru Se Nirmal Gyaan, Paao Purn Pad Nirbaan || 2 ||"
+        "Lekar Guru Se Nirmal Gyaan, Paao Poorn Pad Nirbaan || 2 ||"
       ]
     },
     {
@@ -51,8 +51,8 @@
         "करते सन्त यही वख्यान, कहता टेऊँ जप भगवान ॥३ ॥"
       ],
       "romanLines": [
-        "Sab Saadhan Kaa Mul Yahi Hai Prem Se Hari Gun Gaanaa.",
-        "Aur Padaarth Bhul Jaay To Hari Ko Naahin Bhulaanaa.",
+        "Sab Saadhan Kaa Mool Yahi Hai Prem Se Hari Gun Gaanaa.",
+        "Aur Padaarth Bhool Jaay To Hari Ko Naahin Bhulaanaa.",
         "Karte Sant Yahi Vakhyaan, Kahtaa Teun Jap Bhagvaan || 3 ||"
       ]
     }
@@ -61,7 +61,7 @@
     [
       "मनुष जन्म का लाभ यही है गोबिन्द के गुण गाओ ।",
       "भोग विषय से चीत हटाके हरी चरण में लाओ ।",
-      "यह है वेदों का फरमान, सुनलो देके दोनों कान ॥8 ॥"
+      "यह है वेदों का फरमान, सुनलो देके दोनों कान ॥१ ॥"
     ],
     [
       "साध संगति से मिलकर गाओ राम नाम गुण भाई ।",
@@ -77,17 +77,17 @@
   "romanLyrics": [
     [
       "Manush Janm Kaa Laabh Yahi Hai Gobind Ke Gun Gaao.",
-      "Bhog Vishay Se Chit Hataake Hari Charan Men Laao.",
-      "Yah Hai Vedon Kaa Pharmaan, Sunlo Deke Donon Kaan || 8 ||"
+      "Bhog Vishay Se Cheet Hataake Hari Charan Mein Laao.",
+      "Yah Hai Vedon Kaa Pharmaan, Sunlo Deke Donon Kaan || 1 ||"
     ],
     [
-      "Saadh Sangti Se Milkar Gaao Raam Naam Gun Bhaai.",
+      "Saadh Sangati Se Milkar Gaao Raam Naam Gun Bhaai.",
       "Avidyaa Aalas Chhore Bolo Hari Naam Sukhdaai.",
-      "Lekar Guru Se Nirmal Gyaan, Paao Purn Pad Nirbaan || 2 ||"
+      "Lekar Guru Se Nirmal Gyaan, Paao Poorn Pad Nirbaan || 2 ||"
     ],
     [
-      "Sab Saadhan Kaa Mul Yahi Hai Prem Se Hari Gun Gaanaa.",
-      "Aur Padaarth Bhul Jaay To Hari Ko Naahin Bhulaanaa.",
+      "Sab Saadhan Kaa Mool Yahi Hai Prem Se Hari Gun Gaanaa.",
+      "Aur Padaarth Bhool Jaay To Hari Ko Naahin Bhulaanaa.",
       "Karte Sant Yahi Vakhyaan, Kahtaa Teun Jap Bhagvaan || 3 ||"
     ]
   ],
@@ -107,5 +107,5 @@
   "overallOrder": 135,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 94",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

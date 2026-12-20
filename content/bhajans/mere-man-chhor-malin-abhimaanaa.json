@@ -25,7 +25,7 @@
       ],
       "romanLines": [
         "Praan Pyaare Saathi Chal Gaye Tum Bhi Chalne Haaraa.",
-        "Do Din Ke Hain Rahne Vaale Jiv Sakal Sansaaraa || 1 ||"
+        "Do Din Ke Hain Rahne Vaale Jeev Sakal Sansaaraa || 1 ||"
       ]
     },
     {
@@ -35,28 +35,19 @@
         "धन परिवार को बहुत बढ़ाया, अन्त काम नहिं आये ॥२ ॥"
       ],
       "romanLines": [
-        "Jabhin Jag Men Janm Liyaa Tum Saath Nahin Kuchh Laaye.",
+        "Jabhin Jag Mein Janm Liyaa Tum Saath Nahin Kuchh Laaye.",
         "Dhan Parivaar Ko Bahut Barhaayaa, Ant Kaam Nahin Aaye || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "कहे टेऊँ अब कर वीचारा सत्‌गुरु शरणी जाओ ।",
+        "कहे टेऊँ अब कर वीचारा सत्गुरु शरणी जाओ ।",
         "लेकर तांसे आत्म ज्ञाना परम मुक्ति को पाओ ॥३ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Ab Kar Vichaaraa Sat‌Guru Sharni Jaao.",
-        "Lekar Taanse Aatm Jnyaanaa Param Mukti Ko Paao || 3 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "द््य्दध"
-      ],
-      "romanLines": [
-        "Dydadh"
+        "Kahe Teun Ab Kar Veechaaraa Satguru Sharni Jaao.",
+        "Lekar Taanse Aatm Gyaanaa Param Mukti Ko Paao || 3 ||"
       ]
     }
   ],
@@ -70,28 +61,22 @@
       "धन परिवार को बहुत बढ़ाया, अन्त काम नहिं आये ॥२ ॥"
     ],
     [
-      "कहे टेऊँ अब कर वीचारा सत्‌गुरु शरणी जाओ ।",
+      "कहे टेऊँ अब कर वीचारा सत्गुरु शरणी जाओ ।",
       "लेकर तांसे आत्म ज्ञाना परम मुक्ति को पाओ ॥३ ॥"
-    ],
-    [
-      "द््य्दध"
     ]
   ],
   "romanLyrics": [
     [
       "Praan Pyaare Saathi Chal Gaye Tum Bhi Chalne Haaraa.",
-      "Do Din Ke Hain Rahne Vaale Jiv Sakal Sansaaraa || 1 ||"
+      "Do Din Ke Hain Rahne Vaale Jeev Sakal Sansaaraa || 1 ||"
     ],
     [
-      "Jabhin Jag Men Janm Liyaa Tum Saath Nahin Kuchh Laaye.",
+      "Jabhin Jag Mein Janm Liyaa Tum Saath Nahin Kuchh Laaye.",
       "Dhan Parivaar Ko Bahut Barhaayaa, Ant Kaam Nahin Aaye || 2 ||"
     ],
     [
-      "Kahe Teun Ab Kar Vichaaraa Sat‌Guru Sharni Jaao.",
-      "Lekar Taanse Aatm Jnyaanaa Param Mukti Ko Paao || 3 ||"
-    ],
-    [
-      "Dydadh"
+      "Kahe Teun Ab Kar Veechaaraa Satguru Sharni Jaao.",
+      "Lekar Taanse Aatm Gyaanaa Param Mukti Ko Paao || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -110,5 +95,5 @@
   "overallOrder": 475,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 266",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

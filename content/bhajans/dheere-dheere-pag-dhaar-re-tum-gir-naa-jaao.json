@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0536",
+  "slug": "dheere-dheere-pag-dhaar-re-tum-gir-naa-jaao",
+  "categoryId": "raag-sorath",
+  "categoryName": "राग सोरठ",
+  "romanCategoryName": "Raag Sorath",
+  "title": "धीरे धीरे पग धार, रे तुम गिर ना जाओ",
+  "romanTitle": "Dheere Dheere Pag Dhaar, Re Tum Gir Naa Jaao",
+  "firstLine": "Dheere Dheere Pag Dhaar, Re Tum Gir Naa Jaao (Tek).",
+  "heading": "।। राग सोरठ भजन ।। ६ ।। ५३७।।",
+  "tek": [
+    "धीरे धीरे पग धार, रे तुम गिर ना जाओ ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Dheere Dheere Pag Dhaar, Re Tum Gir Naa Jaao (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हरि का मार्ग बहुत कठिन है, चलिये आप संभार ॥१ ॥"
+      ],
+      "romanLines": [
+        "Hari Kaa Maarg Bahut Kathin Hai, Chaliye Aap Sambhaar || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "इस मार्ग में बहुत विघ्न है, कीर्ति कंचन नारि ॥२ ॥"
+      ],
+      "romanLines": [
+        "Is Maarg Mein Bahut Vighna Hai, Keerti Kanchan Naari || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "इस मग में अभिमानी गिरते, तांते तज अहंकार ॥३ ॥"
+      ],
+      "romanLines": [
+        "Is Mag Mein Abhimaani Girte, Taante Taj Ahankaar || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ चल सोच समझके, हरि के गैल मँझार ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Chal Soch Samjhake, Hari Ke Gail Manjhaar || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हरि का मार्ग बहुत कठिन है, चलिये आप संभार ॥१ ॥"
+    ],
+    [
+      "इस मार्ग में बहुत विघ्न है, कीर्ति कंचन नारि ॥२ ॥"
+    ],
+    [
+      "इस मग में अभिमानी गिरते, तांते तज अहंकार ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ चल सोच समझके, हरि के गैल मँझार ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hari Kaa Maarg Bahut Kathin Hai, Chaliye Aap Sambhaar || 1 ||"
+    ],
+    [
+      "Is Maarg Mein Bahut Vighna Hai, Keerti Kanchan Naari || 2 ||"
+    ],
+    [
+      "Is Mag Mein Abhimaani Girte, Taante Taj Ahankaar || 3 ||"
+    ],
+    [
+      "Kahe Teun Chal Soch Samjhake, Hari Ke Gail Manjhaar || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "धीरे धीरे पग धार, रे तुम गिर ना जाओ",
+    "Dheere Dheere Pag Dhaar, Re Tum Gir Naa Jaao",
+    "राग सोरठ भजन 6",
+    "Raag Sorath Bhajan 6"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-sorath",
+    "bhajan"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 536,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 294",
+  "updatedAt": "2026-12-20"
+}

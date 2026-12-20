@@ -4,25 +4,25 @@
   "categoryId": "raag-kalyaan",
   "categoryName": "राग कल्याण",
   "romanCategoryName": "Raag Kalyaan",
-  "title": "करो आरती सद्‌गुरु चरना, जिस कृपा ते भव जल तरना",
-  "romanTitle": "Karo Aarti Sad‌Guru Charnaa, Jis Kripaa Te Bhav Jal Tarnaa",
-  "firstLine": "Karo Aarti Sad‌Guru Charnaa, Jis Kripaa Te Bhav Jal Tarnaa (Tek).",
+  "title": "करो आरती सद्गुरु चरना, जिस कृपा ते भव जल तरना",
+  "romanTitle": "Karo Aarti Sadguru Charnaa, Jis Kripaa Te Bhav Jal Tarnaa",
+  "firstLine": "Karo Aarti Sadguru Charnaa, Jis Kripaa Te Bhav Jal Tarnaa (Tek).",
   "heading": "।। राग कल्याण भजन ।। ९ ।। ६१६।।",
   "tek": [
-    "करो आरती सद्‌गुरु चरना, जिस कृपा ते भव जल तरना ॥ टेक ॥"
+    "करो आरती सद्गुरु चरना, जिस कृपा ते भव जल तरना ॥ टेक ॥"
   ],
   "romanTek": [
-    "Karo Aarti Sad‌Guru Charnaa, Jis Kripaa Te Bhav Jal Tarnaa (Tek)."
+    "Karo Aarti Sadguru Charnaa, Jis Kripaa Te Bhav Jal Tarnaa (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
-        "सद्‌गुरु चरने ध्यान लगाये, अहंता ममता रोग मिटाये ।",
+        "सद्गुरु चरने ध्यान लगाये, अहंता ममता रोग मिटाये ।",
         "हृदय के दुख हरना ॥१ ॥"
       ],
       "romanLines": [
-        "Sad‌Guru Charne Dhyaan Lagaaye, Ahantaa Mamtaa Rog Mitaaye.",
+        "Sadguru Charne Dhyaan Lagaaye, Ahantaa Mamtaa Rog Mitaaye.",
         "Hriday Ke Dukh Harnaa || 1 ||"
       ]
     },
@@ -33,8 +33,8 @@
         "ध्यान उसीका धरना ॥२ ॥"
       ],
       "romanLines": [
-        "Guru Mantr Kaa Kar Abhyaasaa, Dekho Dam Men Ajab Tamaasaa.",
-        "Dhyaan Usikaa Dharnaa || 2 ||"
+        "Guru Mantra Kaa Kar Abhyaasaa, Dekho Dam Mein Ajab Tamaasaa.",
+        "Dhyaan Useekaa Dharnaa || 2 ||"
       ]
     },
     {
@@ -44,7 +44,7 @@
         "मेटो मन के फुरना ॥३ ॥"
       ],
       "romanLines": [
-        "Gagan Mandal Men Anaahat Baaje, Taankaa Sundar Sun Aavaaje.",
+        "Gagan Mandal Mein Anaahat Baaje, Taankaa Sundar Sun Aavaaje.",
         "Meto Man Ke Phurnaa || 3 ||"
       ]
     },
@@ -55,14 +55,14 @@
         "आतम दर्शन करना ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Sadguru Prasaadi, Laae Sun Men Sahaj Samaadhi.",
+        "Kahe Teun Sadguru Prasaadi, Laae Sun Mein Sahaj Samaadhi.",
         "Aatam Darshan Karnaa || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "सद्‌गुरु चरने ध्यान लगाये, अहंता ममता रोग मिटाये ।",
+      "सद्गुरु चरने ध्यान लगाये, अहंता ममता रोग मिटाये ।",
       "हृदय के दुख हरना ॥१ ॥"
     ],
     [
@@ -80,25 +80,25 @@
   ],
   "romanLyrics": [
     [
-      "Sad‌Guru Charne Dhyaan Lagaaye, Ahantaa Mamtaa Rog Mitaaye.",
+      "Sadguru Charne Dhyaan Lagaaye, Ahantaa Mamtaa Rog Mitaaye.",
       "Hriday Ke Dukh Harnaa || 1 ||"
     ],
     [
-      "Guru Mantr Kaa Kar Abhyaasaa, Dekho Dam Men Ajab Tamaasaa.",
-      "Dhyaan Usikaa Dharnaa || 2 ||"
+      "Guru Mantra Kaa Kar Abhyaasaa, Dekho Dam Mein Ajab Tamaasaa.",
+      "Dhyaan Useekaa Dharnaa || 2 ||"
     ],
     [
-      "Gagan Mandal Men Anaahat Baaje, Taankaa Sundar Sun Aavaaje.",
+      "Gagan Mandal Mein Anaahat Baaje, Taankaa Sundar Sun Aavaaje.",
       "Meto Man Ke Phurnaa || 3 ||"
     ],
     [
-      "Kahe Teun Sadguru Prasaadi, Laae Sun Men Sahaj Samaadhi.",
+      "Kahe Teun Sadguru Prasaadi, Laae Sun Mein Sahaj Samaadhi.",
       "Aatam Darshan Karnaa || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "करो आरती सद्‌गुरु चरना, जिस कृपा ते भव जल तरना",
-    "Karo Aarti Sad‌Guru Charnaa, Jis Kripaa Te Bhav Jal Tarnaa",
+    "करो आरती सद्गुरु चरना, जिस कृपा ते भव जल तरना",
+    "Karo Aarti Sadguru Charnaa, Jis Kripaa Te Bhav Jal Tarnaa",
     "राग कल्याण भजन 9",
     "Raag Kalyaan Bhajan 9"
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 615,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 330",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

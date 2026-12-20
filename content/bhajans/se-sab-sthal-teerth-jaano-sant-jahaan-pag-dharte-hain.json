@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0443",
+  "slug": "se-sab-sthal-teerth-jaano-sant-jahaan-pag-dharte-hain",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "से सब स्थल तीर्थ जानो, सन्त जहाँ पग धरते हैं",
+  "romanTitle": "Se Sab Sthal Teerth Jaano, Sant Jahaan Pag Dharte Hain",
+  "firstLine": "Se Sab Sthal Teerth Jaano, Sant Jahaan Pag Dharte Hain (Tek).",
+  "heading": "।। राग तिलंग भजन ॥।। ८० ।। उं४४।।",
+  "tek": [
+    "से सब स्थल तीर्थ जानो, सन्त जहाँ पग धरते हैं ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Se Sab Sthal Teerth Jaano, Sant Jahaan Pag Dharte Hain (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "शुभ भूमी वह सन्त मुनी जहं, भजन राम का करते हैं ॥१ ॥"
+      ],
+      "romanLines": [
+        "Shubh Bhoomi Vah Sant Muni Jahan, Bhajan Raam Kaa Karte Hain || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "देश नगर से पावत होते, जिन्हों में सन्त विचरते हैं ॥२ ॥"
+      ],
+      "romanLines": [
+        "Desh Nagar Se Paavat Hote, Jinhon Mein Sant Vicharte Hain || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सन्त दया कर दीन जनों के, अभर भण्डारा भरते हैं ॥३ ॥"
+      ],
+      "romanLines": [
+        "Sant Dayaa Kar Deen Janon Ke, Abhar Bhandaaraa Bharte Hain || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ से करुणा सागर, दुखियों का दुख हरते हैं ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Se Karunaa Saagar, Dukhiyon Kaa Dukh Harte Hain || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "शुभ भूमी वह सन्त मुनी जहं, भजन राम का करते हैं ॥१ ॥"
+    ],
+    [
+      "देश नगर से पावत होते, जिन्हों में सन्त विचरते हैं ॥२ ॥"
+    ],
+    [
+      "सन्त दया कर दीन जनों के, अभर भण्डारा भरते हैं ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ से करुणा सागर, दुखियों का दुख हरते हैं ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Shubh Bhoomi Vah Sant Muni Jahan, Bhajan Raam Kaa Karte Hain || 1 ||"
+    ],
+    [
+      "Desh Nagar Se Paavat Hote, Jinhon Mein Sant Vicharte Hain || 2 ||"
+    ],
+    [
+      "Sant Dayaa Kar Deen Janon Ke, Abhar Bhandaaraa Bharte Hain || 3 ||"
+    ],
+    [
+      "Kahe Teun Se Karunaa Saagar, Dukhiyon Kaa Dukh Harte Hain || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "से सब स्थल तीर्थ जानो, सन्त जहाँ पग धरते हैं",
+    "Se Sab Sthal Teerth Jaano, Sant Jahaan Pag Dharte Hain",
+    "राग तिलंग भजन 80",
+    "Raag Tilang Bhajan 80"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 80,
+  "overallOrder": 443,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 251",
+  "updatedAt": "2026-12-20"
+}

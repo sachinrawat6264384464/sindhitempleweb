@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0452",
+  "slug": "satguru-daataa-deen-dayaalu-abhay-daan-mujh-deeje-ji",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "सत्गुरु दाता दीन दयालू, अभय दान मुझ दीजे जी",
+  "romanTitle": "Satguru Daataa Deen Dayaalu, Abhay Daan Mujh Deeje Ji",
+  "firstLine": "Satguru Daataa Deen Dayaalu, Abhay Daan Mujh Deeje Ji (Tek).",
+  "heading": "।। राग तिलंग भजन ।। ८९ ।। ४५३।।",
+  "tek": [
+    "सत्गुरु दाता दीन दयालू, अभय दान मुझ दीजे जी ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Satguru Daataa Deen Dayaalu, Abhay Daan Mujh Deeje Ji (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "करुणा सागर करुणा करके, भेद श्रान्ती भयता हरके ।",
+        "निर्भय हमको कीजे जी ॥१ ॥"
+      ],
+      "romanLines": [
+        "Karunaa Saagar Karunaa Karke, Bhed Shraanti Bhaytaa Harke.",
+        "Nirbhay Hamko Keeje Ji || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "आया हूँ मैं शरण तुम्हारी, मोह ममत की काटो जारी ।",
+        "जन्म मरण दुख छीजे जी ॥२ ॥"
+      ],
+      "romanLines": [
+        "Aayaa Hoon Main Sharan Tumhaari, Moh Mamat Ki Kaato Jaari.",
+        "Janm Maran Dukh Chheeje Ji || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "चरण कमल की सेवा करहूं, ध्यान तुम्हारा हरदम धरहं ।",
+        "भाव भक्ति मन भीजे जी ॥३ ॥"
+      ],
+      "romanLines": [
+        "Charan Kamal Ki Sevaa Karhoon, Dhyaan Tumhaaraa Hardam Dharhan.",
+        "Bhaav Bhakti Man Bheeje Ji || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ मैं दासनि दासा, सत्गुरु मेरी सुन अर्दासा ।",
+        "अपना कर मोहि लीजे जी ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Main Daasni Daasaa, Satguru Meri Sun Ardaasaa.",
+        "Apnaa Kar Mohi Leeje Ji || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करुणा सागर करुणा करके, भेद श्रान्ती भयता हरके ।",
+      "निर्भय हमको कीजे जी ॥१ ॥"
+    ],
+    [
+      "आया हूँ मैं शरण तुम्हारी, मोह ममत की काटो जारी ।",
+      "जन्म मरण दुख छीजे जी ॥२ ॥"
+    ],
+    [
+      "चरण कमल की सेवा करहूं, ध्यान तुम्हारा हरदम धरहं ।",
+      "भाव भक्ति मन भीजे जी ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ मैं दासनि दासा, सत्गुरु मेरी सुन अर्दासा ।",
+      "अपना कर मोहि लीजे जी ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Karunaa Saagar Karunaa Karke, Bhed Shraanti Bhaytaa Harke.",
+      "Nirbhay Hamko Keeje Ji || 1 ||"
+    ],
+    [
+      "Aayaa Hoon Main Sharan Tumhaari, Moh Mamat Ki Kaato Jaari.",
+      "Janm Maran Dukh Chheeje Ji || 2 ||"
+    ],
+    [
+      "Charan Kamal Ki Sevaa Karhoon, Dhyaan Tumhaaraa Hardam Dharhan.",
+      "Bhaav Bhakti Man Bheeje Ji || 3 ||"
+    ],
+    [
+      "Kahe Teun Main Daasni Daasaa, Satguru Meri Sun Ardaasaa.",
+      "Apnaa Kar Mohi Leeje Ji || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सत्गुरु दाता दीन दयालू, अभय दान मुझ दीजे जी",
+    "Satguru Daataa Deen Dayaalu, Abhay Daan Mujh Deeje Ji",
+    "राग तिलंग भजन 89",
+    "Raag Tilang Bhajan 89"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 89,
+  "overallOrder": 452,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 254",
+  "updatedAt": "2026-12-20"
+}

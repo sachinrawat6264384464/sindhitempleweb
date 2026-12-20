@@ -22,8 +22,8 @@
         "वृत्ति लगाओ ताहिं, कबहूं नाहिं भुलाओ ॥१ ॥"
       ],
       "romanLines": [
-        "Jo Hai Aadi Dhaam Tumhaaraa, Sury Chandr Se Ati Ujyaaraa.",
-        "Vritti Lagaao Taahin, Kabhun Naahin Bhulaao || 1 ||"
+        "Jo Hai Aadi Dhaam Tumhaaraa, Soorya Chandra Se Ati Ujyaaraa.",
+        "Vritti Lagaao Taahin, Kabhoon Naahin Bhulaao || 1 ||"
       ]
     },
     {
@@ -33,8 +33,8 @@
         "इत उत भटको नाहिं, अपने घर में आओ ॥२ ॥"
       ],
       "romanLines": [
-        "Apne Ghar Men Sukh Hai Jaisaa, Tin Lok Men Naa Sukh Taisaa.",
-        "It Ut Bhatko Naahin, Apne Ghar Men Aao || 2 ||"
+        "Apne Ghar Mein Sukh Hai Jaisaa, Teen Lok Mein Naa Sukh Taisaa.",
+        "It Ut Bhatko Naahin, Apne Ghar Mein Aao || 2 ||"
       ]
     },
     {
@@ -44,7 +44,7 @@
         "अब दुख सहते काहिं, निज घर चित्त ठहराओ ॥३ ॥"
       ],
       "romanLines": [
-        "Bahut Janm Se Ho Tum Bhulaa, Sahte Aaye Ho Bahu Shulaa.",
+        "Bahut Janm Se Ho Tum Bhoolaa, Sahte Aaye Ho Bahu Shoolaa.",
         "Ab Dukh Sahte Kaahin, Nij Ghar Chitt Thahraao || 3 ||"
       ]
     },
@@ -55,7 +55,7 @@
         "ब्रह्मानन्द है जाहिं, तांमें सहज समाओ ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Taj Sarv Upaadhi, Apne Ghar Men Laai Samaadhi.",
+        "Kahe Teun Taj Sarv Upaadhi, Apne Ghar Mein Laai Samaadhi.",
         "Brahmaanand Hai Jaahin, Taanmen Sahaj Samaao || 4 ||"
       ]
     }
@@ -80,19 +80,19 @@
   ],
   "romanLyrics": [
     [
-      "Jo Hai Aadi Dhaam Tumhaaraa, Sury Chandr Se Ati Ujyaaraa.",
-      "Vritti Lagaao Taahin, Kabhun Naahin Bhulaao || 1 ||"
+      "Jo Hai Aadi Dhaam Tumhaaraa, Soorya Chandra Se Ati Ujyaaraa.",
+      "Vritti Lagaao Taahin, Kabhoon Naahin Bhulaao || 1 ||"
     ],
     [
-      "Apne Ghar Men Sukh Hai Jaisaa, Tin Lok Men Naa Sukh Taisaa.",
-      "It Ut Bhatko Naahin, Apne Ghar Men Aao || 2 ||"
+      "Apne Ghar Mein Sukh Hai Jaisaa, Teen Lok Mein Naa Sukh Taisaa.",
+      "It Ut Bhatko Naahin, Apne Ghar Mein Aao || 2 ||"
     ],
     [
-      "Bahut Janm Se Ho Tum Bhulaa, Sahte Aaye Ho Bahu Shulaa.",
+      "Bahut Janm Se Ho Tum Bhoolaa, Sahte Aaye Ho Bahu Shoolaa.",
       "Ab Dukh Sahte Kaahin, Nij Ghar Chitt Thahraao || 3 ||"
     ],
     [
-      "Kahe Teun Taj Sarv Upaadhi, Apne Ghar Men Laai Samaadhi.",
+      "Kahe Teun Taj Sarv Upaadhi, Apne Ghar Mein Laai Samaadhi.",
       "Brahmaanand Hai Jaahin, Taanmen Sahaj Samaao || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 683,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 363",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

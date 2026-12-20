@@ -24,7 +24,7 @@
         "गृही हो भावें नंगा ॥१ ॥"
       ],
       "romanLines": [
-        "Sanak Janak Siddh Sur Nar Jnyaani, Paayaa Sang Se Pad Nirbaani.",
+        "Sanak Janak Siddh Sur Nar Gyaani, Paayaa Sang Se Pad Nirbaani.",
         "Grihi Ho Bhaaven Nangaa || 1 ||"
       ]
     },
@@ -36,18 +36,18 @@
       ],
       "romanLines": [
         "Mukti Mandir Ke Chau Darbaanaa, Taamen Satsang Hai Pradhaanaa.",
-        "Kije Dhaar Umangaa || 2 ||"
+        "Keeje Dhaar Umangaa || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
         "चन्दन संग जिमि हो तरु चन्दन,सन्तों संग तिमि खल हो सज्जन ।",
-        "होवहिं कीट भृज्भा ॥ ३े ॥ ।"
+        "होवहिं कीट भृज्भा ॥३ ॥"
       ],
       "romanLines": [
         "Chandan Sang Jimi Ho Taru Chandan,Santon Sang Timi Khal Ho Sajjan.",
-        "Hovhin Kit Bhrijbhaa || 3E ||"
+        "Hovhin Keet Bhrijbhaa || 3 ||"
       ]
     },
     {
@@ -57,7 +57,7 @@
         "मेटे मस्तक अंगा ॥४ ॥"
       ],
       "romanLines": [
-        "Satsang Surtaru Ved Bataavhin, Kahe Teun Sab Aash Pujaavhin.",
+        "Satsang Suratru Ved Bataavhin, Kahe Teun Sab Aash Pujaavhin.",
         "Mete Mastak Angaa || 4 ||"
       ]
     }
@@ -73,7 +73,7 @@
     ],
     [
       "चन्दन संग जिमि हो तरु चन्दन,सन्तों संग तिमि खल हो सज्जन ।",
-      "होवहिं कीट भृज्भा ॥ ३े ॥ ।"
+      "होवहिं कीट भृज्भा ॥३ ॥"
     ],
     [
       "सत्संग सुरतरु वेद बतावहिं, कहे टेऊं सब आश पुजावहिं ।",
@@ -82,19 +82,19 @@
   ],
   "romanLyrics": [
     [
-      "Sanak Janak Siddh Sur Nar Jnyaani, Paayaa Sang Se Pad Nirbaani.",
+      "Sanak Janak Siddh Sur Nar Gyaani, Paayaa Sang Se Pad Nirbaani.",
       "Grihi Ho Bhaaven Nangaa || 1 ||"
     ],
     [
       "Mukti Mandir Ke Chau Darbaanaa, Taamen Satsang Hai Pradhaanaa.",
-      "Kije Dhaar Umangaa || 2 ||"
+      "Keeje Dhaar Umangaa || 2 ||"
     ],
     [
       "Chandan Sang Jimi Ho Taru Chandan,Santon Sang Timi Khal Ho Sajjan.",
-      "Hovhin Kit Bhrijbhaa || 3E ||"
+      "Hovhin Keet Bhrijbhaa || 3 ||"
     ],
     [
-      "Satsang Surtaru Ved Bataavhin, Kahe Teun Sab Aash Pujaavhin.",
+      "Satsang Suratru Ved Bataavhin, Kahe Teun Sab Aash Pujaavhin.",
       "Mete Mastak Angaa || 4 ||"
     ]
   ],
@@ -114,5 +114,5 @@
   "overallOrder": 66,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 58",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0617",
+  "slug": "sadooguru-kaataa-bandhan-meraa-mohi-jagaayaa-saveraa",
+  "categoryId": "raag-kalyaan",
+  "categoryName": "राग कल्याण",
+  "romanCategoryName": "Raag Kalyaan",
+  "title": "सदूगुरु काटा बन्धन मेरा, मोहि जगाया सवेरा",
+  "romanTitle": "Sadooguru Kaataa Bandhan Meraa, Mohi Jagaayaa Saveraa",
+  "firstLine": "Sadooguru Kaataa Bandhan Meraa, Mohi Jagaayaa Saveraa (Tek).",
+  "heading": "।। राग कल्याण भजन ।। ११ ।। द१८।।",
+  "tek": [
+    "सदूगुरु काटा बन्धन मेरा, मोहि जगाया सवेरा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Sadooguru Kaataa Bandhan Meraa, Mohi Jagaayaa Saveraa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हर्ष शोक अब द्रेष न जागत, ममता मत्सर मोह न लागत ।",
+        "मिट गया मेरा तेरा ॥१ ॥"
+      ],
+      "romanLines": [
+        "Harsh Shok Ab Dresh Na Jaagat, Mamtaa Matsar Moh Na Laagat.",
+        "Mit Gayaa Meraa Teraa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अनुभव भानु भया प्रकाशा, पाया पूरण पद अविनाशा ।",
+        "भागा श्रम अंधेरा ॥२ ॥"
+      ],
+      "romanLines": [
+        "Anubhav Bhaanu Bhayaa Prakaashaa, Paayaa Pooran Pad Avinaashaa.",
+        "Bhaagaa Shram Andheraa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "आतम घर मैं प्राप्त कीना, जीव ईश के भेद विहीना ।",
+        "चूका यम का फेरा ॥३ ॥"
+      ],
+      "romanLines": [
+        "Aatam Ghar Main Praapt Keenaa, Jeev Ish Ke Bhed Viheenaa.",
+        "Chookaa Yam Kaa Pheraa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहता टेऊँ सहज समाया, घट घट में हरि दर्शन पाया ।",
+        "अमरापुर किया डेरा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahtaa Teun Sahaj Samaayaa, Ghat Ghat Mein Hari Darshan Paayaa.",
+        "Amarapur Kiyaa Deraa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हर्ष शोक अब द्रेष न जागत, ममता मत्सर मोह न लागत ।",
+      "मिट गया मेरा तेरा ॥१ ॥"
+    ],
+    [
+      "अनुभव भानु भया प्रकाशा, पाया पूरण पद अविनाशा ।",
+      "भागा श्रम अंधेरा ॥२ ॥"
+    ],
+    [
+      "आतम घर मैं प्राप्त कीना, जीव ईश के भेद विहीना ।",
+      "चूका यम का फेरा ॥३ ॥"
+    ],
+    [
+      "कहता टेऊँ सहज समाया, घट घट में हरि दर्शन पाया ।",
+      "अमरापुर किया डेरा ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Harsh Shok Ab Dresh Na Jaagat, Mamtaa Matsar Moh Na Laagat.",
+      "Mit Gayaa Meraa Teraa || 1 ||"
+    ],
+    [
+      "Anubhav Bhaanu Bhayaa Prakaashaa, Paayaa Pooran Pad Avinaashaa.",
+      "Bhaagaa Shram Andheraa || 2 ||"
+    ],
+    [
+      "Aatam Ghar Main Praapt Keenaa, Jeev Ish Ke Bhed Viheenaa.",
+      "Chookaa Yam Kaa Pheraa || 3 ||"
+    ],
+    [
+      "Kahtaa Teun Sahaj Samaayaa, Ghat Ghat Mein Hari Darshan Paayaa.",
+      "Amarapur Kiyaa Deraa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सदूगुरु काटा बन्धन मेरा, मोहि जगाया सवेरा",
+    "Sadooguru Kaataa Bandhan Meraa, Mohi Jagaayaa Saveraa",
+    "राग कल्याण भजन 11",
+    "Raag Kalyaan Bhajan 11"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-kalyaan",
+    "bhajan"
+  ],
+  "displayOrder": 11,
+  "overallOrder": 617,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 331",
+  "updatedAt": "2026-12-20"
+}

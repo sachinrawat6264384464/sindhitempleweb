@@ -36,21 +36,12 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जिसी नाम की महिमा भारी, शेष गणेश अनन्त उच्चारी ॥ डे ॥",
+        "जिसी नाम की महिमा भारी, शेष गणेश अनन्त उच्चारी ॥३ ॥",
         "कहे टेऊँ हरि कृपा कीजे, ऐसा नाम दान मोहि दीजे ॥४ ॥"
       ],
       "romanLines": [
-        "Jisi Naam Ki Mahimaa Bhaari, Shesh Ganesh Anant Uchchaari || De ||",
-        "Kahe Teun Hari Kripaa Kije, Aisaa Naam Daan Mohi Dije || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "गठ्द"
-      ],
-      "romanLines": [
-        "Gathd"
+        "Jisi Naam Ki Mahimaa Bhaari, Shesh Ganesh Anant Uchchaari || 3 ||",
+        "Kahe Teun Hari Kripaa Keeje, Aisaa Naam Daan Mohi Deeje || 4 ||"
       ]
     }
   ],
@@ -62,11 +53,8 @@
       "नाम अमी रस जिन जिन पीया, काल कटे से जुग जुग जीया ॥२ ॥"
     ],
     [
-      "जिसी नाम की महिमा भारी, शेष गणेश अनन्त उच्चारी ॥ डे ॥",
+      "जिसी नाम की महिमा भारी, शेष गणेश अनन्त उच्चारी ॥३ ॥",
       "कहे टेऊँ हरि कृपा कीजे, ऐसा नाम दान मोहि दीजे ॥४ ॥"
-    ],
-    [
-      "गठ्द"
     ]
   ],
   "romanLyrics": [
@@ -77,11 +65,8 @@
       "Naam Ami Ras Jin Jin Piyaa, Kaal Kate Se Jug Jug Jiyaa || 2 ||"
     ],
     [
-      "Jisi Naam Ki Mahimaa Bhaari, Shesh Ganesh Anant Uchchaari || De ||",
-      "Kahe Teun Hari Kripaa Kije, Aisaa Naam Daan Mohi Dije || 4 ||"
-    ],
-    [
-      "Gathd"
+      "Jisi Naam Ki Mahimaa Bhaari, Shesh Ganesh Anant Uchchaari || 3 ||",
+      "Kahe Teun Hari Kripaa Keeje, Aisaa Naam Daan Mohi Deeje || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -100,5 +85,5 @@
   "overallOrder": 379,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 223",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

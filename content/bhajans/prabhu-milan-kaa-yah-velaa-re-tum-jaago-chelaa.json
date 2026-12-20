@@ -21,11 +21,11 @@
       "verseNumber": 1,
       "lines": [
         "सुत दारा बान्धव परिवारा, अन्त समय को दे न सहारा ।",
-        "जायेंगे आप अकेला ॥8 ॥"
+        "जायेंगे आप अकेला ॥१ ॥"
       ],
       "romanLines": [
         "Sut Daaraa Baandhav Parivaaraa, Ant Samay Ko De Na Sahaaraa.",
-        "Jaayenge Aap Akelaa || 8 ||"
+        "Jaayenge Aap Akelaa || 1 ||"
       ]
     },
     {
@@ -46,7 +46,7 @@
         "काल न देवे ठेला ॥३ ॥"
       ],
       "romanLines": [
-        "Saadhsangti Men Baith Sujaanaa, Naam Jape Kar Nij Kalyaanaa.",
+        "Saadhsangati Mein Baith Sujaanaa, Naam Jape Kar Nij Kalyaanaa.",
         "Kaal Na Deve Thelaa || 3 ||"
       ]
     },
@@ -54,27 +54,18 @@
       "verseNumber": 4,
       "lines": [
         "कहे टेऊँ अब कर हुशियारी, फेर मिले ना ऐसी वारी ।",
-        "सद्‌गुरु के चल गेला ॥४ ॥"
+        "सद्गुरु के चल गेला ॥४ ॥"
       ],
       "romanLines": [
         "Kahe Teun Ab Kar Hushiyaari, Pher Mile Naa Aisi Vaari.",
-        "Sad‌Guru Ke Chal Gelaa || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द्ठ"
-      ],
-      "romanLines": [
-        "Dth"
+        "Sadguru Ke Chal Gelaa || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
       "सुत दारा बान्धव परिवारा, अन्त समय को दे न सहारा ।",
-      "जायेंगे आप अकेला ॥8 ॥"
+      "जायेंगे आप अकेला ॥१ ॥"
     ],
     [
       "मिथ्या है सब माल खज़ाना, तामें ममता कर न दिवाना ।",
@@ -86,31 +77,25 @@
     ],
     [
       "कहे टेऊँ अब कर हुशियारी, फेर मिले ना ऐसी वारी ।",
-      "सद्‌गुरु के चल गेला ॥४ ॥"
-    ],
-    [
-      "द्ठ"
+      "सद्गुरु के चल गेला ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
       "Sut Daaraa Baandhav Parivaaraa, Ant Samay Ko De Na Sahaaraa.",
-      "Jaayenge Aap Akelaa || 8 ||"
+      "Jaayenge Aap Akelaa || 1 ||"
     ],
     [
       "Mithyaa Hai Sab Maal Khazaanaa, Taamen Mamtaa Kar Na Divaanaa.",
       "Saath Na Chalhin Adhelaa || 2 ||"
     ],
     [
-      "Saadhsangti Men Baith Sujaanaa, Naam Jape Kar Nij Kalyaanaa.",
+      "Saadhsangati Mein Baith Sujaanaa, Naam Jape Kar Nij Kalyaanaa.",
       "Kaal Na Deve Thelaa || 3 ||"
     ],
     [
       "Kahe Teun Ab Kar Hushiyaari, Pher Mile Naa Aisi Vaari.",
-      "Sad‌Guru Ke Chal Gelaa || 4 ||"
-    ],
-    [
-      "Dth"
+      "Sadguru Ke Chal Gelaa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 65,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 57",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

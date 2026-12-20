@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Mukti Padaarth Mukti Padaarth Guru Se Maango Re.",
-    "Avidyaa Ki Nar Nind Tyaage Jaldi Jaago Re (Tek)."
+    "Avidyaa Ki Nar Neend Tyaage Jaldi Jaago Re || Tek ||"
   ],
   "verses": [
     {
@@ -24,8 +24,8 @@
         "रैन दिवस तुम आतम पद में धर अनुरागो रे ॥१ ॥"
       ],
       "romanLines": [
-        "Naam Rup Jag Mithyaa Jaano, Asti Bhaati Priy Aatm Maano.",
-        "Rain Divas Tum Aatam Pad Men Dhar Anuraago Re || 1 ||"
+        "Naam Roop Jag Mithyaa Jaano, Asti Bhaati Priy Aatm Maano.",
+        "Rain Divas Tum Aatam Pad Mein Dhar Anuraago Re || 1 ||"
       ]
     },
     {
@@ -35,8 +35,8 @@
         "अन्ध कूप जग महा भयानक से तुम भागों रे ॥२ ॥"
       ],
       "romanLines": [
-        "Apne Man Men Upsham Dhariye, Bhog Vishay Se Hardam Dariye.",
-        "Andh Kup Jag Mahaa Bhayaanak Se Tum Bhaagon Re || 2 ||"
+        "Apne Man Mein Upsham Dhariye, Bhog Vishay Se Hardam Dariye.",
+        "Andh Koop Jag Mahaa Bhayaanak Se Tum Bhaagon Re || 2 ||"
       ]
     },
     {
@@ -58,7 +58,7 @@
       ],
       "romanLines": [
         "Kahe Teun Kar Moksh Aashaa, Bhav Bhogni Se Hoy Niraashaa.",
-        "Guru Charnon Men Bhaav Bhakti Se Gurumukh Laago Re || 4 ||"
+        "Guru Charnon Mein Bhaav Bhakti Se Gurumukh Laago Re || 4 ||"
       ]
     }
   ],
@@ -82,12 +82,12 @@
   ],
   "romanLyrics": [
     [
-      "Naam Rup Jag Mithyaa Jaano, Asti Bhaati Priy Aatm Maano.",
-      "Rain Divas Tum Aatam Pad Men Dhar Anuraago Re || 1 ||"
+      "Naam Roop Jag Mithyaa Jaano, Asti Bhaati Priy Aatm Maano.",
+      "Rain Divas Tum Aatam Pad Mein Dhar Anuraago Re || 1 ||"
     ],
     [
-      "Apne Man Men Upsham Dhariye, Bhog Vishay Se Hardam Dariye.",
-      "Andh Kup Jag Mahaa Bhayaanak Se Tum Bhaagon Re || 2 ||"
+      "Apne Man Mein Upsham Dhariye, Bhog Vishay Se Hardam Dariye.",
+      "Andh Koop Jag Mahaa Bhayaanak Se Tum Bhaagon Re || 2 ||"
     ],
     [
       "Sham Dam Shraddhaa Dhaar Sujaanaa, Samaadhaan Upraam Dhyaanaa.",
@@ -95,7 +95,7 @@
     ],
     [
       "Kahe Teun Kar Moksh Aashaa, Bhav Bhogni Se Hoy Niraashaa.",
-      "Guru Charnon Men Bhaav Bhakti Se Gurumukh Laago Re || 4 ||"
+      "Guru Charnon Mein Bhaav Bhakti Se Gurumukh Laago Re || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 106,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 78",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

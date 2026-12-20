@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Bandaa Apnaa Kaaj Banaay.",
-    "Kaaj Banaane Kaa Yah Velaa Gaflat Men Na Ganvaayaa (Tek)."
+    "Kaaj Banaane Kaa Yah Velaa Gaflat Mein Na Ganvaayaa (Tek)."
   ],
   "verses": [
     {
@@ -25,7 +25,7 @@
       ],
       "romanLines": [
         "Bhaagon Se Yah Paayaa Velaa, Pher Mile Yah Mushkil Melaa.",
-        "Guru Mil Jiv Jagaay || 1 ||"
+        "Guru Mil Jeev Jagaay || 1 ||"
       ]
     },
     {
@@ -35,7 +35,7 @@
         "गुरु मिल भ्रम मिटाय ॥२ ॥"
       ],
       "romanLines": [
-        "Bhram Ari Ne Tohi Bhulaayaa, Jiv Banaakar Bahut Rulaayaa.",
+        "Bhram Ari Ne Tohi Bhulaayaa, Jeev Banaakar Bahut Rulaayaa.",
         "Guru Mil Bhram Mitaay || 2 ||"
       ]
     },
@@ -64,11 +64,11 @@
     {
       "verseNumber": 5,
       "lines": [
-        "सद्‌गुरु बिनु यह काज न सरहीं, कहे टेऊँ बहु यत्न जु करहीं ।",
+        "सद्गुरु बिनु यह काज न सरहीं, कहे टेऊँ बहु यत्न जु करहीं ।",
         "गुरु की सेव कमाय ॥५ ॥"
       ],
       "romanLines": [
-        "Sad‌Guru Binu Yah Kaaj Na Sarhin, Kahe Teun Bahu Yatn Ju Karhin.",
+        "Sadguru Binu Yah Kaaj Na Sarhin, Kahe Teun Bahu Yatna Ju Karhin.",
         "Guru Ki Sev Kamaay || 5 ||"
       ]
     }
@@ -91,17 +91,17 @@
       "गुरु मिल काल नसाय ॥४ ॥"
     ],
     [
-      "सद्‌गुरु बिनु यह काज न सरहीं, कहे टेऊँ बहु यत्न जु करहीं ।",
+      "सद्गुरु बिनु यह काज न सरहीं, कहे टेऊँ बहु यत्न जु करहीं ।",
       "गुरु की सेव कमाय ॥५ ॥"
     ]
   ],
   "romanLyrics": [
     [
       "Bhaagon Se Yah Paayaa Velaa, Pher Mile Yah Mushkil Melaa.",
-      "Guru Mil Jiv Jagaay || 1 ||"
+      "Guru Mil Jeev Jagaay || 1 ||"
     ],
     [
-      "Bhram Ari Ne Tohi Bhulaayaa, Jiv Banaakar Bahut Rulaayaa.",
+      "Bhram Ari Ne Tohi Bhulaayaa, Jeev Banaakar Bahut Rulaayaa.",
       "Guru Mil Bhram Mitaay || 2 ||"
     ],
     [
@@ -113,7 +113,7 @@
       "Guru Mil Kaal Nasaay || 4 ||"
     ],
     [
-      "Sad‌Guru Binu Yah Kaaj Na Sarhin, Kahe Teun Bahu Yatn Ju Karhin.",
+      "Sadguru Binu Yah Kaaj Na Sarhin, Kahe Teun Bahu Yatna Ju Karhin.",
       "Guru Ki Sev Kamaay || 5 ||"
     ]
   ],
@@ -133,5 +133,5 @@
   "overallOrder": 619,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 332",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -41,11 +41,11 @@
       "verseNumber": 3,
       "lines": [
         "जहं तुम भेजो तहं मैं जाऊँ, हरदम तेरे ही गुन गाऊँ ।",
-        "करी अभिलाष यही मैं ने ॥ ३े ॥"
+        "करी अभिलाष यही मैं ने ॥३ ॥"
       ],
       "romanLines": [
         "Jahan Tum Bhejo Tahan Main Jaaun, Hardam Tere Hi Gun Gaaun.",
-        "Kari Abhilaash Yahi Main Ne || 3E ||"
+        "Kari Abhilaash Yahi Main Ne || 3 ||"
       ]
     },
     {
@@ -55,7 +55,7 @@
         "यह निज आस कही मैं ने ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Sun Din Dayaalu, Mohi Milaao Sant Kripaalu.",
+        "Kahe Teun Sun Deen Dayaalu, Mohi Milaao Sant Kripaalu.",
         "Yah Nij Aas Kahi Main Ne || 4 ||"
       ]
     }
@@ -71,7 +71,7 @@
     ],
     [
       "जहं तुम भेजो तहं मैं जाऊँ, हरदम तेरे ही गुन गाऊँ ।",
-      "करी अभिलाष यही मैं ने ॥ ३े ॥"
+      "करी अभिलाष यही मैं ने ॥३ ॥"
     ],
     [
       "कहे टेऊँ सुन दीन दयालू, मोहि मिलाओ सन्त कृपालू ।",
@@ -89,10 +89,10 @@
     ],
     [
       "Jahan Tum Bhejo Tahan Main Jaaun, Hardam Tere Hi Gun Gaaun.",
-      "Kari Abhilaash Yahi Main Ne || 3E ||"
+      "Kari Abhilaash Yahi Main Ne || 3 ||"
     ],
     [
-      "Kahe Teun Sun Din Dayaalu, Mohi Milaao Sant Kripaalu.",
+      "Kahe Teun Sun Deen Dayaalu, Mohi Milaao Sant Kripaalu.",
       "Yah Nij Aas Kahi Main Ne || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 312,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 188",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

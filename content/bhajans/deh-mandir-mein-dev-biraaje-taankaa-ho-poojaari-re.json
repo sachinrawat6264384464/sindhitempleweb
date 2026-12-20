@@ -1,0 +1,78 @@
+{
+  "id": "bhajan-0778",
+  "slug": "deh-mandir-mein-dev-biraaje-taankaa-ho-poojaari-re",
+  "categoryId": "raag-pilaa",
+  "categoryName": "राग पीला",
+  "romanCategoryName": "Raag Pilaa",
+  "title": "देह मन्दिर में देव बिराजे, तांका हो पूजारी रे",
+  "romanTitle": "Deh Mandir Mein Dev Biraaje, Taankaa Ho Poojaari Re",
+  "firstLine": "Deh Mandir Mein Dev Biraaje, Taankaa Ho Poojaari Re (Tek).",
+  "heading": "।। राग पीला भजन ।। ५८ ।। ७८०",
+  "tek": [
+    "देह मन्दिर में देव बिराजे, तांका हो पूजारी रे ॥टेक ॥"
+  ],
+  "romanTek": [
+    "Deh Mandir Mein Dev Biraaje, Taankaa Ho Poojaari Re (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "और देव सब जिसको पूजत, जान सर्व से भारी रे ।",
+        "उसी देव के पूजन बिन कब , मुक्ति न होय तुम्हारी रे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Aur Dev Sab Jisko Poojat, Jaan Sarv Se Bhaari Re.",
+        "Usi Dev Ke Poojan Bin Kab, Mukti Na Hoy Tumhaari Re || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पूजन की विधि गुरु से लेकर, पूजो तिहं हरवारी रे ।",
+        "कहे टेऊँ तिहं पूजन करके, तोड़ो जम की जारी रे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Poojan Ki Vidhi Guru Se Lekar, Poojo Tihan Harvaari Re.",
+        "Kahe Teun Tihan Poojan Karke, Toro Jam Ki Jaari Re || 2 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "और देव सब जिसको पूजत, जान सर्व से भारी रे ।",
+      "उसी देव के पूजन बिन कब , मुक्ति न होय तुम्हारी रे ॥१ ॥"
+    ],
+    [
+      "पूजन की विधि गुरु से लेकर, पूजो तिहं हरवारी रे ।",
+      "कहे टेऊँ तिहं पूजन करके, तोड़ो जम की जारी रे ॥२ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aur Dev Sab Jisko Poojat, Jaan Sarv Se Bhaari Re.",
+      "Usi Dev Ke Poojan Bin Kab, Mukti Na Hoy Tumhaari Re || 1 ||"
+    ],
+    [
+      "Poojan Ki Vidhi Guru Se Lekar, Poojo Tihan Harvaari Re.",
+      "Kahe Teun Tihan Poojan Karke, Toro Jam Ki Jaari Re || 2 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "देह मन्दिर में देव बिराजे, तांका हो पूजारी रे",
+    "Deh Mandir Mein Dev Biraaje, Taankaa Ho Poojaari Re",
+    "राग पीला भजन 57",
+    "Raag Pilaa Bhajan 57"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pilaa",
+    "bhajan"
+  ],
+  "displayOrder": 57,
+  "overallOrder": 778,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 411",
+  "updatedAt": "2026-12-20"
+}

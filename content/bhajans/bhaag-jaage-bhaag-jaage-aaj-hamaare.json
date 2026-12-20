@@ -22,12 +22,12 @@
     {
       "verseNumber": 1,
       "lines": [
-        "सनतों का दर्शन सुखदाई, वेद ने जिसकी महिमा गाई ।",
+        "सन्तों का दर्शन सुखदाई, वेद ने जिसकी महिमा गाई ।",
         "दूख दर्द निवारे, ओ प्रीतम, करत सुखारे ॥१ ॥"
       ],
       "romanLines": [
         "Santon Kaa Darshan Sukhdaai, Ved Ne Jiski Mahimaa Gaai.",
-        "Dukh Dard Nivaare, O Pritam, Karat Sukhaare || 1 ||"
+        "Dukh Dard Nivaare, O Preetam, Karat Sukhaare || 1 ||"
       ]
     },
     {
@@ -37,8 +37,8 @@
         "अखण्ड ज्ञान उचारे, ओ प्रीतम, भ्रम निवारे ॥२ ॥"
       ],
       "romanLines": [
-        "Sant Jagat Men Gyaan Ke Daate, Raam Rang Men Nishdin Raate.",
-        "Akhand Gyaan Uchaare, O Pritam, Bhram Nivaare || 2 ||"
+        "Sant Jagat Mein Gyaan Ke Daate, Raam Rang Mein Nishdin Raate.",
+        "Akhand Gyaan Uchaare, O Preetam, Bhram Nivaare || 2 ||"
       ]
     },
     {
@@ -49,13 +49,13 @@
       ],
       "romanLines": [
         "Sant Vachan Moti Sam Jaano, Kahe Teun Chun Hriday Aano.",
-        "Paao Bhakti Bhandaare, O Pritam, Mukti Dvaar || 3 ||"
+        "Paao Bhakti Bhandaare, O Preetam, Mukti Dvaar || 3 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "सनतों का दर्शन सुखदाई, वेद ने जिसकी महिमा गाई ।",
+      "सन्तों का दर्शन सुखदाई, वेद ने जिसकी महिमा गाई ।",
       "दूख दर्द निवारे, ओ प्रीतम, करत सुखारे ॥१ ॥"
     ],
     [
@@ -70,15 +70,15 @@
   "romanLyrics": [
     [
       "Santon Kaa Darshan Sukhdaai, Ved Ne Jiski Mahimaa Gaai.",
-      "Dukh Dard Nivaare, O Pritam, Karat Sukhaare || 1 ||"
+      "Dukh Dard Nivaare, O Preetam, Karat Sukhaare || 1 ||"
     ],
     [
-      "Sant Jagat Men Gyaan Ke Daate, Raam Rang Men Nishdin Raate.",
-      "Akhand Gyaan Uchaare, O Pritam, Bhram Nivaare || 2 ||"
+      "Sant Jagat Mein Gyaan Ke Daate, Raam Rang Mein Nishdin Raate.",
+      "Akhand Gyaan Uchaare, O Preetam, Bhram Nivaare || 2 ||"
     ],
     [
       "Sant Vachan Moti Sam Jaano, Kahe Teun Chun Hriday Aano.",
-      "Paao Bhakti Bhandaare, O Pritam, Mukti Dvaar || 3 ||"
+      "Paao Bhakti Bhandaare, O Preetam, Mukti Dvaar || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -97,5 +97,5 @@
   "overallOrder": 664,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 354",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

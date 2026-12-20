@@ -1,0 +1,134 @@
+{
+  "id": "bhajan-0139",
+  "slug": "re-man-mere-chhor-mamat-ko-jhoothaa-yah-sansaar-hai",
+  "categoryId": "raag-aasaa",
+  "categoryName": "राग आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "रे मन मेरे छोड़ ममत को, झूठा यह संसार है",
+  "romanTitle": "Re Man Mere Chhor Mamat Ko, Jhoothaa Yah Sansaar Hai",
+  "firstLine": "Re Man Mere Chhor Mamat Ko, Jhoothaa Yah Sansaar Hai.",
+  "heading": "।। राग आसा भजन ।। ७७ ।। १३९।।",
+  "tek": [
+    "रे मन मेरे छोड़ ममत को, झूठा यह संसार है ।",
+    "जैसे पानी मारूथल का, तैसे जगत असार है ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Re Man Mere Chhor Mamat Ko, Jhoothaa Yah Sansaar Hai.",
+    "Jaise Paani Maaroothal Kaa, Taise Jagat Asaar Hai (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "थोड़ा सा जब हो प्रकाशा, थोड़ा सा अंधकार हो ।",
+        "प्रत्यक्ष हो ना रूप रज्जू का, वृत्ती इदमाकार हो ।",
+        "भ्रम सर्प का तबहीं पड़ता, ज्ञानियों का वीचार है ॥१ ॥"
+      ],
+      "romanLines": [
+        "Thoraa Saa Jab Ho Prakaashaa, Thoraa Saa Andhkaar Ho.",
+        "Pratyaksh Ho Naa Roop Rajju Kaa, Vritti Idmaakaar Ho.",
+        "Bhram Sarp Kaa Tabhin Partaa, Gyaaniyon Kaa Veechaar Hai || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "वृत्ती में आरूढ़ स्वामी, अविद्या है तिस पास में ।",
+        "जानत ना जब वृत्ति रज्जू को, क्षोभ होत है तास में ।",
+        "तब अहि भासत ज्ञान समेता, साक्षी भ्रम निवार है ॥२ ॥"
+      ],
+      "romanLines": [
+        "Vritti Mein Aarurh Svaami, Avidyaa Hai Tis Paas Mein.",
+        "Jaanat Naa Jab Vritti Rajju Ko, Kshobh Hot Hai Taas Mein.",
+        "Tab Ahi Bhaasat Gyaan Sametaa, Saakshi Bhram Nivaar Hai || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अविद्या का परिणाम जगत यह, चेतन से विपरीत है ।",
+        "नाम रूप जग मिधथ्या सारा, भासत मध्य में मीत है ।",
+        "प्रातीभासिक सत्ता जगत की, पल पल पलटनहार है ॥३ ॥"
+      ],
+      "romanLines": [
+        "Avidyaa Kaa Parinaam Jagat Yah, Chetan Se Vipreet Hai.",
+        "Naam Roop Jag Midhathyaa Saaraa, Bhaasat Madhya Mein Meet Hai.",
+        "Praateebhaasik Sattaa Jagat Ki, Pal Pal Paltanhaar Hai || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जांके जाने से जग नासे, बिन जाने प्रतीति हो ।",
+        "कहे टेऊँ सो जाने तिसको, जांकी गुरु में प्रीति हो ।",
+        "गुरु कृपा से ब्रह्म पछानो, जग का जो आधार है ॥४ ॥"
+      ],
+      "romanLines": [
+        "Jaanke Jaane Se Jag Naase, Bin Jaane Prateeti Ho.",
+        "Kahe Teun So Jaane Tisko, Jaanki Guru Mein Preeti Ho.",
+        "Guru Kripaa Se Brahm Pachhaano, Jag Kaa Jo Aadhaar Hai || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "थोड़ा सा जब हो प्रकाशा, थोड़ा सा अंधकार हो ।",
+      "प्रत्यक्ष हो ना रूप रज्जू का, वृत्ती इदमाकार हो ।",
+      "भ्रम सर्प का तबहीं पड़ता, ज्ञानियों का वीचार है ॥१ ॥"
+    ],
+    [
+      "वृत्ती में आरूढ़ स्वामी, अविद्या है तिस पास में ।",
+      "जानत ना जब वृत्ति रज्जू को, क्षोभ होत है तास में ।",
+      "तब अहि भासत ज्ञान समेता, साक्षी भ्रम निवार है ॥२ ॥"
+    ],
+    [
+      "अविद्या का परिणाम जगत यह, चेतन से विपरीत है ।",
+      "नाम रूप जग मिधथ्या सारा, भासत मध्य में मीत है ।",
+      "प्रातीभासिक सत्ता जगत की, पल पल पलटनहार है ॥३ ॥"
+    ],
+    [
+      "जांके जाने से जग नासे, बिन जाने प्रतीति हो ।",
+      "कहे टेऊँ सो जाने तिसको, जांकी गुरु में प्रीति हो ।",
+      "गुरु कृपा से ब्रह्म पछानो, जग का जो आधार है ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Thoraa Saa Jab Ho Prakaashaa, Thoraa Saa Andhkaar Ho.",
+      "Pratyaksh Ho Naa Roop Rajju Kaa, Vritti Idmaakaar Ho.",
+      "Bhram Sarp Kaa Tabhin Partaa, Gyaaniyon Kaa Veechaar Hai || 1 ||"
+    ],
+    [
+      "Vritti Mein Aarurh Svaami, Avidyaa Hai Tis Paas Mein.",
+      "Jaanat Naa Jab Vritti Rajju Ko, Kshobh Hot Hai Taas Mein.",
+      "Tab Ahi Bhaasat Gyaan Sametaa, Saakshi Bhram Nivaar Hai || 2 ||"
+    ],
+    [
+      "Avidyaa Kaa Parinaam Jagat Yah, Chetan Se Vipreet Hai.",
+      "Naam Roop Jag Midhathyaa Saaraa, Bhaasat Madhya Mein Meet Hai.",
+      "Praateebhaasik Sattaa Jagat Ki, Pal Pal Paltanhaar Hai || 3 ||"
+    ],
+    [
+      "Jaanke Jaane Se Jag Naase, Bin Jaane Prateeti Ho.",
+      "Kahe Teun So Jaane Tisko, Jaanki Guru Mein Preeti Ho.",
+      "Guru Kripaa Se Brahm Pachhaano, Jag Kaa Jo Aadhaar Hai || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "रे मन मेरे छोड़ ममत को, झूठा यह संसार है",
+    "Re Man Mere Chhor Mamat Ko, Jhoothaa Yah Sansaar Hai",
+    "राग आसा भजन 77",
+    "Raag Aasaa Bhajan 77"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-aasaa",
+    "bhajan"
+  ],
+  "displayOrder": 77,
+  "overallOrder": 139,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 96",
+  "updatedAt": "2026-12-20"
+}

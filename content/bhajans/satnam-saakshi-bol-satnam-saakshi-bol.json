@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0006",
+  "slug": "satnam-saakshi-bol-satnam-saakshi-bol",
+  "categoryId": "raag-bhairav",
+  "categoryName": "राग भैरव",
+  "romanCategoryName": "Raag Bhairav",
+  "title": "सत्नाम साक्षी बोल, सत्नाम साक्षी बोल",
+  "romanTitle": "Satnam Saakshi Bol, Satnam Saakshi Bol",
+  "firstLine": "Satnam Saakshi Bol, Satnam Saakshi Bol (Tek).",
+  "heading": "।। राग भैरव भजन ।। ६ ।॥।",
+  "tek": [
+    "सत्नाम साक्षी बोल, सत्नाम साक्षी बोल ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Satnam Saakshi Bol, Satnam Saakshi Bol (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत् सत्य है नाम जिसी का वेद पुराण यों गावे ।",
+        "साक्षी सबका साक्षी होके सबहीं बात जनावे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Sat Satya Hai Naam Jisi Kaa Ved Puraan Yon Gaave.",
+        "Saakshi Sabkaa Saakshi Hoke Sabhin Baat Janaave || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "साक्षी ब्रह्मा स्वरूप एक है इसमें भेद न कोई ।",
+        "भेद लखे सो मूर्ख जानो तांकी मुक्ति न होई ॥२ ॥"
+      ],
+      "romanLines": [
+        "Saakshi Brahmaa Svaroop Ek Hai Ismen Bhed Na Koi.",
+        "Bhed Lakhe So Moorkh Jaano Taanki Mukti Na Hoi || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्नाम साक्षी जो जन सुमरे सर्वानन्द सो पावे ।",
+        "प्रेम प्रीति से जो आराधे सहज मुक्ति हो जावे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Satnam Saakshi Jo Jan Sumre Sarvaanand So Paave.",
+        "Prem Preeti Se Jo Aaraadhe Sahaj Mukti Ho Jaave || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहता टेऊँ हरि कृपा से यह मन्तर मैं पाया ।",
+        "जीवों के निस्तारन कारन घर घर में फैलाया ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahtaa Teun Hari Kripaa Se Yah Mantar Main Paayaa.",
+        "Jeevon Ke Nistaaran Kaaran Ghar Ghar Mein Phailaayaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत् सत्य है नाम जिसी का वेद पुराण यों गावे ।",
+      "साक्षी सबका साक्षी होके सबहीं बात जनावे ॥१ ॥"
+    ],
+    [
+      "साक्षी ब्रह्मा स्वरूप एक है इसमें भेद न कोई ।",
+      "भेद लखे सो मूर्ख जानो तांकी मुक्ति न होई ॥२ ॥"
+    ],
+    [
+      "सत्नाम साक्षी जो जन सुमरे सर्वानन्द सो पावे ।",
+      "प्रेम प्रीति से जो आराधे सहज मुक्ति हो जावे ॥३ ॥"
+    ],
+    [
+      "कहता टेऊँ हरि कृपा से यह मन्तर मैं पाया ।",
+      "जीवों के निस्तारन कारन घर घर में फैलाया ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sat Satya Hai Naam Jisi Kaa Ved Puraan Yon Gaave.",
+      "Saakshi Sabkaa Saakshi Hoke Sabhin Baat Janaave || 1 ||"
+    ],
+    [
+      "Saakshi Brahmaa Svaroop Ek Hai Ismen Bhed Na Koi.",
+      "Bhed Lakhe So Moorkh Jaano Taanki Mukti Na Hoi || 2 ||"
+    ],
+    [
+      "Satnam Saakshi Jo Jan Sumre Sarvaanand So Paave.",
+      "Prem Preeti Se Jo Aaraadhe Sahaj Mukti Ho Jaave || 3 ||"
+    ],
+    [
+      "Kahtaa Teun Hari Kripaa Se Yah Mantar Main Paayaa.",
+      "Jeevon Ke Nistaaran Kaaran Ghar Ghar Mein Phailaayaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सत्नाम साक्षी बोल, सत्नाम साक्षी बोल",
+    "Satnam Saakshi Bol, Satnam Saakshi Bol",
+    "राग भैरव भजन 6",
+    "Raag Bhairav Bhajan 6"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-bhairav",
+    "bhajan"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 6,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 28",
+  "updatedAt": "2026-12-20"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "bhajan-0449",
+  "slug": "sunle-saachi-baat-kahoon-tum-amar-lok-ke-vaasi-hai",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "सुनले साची बात कहूं तुम, अमर लोक के वासी है",
+  "romanTitle": "Sunle Saachi Baat Kahoon Tum, Amar Lok Ke Vaasi Hai",
+  "firstLine": "Sunle Saachi Baat Kahoon Tum, Amar Lok Ke Vaasi Hai (Tek).",
+  "heading": "।। राग तिलंग भजन ।। ८६ ।। ४५०।।",
+  "tek": [
+    "सुनले साची बात कहूं तुम, अमर लोक के वासी है ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Sunle Saachi Baat Kahoon Tum, Amar Lok Ke Vaasi Hai (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भली भान्ति मैं जानत हूँ तुम, चेतन चिद आकाशी है ॥१ ॥"
+      ],
+      "romanLines": [
+        "Bhali Bhaanti Main Jaanat Hoon Tum, Chetan Chid Aakaashi Hai || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "नाम वर्ण नहिं ज़ाति तुम्हारी , तुम तो अज अविनाशी है ॥२ ॥"
+      ],
+      "romanLines": [
+        "Naam Varn Nahin Zaati Tumhaari, Tum To Aj Avinaashi Hai || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अपनी इच्छा से तुम आये, अब क्यों भया उदासी है ॥३ ॥"
+      ],
+      "romanLines": [
+        "Apni Ichchhaa Se Tum Aaye, Ab Kyon Bhayaa Udaasi Hai || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "तुझ में दुख तो रंचक नाहीं, आनन्द की तुम राशी है ॥४ ॥"
+      ],
+      "romanLines": [
+        "Tujh Mein Dukh To Ranchak Naahin, Aanand Ki Tum Raashi Hai || 4 ||"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहे टेऊँ निज रूप पछानो, तुम तो स्वयं प्रकाशी है ॥५ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Nij Roop Pachhaano, Tum To Svayan Prakaashi Hai || 5 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "भली भान्ति मैं जानत हूँ तुम, चेतन चिद आकाशी है ॥१ ॥"
+    ],
+    [
+      "नाम वर्ण नहिं ज़ाति तुम्हारी , तुम तो अज अविनाशी है ॥२ ॥"
+    ],
+    [
+      "अपनी इच्छा से तुम आये, अब क्यों भया उदासी है ॥३ ॥"
+    ],
+    [
+      "तुझ में दुख तो रंचक नाहीं, आनन्द की तुम राशी है ॥४ ॥"
+    ],
+    [
+      "कहे टेऊँ निज रूप पछानो, तुम तो स्वयं प्रकाशी है ॥५ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Bhali Bhaanti Main Jaanat Hoon Tum, Chetan Chid Aakaashi Hai || 1 ||"
+    ],
+    [
+      "Naam Varn Nahin Zaati Tumhaari, Tum To Aj Avinaashi Hai || 2 ||"
+    ],
+    [
+      "Apni Ichchhaa Se Tum Aaye, Ab Kyon Bhayaa Udaasi Hai || 3 ||"
+    ],
+    [
+      "Tujh Mein Dukh To Ranchak Naahin, Aanand Ki Tum Raashi Hai || 4 ||"
+    ],
+    [
+      "Kahe Teun Nij Roop Pachhaano, Tum To Svayan Prakaashi Hai || 5 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सुनले साची बात कहूं तुम, अमर लोक के वासी है",
+    "Sunle Saachi Baat Kahoon Tum, Amar Lok Ke Vaasi Hai",
+    "राग तिलंग भजन 86",
+    "Raag Tilang Bhajan 86"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 86,
+  "overallOrder": 449,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 253",
+  "updatedAt": "2026-12-20"
+}

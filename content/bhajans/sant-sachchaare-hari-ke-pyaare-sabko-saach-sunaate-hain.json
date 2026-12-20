@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Sant Sachchaare Hari Ke Pyaare, Sabko Saach Sunaate Hain.",
-    "Khud Masti Men Mast Vichrate, Govind Ke Gun Gaate Hain (Tek)."
+    "Khud Masti Mein Mast Vicharte, Govind Ke Gun Gaate Hain (Tek)."
   ],
   "verses": [
     {
@@ -24,8 +24,8 @@
         "धीरज धारे तत्व विचारे, सबसे सार उठाते हैं ॥१ ॥"
       ],
       "romanLines": [
-        "Jiv Brahm Kaa Karke Melaa, Akar Kalaa Men Khele Khelaa.",
-        "Dhiraj Dhaare Tatv Vichaare, Sabse Saar Uthaate Hain || 1 ||"
+        "Jeev Brahm Kaa Karke Melaa, Akar Kalaa Mein Khele Khelaa.",
+        "Dheeraj Dhaare Tatva Vichaare, Sabse Saar Uthaate Hain || 1 ||"
       ]
     },
     {
@@ -46,7 +46,7 @@
         "पर उपकारी पर दुखहारी, मार्ग धर्म चलाते हैं ॥३ ॥"
       ],
       "romanLines": [
-        "Nishdin Sukh Dukh Men Sam Rahte, Apnaa Maan Na Kabhun Chahte.",
+        "Nishdin Sukh Dukh Mein Sam Rahte, Apnaa Maan Na Kabhoon Chahte.",
         "Par Upkaari Par Dukhhaari, Maarg Dharm Chalaate Hain || 3 ||"
       ]
     },
@@ -57,8 +57,8 @@
         "छोड़ उपाधी लाइ समाधी, सुख स्वरूप समाते हैं ॥४ ॥"
       ],
       "romanLines": [
-        "Aatam Amrit Ko Nit Pivat, Kahtaa Teun Jug Jug Jivat.",
-        "Chhor Upaadhi Laai Samaadhi, Sukh Svarup Samaate Hain || 4 ||"
+        "Aatam Amrit Ko Nit Peevat, Kahtaa Teun Jug Jug Jeevat.",
+        "Chhor Upaadhi Laai Samaadhi, Sukh Svaroop Samaate Hain || 4 ||"
       ]
     }
   ],
@@ -82,20 +82,20 @@
   ],
   "romanLyrics": [
     [
-      "Jiv Brahm Kaa Karke Melaa, Akar Kalaa Men Khele Khelaa.",
-      "Dhiraj Dhaare Tatv Vichaare, Sabse Saar Uthaate Hain || 1 ||"
+      "Jeev Brahm Kaa Karke Melaa, Akar Kalaa Mein Khele Khelaa.",
+      "Dheeraj Dhaare Tatva Vichaare, Sabse Saar Uthaate Hain || 1 ||"
     ],
     [
       "Hari Anuraagi Sarv Tyaagi, Paanch Vishay Se Ho Vairaagi.",
       "Ekaa Eki Param Viveki, Aatam Dhyaan Lagaate Hain || 2 ||"
     ],
     [
-      "Nishdin Sukh Dukh Men Sam Rahte, Apnaa Maan Na Kabhun Chahte.",
+      "Nishdin Sukh Dukh Mein Sam Rahte, Apnaa Maan Na Kabhoon Chahte.",
       "Par Upkaari Par Dukhhaari, Maarg Dharm Chalaate Hain || 3 ||"
     ],
     [
-      "Aatam Amrit Ko Nit Pivat, Kahtaa Teun Jug Jug Jivat.",
-      "Chhor Upaadhi Laai Samaadhi, Sukh Svarup Samaate Hain || 4 ||"
+      "Aatam Amrit Ko Nit Peevat, Kahtaa Teun Jug Jug Jeevat.",
+      "Chhor Upaadhi Laai Samaadhi, Sukh Svaroop Samaate Hain || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 318,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 191",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

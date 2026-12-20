@@ -22,18 +22,18 @@
         "आप बना गुलज़ार प्यारे, आप वृक्ष बन पँछी बोले ॥१ ॥"
       ],
       "romanLines": [
-        "Aap Bagichaa Aap Kyaari, Aap Bhanvar Ho Karat Guujaari.",
+        "Aap Bageechaa Aap Kyaari, Aap Bhanvar Ho Karat Guujaari.",
         "Aap Banaa Gulzaar Pyaare, Aap Vriksh Ban Panchhi Bole || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "आप बना अज विष्णू शंकर, आप नृप हो प्रजा किड्र ।",
+        "आप बना अज विष्णू शंकर, आप नृप हो प्रजा किंकर ।",
         "आप सगुण साकार प्यारे, आपहिं निर्गुण चेतन चोले ॥२ ॥"
       ],
       "romanLines": [
-        "Aap Banaa Aj Vishnu Shankar, Aap Nrip Ho Prajaa Kidr.",
+        "Aap Banaa Aj Vishnu Shankar, Aap Nrip Ho Prajaa Kinkar.",
         "Aap Sagun Saakaar Pyaare, Aaphin Nirgun Chetan Chole || 2 ||"
       ]
     },
@@ -45,7 +45,7 @@
       ],
       "romanLines": [
         "Aap Madaari Aaphin Baaji, Aaphin Sagli Srishti Saaji.",
-        "Aaphin Dekhnahaar Pyaare, Aap Sthir Hai Aaphin Dole || 3 ||"
+        "Aaphin Dekhanhaar Pyaare, Aap Sthir Hai Aaphin Dole || 3 ||"
       ]
     },
     {
@@ -55,17 +55,8 @@
         "आपदहिं ज्ञान भण्डार प्यारे, आप आज्ञानी भ्रमे भोले ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Jis Guru Samjhaayaa, Hari Rang Men Tis Darshan Paayaa.",
-        "Aapdahin Gyaan Bhandaar Pyaare, Aap Aajnyaani Bhrame Bhole || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "बाज"
-      ],
-      "romanLines": [
-        "Baaj"
+        "Kahe Teun Jis Guru Samjhaayaa, Hari Rang Mein Tis Darshan Paayaa.",
+        "Aapadhin Gyaan Bhandaar Pyaare, Aap Aagyaani Bhrame Bhole || 4 ||"
       ]
     }
   ],
@@ -75,7 +66,7 @@
       "आप बना गुलज़ार प्यारे, आप वृक्ष बन पँछी बोले ॥१ ॥"
     ],
     [
-      "आप बना अज विष्णू शंकर, आप नृप हो प्रजा किड्र ।",
+      "आप बना अज विष्णू शंकर, आप नृप हो प्रजा किंकर ।",
       "आप सगुण साकार प्यारे, आपहिं निर्गुण चेतन चोले ॥२ ॥"
     ],
     [
@@ -85,30 +76,24 @@
     [
       "कहे टेऊँ जिस गुरु समझाया, हरि रंग में तिस दर्शन पाया ।",
       "आपदहिं ज्ञान भण्डार प्यारे, आप आज्ञानी भ्रमे भोले ॥४ ॥"
-    ],
-    [
-      "बाज"
     ]
   ],
   "romanLyrics": [
     [
-      "Aap Bagichaa Aap Kyaari, Aap Bhanvar Ho Karat Guujaari.",
+      "Aap Bageechaa Aap Kyaari, Aap Bhanvar Ho Karat Guujaari.",
       "Aap Banaa Gulzaar Pyaare, Aap Vriksh Ban Panchhi Bole || 1 ||"
     ],
     [
-      "Aap Banaa Aj Vishnu Shankar, Aap Nrip Ho Prajaa Kidr.",
+      "Aap Banaa Aj Vishnu Shankar, Aap Nrip Ho Prajaa Kinkar.",
       "Aap Sagun Saakaar Pyaare, Aaphin Nirgun Chetan Chole || 2 ||"
     ],
     [
       "Aap Madaari Aaphin Baaji, Aaphin Sagli Srishti Saaji.",
-      "Aaphin Dekhnahaar Pyaare, Aap Sthir Hai Aaphin Dole || 3 ||"
+      "Aaphin Dekhanhaar Pyaare, Aap Sthir Hai Aaphin Dole || 3 ||"
     ],
     [
-      "Kahe Teun Jis Guru Samjhaayaa, Hari Rang Men Tis Darshan Paayaa.",
-      "Aapdahin Gyaan Bhandaar Pyaare, Aap Aajnyaani Bhrame Bhole || 4 ||"
-    ],
-    [
-      "Baaj"
+      "Kahe Teun Jis Guru Samjhaayaa, Hari Rang Mein Tis Darshan Paayaa.",
+      "Aapadhin Gyaan Bhandaar Pyaare, Aap Aagyaani Bhrame Bhole || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 162,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 110",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

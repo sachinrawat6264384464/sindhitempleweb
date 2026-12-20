@@ -4,15 +4,15 @@
   "categoryId": "raag-pilaa",
   "categoryName": "राग पीला",
   "romanCategoryName": "Raag Pilaa",
-  "title": "सत्‌गुरु मेरा सत्‌गुरु मेरा, सत्‌गुरु मेरा बेड़ा तारो",
-  "romanTitle": "Sat‌Guru Meraa Sat‌Guru Meraa, Sat‌Guru Meraa Beraa Taaro",
-  "firstLine": "Sat‌Guru Meraa Sat‌Guru Meraa, Sat‌Guru Meraa Beraa Taaro (Tek).",
+  "title": "सत्गुरु मेरा सत्गुरु मेरा, सत्गुरु मेरा बेड़ा तारो",
+  "romanTitle": "Satguru Meraa Satguru Meraa, Satguru Meraa Beraa Taaro",
+  "firstLine": "Satguru Meraa Satguru Meraa, Satguru Meraa Beraa Taaro (Tek).",
   "heading": "।। राग पीला भजन ॥। ५२ ॥। ७७४।।",
   "tek": [
-    "सत्‌गुरु मेरा सत्‌गुरु मेरा, सत्‌गुरु मेरा बेड़ा तारो ॥ टेक ॥"
+    "सत्गुरु मेरा सत्गुरु मेरा, सत्गुरु मेरा बेड़ा तारो ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sat‌Guru Meraa Sat‌Guru Meraa, Sat‌Guru Meraa Beraa Taaro (Tek)."
+    "Satguru Meraa Satguru Meraa, Satguru Meraa Beraa Taaro (Tek)."
   ],
   "verses": [
     {
@@ -23,28 +23,28 @@
       ],
       "romanLines": [
         "Baap Na Maai Bhain Na Bhaai, Tum Bin Meraa Ko Na Sahaai.",
-        "Tunhi Taataa Tunhi Maataa, Tunhi Daataa Devan Haaro || 1 ||"
+        "Toonhi Taataa Toonhi Maataa, Toonhi Daataa Devan Haaro || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "तुम हो सत्‌गुरु दीन दयाला, हरदम मेरा हो रखपाला ।",
+        "तुम हो सत्गुरु दीन दयाला, हरदम मेरा हो रखपाला ।",
         "हे कृपाला करो निहाला, काट जंजाला भव दुख भारो ॥२ ॥"
       ],
       "romanLines": [
-        "Tum Ho Sat‌Guru Din Dayaalaa, Hardam Meraa Ho Rakhpaalaa.",
+        "Tum Ho Satguru Deen Dayaalaa, Hardam Meraa Ho Rakhpaalaa.",
         "He Kripaalaa Karo Nihaalaa, Kaat Janjaalaa Bhav Dukh Bhaaro || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "कहे टेऊँ यह अरज़ हमारा, सत्‌गुरु मांगूं दरस तुम्हारा ।",
+        "कहे टेऊँ यह अरज़ हमारा, सत्गुरु मांगूं दरस तुम्हारा ।",
         "दरस दिखाए ज्ञान सुनाए, पाप मिटाए मोहि सुधारों ॥३ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Yah Araz Hamaaraa, Sat‌Guru Maangun Daras Tumhaaraa.",
+        "Kahe Teun Yah Araz Hamaaraa, Satguru Maangoon Daras Tumhaaraa.",
         "Daras Dikhaae Gyaan Sunaae, Paap Mitaae Mohi Sudhaaron || 3 ||"
       ]
     }
@@ -55,31 +55,31 @@
       "तूंही ताता तूंही माता, तूंही दाता देवन हारो ॥१ ॥"
     ],
     [
-      "तुम हो सत्‌गुरु दीन दयाला, हरदम मेरा हो रखपाला ।",
+      "तुम हो सत्गुरु दीन दयाला, हरदम मेरा हो रखपाला ।",
       "हे कृपाला करो निहाला, काट जंजाला भव दुख भारो ॥२ ॥"
     ],
     [
-      "कहे टेऊँ यह अरज़ हमारा, सत्‌गुरु मांगूं दरस तुम्हारा ।",
+      "कहे टेऊँ यह अरज़ हमारा, सत्गुरु मांगूं दरस तुम्हारा ।",
       "दरस दिखाए ज्ञान सुनाए, पाप मिटाए मोहि सुधारों ॥३ ॥"
     ]
   ],
   "romanLyrics": [
     [
       "Baap Na Maai Bhain Na Bhaai, Tum Bin Meraa Ko Na Sahaai.",
-      "Tunhi Taataa Tunhi Maataa, Tunhi Daataa Devan Haaro || 1 ||"
+      "Toonhi Taataa Toonhi Maataa, Toonhi Daataa Devan Haaro || 1 ||"
     ],
     [
-      "Tum Ho Sat‌Guru Din Dayaalaa, Hardam Meraa Ho Rakhpaalaa.",
+      "Tum Ho Satguru Deen Dayaalaa, Hardam Meraa Ho Rakhpaalaa.",
       "He Kripaalaa Karo Nihaalaa, Kaat Janjaalaa Bhav Dukh Bhaaro || 2 ||"
     ],
     [
-      "Kahe Teun Yah Araz Hamaaraa, Sat‌Guru Maangun Daras Tumhaaraa.",
+      "Kahe Teun Yah Araz Hamaaraa, Satguru Maangoon Daras Tumhaaraa.",
       "Daras Dikhaae Gyaan Sunaae, Paap Mitaae Mohi Sudhaaron || 3 ||"
     ]
   ],
   "alternateSpellings": [
-    "सत्‌गुरु मेरा सत्‌गुरु मेरा, सत्‌गुरु मेरा बेड़ा तारो",
-    "Sat‌Guru Meraa Sat‌Guru Meraa, Sat‌Guru Meraa Beraa Taaro",
+    "सत्गुरु मेरा सत्गुरु मेरा, सत्गुरु मेरा बेड़ा तारो",
+    "Satguru Meraa Satguru Meraa, Satguru Meraa Beraa Taaro",
     "राग पीला भजन 51",
     "Raag Pilaa Bhajan 51"
   ],
@@ -93,5 +93,5 @@
   "overallOrder": 772,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 409",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

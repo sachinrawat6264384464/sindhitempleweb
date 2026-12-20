@@ -29,7 +29,7 @@
       ],
       "romanLines": [
         "Adbhut Vriksh Anokhaa Jaamen Chhoti Moti Shaakh Ghani.",
-        "Mul Gagan Hai Jaanki Tahni Idhar Udhar Bahu Laakh Tani.",
+        "Mool Gagan Hai Jaanki Tahni Idhar Udhar Bahu Laakh Tani.",
         "Taanke Meve Bahut Rasaale Khaavat Kshudhaa Khaak Bani.",
         "Aise Taruvar Ki Chhaayaa Ko Chaahat Dev Udaar Ji || 1 ||"
       ]
@@ -38,15 +38,15 @@
       "verseNumber": 2,
       "lines": [
         "एक भवन दो सुरभी देखी इक छोटी इक आली है ।",
-        "छोटी का रड् धवल मनोहर मोटी रंग की काली है ।",
+        "छोटी का रंग धवल मनोहर मोटी रंग की काली है ।",
         "छोटी का हैदूध रसीला पीवत उत्तम मराली है ।",
         "दूध बड़ी का पीवन वाला श्रमत बारम्बार जी ॥२ ॥"
       ],
       "romanLines": [
         "Ek Bhavan Do Surbhi Dekhi Ik Chhoti Ik Aali Hai.",
-        "Chhoti Kaa Rad Dhaval Manohar Moti Rang Ki Kaali Hai.",
-        "Chhoti Kaa Haidudh Rasilaa Pivat Uttam Maraali Hai.",
-        "Dudh Bari Kaa Pivan Vaalaa Shramat Baarambaar Ji || 2 ||"
+        "Chhoti Kaa Rang Dhaval Manohar Moti Rang Ki Kaali Hai.",
+        "Chhoti Kaa Haidoodh Raseelaa Peevat Uttam Maraali Hai.",
+        "Doodh Bari Kaa Peevan Vaalaa Shramat Baarambaar Ji || 2 ||"
       ]
     },
     {
@@ -55,13 +55,13 @@
         "पुरुष अरूपी सुन्न से गिरिया नभपुत्री तां झपट लिया ।",
         "चतुर भांति के वस्तर पहने एक एक ने ताहिं दिया ।",
         "पीछे बन गये रूप अनेका देख देख खुश होय जिया ।",
-        "ब्रह्म पुत्र वह पुरुष बताकर दिखलाया निज सार जी ॥ ३े ॥"
+        "ब्रह्म पुत्र वह पुरुष बताकर दिखलाया निज सार जी ॥३ ॥"
       ],
       "romanLines": [
-        "Purush Arupi Sunn Se Giriyaa Nabhputri Taan Jhapat Liyaa.",
+        "Purush Aroopi Sunn Se Giriyaa Nabhputri Taan Jhapat Liyaa.",
         "Chatur Bhaanti Ke Vastar Pahne Ek Ek Ne Taahin Diyaa.",
-        "Pichhe Ban Gaye Rup Anekaa Dekh Dekh Khush Hoy Jiyaa.",
-        "Brahm Putr Vah Purush Bataakar Dikhlaayaa Nij Saar Ji || 3E ||"
+        "Peechhe Ban Gaye Roop Anekaa Dekh Dekh Khush Hoy Jiyaa.",
+        "Brahm Putra Vah Purush Bataakar Dikhlaayaa Nij Saar Ji || 3 ||"
       ]
     },
     {
@@ -73,10 +73,10 @@
         "कहे टेऊँ सो नागा होवे गुरु कृपा जिहूँ धार जी ॥४ ॥"
       ],
       "romanLines": [
-        "Ek Mahal Ati Adbhut Unchaa Nain Binaa So Drishti Pare.",
+        "Ek Mahal Ati Adbhut Oonchaa Nain Binaa So Drishti Pare.",
         "Kaise Baniyaa Kishin Banaayaa Ant Na Aavat Ved Rare.",
-        "Bhitar Jaave Laut Na Aave Naagaa Ko Pravesh Kare.",
-        "Kahe Teun So Naagaa Hove Guru Kripaa Jihun Dhaar Ji || 4 ||"
+        "Bheetar Jaave Laut Na Aave Naagaa Ko Pravesh Kare.",
+        "Kahe Teun So Naagaa Hove Guru Kripaa Jihoon Dhaar Ji || 4 ||"
       ]
     }
   ],
@@ -89,7 +89,7 @@
     ],
     [
       "एक भवन दो सुरभी देखी इक छोटी इक आली है ।",
-      "छोटी का रड् धवल मनोहर मोटी रंग की काली है ।",
+      "छोटी का रंग धवल मनोहर मोटी रंग की काली है ।",
       "छोटी का हैदूध रसीला पीवत उत्तम मराली है ।",
       "दूध बड़ी का पीवन वाला श्रमत बारम्बार जी ॥२ ॥"
     ],
@@ -97,7 +97,7 @@
       "पुरुष अरूपी सुन्न से गिरिया नभपुत्री तां झपट लिया ।",
       "चतुर भांति के वस्तर पहने एक एक ने ताहिं दिया ।",
       "पीछे बन गये रूप अनेका देख देख खुश होय जिया ।",
-      "ब्रह्म पुत्र वह पुरुष बताकर दिखलाया निज सार जी ॥ ३े ॥"
+      "ब्रह्म पुत्र वह पुरुष बताकर दिखलाया निज सार जी ॥३ ॥"
     ],
     [
       "एक महल अति अदभुत ऊँचा नैन बिना सो दृष्टि पड़े ।",
@@ -109,27 +109,27 @@
   "romanLyrics": [
     [
       "Adbhut Vriksh Anokhaa Jaamen Chhoti Moti Shaakh Ghani.",
-      "Mul Gagan Hai Jaanki Tahni Idhar Udhar Bahu Laakh Tani.",
+      "Mool Gagan Hai Jaanki Tahni Idhar Udhar Bahu Laakh Tani.",
       "Taanke Meve Bahut Rasaale Khaavat Kshudhaa Khaak Bani.",
       "Aise Taruvar Ki Chhaayaa Ko Chaahat Dev Udaar Ji || 1 ||"
     ],
     [
       "Ek Bhavan Do Surbhi Dekhi Ik Chhoti Ik Aali Hai.",
-      "Chhoti Kaa Rad Dhaval Manohar Moti Rang Ki Kaali Hai.",
-      "Chhoti Kaa Haidudh Rasilaa Pivat Uttam Maraali Hai.",
-      "Dudh Bari Kaa Pivan Vaalaa Shramat Baarambaar Ji || 2 ||"
+      "Chhoti Kaa Rang Dhaval Manohar Moti Rang Ki Kaali Hai.",
+      "Chhoti Kaa Haidoodh Raseelaa Peevat Uttam Maraali Hai.",
+      "Doodh Bari Kaa Peevan Vaalaa Shramat Baarambaar Ji || 2 ||"
     ],
     [
-      "Purush Arupi Sunn Se Giriyaa Nabhputri Taan Jhapat Liyaa.",
+      "Purush Aroopi Sunn Se Giriyaa Nabhputri Taan Jhapat Liyaa.",
       "Chatur Bhaanti Ke Vastar Pahne Ek Ek Ne Taahin Diyaa.",
-      "Pichhe Ban Gaye Rup Anekaa Dekh Dekh Khush Hoy Jiyaa.",
-      "Brahm Putr Vah Purush Bataakar Dikhlaayaa Nij Saar Ji || 3E ||"
+      "Peechhe Ban Gaye Roop Anekaa Dekh Dekh Khush Hoy Jiyaa.",
+      "Brahm Putra Vah Purush Bataakar Dikhlaayaa Nij Saar Ji || 3 ||"
     ],
     [
-      "Ek Mahal Ati Adbhut Unchaa Nain Binaa So Drishti Pare.",
+      "Ek Mahal Ati Adbhut Oonchaa Nain Binaa So Drishti Pare.",
       "Kaise Baniyaa Kishin Banaayaa Ant Na Aavat Ved Rare.",
-      "Bhitar Jaave Laut Na Aave Naagaa Ko Pravesh Kare.",
-      "Kahe Teun So Naagaa Hove Guru Kripaa Jihun Dhaar Ji || 4 ||"
+      "Bheetar Jaave Laut Na Aave Naagaa Ko Pravesh Kare.",
+      "Kahe Teun So Naagaa Hove Guru Kripaa Jihoon Dhaar Ji || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -148,5 +148,5 @@
   "overallOrder": 142,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 99",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

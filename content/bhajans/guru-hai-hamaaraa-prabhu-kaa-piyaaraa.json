@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Guru Hai Hamaaraa, Prabhu Kaa Piyaaraa.",
-    "Dhare Sis Taan Pag, Karun Main Juhaaraa (Tek)."
+    "Dhare Sees Taan Pag, Karoon Main Juhaaraa (Tek)."
   ],
   "verses": [
     {
@@ -24,7 +24,7 @@
         "कथे ब्रह्म बानी, हरत श्रम सारा ॥१ ॥"
       ],
       "romanLines": [
-        "Jnyaani Dhyaani, Abhay Daan Daani.",
+        "Gyaani Dhyaani, Abhay Daan Daani.",
         "Kathe Brahm Baani, Harat Shram Saaraa || 1 ||"
       ]
     },
@@ -46,8 +46,8 @@
         "करत शिष्य निहालू, लगावत न बारा ॥३ ॥"
       ],
       "romanLines": [
-        "Karunaakar Kripaalu, Dinon Par Dayaalu.",
-        "Karat Shishy Nihaalu, Lagaavat Na Baaraa || 3 ||"
+        "Karunaakar Kripaalu, Deenon Par Dayaalu.",
+        "Karat Shishya Nihaalu, Lagaavat Na Baaraa || 3 ||"
       ]
     },
     {
@@ -57,8 +57,8 @@
         "अनामी अरूपा, अखण्ड है अपारा ॥४ ॥"
       ],
       "romanLines": [
-        "Teun Brahmaa Rupaa, Sadaa Shiv Svarupaa.",
-        "Anaami Arupaa, Akhand Hai Apaaraa || 4 ||"
+        "Teun Brahmaa Roopaa, Sadaa Shiv Svaroopaa.",
+        "Anaami Aroopaa, Akhand Hai Apaaraa || 4 ||"
       ]
     }
   ],
@@ -82,7 +82,7 @@
   ],
   "romanLyrics": [
     [
-      "Jnyaani Dhyaani, Abhay Daan Daani.",
+      "Gyaani Dhyaani, Abhay Daan Daani.",
       "Kathe Brahm Baani, Harat Shram Saaraa || 1 ||"
     ],
     [
@@ -90,12 +90,12 @@
       "Shruti Ke Sujaagi, Rahat Nirvikaaraa || 2 ||"
     ],
     [
-      "Karunaakar Kripaalu, Dinon Par Dayaalu.",
-      "Karat Shishy Nihaalu, Lagaavat Na Baaraa || 3 ||"
+      "Karunaakar Kripaalu, Deenon Par Dayaalu.",
+      "Karat Shishya Nihaalu, Lagaavat Na Baaraa || 3 ||"
     ],
     [
-      "Teun Brahmaa Rupaa, Sadaa Shiv Svarupaa.",
-      "Anaami Arupaa, Akhand Hai Apaaraa || 4 ||"
+      "Teun Brahmaa Roopaa, Sadaa Shiv Svaroopaa.",
+      "Anaami Aroopaa, Akhand Hai Apaaraa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 657,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 350",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,118 @@
+{
+  "id": "bhajan-0523",
+  "slug": "sun-jigyaasu-vachan-hamaaraa",
+  "categoryId": "raag-kohiyaari",
+  "categoryName": "राग कोहियारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "सुन जिज्ञासू वचन हमारा,",
+  "romanTitle": "Sun Jigyaasu Vachan Hamaaraa,",
+  "firstLine": "Sun Jigyaasu Vachan Hamaaraa,",
+  "heading": "।। राग कोह्मारी भजन ।। ४ ।। ५२४।।",
+  "tek": [
+    "सुन जिज्ञासू वचन हमारा,",
+    "जांको खोजत सो तूं प्यारा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Sun Jigyaasu Vachan Hamaaraa,",
+    "Jaanko Khojat So Tu Pyaaraa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "काहे तीर्थ करने जाते, पाप हरन हित गोता खाते ।",
+        "तूं है तीर्थ रूप अपारा ॥१ ॥"
+      ],
+      "romanLines": [
+        "Kaahe Teerth Karne Jaate, Paap Haran Hit Gotaa Khaate.",
+        "Tu Hai Teerth Roop Apaaraa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "काहे भेटत और शिवाला, देह तुम्हारी है शिवशाला ।",
+        "तूं है शंकर देव उदारा ॥२ ॥"
+      ],
+      "romanLines": [
+        "Kaahe Bhetat Aur Shivaalaa, Deh Tumhaari Hai Shivshaalaa.",
+        "Tu Hai Shankar Dev Udaaraa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "काहे जाकर वृन्दावन में, मनमोहन खोजत मन्दिर में ।",
+        "तूं है रास रचावनहारा ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kaahe Jaakar Vrindaavan Mein, Manmohan Khojat Mandir Mein.",
+        "Tu Hai Raas Rachaavanhaaraa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ चित थिर कर लीजे, तत्क्षण अपना दर्शन कीजे ।",
+        "छूटे सबहीं भेद विकारा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Chit Thir Kar Leeje, Tatkshan Apnaa Darshan Keeje.",
+        "Chhoote Sabhin Bhed Vikaaraa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "काहे तीर्थ करने जाते, पाप हरन हित गोता खाते ।",
+      "तूं है तीर्थ रूप अपारा ॥१ ॥"
+    ],
+    [
+      "काहे भेटत और शिवाला, देह तुम्हारी है शिवशाला ।",
+      "तूं है शंकर देव उदारा ॥२ ॥"
+    ],
+    [
+      "काहे जाकर वृन्दावन में, मनमोहन खोजत मन्दिर में ।",
+      "तूं है रास रचावनहारा ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ चित थिर कर लीजे, तत्क्षण अपना दर्शन कीजे ।",
+      "छूटे सबहीं भेद विकारा ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kaahe Teerth Karne Jaate, Paap Haran Hit Gotaa Khaate.",
+      "Tu Hai Teerth Roop Apaaraa || 1 ||"
+    ],
+    [
+      "Kaahe Bhetat Aur Shivaalaa, Deh Tumhaari Hai Shivshaalaa.",
+      "Tu Hai Shankar Dev Udaaraa || 2 ||"
+    ],
+    [
+      "Kaahe Jaakar Vrindaavan Mein, Manmohan Khojat Mandir Mein.",
+      "Tu Hai Raas Rachaavanhaaraa || 3 ||"
+    ],
+    [
+      "Kahe Teun Chit Thir Kar Leeje, Tatkshan Apnaa Darshan Keeje.",
+      "Chhoote Sabhin Bhed Vikaaraa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सुन जिज्ञासू वचन हमारा,",
+    "Sun Jigyaasu Vachan Hamaaraa,",
+    "राग कोहियारी भजन 44",
+    "Raag Kohiyaari Bhajan 44"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-kohiyaari",
+    "bhajan"
+  ],
+  "displayOrder": 44,
+  "overallOrder": 523,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 289",
+  "updatedAt": "2026-12-20"
+}

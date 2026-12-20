@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Meri Laaj Rakho, Prabhu Paij Rakho, Ihvaari.",
-    "Main Aayaa Hun Sharan Tumhaari (Tek)."
+    "Main Aayaa Hoon Sharan Tumhaari (Tek)."
   ],
   "verses": [
     {
@@ -24,7 +24,7 @@
         "किये पाप घने, सके कौन गने, अघहारी ॥१ ॥"
       ],
       "romanLines": [
-        "Shubh Karm Na Main Ko Kinaa, Nahin Naam Tumhaaraa Linaa.",
+        "Shubh Karm Na Main Ko Keenaa, Nahin Naam Tumhaaraa Leenaa.",
         "Kiye Paap Ghane, Sake Kaun Gane, Aghhaari || 1 ||"
       ]
     },
@@ -35,8 +35,8 @@
         "तांसे रक्षा करो, सब विघ्न हरो, भयहारी ॥२ ॥"
       ],
       "romanLines": [
-        "Kalikaal Hai Kathin Karaalaa, Main To Dekh Darat Kripaalaa.",
-        "Taanse Rakshaa Karo, Sab Vighn Haro, Bhayhaari || 2 ||"
+        "Kaleekaal Hai Kathin Karaalaa, Main To Dekh Darat Kripaalaa.",
+        "Taanse Rakshaa Karo, Sab Vighna Haro, Bhayhaari || 2 ||"
       ]
     },
     {
@@ -46,18 +46,18 @@
         "तांसे राखो हमें, पड़ा द्वार तुमें, हितकारी ॥३ ॥"
       ],
       "romanLines": [
-        "Paanch Dushton Ne Mohi Dukhaayaa, Yoni Chauraasi Men Bhramaayaa.",
+        "Paanch Dushton Ne Mohi Dukhaayaa, Yoni Chauraasi Mein Bhramaayaa.",
         "Taanse Raakho Hamen, Paraa Dvaar Tumen, Hitkaari || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ ये अर्ज़ हमारा, सुनो साहिब सत्‌कर्तारा ।",
+        "कहे टेऊँ ये अर्ज़ हमारा, सुनो साहिब सत्कर्तारा ।",
         "देहि भक्ती मुझे, निज मुक्ती मुझे, सुखकारी ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Ye Arz Hamaaraa, Suno Saahib Sat‌Kartaaraa.",
+        "Kahe Teun Ye Arz Hamaaraa, Suno Saahib Satkartaaraa.",
         "Dehi Bhakti Mujhe, Nij Mukti Mujhe, Sukhkaari || 4 ||"
       ]
     }
@@ -76,25 +76,25 @@
       "तांसे राखो हमें, पड़ा द्वार तुमें, हितकारी ॥३ ॥"
     ],
     [
-      "कहे टेऊँ ये अर्ज़ हमारा, सुनो साहिब सत्‌कर्तारा ।",
+      "कहे टेऊँ ये अर्ज़ हमारा, सुनो साहिब सत्कर्तारा ।",
       "देहि भक्ती मुझे, निज मुक्ती मुझे, सुखकारी ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Shubh Karm Na Main Ko Kinaa, Nahin Naam Tumhaaraa Linaa.",
+      "Shubh Karm Na Main Ko Keenaa, Nahin Naam Tumhaaraa Leenaa.",
       "Kiye Paap Ghane, Sake Kaun Gane, Aghhaari || 1 ||"
     ],
     [
-      "Kalikaal Hai Kathin Karaalaa, Main To Dekh Darat Kripaalaa.",
-      "Taanse Rakshaa Karo, Sab Vighn Haro, Bhayhaari || 2 ||"
+      "Kaleekaal Hai Kathin Karaalaa, Main To Dekh Darat Kripaalaa.",
+      "Taanse Rakshaa Karo, Sab Vighna Haro, Bhayhaari || 2 ||"
     ],
     [
-      "Paanch Dushton Ne Mohi Dukhaayaa, Yoni Chauraasi Men Bhramaayaa.",
+      "Paanch Dushton Ne Mohi Dukhaayaa, Yoni Chauraasi Mein Bhramaayaa.",
       "Taanse Raakho Hamen, Paraa Dvaar Tumen, Hitkaari || 3 ||"
     ],
     [
-      "Kahe Teun Ye Arz Hamaaraa, Suno Saahib Sat‌Kartaaraa.",
+      "Kahe Teun Ye Arz Hamaaraa, Suno Saahib Satkartaaraa.",
       "Dehi Bhakti Mujhe, Nij Mukti Mujhe, Sukhkaari || 4 ||"
     ]
   ],
@@ -114,5 +114,5 @@
   "overallOrder": 810,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 430",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

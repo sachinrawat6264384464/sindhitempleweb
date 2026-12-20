@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0754",
+  "slug": "satguru-ki-sadoovaar-pyaare-sev-karo",
+  "categoryId": "raag-pilaa",
+  "categoryName": "राग पीला",
+  "romanCategoryName": "Raag Pilaa",
+  "title": "सत्गुरु की सदूवार प्यारे सेव करो",
+  "romanTitle": "Satguru Ki Sadoovaar Pyaare Sev Karo",
+  "firstLine": "Satguru Ki Sadoovaar Pyaare Sev Karo (Tek).",
+  "heading": "।। राग पीला भजन ।। ३४ ।। ७५६।॥।",
+  "tek": [
+    "सत्गुरु की सदूवार प्यारे सेव करो ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Satguru Ki Sadoovaar Pyaare Sev Karo (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गुरु को हरि की मूरत मानो, मनुष भाव ना तांमें आनो ।",
+        "दोषनि दृष्टि निवार ॥१ ॥"
+      ],
+      "romanLines": [
+        "Guru Ko Hari Ki Moorat Maano, Manush Bhaav Naa Taanmen Aano.",
+        "Doshni Drishti Nivaar || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "गुरु को दण्डवत वन्दना कीजे, सेवा में तन मन धन दीजे ।",
+        "लीजे जन्म सुधार ॥२ ॥"
+      ],
+      "romanLines": [
+        "Guru Ko Dandavat Vandanaa Keeje, Sevaa Mein Tan Man Dhan Deeje.",
+        "Leeje Janm Sudhaar || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "गुरु मन्त्र में मन को लाओ, गुरु चरणों में ध्यान लगाओ ।",
+        "आठों पहर उदार ॥३ ॥"
+      ],
+      "romanLines": [
+        "Guru Mantra Mein Man Ko Laao, Guru Charnon Mein Dhyaan Lagaao.",
+        "Aathon Pahar Udaar || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुरु आज्ञा धरिये, भाव भक्ति से हृदय भरिये ।",
+        "पाओ मोक्ष द्वार ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Guru Aagyaa Dhariye, Bhaav Bhakti Se Hriday Bhariye.",
+        "Paao Moksh Dvaar || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "गुरु को हरि की मूरत मानो, मनुष भाव ना तांमें आनो ।",
+      "दोषनि दृष्टि निवार ॥१ ॥"
+    ],
+    [
+      "गुरु को दण्डवत वन्दना कीजे, सेवा में तन मन धन दीजे ।",
+      "लीजे जन्म सुधार ॥२ ॥"
+    ],
+    [
+      "गुरु मन्त्र में मन को लाओ, गुरु चरणों में ध्यान लगाओ ।",
+      "आठों पहर उदार ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ गुरु आज्ञा धरिये, भाव भक्ति से हृदय भरिये ।",
+      "पाओ मोक्ष द्वार ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Guru Ko Hari Ki Moorat Maano, Manush Bhaav Naa Taanmen Aano.",
+      "Doshni Drishti Nivaar || 1 ||"
+    ],
+    [
+      "Guru Ko Dandavat Vandanaa Keeje, Sevaa Mein Tan Man Dhan Deeje.",
+      "Leeje Janm Sudhaar || 2 ||"
+    ],
+    [
+      "Guru Mantra Mein Man Ko Laao, Guru Charnon Mein Dhyaan Lagaao.",
+      "Aathon Pahar Udaar || 3 ||"
+    ],
+    [
+      "Kahe Teun Guru Aagyaa Dhariye, Bhaav Bhakti Se Hriday Bhariye.",
+      "Paao Moksh Dvaar || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सत्गुरु की सदूवार प्यारे सेव करो",
+    "Satguru Ki Sadoovaar Pyaare Sev Karo",
+    "राग पीला भजन 33",
+    "Raag Pilaa Bhajan 33"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pilaa",
+    "bhajan"
+  ],
+  "displayOrder": 33,
+  "overallOrder": 754,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 400",
+  "updatedAt": "2026-12-20"
+}

@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Bataakar Gyaan Guru Mujhko, Bhram Sansaa Mitaayaa Hai.",
-    "Brahm Ki Jyoti Kaa Darshan, Sarv Ghat Men Dikhaayaa Hai (Tek)."
+    "Brahm Ki Jyoti Kaa Darshan, Sarv Ghat Mein Dikhaayaa Hai (Tek)."
   ],
   "verses": [
     {
@@ -24,7 +24,7 @@
         "शब्द अभ्यास दे सत्गुरु, अचल मन को बनाया है ॥१ ॥"
       ],
       "romanLines": [
-        "Daurtaa Thaa Hamaaraa Man, Rain Din Bhog Vishyon Men.",
+        "Daurtaa Thaa Hamaaraa Man, Rain Din Bhog Vishyon Mein.",
         "Shabd Abhyaas De Satguru, Achal Man Ko Banaayaa Hai || 1 ||"
       ]
     },
@@ -46,28 +46,19 @@
         "दया कर भेद गुरु तोड़े, ब्रह्म से जीव मिलाया है ॥३ ॥"
       ],
       "romanLines": [
-        "Bhram Kar Jiv Ko Pahle, Brahm Se Alag Jaanat Thaa.",
-        "Dayaa Kar Bhed Guru Tore, Brahm Se Jiv Milaayaa Hai || 3 ||"
+        "Bhram Kar Jeev Ko Pahle, Brahm Se Alag Jaanat Thaa.",
+        "Dayaa Kar Bhed Guru Tore, Brahm Se Jeev Milaayaa Hai || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
         "कहे टेऊँ गुरू ऊपर, करूँ तन मन निछावर मैं ।",
-        "जिसी ने द्वन्द्र दुख काटे, महा आनन्द समाया है ॥४ ॥"
+        "जिसी ने द्वन्द्व दुख काटे, महा आनन्द समाया है ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Guru Upar, Karun Tan Man Nichhaavar Main.",
-        "Jisi Ne Dvandr Dukh Kaate, Mahaa Aanand Samaayaa Hai || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "गठ्ह"
-      ],
-      "romanLines": [
-        "Gathh"
+        "Kahe Teun Guru Oopar, Karoon Tan Man Nichhaavar Main.",
+        "Jisi Ne Dvandva Dukh Kaate, Mahaa Aanand Samaayaa Hai || 4 ||"
       ]
     }
   ],
@@ -86,15 +77,12 @@
     ],
     [
       "कहे टेऊँ गुरू ऊपर, करूँ तन मन निछावर मैं ।",
-      "जिसी ने द्वन्द्र दुख काटे, महा आनन्द समाया है ॥४ ॥"
-    ],
-    [
-      "गठ्ह"
+      "जिसी ने द्वन्द्व दुख काटे, महा आनन्द समाया है ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Daurtaa Thaa Hamaaraa Man, Rain Din Bhog Vishyon Men.",
+      "Daurtaa Thaa Hamaaraa Man, Rain Din Bhog Vishyon Mein.",
       "Shabd Abhyaas De Satguru, Achal Man Ko Banaayaa Hai || 1 ||"
     ],
     [
@@ -102,15 +90,12 @@
       "Brahm Kaa Gyaan Guru Deke, Brahmaa Eko Lakhaayaa Hai || 2 ||"
     ],
     [
-      "Bhram Kar Jiv Ko Pahle, Brahm Se Alag Jaanat Thaa.",
-      "Dayaa Kar Bhed Guru Tore, Brahm Se Jiv Milaayaa Hai || 3 ||"
+      "Bhram Kar Jeev Ko Pahle, Brahm Se Alag Jaanat Thaa.",
+      "Dayaa Kar Bhed Guru Tore, Brahm Se Jeev Milaayaa Hai || 3 ||"
     ],
     [
-      "Kahe Teun Guru Upar, Karun Tan Man Nichhaavar Main.",
-      "Jisi Ne Dvandr Dukh Kaate, Mahaa Aanand Samaayaa Hai || 4 ||"
-    ],
-    [
-      "Gathh"
+      "Kahe Teun Guru Oopar, Karoon Tan Man Nichhaavar Main.",
+      "Jisi Ne Dvandva Dukh Kaate, Mahaa Aanand Samaayaa Hai || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 256,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 159",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

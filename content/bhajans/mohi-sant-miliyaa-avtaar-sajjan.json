@@ -33,16 +33,14 @@
     {
       "verseNumber": 2,
       "lines": [
-        "द्ठ",
         "आज मन मन्दिर भया है, प्रेम का प्रकाश जी ।",
         "काज पूरण सर्व होया, पाय परम हुलास जी ।",
         "होया घर में जय जयकार सज्जन ॥२ ॥"
       ],
       "romanLines": [
-        "Dth",
         "Aaj Man Mandir Bhayaa Hai, Prem Kaa Prakaash Ji.",
-        "Kaaj Puran Sarv Hoyaa, Paay Param Hulaas Ji.",
-        "Hoyaa Ghar Men Jay Jaykaar Sajjan || 2 ||"
+        "Kaaj Pooran Sarv Hoyaa, Paay Param Hulaas Ji.",
+        "Hoyaa Ghar Mein Jay Jaykaar Sajjan || 2 ||"
       ]
     },
     {
@@ -54,7 +52,7 @@
       ],
       "romanLines": [
         "Kahat Teun Mit Gaye Dukh, Sukh Paayaa Saar Ji.",
-        "Ang Tan Ke Sarv Phule, Bhayaa Baag Bahaar Ji.",
+        "Ang Tan Ke Sarv Phoole, Bhayaa Baag Bahaar Ji.",
         "Hoyaa Shubh Gun Kaa Gulizaar Sajjan || 3 ||"
       ]
     }
@@ -66,7 +64,6 @@
       "होया हिरदे माहिं करार सज्जन ॥१ ॥"
     ],
     [
-      "द्ठ",
       "आज मन मन्दिर भया है, प्रेम का प्रकाश जी ।",
       "काज पूरण सर्व होया, पाय परम हुलास जी ।",
       "होया घर में जय जयकार सज्जन ॥२ ॥"
@@ -84,14 +81,13 @@
       "Hoyaa Hirde Maahin Karaar Sajjan || 1 ||"
     ],
     [
-      "Dth",
       "Aaj Man Mandir Bhayaa Hai, Prem Kaa Prakaash Ji.",
-      "Kaaj Puran Sarv Hoyaa, Paay Param Hulaas Ji.",
-      "Hoyaa Ghar Men Jay Jaykaar Sajjan || 2 ||"
+      "Kaaj Pooran Sarv Hoyaa, Paay Param Hulaas Ji.",
+      "Hoyaa Ghar Mein Jay Jaykaar Sajjan || 2 ||"
     ],
     [
       "Kahat Teun Mit Gaye Dukh, Sukh Paayaa Saar Ji.",
-      "Ang Tan Ke Sarv Phule, Bhayaa Baag Bahaar Ji.",
+      "Ang Tan Ke Sarv Phoole, Bhayaa Baag Bahaar Ji.",
       "Hoyaa Shubh Gun Kaa Gulizaar Sajjan || 3 ||"
     ]
   ],
@@ -111,5 +107,5 @@
   "overallOrder": 795,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 421",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

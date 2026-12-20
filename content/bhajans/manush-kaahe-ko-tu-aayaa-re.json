@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Manush Kaahe Ko Tu Aayaa Re.",
-    "Jag Men Jisne Janm Diyaa Hai, Tisko Naahin Dhyaayaa Re (Tek)."
+    "Jag Mein Jisne Janm Diyaa Hai, Tisko Naahin Dhyaayaa Re (Tek)."
   ],
   "verses": [
     {
@@ -23,7 +23,7 @@
         "मात गर्भ में उलटे थे जब, हरि से बोल बंधाया रे ॥१ ॥"
       ],
       "romanLines": [
-        "Maat Garbh Men Ulte The Jab, Hari Se Bol Bandhaayaa Re || 1 ||"
+        "Maat Garbh Mein Ulte The Jab, Hari Se Bol Bandhaayaa Re || 1 ||"
       ]
     },
     {
@@ -38,11 +38,11 @@
     {
       "verseNumber": 3,
       "lines": [
-        "पांच तत्त्व की देह देख के, निज स्वरूप भुलाया रे ॥डे ॥",
+        "पांच तत्त्व की देह देख के, निज स्वरूप भुलाया रे ॥३ ॥",
         "कहे टेऊँ हरि भजन बिना तूं, यम के हाथ बिकाया रे ॥४ ॥"
       ],
       "romanLines": [
-        "Paanch Tattv Ki Deh Dekh Ke, Nij Svarup Bhulaayaa Re || De ||",
+        "Paanch Tattva Ki Deh Dekh Ke, Nij Svaroop Bhulaayaa Re || 3 ||",
         "Kahe Teun Hari Bhajan Binaa Tu, Yam Ke Haath Bikaayaa Re || 4 ||"
       ]
     }
@@ -55,19 +55,19 @@
       "बाहर निकसे ताहिं बिसारा, मोह लिया तुझ माया रे ॥२ ॥"
     ],
     [
-      "पांच तत्त्व की देह देख के, निज स्वरूप भुलाया रे ॥डे ॥",
+      "पांच तत्त्व की देह देख के, निज स्वरूप भुलाया रे ॥३ ॥",
       "कहे टेऊँ हरि भजन बिना तूं, यम के हाथ बिकाया रे ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Maat Garbh Men Ulte The Jab, Hari Se Bol Bandhaayaa Re || 1 ||"
+      "Maat Garbh Mein Ulte The Jab, Hari Se Bol Bandhaayaa Re || 1 ||"
     ],
     [
       "Baahar Nikse Taahin Bisaaraa, Moh Liyaa Tujh Maayaa Re || 2 ||"
     ],
     [
-      "Paanch Tattv Ki Deh Dekh Ke, Nij Svarup Bhulaayaa Re || De ||",
+      "Paanch Tattva Ki Deh Dekh Ke, Nij Svaroop Bhulaayaa Re || 3 ||",
       "Kahe Teun Hari Bhajan Binaa Tu, Yam Ke Haath Bikaayaa Re || 4 ||"
     ]
   ],
@@ -87,5 +87,5 @@
   "overallOrder": 606,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 327",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

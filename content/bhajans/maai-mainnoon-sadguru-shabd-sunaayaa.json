@@ -1,0 +1,117 @@
+{
+  "id": "bhajan-0610",
+  "slug": "maai-mainnoon-sadguru-shabd-sunaayaa",
+  "categoryId": "raag-kalyaan",
+  "categoryName": "राग कल्याण",
+  "romanCategoryName": "Raag Kalyaan",
+  "title": "माई मैंनूं सद्गुरु शब्द सुनाया,",
+  "romanTitle": "Maai Mainnoon Sadguru Shabd Sunaayaa,",
+  "firstLine": "Maai Mainnoon Sadguru Shabd Sunaayaa,",
+  "heading": "।। राग कल्याण भजन ।। ४ ।। ६११।॥।",
+  "tek": [
+    "माई मैंनूं सद्गुरु शब्द सुनाया,",
+    "प्राणायाम की युक्ती देके भिन्न भिन्न कर समझाया ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Maai Mainnoon Sadguru Shabd Sunaayaa,",
+    "Praanaayaam Ki Yukti Deke Bhinn Bhinn Kar Samjhaayaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मूल कमल दृढ़ आसन करके, नभ से नाम चलाया ॥१ ॥"
+      ],
+      "romanLines": [
+        "Mool Kamal Drirh Aasan Karke, Nabh Se Naam Chalaayaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हृदय कमल शिव दर्शन पाये, तामें ध्यान लगाया ॥२ ॥"
+      ],
+      "romanLines": [
+        "Hriday Kamal Shiv Darshan Paaye, Taamen Dhyaan Lagaayaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कण्ठ कमल में कर वीचारा, शारद सीस निवाया ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kanth Kamal Mein Kar Veechaaraa, Shaarad Sees Nivaayaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "त्रिकुटी घर में करे निवासा, अनुभव दीप जगाया ॥४ ॥"
+      ],
+      "romanLines": [
+        "Trikuti Ghar Mein Kare Nivaasaa, Anubhav Deep Jagaayaa || 4 ||"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहता टेऊँ दसम द्वार, आत्म दर्शन पाया ॥५ ॥"
+      ],
+      "romanLines": [
+        "Kahtaa Teun Dasam Dvaar, Aatm Darshan Paayaa || 5 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मूल कमल दृढ़ आसन करके, नभ से नाम चलाया ॥१ ॥"
+    ],
+    [
+      "हृदय कमल शिव दर्शन पाये, तामें ध्यान लगाया ॥२ ॥"
+    ],
+    [
+      "कण्ठ कमल में कर वीचारा, शारद सीस निवाया ॥३ ॥"
+    ],
+    [
+      "त्रिकुटी घर में करे निवासा, अनुभव दीप जगाया ॥४ ॥"
+    ],
+    [
+      "कहता टेऊँ दसम द्वार, आत्म दर्शन पाया ॥५ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Mool Kamal Drirh Aasan Karke, Nabh Se Naam Chalaayaa || 1 ||"
+    ],
+    [
+      "Hriday Kamal Shiv Darshan Paaye, Taamen Dhyaan Lagaayaa || 2 ||"
+    ],
+    [
+      "Kanth Kamal Mein Kar Veechaaraa, Shaarad Sees Nivaayaa || 3 ||"
+    ],
+    [
+      "Trikuti Ghar Mein Kare Nivaasaa, Anubhav Deep Jagaayaa || 4 ||"
+    ],
+    [
+      "Kahtaa Teun Dasam Dvaar, Aatm Darshan Paayaa || 5 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "माई मैंनूं सद्गुरु शब्द सुनाया,",
+    "Maai Mainnoon Sadguru Shabd Sunaayaa,",
+    "राग कल्याण भजन 4",
+    "Raag Kalyaan Bhajan 4"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-kalyaan",
+    "bhajan"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 610,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 328",
+  "updatedAt": "2026-12-20"
+}

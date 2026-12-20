@@ -22,7 +22,7 @@
         "देखो श्री भगवान ॥१ ॥"
       ],
       "romanLines": [
-        "Tan Kaa Jhuthaa Bhram Nivaare, Apne Dil Men Dubki Maare.",
+        "Tan Kaa Jhoothaa Bhram Nivaare, Apne Dil Mein Dubki Maare.",
         "Dekho Shri Bhagvaan || 1 ||"
       ]
     },
@@ -33,7 +33,7 @@
         "गुरु से लेके ज्ञान ॥२ ॥"
       ],
       "romanLines": [
-        "Paanchon Ki Tum Priti Harle, Paanchon Ko Nij Vash Men Karle.",
+        "Paanchon Ki Tum Preeti Harle, Paanchon Ko Nij Vash Mein Karle.",
         "Guru Se Leke Gyaan || 2 ||"
       ]
     },
@@ -55,17 +55,8 @@
         "पाओ पद निर्बान ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Sab Sansaa Tore, Nij Aatm Men Vritti Jore.",
+        "Kahe Teun Sab Sansaa Tore, Nij Aatm Mein Vritti Jore.",
         "Paao Pad Nirbaan || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ग्रह"
-      ],
-      "romanLines": [
-        "Grah"
       ]
     }
   ],
@@ -85,18 +76,15 @@
     [
       "कहे टेऊँ सब संसा तोड़े, निज आत्म में वृत्ती जोड़े ।",
       "पाओ पद निर्बान ॥४ ॥"
-    ],
-    [
-      "ग्रह"
     ]
   ],
   "romanLyrics": [
     [
-      "Tan Kaa Jhuthaa Bhram Nivaare, Apne Dil Men Dubki Maare.",
+      "Tan Kaa Jhoothaa Bhram Nivaare, Apne Dil Mein Dubki Maare.",
       "Dekho Shri Bhagvaan || 1 ||"
     ],
     [
-      "Paanchon Ki Tum Priti Harle, Paanchon Ko Nij Vash Men Karle.",
+      "Paanchon Ki Tum Preeti Harle, Paanchon Ko Nij Vash Mein Karle.",
       "Guru Se Leke Gyaan || 2 ||"
     ],
     [
@@ -104,11 +92,8 @@
       "Apnaa Aap Pachhaan || 3 ||"
     ],
     [
-      "Kahe Teun Sab Sansaa Tore, Nij Aatm Men Vritti Jore.",
+      "Kahe Teun Sab Sansaa Tore, Nij Aatm Mein Vritti Jore.",
       "Paao Pad Nirbaan || 4 ||"
-    ],
-    [
-      "Grah"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 90,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 70",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

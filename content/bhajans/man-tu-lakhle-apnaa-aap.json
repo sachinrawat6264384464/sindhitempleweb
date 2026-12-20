@@ -21,21 +21,21 @@
       "verseNumber": 1,
       "lines": [
         "अपना आप लखोगे जबहीं, ब्रह्म माहिं समावहिं तबहीं ।",
-        "लगे न कोई पाप ॥१ ॥१ ॥"
+        "लगे न कोई पाप ॥१ ॥"
       ],
       "romanLines": [
         "Apnaa Aap Lakhoge Jabhin, Brahm Maahin Samaavhin Tabhin.",
-        "Lage Na Koi Paap || 1 || 1 ||"
+        "Lage Na Koi Paap || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "सत्‌ चित्‌ आनन्द निज को जानो, और भाव मन में ना आनो ।",
+        "सत् चित् आनन्द निज को जानो, और भाव मन में ना आनो ।",
         "मारो संशय साप ॥२ ॥"
       ],
       "romanLines": [
-        "Sat‌ Chit‌ Aanand Nij Ko Jaano, Aur Bhaav Man Men Naa Aano.",
+        "Sat Chit Aanand Nij Ko Jaano, Aur Bhaav Man Mein Naa Aano.",
         "Maaro Sanshay Saap || 2 ||"
       ]
     },
@@ -53,22 +53,22 @@
     {
       "verseNumber": 4,
       "lines": [
-        "अपना आप लखो गुरु द्वार, कहे टेऊँं सब भेद निवारे ।",
-        "जपले सोडहम्‌ जाप ॥४ ॥"
+        "अपना आप लखो गुरु द्वार, कहे टेऊँ सब भेद निवारे ।",
+        "जपले सोऽहम् जाप ॥४ ॥"
       ],
       "romanLines": [
-        "Apnaa Aap Lakho Guru Dvaar, Kahe Teunn Sab Bhed Nivaare.",
-        "Japle Sodham‌ Jaap || 4 ||"
+        "Apnaa Aap Lakho Guru Dvaar, Kahe Teun Sab Bhed Nivaare.",
+        "Japle Soham Jaap || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
       "अपना आप लखोगे जबहीं, ब्रह्म माहिं समावहिं तबहीं ।",
-      "लगे न कोई पाप ॥१ ॥१ ॥"
+      "लगे न कोई पाप ॥१ ॥"
     ],
     [
-      "सत्‌ चित्‌ आनन्द निज को जानो, और भाव मन में ना आनो ।",
+      "सत् चित् आनन्द निज को जानो, और भाव मन में ना आनो ।",
       "मारो संशय साप ॥२ ॥"
     ],
     [
@@ -76,17 +76,17 @@
       "है सब तव प्रताप ॥३ ॥"
     ],
     [
-      "अपना आप लखो गुरु द्वार, कहे टेऊँं सब भेद निवारे ।",
-      "जपले सोडहम्‌ जाप ॥४ ॥"
+      "अपना आप लखो गुरु द्वार, कहे टेऊँ सब भेद निवारे ।",
+      "जपले सोऽहम् जाप ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
       "Apnaa Aap Lakhoge Jabhin, Brahm Maahin Samaavhin Tabhin.",
-      "Lage Na Koi Paap || 1 || 1 ||"
+      "Lage Na Koi Paap || 1 ||"
     ],
     [
-      "Sat‌ Chit‌ Aanand Nij Ko Jaano, Aur Bhaav Man Men Naa Aano.",
+      "Sat Chit Aanand Nij Ko Jaano, Aur Bhaav Man Mein Naa Aano.",
       "Maaro Sanshay Saap || 2 ||"
     ],
     [
@@ -94,8 +94,8 @@
       "Hai Sab Tav Prataap || 3 ||"
     ],
     [
-      "Apnaa Aap Lakho Guru Dvaar, Kahe Teunn Sab Bhed Nivaare.",
-      "Japle Sodham‌ Jaap || 4 ||"
+      "Apnaa Aap Lakho Guru Dvaar, Kahe Teun Sab Bhed Nivaare.",
+      "Japle Soham Jaap || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 461,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 259",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

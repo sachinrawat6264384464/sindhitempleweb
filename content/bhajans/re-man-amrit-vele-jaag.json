@@ -18,12 +18,12 @@
     {
       "verseNumber": 1,
       "lines": [
-        "सद्‌गुरु सागर के ढिग जाके, ज्ञान ध्यान के मोती लाके ।",
+        "सद्गुरु सागर के ढिग जाके, ज्ञान ध्यान के मोती लाके ।",
         "दूर करो दुर्भाग ॥१ ॥"
       ],
       "romanLines": [
-        "Sad‌Guru Saagar Ke Dhig Jaake, Gyaan Dhyaan Ke Moti Laake.",
-        "Dur Karo Durbhaag || 1 ||"
+        "Sadguru Saagar Ke Dhig Jaake, Gyaan Dhyaan Ke Moti Laake.",
+        "Door Karo Durbhaag || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "भोग विषय से भाग ॥२ ॥"
       ],
       "romanLines": [
-        "Tan Man Indriyaan Thir Kar Levo, Saar Shabd Men Shruti Devo.",
+        "Tan Man Indriyaan Thir Kar Levo, Saar Shabd Mein Shruti Devo.",
         "Bhog Vishay Se Bhaag || 2 ||"
       ]
     },
@@ -41,11 +41,11 @@
       "verseNumber": 3,
       "lines": [
         "सन्त समागम में तुम जाओ, अमर कथा सुन पाप मिटाओ ।",
-        "छोड़ द्ेष औ आग ॥३ ॥"
+        "छोड़ द्वेष औ आग ॥३ ॥"
       ],
       "romanLines": [
-        "Sant Samaagam Men Tum Jaao, Amar Kathaa Sun Paap Mitaao.",
-        "Chhor Desh Au Aag || 3 ||"
+        "Sant Samaagam Mein Tum Jaao, Amar Kathaa Sun Paap Mitaao.",
+        "Chhor Dvesh Au Aag || 3 ||"
       ]
     },
     {
@@ -55,14 +55,14 @@
         "तृष्णा का कर त्याग ॥४ ॥"
       ],
       "romanLines": [
-        "Kahtaa Teun Vilamb Na Kije, Brahmaanand Ras Abhin Pije.",
+        "Kahtaa Teun Vilamb Na Keeje, Brahmaanand Ras Abhin Peeje.",
         "Trishnaa Kaa Kar Tyaag || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "सद्‌गुरु सागर के ढिग जाके, ज्ञान ध्यान के मोती लाके ।",
+      "सद्गुरु सागर के ढिग जाके, ज्ञान ध्यान के मोती लाके ।",
       "दूर करो दुर्भाग ॥१ ॥"
     ],
     [
@@ -71,7 +71,7 @@
     ],
     [
       "सन्त समागम में तुम जाओ, अमर कथा सुन पाप मिटाओ ।",
-      "छोड़ द्ेष औ आग ॥३ ॥"
+      "छोड़ द्वेष औ आग ॥३ ॥"
     ],
     [
       "कहता टेऊँ विलम्ब न कीजे, ब्रह्मानन्द रस अबहीं पीजे ।",
@@ -80,19 +80,19 @@
   ],
   "romanLyrics": [
     [
-      "Sad‌Guru Saagar Ke Dhig Jaake, Gyaan Dhyaan Ke Moti Laake.",
-      "Dur Karo Durbhaag || 1 ||"
+      "Sadguru Saagar Ke Dhig Jaake, Gyaan Dhyaan Ke Moti Laake.",
+      "Door Karo Durbhaag || 1 ||"
     ],
     [
-      "Tan Man Indriyaan Thir Kar Levo, Saar Shabd Men Shruti Devo.",
+      "Tan Man Indriyaan Thir Kar Levo, Saar Shabd Mein Shruti Devo.",
       "Bhog Vishay Se Bhaag || 2 ||"
     ],
     [
-      "Sant Samaagam Men Tum Jaao, Amar Kathaa Sun Paap Mitaao.",
-      "Chhor Desh Au Aag || 3 ||"
+      "Sant Samaagam Mein Tum Jaao, Amar Kathaa Sun Paap Mitaao.",
+      "Chhor Dvesh Au Aag || 3 ||"
     ],
     [
-      "Kahtaa Teun Vilamb Na Kije, Brahmaanand Ras Abhin Pije.",
+      "Kahtaa Teun Vilamb Na Keeje, Brahmaanand Ras Abhin Peeje.",
       "Trishnaa Kaa Kar Tyaag || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 91,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 71",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

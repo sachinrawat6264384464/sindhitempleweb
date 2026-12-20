@@ -14,22 +14,22 @@
   ],
   "romanTek": [
     "Re Man Meraa Taj Nithraai, Maano Vachan Hamaaraa.",
-    "Jisse Purn Shaanti Milhai, Ho Kalyaan Tumhaaraa (Tek)."
+    "Jisse Poorn Shaanti Milhai, Ho Kalyaan Tumhaaraa (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
-        "झूठ कपट प्रपंच त्यागो, सत्‌ मार्ग में चालो ।",
+        "झूठ कपट प्रपंच त्यागो, सत् मार्ग में चालो ।",
         "मात गर्भ में कौल किया जो, प्रभू से सो पालो ।",
         "राम नाम का स्मरण करके, जग से होय निरालो ।",
-        "मानुष तन को सफला कीजे, हरि का ले आधारा ॥8 ॥"
+        "मानुष तन को सफला कीजे, हरि का ले आधारा ॥१ ॥"
       ],
       "romanLines": [
-        "Jhuth Kapat Prapanch Tyaago, Sat‌ Maarg Men Chaalo.",
-        "Maat Garbh Men Kaul Kiyaa Jo, Prabhu Se So Paalo.",
+        "Jhooth Kapat Prapanch Tyaago, Sat Maarg Mein Chaalo.",
+        "Maat Garbh Mein Kaul Kiyaa Jo, Prabhu Se So Paalo.",
         "Raam Naam Kaa Smaran Karke, Jag Se Hoy Niraalo.",
-        "Maanush Tan Ko Saphlaa Kije, Hari Kaa Le Aadhaaraa || 8 ||"
+        "Maanush Tan Ko Saphlaa Keeje, Hari Kaa Le Aadhaaraa || 1 ||"
       ]
     },
     {
@@ -42,7 +42,7 @@
       ],
       "romanLines": [
         "Svapne Ke Sam Jaan Jagat Ko, Sab Te Hoy Niraasaa.",
-        "Abhay Desh Ho Paavan Bhumi, Karlo Taahin Nivaasaa.",
+        "Abhay Desh Ho Paavan Bhoomi, Karlo Taahin Nivaasaa.",
         "Vivek Upsham Hriday Dhar Kar, Aatam Kaa Abhyaasaa.",
         "Ubhay Lok Ki Aas Taje Tum, Smaro Sirjanhaaraa || 2 ||"
       ]
@@ -58,26 +58,17 @@
       "romanLines": [
         "Kahe Teun Ur Shraddhaa Dhaare, Satguru Sharni Jaao.",
         "Tan Man Dhan Se Sevaa Karke, Ichchhit Phal Ko Paao.",
-        "Deh Mandir Ke Rang Mahal Men, Dipak Gyaan Jagaao.",
-        "Avidyaa Tam Ko Dur Kare Tum, Apnaa Kar Didaaraa || 3 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "गन्द्"
-      ],
-      "romanLines": [
-        "Gand"
+        "Deh Mandir Ke Rang Mahal Mein, Deepak Gyaan Jagaao.",
+        "Avidyaa Tam Ko Door Kare Tum, Apnaa Kar Deedaaraa || 3 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "झूठ कपट प्रपंच त्यागो, सत्‌ मार्ग में चालो ।",
+      "झूठ कपट प्रपंच त्यागो, सत् मार्ग में चालो ।",
       "मात गर्भ में कौल किया जो, प्रभू से सो पालो ।",
       "राम नाम का स्मरण करके, जग से होय निरालो ।",
-      "मानुष तन को सफला कीजे, हरि का ले आधारा ॥8 ॥"
+      "मानुष तन को सफला कीजे, हरि का ले आधारा ॥१ ॥"
     ],
     [
       "स्वप्ने के सम जान जगत को, सब ते होय निरासा ।",
@@ -90,32 +81,26 @@
       "तन मन धन से सेवा करके, इच्छित फल को पाओ ।",
       "देह मन्दिर के रंग महल में, दीपक ज्ञान जगाओ ।",
       "अविद्या तम को दूर करे तुम, अपना कर दीदारा ॥३ ॥"
-    ],
-    [
-      "गन्द्"
     ]
   ],
   "romanLyrics": [
     [
-      "Jhuth Kapat Prapanch Tyaago, Sat‌ Maarg Men Chaalo.",
-      "Maat Garbh Men Kaul Kiyaa Jo, Prabhu Se So Paalo.",
+      "Jhooth Kapat Prapanch Tyaago, Sat Maarg Mein Chaalo.",
+      "Maat Garbh Mein Kaul Kiyaa Jo, Prabhu Se So Paalo.",
       "Raam Naam Kaa Smaran Karke, Jag Se Hoy Niraalo.",
-      "Maanush Tan Ko Saphlaa Kije, Hari Kaa Le Aadhaaraa || 8 ||"
+      "Maanush Tan Ko Saphlaa Keeje, Hari Kaa Le Aadhaaraa || 1 ||"
     ],
     [
       "Svapne Ke Sam Jaan Jagat Ko, Sab Te Hoy Niraasaa.",
-      "Abhay Desh Ho Paavan Bhumi, Karlo Taahin Nivaasaa.",
+      "Abhay Desh Ho Paavan Bhoomi, Karlo Taahin Nivaasaa.",
       "Vivek Upsham Hriday Dhar Kar, Aatam Kaa Abhyaasaa.",
       "Ubhay Lok Ki Aas Taje Tum, Smaro Sirjanhaaraa || 2 ||"
     ],
     [
       "Kahe Teun Ur Shraddhaa Dhaare, Satguru Sharni Jaao.",
       "Tan Man Dhan Se Sevaa Karke, Ichchhit Phal Ko Paao.",
-      "Deh Mandir Ke Rang Mahal Men, Dipak Gyaan Jagaao.",
-      "Avidyaa Tam Ko Dur Kare Tum, Apnaa Kar Didaaraa || 3 ||"
-    ],
-    [
-      "Gand"
+      "Deh Mandir Ke Rang Mahal Mein, Deepak Gyaan Jagaao.",
+      "Avidyaa Tam Ko Door Kare Tum, Apnaa Kar Deedaaraa || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -134,5 +119,5 @@
   "overallOrder": 301,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 181",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

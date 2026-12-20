@@ -24,7 +24,7 @@
         "भजन बिना पर तरे न कोई, सन्तों की यह बानी ॥१ ॥"
       ],
       "romanLines": [
-        "Ghrit Vaari Se Tel Ret Se, Baanjh Put Bhali Hove.",
+        "Ghrit Vaari Se Tel Ret Se, Baanjh Poot Bhali Hove.",
         "Bhajan Binaa Par Tare Na Koi, Santon Ki Yah Baani || 1 ||"
       ]
     },
@@ -35,8 +35,8 @@
         "मानुष तन में पशू लखो तिहं, वेदनि बात बखानी ॥२ ॥"
       ],
       "romanLines": [
-        "Bhajan Hari Kaa Jihan Nahin Kinaa, Satsang Men Nahin Jaayaa.",
-        "Maanush Tan Men Pashu Lakho Tihan, Vedni Baat Bakhaani || 2 ||"
+        "Bhajan Hari Kaa Jihan Nahin Keenaa, Satsang Mein Nahin Jaayaa.",
+        "Maanush Tan Mein Pashu Lakho Tihan, Vedni Baat Bakhaani || 2 ||"
       ]
     },
     {
@@ -47,27 +47,18 @@
       ],
       "romanLines": [
         "Zaati Paati Bal Yauvan Vidyaa, Dhan Mandir Gun Shobhaa.",
-        "Bhajan Binaa Sab Vrithaa Jaano, Aise Kahte Jnyaani || 3 ||"
+        "Bhajan Binaa Sab Vrithaa Jaano, Aise Kahte Gyaani || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "तन सड्डी ना धन सड्ी ना, कुट्म्ब सड्ी ना भाई ।",
+        "तन संगी ना धन संगी ना, कुटुम्ब संगी ना भाई ।",
         "कहे टेऊँ हरि साचा संगी, जानो सब सुखदानी ॥४ ॥"
       ],
       "romanLines": [
-        "Tan Saddi Naa Dhan Sadi Naa, Kutmb Sadi Naa Bhaai.",
+        "Tan Sangi Naa Dhan Sangi Naa, Kutumb Sangi Naa Bhaai.",
         "Kahe Teun Hari Saachaa Sangi, Jaano Sab Sukhdaani || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "गह्ठ"
-      ],
-      "romanLines": [
-        "Gahth"
       ]
     }
   ],
@@ -85,32 +76,26 @@
       "भजन बिना सब वृथा जानो, ऐसे कहते ज्ञानी ॥३ ॥"
     ],
     [
-      "तन सड्डी ना धन सड्ी ना, कुट्म्ब सड्ी ना भाई ।",
+      "तन संगी ना धन संगी ना, कुटुम्ब संगी ना भाई ।",
       "कहे टेऊँ हरि साचा संगी, जानो सब सुखदानी ॥४ ॥"
-    ],
-    [
-      "गह्ठ"
     ]
   ],
   "romanLyrics": [
     [
-      "Ghrit Vaari Se Tel Ret Se, Baanjh Put Bhali Hove.",
+      "Ghrit Vaari Se Tel Ret Se, Baanjh Poot Bhali Hove.",
       "Bhajan Binaa Par Tare Na Koi, Santon Ki Yah Baani || 1 ||"
     ],
     [
-      "Bhajan Hari Kaa Jihan Nahin Kinaa, Satsang Men Nahin Jaayaa.",
-      "Maanush Tan Men Pashu Lakho Tihan, Vedni Baat Bakhaani || 2 ||"
+      "Bhajan Hari Kaa Jihan Nahin Keenaa, Satsang Mein Nahin Jaayaa.",
+      "Maanush Tan Mein Pashu Lakho Tihan, Vedni Baat Bakhaani || 2 ||"
     ],
     [
       "Zaati Paati Bal Yauvan Vidyaa, Dhan Mandir Gun Shobhaa.",
-      "Bhajan Binaa Sab Vrithaa Jaano, Aise Kahte Jnyaani || 3 ||"
+      "Bhajan Binaa Sab Vrithaa Jaano, Aise Kahte Gyaani || 3 ||"
     ],
     [
-      "Tan Saddi Naa Dhan Sadi Naa, Kutmb Sadi Naa Bhaai.",
+      "Tan Sangi Naa Dhan Sangi Naa, Kutumb Sangi Naa Bhaai.",
       "Kahe Teun Hari Saachaa Sangi, Jaano Sab Sukhdaani || 4 ||"
-    ],
-    [
-      "Gahth"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 305,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 184",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

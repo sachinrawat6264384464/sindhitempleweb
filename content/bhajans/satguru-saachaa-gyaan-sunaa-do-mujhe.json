@@ -4,16 +4,16 @@
   "categoryId": "raag-pilaa",
   "categoryName": "राग पीला",
   "romanCategoryName": "Raag Pilaa",
-  "title": "सत्‌गुरु साचा ज्ञान सुना दो मुझे,",
-  "romanTitle": "Sat‌Guru Saachaa Gyaan Sunaa Do Mujhe,",
-  "firstLine": "Sat‌Guru Saachaa Gyaan Sunaa Do Mujhe,",
+  "title": "सत्गुरु साचा ज्ञान सुना दो मुझे,",
+  "romanTitle": "Satguru Saachaa Gyaan Sunaa Do Mujhe,",
+  "firstLine": "Satguru Saachaa Gyaan Sunaa Do Mujhe,",
   "heading": "।। राग पीला भजन ।। ७१ ।। ७९३।।",
   "tek": [
-    "सत्‌गुरु साचा ज्ञान सुना दो मुझे,",
+    "सत्गुरु साचा ज्ञान सुना दो मुझे,",
     "सब भिन्न भिन्न कर समझा दो मुझे ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sat‌Guru Saachaa Gyaan Sunaa Do Mujhe,",
+    "Satguru Saachaa Gyaan Sunaa Do Mujhe,",
     "Sab Bhinn Bhinn Kar Samjhaa Do Mujhe (Tek)."
   ],
   "verses": [
@@ -25,7 +25,7 @@
         "यह मर्म सर्व ही लखा दो मुझे ॥१ ॥"
       ],
       "romanLines": [
-        "Shok Sindhu Men Dubtaa Hun, Sujhtaa Naa Dharm Hai.",
+        "Shok Sindhu Mein Doobtaa Hoon, Soojhtaa Naa Dharm Hai.",
         "Kaam Kyaa Karnaa Mujhe Hai, Kyaa Karm Akarm Hai.",
         "Yah Marm Sarv Hi Lakhaa Do Mujhe || 1 ||"
       ]
@@ -53,7 +53,7 @@
       "romanLines": [
         "Man Baraa Chanchal Bali Hai, Thaur Kahan Paataa Nahin.",
         "Roknaa Hai Kathin Iskaa, Haath Yah Aataa Nahin.",
-        "Man Jitan Yukti Janaa Do Mujhe || 3 ||"
+        "Man Jeetan Yukti Janaa Do Mujhe || 3 ||"
       ]
     },
     {
@@ -64,7 +64,7 @@
         "यह सगले भेद बता दो मुझे ॥४ ॥"
       ],
       "romanLines": [
-        "Aatmaa Parmaatmaa Kaa, Kyaa Kaho Vichaar Hai.",
+        "Aatmaa Parmaatmaa Kaa, Kyaa Kaho Veechaar Hai.",
         "Kahat Teun Kyon Bhayaa, Kaise Banaa Sansaar Hai.",
         "Yah Sagle Bhed Bataa Do Mujhe || 4 ||"
       ]
@@ -94,7 +94,7 @@
   ],
   "romanLyrics": [
     [
-      "Shok Sindhu Men Dubtaa Hun, Sujhtaa Naa Dharm Hai.",
+      "Shok Sindhu Mein Doobtaa Hoon, Soojhtaa Naa Dharm Hai.",
       "Kaam Kyaa Karnaa Mujhe Hai, Kyaa Karm Akarm Hai.",
       "Yah Marm Sarv Hi Lakhaa Do Mujhe || 1 ||"
     ],
@@ -106,17 +106,17 @@
     [
       "Man Baraa Chanchal Bali Hai, Thaur Kahan Paataa Nahin.",
       "Roknaa Hai Kathin Iskaa, Haath Yah Aataa Nahin.",
-      "Man Jitan Yukti Janaa Do Mujhe || 3 ||"
+      "Man Jeetan Yukti Janaa Do Mujhe || 3 ||"
     ],
     [
-      "Aatmaa Parmaatmaa Kaa, Kyaa Kaho Vichaar Hai.",
+      "Aatmaa Parmaatmaa Kaa, Kyaa Kaho Veechaar Hai.",
       "Kahat Teun Kyon Bhayaa, Kaise Banaa Sansaar Hai.",
       "Yah Sagle Bhed Bataa Do Mujhe || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "सत्‌गुरु साचा ज्ञान सुना दो मुझे,",
-    "Sat‌Guru Saachaa Gyaan Sunaa Do Mujhe,",
+    "सत्गुरु साचा ज्ञान सुना दो मुझे,",
+    "Satguru Saachaa Gyaan Sunaa Do Mujhe,",
     "राग पीला भजन 70",
     "Raag Pilaa Bhajan 70"
   ],
@@ -130,5 +130,5 @@
   "overallOrder": 791,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 419",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

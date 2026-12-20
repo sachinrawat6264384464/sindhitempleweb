@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0745",
+  "slug": "is-jagtar-mein-tum-jaano-guzraan-do-din-kaa",
+  "categoryId": "raag-pilaa",
+  "categoryName": "राग पीला",
+  "romanCategoryName": "Raag Pilaa",
+  "title": "इस जगतर में तुम जानो, गुज़रान दो दिन का",
+  "romanTitle": "Is Jagtar Mein Tum Jaano, Guzraan Do Din Kaa",
+  "firstLine": "Is Jagtar Mein Tum Jaano, Guzraan Do Din Kaa (Tek).",
+  "heading": "।। राग पीला भजन ।। २५ ।। ७४७।।",
+  "tek": [
+    "इस जगतर में तुम जानो, गुज़रान दो दिन का ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Is Jagtar Mein Tum Jaano, Guzraan Do Din Kaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "तुम देख कुटुम्ब को मोह्या, यह जन्म अमोलक खोया ।",
+        "कछु तोहि विचार न होया, है कोई ना किन का ॥१ ॥"
+      ],
+      "romanLines": [
+        "Tum Dekh Kutumb Ko Mohyaa, Yah Janm Amolak Khoyaa.",
+        "Kachhu Tohi Vichaar Na Hoyaa, Hai Koi Naa Kin Kaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तुझ लागी नींद प्यारी, ना ग़ाफ़िल करी तयारी ।",
+        "अति दूर भयानक भारी, मग आगे है रिन का ॥२ ॥"
+      ],
+      "romanLines": [
+        "Tujh Laagi Neend Pyaari, Naa Ghaafil Kari Tayaari.",
+        "Ati Door Bhayaanak Bhaari, Mag Aage Hai Rin Kaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "नित वेद करत वख्याना, नहिं सुनते हो नादाना ।",
+        "क्यों विषयों में लपटाना, जो सुख है पल छिन का ॥३ ॥"
+      ],
+      "romanLines": [
+        "Nit Ved Karat Vakhyaanaa, Nahin Sunte Ho Naadaanaa.",
+        "Kyon Vishyon Mein Laptaanaa, Jo Sukh Hai Pal Chhin Kaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ नर सुन लीजे, अब भोगों को तज दीजे ।",
+        "मिल गुरु से हरि रस पीजे, जग जानो ये तिनका ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Nar Sun Leeje, Ab Bhogon Ko Taj Deeje.",
+        "Mil Guru Se Hari Ras Peeje, Jag Jaano Ye Tinkaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "तुम देख कुटुम्ब को मोह्या, यह जन्म अमोलक खोया ।",
+      "कछु तोहि विचार न होया, है कोई ना किन का ॥१ ॥"
+    ],
+    [
+      "तुझ लागी नींद प्यारी, ना ग़ाफ़िल करी तयारी ।",
+      "अति दूर भयानक भारी, मग आगे है रिन का ॥२ ॥"
+    ],
+    [
+      "नित वेद करत वख्याना, नहिं सुनते हो नादाना ।",
+      "क्यों विषयों में लपटाना, जो सुख है पल छिन का ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ नर सुन लीजे, अब भोगों को तज दीजे ।",
+      "मिल गुरु से हरि रस पीजे, जग जानो ये तिनका ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tum Dekh Kutumb Ko Mohyaa, Yah Janm Amolak Khoyaa.",
+      "Kachhu Tohi Vichaar Na Hoyaa, Hai Koi Naa Kin Kaa || 1 ||"
+    ],
+    [
+      "Tujh Laagi Neend Pyaari, Naa Ghaafil Kari Tayaari.",
+      "Ati Door Bhayaanak Bhaari, Mag Aage Hai Rin Kaa || 2 ||"
+    ],
+    [
+      "Nit Ved Karat Vakhyaanaa, Nahin Sunte Ho Naadaanaa.",
+      "Kyon Vishyon Mein Laptaanaa, Jo Sukh Hai Pal Chhin Kaa || 3 ||"
+    ],
+    [
+      "Kahe Teun Nar Sun Leeje, Ab Bhogon Ko Taj Deeje.",
+      "Mil Guru Se Hari Ras Peeje, Jag Jaano Ye Tinkaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "इस जगतर में तुम जानो, गुज़रान दो दिन का",
+    "Is Jagtar Mein Tum Jaano, Guzraan Do Din Kaa",
+    "राग पीला भजन 24",
+    "Raag Pilaa Bhajan 24"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pilaa",
+    "bhajan"
+  ],
+  "displayOrder": 24,
+  "overallOrder": 745,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 395",
+  "updatedAt": "2026-12-20"
+}

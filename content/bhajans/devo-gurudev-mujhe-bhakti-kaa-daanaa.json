@@ -23,7 +23,7 @@
       ],
       "romanLines": [
         "Gyaan Sahit De Par Vairaagaa, Raam Bhajan Kaa Ho Anuraagaa.",
-        "Hari Murat Ke Maahin, Nishdin Rahe Dhyaanaa || 1 ||"
+        "Hari Moorat Ke Maahin, Nishdin Rahe Dhyaanaa || 1 ||"
       ]
     },
     {
@@ -33,8 +33,8 @@
         "नहिं चाहूँ कछु मान, रहूँ मैं नि अभिमाना ॥२ ॥"
       ],
       "romanLines": [
-        "Lokon Kaa Sanjog Na Chaahun, Brahm Lok Ke Bhog Na Chaahun.",
-        "Nahin Chaahun Kachhu Maan, Rahun Main Ni Abhimaanaa || 2 ||"
+        "Lokon Kaa Sanjog Na Chaahoon, Brahm Lok Ke Bhog Na Chaahoon.",
+        "Nahin Chaahoon Kachhu Maan, Rahoon Main Ni Abhimaanaa || 2 ||"
       ]
     },
     {
@@ -44,7 +44,7 @@
         "सन्तों के संग माहिं, देवो प्रेम प्रधाना ॥३ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Kar Puran Aasaa, Hari Charnon Men Hove Vaasaa.",
+        "Kahe Teun Kar Pooran Aasaa, Hari Charnon Mein Hove Vaasaa.",
         "Santon Ke Sang Maahin, Devo Prem Pradhaanaa || 3 ||"
       ]
     }
@@ -66,14 +66,14 @@
   "romanLyrics": [
     [
       "Gyaan Sahit De Par Vairaagaa, Raam Bhajan Kaa Ho Anuraagaa.",
-      "Hari Murat Ke Maahin, Nishdin Rahe Dhyaanaa || 1 ||"
+      "Hari Moorat Ke Maahin, Nishdin Rahe Dhyaanaa || 1 ||"
     ],
     [
-      "Lokon Kaa Sanjog Na Chaahun, Brahm Lok Ke Bhog Na Chaahun.",
-      "Nahin Chaahun Kachhu Maan, Rahun Main Ni Abhimaanaa || 2 ||"
+      "Lokon Kaa Sanjog Na Chaahoon, Brahm Lok Ke Bhog Na Chaahoon.",
+      "Nahin Chaahoon Kachhu Maan, Rahoon Main Ni Abhimaanaa || 2 ||"
     ],
     [
-      "Kahe Teun Kar Puran Aasaa, Hari Charnon Men Hove Vaasaa.",
+      "Kahe Teun Kar Pooran Aasaa, Hari Charnon Mein Hove Vaasaa.",
       "Santon Ke Sang Maahin, Devo Prem Pradhaanaa || 3 ||"
     ]
   ],
@@ -93,5 +93,5 @@
   "overallOrder": 540,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 296",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

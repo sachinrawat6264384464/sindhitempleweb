@@ -35,7 +35,7 @@
         "अपने से न डरो ॥२ ॥"
       ],
       "romanLines": [
-        "Ek Brahmaa Sab Maahin Samaanaa, So Teraa Hai Rup Sujaanaa.",
+        "Ek Brahmaa Sab Maahin Samaanaa, So Teraa Hai Roop Sujaanaa.",
         "Apne Se Na Daro || 2 ||"
       ]
     },
@@ -46,7 +46,7 @@
         "भाई से भय न धरो ॥३ ॥"
       ],
       "romanLines": [
-        "Ek Pitaa Prabhu Sabkaa Jaano, Sab Jivan Ko Baalak Maano.",
+        "Ek Pitaa Prabhu Sabkaa Jaano, Sab Jeevan Ko Baalak Maano.",
         "Bhaai Se Bhay Na Dharo || 3 ||"
       ]
     },
@@ -57,17 +57,8 @@
         "तां संग भय से तरो ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Jihen Bhay Nahin Raai, Nirbhay Jag Men Rahat Sadaai.",
+        "Kahe Teun Jihen Bhay Nahin Raai, Nirbhay Jag Mein Rahat Sadaai.",
         "Taan Sang Bhay Se Taro || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "त्र्ठद्"
-      ],
-      "romanLines": [
-        "Trthad"
       ]
     }
   ],
@@ -87,9 +78,6 @@
     [
       "कहे टेऊँ जिहेँ भय नहिं राई, निर्भय जग में रहत सदाई ।",
       "तां संग भय से तरो ॥४ ॥"
-    ],
-    [
-      "त्र्ठद्"
     ]
   ],
   "romanLyrics": [
@@ -98,19 +86,16 @@
       "Gyaan Se Taahin Haro || 1 ||"
     ],
     [
-      "Ek Brahmaa Sab Maahin Samaanaa, So Teraa Hai Rup Sujaanaa.",
+      "Ek Brahmaa Sab Maahin Samaanaa, So Teraa Hai Roop Sujaanaa.",
       "Apne Se Na Daro || 2 ||"
     ],
     [
-      "Ek Pitaa Prabhu Sabkaa Jaano, Sab Jivan Ko Baalak Maano.",
+      "Ek Pitaa Prabhu Sabkaa Jaano, Sab Jeevan Ko Baalak Maano.",
       "Bhaai Se Bhay Na Dharo || 3 ||"
     ],
     [
-      "Kahe Teun Jihen Bhay Nahin Raai, Nirbhay Jag Men Rahat Sadaai.",
+      "Kahe Teun Jihen Bhay Nahin Raai, Nirbhay Jag Mein Rahat Sadaai.",
       "Taan Sang Bhay Se Taro || 4 ||"
-    ],
-    [
-      "Trthad"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 386,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 226",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

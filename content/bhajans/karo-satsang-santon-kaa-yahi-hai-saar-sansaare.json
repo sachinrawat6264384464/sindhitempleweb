@@ -22,18 +22,18 @@
         "करो प्रयाग इस्नाना, नहीं सत्संग सम सारे ॥१ ॥"
       ],
       "romanLines": [
-        "Bahut Vidhi Karm Yajny Daanaa, Vrat Tap Nem Jap Naanaa.",
+        "Bahut Vidhi Karm Yagy Daanaa, Vrat Tap Nem Jap Naanaa.",
         "Karo Prayaag Isnaanaa, Nahin Satsang Sam Saare || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "चन्दन शशि शीत जग माहीं, उभय सत्‌संग सम नाहीं ।",
+        "चन्दन शशि शीत जग माहीं, उभय सत्संग सम नाहीं ।",
         "सदा सेवो सज्जन ताहीं, सर्व संसा श्रम टारे ॥२ ॥"
       ],
       "romanLines": [
-        "Chandan Shashi Shit Jag Maahin, Ubhay Sat‌Sang Sam Naahin.",
+        "Chandan Shashi Sheet Jag Maahin, Ubhay Satsang Sam Naahin.",
         "Sadaa Sevo Sajjan Taahin, Sarv Sansaa Shram Taare || 2 ||"
       ]
     },
@@ -55,17 +55,8 @@
         "बोहथ जग साधु संग जानो, तुरत भव सिन्धु जो तारे ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Saty Maano, Yahi Nishchay Hriday Aano.",
+        "Kahe Teun Satya Maano, Yahi Nishchay Hriday Aano.",
         "Bohath Jag Saadhu Sang Jaano, Turat Bhav Sindhu Jo Taare || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "कान"
-      ],
-      "romanLines": [
-        "Kaan"
       ]
     }
   ],
@@ -75,7 +66,7 @@
       "करो प्रयाग इस्नाना, नहीं सत्संग सम सारे ॥१ ॥"
     ],
     [
-      "चन्दन शशि शीत जग माहीं, उभय सत्‌संग सम नाहीं ।",
+      "चन्दन शशि शीत जग माहीं, उभय सत्संग सम नाहीं ।",
       "सदा सेवो सज्जन ताहीं, सर्व संसा श्रम टारे ॥२ ॥"
     ],
     [
@@ -85,18 +76,15 @@
     [
       "कहे टेऊँ सत्य मानो, यही निश्चय हृदय आनो ।",
       "बोहथ जग साधु संग जानो, तुरत भव सिन्धु जो तारे ॥४ ॥"
-    ],
-    [
-      "कान"
     ]
   ],
   "romanLyrics": [
     [
-      "Bahut Vidhi Karm Yajny Daanaa, Vrat Tap Nem Jap Naanaa.",
+      "Bahut Vidhi Karm Yagy Daanaa, Vrat Tap Nem Jap Naanaa.",
       "Karo Prayaag Isnaanaa, Nahin Satsang Sam Saare || 1 ||"
     ],
     [
-      "Chandan Shashi Shit Jag Maahin, Ubhay Sat‌Sang Sam Naahin.",
+      "Chandan Shashi Sheet Jag Maahin, Ubhay Satsang Sam Naahin.",
       "Sadaa Sevo Sajjan Taahin, Sarv Sansaa Shram Taare || 2 ||"
     ],
     [
@@ -104,11 +92,8 @@
       "Vahi Satsang Se Leve, Atal Vishvaas Jo Dhaare || 3 ||"
     ],
     [
-      "Kahe Teun Saty Maano, Yahi Nishchay Hriday Aano.",
+      "Kahe Teun Satya Maano, Yahi Nishchay Hriday Aano.",
       "Bohath Jag Saadhu Sang Jaano, Turat Bhav Sindhu Jo Taare || 4 ||"
-    ],
-    [
-      "Kaan"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 633,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 339",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Man Dekh Dekh Dekh Zaraa.",
-    "Nain Khol Ke Dil Darpan Men, Darshan Apnaa Dekh Zaraa (Tek)."
+    "Nain Khol Ke Dil Darpan Mein, Darshan Apnaa Dekh Zaraa (Tek)."
   ],
   "verses": [
     {
@@ -25,7 +25,7 @@
       ],
       "romanLines": [
         "Pahle Satkarmon Ko Karle, Dil Darpan Ke Mal Ko Harle.",
-        "Pichhe Taamen Vritti Dharle, Drishti Pare Avrekh Zaraa || 1 ||"
+        "Peechhe Taamen Vritti Dharle, Drishti Pare Avrekh Zaraa || 1 ||"
       ]
     },
     {
@@ -36,18 +36,18 @@
       ],
       "romanLines": [
         "Nishchal Karke Dil Darpan Ko, Taamen Dekho Nij Darshan Ko.",
-        "Guru Sang Thir Kar Darpan Man Ko, Maare Mantr Mekh Zaraa || 2 ||"
+        "Guru Sang Thir Kar Darpan Man Ko, Maare Mantra Mekh Zaraa || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "कस्तूरी ज्यों मृग के अन्तर, दूण्डत बाहर मूण्ठ निरन्तर ।",
+        "कस्तूरी ज्यों मृग के अन्तर, दूण्डत बाहर मूढ़ निरन्तर ।",
         "तैसे आनन्द तेरे भीतर, अन्तर्मुख हो पेख ज़रा ॥३ ॥"
       ],
       "romanLines": [
-        "Kasturi Jyon Mrig Ke Antar, Dundat Baahar Munth Nirantar.",
-        "Taise Aanand Tere Bhitar, Antarmukh Ho Pekh Zaraa || 3 ||"
+        "Kastoori Jyon Mrig Ke Antar, Doondat Baahar Moorh Nirantar.",
+        "Taise Aanand Tere Bheetar, Antarmukh Ho Pekh Zaraa || 3 ||"
       ]
     },
     {
@@ -59,15 +59,6 @@
       "romanLines": [
         "Niraavran Karke Dil Darpan, Kahe Teun Dekho Nij Darshan.",
         "Darshan Karke Hovo Prasann, Meto Jam Kaa Lekh Zaraa || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ठ्ह"
-      ],
-      "romanLines": [
-        "Thh"
       ]
     }
   ],
@@ -81,36 +72,30 @@
       "गुरु संग थिर कर दर्पन मन को , मारे मंत्र मेख ज़रा ॥२ ॥"
     ],
     [
-      "कस्तूरी ज्यों मृग के अन्तर, दूण्डत बाहर मूण्ठ निरन्तर ।",
+      "कस्तूरी ज्यों मृग के अन्तर, दूण्डत बाहर मूढ़ निरन्तर ।",
       "तैसे आनन्द तेरे भीतर, अन्तर्मुख हो पेख ज़रा ॥३ ॥"
     ],
     [
       "निरावरण करके दिल दर्पन, कहे टेऊँ देखो निज दर्शन ।",
       "दर्शन करके होवो प्रसन्न, मेटो जम का लेख ज़रा ॥४ ॥"
-    ],
-    [
-      "ठ्ह"
     ]
   ],
   "romanLyrics": [
     [
       "Pahle Satkarmon Ko Karle, Dil Darpan Ke Mal Ko Harle.",
-      "Pichhe Taamen Vritti Dharle, Drishti Pare Avrekh Zaraa || 1 ||"
+      "Peechhe Taamen Vritti Dharle, Drishti Pare Avrekh Zaraa || 1 ||"
     ],
     [
       "Nishchal Karke Dil Darpan Ko, Taamen Dekho Nij Darshan Ko.",
-      "Guru Sang Thir Kar Darpan Man Ko, Maare Mantr Mekh Zaraa || 2 ||"
+      "Guru Sang Thir Kar Darpan Man Ko, Maare Mantra Mekh Zaraa || 2 ||"
     ],
     [
-      "Kasturi Jyon Mrig Ke Antar, Dundat Baahar Munth Nirantar.",
-      "Taise Aanand Tere Bhitar, Antarmukh Ho Pekh Zaraa || 3 ||"
+      "Kastoori Jyon Mrig Ke Antar, Doondat Baahar Moorh Nirantar.",
+      "Taise Aanand Tere Bheetar, Antarmukh Ho Pekh Zaraa || 3 ||"
     ],
     [
       "Niraavran Karke Dil Darpan, Kahe Teun Dekho Nij Darshan.",
       "Darshan Karke Hovo Prasann, Meto Jam Kaa Lekh Zaraa || 4 ||"
-    ],
-    [
-      "Thh"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 126,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 89",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

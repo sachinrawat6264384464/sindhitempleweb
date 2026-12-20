@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Mere Man Raam Sumar Avinaashi.",
-    "Jaanke Sumrat Sab Dukh Naashe Tute Yam Ki Phaasi (Tek)."
+    "Jaanke Sumrat Sab Dukh Naashe Toote Yam Ki Phaasi (Tek)."
   ],
   "verses": [
     {
@@ -36,7 +36,7 @@
       ],
       "romanLines": [
         "Raam Naam Kaa Sumran Kar Bahu Jag Te Bhaye Udaasi.",
-        "Gopichand Bharthari Pipaa Ban Gaye Ban Ke Vaasi || 2 ||"
+        "Gopeechand Bharthari Peepaa Ban Gaye Ban Ke Vaasi || 2 ||"
       ]
     },
     {
@@ -48,15 +48,6 @@
       "romanLines": [
         "Raam Naam Ke Sumran Se Hi Paap Pujj Ho Naashi.",
         "Kahe Teun Hari Ke Sumran Bin Yampur Hove Haasi || 3 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "त्ठ"
-      ],
-      "romanLines": [
-        "Tth"
       ]
     }
   ],
@@ -72,9 +63,6 @@
     [
       "राम नाम के सुमरन से ही पाप पुज्ज हो नाशी ।",
       "कहे टेऊँ हरि के सुमरण बिन यमपुर होवे हासी ॥३ ॥"
-    ],
-    [
-      "त्ठ"
     ]
   ],
   "romanLyrics": [
@@ -84,14 +72,11 @@
     ],
     [
       "Raam Naam Kaa Sumran Kar Bahu Jag Te Bhaye Udaasi.",
-      "Gopichand Bharthari Pipaa Ban Gaye Ban Ke Vaasi || 2 ||"
+      "Gopeechand Bharthari Peepaa Ban Gaye Ban Ke Vaasi || 2 ||"
     ],
     [
       "Raam Naam Ke Sumran Se Hi Paap Pujj Ho Naashi.",
       "Kahe Teun Hari Ke Sumran Bin Yampur Hove Haasi || 3 ||"
-    ],
-    [
-      "Tth"
     ]
   ],
   "alternateSpellings": [
@@ -110,5 +95,5 @@
   "overallOrder": 465,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 261",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,99 @@
+{
+  "id": "bhajan-0771",
+  "slug": "aap-pachhaano-aap-pachhaano-aap-pachhaano-meet-hamaare",
+  "categoryId": "raag-pilaa",
+  "categoryName": "राग पीला",
+  "romanCategoryName": "Raag Pilaa",
+  "title": "आप पछानो आप पछानो, आप पछानो मीत हमारे",
+  "romanTitle": "Aap Pachhaano Aap Pachhaano, Aap Pachhaano Meet Hamaare",
+  "firstLine": "Aap Pachhaano Aap Pachhaano, Aap Pachhaano Meet Hamaare.",
+  "heading": "।। राग पीला भजन ॥।। ५१ ।। ७७३।॥",
+  "tek": [
+    "आप पछानो आप पछानो, आप पछानो मीत हमारे ।",
+    "आप पछाने सो हरि जाने, अविद्या हाने वेद पुकारे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Aap Pachhaano Aap Pachhaano, Aap Pachhaano Meet Hamaare.",
+    "Aap Pachhaane So Hari Jaane, Avidyaa Haane Ved Pukaare (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "आप पछानन चाबी जानो, हरि पहिचानन केरी मानो ।",
+        "हरि पहिचाने आप लखे नहिं, आप पछाने हरिहिं निहारे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Aap Pachhaanan Chaabi Jaano, Hari Pahichaanan Keri Maano.",
+        "Hari Pahichaane Aap Lakhe Nahin, Aap Pachhaane Harihin Nihaare || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हरि का जानन सुगम पछानो, अपना जानन अगम पछानो ।",
+        "हरि के जाने मोक्ष न पावे, आप पछाने हो भव पारे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Hari Kaa Jaanan Sugam Pachhaano, Apnaa Jaanan Agam Pachhaano.",
+        "Hari Ke Jaane Moksh Na Paave, Aap Pachhaane Ho Bhav Paare || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे. टेऊँ तुम सर्व त्यागो, अपने आतम में अनुरागो ।",
+        "अपने जानन की गम लीजे, श्रद्धा से चल गुरु के द्वारे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kahe. Teun Tum Sarv Tyaago, Apne Aatam Mein Anuraago.",
+        "Apne Jaanan Ki Gam Leeje, Shraddhaa Se Chal Guru Ke Dvaare || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आप पछानन चाबी जानो, हरि पहिचानन केरी मानो ।",
+      "हरि पहिचाने आप लखे नहिं, आप पछाने हरिहिं निहारे ॥१ ॥"
+    ],
+    [
+      "हरि का जानन सुगम पछानो, अपना जानन अगम पछानो ।",
+      "हरि के जाने मोक्ष न पावे, आप पछाने हो भव पारे ॥२ ॥"
+    ],
+    [
+      "कहे. टेऊँ तुम सर्व त्यागो, अपने आतम में अनुरागो ।",
+      "अपने जानन की गम लीजे, श्रद्धा से चल गुरु के द्वारे ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aap Pachhaanan Chaabi Jaano, Hari Pahichaanan Keri Maano.",
+      "Hari Pahichaane Aap Lakhe Nahin, Aap Pachhaane Harihin Nihaare || 1 ||"
+    ],
+    [
+      "Hari Kaa Jaanan Sugam Pachhaano, Apnaa Jaanan Agam Pachhaano.",
+      "Hari Ke Jaane Moksh Na Paave, Aap Pachhaane Ho Bhav Paare || 2 ||"
+    ],
+    [
+      "Kahe. Teun Tum Sarv Tyaago, Apne Aatam Mein Anuraago.",
+      "Apne Jaanan Ki Gam Leeje, Shraddhaa Se Chal Guru Ke Dvaare || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "आप पछानो आप पछानो, आप पछानो मीत हमारे",
+    "Aap Pachhaano Aap Pachhaano, Aap Pachhaano Meet Hamaare",
+    "राग पीला भजन 50",
+    "Raag Pilaa Bhajan 50"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pilaa",
+    "bhajan"
+  ],
+  "displayOrder": 50,
+  "overallOrder": 771,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 408",
+  "updatedAt": "2026-12-20"
+}

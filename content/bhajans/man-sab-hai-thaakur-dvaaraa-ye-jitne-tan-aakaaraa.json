@@ -23,7 +23,7 @@
       ],
       "romanLines": [
         "Tan Mandir Hain Sundar Saare, Kudrat Jore Sakal Sambaare.",
-        "Baithaa Ismen Krishn Muraare, Nit Kariye Taahin Juhaaraa || 1 ||"
+        "Baithaa Ismen Krishna Muraare, Nit Kariye Taahin Juhaaraa || 1 ||"
       ]
     },
     {
@@ -33,19 +33,19 @@
         "किसमें भेद न धरो प्यारे, कर देखो मन वीचारा ॥२ ॥"
       ],
       "romanLines": [
-        "Tan Mandir Bahu Jagat Menjhaare, Thaakur Sab Men Ek Udaare.",
-        "Kismen Bhed Na Dharo Pyaare, Kar Dekho Man Vichaaraa || 2 ||"
+        "Tan Mandir Bahu Jagat Menjhaare, Thaakur Sab Mein Ek Udaare.",
+        "Kismen Bhed Na Dharo Pyaare, Kar Dekho Man Veechaaraa || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
         "अन मन्दिरों से तन शुभ मन्दिर, बैठा चेतन इसके अन्दर ।",
-        "कहे टेऊँ ले गुरु से मन्त्र, कर सेवा सबकी प्यारा ॥ ।३े ॥ ।"
+        "कहे टेऊँ ले गुरु से मन्त्र, कर सेवा सबकी प्यारा ॥३ ॥"
       ],
       "romanLines": [
         "An Mandiron Se Tan Shubh Mandir, Baithaa Chetan Iske Andar.",
-        "Kahe Teun Le Guru Se Mantr, Kar Sevaa Sabki Pyaaraa || 3E ||"
+        "Kahe Teun Le Guru Se Mantra, Kar Sevaa Sabki Pyaaraa || 3 ||"
       ]
     }
   ],
@@ -60,21 +60,21 @@
     ],
     [
       "अन मन्दिरों से तन शुभ मन्दिर, बैठा चेतन इसके अन्दर ।",
-      "कहे टेऊँ ले गुरु से मन्त्र, कर सेवा सबकी प्यारा ॥ ।३े ॥ ।"
+      "कहे टेऊँ ले गुरु से मन्त्र, कर सेवा सबकी प्यारा ॥३ ॥"
     ]
   ],
   "romanLyrics": [
     [
       "Tan Mandir Hain Sundar Saare, Kudrat Jore Sakal Sambaare.",
-      "Baithaa Ismen Krishn Muraare, Nit Kariye Taahin Juhaaraa || 1 ||"
+      "Baithaa Ismen Krishna Muraare, Nit Kariye Taahin Juhaaraa || 1 ||"
     ],
     [
-      "Tan Mandir Bahu Jagat Menjhaare, Thaakur Sab Men Ek Udaare.",
-      "Kismen Bhed Na Dharo Pyaare, Kar Dekho Man Vichaaraa || 2 ||"
+      "Tan Mandir Bahu Jagat Menjhaare, Thaakur Sab Mein Ek Udaare.",
+      "Kismen Bhed Na Dharo Pyaare, Kar Dekho Man Veechaaraa || 2 ||"
     ],
     [
       "An Mandiron Se Tan Shubh Mandir, Baithaa Chetan Iske Andar.",
-      "Kahe Teun Le Guru Se Mantr, Kar Sevaa Sabki Pyaaraa || 3E ||"
+      "Kahe Teun Le Guru Se Mantra, Kar Sevaa Sabki Pyaaraa || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -93,5 +93,5 @@
   "overallOrder": 401,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 234",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -19,11 +19,11 @@
       "verseNumber": 1,
       "lines": [
         "स्वप्ने के सम यह जग जानो, सर्व पदार्थ मिथ्या मानो ।",
-        "तांको छोड़ उदारी ॥8 ॥"
+        "तांको छोड़ उदारी ॥१ ॥"
       ],
       "romanLines": [
         "Svapne Ke Sam Yah Jag Jaano, Sarv Padaarth Mithyaa Maano.",
-        "Taanko Chhor Udaari || 8 ||"
+        "Taanko Chhor Udaari || 1 ||"
       ]
     },
     {
@@ -33,20 +33,18 @@
         "त्यागो तांकी यारी ॥२ ॥"
       ],
       "romanLines": [
-        "Svaarth Kaa Hai Sab Parivaaraa, Vipatti Kaal Men Karat Kinaaraa.",
+        "Svaarth Kaa Hai Sab Parivaaraa, Vipatti Kaal Mein Karat Kinaaraa.",
         "Tyaago Taanki Yaari || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "द्द्",
-        "सद्‌गुरु से मिल आप जगाओ, हरि सुमरण में श्रुति लगाओ ।",
+        "सद्गुरु से मिल आप जगाओ, हरि सुमरण में श्रुति लगाओ ।",
         "करके नित हुशियारी ॥३ ॥"
       ],
       "romanLines": [
-        "Dd",
-        "Sad‌Guru Se Mil Aap Jagaao, Hari Sumran Men Shruti Lagaao.",
+        "Sadguru Se Mil Aap Jagaao, Hari Sumran Mein Shruti Lagaao.",
         "Karke Nit Hushiyaari || 3 ||"
       ]
     },
@@ -57,7 +55,7 @@
         "ज्ञान गहो सुखकारी ॥४ ॥"
       ],
       "romanLines": [
-        "Kahtaa Teun Veg Sambhaaro, Hiraa Maanush Janm Na Haaro.",
+        "Kahtaa Teun Veg Sambhaaro, Heeraa Maanush Janm Na Haaro.",
         "Gyaan Gaho Sukhkaari || 4 ||"
       ]
     }
@@ -65,15 +63,14 @@
   "lyrics": [
     [
       "स्वप्ने के सम यह जग जानो, सर्व पदार्थ मिथ्या मानो ।",
-      "तांको छोड़ उदारी ॥8 ॥"
+      "तांको छोड़ उदारी ॥१ ॥"
     ],
     [
       "स्वार्थ का है सब परिवारा, विपत्ति काल में करत किनारा ।",
       "त्यागो तांकी यारी ॥२ ॥"
     ],
     [
-      "द्द्",
-      "सद्‌गुरु से मिल आप जगाओ, हरि सुमरण में श्रुति लगाओ ।",
+      "सद्गुरु से मिल आप जगाओ, हरि सुमरण में श्रुति लगाओ ।",
       "करके नित हुशियारी ॥३ ॥"
     ],
     [
@@ -84,19 +81,18 @@
   "romanLyrics": [
     [
       "Svapne Ke Sam Yah Jag Jaano, Sarv Padaarth Mithyaa Maano.",
-      "Taanko Chhor Udaari || 8 ||"
+      "Taanko Chhor Udaari || 1 ||"
     ],
     [
-      "Svaarth Kaa Hai Sab Parivaaraa, Vipatti Kaal Men Karat Kinaaraa.",
+      "Svaarth Kaa Hai Sab Parivaaraa, Vipatti Kaal Mein Karat Kinaaraa.",
       "Tyaago Taanki Yaari || 2 ||"
     ],
     [
-      "Dd",
-      "Sad‌Guru Se Mil Aap Jagaao, Hari Sumran Men Shruti Lagaao.",
+      "Sadguru Se Mil Aap Jagaao, Hari Sumran Mein Shruti Lagaao.",
       "Karke Nit Hushiyaari || 3 ||"
     ],
     [
-      "Kahtaa Teun Veg Sambhaaro, Hiraa Maanush Janm Na Haaro.",
+      "Kahtaa Teun Veg Sambhaaro, Heeraa Maanush Janm Na Haaro.",
       "Gyaan Gaho Sukhkaari || 4 ||"
     ]
   ],
@@ -116,5 +112,5 @@
   "overallOrder": 655,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 349",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

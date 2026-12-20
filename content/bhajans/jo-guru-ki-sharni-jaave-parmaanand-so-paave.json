@@ -23,29 +23,29 @@
       ],
       "romanLines": [
         "Guru Bin Shaant Kabhi Nahin Aavhin, Aise Ved Bataave.",
-        "Chaahe Jap Tap Tirath Karle, Chaahe Jog Kamaave || 8 || 1 ||"
+        "Chaahe Jap Tap Teerath Karle, Chaahe Jog Kamaave || 8 || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "सत्‌गुरु के संग हरदम रह जो, ममता मोह मिटावे ।",
+        "सत्गुरु के संग हरदम रह जो, ममता मोह मिटावे ।",
         "सार शब्द का सुमरन कर सो, निज स्वरूप समावे ॥२ ॥"
       ],
       "romanLines": [
-        "Sat‌Guru Ke Sang Hardam Rah Jo, Mamtaa Moh Mitaave.",
-        "Saar Shabd Kaa Sumran Kar So, Nij Svarup Samaave || 2 ||"
+        "Satguru Ke Sang Hardam Rah Jo, Mamtaa Moh Mitaave.",
+        "Saar Shabd Kaa Sumran Kar So, Nij Svaroop Samaave || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "सत्‌गुरु साचा ब्रहमज्ञानी, संशय श्रम नसावे ।",
-        "काचे गुरु ते भ्रम न भागे, फिर फिर जोनी आवे ॥ ।३े । ॥ ।"
+        "सत्गुरु साचा ब्रहमज्ञानी, संशय श्रम नसावे ।",
+        "काचे गुरु ते भ्रम न भागे, फिर फिर जोनी आवे ॥३ ॥"
       ],
       "romanLines": [
-        "Sat‌Guru Saachaa Brahmajnyaani, Sanshay Shram Nasaave.",
-        "Kaache Guru Te Bhram Na Bhaage, Phir Phir Joni Aave || 3E ||"
+        "Satguru Saachaa Brahmagyaani, Sanshay Shram Nasaave.",
+        "Kaache Guru Te Bhram Na Bhaage, Phir Phir Joni Aave || 3 ||"
       ]
     },
     {
@@ -55,7 +55,7 @@
         "निज आतम की लखिया ले सो, अनुभव ज्योति जगावे ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Jo Puran Guru Ke, Charne Dhyaan Lagaave.",
+        "Kahe Teun Jo Pooran Guru Ke, Charne Dhyaan Lagaave.",
         "Nij Aatam Ki Lakhiyaa Le So, Anubhav Jyoti Jagaave || 4 ||"
       ]
     }
@@ -66,12 +66,12 @@
       "चाहे जप तप तीरथ करले, चाहे जोग कमावे ॥ ।8 ॥१ ॥"
     ],
     [
-      "सत्‌गुरु के संग हरदम रह जो, ममता मोह मिटावे ।",
+      "सत्गुरु के संग हरदम रह जो, ममता मोह मिटावे ।",
       "सार शब्द का सुमरन कर सो, निज स्वरूप समावे ॥२ ॥"
     ],
     [
-      "सत्‌गुरु साचा ब्रहमज्ञानी, संशय श्रम नसावे ।",
-      "काचे गुरु ते भ्रम न भागे, फिर फिर जोनी आवे ॥ ।३े । ॥ ।"
+      "सत्गुरु साचा ब्रहमज्ञानी, संशय श्रम नसावे ।",
+      "काचे गुरु ते भ्रम न भागे, फिर फिर जोनी आवे ॥३ ॥"
     ],
     [
       "कहे टेऊँ जो पूरन गुरु के, चरने ध्यान लगावे ।",
@@ -81,18 +81,18 @@
   "romanLyrics": [
     [
       "Guru Bin Shaant Kabhi Nahin Aavhin, Aise Ved Bataave.",
-      "Chaahe Jap Tap Tirath Karle, Chaahe Jog Kamaave || 8 || 1 ||"
+      "Chaahe Jap Tap Teerath Karle, Chaahe Jog Kamaave || 8 || 1 ||"
     ],
     [
-      "Sat‌Guru Ke Sang Hardam Rah Jo, Mamtaa Moh Mitaave.",
-      "Saar Shabd Kaa Sumran Kar So, Nij Svarup Samaave || 2 ||"
+      "Satguru Ke Sang Hardam Rah Jo, Mamtaa Moh Mitaave.",
+      "Saar Shabd Kaa Sumran Kar So, Nij Svaroop Samaave || 2 ||"
     ],
     [
-      "Sat‌Guru Saachaa Brahmajnyaani, Sanshay Shram Nasaave.",
-      "Kaache Guru Te Bhram Na Bhaage, Phir Phir Joni Aave || 3E ||"
+      "Satguru Saachaa Brahmagyaani, Sanshay Shram Nasaave.",
+      "Kaache Guru Te Bhram Na Bhaage, Phir Phir Joni Aave || 3 ||"
     ],
     [
-      "Kahe Teun Jo Puran Guru Ke, Charne Dhyaan Lagaave.",
+      "Kahe Teun Jo Pooran Guru Ke, Charne Dhyaan Lagaave.",
       "Nij Aatam Ki Lakhiyaa Le So, Anubhav Jyoti Jagaave || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 286,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 174",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

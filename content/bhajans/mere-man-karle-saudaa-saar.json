@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Mere Man Karle Saudaa Saar.",
-    "Desh Chhor Pardesh Men Aaye Lije Naam Vyaapaar (Tek)."
+    "Desh Chhor Pardesh Mein Aaye Leeje Naam Vyaapaar (Tek)."
   ],
   "verses": [
     {
@@ -25,20 +25,18 @@
       ],
       "romanLines": [
         "Sam Dam Shraddhaa Upsham Titikshaa Dhar Santosh Vichaar.",
-        "Tan Man Dhan Vaani Se Karle Dinon Par Upkaar || 1 ||"
+        "Tan Man Dhan Vaani Se Karle Deenon Par Upkaar || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "गठ्द",
         "मैत्री करुणा मुदिता उपेक्षा चारों हृदय धार ।",
         "नवधा भक्ती नौका में चढ़ भव जल उतरो पार ॥२ ॥"
       ],
       "romanLines": [
-        "Gathd",
         "Maitri Karunaa Muditaa Upekshaa Chaaron Hriday Dhaar.",
-        "Navdhaa Bhakti Naukaa Men Charh Bhav Jal Utro Paar || 2 ||"
+        "Navdhaa Bhakti Naukaa Mein Charh Bhav Jal Utro Paar || 2 ||"
       ]
     },
     {
@@ -48,8 +46,8 @@
         "ज्ञान विज्ञान वैराग्य धरे तुम पाओ सूख अपार ॥३ ॥"
       ],
       "romanLines": [
-        "Dhyaan Dhaarnaa Laay Samaadhi Dekho Divy Didaar.",
-        "Gyaan Vijnyaan Vairaagya Dhare Tum Paao Sukh Apaar || 3 ||"
+        "Dhyaan Dhaarnaa Laay Samaadhi Dekho Divya Deedaar.",
+        "Gyaan Vigyaan Vairaagya Dhare Tum Paao Sukh Apaar || 3 ||"
       ]
     },
     {
@@ -70,7 +68,6 @@
       "तन मन धन वाणी से करले दीनों पर उपकार ॥१ ॥"
     ],
     [
-      "गठ्द",
       "मैत्री करुणा मुदिता उपेक्षा चारों हृदय धार ।",
       "नवधा भक्ती नौका में चढ़ भव जल उतरो पार ॥२ ॥"
     ],
@@ -86,16 +83,15 @@
   "romanLyrics": [
     [
       "Sam Dam Shraddhaa Upsham Titikshaa Dhar Santosh Vichaar.",
-      "Tan Man Dhan Vaani Se Karle Dinon Par Upkaar || 1 ||"
+      "Tan Man Dhan Vaani Se Karle Deenon Par Upkaar || 1 ||"
     ],
     [
-      "Gathd",
       "Maitri Karunaa Muditaa Upekshaa Chaaron Hriday Dhaar.",
-      "Navdhaa Bhakti Naukaa Men Charh Bhav Jal Utro Paar || 2 ||"
+      "Navdhaa Bhakti Naukaa Mein Charh Bhav Jal Utro Paar || 2 ||"
     ],
     [
-      "Dhyaan Dhaarnaa Laay Samaadhi Dekho Divy Didaar.",
-      "Gyaan Vijnyaan Vairaagya Dhare Tum Paao Sukh Apaar || 3 ||"
+      "Dhyaan Dhaarnaa Laay Samaadhi Dekho Divya Deedaar.",
+      "Gyaan Vigyaan Vairaagya Dhare Tum Paao Sukh Apaar || 3 ||"
     ],
     [
       "Kahe Teun Yah Saachaa Saudaa Miltaa Sant Dvaar.",
@@ -118,5 +114,5 @@
   "overallOrder": 211,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 133",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

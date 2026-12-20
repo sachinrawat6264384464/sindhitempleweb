@@ -42,32 +42,23 @@
     {
       "verseNumber": 3,
       "lines": [
-        "| 9 ॥9 ॥"
-      ],
-      "romanLines": [
-        "|| 9 || 9 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
         "दानी चाहत करलूं दाना, मानी चाहत होवे माना ।",
         "लोभी नर नित चाहत धन को ॥३ ॥"
       ],
       "romanLines": [
-        "Daani Chaahat Karlun Daanaa, Maani Chaahat Hove Maanaa.",
+        "Daani Chaahat Karloon Daanaa, Maani Chaahat Hove Maanaa.",
         "Lobhi Nar Nit Chaahat Dhan Ko || 3 ||"
       ]
     },
     {
-      "verseNumber": 5,
+      "verseNumber": 4,
       "lines": [
         "कहे टेऊँ तिय चाहत कन्ता, सन्त सेवी चाहत है सन्ता ।",
         "भूखा हरदम चाहत अन्न को ॥४ ॥"
       ],
       "romanLines": [
         "Kahe Teun Tiy Chaahat Kantaa, Sant Sevi Chaahat Hai Santaa.",
-        "Bhukhaa Hardam Chaahat Ann Ko || 4 ||"
+        "Bhookhaa Hardam Chaahat Ann Ko || 4 ||"
       ]
     }
   ],
@@ -79,9 +70,6 @@
     [
       "नेमी चाहत नेम निभाना, प्रेमी चाहत प्रेम बढ़ाना ।",
       "धर्मी चाहत पालन पन को ॥२ ॥"
-    ],
-    [
-      "| 9 ॥9 ॥"
     ],
     [
       "दानी चाहत करलूं दाना, मानी चाहत होवे माना ।",
@@ -102,15 +90,12 @@
       "Dharmi Chaahat Paalan Pan Ko || 2 ||"
     ],
     [
-      "|| 9 || 9 ||"
-    ],
-    [
-      "Daani Chaahat Karlun Daanaa, Maani Chaahat Hove Maanaa.",
+      "Daani Chaahat Karloon Daanaa, Maani Chaahat Hove Maanaa.",
       "Lobhi Nar Nit Chaahat Dhan Ko || 3 ||"
     ],
     [
       "Kahe Teun Tiy Chaahat Kantaa, Sant Sevi Chaahat Hai Santaa.",
-      "Bhukhaa Hardam Chaahat Ann Ko || 4 ||"
+      "Bhookhaa Hardam Chaahat Ann Ko || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 190,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 123",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

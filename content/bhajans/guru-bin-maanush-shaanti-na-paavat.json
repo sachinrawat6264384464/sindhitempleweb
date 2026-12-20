@@ -20,10 +20,10 @@
     {
       "verseNumber": 1,
       "lines": [
-        "जो गुरु से उपदेश न लेवे, अन्त समय पछतावे ॥8 ॥१ ॥"
+        "जो गुरु से उपदेश न लेवे, अन्त समय पछतावे ॥१ ॥"
       ],
       "romanLines": [
-        "Jo Guru Se Updesh Na Leve, Ant Samay Pachhtaave || 8 || 1 ||"
+        "Jo Guru Se Updesh Na Leve, Ant Samay Pachhtaave || 1 ||"
       ]
     },
     {
@@ -32,7 +32,7 @@
         "निगुरे की गति कबहूं न होवे, मर कर जमपुर जावे ॥२ ॥"
       ],
       "romanLines": [
-        "Nigure Ki Gati Kabhun Na Hove, Mar Kar Jampur Jaave || 2 ||"
+        "Nigure Ki Gati Kabhoon Na Hove, Mar Kar Jampur Jaave || 2 ||"
       ]
     },
     {
@@ -50,13 +50,13 @@
         "कहता टेऊँ निगुरा फिर फिर, चौरासी में धावे ॥४ ॥"
       ],
       "romanLines": [
-        "Kahtaa Teun Niguraa Phir Phir, Chauraasi Men Dhaave || 4 ||"
+        "Kahtaa Teun Niguraa Phir Phir, Chauraasi Mein Dhaave || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "जो गुरु से उपदेश न लेवे, अन्त समय पछतावे ॥8 ॥१ ॥"
+      "जो गुरु से उपदेश न लेवे, अन्त समय पछतावे ॥१ ॥"
     ],
     [
       "निगुरे की गति कबहूं न होवे, मर कर जमपुर जावे ॥२ ॥"
@@ -70,16 +70,16 @@
   ],
   "romanLyrics": [
     [
-      "Jo Guru Se Updesh Na Leve, Ant Samay Pachhtaave || 8 || 1 ||"
+      "Jo Guru Se Updesh Na Leve, Ant Samay Pachhtaave || 1 ||"
     ],
     [
-      "Nigure Ki Gati Kabhun Na Hove, Mar Kar Jampur Jaave || 2 ||"
+      "Nigure Ki Gati Kabhoon Na Hove, Mar Kar Jampur Jaave || 2 ||"
     ],
     [
       "Nigure Kaa Ati Naam Buraa Hai, Bhagvat Ko Naa Bhaave || 3 ||"
     ],
     [
-      "Kahtaa Teun Niguraa Phir Phir, Chauraasi Men Dhaave || 4 ||"
+      "Kahtaa Teun Niguraa Phir Phir, Chauraasi Mein Dhaave || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -98,5 +98,5 @@
   "overallOrder": 509,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 283",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

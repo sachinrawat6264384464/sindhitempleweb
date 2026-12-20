@@ -21,11 +21,11 @@
       "verseNumber": 1,
       "lines": [
         "नामदेव हित गऊ जिवाकर लाज बचाई प्यारे ।",
-        "सैने सधने का दुख मेटे तांके काज संवारे ॥8 ॥"
+        "सैने सधने का दुख मेटे तांके काज संवारे ॥१ ॥"
       ],
       "romanLines": [
         "Naamdev Hit Gau Jivaakar Laaj Bachaai Pyaare.",
-        "Saine Sadhne Kaa Dukh Mete Taanke Kaaj Sanvaare || 8 ||"
+        "Saine Sadhne Kaa Dukh Mete Taanke Kaaj Sanvaare || 1 ||"
       ]
     },
     {
@@ -36,7 +36,7 @@
       ],
       "romanLines": [
         "Bhakt Prahlaad Kaa Kasht Nivaaraa Ho Narsinh Muraare.",
-        "Dropdi Ki Laaj Rakhi Hari Dekar Chir Apaare || 2 ||"
+        "Dropdi Ki Laaj Rakhi Hari Dekar Cheer Apaare || 2 ||"
       ]
     },
     {
@@ -46,8 +46,8 @@
         "कबीर का हरि शान बढ़ाया खोले अखण्ड भण्डारे ॥३ ॥"
       ],
       "romanLines": [
-        "Jaat Dhanne Kaa Dukh Har Linaa Saanval Khet Sudhaare.",
-        "Kabir Kaa Hari Shaan Barhaayaa Khole Akhand Bhandaare || 3 ||"
+        "Jaat Dhanne Kaa Dukh Har Leenaa Saanval Khet Sudhaare.",
+        "Kabeer Kaa Hari Shaan Barhaayaa Khole Akhand Bhandaare || 3 ||"
       ]
     },
     {
@@ -60,21 +60,12 @@
         "Kahtaa Teun Shravan Deke Suniye Sant Udaare.",
         "Jo Yah Saakhi Saachi Hai To Aaenge Mam Dvaare || 4 ||"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ग््"
-      ],
-      "romanLines": [
-        "Ga"
-      ]
     }
   ],
   "lyrics": [
     [
       "नामदेव हित गऊ जिवाकर लाज बचाई प्यारे ।",
-      "सैने सधने का दुख मेटे तांके काज संवारे ॥8 ॥"
+      "सैने सधने का दुख मेटे तांके काज संवारे ॥१ ॥"
     ],
     [
       "भक्त प्रहलाद का कष्ट निवारा हो नरसिंह मुरारे ।",
@@ -87,30 +78,24 @@
     [
       "कहता टेऊँ श्रवन देके सुनिये सन्त उदारे ।",
       "जो यह साखी साची है तो आएँगे मम द्वारे ॥४ ॥"
-    ],
-    [
-      "ग््"
     ]
   ],
   "romanLyrics": [
     [
       "Naamdev Hit Gau Jivaakar Laaj Bachaai Pyaare.",
-      "Saine Sadhne Kaa Dukh Mete Taanke Kaaj Sanvaare || 8 ||"
+      "Saine Sadhne Kaa Dukh Mete Taanke Kaaj Sanvaare || 1 ||"
     ],
     [
       "Bhakt Prahlaad Kaa Kasht Nivaaraa Ho Narsinh Muraare.",
-      "Dropdi Ki Laaj Rakhi Hari Dekar Chir Apaare || 2 ||"
+      "Dropdi Ki Laaj Rakhi Hari Dekar Cheer Apaare || 2 ||"
     ],
     [
-      "Jaat Dhanne Kaa Dukh Har Linaa Saanval Khet Sudhaare.",
-      "Kabir Kaa Hari Shaan Barhaayaa Khole Akhand Bhandaare || 3 ||"
+      "Jaat Dhanne Kaa Dukh Har Leenaa Saanval Khet Sudhaare.",
+      "Kabeer Kaa Hari Shaan Barhaayaa Khole Akhand Bhandaare || 3 ||"
     ],
     [
       "Kahtaa Teun Shravan Deke Suniye Sant Udaare.",
       "Jo Yah Saakhi Saachi Hai To Aaenge Mam Dvaare || 4 ||"
-    ],
-    [
-      "Ga"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 469,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 263",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

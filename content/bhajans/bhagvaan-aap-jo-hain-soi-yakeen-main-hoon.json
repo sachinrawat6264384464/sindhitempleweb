@@ -1,0 +1,118 @@
+{
+  "id": "bhajan-0821",
+  "slug": "bhagvaan-aap-jo-hain-soi-yakeen-main-hoon",
+  "categoryId": "raag-maanjh",
+  "categoryName": "राग मांझ",
+  "romanCategoryName": "Raag Maanjh",
+  "title": "भगवान आप जो हैं, सोई यकीन मैं हूं",
+  "romanTitle": "Bhagvaan Aap Jo Hain, Soi Yakeen Main Hoon",
+  "firstLine": "Bhagvaan Aap Jo Hain, Soi Yakeen Main Hoon.",
+  "heading": "।। राग मांझ भजन ।। १० ।। ८२३।॥।",
+  "tek": [
+    "भगवान आप जो हैं, सोई यकीन मैं हूं ।",
+    "इत्फाक फ़कत इतना, दाता तूं दीन मैं हूं ॥ । टेक ॥ ।"
+  ],
+  "romanTek": [
+    "Bhagvaan Aap Jo Hain, Soi Yakeen Main Hoon.",
+    "Itphaak Fakat Itnaa, Daataa Tu Deen Main Hoon || . Tek ||"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सागर जहां में तुम हो, सरवर हूं मैं स्वामी ।",
+        "जल कर समान दोनों, तुम ऊँच हीन मैं हूं ॥१ ॥"
+      ],
+      "romanLines": [
+        "Saagar Jahaan Mein Tum Ho, Sarvar Hoon Main Svaami.",
+        "Jal Kar Samaan Donon, Tum Oonch Heen Main Hoon || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सूर्य जहां में तुम हो, दीपक हूं मैं स्वामी ।",
+        "अगि कर समान दोनों, तूं बड़ महीन मैं हूं ॥२ ॥"
+      ],
+      "romanLines": [
+        "Soorya Jahaan Mein Tum Ho, Deepak Hoon Main Svaami.",
+        "Agi Kar Samaan Donon, Tu Bar Maheen Main Hoon || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "राजा जहां में तुम हो, प्रजा हूं मैं स्वामी ।",
+        "मानुष समान दोनों, तेरे अधीन मैं हूं ॥३ ॥"
+      ],
+      "romanLines": [
+        "Raajaa Jahaan Mein Tum Ho, Prajaa Hoon Main Svaami.",
+        "Maanush Samaan Donon, Tere Adheen Main Hoon || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "मैं सत्य बात कहता, तुम मम स्वरूप इक है ।",
+        "कहे टेऊँ भेद ना है, तुम नीर फीन मैं हूं ॥४ ॥"
+      ],
+      "romanLines": [
+        "Main Satya Baat Kahtaa, Tum Mam Svaroop Ik Hai.",
+        "Kahe Teun Bhed Naa Hai, Tum Neer Pheen Main Hoon || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सागर जहां में तुम हो, सरवर हूं मैं स्वामी ।",
+      "जल कर समान दोनों, तुम ऊँच हीन मैं हूं ॥१ ॥"
+    ],
+    [
+      "सूर्य जहां में तुम हो, दीपक हूं मैं स्वामी ।",
+      "अगि कर समान दोनों, तूं बड़ महीन मैं हूं ॥२ ॥"
+    ],
+    [
+      "राजा जहां में तुम हो, प्रजा हूं मैं स्वामी ।",
+      "मानुष समान दोनों, तेरे अधीन मैं हूं ॥३ ॥"
+    ],
+    [
+      "मैं सत्य बात कहता, तुम मम स्वरूप इक है ।",
+      "कहे टेऊँ भेद ना है, तुम नीर फीन मैं हूं ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saagar Jahaan Mein Tum Ho, Sarvar Hoon Main Svaami.",
+      "Jal Kar Samaan Donon, Tum Oonch Heen Main Hoon || 1 ||"
+    ],
+    [
+      "Soorya Jahaan Mein Tum Ho, Deepak Hoon Main Svaami.",
+      "Agi Kar Samaan Donon, Tu Bar Maheen Main Hoon || 2 ||"
+    ],
+    [
+      "Raajaa Jahaan Mein Tum Ho, Prajaa Hoon Main Svaami.",
+      "Maanush Samaan Donon, Tere Adheen Main Hoon || 3 ||"
+    ],
+    [
+      "Main Satya Baat Kahtaa, Tum Mam Svaroop Ik Hai.",
+      "Kahe Teun Bhed Naa Hai, Tum Neer Pheen Main Hoon || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "भगवान आप जो हैं, सोई यकीन मैं हूं",
+    "Bhagvaan Aap Jo Hain, Soi Yakeen Main Hoon",
+    "राग मांझ भजन 10",
+    "Raag Maanjh Bhajan 10"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-maanjh",
+    "bhajan"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 821,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 436",
+  "updatedAt": "2026-12-20"
+}

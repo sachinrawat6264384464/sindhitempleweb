@@ -4,27 +4,27 @@
   "categoryId": "raag-tori",
   "categoryName": "राग तोड़ी",
   "romanCategoryName": "Raag Tori",
-  "title": "मेरे मन सनतों का कर संग",
+  "title": "मेरे मन सन्तों का कर संग",
   "romanTitle": "Mere Man Santon Kaa Kar Sang",
   "firstLine": "Mere Man Santon Kaa Kar Sang.",
   "heading": "।। राग टोड़ी भजन ।। २० ।। २१२।।",
   "tek": [
-    "मेरे मन सनतों का कर संग ।",
+    "मेरे मन सन्तों का कर संग ।",
     "सन्त स्वरूप हरी का जानो निर्मल जांके अंग ॥ टेक ॥"
   ],
   "romanTek": [
     "Mere Man Santon Kaa Kar Sang.",
-    "Sant Svarup Hari Kaa Jaano Nirmal Jaanke Ang (Tek)."
+    "Sant Svaroop Hari Kaa Jaano Nirmal Jaanke Ang (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
-        "सन्त सज्जन दे सत्‌ उपदेशा करत कुमति को भंग ।",
+        "सन्त सज्जन दे सत् उपदेशा करत कुमति को भंग ।",
         "शम दम आदी साधन देके लावत आत्म रंग ॥१ ॥"
       ],
       "romanLines": [
-        "Sant Sajjan De Sat‌ Updeshaa Karat Kumti Ko Bhang.",
+        "Sant Sajjan De Sat Updeshaa Karat Kumati Ko Bhang.",
         "Sham Dam Aadi Saadhan Deke Laavat Aatm Rang || 1 ||"
       ]
     },
@@ -42,11 +42,11 @@
     {
       "verseNumber": 3,
       "lines": [
-        "सनतों का सत्संग जगत में करत कीट को भूड्ड ।",
+        "सन्तों का सत्संग जगत में करत कीट को भृंग ।",
         "मैले मन को निर्मल करते जैसे पावन गंग ॥३ ॥"
       ],
       "romanLines": [
-        "Santon Kaa Satsang Jagat Men Karat Kit Ko Bhudd.",
+        "Santon Kaa Satsang Jagat Mein Karat Keet Ko Bhring.",
         "Maile Man Ko Nirmal Karte Jaise Paavan Gang || 3 ||"
       ]
     },
@@ -54,17 +54,17 @@
       "verseNumber": 4,
       "lines": [
         "कहे टेऊँ कर संग सन्तों का उर में धार उमंग ।",
-        "सनतों की कृपा से कबहूं काल न मारे डंग ॥४ ॥"
+        "सन्तों की कृपा से कबहूं काल न मारे डंग ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Kar Sang Santon Kaa Ur Men Dhaar Umang.",
-        "Santon Ki Kripaa Se Kabhun Kaal Na Maare Dang || 4 ||"
+        "Kahe Teun Kar Sang Santon Kaa Ur Mein Dhaar Umang.",
+        "Santon Ki Kripaa Se Kabhoon Kaal Na Maare Dang || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "सन्त सज्जन दे सत्‌ उपदेशा करत कुमति को भंग ।",
+      "सन्त सज्जन दे सत् उपदेशा करत कुमति को भंग ।",
       "शम दम आदी साधन देके लावत आत्म रंग ॥१ ॥"
     ],
     [
@@ -72,17 +72,17 @@
       "तांका मनन निदिध्यासन करके पाओ धाम उत्तंग ॥२ ॥"
     ],
     [
-      "सनतों का सत्संग जगत में करत कीट को भूड्ड ।",
+      "सन्तों का सत्संग जगत में करत कीट को भृंग ।",
       "मैले मन को निर्मल करते जैसे पावन गंग ॥३ ॥"
     ],
     [
       "कहे टेऊँ कर संग सन्तों का उर में धार उमंग ।",
-      "सनतों की कृपा से कबहूं काल न मारे डंग ॥४ ॥"
+      "सन्तों की कृपा से कबहूं काल न मारे डंग ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Sant Sajjan De Sat‌ Updeshaa Karat Kumti Ko Bhang.",
+      "Sant Sajjan De Sat Updeshaa Karat Kumati Ko Bhang.",
       "Sham Dam Aadi Saadhan Deke Laavat Aatm Rang || 1 ||"
     ],
     [
@@ -90,16 +90,16 @@
       "Taankaa Manan Nididhyaasan Karke Paao Dhaam Uttang || 2 ||"
     ],
     [
-      "Santon Kaa Satsang Jagat Men Karat Kit Ko Bhudd.",
+      "Santon Kaa Satsang Jagat Mein Karat Keet Ko Bhring.",
       "Maile Man Ko Nirmal Karte Jaise Paavan Gang || 3 ||"
     ],
     [
-      "Kahe Teun Kar Sang Santon Kaa Ur Men Dhaar Umang.",
-      "Santon Ki Kripaa Se Kabhun Kaal Na Maare Dang || 4 ||"
+      "Kahe Teun Kar Sang Santon Kaa Ur Mein Dhaar Umang.",
+      "Santon Ki Kripaa Se Kabhoon Kaal Na Maare Dang || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "मेरे मन सनतों का कर संग",
+    "मेरे मन सन्तों का कर संग",
     "Mere Man Santon Kaa Kar Sang",
     "राग तोड़ी भजन 20",
     "Raag Tori Bhajan 20"
@@ -114,5 +114,5 @@
   "overallOrder": 212,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 134",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

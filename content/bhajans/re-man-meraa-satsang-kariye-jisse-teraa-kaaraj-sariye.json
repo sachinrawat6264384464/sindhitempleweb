@@ -40,22 +40,22 @@
     {
       "verseNumber": 3,
       "lines": [
-        "सत्‌संग सुरतरु चिन्तामणि सम, सेवन से दे सब फल हरदम ।",
+        "सत्संग सुरतरु चिन्तामणि सम, सेवन से दे सब फल हरदम ।",
         "पूर्ण निश्चय हृदय धरिये ॥३ ॥"
       ],
       "romanLines": [
-        "Sat‌Sang Surtaru Chintaamni Sam, Sevan Se De Sab Phal Hardam.",
-        "Purn Nishchay Hriday Dhariye || 3 ||"
+        "Satsang Suratru Chintaamni Sam, Sevan Se De Sab Phal Hardam.",
+        "Poorn Nishchay Hriday Dhariye || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "सत्संग कर पाओ सुखरासी, कहे टेऊँं काटो जम फासी ।",
+        "सत्संग कर पाओ सुखरासी, कहे टेऊँ काटो जम फासी ।",
         "हो निर्भय किससे ना डरिये ॥४ ॥"
       ],
       "romanLines": [
-        "Satsang Kar Paao Sukhraasi, Kahe Teunn Kaato Jam Phaasi.",
+        "Satsang Kar Paao Sukhraasi, Kahe Teun Kaato Jam Phaasi.",
         "Ho Nirbhay Kisse Naa Dariye || 4 ||"
       ]
     }
@@ -70,11 +70,11 @@
       "तांमें जाकर भव दुख हरिये ॥२ ॥"
     ],
     [
-      "सत्‌संग सुरतरु चिन्तामणि सम, सेवन से दे सब फल हरदम ।",
+      "सत्संग सुरतरु चिन्तामणि सम, सेवन से दे सब फल हरदम ।",
       "पूर्ण निश्चय हृदय धरिये ॥३ ॥"
     ],
     [
-      "सत्संग कर पाओ सुखरासी, कहे टेऊँं काटो जम फासी ।",
+      "सत्संग कर पाओ सुखरासी, कहे टेऊँ काटो जम फासी ।",
       "हो निर्भय किससे ना डरिये ॥४ ॥"
     ]
   ],
@@ -88,11 +88,11 @@
       "Taanmen Jaakar Bhav Dukh Hariye || 2 ||"
     ],
     [
-      "Sat‌Sang Surtaru Chintaamni Sam, Sevan Se De Sab Phal Hardam.",
-      "Purn Nishchay Hriday Dhariye || 3 ||"
+      "Satsang Suratru Chintaamni Sam, Sevan Se De Sab Phal Hardam.",
+      "Poorn Nishchay Hriday Dhariye || 3 ||"
     ],
     [
-      "Satsang Kar Paao Sukhraasi, Kahe Teunn Kaato Jam Phaasi.",
+      "Satsang Kar Paao Sukhraasi, Kahe Teun Kaato Jam Phaasi.",
       "Ho Nirbhay Kisse Naa Dariye || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 836,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 444",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

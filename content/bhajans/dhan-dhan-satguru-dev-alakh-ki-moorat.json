@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0584",
+  "slug": "dhan-dhan-satguru-dev-alakh-ki-moorat",
+  "categoryId": "raag-saarang",
+  "categoryName": "राग सारंग",
+  "romanCategoryName": "Raag Saarang",
+  "title": "धन धन सत्गुरु देव, अलख की मूरत",
+  "romanTitle": "Dhan Dhan Satguru Dev, Alakh Ki Moorat",
+  "firstLine": "Dhan Dhan Satguru Dev, Alakh Ki Moorat (Tek).",
+  "heading": "।। राग सारंग भजन ।। ७ ।। ५८५।॥।",
+  "tek": [
+    "धन धन सत्गुरु देव, अलख की मूरत ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Dhan Dhan Satguru Dev, Alakh Ki Moorat (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पार ब्रह्म गुरु मूरत धारे, जग तारन हित धरनि पधारे ।",
+        "पर उपकारी एवं ॥१ ॥"
+      ],
+      "romanLines": [
+        "Paar Brahm Guru Moorat Dhaare, Jag Taaran Hit Dharni Padhaare.",
+        "Par Upkaari Evan || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अपने घर का मग बतलावे, शब्द सहारे सुरति चढ़ावे ।",
+        "गुप्त लखावे भेव ॥२ ॥"
+      ],
+      "romanLines": [
+        "Apne Ghar Kaa Mag Batlaave, Shabd Sahaare Surti Charhaave.",
+        "Gupt Lakhaave Bhev || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सार शब्द से सुरति मिलाके, नैन नगर से ताहिं उठाके ।",
+        "देवे निज पद सेव ॥३ ॥"
+      ],
+      "romanLines": [
+        "Saar Shabd Se Surti Milaake, Nain Nagar Se Taahin Uthaake.",
+        "Deve Nij Pad Sev || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ वह वासी हंसा, अमृत भोजी काल ध्वंसा ।",
+        "तांकी ऊप अखेव ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Vah Vaasi Hansaa, Amrit Bhoji Kaal Dhvansaa.",
+        "Taanki Oop Akhev || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पार ब्रह्म गुरु मूरत धारे, जग तारन हित धरनि पधारे ।",
+      "पर उपकारी एवं ॥१ ॥"
+    ],
+    [
+      "अपने घर का मग बतलावे, शब्द सहारे सुरति चढ़ावे ।",
+      "गुप्त लखावे भेव ॥२ ॥"
+    ],
+    [
+      "सार शब्द से सुरति मिलाके, नैन नगर से ताहिं उठाके ।",
+      "देवे निज पद सेव ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ वह वासी हंसा, अमृत भोजी काल ध्वंसा ।",
+      "तांकी ऊप अखेव ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Paar Brahm Guru Moorat Dhaare, Jag Taaran Hit Dharni Padhaare.",
+      "Par Upkaari Evan || 1 ||"
+    ],
+    [
+      "Apne Ghar Kaa Mag Batlaave, Shabd Sahaare Surti Charhaave.",
+      "Gupt Lakhaave Bhev || 2 ||"
+    ],
+    [
+      "Saar Shabd Se Surti Milaake, Nain Nagar Se Taahin Uthaake.",
+      "Deve Nij Pad Sev || 3 ||"
+    ],
+    [
+      "Kahe Teun Vah Vaasi Hansaa, Amrit Bhoji Kaal Dhvansaa.",
+      "Taanki Oop Akhev || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "धन धन सत्गुरु देव, अलख की मूरत",
+    "Dhan Dhan Satguru Dev, Alakh Ki Moorat",
+    "राग सारंग भजन 7",
+    "Raag Saarang Bhajan 7"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-saarang",
+    "bhajan"
+  ],
+  "displayOrder": 7,
+  "overallOrder": 584,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 317",
+  "updatedAt": "2026-12-20"
+}

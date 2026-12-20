@@ -23,7 +23,7 @@
         "तहँ तिल तिल लेखा भरना रे ॥१ ॥"
       ],
       "romanLines": [
-        "Jo Jo Karm Jagat Men Karte, Chitragupt Likh Lete.",
+        "Jo Jo Karm Jagat Mein Karte, Chitragupt Likh Lete.",
         "Dharmaraaj Ke Aage Vaache, Chaudhen Saakshi Dete.",
         "Tahan Til Til Lekhaa Bharnaa Re || 1 ||"
       ]
@@ -36,7 +36,7 @@
         "तुम सोच सोच पग धरना रे ॥२ ॥"
       ],
       "romanLines": [
-        "Raaj Nahin Pupaa Baai Kaa, Saach Nyaay Tahan Hotaa.",
+        "Raaj Nahin Poopaa Baai Kaa, Saach Nyaay Tahan Hotaa.",
         "Dharmi Jan Tahan Aadar Paave, Paapi Nar Bahu Rotaa.",
         "Tum Soch Soch Pag Dharnaa Re || 2 ||"
       ]
@@ -46,12 +46,12 @@
       "lines": [
         "साहब दर ना होय खुशामद, राव रंक जो होई ।",
         "कर्मों का ही होय निबेरा, ज़ोर न चाले कोई ।",
-        "नहिं पापों पीछे पड़ना रे ॥३े ॥ ।"
+        "नहिं पापों पीछे पड़ना रे ॥३ ॥"
       ],
       "romanLines": [
         "Saahab Dar Naa Hoy Khushaamad, Raav Rank Jo Hoi.",
         "Karmon Kaa Hi Hoy Niberaa, Zor Na Chaale Koi.",
-        "Nahin Paapon Pichhe Parnaa Re || 3E ||"
+        "Nahin Paapon Peechhe Parnaa Re || 3 ||"
       ]
     },
     {
@@ -59,21 +59,12 @@
       "lines": [
         "पापियों के शिर मार पड़त है, शास्त्र यों बतलाते ।",
         "कहे टेऊँ वे सुख को पावत, जे शुभ कर्म कमाते ।",
-        "सत्‌ कर्म करे भव तरना रे ॥४ ॥"
+        "सत् कर्म करे भव तरना रे ॥४ ॥"
       ],
       "romanLines": [
-        "Paapiyon Ke Shir Maar Parat Hai, Shaastr Yon Batlaate.",
+        "Paapiyon Ke Shir Maar Parat Hai, Shaastra Yon Batlaate.",
         "Kahe Teun Ve Sukh Ko Paavat, Je Shubh Karm Kamaate.",
-        "Sat‌ Karm Kare Bhav Tarnaa Re || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "्ह्ह"
-      ],
-      "romanLines": [
-        "Hh"
+        "Sat Karm Kare Bhav Tarnaa Re || 4 ||"
       ]
     }
   ],
@@ -91,40 +82,34 @@
     [
       "साहब दर ना होय खुशामद, राव रंक जो होई ।",
       "कर्मों का ही होय निबेरा, ज़ोर न चाले कोई ।",
-      "नहिं पापों पीछे पड़ना रे ॥३े ॥ ।"
+      "नहिं पापों पीछे पड़ना रे ॥३ ॥"
     ],
     [
       "पापियों के शिर मार पड़त है, शास्त्र यों बतलाते ।",
       "कहे टेऊँ वे सुख को पावत, जे शुभ कर्म कमाते ।",
-      "सत्‌ कर्म करे भव तरना रे ॥४ ॥"
-    ],
-    [
-      "्ह्ह"
+      "सत् कर्म करे भव तरना रे ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Jo Jo Karm Jagat Men Karte, Chitragupt Likh Lete.",
+      "Jo Jo Karm Jagat Mein Karte, Chitragupt Likh Lete.",
       "Dharmaraaj Ke Aage Vaache, Chaudhen Saakshi Dete.",
       "Tahan Til Til Lekhaa Bharnaa Re || 1 ||"
     ],
     [
-      "Raaj Nahin Pupaa Baai Kaa, Saach Nyaay Tahan Hotaa.",
+      "Raaj Nahin Poopaa Baai Kaa, Saach Nyaay Tahan Hotaa.",
       "Dharmi Jan Tahan Aadar Paave, Paapi Nar Bahu Rotaa.",
       "Tum Soch Soch Pag Dharnaa Re || 2 ||"
     ],
     [
       "Saahab Dar Naa Hoy Khushaamad, Raav Rank Jo Hoi.",
       "Karmon Kaa Hi Hoy Niberaa, Zor Na Chaale Koi.",
-      "Nahin Paapon Pichhe Parnaa Re || 3E ||"
+      "Nahin Paapon Peechhe Parnaa Re || 3 ||"
     ],
     [
-      "Paapiyon Ke Shir Maar Parat Hai, Shaastr Yon Batlaate.",
+      "Paapiyon Ke Shir Maar Parat Hai, Shaastra Yon Batlaate.",
       "Kahe Teun Ve Sukh Ko Paavat, Je Shubh Karm Kamaate.",
-      "Sat‌ Karm Kare Bhav Tarnaa Re || 4 ||"
-    ],
-    [
-      "Hh"
+      "Sat Karm Kare Bhav Tarnaa Re || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -143,5 +128,5 @@
   "overallOrder": 359,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 212",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

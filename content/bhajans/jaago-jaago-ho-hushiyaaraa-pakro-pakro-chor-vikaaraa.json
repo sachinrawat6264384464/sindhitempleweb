@@ -34,7 +34,7 @@
       ],
       "romanLines": [
         "Maat Pitaa Sut Baandhav Naari, Tin Hai Jaari Moh Pasaari.",
-        "Jhuthi Jaano Inki Yaari, Taanse Karo Kinaaraa || 2 ||"
+        "Jhoothi Jaano Inki Yaari, Taanse Karo Kinaaraa || 2 ||"
       ]
     },
     {
@@ -55,17 +55,8 @@
         "मेटे भेद भ्रम अज्ञाना, पाओ पद निर्धारा ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Chaaho Kalyaanaa, Guru Se Levo Aatmajnyaanaa.",
-        "Mete Bhed Bhram Ajnyaanaa, Paao Pad Nirdhaaraa || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ठहर"
-      ],
-      "romanLines": [
-        "Thahar"
+        "Kahe Teun Chaaho Kalyaanaa, Guru Se Levo Aatmagyaanaa.",
+        "Mete Bhed Bhram Agyaanaa, Paao Pad Nirdhaaraa || 4 ||"
       ]
     }
   ],
@@ -85,9 +76,6 @@
     [
       "कहे टेऊँ चाहो कल्याना, गुरु से लेवो आत्मज्ञाना ।",
       "मेटे भेद भ्रम अज्ञाना, पाओ पद निर्धारा ॥४ ॥"
-    ],
-    [
-      "ठहर"
     ]
   ],
   "romanLyrics": [
@@ -97,18 +85,15 @@
     ],
     [
       "Maat Pitaa Sut Baandhav Naari, Tin Hai Jaari Moh Pasaari.",
-      "Jhuthi Jaano Inki Yaari, Taanse Karo Kinaaraa || 2 ||"
+      "Jhoothi Jaano Inki Yaari, Taanse Karo Kinaaraa || 2 ||"
     ],
     [
       "Hari Kaa Naam Japo Din Raati, Paao Apne Hriday Jhaati.",
       "Dekho Apni Zaati Sanaati, Hove Moksh Tumhaaraa || 3 ||"
     ],
     [
-      "Kahe Teun Chaaho Kalyaanaa, Guru Se Levo Aatmajnyaanaa.",
-      "Mete Bhed Bhram Ajnyaanaa, Paao Pad Nirdhaaraa || 4 ||"
-    ],
-    [
-      "Thahar"
+      "Kahe Teun Chaaho Kalyaanaa, Guru Se Levo Aatmagyaanaa.",
+      "Mete Bhed Bhram Agyaanaa, Paao Pad Nirdhaaraa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 767,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 406",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

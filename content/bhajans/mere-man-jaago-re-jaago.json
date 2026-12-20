@@ -22,8 +22,8 @@
         "अब तो सन्त वचन को सुनके, अविद्या नींद त्यागो ॥१ ॥"
       ],
       "romanLines": [
-        "Bahut Janm Se Soye Ho Tum, Ghor Nind Ke Maahin.",
-        "Ab To Sant Vachan Ko Sunke, Avidyaa Nind Tyaago || 1 ||"
+        "Bahut Janm Se Soye Ho Tum, Ghor Neend Ke Maahin.",
+        "Ab To Sant Vachan Ko Sunke, Avidyaa Neend Tyaago || 1 ||"
       ]
     },
     {
@@ -33,8 +33,8 @@
         "तन नगरी में निर्भय होके, आतम में अनुरागो ॥२ ॥"
       ],
       "romanLines": [
-        "Jaagan Se Sab Bhaytaa Bhaage, Chor Na Koi Lute.",
-        "Tan Nagri Men Nirbhay Hoke, Aatam Men Anuraago || 2 ||"
+        "Jaagan Se Sab Bhaytaa Bhaage, Chor Na Koi Loote.",
+        "Tan Nagri Mein Nirbhay Hoke, Aatam Mein Anuraago || 2 ||"
       ]
     },
     {
@@ -44,7 +44,7 @@
         "हृदय अन्दर धर वैरागा, भोग विषय से भागों ॥३ ॥"
       ],
       "romanLines": [
-        "Bhul Kisiki Aash Karo Naa, Jag Jhuthaa Yah Saaraa.",
+        "Bhool Kiseeki Aash Karo Naa, Jag Jhoothaa Yah Saaraa.",
         "Hriday Andar Dhar Vairaagaa, Bhog Vishay Se Bhaagon || 3 ||"
       ]
     },
@@ -55,17 +55,8 @@
         "परमानन्द के प्राप्ति कारण, सद्गुरु के पद लागो ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Sab Bandhan Tore, Jivan Mukti Paao.",
+        "Kahe Teun Sab Bandhan Tore, Jeevan Mukti Paao.",
         "Parmaanand Ke Praapti Kaaran, Sadguru Ke Pad Laago || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "गया"
-      ],
-      "romanLines": [
-        "Gayaa"
       ]
     }
   ],
@@ -85,30 +76,24 @@
     [
       "कहे टेऊँ सब बन्धन तोड़े, जीवन मुक्ती पाओ ।",
       "परमानन्द के प्राप्ति कारण, सद्गुरु के पद लागो ॥४ ॥"
-    ],
-    [
-      "गया"
     ]
   ],
   "romanLyrics": [
     [
-      "Bahut Janm Se Soye Ho Tum, Ghor Nind Ke Maahin.",
-      "Ab To Sant Vachan Ko Sunke, Avidyaa Nind Tyaago || 1 ||"
+      "Bahut Janm Se Soye Ho Tum, Ghor Neend Ke Maahin.",
+      "Ab To Sant Vachan Ko Sunke, Avidyaa Neend Tyaago || 1 ||"
     ],
     [
-      "Jaagan Se Sab Bhaytaa Bhaage, Chor Na Koi Lute.",
-      "Tan Nagri Men Nirbhay Hoke, Aatam Men Anuraago || 2 ||"
+      "Jaagan Se Sab Bhaytaa Bhaage, Chor Na Koi Loote.",
+      "Tan Nagri Mein Nirbhay Hoke, Aatam Mein Anuraago || 2 ||"
     ],
     [
-      "Bhul Kisiki Aash Karo Naa, Jag Jhuthaa Yah Saaraa.",
+      "Bhool Kiseeki Aash Karo Naa, Jag Jhoothaa Yah Saaraa.",
       "Hriday Andar Dhar Vairaagaa, Bhog Vishay Se Bhaagon || 3 ||"
     ],
     [
-      "Kahe Teun Sab Bandhan Tore, Jivan Mukti Paao.",
+      "Kahe Teun Sab Bandhan Tore, Jeevan Mukti Paao.",
       "Parmaanand Ke Praapti Kaaran, Sadguru Ke Pad Laago || 4 ||"
-    ],
-    [
-      "Gayaa"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 881,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 465",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,120 @@
+{
+  "id": "bhajan-0198",
+  "slug": "vipati-meri-door-karo-mahraaj",
+  "categoryId": "raag-tori",
+  "categoryName": "राग तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "विपति मेरी दूर करो महराज",
+  "romanTitle": "Vipati Meri Door Karo Mahraaj",
+  "firstLine": "Vipati Meri Door Karo Mahraaj (Tek).",
+  "heading": "।। राग टोड़ी भजन ।। ६ ।। १९८।।",
+  "tek": [
+    "विपति मेरी दूर करो महराज ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Vipati Meri Door Karo Mahraaj (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भूप हरिश्चन्द धर्म के कारण दीना सर्व समाज ।",
+        "काट कष्ट हिहैं दर्शन दीया होया जय आवाज़ ॥१ ॥"
+      ],
+      "romanLines": [
+        "Bhoop Harishchand Dharm Ke Kaaran Deenaa Sarv Samaaj.",
+        "Kaat Kasht Hihain Darshan Diyaa Hoyaa Jay Aavaaz || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दुर्योधन जब द्रोपदा को करत नगन मध्य राज ।",
+        "सहस वस्त्र दे तब तांकी राखी सभा में लाज ॥२ ॥"
+      ],
+      "romanLines": [
+        "Duryodhan Jab Dropdaa Ko Karat Nagan Madhya Raaj.",
+        "Sahas Vastra De Tab Taanki Raakhi Sabhaa Mein Laaj || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "तठठ",
+        "बच्चे बिल्ली के रखे आँव में कुम्हारी के काज ।",
+        "नरसिंह हो हरनाकश मारा पत राखी पहलाज ॥३ ॥"
+      ],
+      "romanLines": [
+        "Tathath",
+        "Bachche Billi Ke Rakhe Aanv Mein Kumhaari Ke Kaaj.",
+        "Narsinh Ho Harnaakash Maaraa Pat Raakhi Pahlaaj || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कर जोड़ पुकारे सुनो ग़रीबनिवाज ।",
+        "प्रत्यक्ष अपना दर्शन दीजे पाऊँ सुख स्वराज ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Jor Pukaare Suno Ghareebnivaaj.",
+        "Pratyaksh Apnaa Darshan Deeje Paaun Sukh Svaraaj || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "भूप हरिश्चन्द धर्म के कारण दीना सर्व समाज ।",
+      "काट कष्ट हिहैं दर्शन दीया होया जय आवाज़ ॥१ ॥"
+    ],
+    [
+      "दुर्योधन जब द्रोपदा को करत नगन मध्य राज ।",
+      "सहस वस्त्र दे तब तांकी राखी सभा में लाज ॥२ ॥"
+    ],
+    [
+      "तठठ",
+      "बच्चे बिल्ली के रखे आँव में कुम्हारी के काज ।",
+      "नरसिंह हो हरनाकश मारा पत राखी पहलाज ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ कर जोड़ पुकारे सुनो ग़रीबनिवाज ।",
+      "प्रत्यक्ष अपना दर्शन दीजे पाऊँ सुख स्वराज ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Bhoop Harishchand Dharm Ke Kaaran Deenaa Sarv Samaaj.",
+      "Kaat Kasht Hihain Darshan Diyaa Hoyaa Jay Aavaaz || 1 ||"
+    ],
+    [
+      "Duryodhan Jab Dropdaa Ko Karat Nagan Madhya Raaj.",
+      "Sahas Vastra De Tab Taanki Raakhi Sabhaa Mein Laaj || 2 ||"
+    ],
+    [
+      "Tathath",
+      "Bachche Billi Ke Rakhe Aanv Mein Kumhaari Ke Kaaj.",
+      "Narsinh Ho Harnaakash Maaraa Pat Raakhi Pahlaaj || 3 ||"
+    ],
+    [
+      "Kahe Teun Kar Jor Pukaare Suno Ghareebnivaaj.",
+      "Pratyaksh Apnaa Darshan Deeje Paaun Sukh Svaraaj || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "विपति मेरी दूर करो महराज",
+    "Vipati Meri Door Karo Mahraaj",
+    "राग तोड़ी भजन 6",
+    "Raag Tori Bhajan 6"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tori",
+    "bhajan"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 198,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 127",
+  "updatedAt": "2026-12-20"
+}

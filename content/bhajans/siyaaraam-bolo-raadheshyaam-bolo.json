@@ -24,7 +24,7 @@
         "अपना सु आप तारे, परिवार पुनि उधारे ॥१ ॥"
       ],
       "romanLines": [
-        "Satsang Men Baith Pyaare, Shriiraam Jo Uchchaare.",
+        "Satsang Mein Baith Pyaare, Shriraam Jo Uchchaare.",
         "Apnaa Su Aap Taare, Parivaar Puni Udhaare || 1 ||"
       ]
     },
@@ -35,8 +35,8 @@
         "भव सिन्धु में न डोले, भगवान पाय चोले ॥२ ॥"
       ],
       "romanLines": [
-        "Jo Raam Naam Bole, Apnaa So Bhaagy Khole.",
-        "Bhav Sindhu Men Na Dole, Bhagvaan Paay Chole || 2 ||"
+        "Jo Raam Naam Bole, Apnaa So Bhaagya Khole.",
+        "Bhav Sindhu Mein Na Dole, Bhagvaan Paay Chole || 2 ||"
       ]
     },
     {
@@ -47,7 +47,7 @@
       ],
       "romanLines": [
         "Jo Raam Ko Dhyaave, Dukh Dard Taahin Jaave.",
-        "Pad Param Soi Paave, Phir Joni Men Na Aave || 3 ||"
+        "Pad Param Soi Paave, Phir Joni Mein Na Aave || 3 ||"
       ]
     },
     {
@@ -58,16 +58,7 @@
       ],
       "romanLines": [
         "Kahe Teun Saaph Pyaaraa, Hai Raam Sab Adhaaraa.",
-        "Jihan Nich Unch Taaraa, Sumro Tise Udaaraa || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ठ्ढ्ह"
-      ],
-      "romanLines": [
-        "Thdhh"
+        "Jihan Neech Oonch Taaraa, Sumro Tise Udaaraa || 4 ||"
       ]
     }
   ],
@@ -87,30 +78,24 @@
     [
       "कहे टेऊँ साफ प्यारा, है राम सब अधारा ।",
       "जिहं नीच ऊँच तारा, सुमरो तिसे उदारा ॥४ ॥"
-    ],
-    [
-      "ठ्ढ्ह"
     ]
   ],
   "romanLyrics": [
     [
-      "Satsang Men Baith Pyaare, Shriiraam Jo Uchchaare.",
+      "Satsang Mein Baith Pyaare, Shriraam Jo Uchchaare.",
       "Apnaa Su Aap Taare, Parivaar Puni Udhaare || 1 ||"
     ],
     [
-      "Jo Raam Naam Bole, Apnaa So Bhaagy Khole.",
-      "Bhav Sindhu Men Na Dole, Bhagvaan Paay Chole || 2 ||"
+      "Jo Raam Naam Bole, Apnaa So Bhaagya Khole.",
+      "Bhav Sindhu Mein Na Dole, Bhagvaan Paay Chole || 2 ||"
     ],
     [
       "Jo Raam Ko Dhyaave, Dukh Dard Taahin Jaave.",
-      "Pad Param Soi Paave, Phir Joni Men Na Aave || 3 ||"
+      "Pad Param Soi Paave, Phir Joni Mein Na Aave || 3 ||"
     ],
     [
       "Kahe Teun Saaph Pyaaraa, Hai Raam Sab Adhaaraa.",
-      "Jihan Nich Unch Taaraa, Sumro Tise Udaaraa || 4 ||"
-    ],
-    [
-      "Thdhh"
+      "Jihan Neech Oonch Taaraa, Sumro Tise Udaaraa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 739,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 392",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

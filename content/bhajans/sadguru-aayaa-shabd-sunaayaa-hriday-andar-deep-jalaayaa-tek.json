@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0235",
+  "slug": "sadguru-aayaa-shabd-sunaayaa-hriday-andar-deep-jalaayaa-tek",
+  "categoryId": "raag-bhairvi",
+  "categoryName": "राग भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "सद्गुरु आया शब्द सुनाया, हृदय अन्दर, दीप जलाया ॥ टेक ॥",
+  "romanTitle": "Sadguru Aayaa Shabd Sunaayaa, Hriday Andar, Deep Jalaayaa (Tek",
+  "firstLine": "Sadguru Aayaa Shabd Sunaayaa, Hriday Andar, Deep Jalaayaa || Tek ||",
+  "heading": "।। राग भैरवी भजन ।। २० ।। २३५।।",
+  "tek": [
+    "सद्गुरु आया शब्द सुनाया, हृदय अन्दर, दीप जलाया ॥ टेक ॥ ।"
+  ],
+  "romanTek": [
+    "Sadguru Aayaa Shabd Sunaayaa, Hriday Andar, Deep Jalaayaa || Tek ||"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गुरुदेव दीया, प्रेम जाम पीया,",
+        "अंग संग राम रंग, हरी गुण गाया ॥१ ॥"
+      ],
+      "romanLines": [
+        "Gurudev Diyaa, Prem Jaam Piyaa,",
+        "Ang Sang Raam Rang, Hari Gun Gaayaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "शब्द पढ़ाया, गुहज भेव पाया,",
+        "एक ही अनेक होय, रंग को रचाया ॥२ ॥"
+      ],
+      "romanLines": [
+        "Shabd Parhaayaa, Guhaj Bhev Paayaa,",
+        "Ek Hi Anek Hoy, Rang Ko Rachaayaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "आनन्द स्वरूपा, लखाया अनूपा,",
+        "पाप ताप दाप शाप, सकल रोग जाया ॥३ ॥"
+      ],
+      "romanLines": [
+        "Aanand Svaroopaa, Lakhaayaa Anoopaa,",
+        "Paap Taap Daap Shaap, Sakal Rog Jaayaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुरु, कृपा कीनी,",
+        "भ्रम कर्म भेद छेद, सहज घर समाया ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Guru, Kripaa Keeni,",
+        "Bhram Karm Bhed Chhed, Sahaj Ghar Samaayaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "गुरुदेव दीया, प्रेम जाम पीया,",
+      "अंग संग राम रंग, हरी गुण गाया ॥१ ॥"
+    ],
+    [
+      "शब्द पढ़ाया, गुहज भेव पाया,",
+      "एक ही अनेक होय, रंग को रचाया ॥२ ॥"
+    ],
+    [
+      "आनन्द स्वरूपा, लखाया अनूपा,",
+      "पाप ताप दाप शाप, सकल रोग जाया ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ गुरु, कृपा कीनी,",
+      "भ्रम कर्म भेद छेद, सहज घर समाया ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Gurudev Diyaa, Prem Jaam Piyaa,",
+      "Ang Sang Raam Rang, Hari Gun Gaayaa || 1 ||"
+    ],
+    [
+      "Shabd Parhaayaa, Guhaj Bhev Paayaa,",
+      "Ek Hi Anek Hoy, Rang Ko Rachaayaa || 2 ||"
+    ],
+    [
+      "Aanand Svaroopaa, Lakhaayaa Anoopaa,",
+      "Paap Taap Daap Shaap, Sakal Rog Jaayaa || 3 ||"
+    ],
+    [
+      "Kahe Teun Guru, Kripaa Keeni,",
+      "Bhram Karm Bhed Chhed, Sahaj Ghar Samaayaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सद्गुरु आया शब्द सुनाया, हृदय अन्दर, दीप जलाया ॥ टेक ॥",
+    "Sadguru Aayaa Shabd Sunaayaa, Hriday Andar, Deep Jalaayaa (Tek",
+    "राग भैरवी भजन 20",
+    "Raag Bhairvi Bhajan 20"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-bhairvi",
+    "bhajan"
+  ],
+  "displayOrder": 20,
+  "overallOrder": 235,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 146",
+  "updatedAt": "2026-12-20"
+}

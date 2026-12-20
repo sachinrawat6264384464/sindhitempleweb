@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0378",
+  "slug": "jag-mein-jaano-gurumukh-soi-guru-charne-chit-raakhat-joi",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "जग में जानो गुरुमुख सोई, गुरु चरने चित राखत जोई",
+  "romanTitle": "Jag Mein Jaano Gurumukh Soi, Guru Charne Chit Raakhat Joi",
+  "firstLine": "Jag Mein Jaano Gurumukh Soi, Guru Charne Chit Raakhat Joi (Tek).",
+  "heading": "।। राग तिलंग भजन ।। १५ ।। ३७९।॥।",
+  "tek": [
+    "जग में जानो गुरुमुख सोई, गुरु चरने चित राखत जोई ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Jag Mein Jaano Gurumukh Soi, Guru Charne Chit Raakhat Joi (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गुरु की मूरत मन में धारे, आज्ञा गुरु की जो ना टारे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Guru Ki Moorat Man Mein Dhaare, Aagyaa Guru Ki Jo Naa Taare || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सदूगुरु का जो नाम उच्चारे, मन में गुरु के गुण वीचारे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Sadooguru Kaa Jo Naam Uchchaare, Man Mein Guru Ke Gun Veechaare || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दोष दृष्टि नहिं गुरु में आने , गुरु को गोविन्द सम जो जाने ॥३ ॥"
+      ],
+      "romanLines": [
+        "Dosh Drishti Nahin Guru Mein Aane, Guru Ko Govind Sam Jo Jaane || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जो हां मैं त्यागे, तन मन भेट धरे गुरु आगे ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Jo Haan Main Tyaage, Tan Man Bhet Dhare Guru Aage || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "गुरु की मूरत मन में धारे, आज्ञा गुरु की जो ना टारे ॥१ ॥"
+    ],
+    [
+      "सदूगुरु का जो नाम उच्चारे, मन में गुरु के गुण वीचारे ॥२ ॥"
+    ],
+    [
+      "दोष दृष्टि नहिं गुरु में आने , गुरु को गोविन्द सम जो जाने ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ जो हां मैं त्यागे, तन मन भेट धरे गुरु आगे ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Guru Ki Moorat Man Mein Dhaare, Aagyaa Guru Ki Jo Naa Taare || 1 ||"
+    ],
+    [
+      "Sadooguru Kaa Jo Naam Uchchaare, Man Mein Guru Ke Gun Veechaare || 2 ||"
+    ],
+    [
+      "Dosh Drishti Nahin Guru Mein Aane, Guru Ko Govind Sam Jo Jaane || 3 ||"
+    ],
+    [
+      "Kahe Teun Jo Haan Main Tyaage, Tan Man Bhet Dhare Guru Aage || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "जग में जानो गुरुमुख सोई, गुरु चरने चित राखत जोई",
+    "Jag Mein Jaano Gurumukh Soi, Guru Charne Chit Raakhat Joi",
+    "राग तिलंग भजन 15",
+    "Raag Tilang Bhajan 15"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 15,
+  "overallOrder": 378,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 223",
+  "updatedAt": "2026-12-20"
+}

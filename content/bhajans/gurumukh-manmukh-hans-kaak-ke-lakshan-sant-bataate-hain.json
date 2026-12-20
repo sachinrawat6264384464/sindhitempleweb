@@ -21,7 +21,7 @@
         "हंसा मानसरोवर रहता, कौवे पोखर जाते हैं ॥१ ॥"
       ],
       "romanLines": [
-        "Hansaa Maansarovar Rahtaa, Kauve Pokhar Jaate Hain || 1 ||"
+        "Hansaa Maanasrovar Rahtaa, Kauve Pokhar Jaate Hain || 1 ||"
       ]
     },
     {
@@ -48,7 +48,7 @@
         "हंसा सूधी चाल चलत हैं, कौवे टेढ़े धाते हैं ॥४ ॥"
       ],
       "romanLines": [
-        "Hansaa Sudhi Chaal Chalat Hain, Kauve Terhe Dhaate Hain || 4 ||"
+        "Hansaa Soodhi Chaal Chalat Hain, Kauve Terhe Dhaate Hain || 4 ||"
       ]
     },
     {
@@ -58,15 +58,6 @@
       ],
       "romanLines": [
         "Kahe Teun Kauve Dukh Dete, Hans Sarv Sukh Daate Hain || 5 ||"
-      ]
-    },
-    {
-      "verseNumber": 6,
-      "lines": [
-        "द्ठ्द"
-      ],
-      "romanLines": [
-        "Dthd"
       ]
     }
   ],
@@ -85,14 +76,11 @@
     ],
     [
       "कहे टेऊँ कौवे दुख देते, हंस सर्व सुख दाते हैं ॥५ ॥"
-    ],
-    [
-      "द्ठ्द"
     ]
   ],
   "romanLyrics": [
     [
-      "Hansaa Maansarovar Rahtaa, Kauve Pokhar Jaate Hain || 1 ||"
+      "Hansaa Maanasrovar Rahtaa, Kauve Pokhar Jaate Hain || 1 ||"
     ],
     [
       "Hans Rain Din Moti Chugtaa, Kauve Durgandh Khaate Hain || 2 ||"
@@ -101,13 +89,10 @@
       "Hansaa Madhuri Boli Bolat, Kauve Karvaa Gaate Hain || 3 ||"
     ],
     [
-      "Hansaa Sudhi Chaal Chalat Hain, Kauve Terhe Dhaate Hain || 4 ||"
+      "Hansaa Soodhi Chaal Chalat Hain, Kauve Terhe Dhaate Hain || 4 ||"
     ],
     [
       "Kahe Teun Kauve Dukh Dete, Hans Sarv Sukh Daate Hain || 5 ||"
-    ],
-    [
-      "Dthd"
     ]
   ],
   "alternateSpellings": [
@@ -126,5 +111,5 @@
   "overallOrder": 605,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 326",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

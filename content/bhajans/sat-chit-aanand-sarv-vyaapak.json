@@ -4,16 +4,16 @@
   "categoryId": "raag-kohiyaari",
   "categoryName": "राग कोहियारी",
   "romanCategoryName": "Raag Kohiyaari",
-  "title": "सत्‌ चित्‌ आनन्द सर्व व्यापक,",
-  "romanTitle": "Sat‌ Chit‌ Aanand Sarv Vyaapak,",
-  "firstLine": "Sat‌ Chit‌ Aanand Sarv Vyaapak,",
+  "title": "सत् चित् आनन्द सर्व व्यापक,",
+  "romanTitle": "Sat Chit Aanand Sarv Vyaapak,",
+  "firstLine": "Sat Chit Aanand Sarv Vyaapak,",
   "heading": "।। राग कोदह्यारी भजन ।। १२ ।। ४९२।।",
   "tek": [
-    "सत्‌ चित्‌ आनन्द सर्व व्यापक,",
+    "सत् चित् आनन्द सर्व व्यापक,",
     "साक्षी सिरजणहारा, तूं है प्यारा ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sat‌ Chit‌ Aanand Sarv Vyaapak,",
+    "Sat Chit Aanand Sarv Vyaapak,",
     "Saakshi Sirjanhaaraa, Tu Hai Pyaaraa (Tek)."
   ],
   "verses": [
@@ -25,7 +25,7 @@
       ],
       "romanLines": [
         "Ajar Adol Agam Avinaashi,",
-        "Naam Rup Te Nyaaraa, Tu Hai Pyaaraa || 1 ||"
+        "Naam Roop Te Nyaaraa, Tu Hai Pyaaraa || 1 ||"
       ]
     },
     {
@@ -35,7 +35,7 @@
         "आत्म अखण्ड अपारा, तूं है प्यारा ॥२ ॥"
       ],
       "romanLines": [
-        "Asang Arup Anup Anaadi,",
+        "Asang Aroop Anoop Anaadi,",
         "Aatm Akhand Apaaraa, Tu Hai Pyaaraa || 2 ||"
       ]
     },
@@ -43,11 +43,11 @@
       "verseNumber": 3,
       "lines": [
         "कहता टेऊँ तीन लोक का,",
-        "अधिष्ठान आधारा, तूं है प्यारा ॥ ।३े ॥ ।"
+        "अधिष्ठान आधारा, तूं है प्यारा ॥३ ॥"
       ],
       "romanLines": [
-        "Kahtaa Teun Tin Lok Kaa,",
-        "Adhishthaan Aadhaaraa, Tu Hai Pyaaraa || 3E ||"
+        "Kahtaa Teun Teen Lok Kaa,",
+        "Adhishthaan Aadhaaraa, Tu Hai Pyaaraa || 3 ||"
       ]
     }
   ],
@@ -62,26 +62,26 @@
     ],
     [
       "कहता टेऊँ तीन लोक का,",
-      "अधिष्ठान आधारा, तूं है प्यारा ॥ ।३े ॥ ।"
+      "अधिष्ठान आधारा, तूं है प्यारा ॥३ ॥"
     ]
   ],
   "romanLyrics": [
     [
       "Ajar Adol Agam Avinaashi,",
-      "Naam Rup Te Nyaaraa, Tu Hai Pyaaraa || 1 ||"
+      "Naam Roop Te Nyaaraa, Tu Hai Pyaaraa || 1 ||"
     ],
     [
-      "Asang Arup Anup Anaadi,",
+      "Asang Aroop Anoop Anaadi,",
       "Aatm Akhand Apaaraa, Tu Hai Pyaaraa || 2 ||"
     ],
     [
-      "Kahtaa Teun Tin Lok Kaa,",
-      "Adhishthaan Aadhaaraa, Tu Hai Pyaaraa || 3E ||"
+      "Kahtaa Teun Teen Lok Kaa,",
+      "Adhishthaan Aadhaaraa, Tu Hai Pyaaraa || 3 ||"
     ]
   ],
   "alternateSpellings": [
-    "सत्‌ चित्‌ आनन्द सर्व व्यापक,",
-    "Sat‌ Chit‌ Aanand Sarv Vyaapak,",
+    "सत् चित् आनन्द सर्व व्यापक,",
+    "Sat Chit Aanand Sarv Vyaapak,",
     "राग कोहियारी भजन 12",
     "Raag Kohiyaari Bhajan 12"
   ],
@@ -95,5 +95,5 @@
   "overallOrder": 491,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 275",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

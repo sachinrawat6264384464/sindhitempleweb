@@ -22,7 +22,7 @@
         "सेव करे निर्मान ॥१ ॥"
       ],
       "romanLines": [
-        "Jap Tap Kar Tirth Snaanaa, Din Janon Ko Deke Daanaa,",
+        "Jap Tap Kar Teerth Snaanaa, Deen Janon Ko Deke Daanaa,",
         "Sev Kare Nirmaan || 1 ||"
       ]
     },
@@ -41,11 +41,11 @@
       "verseNumber": 3,
       "lines": [
         "हरि चरनों में चीत लगाओ, जन्म जन्म के पाप मिटाओ,",
-        "सुमरे श्री भगवान ॥ ।३े ॥"
+        "सुमरे श्री भगवान ॥३ ॥"
       ],
       "romanLines": [
-        "Hari Charnon Men Chit Lagaao, Janm Janm Ke Paap Mitaao,",
-        "Sumre Shri Bhagvaan || 3E ||"
+        "Hari Charnon Mein Cheet Lagaao, Janm Janm Ke Paap Mitaao,",
+        "Sumre Shri Bhagvaan || 3 ||"
       ]
     },
     {
@@ -57,15 +57,6 @@
       "romanLines": [
         "Kahe Teun Guru Shabd Uchaare, Man Ke Phurne Sarv Nivaare,",
         "Paae Sukh Mahaan || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द्त्ठ"
-      ],
-      "romanLines": [
-        "Dtth"
       ]
     }
   ],
@@ -80,19 +71,16 @@
     ],
     [
       "हरि चरनों में चीत लगाओ, जन्म जन्म के पाप मिटाओ,",
-      "सुमरे श्री भगवान ॥ ।३े ॥"
+      "सुमरे श्री भगवान ॥३ ॥"
     ],
     [
       "कहे टेऊँ गुरु शब्द उचारे, मन के फुरने सर्व निवारे,",
       "पाए सूख महान ॥४ ॥"
-    ],
-    [
-      "द्त्ठ"
     ]
   ],
   "romanLyrics": [
     [
-      "Jap Tap Kar Tirth Snaanaa, Din Janon Ko Deke Daanaa,",
+      "Jap Tap Kar Teerth Snaanaa, Deen Janon Ko Deke Daanaa,",
       "Sev Kare Nirmaan || 1 ||"
     ],
     [
@@ -100,15 +88,12 @@
       "Paae Aatam Gyaan || 2 ||"
     ],
     [
-      "Hari Charnon Men Chit Lagaao, Janm Janm Ke Paap Mitaao,",
-      "Sumre Shri Bhagvaan || 3E ||"
+      "Hari Charnon Mein Cheet Lagaao, Janm Janm Ke Paap Mitaao,",
+      "Sumre Shri Bhagvaan || 3 ||"
     ],
     [
       "Kahe Teun Guru Shabd Uchaare, Man Ke Phurne Sarv Nivaare,",
       "Paae Sukh Mahaan || 4 ||"
-    ],
-    [
-      "Dtth"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 761,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 403",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

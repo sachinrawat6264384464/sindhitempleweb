@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Man Tu Raam Raam Jap Raam.",
-    "Raam Japan Se Tere Saare, Honge Purn Kaam (Tek)."
+    "Raam Japan Se Tere Saare, Honge Poorn Kaam (Tek)."
   ],
   "verses": [
     {
@@ -24,7 +24,7 @@
         "नमक बिना ज्यों ताम ॥१ ॥"
       ],
       "romanLines": [
-        "Kahun Laakh Ki Baat Su Niki, Raam Binaa Hai Baani Phiki.",
+        "Kahoon Laakh Ki Baat Su Neeki, Raam Binaa Hai Baani Pheeki.",
         "Namak Binaa Jyon Taam || 1 ||"
       ]
     },
@@ -35,19 +35,19 @@
         "मूज़ी का ज्यों दाम ॥२ ॥"
       ],
       "romanLines": [
-        "Ved Vachan Main Kahun Yathaarth, Raam Binaa Hai Janm Akyaarth.",
-        "Muzi Kaa Jyon Daam || 2 ||"
+        "Ved Vachan Main Kahoon Yathaarth, Raam Binaa Hai Janm Akyaarth.",
+        "Moozi Kaa Jyon Daam || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "सब सनतों का निर्णय ये ही, राम बिना है सूनी देही ।",
+        "सब सन्तों का निर्णय ये ही, राम बिना है सूनी देही ।",
         "दीपक बिन ज्यों धाम ॥३ ॥"
       ],
       "romanLines": [
-        "Sab Santon Kaa Nirnay Ye Hi, Raam Binaa Hai Suni Dehi.",
-        "Dipak Bin Jyon Dhaam || 3 ||"
+        "Sab Santon Kaa Nirnay Ye Hi, Raam Binaa Hai Sooni Dehi.",
+        "Deepak Bin Jyon Dhaam || 3 ||"
       ]
     },
     {
@@ -72,7 +72,7 @@
       "मूज़ी का ज्यों दाम ॥२ ॥"
     ],
     [
-      "सब सनतों का निर्णय ये ही, राम बिना है सूनी देही ।",
+      "सब सन्तों का निर्णय ये ही, राम बिना है सूनी देही ।",
       "दीपक बिन ज्यों धाम ॥३ ॥"
     ],
     [
@@ -82,16 +82,16 @@
   ],
   "romanLyrics": [
     [
-      "Kahun Laakh Ki Baat Su Niki, Raam Binaa Hai Baani Phiki.",
+      "Kahoon Laakh Ki Baat Su Neeki, Raam Binaa Hai Baani Pheeki.",
       "Namak Binaa Jyon Taam || 1 ||"
     ],
     [
-      "Ved Vachan Main Kahun Yathaarth, Raam Binaa Hai Janm Akyaarth.",
-      "Muzi Kaa Jyon Daam || 2 ||"
+      "Ved Vachan Main Kahoon Yathaarth, Raam Binaa Hai Janm Akyaarth.",
+      "Moozi Kaa Jyon Daam || 2 ||"
     ],
     [
-      "Sab Santon Kaa Nirnay Ye Hi, Raam Binaa Hai Suni Dehi.",
-      "Dipak Bin Jyon Dhaam || 3 ||"
+      "Sab Santon Kaa Nirnay Ye Hi, Raam Binaa Hai Sooni Dehi.",
+      "Deepak Bin Jyon Dhaam || 3 ||"
     ],
     [
       "Kahe Teun Jag Saaraa Sapnaa, Raam Bhajan Bin Koy Na Apnaa.",
@@ -114,5 +114,5 @@
   "overallOrder": 460,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 258",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -23,8 +23,8 @@
         "पाए फल चार बन्दे ॥१ ॥"
       ],
       "romanLines": [
-        "Gurudev Jagat Men Hain Jnyaani Sachche, Jo Sharni Pare So Rang Men Rache.",
-        "Maayaa Moh Mamat Se Soi Bache, Kabhi Narak Agni Men Naahin Pache.",
+        "Gurudev Jagat Mein Hain Gyaani Sachche, Jo Sharni Pare So Rang Mein Rache.",
+        "Maayaa Moh Mamat Se Soi Bache, Kabhi Narak Agni Mein Naahin Pache.",
         "Paae Phal Chaar Bande || 1 ||"
       ]
     },
@@ -36,7 +36,7 @@
         "सुनो सद्वार बन्दे ॥२ ॥"
       ],
       "romanLines": [
-        "Gurudev Sarv Hitkaari Hai, Puni Puran Par Upkaari Hai.",
+        "Gurudev Sarv Hitkaari Hai, Puni Pooran Par Upkaari Hai.",
         "Jaanki Vaani Madhur Pyaari Hai, De Dil Ko Aanand Bhaari Hai.",
         "Suno Sadvaar Bande || 2 ||"
       ]
@@ -46,12 +46,12 @@
       "lines": [
         "गुरुदेव का जोई ध्यान धरे, कहे टेऊँ सो भव सिन्धु तरे ।",
         "हो अमर सदा जन्मे न मरे, जा देश अमर में वास करे ।",
-        "ध्यान मन धार बन्दे ॥डे ॥"
+        "ध्यान मन धार बन्दे ॥३ ॥"
       ],
       "romanLines": [
         "Gurudev Kaa Joi Dhyaan Dhare, Kahe Teun So Bhav Sindhu Tare.",
-        "Ho Amar Sadaa Janme Na Mare, Jaa Desh Amar Men Vaas Kare.",
-        "Dhyaan Man Dhaar Bande || De ||"
+        "Ho Amar Sadaa Janme Na Mare, Jaa Desh Amar Mein Vaas Kare.",
+        "Dhyaan Man Dhaar Bande || 3 ||"
       ]
     }
   ],
@@ -69,24 +69,24 @@
     [
       "गुरुदेव का जोई ध्यान धरे, कहे टेऊँ सो भव सिन्धु तरे ।",
       "हो अमर सदा जन्मे न मरे, जा देश अमर में वास करे ।",
-      "ध्यान मन धार बन्दे ॥डे ॥"
+      "ध्यान मन धार बन्दे ॥३ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Gurudev Jagat Men Hain Jnyaani Sachche, Jo Sharni Pare So Rang Men Rache.",
-      "Maayaa Moh Mamat Se Soi Bache, Kabhi Narak Agni Men Naahin Pache.",
+      "Gurudev Jagat Mein Hain Gyaani Sachche, Jo Sharni Pare So Rang Mein Rache.",
+      "Maayaa Moh Mamat Se Soi Bache, Kabhi Narak Agni Mein Naahin Pache.",
       "Paae Phal Chaar Bande || 1 ||"
     ],
     [
-      "Gurudev Sarv Hitkaari Hai, Puni Puran Par Upkaari Hai.",
+      "Gurudev Sarv Hitkaari Hai, Puni Pooran Par Upkaari Hai.",
       "Jaanki Vaani Madhur Pyaari Hai, De Dil Ko Aanand Bhaari Hai.",
       "Suno Sadvaar Bande || 2 ||"
     ],
     [
       "Gurudev Kaa Joi Dhyaan Dhare, Kahe Teun So Bhav Sindhu Tare.",
-      "Ho Amar Sadaa Janme Na Mare, Jaa Desh Amar Men Vaas Kare.",
-      "Dhyaan Man Dhaar Bande || De ||"
+      "Ho Amar Sadaa Janme Na Mare, Jaa Desh Amar Mein Vaas Kare.",
+      "Dhyaan Man Dhaar Bande || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -105,5 +105,5 @@
   "overallOrder": 796,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 422",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -21,7 +21,7 @@
         "जांको अग्नी जार सके नहिं, ना तिहं शस्त्र छेदनहारा ॥१ ॥"
       ],
       "romanLines": [
-        "Jaanko Agni Jaar Sake Nahin, Naa Tihan Shastr Chhednahaaraa || 1 ||"
+        "Jaanko Agni Jaar Sake Nahin, Naa Tihan Shastra Chhedanhaaraa || 1 ||"
       ]
     },
     {
@@ -39,7 +39,7 @@
         "जांको तस्कर लूट सके ना, लागत ना को जाहिं विकारा ॥३ ॥"
       ],
       "romanLines": [
-        "Jaanko Taskar Lut Sake Naa, Laagat Naa Ko Jaahin Vikaaraa || 3 ||"
+        "Jaanko Taskar Loot Sake Naa, Laagat Naa Ko Jaahin Vikaaraa || 3 ||"
       ]
     },
     {
@@ -48,16 +48,7 @@
         "कहे टेऊँ वह कबहुं न खूटे, खावे खर्चे जे जुग चारा ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Vah Kabhun Na Khute, Khaave Kharche Je Jug Chaaraa || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ग््छ"
-      ],
-      "romanLines": [
-        "Gchh"
+        "Kahe Teun Vah Kabhun Na Khoote, Khaave Kharche Je Jug Chaaraa || 4 ||"
       ]
     }
   ],
@@ -73,26 +64,20 @@
     ],
     [
       "कहे टेऊँ वह कबहुं न खूटे, खावे खर्चे जे जुग चारा ॥४ ॥"
-    ],
-    [
-      "ग््छ"
     ]
   ],
   "romanLyrics": [
     [
-      "Jaanko Agni Jaar Sake Nahin, Naa Tihan Shastr Chhednahaaraa || 1 ||"
+      "Jaanko Agni Jaar Sake Nahin, Naa Tihan Shastra Chhedanhaaraa || 1 ||"
     ],
     [
       "Jaanko Vaayu Shoshat Naahin, Dubaa Sake Naa Jal Ki Dhaaraa || 2 ||"
     ],
     [
-      "Jaanko Taskar Lut Sake Naa, Laagat Naa Ko Jaahin Vikaaraa || 3 ||"
+      "Jaanko Taskar Loot Sake Naa, Laagat Naa Ko Jaahin Vikaaraa || 3 ||"
     ],
     [
-      "Kahe Teun Vah Kabhun Na Khute, Khaave Kharche Je Jug Chaaraa || 4 ||"
-    ],
-    [
-      "Gchh"
+      "Kahe Teun Vah Kabhun Na Khoote, Khaave Kharche Je Jug Chaaraa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -111,5 +96,5 @@
   "overallOrder": 902,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 475",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

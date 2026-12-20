@@ -19,15 +19,15 @@
       "verseNumber": 1,
       "lines": [
         "मात पिता सुत खाक पछानो , खाक रूप सब धन्धा जानो ।",
-        "खाक कुट्म्ब कुल डेरा ॥१ ॥",
+        "खाक कुटुम्ब कुल डेरा ॥१ ॥",
         "काया माया गृही भोगी, पण्डित जोशी झंगम योगी ।",
         "खाक में पावन फेरा ॥२ ॥"
       ],
       "romanLines": [
-        "Maat Pitaa Sut Khaak Pachhaano, Khaak Rup Sab Dhandhaa Jaano.",
-        "Khaak Kutmb Kul Deraa || 1 ||",
+        "Maat Pitaa Sut Khaak Pachhaano, Khaak Roop Sab Dhandhaa Jaano.",
+        "Khaak Kutumb Kul Deraa || 1 ||",
         "Kaayaa Maayaa Grihi Bhogi, Pandit Joshi Jhangam Yogi.",
-        "Khaak Men Paavan Pheraa || 2 ||"
+        "Khaak Mein Paavan Pheraa || 2 ||"
       ]
     },
     {
@@ -37,7 +37,7 @@
         "खाक सर्व को घेरा ॥३ ॥"
       ],
       "romanLines": [
-        "Khaak Maulvi Haafij Haaji, Khaak Pir Paigrambar Kaaji.",
+        "Khaak Maulvi Haafij Haaji, Khaak Peer Paigrambar Kaaji.",
         "Khaak Sarv Ko Gheraa || 3 ||"
       ]
     },
@@ -67,7 +67,7 @@
   "lyrics": [
     [
       "मात पिता सुत खाक पछानो , खाक रूप सब धन्धा जानो ।",
-      "खाक कुट्म्ब कुल डेरा ॥१ ॥",
+      "खाक कुटुम्ब कुल डेरा ॥१ ॥",
       "काया माया गृही भोगी, पण्डित जोशी झंगम योगी ।",
       "खाक में पावन फेरा ॥२ ॥"
     ],
@@ -86,13 +86,13 @@
   ],
   "romanLyrics": [
     [
-      "Maat Pitaa Sut Khaak Pachhaano, Khaak Rup Sab Dhandhaa Jaano.",
-      "Khaak Kutmb Kul Deraa || 1 ||",
+      "Maat Pitaa Sut Khaak Pachhaano, Khaak Roop Sab Dhandhaa Jaano.",
+      "Khaak Kutumb Kul Deraa || 1 ||",
       "Kaayaa Maayaa Grihi Bhogi, Pandit Joshi Jhangam Yogi.",
-      "Khaak Men Paavan Pheraa || 2 ||"
+      "Khaak Mein Paavan Pheraa || 2 ||"
     ],
     [
-      "Khaak Maulvi Haafij Haaji, Khaak Pir Paigrambar Kaaji.",
+      "Khaak Maulvi Haafij Haaji, Khaak Peer Paigrambar Kaaji.",
       "Khaak Sarv Ko Gheraa || 3 ||"
     ],
     [
@@ -120,5 +120,5 @@
   "overallOrder": 571,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 311",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

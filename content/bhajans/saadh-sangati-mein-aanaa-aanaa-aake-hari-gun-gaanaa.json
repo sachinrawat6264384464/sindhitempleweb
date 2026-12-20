@@ -1,0 +1,105 @@
+{
+  "id": "bhajan-0149",
+  "slug": "saadh-sangati-mein-aanaa-aanaa-aake-hari-gun-gaanaa",
+  "categoryId": "raag-aasaa",
+  "categoryName": "राग आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "साध संगति में आना आना, आके हरि गुन गाना",
+  "romanTitle": "Saadh Sangati Mein Aanaa Aanaa, Aake Hari Gun Gaanaa",
+  "firstLine": "Saadh Sangati Mein Aanaa Aanaa, Aake Hari Gun Gaanaa (Tek).",
+  "heading": "।। राग आसा भजन ।। ८७ ।। १४९॥।",
+  "tek": [
+    "साध संगति में आना आना, आके हरि गुन गाना ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Saadh Sangati Mein Aanaa Aanaa, Aake Hari Gun Gaanaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "साध संगति में आने वाले, बन जाते हैं भागां वाले ।",
+        "अपने भाग बनाना ॥१ ॥"
+      ],
+      "romanLines": [
+        "Saadh Sangati Mein Aane Vaale, Ban Jaate Hain Bhaagaan Vaale.",
+        "Apne Bhaag Banaanaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "साध संगति में मोती हीरे, मिलते हैं पर धीरे धीरे ।",
+        "मन में धीरज लाना ॥२ ॥"
+      ],
+      "romanLines": [
+        "Saadh Sangati Mein Moti Heere, Milte Hain Par Dheere Dheere.",
+        "Man Mein Dheeraj Laanaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "साध संगति में जे नित आते, मन वाज्छित फल सेई पाते ।",
+        "नेमी नेम निभाना ॥३ ॥",
+        "साध संगति में अमृत वर्ष, कहे टेऊँ पी गुरुमुख हर्षे ।",
+        "पीकर शोक हटाना ॥४ ॥"
+      ],
+      "romanLines": [
+        "Saadh Sangati Mein Je Nit Aate, Man Vaajchhit Phal Sei Paate.",
+        "Nemi Nem Nibhaanaa || 3 ||",
+        "Saadh Sangati Mein Amrit Varsh, Kahe Teun Pi Gurumukh Harshe.",
+        "Peekar Shok Hataanaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साध संगति में आने वाले, बन जाते हैं भागां वाले ।",
+      "अपने भाग बनाना ॥१ ॥"
+    ],
+    [
+      "साध संगति में मोती हीरे, मिलते हैं पर धीरे धीरे ।",
+      "मन में धीरज लाना ॥२ ॥"
+    ],
+    [
+      "साध संगति में जे नित आते, मन वाज्छित फल सेई पाते ।",
+      "नेमी नेम निभाना ॥३ ॥",
+      "साध संगति में अमृत वर्ष, कहे टेऊँ पी गुरुमुख हर्षे ।",
+      "पीकर शोक हटाना ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saadh Sangati Mein Aane Vaale, Ban Jaate Hain Bhaagaan Vaale.",
+      "Apne Bhaag Banaanaa || 1 ||"
+    ],
+    [
+      "Saadh Sangati Mein Moti Heere, Milte Hain Par Dheere Dheere.",
+      "Man Mein Dheeraj Laanaa || 2 ||"
+    ],
+    [
+      "Saadh Sangati Mein Je Nit Aate, Man Vaajchhit Phal Sei Paate.",
+      "Nemi Nem Nibhaanaa || 3 ||",
+      "Saadh Sangati Mein Amrit Varsh, Kahe Teun Pi Gurumukh Harshe.",
+      "Peekar Shok Hataanaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "साध संगति में आना आना, आके हरि गुन गाना",
+    "Saadh Sangati Mein Aanaa Aanaa, Aake Hari Gun Gaanaa",
+    "राग आसा भजन 87",
+    "Raag Aasaa Bhajan 87"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-aasaa",
+    "bhajan"
+  ],
+  "displayOrder": 87,
+  "overallOrder": 149,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 103",
+  "updatedAt": "2026-12-20"
+}

@@ -10,11 +10,11 @@
   "heading": "।। राग हुसेनी भजन ।। ५ ।। ४६७।।",
   "tek": [
     "प्रभुजी मेलहु सन्त सचारे ।",
-    "जांकी सड्ति भवसागर से पल में पार उकारे ॥ टेक ॥"
+    "जांकी संगति भवसागर से पल में पार उकारे ॥ टेक ॥"
   ],
   "romanTek": [
     "Prabhuji Melhu Sant Sachaare.",
-    "Jaanki Sadti Bhavsaagar Se Pal Men Paar Ukaare (Tek)."
+    "Jaanki Sangati Bhavsaagar Se Pal Mein Paar Ukaare (Tek)."
   ],
   "verses": [
     {
@@ -36,29 +36,29 @@
       ],
       "romanLines": [
         "Jaanki Kahni Bahni Rahni Sabke Kaaj Sambvaare.",
-        "Jaankaa Gyaan Ajnyaan Nasaave Paap Sarv Parihaare || 2 ||"
+        "Jaankaa Gyaan Agyaan Nasaave Paap Sarv Parihaare || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "अन्तर बाहर परम पवीत्र जो हरिनाम उच्चारे ।",
+        "अन्तर बाहर परम पवित्र जो हरिनाम उच्चारे ।",
         "ज्ञान ध्यान गुण भक्ती देके सब जीवों को तारे ॥३ ॥"
       ],
       "romanLines": [
-        "Antar Baahar Param Pavitr Jo Harinaam Uchchaare.",
-        "Gyaan Dhyaan Gun Bhakti Deke Sab Jivon Ko Taare || 3 ||"
+        "Antar Baahar Param Pavitra Jo Harinaam Uchchaare.",
+        "Gyaan Dhyaan Gun Bhakti Deke Sab Jeevon Ko Taare || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
         "कर जोड़े कर कहता टेऊँ पल पल तोहि पुकारे ।",
-        "ऐसे सनतों का संग मुझको दीजे सत्‌कर्तारे ॥४ ॥"
+        "ऐसे सन्तों का संग मुझको दीजे सत्कर्तारे ॥४ ॥"
       ],
       "romanLines": [
         "Kar Jore Kar Kahtaa Teun Pal Pal Tohi Pukaare.",
-        "Aise Santon Kaa Sang Mujhko Dije Sat‌Kartaare || 4 ||"
+        "Aise Santon Kaa Sang Mujhko Deeje Satkartaare || 4 ||"
       ]
     }
   ],
@@ -72,12 +72,12 @@
       "जांका ज्ञान अज्ञान नसावे पाप सर्व परिहारे ॥२ ॥"
     ],
     [
-      "अन्तर बाहर परम पवीत्र जो हरिनाम उच्चारे ।",
+      "अन्तर बाहर परम पवित्र जो हरिनाम उच्चारे ।",
       "ज्ञान ध्यान गुण भक्ती देके सब जीवों को तारे ॥३ ॥"
     ],
     [
       "कर जोड़े कर कहता टेऊँ पल पल तोहि पुकारे ।",
-      "ऐसे सनतों का संग मुझको दीजे सत्‌कर्तारे ॥४ ॥"
+      "ऐसे सन्तों का संग मुझको दीजे सत्कर्तारे ॥४ ॥"
     ]
   ],
   "romanLyrics": [
@@ -87,15 +87,15 @@
     ],
     [
       "Jaanki Kahni Bahni Rahni Sabke Kaaj Sambvaare.",
-      "Jaankaa Gyaan Ajnyaan Nasaave Paap Sarv Parihaare || 2 ||"
+      "Jaankaa Gyaan Agyaan Nasaave Paap Sarv Parihaare || 2 ||"
     ],
     [
-      "Antar Baahar Param Pavitr Jo Harinaam Uchchaare.",
-      "Gyaan Dhyaan Gun Bhakti Deke Sab Jivon Ko Taare || 3 ||"
+      "Antar Baahar Param Pavitra Jo Harinaam Uchchaare.",
+      "Gyaan Dhyaan Gun Bhakti Deke Sab Jeevon Ko Taare || 3 ||"
     ],
     [
       "Kar Jore Kar Kahtaa Teun Pal Pal Tohi Pukaare.",
-      "Aise Santon Kaa Sang Mujhko Dije Sat‌Kartaare || 4 ||"
+      "Aise Santon Kaa Sang Mujhko Deeje Satkartaare || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 466,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 262",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

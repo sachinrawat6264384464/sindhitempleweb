@@ -1,0 +1,118 @@
+{
+  "id": "bhajan-0807",
+  "slug": "laage-laage-mainnoon-ik-raam-pyaaraa",
+  "categoryId": "raag-pilaa",
+  "categoryName": "राग पीला",
+  "romanCategoryName": "Raag Pilaa",
+  "title": "लागे लागे मैंनूं इक राम प्यारा,",
+  "romanTitle": "Laage Laage Mainnoon Ik Raam Pyaaraa,",
+  "firstLine": "Laage Laage Mainnoon Ik Raam Pyaaraa,",
+  "heading": "।। राग पीला भजन ।। ८७ ।। ८०९॥।",
+  "tek": [
+    "लागे लागे मैंनूं इक राम प्यारा,",
+    "राम प्यारा मेरा है रखवारा रे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Laage Laage Mainnoon Ik Raam Pyaaraa,",
+    "Raam Pyaaraa Meraa Hai Rakhvaaraa Re (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सो जन मेरा मित्र कहावे, भगवत की जो बात सुनावे ।",
+        "राम सनेही है प्रान अधारा रे ॥१ ॥"
+      ],
+      "romanLines": [
+        "So Jan Meraa Mitra Kahaave, Bhagvat Ki Jo Baat Sunaave.",
+        "Raam Sanehi Hai Praan Adhaaraa Re || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सोई मेरा दुश्मन भारा, हरि बिन कर जो और उच्चारा ।",
+        "राम बिना है घर नरक द्वारा रे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Soi Meraa Dushman Bhaaraa, Hari Bin Kar Jo Aur Uchchaaraa.",
+        "Raam Binaa Hai Ghar Narak Dvaaraa Re || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जग की बात न मोहि सुनाओ, आप लोक भी निकट न आओ ।",
+        "राम बिना है जग काल अकारा रे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Jag Ki Baat Na Mohi Sunaao, Aap Lok Bhi Nikat Na Aao.",
+        "Raam Binaa Hai Jag Kaal Akaaraa Re || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "गुरु कृपा से हरि मन लागा, प्रेम पुरातन आय अब जागा ।",
+        "कहता टेऊँ गुरु पर बलिहारा रे ॥४ ॥"
+      ],
+      "romanLines": [
+        "Guru Kripaa Se Hari Man Laagaa, Prem Puraatan Aay Ab Jaagaa.",
+        "Kahtaa Teun Guru Par Balihaaraa Re || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सो जन मेरा मित्र कहावे, भगवत की जो बात सुनावे ।",
+      "राम सनेही है प्रान अधारा रे ॥१ ॥"
+    ],
+    [
+      "सोई मेरा दुश्मन भारा, हरि बिन कर जो और उच्चारा ।",
+      "राम बिना है घर नरक द्वारा रे ॥२ ॥"
+    ],
+    [
+      "जग की बात न मोहि सुनाओ, आप लोक भी निकट न आओ ।",
+      "राम बिना है जग काल अकारा रे ॥३ ॥"
+    ],
+    [
+      "गुरु कृपा से हरि मन लागा, प्रेम पुरातन आय अब जागा ।",
+      "कहता टेऊँ गुरु पर बलिहारा रे ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "So Jan Meraa Mitra Kahaave, Bhagvat Ki Jo Baat Sunaave.",
+      "Raam Sanehi Hai Praan Adhaaraa Re || 1 ||"
+    ],
+    [
+      "Soi Meraa Dushman Bhaaraa, Hari Bin Kar Jo Aur Uchchaaraa.",
+      "Raam Binaa Hai Ghar Narak Dvaaraa Re || 2 ||"
+    ],
+    [
+      "Jag Ki Baat Na Mohi Sunaao, Aap Lok Bhi Nikat Na Aao.",
+      "Raam Binaa Hai Jag Kaal Akaaraa Re || 3 ||"
+    ],
+    [
+      "Guru Kripaa Se Hari Man Laagaa, Prem Puraatan Aay Ab Jaagaa.",
+      "Kahtaa Teun Guru Par Balihaaraa Re || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "लागे लागे मैंनूं इक राम प्यारा,",
+    "Laage Laage Mainnoon Ik Raam Pyaaraa,",
+    "राग पीला भजन 86",
+    "Raag Pilaa Bhajan 86"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pilaa",
+    "bhajan"
+  ],
+  "displayOrder": 86,
+  "overallOrder": 807,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 428",
+  "updatedAt": "2026-12-20"
+}

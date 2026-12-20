@@ -4,17 +4,17 @@
   "categoryId": "raag-bhairav",
   "categoryName": "राग भैरव",
   "romanCategoryName": "Raag Bhairav",
-  "title": "हे दयाल लाल एह ॒देहि मोहि दाना",
+  "title": "हे दयाल लाल एह देहि मोहि दाना",
   "romanTitle": "He Dayal Laal Eh Dehi Mohi Daanaa",
   "firstLine": "He Dayal Laal Eh Dehi Mohi Daanaa.",
   "heading": "।। राग भैरव भजन ।। ३ ॥।",
   "tek": [
-    "हे दयाल लाल एह ॒देहि मोहि दाना ।",
+    "हे दयाल लाल एह देहि मोहि दाना ।",
     "सर्व दोष दूर करे देहि गुन विज्ञाना । ॥ । टेक ॥ ।"
   ],
   "romanTek": [
     "He Dayal Laal Eh Dehi Mohi Daanaa.",
-    "Sarv Dosh Dur Kare Dehi Gun Vijnyaanaa (Tek)."
+    "Sarv Dosh Door Kare Dehi Gun Vigyaanaa || . Tek ||"
   ],
   "verses": [
     {
@@ -25,7 +25,7 @@
       ],
       "romanLines": [
         "Sant Sang Raam Rang Prem De Pradhaanaa.",
-        "Jhuth Kapat Tark Drishti Shram Bhay Mitaanaa || 1 ||"
+        "Jhooth Kapat Tark Drishti Shram Bhay Mitaanaa || 1 ||"
       ]
     },
     {
@@ -35,7 +35,7 @@
         "हर्ष शोक जन्म मरण हरो हरि सुजाना ॥२ ॥"
       ],
       "romanLines": [
-        "Bhaav Bhakti Shaanti Sumti Dehi Charan Dhyaanaa.",
+        "Bhaav Bhakti Shaanti Sumati Dehi Charan Dhyaanaa.",
         "Harsh Shok Janm Maran Haro Hari Sujaanaa || 2 ||"
       ]
     },
@@ -46,8 +46,8 @@
         "काम क्रोध लोभ मोह हरो तम आअज्ञाना ॥३ ॥"
       ],
       "romanLines": [
-        "Shravan Manan Daman Shaman Dehi Brahm Jnyaanaa.",
-        "Kaam Krodh Lobh Moh Haro Tam Aajnyaanaa || 3 ||"
+        "Shravan Manan Daman Shaman Dehi Brahm Gyaanaa.",
+        "Kaam Krodh Lobh Moh Haro Tam Aagyaanaa || 3 ||"
       ]
     },
     {
@@ -83,15 +83,15 @@
   "romanLyrics": [
     [
       "Sant Sang Raam Rang Prem De Pradhaanaa.",
-      "Jhuth Kapat Tark Drishti Shram Bhay Mitaanaa || 1 ||"
+      "Jhooth Kapat Tark Drishti Shram Bhay Mitaanaa || 1 ||"
     ],
     [
-      "Bhaav Bhakti Shaanti Sumti Dehi Charan Dhyaanaa.",
+      "Bhaav Bhakti Shaanti Sumati Dehi Charan Dhyaanaa.",
       "Harsh Shok Janm Maran Haro Hari Sujaanaa || 2 ||"
     ],
     [
-      "Shravan Manan Daman Shaman Dehi Brahm Jnyaanaa.",
-      "Kaam Krodh Lobh Moh Haro Tam Aajnyaanaa || 3 ||"
+      "Shravan Manan Daman Shaman Dehi Brahm Gyaanaa.",
+      "Kaam Krodh Lobh Moh Haro Tam Aagyaanaa || 3 ||"
     ],
     [
       "Kahe Teun Kaal Jaal Kaatle Bhagvaanaa.",
@@ -99,7 +99,7 @@
     ]
   ],
   "alternateSpellings": [
-    "हे दयाल लाल एह ॒देहि मोहि दाना",
+    "हे दयाल लाल एह देहि मोहि दाना",
     "He Dayal Laal Eh Dehi Mohi Daanaa",
     "राग भैरव भजन 3",
     "Raag Bhairav Bhajan 3"
@@ -114,5 +114,5 @@
   "overallOrder": 3,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 27",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

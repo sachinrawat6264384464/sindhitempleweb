@@ -4,40 +4,38 @@
   "categoryId": "raag-aasaa",
   "categoryName": "राग आसा",
   "romanCategoryName": "Raag Aasaa",
-  "title": "सत्‌ संग संग संग करो",
-  "romanTitle": "Sat‌ Sang Sang Sang Karo",
-  "firstLine": "Sat‌ Sang Sang Sang Karo.",
+  "title": "सत् संग संग संग करो",
+  "romanTitle": "Sat Sang Sang Sang Karo",
+  "firstLine": "Sat Sang Sang Sang Karo.",
   "heading": "।। राग आसा भजन ।। ६१ ।। १२३।।",
   "tek": [
-    "सत्‌ संग संग संग करो ।",
+    "सत् संग संग संग करो ।",
     "भारत खण्ड में नर तन पाया, सन्तों का सत्संग करो ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sat‌ Sang Sang Sang Karo.",
-    "Bhaarat Khand Men Nar Tan Paayaa, Santon Kaa Satsang Karo (Tek)."
+    "Sat Sang Sang Sang Karo.",
+    "Bhaarat Khand Mein Nar Tan Paayaa, Santon Kaa Satsang Karo (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
-        "ठ्ठ",
-        "सत्संग का यह अर्थ समझले, सत्‌ वस्तू में प्रीती धरले ।",
-        "भोगों की आसक्ती हरले, निर्मल अपना अंग करो ॥8 ॥१ ॥"
+        "सत्संग का यह अर्थ समझले, सत् वस्तू में प्रीती धरले ।",
+        "भोगों की आसक्ती हरले, निर्मल अपना अंग करो ॥१ ॥"
       ],
       "romanLines": [
-        "Thth",
-        "Satsang Kaa Yah Arth Samjhale, Sat‌ Vastu Men Priti Dharle.",
-        "Bhogon Ki Aasakti Harle, Nirmal Apnaa Ang Karo || 8 || 1 ||"
+        "Satsang Kaa Yah Arth Samjhale, Sat Vastu Mein Preeti Dharle.",
+        "Bhogon Ki Aasakti Harle, Nirmal Apnaa Ang Karo || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "साध संगति में बैठ प्यारे, सत्‌ शास्त्र का वचन विचारे ।",
+        "साध संगति में बैठ प्यारे, सत् शास्त्र का वचन विचारे ।",
         "स्वास स्वास हरि नाम उच्चारे, पाप ताप सब भंग करो ॥२ ॥"
       ],
       "romanLines": [
-        "Saadh Sangti Men Baith Pyaare, Sat‌ Shaastr Kaa Vachan Vichaare.",
+        "Saadh Sangati Mein Baith Pyaare, Sat Shaastra Kaa Vachan Vichaare.",
         "Svaas Svaas Hari Naam Uchchaare, Paap Taap Sab Bhang Karo || 2 ||"
       ]
     },
@@ -49,7 +47,7 @@
       ],
       "romanLines": [
         "Aur Joni Satsang Na Hovhin, Avidyaa Ki Nidraa Tum Sovhin.",
-        "Is Tan Men Satsang Dukh Khovhin, Taan Hit Ur Men Umang Karo || 3 ||"
+        "Is Tan Mein Satsang Dukh Khovhin, Taan Hit Ur Mein Umang Karo || 3 ||"
       ]
     },
     {
@@ -66,12 +64,11 @@
   ],
   "lyrics": [
     [
-      "ठ्ठ",
-      "सत्संग का यह अर्थ समझले, सत्‌ वस्तू में प्रीती धरले ।",
-      "भोगों की आसक्ती हरले, निर्मल अपना अंग करो ॥8 ॥१ ॥"
+      "सत्संग का यह अर्थ समझले, सत् वस्तू में प्रीती धरले ।",
+      "भोगों की आसक्ती हरले, निर्मल अपना अंग करो ॥१ ॥"
     ],
     [
-      "साध संगति में बैठ प्यारे, सत्‌ शास्त्र का वचन विचारे ।",
+      "साध संगति में बैठ प्यारे, सत् शास्त्र का वचन विचारे ।",
       "स्वास स्वास हरि नाम उच्चारे, पाप ताप सब भंग करो ॥२ ॥"
     ],
     [
@@ -85,17 +82,16 @@
   ],
   "romanLyrics": [
     [
-      "Thth",
-      "Satsang Kaa Yah Arth Samjhale, Sat‌ Vastu Men Priti Dharle.",
-      "Bhogon Ki Aasakti Harle, Nirmal Apnaa Ang Karo || 8 || 1 ||"
+      "Satsang Kaa Yah Arth Samjhale, Sat Vastu Mein Preeti Dharle.",
+      "Bhogon Ki Aasakti Harle, Nirmal Apnaa Ang Karo || 1 ||"
     ],
     [
-      "Saadh Sangti Men Baith Pyaare, Sat‌ Shaastr Kaa Vachan Vichaare.",
+      "Saadh Sangati Mein Baith Pyaare, Sat Shaastra Kaa Vachan Vichaare.",
       "Svaas Svaas Hari Naam Uchchaare, Paap Taap Sab Bhang Karo || 2 ||"
     ],
     [
       "Aur Joni Satsang Na Hovhin, Avidyaa Ki Nidraa Tum Sovhin.",
-      "Is Tan Men Satsang Dukh Khovhin, Taan Hit Ur Men Umang Karo || 3 ||"
+      "Is Tan Mein Satsang Dukh Khovhin, Taan Hit Ur Mein Umang Karo || 3 ||"
     ],
     [
       "Kahe Teun Jo Satsang Aave, Nishchay Soi Phal Ko Paave.",
@@ -103,8 +99,8 @@
     ]
   ],
   "alternateSpellings": [
-    "सत्‌ संग संग संग करो",
-    "Sat‌ Sang Sang Sang Karo",
+    "सत् संग संग संग करो",
+    "Sat Sang Sang Sang Karo",
     "राग आसा भजन 61",
     "Raag Aasaa Bhajan 61"
   ],
@@ -118,5 +114,5 @@
   "overallOrder": 123,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 87",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

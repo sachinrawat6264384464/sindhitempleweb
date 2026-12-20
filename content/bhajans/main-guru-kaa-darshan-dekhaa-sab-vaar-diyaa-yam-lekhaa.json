@@ -22,8 +22,8 @@
         "ब्रह्मानन्द में वृत्ती भीनी, कछु रूप रहा ना रेखा ॥१ ॥"
       ],
       "romanLines": [
-        "Larkaa Deke Larki Lini, Larki Ne Lay Srishti Kini.",
-        "Brahmaanand Men Vritti Bhini, Kachhu Rup Rahaa Naa Rekhaa || 1 ||"
+        "Larkaa Deke Larki Leeni, Larki Ne Lay Srishti Keeni.",
+        "Brahmaanand Mein Vritti Bheeni, Kachhu Roop Rahaa Naa Rekhaa || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "लड़का लड़की जनने लगी, मन आनन्द भया विशेखा ॥२ ॥"
       ],
       "romanLines": [
-        "Pahli Naari Ghar Se Bhaagi, Duji Naari Jab Uth Jaagi.",
+        "Pahli Naari Ghar Se Bhaagi, Dooji Naari Jab Uth Jaagi.",
         "Larkaa Larki Janne Lagi, Man Aanand Bhayaa Vishekhaa || 2 ||"
       ]
     },
@@ -41,11 +41,11 @@
       "verseNumber": 3,
       "lines": [
         "बिना सूत के डोर चढ़ाया, बिना भूमि के नगर बसाया ।",
-        "थिर कर आसन ताहिं जमाया, जहं द्वैत नहीं कछु पेखा ॥ । ३े ॥"
+        "थिर कर आसन ताहिं जमाया, जहं द्वैत नहीं कछु पेखा ॥३ ॥"
       ],
       "romanLines": [
-        "Binaa Sut Ke Dor Charhaayaa, Binaa Bhumi Ke Nagar Basaayaa.",
-        "Thir Kar Aasan Taahin Jamaayaa, Jahan Dvait Nahin Kachhu Pekhaa || 3E ||"
+        "Binaa Soot Ke Dor Charhaayaa, Binaa Bhoomi Ke Nagar Basaayaa.",
+        "Thir Kar Aasan Taahin Jamaayaa, Jahan Dvait Nahin Kachhu Pekhaa || 3 ||"
       ]
     },
     {
@@ -55,8 +55,8 @@
         "जन्म मरण दुख को मैं खोया, अब मीम रही ना मेखा ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Sab Kaaraj Hoyaa, Apne Ghar Men Sukh Se Soyaa.",
-        "Janm Maran Dukh Ko Main Khoyaa, Ab Mim Rahi Naa Mekhaa || 4 ||"
+        "Kahe Teun Sab Kaaraj Hoyaa, Apne Ghar Mein Sukh Se Soyaa.",
+        "Janm Maran Dukh Ko Main Khoyaa, Ab Meem Rahi Naa Mekhaa || 4 ||"
       ]
     }
   ],
@@ -71,7 +71,7 @@
     ],
     [
       "बिना सूत के डोर चढ़ाया, बिना भूमि के नगर बसाया ।",
-      "थिर कर आसन ताहिं जमाया, जहं द्वैत नहीं कछु पेखा ॥ । ३े ॥"
+      "थिर कर आसन ताहिं जमाया, जहं द्वैत नहीं कछु पेखा ॥३ ॥"
     ],
     [
       "कहे टेऊँ सब कारज होया, अपने घर में सुख से सोया ।",
@@ -80,20 +80,20 @@
   ],
   "romanLyrics": [
     [
-      "Larkaa Deke Larki Lini, Larki Ne Lay Srishti Kini.",
-      "Brahmaanand Men Vritti Bhini, Kachhu Rup Rahaa Naa Rekhaa || 1 ||"
+      "Larkaa Deke Larki Leeni, Larki Ne Lay Srishti Keeni.",
+      "Brahmaanand Mein Vritti Bheeni, Kachhu Roop Rahaa Naa Rekhaa || 1 ||"
     ],
     [
-      "Pahli Naari Ghar Se Bhaagi, Duji Naari Jab Uth Jaagi.",
+      "Pahli Naari Ghar Se Bhaagi, Dooji Naari Jab Uth Jaagi.",
       "Larkaa Larki Janne Lagi, Man Aanand Bhayaa Vishekhaa || 2 ||"
     ],
     [
-      "Binaa Sut Ke Dor Charhaayaa, Binaa Bhumi Ke Nagar Basaayaa.",
-      "Thir Kar Aasan Taahin Jamaayaa, Jahan Dvait Nahin Kachhu Pekhaa || 3E ||"
+      "Binaa Soot Ke Dor Charhaayaa, Binaa Bhoomi Ke Nagar Basaayaa.",
+      "Thir Kar Aasan Taahin Jamaayaa, Jahan Dvait Nahin Kachhu Pekhaa || 3 ||"
     ],
     [
-      "Kahe Teun Sab Kaaraj Hoyaa, Apne Ghar Men Sukh Se Soyaa.",
-      "Janm Maran Dukh Ko Main Khoyaa, Ab Mim Rahi Naa Mekhaa || 4 ||"
+      "Kahe Teun Sab Kaaraj Hoyaa, Apne Ghar Mein Sukh Se Soyaa.",
+      "Janm Maran Dukh Ko Main Khoyaa, Ab Meem Rahi Naa Mekhaa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -112,5 +112,5 @@
   "overallOrder": 400,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 234",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

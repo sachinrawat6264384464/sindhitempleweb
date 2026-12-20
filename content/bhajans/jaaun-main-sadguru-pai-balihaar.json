@@ -10,11 +10,11 @@
   "heading": "।। राग टोड़ी भजन ।। १४ ।। २०६।॥।",
   "tek": [
     "जाऊँ मैं सद्गुरु पै बलिहार ।",
-    "मोहि भृूड्ड सम कीया जिसने शब्द सुनाये सार ॥ टेक ॥"
+    "मोहि भृंग सम कीया जिसने शब्द सुनाये सार ॥ टेक ॥"
   ],
   "romanTek": [
     "Jaaun Main Sadguru Pai Balihaar.",
-    "Mohi Bhriudd Sam Kiyaa Jisne Shabd Sunaaye Saar (Tek)."
+    "Mohi Bhring Sam Kiyaa Jisne Shabd Sunaaye Saar (Tek)."
   ],
   "verses": [
     {
@@ -24,8 +24,8 @@
         "ज्ञान नैन तब खुले हमारे गया स्वप्न संसार ॥१ ॥"
       ],
       "romanLines": [
-        "Moh Nind Se Mohi Jagaayaa Sadguru Dev Pukaar.",
-        "Gyaan Nain Tab Khule Hamaare Gayaa Svapn Sansaar || 1 ||"
+        "Moh Neend Se Mohi Jagaayaa Sadguru Dev Pukaar.",
+        "Gyaan Nain Tab Khule Hamaare Gayaa Svapna Sansaar || 1 ||"
       ]
     },
     {
@@ -35,8 +35,8 @@
         "कर कृपा गुरु ज्ञान बताया भूला भ्रम विकार ॥२ ॥"
       ],
       "romanLines": [
-        "Kukar Sam Main Kaach Mahal Men Bhaunkat Bhed Pasaar.",
-        "Kar Kripaa Guru Gyaan Bataayaa Bhulaa Bhram Vikaar || 2 ||"
+        "Kookar Sam Main Kaach Mahal Mein Bhaunkat Bhed Pasaar.",
+        "Kar Kripaa Guru Gyaan Bataayaa Bhoolaa Bhram Vikaar || 2 ||"
       ]
     },
     {
@@ -46,7 +46,7 @@
         "तांसे सद्गुरु मोहि निकाला अपनी कृपा धार ॥३ ॥"
       ],
       "romanLines": [
-        "Andh Kup Jag Men Main Parkar Paayaa Dukh Apaar.",
+        "Andh Koop Jag Mein Main Parkar Paayaa Dukh Apaar.",
         "Taanse Sadguru Mohi Nikaalaa Apni Kripaa Dhaar || 3 ||"
       ]
     },
@@ -57,8 +57,8 @@
         "तोड़ भ्रम गुरु आप लखाया तांको करूं जुहार ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Kehar Sam Mujhse Bhulaa Nij Aakaar.",
-        "Tor Bhram Guru Aap Lakhaayaa Taanko Karun Juhaar || 4 ||"
+        "Kahe Teun Kehar Sam Mujhse Bhoolaa Nij Aakaar.",
+        "Tor Bhram Guru Aap Lakhaayaa Taanko Karoon Juhaar || 4 ||"
       ]
     }
   ],
@@ -82,20 +82,20 @@
   ],
   "romanLyrics": [
     [
-      "Moh Nind Se Mohi Jagaayaa Sadguru Dev Pukaar.",
-      "Gyaan Nain Tab Khule Hamaare Gayaa Svapn Sansaar || 1 ||"
+      "Moh Neend Se Mohi Jagaayaa Sadguru Dev Pukaar.",
+      "Gyaan Nain Tab Khule Hamaare Gayaa Svapna Sansaar || 1 ||"
     ],
     [
-      "Kukar Sam Main Kaach Mahal Men Bhaunkat Bhed Pasaar.",
-      "Kar Kripaa Guru Gyaan Bataayaa Bhulaa Bhram Vikaar || 2 ||"
+      "Kookar Sam Main Kaach Mahal Mein Bhaunkat Bhed Pasaar.",
+      "Kar Kripaa Guru Gyaan Bataayaa Bhoolaa Bhram Vikaar || 2 ||"
     ],
     [
-      "Andh Kup Jag Men Main Parkar Paayaa Dukh Apaar.",
+      "Andh Koop Jag Mein Main Parkar Paayaa Dukh Apaar.",
       "Taanse Sadguru Mohi Nikaalaa Apni Kripaa Dhaar || 3 ||"
     ],
     [
-      "Kahe Teun Kehar Sam Mujhse Bhulaa Nij Aakaar.",
-      "Tor Bhram Guru Aap Lakhaayaa Taanko Karun Juhaar || 4 ||"
+      "Kahe Teun Kehar Sam Mujhse Bhoolaa Nij Aakaar.",
+      "Tor Bhram Guru Aap Lakhaayaa Taanko Karoon Juhaar || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 206,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 131",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

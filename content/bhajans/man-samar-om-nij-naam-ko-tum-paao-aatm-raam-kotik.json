@@ -10,11 +10,11 @@
   "heading": "।। राग भैरवी भजन ।। ८१ ।। २९६।।",
   "tek": [
     "मन समर ओम निज नाम को, तुम पाओ आत्म राम को ।टिक ॥",
-    "जगत ओम में स्थित सारा, ओम बसे इस जगत मंजझारा ।"
+    "जगत ओम में स्थित सारा, ओम बसे इस जगत मँझारा ।"
   ],
   "romanTek": [
     "Man Samar Om Nij Naam Ko, Tum Paao Aatm Raam Ko.Tik ||",
-    "Jagat Om Men Sthit Saaraa, Om Base Is Jagat Manjjhaaraa."
+    "Jagat Om Mein Sthit Saaraa, Om Base Is Jagat Manjhaaraa."
   ],
   "verses": [
     {
@@ -23,7 +23,6 @@
         "यों लख ओम अभिराम को ।१ ॥१ ॥",
         "आदि नाद मय ओम उच्चारा, नाद ब्रह्म मय वेद पुकारा ।",
         "ध्वनि चाले आठों याम को ॥२ ॥",
-        "्ह्य",
         "सुरति मिलाओ नाद ध्वनी से, प्रथम सीखो किसी मुनी से ।",
         "जो जानत ऐसे माम को ॥३ ॥",
         "नाद ध्वनि के दस प्रकारा, पकड़ चलो ले ध्वनि आधारा ।",
@@ -35,12 +34,11 @@
         "Yon Lakh Om Abhiraam Ko.1 || 1 ||",
         "Aadi Naad May Om Uchchaaraa, Naad Brahm May Ved Pukaaraa.",
         "Dhvani Chaale Aathon Yaam Ko || 2 ||",
-        "Hy",
-        "Surti Milaao Naad Dhvani Se, Pratham Sikho Kisi Muni Se.",
+        "Surti Milaao Naad Dhvani Se, Pratham Seekho Kisi Muni Se.",
         "Jo Jaanat Aise Maam Ko || 3 ||",
         "Naad Dhvani Ke Das Prakaaraa, Pakar Chalo Le Dhvani Aadhaaraa.",
         "Yon Pahunchoge Piy Dhaam Ko || 4 ||",
-        "Kahe Teun Je Om Upaasi, Paaye Puran Pad Avinaashi.",
+        "Kahe Teun Je Om Upaasi, Paaye Pooran Pad Avinaashi.",
         "Phir Laute Naa Jag Gaam Ko || 5 ||"
       ]
     }
@@ -50,7 +48,6 @@
       "यों लख ओम अभिराम को ।१ ॥१ ॥",
       "आदि नाद मय ओम उच्चारा, नाद ब्रह्म मय वेद पुकारा ।",
       "ध्वनि चाले आठों याम को ॥२ ॥",
-      "्ह्य",
       "सुरति मिलाओ नाद ध्वनी से, प्रथम सीखो किसी मुनी से ।",
       "जो जानत ऐसे माम को ॥३ ॥",
       "नाद ध्वनि के दस प्रकारा, पकड़ चलो ले ध्वनि आधारा ।",
@@ -64,12 +61,11 @@
       "Yon Lakh Om Abhiraam Ko.1 || 1 ||",
       "Aadi Naad May Om Uchchaaraa, Naad Brahm May Ved Pukaaraa.",
       "Dhvani Chaale Aathon Yaam Ko || 2 ||",
-      "Hy",
-      "Surti Milaao Naad Dhvani Se, Pratham Sikho Kisi Muni Se.",
+      "Surti Milaao Naad Dhvani Se, Pratham Seekho Kisi Muni Se.",
       "Jo Jaanat Aise Maam Ko || 3 ||",
       "Naad Dhvani Ke Das Prakaaraa, Pakar Chalo Le Dhvani Aadhaaraa.",
       "Yon Pahunchoge Piy Dhaam Ko || 4 ||",
-      "Kahe Teun Je Om Upaasi, Paaye Puran Pad Avinaashi.",
+      "Kahe Teun Je Om Upaasi, Paaye Pooran Pad Avinaashi.",
       "Phir Laute Naa Jag Gaam Ko || 5 ||"
     ]
   ],
@@ -89,5 +85,5 @@
   "overallOrder": 296,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 178",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

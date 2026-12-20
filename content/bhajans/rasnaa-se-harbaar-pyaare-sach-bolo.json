@@ -33,7 +33,7 @@
         "आखिर उतरे पार ॥२ ॥"
       ],
       "romanLines": [
-        "Sach Kaa Beraa Hiltaa Dultaa, Bhavsaagar Men Kabhun Na Dubtaa.",
+        "Sach Kaa Beraa Hiltaa Dultaa, Bhavsaagar Mein Kabhun Na Dubtaa.",
         "Aakhir Utre Paar || 2 ||"
       ]
     },
@@ -41,11 +41,11 @@
       "verseNumber": 3,
       "lines": [
         "पहले सच में है दुख भारी, पीछे होवे सूख अपारी ।",
-        "रीझे.. सत्‌कर्तार ॥३ ॥"
+        "रीझे.. सत्कर्तार ॥३ ॥"
       ],
       "romanLines": [
-        "Pahle Sach Men Hai Dukh Bhaari, Pichhe Hove Sukh Apaari.",
-        "Rijhe.. Sat‌Kartaar || 3 ||"
+        "Pahle Sach Mein Hai Dukh Bhaari, Peechhe Hove Sukh Apaari.",
+        "Reejhe.. Satkartaar || 3 ||"
       ]
     },
     {
@@ -57,15 +57,6 @@
       "romanLines": [
         "Kahe Teun Taante Sach Bolo, Sach Ki Takri Hardam Tolo.",
         "Jaanse Jai Jaikaar || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "दत्त"
-      ],
-      "romanLines": [
-        "Datt"
       ]
     }
   ],
@@ -80,14 +71,11 @@
     ],
     [
       "पहले सच में है दुख भारी, पीछे होवे सूख अपारी ।",
-      "रीझे.. सत्‌कर्तार ॥३ ॥"
+      "रीझे.. सत्कर्तार ॥३ ॥"
     ],
     [
       "कहे टेऊँ तांते सच बोलो, सच की तकड़ी हरदम तोलो ।",
       "जांसे जै जैकार ॥४ ॥"
-    ],
-    [
-      "दत्त"
     ]
   ],
   "romanLyrics": [
@@ -96,19 +84,16 @@
       "Sach Se Raakho Pyaar || 1 ||"
     ],
     [
-      "Sach Kaa Beraa Hiltaa Dultaa, Bhavsaagar Men Kabhun Na Dubtaa.",
+      "Sach Kaa Beraa Hiltaa Dultaa, Bhavsaagar Mein Kabhun Na Dubtaa.",
       "Aakhir Utre Paar || 2 ||"
     ],
     [
-      "Pahle Sach Men Hai Dukh Bhaari, Pichhe Hove Sukh Apaari.",
-      "Rijhe.. Sat‌Kartaar || 3 ||"
+      "Pahle Sach Mein Hai Dukh Bhaari, Peechhe Hove Sukh Apaari.",
+      "Reejhe.. Satkartaar || 3 ||"
     ],
     [
       "Kahe Teun Taante Sach Bolo, Sach Ki Takri Hardam Tolo.",
       "Jaanse Jai Jaikaar || 4 ||"
-    ],
-    [
-      "Datt"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 757,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 401",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

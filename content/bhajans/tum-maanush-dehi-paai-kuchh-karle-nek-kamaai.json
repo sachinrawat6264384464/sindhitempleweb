@@ -33,8 +33,8 @@
         "अपने घर का हो रखवारा, चल मार्ग सूधे भाई ॥२ ॥"
       ],
       "romanLines": [
-        "Maanush Tan Men Jaag Pyaaraa, Taskar Paanchon Kar Parihaaraa.",
-        "Apne Ghar Kaa Ho Rakhvaaraa, Chal Maarg Sudhe Bhaai || 2 ||"
+        "Maanush Tan Mein Jaag Pyaaraa, Taskar Paanchon Kar Parihaaraa.",
+        "Apne Ghar Kaa Ho Rakhvaaraa, Chal Maarg Soodhe Bhaai || 2 ||"
       ]
     },
     {
@@ -44,7 +44,7 @@
         "पाप वृक्ष को नाहिं जमाना, यह सन्तनि बात बताई ॥३ ॥"
       ],
       "romanLines": [
-        "Maanush Tan Hai Bhumi Samaanaa, Taamen Shubh Gun Bij Lagaanaa.",
+        "Maanush Tan Hai Bhoomi Samaanaa, Taamen Shubh Gun Beej Lagaanaa.",
         "Paap Vriksh Ko Naahin Jamaanaa, Yah Santani Baat Bataai || 3 ||"
       ]
     },
@@ -56,16 +56,7 @@
       ],
       "romanLines": [
         "Kahtaa Teun Tohi Pukaare, Maanush Tan Sam Bhaanu Ujyaare.",
-        "Ismen Kar Hari Bhajan Pyaare, Paay Puran Pad Sukhdaai || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "तर्ठ"
-      ],
-      "romanLines": [
-        "Tarth"
+        "Ismen Kar Hari Bhajan Pyaare, Paay Pooran Pad Sukhdaai || 4 ||"
       ]
     }
   ],
@@ -85,9 +76,6 @@
     [
       "कहता टेऊँ तोहि पुकारे, मानुष तन सम भानु उज्यारे ।",
       "इसमें कर हरि भजन प्यारे, पाय पूरण पद सुखदाई ॥४ ॥"
-    ],
-    [
-      "तर्ठ"
     ]
   ],
   "romanLyrics": [
@@ -96,19 +84,16 @@
       "Darshan Se Man Hove Prasann, Mite Bhed Mati Dukhdaai || 1 ||"
     ],
     [
-      "Maanush Tan Men Jaag Pyaaraa, Taskar Paanchon Kar Parihaaraa.",
-      "Apne Ghar Kaa Ho Rakhvaaraa, Chal Maarg Sudhe Bhaai || 2 ||"
+      "Maanush Tan Mein Jaag Pyaaraa, Taskar Paanchon Kar Parihaaraa.",
+      "Apne Ghar Kaa Ho Rakhvaaraa, Chal Maarg Soodhe Bhaai || 2 ||"
     ],
     [
-      "Maanush Tan Hai Bhumi Samaanaa, Taamen Shubh Gun Bij Lagaanaa.",
+      "Maanush Tan Hai Bhoomi Samaanaa, Taamen Shubh Gun Beej Lagaanaa.",
       "Paap Vriksh Ko Naahin Jamaanaa, Yah Santani Baat Bataai || 3 ||"
     ],
     [
       "Kahtaa Teun Tohi Pukaare, Maanush Tan Sam Bhaanu Ujyaare.",
-      "Ismen Kar Hari Bhajan Pyaare, Paay Puran Pad Sukhdaai || 4 ||"
-    ],
-    [
-      "Tarth"
+      "Ismen Kar Hari Bhajan Pyaare, Paay Pooran Pad Sukhdaai || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 395,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 231",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

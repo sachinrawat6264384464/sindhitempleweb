@@ -21,7 +21,7 @@
         "तन मन धन की भेट धरे मैं, दास बनूं तिस द्वारा रे ॥१ ॥"
       ],
       "romanLines": [
-        "Tan Man Dhan Ki Bhet Dhare Main, Daas Banun Tis Dvaaraa Re || 1 ||"
+        "Tan Man Dhan Ki Bhet Dhare Main, Daas Banoon Tis Dvaaraa Re || 1 ||"
       ]
     },
     {
@@ -30,7 +30,7 @@
         "विरह अग्नि में तन मन जलता, जैसे जरत अंगारा रे ॥२ ॥"
       ],
       "romanLines": [
-        "Virah Agni Men Tan Man Jaltaa, Jaise Jarat Angaaraa Re || 2 ||"
+        "Virah Agni Mein Tan Man Jaltaa, Jaise Jarat Angaaraa Re || 2 ||"
       ]
     },
     {
@@ -39,7 +39,7 @@
         "पल पल में उठ मारग देखूं, बिन देखे न करारा रे ॥३ ॥"
       ],
       "romanLines": [
-        "Pal Pal Men Uth Maarag Dekhun, Bin Dekhe Na Karaaraa Re || 3 ||"
+        "Pal Pal Mein Uth Maarag Dekhoon, Bin Dekhe Na Karaaraa Re || 3 ||"
       ]
     },
     {
@@ -48,16 +48,7 @@
         "कहे टेऊँ जिस पल पिय देखूं, तिस पल पर बलिहारा रे ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Jis Pal Piy Dekhun, Tis Pal Par Balihaaraa Re || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द्ठ्ठ"
-      ],
-      "romanLines": [
-        "Dthth"
+        "Kahe Teun Jis Pal Piy Dekhoon, Tis Pal Par Balihaaraa Re || 4 ||"
       ]
     }
   ],
@@ -73,26 +64,20 @@
     ],
     [
       "कहे टेऊँ जिस पल पिय देखूं, तिस पल पर बलिहारा रे ॥४ ॥"
-    ],
-    [
-      "द्ठ्ठ"
     ]
   ],
   "romanLyrics": [
     [
-      "Tan Man Dhan Ki Bhet Dhare Main, Daas Banun Tis Dvaaraa Re || 1 ||"
+      "Tan Man Dhan Ki Bhet Dhare Main, Daas Banoon Tis Dvaaraa Re || 1 ||"
     ],
     [
-      "Virah Agni Men Tan Man Jaltaa, Jaise Jarat Angaaraa Re || 2 ||"
+      "Virah Agni Mein Tan Man Jaltaa, Jaise Jarat Angaaraa Re || 2 ||"
     ],
     [
-      "Pal Pal Men Uth Maarag Dekhun, Bin Dekhe Na Karaaraa Re || 3 ||"
+      "Pal Pal Mein Uth Maarag Dekhoon, Bin Dekhe Na Karaaraa Re || 3 ||"
     ],
     [
-      "Kahe Teun Jis Pal Piy Dekhun, Tis Pal Par Balihaaraa Re || 4 ||"
-    ],
-    [
-      "Dthth"
+      "Kahe Teun Jis Pal Piy Dekhoon, Tis Pal Par Balihaaraa Re || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -111,5 +96,5 @@
   "overallOrder": 599,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 324",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

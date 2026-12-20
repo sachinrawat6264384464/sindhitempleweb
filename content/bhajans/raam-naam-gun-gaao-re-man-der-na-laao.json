@@ -24,7 +24,7 @@
         "मायिक ख्याल मिटाओ ॥१ ॥"
       ],
       "romanLines": [
-        "Jaago Tum Gaphlat Ko Chhore, Guru Mantr Men Chitt Ko Jore.",
+        "Jaago Tum Gaphlat Ko Chhore, Guru Mantra Mein Chitt Ko Jore.",
         "Maayik Khyaal Mitaao || 1 ||"
       ]
     },
@@ -42,25 +42,16 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जग के सब तुम बन्धन तोड़े, मोह कुट्म्ब से मन को मोड़े ।",
-        "भकक्‍्ती माहिं लगाओ । ॥ ।डे ॥",
+        "जग के सब तुम बन्धन तोड़े, मोह कुटुम्ब से मन को मोड़े ।",
+        "भक्ती माहिं लगाओ ॥३ ॥",
         "कहे टेऊँ बेदनि फरमाया, सत्संग में कर सफली काया ।",
         "गुरु की सेव कमाओ ॥४ ॥"
       ],
       "romanLines": [
-        "Jag Ke Sab Tum Bandhan Tore, Moh Kutmb Se Man Ko More.",
-        "Bhakak‍Ti Maahin Lagaao || De ||",
-        "Kahe Teun Bedni Pharmaayaa, Satsang Men Kar Saphli Kaayaa.",
+        "Jag Ke Sab Tum Bandhan Tore, Moh Kutumb Se Man Ko More.",
+        "Bhakti Maahin Lagaao || 3 ||",
+        "Kahe Teun Bedni Pharmaayaa, Satsang Mein Kar Saphli Kaayaa.",
         "Guru Ki Sev Kamaao || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "ठ्ह"
-      ],
-      "romanLines": [
-        "Thh"
       ]
     }
   ],
@@ -74,18 +65,15 @@
       "हरि भज सफल बनाओ ॥२ ॥"
     ],
     [
-      "जग के सब तुम बन्धन तोड़े, मोह कुट्म्ब से मन को मोड़े ।",
-      "भकक्‍्ती माहिं लगाओ । ॥ ।डे ॥",
+      "जग के सब तुम बन्धन तोड़े, मोह कुटुम्ब से मन को मोड़े ।",
+      "भक्ती माहिं लगाओ ॥३ ॥",
       "कहे टेऊँ बेदनि फरमाया, सत्संग में कर सफली काया ।",
       "गुरु की सेव कमाओ ॥४ ॥"
-    ],
-    [
-      "ठ्ह"
     ]
   ],
   "romanLyrics": [
     [
-      "Jaago Tum Gaphlat Ko Chhore, Guru Mantr Men Chitt Ko Jore.",
+      "Jaago Tum Gaphlat Ko Chhore, Guru Mantra Mein Chitt Ko Jore.",
       "Maayik Khyaal Mitaao || 1 ||"
     ],
     [
@@ -93,13 +81,10 @@
       "Hari Bhaj Saphal Banaao || 2 ||"
     ],
     [
-      "Jag Ke Sab Tum Bandhan Tore, Moh Kutmb Se Man Ko More.",
-      "Bhakak‍Ti Maahin Lagaao || De ||",
-      "Kahe Teun Bedni Pharmaayaa, Satsang Men Kar Saphli Kaayaa.",
+      "Jag Ke Sab Tum Bandhan Tore, Moh Kutumb Se Man Ko More.",
+      "Bhakti Maahin Lagaao || 3 ||",
+      "Kahe Teun Bedni Pharmaayaa, Satsang Mein Kar Saphli Kaayaa.",
       "Guru Ki Sev Kamaao || 4 ||"
-    ],
-    [
-      "Thh"
     ]
   ],
   "alternateSpellings": [
@@ -118,5 +103,5 @@
   "overallOrder": 69,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 59",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

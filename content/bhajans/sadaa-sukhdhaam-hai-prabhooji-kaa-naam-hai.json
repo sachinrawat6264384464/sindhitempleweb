@@ -1,0 +1,107 @@
+{
+  "id": "bhajan-0382",
+  "slug": "sadaa-sukhdhaam-hai-prabhooji-kaa-naam-hai",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "सदा सुखधाम है, प्रभूजी का नाम है,",
+  "romanTitle": "Sadaa Sukhdhaam Hai, Prabhooji Kaa Naam Hai,",
+  "firstLine": "Sadaa Sukhdhaam Hai, Prabhooji Kaa Naam Hai,",
+  "heading": "।। राग तिलंग भजन ।। १९ ।। ३८ ३।।",
+  "tek": [
+    "सदा सुखधाम है, प्रभूजी का नाम है,",
+    "बोलो प्रेमी प्रेम से करता पूरण काम है ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Sadaa Sukhdhaam Hai, Prabhooji Kaa Naam Hai,",
+    "Bolo Premi Prem Se Kartaa Pooran Kaam Hai (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "राम नाम के कहने से बहु पापियों का निस्तार हुआ ।",
+        "अजामेल अरु गीध व्याध गज गनिका का छुटकार हुआ ॥ रै ॥",
+        "रोम रोम में राम को रटके हनूमान वश राम किया ।",
+        "देखो पाहन को बन्दरों ने राम नाम से तार दिया ॥२ ॥"
+      ],
+      "romanLines": [
+        "Raam Naam Ke Kahne Se Bahu Paapiyon Kaa Nistaar Huaa.",
+        "Ajaamel Aru Geedh Vyaadh Gaj Ganikaa Kaa Chhutkaar Huaa || Rai ||",
+        "Rom Rom Mein Raam Ko Ratke Hanoomaan Vash Raam Kiyaa.",
+        "Dekho Paahan Ko Bandaron Ne Raam Naam Se Taar Diyaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम नाम को उल्टा कहके वाल्मीक बुद्धिमान भये ।",
+        "राम नाम रट रावण कुम्भकर्ण हरि के दर दरबान भये ॥३ ॥"
+      ],
+      "romanLines": [
+        "Raam Naam Ko Ultaa Kahke Vaalmeek Buddhimaan Bhaye.",
+        "Raam Naam Rat Raavan Kumbhakarn Hari Ke Dar Darbaan Bhaye || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहता टेऊँ राम नाम की महिमा कहूँ तक गाऊँ मैं ।",
+        "शेष शारदा पार न पावे क्या कह उसे सुनाऊँ मैं ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahtaa Teun Raam Naam Ki Mahimaa Kahoon Tak Gaaun Main.",
+        "Shesh Shaardaa Paar Na Paave Kyaa Kah Use Sunaaun Main || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "राम नाम के कहने से बहु पापियों का निस्तार हुआ ।",
+      "अजामेल अरु गीध व्याध गज गनिका का छुटकार हुआ ॥ रै ॥",
+      "रोम रोम में राम को रटके हनूमान वश राम किया ।",
+      "देखो पाहन को बन्दरों ने राम नाम से तार दिया ॥२ ॥"
+    ],
+    [
+      "राम नाम को उल्टा कहके वाल्मीक बुद्धिमान भये ।",
+      "राम नाम रट रावण कुम्भकर्ण हरि के दर दरबान भये ॥३ ॥"
+    ],
+    [
+      "कहता टेऊँ राम नाम की महिमा कहूँ तक गाऊँ मैं ।",
+      "शेष शारदा पार न पावे क्या कह उसे सुनाऊँ मैं ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Raam Naam Ke Kahne Se Bahu Paapiyon Kaa Nistaar Huaa.",
+      "Ajaamel Aru Geedh Vyaadh Gaj Ganikaa Kaa Chhutkaar Huaa || Rai ||",
+      "Rom Rom Mein Raam Ko Ratke Hanoomaan Vash Raam Kiyaa.",
+      "Dekho Paahan Ko Bandaron Ne Raam Naam Se Taar Diyaa || 2 ||"
+    ],
+    [
+      "Raam Naam Ko Ultaa Kahke Vaalmeek Buddhimaan Bhaye.",
+      "Raam Naam Rat Raavan Kumbhakarn Hari Ke Dar Darbaan Bhaye || 3 ||"
+    ],
+    [
+      "Kahtaa Teun Raam Naam Ki Mahimaa Kahoon Tak Gaaun Main.",
+      "Shesh Shaardaa Paar Na Paave Kyaa Kah Use Sunaaun Main || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सदा सुखधाम है, प्रभूजी का नाम है,",
+    "Sadaa Sukhdhaam Hai, Prabhooji Kaa Naam Hai,",
+    "राग तिलंग भजन 19",
+    "Raag Tilang Bhajan 19"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 19,
+  "overallOrder": 382,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 224",
+  "updatedAt": "2026-12-20"
+}

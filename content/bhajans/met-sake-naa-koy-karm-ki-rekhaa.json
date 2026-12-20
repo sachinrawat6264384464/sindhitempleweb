@@ -19,11 +19,11 @@
       "verseNumber": 1,
       "lines": [
         "कर्म अधीन रहे जग सारा, कर्म बन्ध से ना को न्यारा ।",
-        "हस भोगे को रोय ॥8 ॥"
+        "हस भोगे को रोय ॥१ ॥"
       ],
       "romanLines": [
-        "Karm Adhin Rahe Jag Saaraa, Karm Bandh Se Naa Ko Nyaaraa.",
-        "Has Bhoge Ko Roy || 8 ||"
+        "Karm Adheen Rahe Jag Saaraa, Karm Bandh Se Naa Ko Nyaaraa.",
+        "Has Bhoge Ko Roy || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "देव सके ना खोय ॥२ ॥"
       ],
       "romanLines": [
-        "Jnyaani Dhyaani Pandit Dhiraa, Karmon Ki Sab Bhogat Piraa.",
+        "Gyaani Dhyaani Pandit Dheeraa, Karmon Ki Sab Bhogat Peeraa.",
         "Dev Sake Naa Khoy || 2 ||"
       ]
     },
@@ -44,7 +44,7 @@
         "मल मल अखियाँ धोय ॥३ ॥"
       ],
       "romanLines": [
-        "Tan Abhimaani Jag Men Jete, Karmon Kaa Phal Bhogat Tete.",
+        "Tan Abhimaani Jag Mein Jete, Karmon Kaa Phal Bhogat Tete.",
         "Mal Mal Akhiyaan Dhoy || 3 ||"
       ]
     },
@@ -66,7 +66,7 @@
         "तन के मानत सोय ॥५ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Jis Brahmajnyaanaa, Karm Bhog Tis Hoy Na Bhaanaa.",
+        "Kahe Teun Jis Brahmagyaanaa, Karm Bhog Tis Hoy Na Bhaanaa.",
         "Tan Ke Maanat Soy || 5 ||"
       ]
     }
@@ -74,7 +74,7 @@
   "lyrics": [
     [
       "कर्म अधीन रहे जग सारा, कर्म बन्ध से ना को न्यारा ।",
-      "हस भोगे को रोय ॥8 ॥"
+      "हस भोगे को रोय ॥१ ॥"
     ],
     [
       "ज्ञानी ध्यानी पण्डित धीरा, कर्मों की सब भोगत पीरा ।",
@@ -95,15 +95,15 @@
   ],
   "romanLyrics": [
     [
-      "Karm Adhin Rahe Jag Saaraa, Karm Bandh Se Naa Ko Nyaaraa.",
-      "Has Bhoge Ko Roy || 8 ||"
+      "Karm Adheen Rahe Jag Saaraa, Karm Bandh Se Naa Ko Nyaaraa.",
+      "Has Bhoge Ko Roy || 1 ||"
     ],
     [
-      "Jnyaani Dhyaani Pandit Dhiraa, Karmon Ki Sab Bhogat Piraa.",
+      "Gyaani Dhyaani Pandit Dheeraa, Karmon Ki Sab Bhogat Peeraa.",
       "Dev Sake Naa Khoy || 2 ||"
     ],
     [
-      "Tan Abhimaani Jag Men Jete, Karmon Kaa Phal Bhogat Tete.",
+      "Tan Abhimaani Jag Mein Jete, Karmon Kaa Phal Bhogat Tete.",
       "Mal Mal Akhiyaan Dhoy || 3 ||"
     ],
     [
@@ -111,7 +111,7 @@
       "Giri Se Raai Hoy || 4 ||"
     ],
     [
-      "Kahe Teun Jis Brahmajnyaanaa, Karm Bhog Tis Hoy Na Bhaanaa.",
+      "Kahe Teun Jis Brahmagyaanaa, Karm Bhog Tis Hoy Na Bhaanaa.",
       "Tan Ke Maanat Soy || 5 ||"
     ]
   ],
@@ -131,5 +131,5 @@
   "overallOrder": 583,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 316",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

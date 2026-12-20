@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Khuvaab Hai Sab Khuvaab Hai Sab Khuvaab Hai Sansaar Ji.",
-    "Jhuth Hai Sab Jhuth Hai Sab Jhuth Hai Jinsaar Ji (Tek)."
+    "Jhooth Hai Sab Jhooth Hai Sab Jhooth Hai Jinsaar Ji (Tek)."
   ],
   "verses": [
     {
@@ -24,8 +24,8 @@
         "कूच है सब कूच है सब कूच है घरबार जी ॥१ ॥"
       ],
       "romanLines": [
-        "Dukhmay Sab Dukhmay Sab Dukhmay Parivaar Ji.",
-        "Kuch Hai Sab Kuch Hai Sab Kuch Hai Gharbaar Ji || 1 ||"
+        "Dookhmay Sab Dookhmay Sab Dookhmay Parivaar Ji.",
+        "Kooch Hai Sab Kooch Hai Sab Kooch Hai Gharbaar Ji || 1 ||"
       ]
     },
     {
@@ -43,11 +43,11 @@
       "verseNumber": 3,
       "lines": [
         "जाउ तूं नर जाउ तूं नर जाउ सन्त द्वार जी ।",
-        "ज्ञान की सुन ज्ञान की सुन ज्ञान की गुफ़्तार जी ॥ ३े ॥"
+        "ज्ञान की सुन ज्ञान की सुन ज्ञान की गुफ़्तार जी ॥३ ॥"
       ],
       "romanLines": [
         "Jaau Tu Nar Jaau Tu Nar Jaau Sant Dvaar Ji.",
-        "Gyaan Ki Sun Gyaan Ki Sun Gyaan Ki Guftaar Ji || 3E ||"
+        "Gyaan Ki Sun Gyaan Ki Sun Gyaan Ki Guftaar Ji || 3 ||"
       ]
     },
     {
@@ -59,15 +59,6 @@
       "romanLines": [
         "Paayle Nar Paayle Nar Paayle Gunhaar Ji.",
         "Kahat Teun Kahat Teun Kahat Teun Pukaar Ji || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "्ठा"
-      ],
-      "romanLines": [
-        "Thaa"
       ]
     }
   ],
@@ -82,20 +73,17 @@
     ],
     [
       "जाउ तूं नर जाउ तूं नर जाउ सन्त द्वार जी ।",
-      "ज्ञान की सुन ज्ञान की सुन ज्ञान की गुफ़्तार जी ॥ ३े ॥"
+      "ज्ञान की सुन ज्ञान की सुन ज्ञान की गुफ़्तार जी ॥३ ॥"
     ],
     [
       "पायले नर पायले नर पायले गुणहार जी ।",
       "कहत टेऊँ कहत टेऊँ कहत टेऊँ पुकार जी ॥४ ॥"
-    ],
-    [
-      "्ठा"
     ]
   ],
   "romanLyrics": [
     [
-      "Dukhmay Sab Dukhmay Sab Dukhmay Parivaar Ji.",
-      "Kuch Hai Sab Kuch Hai Sab Kuch Hai Gharbaar Ji || 1 ||"
+      "Dookhmay Sab Dookhmay Sab Dookhmay Parivaar Ji.",
+      "Kooch Hai Sab Kooch Hai Sab Kooch Hai Gharbaar Ji || 1 ||"
     ],
     [
       "Chhorde Nar Chhorde Nar Chhorde Dukhdaar Ji.",
@@ -103,14 +91,11 @@
     ],
     [
       "Jaau Tu Nar Jaau Tu Nar Jaau Sant Dvaar Ji.",
-      "Gyaan Ki Sun Gyaan Ki Sun Gyaan Ki Guftaar Ji || 3E ||"
+      "Gyaan Ki Sun Gyaan Ki Sun Gyaan Ki Guftaar Ji || 3 ||"
     ],
     [
       "Paayle Nar Paayle Nar Paayle Gunhaar Ji.",
       "Kahat Teun Kahat Teun Kahat Teun Pukaar Ji || 4 ||"
-    ],
-    [
-      "Thaa"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 170,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 114",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0731",
+  "slug": "guru-moorat-man-dhaaro-tum-guru-kaa-naam-uchchaaro",
+  "categoryId": "raag-pilaa",
+  "categoryName": "राग पीला",
+  "romanCategoryName": "Raag Pilaa",
+  "title": "गुरु मूरत मन धारो, तुम गुरु का नाम उच्चारो",
+  "romanTitle": "Guru Moorat Man Dhaaro, Tum Guru Kaa Naam Uchchaaro",
+  "firstLine": "Guru Moorat Man Dhaaro, Tum Guru Kaa Naam Uchchaaro (Tek).",
+  "heading": "।। राग पीला भजन ।। ११ ।। ७३ ३।।",
+  "tek": [
+    "गुरु मूरत मन धारो, तुम गुरु का नाम उच्चारो ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Guru Moorat Man Dhaaro, Tum Guru Kaa Naam Uchchaaro (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पहले गुरु को तन मन धन दे, पीछे गुरु से नाम रतन ले ।",
+        "सुमरो नाहिं बिसारो ॥१ ॥"
+      ],
+      "romanLines": [
+        "Pahle Guru Ko Tan Man Dhan De, Peechhe Guru Se Naam Ratan Le.",
+        "Sumro Naahin Bisaaro || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "नैन कान मुख को बन्द करके, अन्तर्मुख हो नाम सुमरके ।",
+        "तांका अर्थ विचारों ॥२ ॥"
+      ],
+      "romanLines": [
+        "Nain Kaan Mukh Ko Band Karke, Antarmukh Ho Naam Sumarke.",
+        "Taankaa Arth Vichaaron || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "इड़ा पिंगला सुषुम्न नाड़ी, इन से सुमरन कर सदूवारी ।",
+        "खोलो दसम द्वारो ॥३ ॥"
+      ],
+      "romanLines": [
+        "Iraa Pinglaa Sushumn Naari, In Se Sumran Kar Sadoovaari.",
+        "Kholo Dasam Dvaaro || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ हरि सुमरन कीजे, अमर प्याला भर भर पीजे ।",
+        "आवागमन निवारो ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Hari Sumran Keeje, Amar Pyaalaa Bhar Bhar Peeje.",
+        "Aavaagaman Nivaaro || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पहले गुरु को तन मन धन दे, पीछे गुरु से नाम रतन ले ।",
+      "सुमरो नाहिं बिसारो ॥१ ॥"
+    ],
+    [
+      "नैन कान मुख को बन्द करके, अन्तर्मुख हो नाम सुमरके ।",
+      "तांका अर्थ विचारों ॥२ ॥"
+    ],
+    [
+      "इड़ा पिंगला सुषुम्न नाड़ी, इन से सुमरन कर सदूवारी ।",
+      "खोलो दसम द्वारो ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ हरि सुमरन कीजे, अमर प्याला भर भर पीजे ।",
+      "आवागमन निवारो ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Pahle Guru Ko Tan Man Dhan De, Peechhe Guru Se Naam Ratan Le.",
+      "Sumro Naahin Bisaaro || 1 ||"
+    ],
+    [
+      "Nain Kaan Mukh Ko Band Karke, Antarmukh Ho Naam Sumarke.",
+      "Taankaa Arth Vichaaron || 2 ||"
+    ],
+    [
+      "Iraa Pinglaa Sushumn Naari, In Se Sumran Kar Sadoovaari.",
+      "Kholo Dasam Dvaaro || 3 ||"
+    ],
+    [
+      "Kahe Teun Hari Sumran Keeje, Amar Pyaalaa Bhar Bhar Peeje.",
+      "Aavaagaman Nivaaro || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "गुरु मूरत मन धारो, तुम गुरु का नाम उच्चारो",
+    "Guru Moorat Man Dhaaro, Tum Guru Kaa Naam Uchchaaro",
+    "राग पीला भजन 10",
+    "Raag Pilaa Bhajan 10"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pilaa",
+    "bhajan"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 731,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 389",
+  "updatedAt": "2026-12-20"
+}

@@ -24,7 +24,7 @@
         "पते पाया न कछु फायदा, उलट नर तन गँवाया है ॥२ ॥"
       ],
       "romanLines": [
-        "Kiye Shubh Karm Purab Men, Mili Tis Kar Manush Dehi.",
+        "Kiye Shubh Karm Poorab Mein, Mili Tis Kar Manush Dehi.",
         "Kamaayaa Kaal Kaa Khaate, Abhi Nahin Kachhu Kamaayaa Hai || 1 ||",
         "Milaa To Dvaar Mukti Kaa, Bandhaayaa Aap Apnaa Tum.",
         "Pate Paayaa Na Kachhu Phaaydaa, Ulat Nar Tan Ganvaayaa Hai || 2 ||"
@@ -33,12 +33,12 @@
     {
       "verseNumber": 2,
       "lines": [
-        "कुट्म्ब के मोह में फस कर, करे बहु पाप पालत हो ।",
+        "कुटुम्ब के मोह में फस कर, करे बहु पाप पालत हो ।",
         "जिसी ने ये जन्म दीना, उसी को क्यों भुलाया है ॥३ ॥"
       ],
       "romanLines": [
-        "Kutmb Ke Moh Men Phas Kar, Kare Bahu Paap Paalat Ho.",
-        "Jisi Ne Ye Janm Dinaa, Usi Ko Kyon Bhulaayaa Hai || 3 ||"
+        "Kutumb Ke Moh Mein Phas Kar, Kare Bahu Paap Paalat Ho.",
+        "Jisi Ne Ye Janm Deenaa, Usi Ko Kyon Bhulaayaa Hai || 3 ||"
       ]
     },
     {
@@ -48,7 +48,7 @@
         "बिगाड़ा काज सब अपना, शर्म ना तोहि आया है ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Samay Saaraa, Bitaayaa Bhog Vishyon Men.",
+        "Kahe Teun Samay Saaraa, Bitaayaa Bhog Vishyon Mein.",
         "Bigaaraa Kaaj Sab Apnaa, Sharm Naa Tohi Aayaa Hai || 4 ||"
       ]
     }
@@ -61,7 +61,7 @@
       "पते पाया न कछु फायदा, उलट नर तन गँवाया है ॥२ ॥"
     ],
     [
-      "कुट्म्ब के मोह में फस कर, करे बहु पाप पालत हो ।",
+      "कुटुम्ब के मोह में फस कर, करे बहु पाप पालत हो ।",
       "जिसी ने ये जन्म दीना, उसी को क्यों भुलाया है ॥३ ॥"
     ],
     [
@@ -71,17 +71,17 @@
   ],
   "romanLyrics": [
     [
-      "Kiye Shubh Karm Purab Men, Mili Tis Kar Manush Dehi.",
+      "Kiye Shubh Karm Poorab Mein, Mili Tis Kar Manush Dehi.",
       "Kamaayaa Kaal Kaa Khaate, Abhi Nahin Kachhu Kamaayaa Hai || 1 ||",
       "Milaa To Dvaar Mukti Kaa, Bandhaayaa Aap Apnaa Tum.",
       "Pate Paayaa Na Kachhu Phaaydaa, Ulat Nar Tan Ganvaayaa Hai || 2 ||"
     ],
     [
-      "Kutmb Ke Moh Men Phas Kar, Kare Bahu Paap Paalat Ho.",
-      "Jisi Ne Ye Janm Dinaa, Usi Ko Kyon Bhulaayaa Hai || 3 ||"
+      "Kutumb Ke Moh Mein Phas Kar, Kare Bahu Paap Paalat Ho.",
+      "Jisi Ne Ye Janm Deenaa, Usi Ko Kyon Bhulaayaa Hai || 3 ||"
     ],
     [
-      "Kahe Teun Samay Saaraa, Bitaayaa Bhog Vishyon Men.",
+      "Kahe Teun Samay Saaraa, Bitaayaa Bhog Vishyon Mein.",
       "Bigaaraa Kaaj Sab Apnaa, Sharm Naa Tohi Aayaa Hai || 4 ||"
     ]
   ],
@@ -101,5 +101,5 @@
   "overallOrder": 567,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 309",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

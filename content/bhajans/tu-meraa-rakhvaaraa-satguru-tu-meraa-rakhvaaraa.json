@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Tu Meraa Rakhvaaraa Satguru, Tu Meraa Rakhvaaraa.",
-    "Tum Ho Maat Pitaa Guru Meraa, Main Hun Baal Tumhaaraa (Tek)."
+    "Tum Ho Maat Pitaa Guru Meraa, Main Hoon Baal Tumhaaraa (Tek)."
   ],
   "verses": [
     {
@@ -24,7 +24,7 @@
         "नवधा भक्ती ज्ञान ध्यान गुण, देवो भजन भण्डारा ॥१ ॥"
       ],
       "romanLines": [
-        "Tum Ho Daataa Din Dayaalu, Main Hun Maangnahaaraa.",
+        "Tum Ho Daataa Deen Dayaalu, Main Hoon Maanganhaaraa.",
         "Navdhaa Bhakti Gyaan Dhyaan Gun, Devo Bhajan Bhandaaraa || 1 ||"
       ]
     },
@@ -35,19 +35,19 @@
         "तुम्हरी ओट गही मैं निशदिन, पाप करो परिहारा ॥२ ॥"
       ],
       "romanLines": [
-        "Tum Ho Paavan Patit Udhaaran, Main Hun Paapi Bhaaraa.",
+        "Tum Ho Paavan Patit Udhaaran, Main Hoon Paapi Bhaaraa.",
         "Tumhari Ot Gahi Main Nishdin, Paap Karo Parihaaraa || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "तुम हो सुख का सागर स्वामिन्‌, मैं हूं अति दुखियारा ।",
-        "कृपा करके विध्न हरे सब, करिये काज हमारा ॥३ ॥"
+        "तुम हो सुख का सागर स्वामिन्, मैं हूं अति दुखियारा ।",
+        "कृपा करके विघ्न हरे सब, करिये काज हमारा ॥३ ॥"
       ],
       "romanLines": [
-        "Tum Ho Sukh Kaa Saagar Svaamin‌, Main Hun Ati Dukhiyaaraa.",
-        "Kripaa Karke Vidhn Hare Sab, Kariye Kaaj Hamaaraa || 3 ||"
+        "Tum Ho Sukh Kaa Saagar Svaamin, Main Hoon Ati Dukhiyaaraa.",
+        "Kripaa Karke Vighna Hare Sab, Kariye Kaaj Hamaaraa || 3 ||"
       ]
     },
     {
@@ -57,8 +57,8 @@
         "कहे टेऊँ अब बांह पकड़ गुरु, कीजे भव से पारा ॥४ ॥"
       ],
       "romanLines": [
-        "Bhavsaagar Men Dubat Hun Main, Koy Na. Taarnahaaraa.",
-        "Kahe Teun Ab Baanh Pakar Guru, Kije Bhav Se Paaraa || 4 ||"
+        "Bhavsaagar Mein Doobat Hoon Main, Koy Na. Taaranhaaraa.",
+        "Kahe Teun Ab Baanh Pakar Guru, Keeje Bhav Se Paaraa || 4 ||"
       ]
     }
   ],
@@ -72,8 +72,8 @@
       "तुम्हरी ओट गही मैं निशदिन, पाप करो परिहारा ॥२ ॥"
     ],
     [
-      "तुम हो सुख का सागर स्वामिन्‌, मैं हूं अति दुखियारा ।",
-      "कृपा करके विध्न हरे सब, करिये काज हमारा ॥३ ॥"
+      "तुम हो सुख का सागर स्वामिन्, मैं हूं अति दुखियारा ।",
+      "कृपा करके विघ्न हरे सब, करिये काज हमारा ॥३ ॥"
     ],
     [
       "भवसागर में डूबत हूं मैं, कोय न. तारनहारा ।",
@@ -82,20 +82,20 @@
   ],
   "romanLyrics": [
     [
-      "Tum Ho Daataa Din Dayaalu, Main Hun Maangnahaaraa.",
+      "Tum Ho Daataa Deen Dayaalu, Main Hoon Maanganhaaraa.",
       "Navdhaa Bhakti Gyaan Dhyaan Gun, Devo Bhajan Bhandaaraa || 1 ||"
     ],
     [
-      "Tum Ho Paavan Patit Udhaaran, Main Hun Paapi Bhaaraa.",
+      "Tum Ho Paavan Patit Udhaaran, Main Hoon Paapi Bhaaraa.",
       "Tumhari Ot Gahi Main Nishdin, Paap Karo Parihaaraa || 2 ||"
     ],
     [
-      "Tum Ho Sukh Kaa Saagar Svaamin‌, Main Hun Ati Dukhiyaaraa.",
-      "Kripaa Karke Vidhn Hare Sab, Kariye Kaaj Hamaaraa || 3 ||"
+      "Tum Ho Sukh Kaa Saagar Svaamin, Main Hoon Ati Dukhiyaaraa.",
+      "Kripaa Karke Vighna Hare Sab, Kariye Kaaj Hamaaraa || 3 ||"
     ],
     [
-      "Bhavsaagar Men Dubat Hun Main, Koy Na. Taarnahaaraa.",
-      "Kahe Teun Ab Baanh Pakar Guru, Kije Bhav Se Paaraa || 4 ||"
+      "Bhavsaagar Mein Doobat Hoon Main, Koy Na. Taaranhaaraa.",
+      "Kahe Teun Ab Baanh Pakar Guru, Keeje Bhav Se Paaraa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 638,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 342",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

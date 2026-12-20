@@ -25,9 +25,9 @@
         "अज्ञ तम हरो रवि देव गुरू ॥१ ॥"
       ],
       "romanLines": [
-        "Dil Kere Dariyaah Men, Pravaah Chintaa Kaa Baraa.",
-        "Tamo Gun Tuphaan Bhaari, Tarang Phurnaa Hai Kharaa.",
-        "Ajny Tam Haro Ravi Dev Guru || 1 ||"
+        "Dil Kere Dariyaah Mein, Pravaah Chintaa Kaa Baraa.",
+        "Tamo Gun Toophaan Bhaari, Tarang Phurnaa Hai Kharaa.",
+        "Agy Tam Haro Ravi Dev Guru || 1 ||"
       ]
     },
     {
@@ -35,27 +35,25 @@
       "lines": [
         "शुभ अशुभ जिसके किनारे, सुख दुख की लहरी लगी ।",
         "लोभ के लुधड़े बने पुनि, वासना बग ज्यों जगी ।",
-        "मच्छ मदन हरो सत्‌ सेव गुरू ॥२ ॥"
+        "मच्छ मदन हरो सत् सेव गुरू ॥२ ॥"
       ],
       "romanLines": [
         "Shubh Ashubh Jiske Kinaare, Sukh Dukh Ki Lahri Lagi.",
         "Lobh Ke Ludhre Bane Puni, Vaasnaa Bag Jyon Jagi.",
-        "Machchh Madan Haro Sat‌ Sev Guru || 2 ||"
+        "Machchh Madan Haro Sat Sev Guru || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "द्द्ठ",
         "भ्रान्ति की बहुलण बड़ी है, कामना के कुन बहू ।",
         "विरोध के वागू बली अरु, क्रोध के भारी कछू ।",
-        "भय दूर करो हरिदेव गुरू ॥ ।३े ॥ ।"
+        "भय दूर करो हरिदेव गुरू ॥३ ॥"
       ],
       "romanLines": [
-        "Ddth",
         "Bhraanti Ki Bahulan Bari Hai, Kaamnaa Ke Kun Bahu.",
         "Virodh Ke Vaagu Bali Aru, Krodh Ke Bhaari Kachhu.",
-        "Bhay Dur Karo Haridev Guru || 3E ||"
+        "Bhay Door Karo Haridev Guru || 3 ||"
       ]
     },
     {
@@ -81,13 +79,12 @@
     [
       "शुभ अशुभ जिसके किनारे, सुख दुख की लहरी लगी ।",
       "लोभ के लुधड़े बने पुनि, वासना बग ज्यों जगी ।",
-      "मच्छ मदन हरो सत्‌ सेव गुरू ॥२ ॥"
+      "मच्छ मदन हरो सत् सेव गुरू ॥२ ॥"
     ],
     [
-      "द्द्ठ",
       "भ्रान्ति की बहुलण बड़ी है, कामना के कुन बहू ।",
       "विरोध के वागू बली अरु, क्रोध के भारी कछू ।",
-      "भय दूर करो हरिदेव गुरू ॥ ।३े ॥ ।"
+      "भय दूर करो हरिदेव गुरू ॥३ ॥"
     ],
     [
       "कहत टेऊँ जोड़ कर यह, टेर गुरु मेरी सुनो ।",
@@ -97,20 +94,19 @@
   ],
   "romanLyrics": [
     [
-      "Dil Kere Dariyaah Men, Pravaah Chintaa Kaa Baraa.",
-      "Tamo Gun Tuphaan Bhaari, Tarang Phurnaa Hai Kharaa.",
-      "Ajny Tam Haro Ravi Dev Guru || 1 ||"
+      "Dil Kere Dariyaah Mein, Pravaah Chintaa Kaa Baraa.",
+      "Tamo Gun Toophaan Bhaari, Tarang Phurnaa Hai Kharaa.",
+      "Agy Tam Haro Ravi Dev Guru || 1 ||"
     ],
     [
       "Shubh Ashubh Jiske Kinaare, Sukh Dukh Ki Lahri Lagi.",
       "Lobh Ke Ludhre Bane Puni, Vaasnaa Bag Jyon Jagi.",
-      "Machchh Madan Haro Sat‌ Sev Guru || 2 ||"
+      "Machchh Madan Haro Sat Sev Guru || 2 ||"
     ],
     [
-      "Ddth",
       "Bhraanti Ki Bahulan Bari Hai, Kaamnaa Ke Kun Bahu.",
       "Virodh Ke Vaagu Bali Aru, Krodh Ke Bhaari Kachhu.",
-      "Bhay Dur Karo Haridev Guru || 3E ||"
+      "Bhay Door Karo Haridev Guru || 3 ||"
     ],
     [
       "Kahat Teun Jor Kar Yah, Ter Guru Meri Suno.",
@@ -134,5 +130,5 @@
   "overallOrder": 789,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 417",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0117",
+  "slug": "aatam-kaa-deedaar-hai-sab-aatam-kaa-deedaar",
+  "categoryId": "raag-aasaa",
+  "categoryName": "राग आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "आतम का दीदार है सब, आतम का दीदार",
+  "romanTitle": "Aatam Kaa Deedaar Hai Sab, Aatam Kaa Deedaar",
+  "firstLine": "Aatam Kaa Deedaar Hai Sab, Aatam Kaa Deedaar (Tek).",
+  "heading": "।। राग आसा भजन ।। ५५ ।। ११७।।",
+  "tek": [
+    "आतम का दीदार है सब, आतम का दीदार ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Aatam Kaa Deedaar Hai Sab, Aatam Kaa Deedaar (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "नाम रूप सब आतम जानो, रंचक इसमें शडड न आनो ।",
+        "आतम ते भिन्न कछु न पछानो, आतम मय संसार ॥१ ॥"
+      ],
+      "romanLines": [
+        "Naam Roop Sab Aatam Jaano, Ranchak Ismen Shadad Na Aano.",
+        "Aatam Te Bhinn Kachhu Na Pachhaano, Aatam May Sansaar || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "आतम धरणी आतम घट है, आतम सूत्र आतम पट है ।",
+        "आतम बाज़ी आतम नट है, आतम अग्नि अंगार ॥२ ॥"
+      ],
+      "romanLines": [
+        "Aatam Dharni Aatam Ghat Hai, Aatam Sootra Aatam Pat Hai.",
+        "Aatam Baazi Aatam Nat Hai, Aatam Agni Angaar || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "आतम है ठाकुर पूजारी, आतम है दाता भीखारी ।",
+        "आतम नर है आतम नारी, सब आतम आकार ॥३ ॥"
+      ],
+      "romanLines": [
+        "Aatam Hai Thaakur Poojaari, Aatam Hai Daataa Bheekhaari.",
+        "Aatam Nar Hai Aatam Naari, Sab Aatam Aakaar || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुरु शरणी जाओ, आतम दृष्टी तांसे पाओ ।",
+        "भेद हरे सुख सहज समाओ, पाओ मोक्ष द्वार ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Guru Sharni Jaao, Aatam Drishti Taanse Paao.",
+        "Bhed Hare Sukh Sahaj Samaao, Paao Moksh Dvaar || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "नाम रूप सब आतम जानो, रंचक इसमें शडड न आनो ।",
+      "आतम ते भिन्न कछु न पछानो, आतम मय संसार ॥१ ॥"
+    ],
+    [
+      "आतम धरणी आतम घट है, आतम सूत्र आतम पट है ।",
+      "आतम बाज़ी आतम नट है, आतम अग्नि अंगार ॥२ ॥"
+    ],
+    [
+      "आतम है ठाकुर पूजारी, आतम है दाता भीखारी ।",
+      "आतम नर है आतम नारी, सब आतम आकार ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ गुरु शरणी जाओ, आतम दृष्टी तांसे पाओ ।",
+      "भेद हरे सुख सहज समाओ, पाओ मोक्ष द्वार ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Naam Roop Sab Aatam Jaano, Ranchak Ismen Shadad Na Aano.",
+      "Aatam Te Bhinn Kachhu Na Pachhaano, Aatam May Sansaar || 1 ||"
+    ],
+    [
+      "Aatam Dharni Aatam Ghat Hai, Aatam Sootra Aatam Pat Hai.",
+      "Aatam Baazi Aatam Nat Hai, Aatam Agni Angaar || 2 ||"
+    ],
+    [
+      "Aatam Hai Thaakur Poojaari, Aatam Hai Daataa Bheekhaari.",
+      "Aatam Nar Hai Aatam Naari, Sab Aatam Aakaar || 3 ||"
+    ],
+    [
+      "Kahe Teun Guru Sharni Jaao, Aatam Drishti Taanse Paao.",
+      "Bhed Hare Sukh Sahaj Samaao, Paao Moksh Dvaar || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "आतम का दीदार है सब, आतम का दीदार",
+    "Aatam Kaa Deedaar Hai Sab, Aatam Kaa Deedaar",
+    "राग आसा भजन 55",
+    "Raag Aasaa Bhajan 55"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-aasaa",
+    "bhajan"
+  ],
+  "displayOrder": 55,
+  "overallOrder": 117,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 84",
+  "updatedAt": "2026-12-20"
+}

@@ -20,11 +20,11 @@
     {
       "verseNumber": 1,
       "lines": [
-        "सो प्रेम पन्‍्थ पग धरता है, जो तीन लजा को हरता है ।",
+        "सो प्रेम पन्थ पग धरता है, जो तीन लजा को हरता है ।",
         "कर सुख दुख का जु सहारा रे ॥१ ॥"
       ],
       "romanLines": [
-        "So Prem Pan‍Tha Pag Dhartaa Hai, Jo Tin Lajaa Ko Hartaa Hai.",
+        "So Prem Panth Pag Dhartaa Hai, Jo Teen Lajaa Ko Hartaa Hai.",
         "Kar Sukh Dukh Kaa Ju Sahaaraa Re || 1 ||"
       ]
     },
@@ -35,19 +35,19 @@
         "वह भोगों में मतवारा रे ॥२ ॥"
       ],
       "romanLines": [
-        "Is Prem Ko Murakh Kyaa Jaane, Jo Maayaa Ke Hain Mastaane.",
-        "Vah Bhogon Men Matvaaraa Re || 2 ||"
+        "Is Prem Ko Moorakh Kyaa Jaane, Jo Maayaa Ke Hain Mastaane.",
+        "Vah Bhogon Mein Matvaaraa Re || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
         "जो गुरु का शब्द कमाता है, सो प्रेम सचे को पाता है ।",
-        "वह देखत हरि दीदारा रे ॥ ।३े ॥ ।"
+        "वह देखत हरि दीदारा रे ॥३ ॥"
       ],
       "romanLines": [
         "Jo Guru Kaa Shabd Kamaataa Hai, So Prem Sache Ko Paataa Hai.",
-        "Vah Dekhat Hari Didaaraa Re || 3E ||"
+        "Vah Dekhat Hari Deedaaraa Re || 3 ||"
       ]
     },
     {
@@ -60,20 +60,11 @@
         "Kahe Teun Jo Vishvaas Dhare, Tis Hriday Prem Prakaash Kare.",
         "So Paavat Moksh Dvaaraa Re || 4 ||"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द्द्"
-      ],
-      "romanLines": [
-        "Dd"
-      ]
     }
   ],
   "lyrics": [
     [
-      "सो प्रेम पन्‍्थ पग धरता है, जो तीन लजा को हरता है ।",
+      "सो प्रेम पन्थ पग धरता है, जो तीन लजा को हरता है ।",
       "कर सुख दुख का जु सहारा रे ॥१ ॥"
     ],
     [
@@ -82,35 +73,29 @@
     ],
     [
       "जो गुरु का शब्द कमाता है, सो प्रेम सचे को पाता है ।",
-      "वह देखत हरि दीदारा रे ॥ ।३े ॥ ।"
+      "वह देखत हरि दीदारा रे ॥३ ॥"
     ],
     [
       "कहे टेऊँ जो विश्वास धरे, तिस हृदय प्रेम प्रकाश करे ।",
       "सो पावत मोक्ष द्वारा रे ॥४ ॥"
-    ],
-    [
-      "द्द्"
     ]
   ],
   "romanLyrics": [
     [
-      "So Prem Pan‍Tha Pag Dhartaa Hai, Jo Tin Lajaa Ko Hartaa Hai.",
+      "So Prem Panth Pag Dhartaa Hai, Jo Teen Lajaa Ko Hartaa Hai.",
       "Kar Sukh Dukh Kaa Ju Sahaaraa Re || 1 ||"
     ],
     [
-      "Is Prem Ko Murakh Kyaa Jaane, Jo Maayaa Ke Hain Mastaane.",
-      "Vah Bhogon Men Matvaaraa Re || 2 ||"
+      "Is Prem Ko Moorakh Kyaa Jaane, Jo Maayaa Ke Hain Mastaane.",
+      "Vah Bhogon Mein Matvaaraa Re || 2 ||"
     ],
     [
       "Jo Guru Kaa Shabd Kamaataa Hai, So Prem Sache Ko Paataa Hai.",
-      "Vah Dekhat Hari Didaaraa Re || 3E ||"
+      "Vah Dekhat Hari Deedaaraa Re || 3 ||"
     ],
     [
       "Kahe Teun Jo Vishvaas Dhare, Tis Hriday Prem Prakaash Kare.",
       "So Paavat Moksh Dvaaraa Re || 4 ||"
-    ],
-    [
-      "Dd"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 798,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 423",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

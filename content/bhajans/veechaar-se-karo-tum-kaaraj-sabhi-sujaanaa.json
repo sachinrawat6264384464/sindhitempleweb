@@ -1,0 +1,118 @@
+{
+  "id": "bhajan-0818",
+  "slug": "veechaar-se-karo-tum-kaaraj-sabhi-sujaanaa",
+  "categoryId": "raag-maanjh",
+  "categoryName": "राग मांझ",
+  "romanCategoryName": "Raag Maanjh",
+  "title": "वीचार से करो तुम, कारज सभी सुजाना",
+  "romanTitle": "Veechaar Se Karo Tum, Kaaraj Sabhi Sujaanaa",
+  "firstLine": "Veechaar Se Karo Tum, Kaaraj Sabhi Sujaanaa.",
+  "heading": "।। राग मांझ भजन ।। ७ ।॥। ८२०॥।",
+  "tek": [
+    "वीचार से करो तुम, कारज सभी सुजाना ।",
+    "कीरत रहे जगत में, होंगे सुखी निदाना ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Veechaar Se Karo Tum, Kaaraj Sabhi Sujaanaa.",
+    "Keerat Rahe Jagat Mein, Honge Sukhi Nidaanaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "धन धाम पुत्र त्रिया, बहु मान में न सुख है ।",
+        "बीचार में सर्व सुख, देखो धरे ध्याना ॥१ ॥"
+      ],
+      "romanLines": [
+        "Dhan Dhaam Putra Triyaa, Bahu Maan Mein Na Sukh Hai.",
+        "Beechaar Mein Sarv Sukh, Dekho Dhare Dhyaanaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "झंगल बसो नगर में, अथवा रहो गगन में ।",
+        "वीचार बिन मिले ना, शान्ती किसी मकाना ॥२ ॥"
+      ],
+      "romanLines": [
+        "Jhangal Baso Nagar Mein, Athvaa Raho Gagan Mein.",
+        "Veechaar Bin Mile Naa, Shaanti Kisi Makaanaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बीचारवान सुखिया, सब देश में सर्वदा ।",
+        "वीचार हीन दुखिया, भावें पढ़े पुराना ॥३ ॥"
+      ],
+      "romanLines": [
+        "Beechaarvaan Sukhiyaa, Sab Desh Mein Sarvadaa.",
+        "Veechaar Heen Dukhiyaa, Bhaaven Parhe Puraanaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "वीचारवान का है, दर्जा बड़ा सर्व से ।",
+        "कहे टेऊँ तिस मनुष को , पूजे सकल जहाना ॥४ ॥"
+      ],
+      "romanLines": [
+        "Veechaarvaan Kaa Hai, Darjaa Baraa Sarv Se.",
+        "Kahe Teun Tis Manush Ko, Pooje Sakal Jahaanaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "धन धाम पुत्र त्रिया, बहु मान में न सुख है ।",
+      "बीचार में सर्व सुख, देखो धरे ध्याना ॥१ ॥"
+    ],
+    [
+      "झंगल बसो नगर में, अथवा रहो गगन में ।",
+      "वीचार बिन मिले ना, शान्ती किसी मकाना ॥२ ॥"
+    ],
+    [
+      "बीचारवान सुखिया, सब देश में सर्वदा ।",
+      "वीचार हीन दुखिया, भावें पढ़े पुराना ॥३ ॥"
+    ],
+    [
+      "वीचारवान का है, दर्जा बड़ा सर्व से ।",
+      "कहे टेऊँ तिस मनुष को , पूजे सकल जहाना ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dhan Dhaam Putra Triyaa, Bahu Maan Mein Na Sukh Hai.",
+      "Beechaar Mein Sarv Sukh, Dekho Dhare Dhyaanaa || 1 ||"
+    ],
+    [
+      "Jhangal Baso Nagar Mein, Athvaa Raho Gagan Mein.",
+      "Veechaar Bin Mile Naa, Shaanti Kisi Makaanaa || 2 ||"
+    ],
+    [
+      "Beechaarvaan Sukhiyaa, Sab Desh Mein Sarvadaa.",
+      "Veechaar Heen Dukhiyaa, Bhaaven Parhe Puraanaa || 3 ||"
+    ],
+    [
+      "Veechaarvaan Kaa Hai, Darjaa Baraa Sarv Se.",
+      "Kahe Teun Tis Manush Ko, Pooje Sakal Jahaanaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "वीचार से करो तुम, कारज सभी सुजाना",
+    "Veechaar Se Karo Tum, Kaaraj Sabhi Sujaanaa",
+    "राग मांझ भजन 7",
+    "Raag Maanjh Bhajan 7"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-maanjh",
+    "bhajan"
+  ],
+  "displayOrder": 7,
+  "overallOrder": 818,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 434",
+  "updatedAt": "2026-12-20"
+}

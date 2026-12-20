@@ -20,11 +20,11 @@
     {
       "verseNumber": 1,
       "lines": [
-        "हरि हरि नाम समर सत्‌्संगी, अन्त काल यम दे ना तंगी ।",
+        "हरि हरि नाम समर सत्संगी, अन्त काल यम दे ना तंगी ।",
         "अजामेल हरि स्मरण करके, गया वैकुण्ठ द्वार ॥१ ॥"
       ],
       "romanLines": [
-        "Hari Hari Naam Samar Sat‌Sangi, Ant Kaal Yam De Naa Tangi.",
+        "Hari Hari Naam Samar Satsangi, Ant Kaal Yam De Naa Tangi.",
         "Ajaamel Hari Smaran Karke, Gayaa Vaikunth Dvaar || 1 ||"
       ]
     },
@@ -35,19 +35,19 @@
         "धर्म राज ने दूतों प्रती, ऐसे कहा पुकार ॥२ ॥"
       ],
       "romanLines": [
-        "Jahan Ko Hari Gun Sune Sunaave, Tum Men Se Tahan Ko Naa Jaave.",
-        "Dharm Raaj Ne Duton Prati, Aise Kahaa Pukaar || 2 ||"
+        "Jahan Ko Hari Gun Sune Sunaave, Tum Mein Se Tahan Ko Naa Jaave.",
+        "Dharm Raaj Ne Dooton Prati, Aise Kahaa Pukaar || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
         "हरि भक्तों पर हुकम न मेरा, मैं हूं चाकर भक्तों केरा ।",
-        "रविनन्दन की लिखी ज़बानी , नूसिंह पुराण मंझार ॥ ३े ॥"
+        "रविनन्दन की लिखी ज़बानी , नृसिंह पुराण मंझार ॥३ ॥"
       ],
       "romanLines": [
-        "Hari Bhakton Par Hukam Na Meraa, Main Hun Chaakar Bhakton Keraa.",
-        "Ravinandan Ki Likhi Zabaani, Nusinh Puraan Manjhaar || 3E ||"
+        "Hari Bhakton Par Hukam Na Meraa, Main Hoon Chaakar Bhakton Keraa.",
+        "Ravinandan Ki Likhi Zabaani, Nrisinh Puraan Manjhaar || 3 ||"
       ]
     },
     {
@@ -57,14 +57,14 @@
         "कहे टेऊँ यह वेदव्यास ने, कहिया बारम्बार ॥४ ॥"
       ],
       "romanLines": [
-        "Kaliyug Men Hari Kirtan Jaisaa, Phaldaayak Mag Aur Na Aisaa.",
+        "Kaliyug Mein Hari Keertan Jaisaa, Phaldaayak Mag Aur Na Aisaa.",
         "Kahe Teun Yah Vedavyaas Ne, Kahiyaa Baarambaar || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "हरि हरि नाम समर सत्‌्संगी, अन्त काल यम दे ना तंगी ।",
+      "हरि हरि नाम समर सत्संगी, अन्त काल यम दे ना तंगी ।",
       "अजामेल हरि स्मरण करके, गया वैकुण्ठ द्वार ॥१ ॥"
     ],
     [
@@ -73,7 +73,7 @@
     ],
     [
       "हरि भक्तों पर हुकम न मेरा, मैं हूं चाकर भक्तों केरा ।",
-      "रविनन्दन की लिखी ज़बानी , नूसिंह पुराण मंझार ॥ ३े ॥"
+      "रविनन्दन की लिखी ज़बानी , नृसिंह पुराण मंझार ॥३ ॥"
     ],
     [
       "कलियुग में हरि कीर्तन जैसा, फलदायक मग और न ऐसा ।",
@@ -82,19 +82,19 @@
   ],
   "romanLyrics": [
     [
-      "Hari Hari Naam Samar Sat‌Sangi, Ant Kaal Yam De Naa Tangi.",
+      "Hari Hari Naam Samar Satsangi, Ant Kaal Yam De Naa Tangi.",
       "Ajaamel Hari Smaran Karke, Gayaa Vaikunth Dvaar || 1 ||"
     ],
     [
-      "Jahan Ko Hari Gun Sune Sunaave, Tum Men Se Tahan Ko Naa Jaave.",
-      "Dharm Raaj Ne Duton Prati, Aise Kahaa Pukaar || 2 ||"
+      "Jahan Ko Hari Gun Sune Sunaave, Tum Mein Se Tahan Ko Naa Jaave.",
+      "Dharm Raaj Ne Dooton Prati, Aise Kahaa Pukaar || 2 ||"
     ],
     [
-      "Hari Bhakton Par Hukam Na Meraa, Main Hun Chaakar Bhakton Keraa.",
-      "Ravinandan Ki Likhi Zabaani, Nusinh Puraan Manjhaar || 3E ||"
+      "Hari Bhakton Par Hukam Na Meraa, Main Hoon Chaakar Bhakton Keraa.",
+      "Ravinandan Ki Likhi Zabaani, Nrisinh Puraan Manjhaar || 3 ||"
     ],
     [
-      "Kaliyug Men Hari Kirtan Jaisaa, Phaldaayak Mag Aur Na Aisaa.",
+      "Kaliyug Mein Hari Keertan Jaisaa, Phaldaayak Mag Aur Na Aisaa.",
       "Kahe Teun Yah Vedavyaas Ne, Kahiyaa Baarambaar || 4 ||"
     ]
   ],
@@ -114,5 +114,5 @@
   "overallOrder": 455,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 256",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

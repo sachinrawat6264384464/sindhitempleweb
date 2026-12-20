@@ -23,7 +23,7 @@
       ],
       "romanLines": [
         "Apnaa Ghar Hai Govind Kaa Ghar, Apnaa Dar Hai Daataa Kaa Dar.",
-        "Apne Ghar Men Sukh Hai Saaro || 1 ||"
+        "Apne Ghar Mein Sukh Hai Saaro || 1 ||"
       ]
     },
     {
@@ -44,7 +44,7 @@
         "बढ़ना सब विधि दुखनि भण्डारो ॥३ ॥"
       ],
       "romanLines": [
-        "Agni Barhe To Dhaam Jalaave, Nir Barhe To Gaam Dubaave.",
+        "Agni Barhe To Dhaam Jalaave, Neer Barhe To Gaam Dubaave.",
         "Barhnaa Sab Vidhi Dukhni Bhandaaro || 3 ||"
       ]
     },
@@ -81,14 +81,14 @@
   "romanLyrics": [
     [
       "Apnaa Ghar Hai Govind Kaa Ghar, Apnaa Dar Hai Daataa Kaa Dar.",
-      "Apne Ghar Men Sukh Hai Saaro || 1 ||"
+      "Apne Ghar Mein Sukh Hai Saaro || 1 ||"
     ],
     [
       "Jaisaa Sukh Apne Chaubaare, Taisaa Sukh Naa Kahaan Pyaare.",
       "Thore Se Hi Karle Guzaaro || 2 ||"
     ],
     [
-      "Agni Barhe To Dhaam Jalaave, Nir Barhe To Gaam Dubaave.",
+      "Agni Barhe To Dhaam Jalaave, Neer Barhe To Gaam Dubaave.",
       "Barhnaa Sab Vidhi Dukhni Bhandaaro || 3 ||"
     ],
     [
@@ -112,5 +112,5 @@
   "overallOrder": 530,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 292",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

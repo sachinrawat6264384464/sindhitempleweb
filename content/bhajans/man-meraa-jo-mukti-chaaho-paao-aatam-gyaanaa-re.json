@@ -1,0 +1,97 @@
+{
+  "id": "bhajan-0781",
+  "slug": "man-meraa-jo-mukti-chaaho-paao-aatam-gyaanaa-re",
+  "categoryId": "raag-pilaa",
+  "categoryName": "राग पीला",
+  "romanCategoryName": "Raag Pilaa",
+  "title": "मन मेरा जो मुक्ती चाहो, पाओ आतम ज्ञाना रे",
+  "romanTitle": "Man Meraa Jo Mukti Chaaho, Paao Aatam Gyaanaa Re",
+  "firstLine": "Man Meraa Jo Mukti Chaaho, Paao Aatam Gyaanaa Re (Tek).",
+  "heading": "।। राग पीला भजन ।। ६१ ।। ७८३॥।",
+  "tek": [
+    "मन मेरा जो मुक्ती चाहो, पाओ आतम ज्ञाना रे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Man Meraa Jo Mukti Chaaho, Paao Aatam Gyaanaa Re (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ज्ञान बिना नहिं मुक्ती होवे, वेद करत वख्याना रे ।",
+        "गुरु बिन ज्ञान कभी ना होवे, पढ़कर देख पुराना रे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Gyaan Binaa Nahin Mukti Hove, Ved Karat Vakhyaanaa Re.",
+        "Guru Bin Gyaan Kabhi Naa Hove, Parhkar Dekh Puraanaa Re || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तन से गुरु की सेवा कीजे, मन से ध्यान लगाना रे ।",
+        "वाणी से कर गुरु की महिमा, धन की भेट चढ़ाना रे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Tan Se Guru Ki Sevaa Keeje, Man Se Dhyaan Lagaanaa Re.",
+        "Vaani Se Kar Guru Ki Mahimaa, Dhan Ki Bhet Charhaanaa Re || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ गुरु शरणी पड़कर, अपना काज बनाना रे ।",
+        "पूरन सत्गुरु की कृपा से, पाओ पद निर्बाना रे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Guru Sharni Parkar, Apnaa Kaaj Banaanaa Re.",
+        "Pooran Satguru Ki Kripaa Se, Paao Pad Nirbaanaa Re || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "ज्ञान बिना नहिं मुक्ती होवे, वेद करत वख्याना रे ।",
+      "गुरु बिन ज्ञान कभी ना होवे, पढ़कर देख पुराना रे ॥१ ॥"
+    ],
+    [
+      "तन से गुरु की सेवा कीजे, मन से ध्यान लगाना रे ।",
+      "वाणी से कर गुरु की महिमा, धन की भेट चढ़ाना रे ॥२ ॥"
+    ],
+    [
+      "कहे टेऊँ गुरु शरणी पड़कर, अपना काज बनाना रे ।",
+      "पूरन सत्गुरु की कृपा से, पाओ पद निर्बाना रे ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Gyaan Binaa Nahin Mukti Hove, Ved Karat Vakhyaanaa Re.",
+      "Guru Bin Gyaan Kabhi Naa Hove, Parhkar Dekh Puraanaa Re || 1 ||"
+    ],
+    [
+      "Tan Se Guru Ki Sevaa Keeje, Man Se Dhyaan Lagaanaa Re.",
+      "Vaani Se Kar Guru Ki Mahimaa, Dhan Ki Bhet Charhaanaa Re || 2 ||"
+    ],
+    [
+      "Kahe Teun Guru Sharni Parkar, Apnaa Kaaj Banaanaa Re.",
+      "Pooran Satguru Ki Kripaa Se, Paao Pad Nirbaanaa Re || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "मन मेरा जो मुक्ती चाहो, पाओ आतम ज्ञाना रे",
+    "Man Meraa Jo Mukti Chaaho, Paao Aatam Gyaanaa Re",
+    "राग पीला भजन 60",
+    "Raag Pilaa Bhajan 60"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pilaa",
+    "bhajan"
+  ],
+  "displayOrder": 60,
+  "overallOrder": 781,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 413",
+  "updatedAt": "2026-12-20"
+}

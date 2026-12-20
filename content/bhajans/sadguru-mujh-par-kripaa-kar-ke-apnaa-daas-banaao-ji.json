@@ -4,15 +4,15 @@
   "categoryId": "raag-kaamol",
   "categoryName": "राग कामोल",
   "romanCategoryName": "Raag Kaamol",
-  "title": "सद्‌गुरु मुझ पर कृपा कर के, अपना दास बनाओ जी",
-  "romanTitle": "Sad‌Guru Mujh Par Kripaa Kar Ke, Apnaa Daas Banaao Ji",
-  "firstLine": "Sad‌Guru Mujh Par Kripaa Kar Ke, Apnaa Daas Banaao Ji (Tek).",
+  "title": "सद्गुरु मुझ पर कृपा कर के, अपना दास बनाओ जी",
+  "romanTitle": "Sadguru Mujh Par Kripaa Kar Ke, Apnaa Daas Banaao Ji",
+  "firstLine": "Sadguru Mujh Par Kripaa Kar Ke, Apnaa Daas Banaao Ji (Tek).",
   "heading": "।॥। राग कामोल भजन ।। ३ ।। ६०१।॥।",
   "tek": [
-    "सद्‌गुरु मुझ पर कृपा कर के, अपना दास बनाओ जी ॥ टेक ॥"
+    "सद्गुरु मुझ पर कृपा कर के, अपना दास बनाओ जी ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sad‌Guru Mujh Par Kripaa Kar Ke, Apnaa Daas Banaao Ji (Tek)."
+    "Sadguru Mujh Par Kripaa Kar Ke, Apnaa Daas Banaao Ji (Tek)."
   ],
   "verses": [
     {
@@ -36,10 +36,10 @@
     {
       "verseNumber": 3,
       "lines": [
-        "तुम से मिलना जे नहिं देवहिं, वे सब विध्न विलाओ जी ॥ ३े ॥"
+        "तुम से मिलना जे नहिं देवहिं, वे सब विघ्न विलाओ जी ॥३ ॥"
       ],
       "romanLines": [
-        "Tum Se Milnaa Je Nahin Devhin, Ve Sab Vidhn Vilaao Ji || 3E ||"
+        "Tum Se Milnaa Je Nahin Devhin, Ve Sab Vighna Vilaao Ji || 3 ||"
       ]
     },
     {
@@ -48,7 +48,7 @@
         "कहता टेऊँ अपने संग में, हरि का नाम जपाओ जी ॥४ ॥"
       ],
       "romanLines": [
-        "Kahtaa Teun Apne Sang Men, Hari Kaa Naam Japaao Ji || 4 ||"
+        "Kahtaa Teun Apne Sang Mein, Hari Kaa Naam Japaao Ji || 4 ||"
       ]
     }
   ],
@@ -60,7 +60,7 @@
       "मोह ममत के बन्धन तोड़े, अपने साथ मिलाओ जी ॥२ ॥"
     ],
     [
-      "तुम से मिलना जे नहिं देवहिं, वे सब विध्न विलाओ जी ॥ ३े ॥"
+      "तुम से मिलना जे नहिं देवहिं, वे सब विघ्न विलाओ जी ॥३ ॥"
     ],
     [
       "कहता टेऊँ अपने संग में, हरि का नाम जपाओ जी ॥४ ॥"
@@ -74,15 +74,15 @@
       "Moh Mamat Ke Bandhan Tore, Apne Saath Milaao Ji || 2 ||"
     ],
     [
-      "Tum Se Milnaa Je Nahin Devhin, Ve Sab Vidhn Vilaao Ji || 3E ||"
+      "Tum Se Milnaa Je Nahin Devhin, Ve Sab Vighna Vilaao Ji || 3 ||"
     ],
     [
-      "Kahtaa Teun Apne Sang Men, Hari Kaa Naam Japaao Ji || 4 ||"
+      "Kahtaa Teun Apne Sang Mein, Hari Kaa Naam Japaao Ji || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "सद्‌गुरु मुझ पर कृपा कर के, अपना दास बनाओ जी",
-    "Sad‌Guru Mujh Par Kripaa Kar Ke, Apnaa Daas Banaao Ji",
+    "सद्गुरु मुझ पर कृपा कर के, अपना दास बनाओ जी",
+    "Sadguru Mujh Par Kripaa Kar Ke, Apnaa Daas Banaao Ji",
     "राग कामोल भजन 3",
     "Raag Kaamol Bhajan 3"
   ],
@@ -96,5 +96,5 @@
   "overallOrder": 600,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 325",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

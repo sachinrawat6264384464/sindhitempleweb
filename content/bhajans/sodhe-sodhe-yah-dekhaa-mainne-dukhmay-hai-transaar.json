@@ -22,8 +22,8 @@
         "शान्ती सुख ना इसमें देखा देखे द्वन्द्व अपार ॥१ ॥"
       ],
       "romanLines": [
-        "Tin Lok Ko Dekhaa Mainne Maayaa Kaa Vistaar.",
-        "Shaanti Sukh Naa Ismen Dekhaa Dekhe Dvandv Apaar || 1 ||"
+        "Teen Lok Ko Dekhaa Mainne Maayaa Kaa Vistaar.",
+        "Shaanti Sukh Naa Ismen Dekhaa Dekhe Dvandva Apaar || 1 ||"
       ]
     },
     {
@@ -34,28 +34,28 @@
       ],
       "romanLines": [
         "Maat Pitaa Bhaai Sut Daaraa Dekhaa Kul Parivaar.",
-        "Saachaa Sukh Naa Kis Men Dekhaa Sab Matlab Kaa Pyaar || 2 ||"
+        "Saachaa Sukh Naa Kis Mein Dekhaa Sab Matlab Kaa Pyaar || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
         "तन रोगी मन भोगी देखा धन भी दुख आगार ।",
-        "शब्द रूप रस स्पर्श आदी देखा नरक द्वार ॥३े ॥ ।"
+        "शब्द रूप रस स्पर्श आदी देखा नरक द्वार ॥३ ॥"
       ],
       "romanLines": [
         "Tan Rogi Man Bhogi Dekhaa Dhan Bhi Dukh Aagaar.",
-        "Shabd Rup Ras Sparsh Aadi Dekhaa Narak Dvaar || 3E ||"
+        "Shabd Roop Ras Sparsh Aadi Dekhaa Narak Dvaar || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "आनन्दमय इक आत्म देखा करके सत्‌ वीचार ।",
+        "आनन्दमय इक आत्म देखा करके सत् वीचार ।",
         "कहे टेऊँ तिस सुमरन कर मैं पाया शान्ति भण्डार ॥४ ॥"
       ],
       "romanLines": [
-        "Aanandamay Ik Aatm Dekhaa Karke Sat‌ Vichaar.",
+        "Aanandamay Ik Aatm Dekhaa Karke Sat Veechaar.",
         "Kahe Teun Tis Sumran Kar Main Paayaa Shaanti Bhandaar || 4 ||"
       ]
     }
@@ -71,28 +71,28 @@
     ],
     [
       "तन रोगी मन भोगी देखा धन भी दुख आगार ।",
-      "शब्द रूप रस स्पर्श आदी देखा नरक द्वार ॥३े ॥ ।"
+      "शब्द रूप रस स्पर्श आदी देखा नरक द्वार ॥३ ॥"
     ],
     [
-      "आनन्दमय इक आत्म देखा करके सत्‌ वीचार ।",
+      "आनन्दमय इक आत्म देखा करके सत् वीचार ।",
       "कहे टेऊँ तिस सुमरन कर मैं पाया शान्ति भण्डार ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Tin Lok Ko Dekhaa Mainne Maayaa Kaa Vistaar.",
-      "Shaanti Sukh Naa Ismen Dekhaa Dekhe Dvandv Apaar || 1 ||"
+      "Teen Lok Ko Dekhaa Mainne Maayaa Kaa Vistaar.",
+      "Shaanti Sukh Naa Ismen Dekhaa Dekhe Dvandva Apaar || 1 ||"
     ],
     [
       "Maat Pitaa Bhaai Sut Daaraa Dekhaa Kul Parivaar.",
-      "Saachaa Sukh Naa Kis Men Dekhaa Sab Matlab Kaa Pyaar || 2 ||"
+      "Saachaa Sukh Naa Kis Mein Dekhaa Sab Matlab Kaa Pyaar || 2 ||"
     ],
     [
       "Tan Rogi Man Bhogi Dekhaa Dhan Bhi Dukh Aagaar.",
-      "Shabd Rup Ras Sparsh Aadi Dekhaa Narak Dvaar || 3E ||"
+      "Shabd Roop Ras Sparsh Aadi Dekhaa Narak Dvaar || 3 ||"
     ],
     [
-      "Aanandamay Ik Aatm Dekhaa Karke Sat‌ Vichaar.",
+      "Aanandamay Ik Aatm Dekhaa Karke Sat Veechaar.",
       "Kahe Teun Tis Sumran Kar Main Paayaa Shaanti Bhandaar || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 268,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 165",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -36,18 +36,18 @@
       ],
       "romanLines": [
         "Taje Jo Iish Aadhaaraa, Bharosaa Let Sansaaraa.",
-        "Ihaan Unhaan Dukhi Hokar, Joni Chauraasi Dhaaregaa || 2 ||"
+        "Eehaan Oonhaan Dukhi Hokar, Joni Chauraasi Dhaaregaa || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
         "हरी की शरन जो पड़ते, रक्षा तिनकी हरी करते ।",
-        "कहे टेऊँ सो तेरा भी, जन्म फेरा निवारेगा ॥ ।३े ॥ ।"
+        "कहे टेऊँ सो तेरा भी, जन्म फेरा निवारेगा ॥३ ॥"
       ],
       "romanLines": [
         "Hari Ki Sharan Jo Parte, Rakshaa Tinki Hari Karte.",
-        "Kahe Teun So Teraa Bhi, Janm Pheraa Nivaaregaa || 3E ||"
+        "Kahe Teun So Teraa Bhi, Janm Pheraa Nivaaregaa || 3 ||"
       ]
     }
   ],
@@ -62,7 +62,7 @@
     ],
     [
       "हरी की शरन जो पड़ते, रक्षा तिनकी हरी करते ।",
-      "कहे टेऊँ सो तेरा भी, जन्म फेरा निवारेगा ॥ ।३े ॥ ।"
+      "कहे टेऊँ सो तेरा भी, जन्म फेरा निवारेगा ॥३ ॥"
     ]
   ],
   "romanLyrics": [
@@ -72,11 +72,11 @@
     ],
     [
       "Taje Jo Iish Aadhaaraa, Bharosaa Let Sansaaraa.",
-      "Ihaan Unhaan Dukhi Hokar, Joni Chauraasi Dhaaregaa || 2 ||"
+      "Eehaan Oonhaan Dukhi Hokar, Joni Chauraasi Dhaaregaa || 2 ||"
     ],
     [
       "Hari Ki Sharan Jo Parte, Rakshaa Tinki Hari Karte.",
-      "Kahe Teun So Teraa Bhi, Janm Pheraa Nivaaregaa || 3E ||"
+      "Kahe Teun So Teraa Bhi, Janm Pheraa Nivaaregaa || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -95,5 +95,5 @@
   "overallOrder": 670,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 357",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

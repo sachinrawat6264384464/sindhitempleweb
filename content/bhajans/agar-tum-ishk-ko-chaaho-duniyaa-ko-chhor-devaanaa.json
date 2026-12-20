@@ -49,15 +49,6 @@
         "Kahe Teun Lajjaa Tore, Ishk Ki Raah Par Chalnaa.",
         "Barhaao Kadam Ho Nirbhay, Maran Se Naahin Ghabraanaa || 3 ||"
       ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "गठ्ह"
-      ],
-      "romanLines": [
-        "Gathh"
-      ]
     }
   ],
   "lyrics": [
@@ -72,9 +63,6 @@
     [
       "कहे टेऊँ लज्जा तोड़े, इश्क की राह पर चलना ।",
       "बढ़ाओ कदम हो निर्भय, मरन से नाहिं घबराना ॥३ ॥"
-    ],
-    [
-      "गठ्ह"
     ]
   ],
   "romanLyrics": [
@@ -89,9 +77,6 @@
     [
       "Kahe Teun Lajjaa Tore, Ishk Ki Raah Par Chalnaa.",
       "Barhaao Kadam Ho Nirbhay, Maran Se Naahin Ghabraanaa || 3 ||"
-    ],
-    [
-      "Gathh"
     ]
   ],
   "alternateSpellings": [
@@ -110,5 +95,5 @@
   "overallOrder": 372,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 220",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

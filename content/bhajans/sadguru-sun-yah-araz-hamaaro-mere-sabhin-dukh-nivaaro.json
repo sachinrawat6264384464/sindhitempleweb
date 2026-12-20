@@ -4,15 +4,15 @@
   "categoryId": "raag-jog",
   "categoryName": "राग जोग",
   "romanCategoryName": "Raag Jog",
-  "title": "सद्‌गुरु सुन यह अरज़ हमारो, मेरे सबहीं दूख निवारो",
-  "romanTitle": "Sad‌Guru Sun Yah Araz Hamaaro, Mere Sabhin Dukh Nivaaro",
-  "firstLine": "Sad‌Guru Sun Yah Araz Hamaaro, Mere Sabhin Dukh Nivaaro (Tek).",
+  "title": "सद्गुरु सुन यह अरज़ हमारो, मेरे सबहीं दूख निवारो",
+  "romanTitle": "Sadguru Sun Yah Araz Hamaaro, Mere Sabhin Dukh Nivaaro",
+  "firstLine": "Sadguru Sun Yah Araz Hamaaro, Mere Sabhin Dukh Nivaaro (Tek).",
   "heading": "।। राग जोग भजन ।। ३ ।। ८ ३३।।",
   "tek": [
-    "सद्‌गुरु सुन यह अरज़ हमारो, मेरे सबहीं दूख निवारो ॥ टेक ॥"
+    "सद्गुरु सुन यह अरज़ हमारो, मेरे सबहीं दूख निवारो ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sad‌Guru Sun Yah Araz Hamaaro, Mere Sabhin Dukh Nivaaro (Tek)."
+    "Sadguru Sun Yah Araz Hamaaro, Mere Sabhin Dukh Nivaaro (Tek)."
   ],
   "verses": [
     {
@@ -22,7 +22,7 @@
         "पाप हमारे सब परिहारो ॥१ ॥"
       ],
       "romanLines": [
-        "Main Hun Paapi Tum Ho Paavan, Pakri Prabhu Teri Daavan.",
+        "Main Hoon Paapi Tum Ho Paavan, Pakri Prabhu Teri Daavan.",
         "Paap Hamaare Sab Parihaaro || 1 ||"
       ]
     },
@@ -33,8 +33,8 @@
         "कामादिक सब दैत्य संहारो ॥२ ॥"
       ],
       "romanLines": [
-        "Chaah Na Chintaa Man Men Vyaape, Paanch Kaleshaa Taap Na Taape.",
-        "Kaamaadik Sab Daity Sanhaaro || 2 ||"
+        "Chaah Na Chintaa Man Mein Vyaape, Paanch Kaleshaa Taap Na Taape.",
+        "Kaamaadik Sab Daitya Sanhaaro || 2 ||"
       ]
     },
     {
@@ -47,7 +47,7 @@
       ],
       "romanLines": [
         "Bahute Avgun Hain Mujh Maahin, Jinhon Ki Kachhu Ginti Naahin.",
-        "Sadugun De Sab Avgun Taaro || He ||",
+        "Sadoogun De Sab Avgun Taaro || He ||",
         "Kahe Teun Main Sharan Tumhaari, Prabhu Raakho Paij Hamaari.",
         "Bhujaa Pakar Bhav Saagar Taaro || 4 ||"
       ]
@@ -71,23 +71,23 @@
   ],
   "romanLyrics": [
     [
-      "Main Hun Paapi Tum Ho Paavan, Pakri Prabhu Teri Daavan.",
+      "Main Hoon Paapi Tum Ho Paavan, Pakri Prabhu Teri Daavan.",
       "Paap Hamaare Sab Parihaaro || 1 ||"
     ],
     [
-      "Chaah Na Chintaa Man Men Vyaape, Paanch Kaleshaa Taap Na Taape.",
-      "Kaamaadik Sab Daity Sanhaaro || 2 ||"
+      "Chaah Na Chintaa Man Mein Vyaape, Paanch Kaleshaa Taap Na Taape.",
+      "Kaamaadik Sab Daitya Sanhaaro || 2 ||"
     ],
     [
       "Bahute Avgun Hain Mujh Maahin, Jinhon Ki Kachhu Ginti Naahin.",
-      "Sadugun De Sab Avgun Taaro || He ||",
+      "Sadoogun De Sab Avgun Taaro || He ||",
       "Kahe Teun Main Sharan Tumhaari, Prabhu Raakho Paij Hamaari.",
       "Bhujaa Pakar Bhav Saagar Taaro || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "सद्‌गुरु सुन यह अरज़ हमारो, मेरे सबहीं दूख निवारो",
-    "Sad‌Guru Sun Yah Araz Hamaaro, Mere Sabhin Dukh Nivaaro",
+    "सद्गुरु सुन यह अरज़ हमारो, मेरे सबहीं दूख निवारो",
+    "Sadguru Sun Yah Araz Hamaaro, Mere Sabhin Dukh Nivaaro",
     "राग जोग भजन 3",
     "Raag Jog Bhajan 3"
   ],
@@ -101,5 +101,5 @@
   "overallOrder": 831,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 441",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

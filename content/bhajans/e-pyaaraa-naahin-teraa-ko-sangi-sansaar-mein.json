@@ -1,0 +1,118 @@
+{
+  "id": "bhajan-0172",
+  "slug": "e-pyaaraa-naahin-teraa-ko-sangi-sansaar-mein",
+  "categoryId": "raag-vihaag",
+  "categoryName": "राग विहाग",
+  "romanCategoryName": "Raag Vihaag",
+  "title": "ए प्यारा नाहिं तेरा को संगी संसार में",
+  "romanTitle": "E Pyaaraa Naahin Teraa Ko Sangi Sansaar Mein",
+  "firstLine": "E Pyaaraa Naahin Teraa Ko Sangi Sansaar Mein.",
+  "heading": "।। राग विहाग भजन ।। १४ ।। १७२।।",
+  "tek": [
+    "ए प्यारा नाहिं तेरा को संगी संसार में ।",
+    "जन्म वृथा क्यों गंवाते मोह माया जार में ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "E Pyaaraa Naahin Teraa Ko Sangi Sansaar Mein.",
+    "Janm Vrithaa Kyon Ganvaate Moh Maayaa Jaar Mein (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "धन कमावन हेत जो तुम दूर देशन जात हो ।",
+        "सो जहाँ का तहं रहे ना चलत चलती बार में ॥१ ॥"
+      ],
+      "romanLines": [
+        "Dhan Kamaavan Het Jo Tum Door Deshan Jaat Ho.",
+        "So Jahaan Kaa Tahan Rahe Naa Chalat Chalti Baar Mein || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "रैन दिन जिस नारि को तुम प्यार करते बहुत हो ।",
+        "मरन पीछे ना चले संग बैठ रोवत द्वार में ॥२ ॥"
+      ],
+      "romanLines": [
+        "Rain Din Jis Naari Ko Tum Pyaar Karte Bahut Ho.",
+        "Maran Peechhe Naa Chale Sang Baith Rovat Dvaar Mein || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मोह कर जिस कुटुम्ब को तुम जन्म सारा पालते ।",
+        "मरन पीछे आग दे वो छोड़ देत उजार में ॥३ ॥"
+      ],
+      "romanLines": [
+        "Moh Kar Jis Kutumb Ko Tum Janm Saaraa Paalte.",
+        "Maran Peechhe Aag De Vo Chhor Det Ujaar Mein || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहत टेऊँ सोच देखो कछु चले ना साथ तो ।",
+        "धर्म धर हरि नाम जप जो नाव हो भव धार में ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahat Teun Soch Dekho Kachhu Chale Naa Saath To.",
+        "Dharm Dhar Hari Naam Jap Jo Naav Ho Bhav Dhaar Mein || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "धन कमावन हेत जो तुम दूर देशन जात हो ।",
+      "सो जहाँ का तहं रहे ना चलत चलती बार में ॥१ ॥"
+    ],
+    [
+      "रैन दिन जिस नारि को तुम प्यार करते बहुत हो ।",
+      "मरन पीछे ना चले संग बैठ रोवत द्वार में ॥२ ॥"
+    ],
+    [
+      "मोह कर जिस कुटुम्ब को तुम जन्म सारा पालते ।",
+      "मरन पीछे आग दे वो छोड़ देत उजार में ॥३ ॥"
+    ],
+    [
+      "कहत टेऊँ सोच देखो कछु चले ना साथ तो ।",
+      "धर्म धर हरि नाम जप जो नाव हो भव धार में ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dhan Kamaavan Het Jo Tum Door Deshan Jaat Ho.",
+      "So Jahaan Kaa Tahan Rahe Naa Chalat Chalti Baar Mein || 1 ||"
+    ],
+    [
+      "Rain Din Jis Naari Ko Tum Pyaar Karte Bahut Ho.",
+      "Maran Peechhe Naa Chale Sang Baith Rovat Dvaar Mein || 2 ||"
+    ],
+    [
+      "Moh Kar Jis Kutumb Ko Tum Janm Saaraa Paalte.",
+      "Maran Peechhe Aag De Vo Chhor Det Ujaar Mein || 3 ||"
+    ],
+    [
+      "Kahat Teun Soch Dekho Kachhu Chale Naa Saath To.",
+      "Dharm Dhar Hari Naam Jap Jo Naav Ho Bhav Dhaar Mein || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "ए प्यारा नाहिं तेरा को संगी संसार में",
+    "E Pyaaraa Naahin Teraa Ko Sangi Sansaar Mein",
+    "राग विहाग भजन 14",
+    "Raag Vihaag Bhajan 14"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-vihaag",
+    "bhajan"
+  ],
+  "displayOrder": 14,
+  "overallOrder": 172,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 115",
+  "updatedAt": "2026-12-20"
+}

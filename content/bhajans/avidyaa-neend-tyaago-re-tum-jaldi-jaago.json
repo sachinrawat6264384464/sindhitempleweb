@@ -1,0 +1,107 @@
+{
+  "id": "bhajan-0067",
+  "slug": "avidyaa-neend-tyaago-re-tum-jaldi-jaago",
+  "categoryId": "raag-aasaa",
+  "categoryName": "राग आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "अविद्या नींद त्यागो, रे तुम जल्दी जागो,",
+  "romanTitle": "Avidyaa Neend Tyaago, Re Tum Jaldi Jaago,",
+  "firstLine": "Avidyaa Neend Tyaago, Re Tum Jaldi Jaago,",
+  "heading": "।। राग आसा भजन ।। ५ ।। ६७॥।",
+  "tek": [
+    "अविद्या नींद त्यागो, रे तुम जल्दी जागो,",
+    "भव ते भागों, गुरु पद लागो ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Avidyaa Neend Tyaago, Re Tum Jaldi Jaago,",
+    "Bhav Te Bhaagon, Guru Pad Laago (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "स्वप्ने सम जानो संसारा, पांच विषय ते होय न्यारा ।",
+        "मन में धार विरागो ॥१ ॥"
+      ],
+      "romanLines": [
+        "Svapne Sam Jaano Sansaaraa, Paanch Vishay Te Hoy Nyaaraa.",
+        "Man Mein Dhaar Viraago || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "आशा तृष्णा ममता मारे, पांच क्लेश विकार निवारे ।",
+        "ईश्वर में अनुरागो ॥२ ॥"
+      ],
+      "romanLines": [
+        "Aashaa Trishnaa Mamtaa Maare, Paanch Klesh Vikaar Nivaare.",
+        "Ishvar Mein Anuraago || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मात पिता सुत तीय परिवारा, स्वार्थ के सब जानो प्यारा ।",
+        "तोड़ो तमना तागो ॥३ ॥",
+        "कहे टेऊँ ले गुरु से ज्ञाना, निज आतम का धरले ध्याना ।",
+        "परमानन्द रस पागो ॥४ ॥"
+      ],
+      "romanLines": [
+        "Maat Pitaa Sut Tiy Parivaaraa, Svaarth Ke Sab Jaano Pyaaraa.",
+        "Toro Tamnaa Taago || 3 ||",
+        "Kahe Teun Le Guru Se Gyaanaa, Nij Aatam Kaa Dharle Dhyaanaa.",
+        "Parmaanand Ras Paago || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "स्वप्ने सम जानो संसारा, पांच विषय ते होय न्यारा ।",
+      "मन में धार विरागो ॥१ ॥"
+    ],
+    [
+      "आशा तृष्णा ममता मारे, पांच क्लेश विकार निवारे ।",
+      "ईश्वर में अनुरागो ॥२ ॥"
+    ],
+    [
+      "मात पिता सुत तीय परिवारा, स्वार्थ के सब जानो प्यारा ।",
+      "तोड़ो तमना तागो ॥३ ॥",
+      "कहे टेऊँ ले गुरु से ज्ञाना, निज आतम का धरले ध्याना ।",
+      "परमानन्द रस पागो ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Svapne Sam Jaano Sansaaraa, Paanch Vishay Te Hoy Nyaaraa.",
+      "Man Mein Dhaar Viraago || 1 ||"
+    ],
+    [
+      "Aashaa Trishnaa Mamtaa Maare, Paanch Klesh Vikaar Nivaare.",
+      "Ishvar Mein Anuraago || 2 ||"
+    ],
+    [
+      "Maat Pitaa Sut Tiy Parivaaraa, Svaarth Ke Sab Jaano Pyaaraa.",
+      "Toro Tamnaa Taago || 3 ||",
+      "Kahe Teun Le Guru Se Gyaanaa, Nij Aatam Kaa Dharle Dhyaanaa.",
+      "Parmaanand Ras Paago || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "अविद्या नींद त्यागो, रे तुम जल्दी जागो,",
+    "Avidyaa Neend Tyaago, Re Tum Jaldi Jaago,",
+    "राग आसा भजन 5",
+    "Raag Aasaa Bhajan 5"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-aasaa",
+    "bhajan"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 67,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 58",
+  "updatedAt": "2026-12-20"
+}

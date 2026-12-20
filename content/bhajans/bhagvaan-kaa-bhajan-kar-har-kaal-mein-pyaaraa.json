@@ -1,0 +1,118 @@
+{
+  "id": "bhajan-0816",
+  "slug": "bhagvaan-kaa-bhajan-kar-har-kaal-mein-pyaaraa",
+  "categoryId": "raag-maanjh",
+  "categoryName": "राग मांझ",
+  "romanCategoryName": "Raag Maanjh",
+  "title": "भगवान का भजन कर, हर काल में प्यारा",
+  "romanTitle": "Bhagvaan Kaa Bhajan Kar, Har Kaal Mein Pyaaraa",
+  "firstLine": "Bhagvaan Kaa Bhajan Kar, Har Kaal Mein Pyaaraa.",
+  "heading": "।। राग मांझ भजन ।। ५ ।। ८१८॥।",
+  "tek": [
+    "भगवान का भजन कर, हर काल में प्यारा ।",
+    "हरि भजन बिन जगत में, वृथा जन्म तुम्हारा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Bhagvaan Kaa Bhajan Kar, Har Kaal Mein Pyaaraa.",
+    "Hari Bhajan Bin Jagat Mein, Vrithaa Janm Tumhaaraa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हरि भजन बिन जगत में, जीवन असार तेरा ।",
+        "बिन पूंछ सींग पशु जिमि, फिरता करे अहारा ॥१ ॥"
+      ],
+      "romanLines": [
+        "Hari Bhajan Bin Jagat Mein, Jeevan Asaar Teraa.",
+        "Bin Poonchh Seeng Pashu Jimi, Phirtaa Kare Ahaaraa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संसार धर्मशाला, सब जीव हैं मुसाफिर ।",
+        "इसमें न थिर रहोगे, ममता तजो गंवारा ॥२ ॥"
+      ],
+      "romanLines": [
+        "Sansaar Dharmashaalaa, Sab Jeev Hain Musaaphir.",
+        "Ismen Na Thir Rahoge, Mamtaa Tajo Ganvaaraa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हरि भजन बिन तरन का, और न उपाय कोई ।",
+        "तांते करो भजन तुम, वेदों ने यह उचारा ॥३ ॥"
+      ],
+      "romanLines": [
+        "Hari Bhajan Bin Taran Kaa, Aur Na Upaay Koi.",
+        "Taante Karo Bhajan Tum, Vedon Ne Yah Uchaaraa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "हरि भजन सत् जगत में, सब काम और झूठे ।",
+        "कहे टेऊँ भजन करले, मानो वचन हमारा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Hari Bhajan Sat Jagat Mein, Sab Kaam Aur Jhoothe.",
+        "Kahe Teun Bhajan Karle, Maano Vachan Hamaaraa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हरि भजन बिन जगत में, जीवन असार तेरा ।",
+      "बिन पूंछ सींग पशु जिमि, फिरता करे अहारा ॥१ ॥"
+    ],
+    [
+      "संसार धर्मशाला, सब जीव हैं मुसाफिर ।",
+      "इसमें न थिर रहोगे, ममता तजो गंवारा ॥२ ॥"
+    ],
+    [
+      "हरि भजन बिन तरन का, और न उपाय कोई ।",
+      "तांते करो भजन तुम, वेदों ने यह उचारा ॥३ ॥"
+    ],
+    [
+      "हरि भजन सत् जगत में, सब काम और झूठे ।",
+      "कहे टेऊँ भजन करले, मानो वचन हमारा ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hari Bhajan Bin Jagat Mein, Jeevan Asaar Teraa.",
+      "Bin Poonchh Seeng Pashu Jimi, Phirtaa Kare Ahaaraa || 1 ||"
+    ],
+    [
+      "Sansaar Dharmashaalaa, Sab Jeev Hain Musaaphir.",
+      "Ismen Na Thir Rahoge, Mamtaa Tajo Ganvaaraa || 2 ||"
+    ],
+    [
+      "Hari Bhajan Bin Taran Kaa, Aur Na Upaay Koi.",
+      "Taante Karo Bhajan Tum, Vedon Ne Yah Uchaaraa || 3 ||"
+    ],
+    [
+      "Hari Bhajan Sat Jagat Mein, Sab Kaam Aur Jhoothe.",
+      "Kahe Teun Bhajan Karle, Maano Vachan Hamaaraa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "भगवान का भजन कर, हर काल में प्यारा",
+    "Bhagvaan Kaa Bhajan Kar, Har Kaal Mein Pyaaraa",
+    "राग मांझ भजन 5",
+    "Raag Maanjh Bhajan 5"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-maanjh",
+    "bhajan"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 816,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 433",
+  "updatedAt": "2026-12-20"
+}

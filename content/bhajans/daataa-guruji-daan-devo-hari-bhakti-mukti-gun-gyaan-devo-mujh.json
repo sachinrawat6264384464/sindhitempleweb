@@ -20,11 +20,11 @@
     {
       "verseNumber": 1,
       "lines": [
-        "मैं हूं लोहा कीट आअज्ञानी, तुम गुरु पारस भूृंग ज्ञानी ।",
+        "मैं हूं लोहा कीट अज्ञानी, तुम गुरु पारस भूृंग ज्ञानी ।",
         "मेरा जन्म मिटाओ ॥१ ॥"
       ],
       "romanLines": [
-        "Main Hun Lohaa Kit Aajnyaani, Tum Guru Paaras Bhuring Jnyaani.",
+        "Main Hoon Lohaa Keet Agyaani, Tum Guru Paaras Bhooring Gyaani.",
         "Meraa Janm Mitaao || 1 ||"
       ]
     },
@@ -35,7 +35,7 @@
         "मेरा पाप नसाओ ॥२ ॥"
       ],
       "romanLines": [
-        "Main Apraadhi Adham Adhinaa, Tum Guru Paavan Tirth Chinaa.",
+        "Main Apraadhi Adham Adheenaa, Tum Guru Paavan Teerth Cheenaa.",
         "Meraa Paap Nasaao || 2 ||"
       ]
     },
@@ -43,28 +43,28 @@
       "verseNumber": 3,
       "lines": [
         "मैं हूं निर्गुण कर्म कंगाला, तुम गुरु सुरतरु दीन दयाला ।",
-        "दे गुण दोष हटाओ । ॥ ।३े ॥ ।"
+        "दे गुण दोष हटाओ ॥३ ॥"
       ],
       "romanLines": [
-        "Main Hun Nirgun Karm Kangaalaa, Tum Guru Surtaru Din Dayaalaa.",
-        "De Gun Dosh Hataao || 3E ||"
+        "Main Hoon Nirgun Karm Kangaalaa, Tum Guru Suratru Deen Dayaalaa.",
+        "De Gun Dosh Hataao || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ कर जोड़ अरदासा, तुम हो सद्‌गुरु स्वयं प्रकाशा ।",
+        "कहे टेऊँ कर जोड़ अरदासा, तुम हो सद्गुरु स्वयं प्रकाशा ।",
         "अनुभव ज्योति जगाओ ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Kar Jor Ardaasaa, Tum Ho Sad‌Guru Svayan Prakaashaa.",
+        "Kahe Teun Kar Jor Ardaasaa, Tum Ho Sadguru Svayan Prakaashaa.",
         "Anubhav Jyoti Jagaao || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "मैं हूं लोहा कीट आअज्ञानी, तुम गुरु पारस भूृंग ज्ञानी ।",
+      "मैं हूं लोहा कीट अज्ञानी, तुम गुरु पारस भूृंग ज्ञानी ।",
       "मेरा जन्म मिटाओ ॥१ ॥"
     ],
     [
@@ -73,28 +73,28 @@
     ],
     [
       "मैं हूं निर्गुण कर्म कंगाला, तुम गुरु सुरतरु दीन दयाला ।",
-      "दे गुण दोष हटाओ । ॥ ।३े ॥ ।"
+      "दे गुण दोष हटाओ ॥३ ॥"
     ],
     [
-      "कहे टेऊँ कर जोड़ अरदासा, तुम हो सद्‌गुरु स्वयं प्रकाशा ।",
+      "कहे टेऊँ कर जोड़ अरदासा, तुम हो सद्गुरु स्वयं प्रकाशा ।",
       "अनुभव ज्योति जगाओ ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Main Hun Lohaa Kit Aajnyaani, Tum Guru Paaras Bhuring Jnyaani.",
+      "Main Hoon Lohaa Keet Agyaani, Tum Guru Paaras Bhooring Gyaani.",
       "Meraa Janm Mitaao || 1 ||"
     ],
     [
-      "Main Apraadhi Adham Adhinaa, Tum Guru Paavan Tirth Chinaa.",
+      "Main Apraadhi Adham Adheenaa, Tum Guru Paavan Teerth Cheenaa.",
       "Meraa Paap Nasaao || 2 ||"
     ],
     [
-      "Main Hun Nirgun Karm Kangaalaa, Tum Guru Surtaru Din Dayaalaa.",
-      "De Gun Dosh Hataao || 3E ||"
+      "Main Hoon Nirgun Karm Kangaalaa, Tum Guru Suratru Deen Dayaalaa.",
+      "De Gun Dosh Hataao || 3 ||"
     ],
     [
-      "Kahe Teun Kar Jor Ardaasaa, Tum Ho Sad‌Guru Svayan Prakaashaa.",
+      "Kahe Teun Kar Jor Ardaasaa, Tum Ho Sadguru Svayan Prakaashaa.",
       "Anubhav Jyoti Jagaao || 4 ||"
     ]
   ],
@@ -114,5 +114,5 @@
   "overallOrder": 648,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 346",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

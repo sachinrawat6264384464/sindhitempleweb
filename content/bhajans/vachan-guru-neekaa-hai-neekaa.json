@@ -1,0 +1,135 @@
+{
+  "id": "bhajan-0894",
+  "slug": "vachan-guru-neekaa-hai-neekaa",
+  "categoryId": "raag-jog",
+  "categoryName": "राग जोग",
+  "romanCategoryName": "Raag Jog",
+  "title": "वचन गुरु नीका है नीका",
+  "romanTitle": "Vachan Guru Neekaa Hai Neekaa",
+  "firstLine": "Vachan Guru Neekaa Hai Neekaa (Tek).",
+  "heading": "।। राग जोग भजन ।। ६६ ।। ८९६ ॥।",
+  "tek": [
+    "वचन गुरु नीका है नीका ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Vachan Guru Neekaa Hai Neekaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "नीके मात पिता सुत दारा, बान्धव भाई भैना ।",
+        "सबसे नीका वचन गुरू का, साचा साथी जी का ॥१ ॥"
+      ],
+      "romanLines": [
+        "Neeke Maat Pitaa Sut Daaraa, Baandhav Bhaai Bhainaa.",
+        "Sabse Neekaa Vachan Guru Kaa, Saachaa Saathi Ji Kaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "नीके रूपा कंचन माणिक, लाल जवाहर मोती ।",
+        "सब ते गुरू वचन धन नीका , हितकारी सबहीं का ॥२ ॥"
+      ],
+      "romanLines": [
+        "Neeke Roopaa Kanchan Maanik, Laal Javaahar Moti.",
+        "Sab Te Guru Vachan Dhan Neekaa, Hitkaari Sabhin Kaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "नीके जप तप कर्म धर्म पुनि, सम दम संयम सेवा ।",
+        "सब साधन से नीका जानो , गुरू वचन सम टीका ॥३ ॥"
+      ],
+      "romanLines": [
+        "Neeke Jap Tap Karm Dharm Puni, Sam Dam Sanyam Sevaa.",
+        "Sab Saadhan Se Neekaa Jaano, Guru Vachan Sam Teekaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "नीके दीपक दामिनि बतियां, नीके रवि शशि तारे ।",
+        "गुरू वचन रोशन के आगे, ये सब लागत फीका ॥४ ॥"
+      ],
+      "romanLines": [
+        "Neeke Deepak Daamini Batiyaan, Neeke Ravi Shashi Taare.",
+        "Guru Vachan Roshan Ke Aage, Ye Sab Laagat Pheekaa || 4 ||"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "गुरू वचन जो हृदय धारे, काल जाल तिस छूटे ।",
+        "कहे टेऊँ को जन बड़भागी, पीवे वचन अमी का ॥५ ॥"
+      ],
+      "romanLines": [
+        "Guru Vachan Jo Hriday Dhaare, Kaal Jaal Tis Chhoote.",
+        "Kahe Teun Ko Jan Barbhaagi, Peeve Vachan Ami Kaa || 5 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "नीके मात पिता सुत दारा, बान्धव भाई भैना ।",
+      "सबसे नीका वचन गुरू का, साचा साथी जी का ॥१ ॥"
+    ],
+    [
+      "नीके रूपा कंचन माणिक, लाल जवाहर मोती ।",
+      "सब ते गुरू वचन धन नीका , हितकारी सबहीं का ॥२ ॥"
+    ],
+    [
+      "नीके जप तप कर्म धर्म पुनि, सम दम संयम सेवा ।",
+      "सब साधन से नीका जानो , गुरू वचन सम टीका ॥३ ॥"
+    ],
+    [
+      "नीके दीपक दामिनि बतियां, नीके रवि शशि तारे ।",
+      "गुरू वचन रोशन के आगे, ये सब लागत फीका ॥४ ॥"
+    ],
+    [
+      "गुरू वचन जो हृदय धारे, काल जाल तिस छूटे ।",
+      "कहे टेऊँ को जन बड़भागी, पीवे वचन अमी का ॥५ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Neeke Maat Pitaa Sut Daaraa, Baandhav Bhaai Bhainaa.",
+      "Sabse Neekaa Vachan Guru Kaa, Saachaa Saathi Ji Kaa || 1 ||"
+    ],
+    [
+      "Neeke Roopaa Kanchan Maanik, Laal Javaahar Moti.",
+      "Sab Te Guru Vachan Dhan Neekaa, Hitkaari Sabhin Kaa || 2 ||"
+    ],
+    [
+      "Neeke Jap Tap Karm Dharm Puni, Sam Dam Sanyam Sevaa.",
+      "Sab Saadhan Se Neekaa Jaano, Guru Vachan Sam Teekaa || 3 ||"
+    ],
+    [
+      "Neeke Deepak Daamini Batiyaan, Neeke Ravi Shashi Taare.",
+      "Guru Vachan Roshan Ke Aage, Ye Sab Laagat Pheekaa || 4 ||"
+    ],
+    [
+      "Guru Vachan Jo Hriday Dhaare, Kaal Jaal Tis Chhoote.",
+      "Kahe Teun Ko Jan Barbhaagi, Peeve Vachan Ami Kaa || 5 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "वचन गुरु नीका है नीका",
+    "Vachan Guru Neekaa Hai Neekaa",
+    "राग जोग भजन 66",
+    "Raag Jog Bhajan 66"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-jog",
+    "bhajan"
+  ],
+  "displayOrder": 66,
+  "overallOrder": 894,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 472",
+  "updatedAt": "2026-12-20"
+}

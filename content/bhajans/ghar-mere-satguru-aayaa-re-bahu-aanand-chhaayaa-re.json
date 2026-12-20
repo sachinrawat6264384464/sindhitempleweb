@@ -18,12 +18,12 @@
     {
       "verseNumber": 1,
       "lines": [
-        "मिल मिल सखियाँ देत बधाई, सत्‌गुरु चरन पधारे ।",
+        "मिल मिल सखियाँ देत बधाई, सत्गुरु चरन पधारे ।",
         "आज सफल भये कारज मेरे, गुरु दर्शन से सारे ।",
         "मैं देख देख हर्षाया रे ॥१ ॥"
       ],
       "romanLines": [
-        "Mil Mil Sakhiyaan Det Badhaai, Sat‌Guru Charan Padhaare.",
+        "Mil Mil Sakhiyaan Det Badhaai, Satguru Charan Padhaare.",
         "Aaj Saphal Bhaye Kaaraj Mere, Guru Darshan Se Saare.",
         "Main Dekh Dekh Harshaayaa Re || 1 ||"
       ]
@@ -32,12 +32,12 @@
       "verseNumber": 2,
       "lines": [
         "सेवक के घर गुरु का आना, भागों की नीशानी ।",
-        "विध्न नशावे पुण्य बढ़ावे, दे गुण महल खानी ।",
+        "विघ्न नशावे पुण्य बढ़ावे, दे गुण महल खानी ।",
         "अब सर्व दूख मिट जाया रे ॥२ ॥"
       ],
       "romanLines": [
-        "Sevak Ke Ghar Guru Kaa Aanaa, Bhaagon Ki Nishaani.",
-        "Vidhn Nashaave Puny Barhaave, De Gun Mahal Khaani.",
+        "Sevak Ke Ghar Guru Kaa Aanaa, Bhaagon Ki Neeshaani.",
+        "Vighna Nashaave Punya Barhaave, De Gun Mahal Khaani.",
         "Ab Sarv Dukh Mit Jaayaa Re || 2 ||"
       ]
     },
@@ -49,9 +49,9 @@
         "मैं गीत खुशी के गाया रे ॥३ ॥"
       ],
       "romanLines": [
-        "Aaj Divas Pal Pahar Ghari Dhany, Dhany Hain Bhaag Hamaare.",
-        "Man Mandir Men Roshan Hoyaa, Baaje Dhol Nagaare.",
-        "Main Git Khushi Ke Gaayaa Re || 3 ||"
+        "Aaj Divas Pal Pahar Ghari Dhanya, Dhanya Hain Bhaag Hamaare.",
+        "Man Mandir Mein Roshan Hoyaa, Baaje Dhol Nagaare.",
+        "Main Geet Khushi Ke Gaayaa Re || 3 ||"
       ]
     },
     {
@@ -62,21 +62,21 @@
         "मैं परमानन्द को पाया रे ॥४ ॥"
       ],
       "romanLines": [
-        "Kahtaa Teun Hari Kripaa Se, Sadguru Darshan Dinaa.",
-        "Jap Tap Sanyam Daan Snaanaa, Sarv Saphal Mam Kinaa.",
+        "Kahtaa Teun Hari Kripaa Se, Sadguru Darshan Deenaa.",
+        "Jap Tap Sanyam Daan Snaanaa, Sarv Saphal Mam Keenaa.",
         "Main Parmaanand Ko Paayaa Re || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "मिल मिल सखियाँ देत बधाई, सत्‌गुरु चरन पधारे ।",
+      "मिल मिल सखियाँ देत बधाई, सत्गुरु चरन पधारे ।",
       "आज सफल भये कारज मेरे, गुरु दर्शन से सारे ।",
       "मैं देख देख हर्षाया रे ॥१ ॥"
     ],
     [
       "सेवक के घर गुरु का आना, भागों की नीशानी ।",
-      "विध्न नशावे पुण्य बढ़ावे, दे गुण महल खानी ।",
+      "विघ्न नशावे पुण्य बढ़ावे, दे गुण महल खानी ।",
       "अब सर्व दूख मिट जाया रे ॥२ ॥"
     ],
     [
@@ -92,23 +92,23 @@
   ],
   "romanLyrics": [
     [
-      "Mil Mil Sakhiyaan Det Badhaai, Sat‌Guru Charan Padhaare.",
+      "Mil Mil Sakhiyaan Det Badhaai, Satguru Charan Padhaare.",
       "Aaj Saphal Bhaye Kaaraj Mere, Guru Darshan Se Saare.",
       "Main Dekh Dekh Harshaayaa Re || 1 ||"
     ],
     [
-      "Sevak Ke Ghar Guru Kaa Aanaa, Bhaagon Ki Nishaani.",
-      "Vidhn Nashaave Puny Barhaave, De Gun Mahal Khaani.",
+      "Sevak Ke Ghar Guru Kaa Aanaa, Bhaagon Ki Neeshaani.",
+      "Vighna Nashaave Punya Barhaave, De Gun Mahal Khaani.",
       "Ab Sarv Dukh Mit Jaayaa Re || 2 ||"
     ],
     [
-      "Aaj Divas Pal Pahar Ghari Dhany, Dhany Hain Bhaag Hamaare.",
-      "Man Mandir Men Roshan Hoyaa, Baaje Dhol Nagaare.",
-      "Main Git Khushi Ke Gaayaa Re || 3 ||"
+      "Aaj Divas Pal Pahar Ghari Dhanya, Dhanya Hain Bhaag Hamaare.",
+      "Man Mandir Mein Roshan Hoyaa, Baaje Dhol Nagaare.",
+      "Main Geet Khushi Ke Gaayaa Re || 3 ||"
     ],
     [
-      "Kahtaa Teun Hari Kripaa Se, Sadguru Darshan Dinaa.",
-      "Jap Tap Sanyam Daan Snaanaa, Sarv Saphal Mam Kinaa.",
+      "Kahtaa Teun Hari Kripaa Se, Sadguru Darshan Deenaa.",
+      "Jap Tap Sanyam Daan Snaanaa, Sarv Saphal Mam Keenaa.",
       "Main Parmaanand Ko Paayaa Re || 4 ||"
     ]
   ],
@@ -128,5 +128,5 @@
   "overallOrder": 360,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 213",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

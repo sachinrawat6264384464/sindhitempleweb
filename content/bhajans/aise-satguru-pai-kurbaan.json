@@ -20,12 +20,12 @@
     {
       "verseNumber": 1,
       "lines": [
-        "जिस आज्ञान ने बहु भ्रमाया, चौरासी में दुख भोगाया ।",
+        "जिस अज्ञान ने बहु भ्रमाया, चौरासी में दुख भोगाया ।",
         "ब्रह्म ज्ञान के वचनों से जिहं, दूर किया अज्ञान ॥१ ॥"
       ],
       "romanLines": [
-        "Jis Aajnyaan Ne Bahu Bhramaayaa, Chauraasi Men Dukh Bhogaayaa.",
-        "Brahm Gyaan Ke Vachnon Se Jihan, Dur Kiyaa Ajnyaan || 1 ||"
+        "Jis Agyaan Ne Bahu Bhramaayaa, Chauraasi Mein Dukh Bhogaayaa.",
+        "Brahm Gyaan Ke Vachnon Se Jihan, Door Kiyaa Agyaan || 1 ||"
       ]
     },
     {
@@ -37,10 +37,10 @@
         "महिर करे उस खुद मस्ती में, मुझे किया मस्तान ॥३ ॥"
       ],
       "romanLines": [
-        "Jis Prabhu Ko Khojat Phirtaa, Desh Desh Men Bahut Vichrataa.",
-        "Dayaa Kare Nij Ghat Hi Men Bah, Dikhlaayaa Bhagvaan || Re ||",
+        "Jis Prabhu Ko Khojat Phirtaa, Desh Desh Mein Bahut Vichartaa.",
+        "Dayaa Kare Nij Ghat Hi Mein Bah, Dikhlaayaa Bhagvaan || Re ||",
         "Jis Masti Ko Siddh Muni Chaahat, Barbhaagi Jan Koi Paavat.",
-        "Mahir Kare Us Khud Masti Men, Mujhe Kiyaa Mastaan || 3 ||"
+        "Mahir Kare Us Khud Masti Mein, Mujhe Kiyaa Mastaan || 3 ||"
       ]
     },
     {
@@ -50,14 +50,14 @@
         "तन भी वारू धन भी वारूं, वारू मन बुद्धि प्रान ॥४ ॥"
       ],
       "romanLines": [
-        "Kahtaa Teun Guru Upkaaraa, Kah Na Sakun Hai Aprampaaraa.",
-        "Tan Bhi Vaaru Dhan Bhi Vaarun, Vaaru Man Buddhi Praan || 4 ||"
+        "Kahtaa Teun Guru Upkaaraa, Kah Na Sakoon Hai Aprampaaraa.",
+        "Tan Bhi Vaaru Dhan Bhi Vaaroon, Vaaru Man Buddhi Praan || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "जिस आज्ञान ने बहु भ्रमाया, चौरासी में दुख भोगाया ।",
+      "जिस अज्ञान ने बहु भ्रमाया, चौरासी में दुख भोगाया ।",
       "ब्रह्म ज्ञान के वचनों से जिहं, दूर किया अज्ञान ॥१ ॥"
     ],
     [
@@ -73,18 +73,18 @@
   ],
   "romanLyrics": [
     [
-      "Jis Aajnyaan Ne Bahu Bhramaayaa, Chauraasi Men Dukh Bhogaayaa.",
-      "Brahm Gyaan Ke Vachnon Se Jihan, Dur Kiyaa Ajnyaan || 1 ||"
+      "Jis Agyaan Ne Bahu Bhramaayaa, Chauraasi Mein Dukh Bhogaayaa.",
+      "Brahm Gyaan Ke Vachnon Se Jihan, Door Kiyaa Agyaan || 1 ||"
     ],
     [
-      "Jis Prabhu Ko Khojat Phirtaa, Desh Desh Men Bahut Vichrataa.",
-      "Dayaa Kare Nij Ghat Hi Men Bah, Dikhlaayaa Bhagvaan || Re ||",
+      "Jis Prabhu Ko Khojat Phirtaa, Desh Desh Mein Bahut Vichartaa.",
+      "Dayaa Kare Nij Ghat Hi Mein Bah, Dikhlaayaa Bhagvaan || Re ||",
       "Jis Masti Ko Siddh Muni Chaahat, Barbhaagi Jan Koi Paavat.",
-      "Mahir Kare Us Khud Masti Men, Mujhe Kiyaa Mastaan || 3 ||"
+      "Mahir Kare Us Khud Masti Mein, Mujhe Kiyaa Mastaan || 3 ||"
     ],
     [
-      "Kahtaa Teun Guru Upkaaraa, Kah Na Sakun Hai Aprampaaraa.",
-      "Tan Bhi Vaaru Dhan Bhi Vaarun, Vaaru Man Buddhi Praan || 4 ||"
+      "Kahtaa Teun Guru Upkaaraa, Kah Na Sakoon Hai Aprampaaraa.",
+      "Tan Bhi Vaaru Dhan Bhi Vaaroon, Vaaru Man Buddhi Praan || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -103,5 +103,5 @@
   "overallOrder": 456,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 256",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

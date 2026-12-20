@@ -4,15 +4,15 @@
   "categoryId": "raag-purab",
   "categoryName": "राग पूरब",
   "romanCategoryName": "Raag Purab",
-  "title": "प्रेम प्रभू का सद्‌गुरु के सम, गुहज भेद बतलाता है",
-  "romanTitle": "Prem Prabhu Kaa Sad‌Guru Ke Sam, Guhaj Bhed Batlaataa Hai",
-  "firstLine": "Prem Prabhu Kaa Sad‌Guru Ke Sam, Guhaj Bhed Batlaataa Hai (Tek).",
+  "title": "प्रेम प्रभू का सद्गुरु के सम, गुहज भेद बतलाता है",
+  "romanTitle": "Prem Prabhu Kaa Sadguru Ke Sam, Guhaj Bhed Batlaataa Hai",
+  "firstLine": "Prem Prabhu Kaa Sadguru Ke Sam, Guhaj Bhed Batlaataa Hai (Tek).",
   "heading": "।। राग पूरब भजन ।। ७ ।। ५९८।।",
   "tek": [
-    "प्रेम प्रभू का सद्‌गुरु के सम, गुहज भेद बतलाता है ॥ टेक ॥"
+    "प्रेम प्रभू का सद्गुरु के सम, गुहज भेद बतलाता है ॥ टेक ॥"
   ],
   "romanTek": [
-    "Prem Prabhu Kaa Sad‌Guru Ke Sam, Guhaj Bhed Batlaataa Hai (Tek)."
+    "Prem Prabhu Kaa Sadguru Ke Sam, Guhaj Bhed Batlaataa Hai (Tek)."
   ],
   "verses": [
     {
@@ -81,8 +81,8 @@
     ]
   ],
   "alternateSpellings": [
-    "प्रेम प्रभू का सद्‌गुरु के सम, गुहज भेद बतलाता है",
-    "Prem Prabhu Kaa Sad‌Guru Ke Sam, Guhaj Bhed Batlaataa Hai",
+    "प्रेम प्रभू का सद्गुरु के सम, गुहज भेद बतलाता है",
+    "Prem Prabhu Kaa Sadguru Ke Sam, Guhaj Bhed Batlaataa Hai",
     "राग पूरब भजन 7",
     "Raag Purab Bhajan 7"
   ],
@@ -96,5 +96,5 @@
   "overallOrder": 597,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 324",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

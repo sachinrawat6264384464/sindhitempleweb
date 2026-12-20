@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Kar Kaaj Kaaj Kaaj Guru.",
-    "Mujhko Apnaa Naam Daan De, Kar Le Puran Kaaj Guru (Tek)."
+    "Mujhko Apnaa Naam Daan De, Kar Le Pooran Kaaj Guru (Tek)."
   ],
   "verses": [
     {
@@ -24,8 +24,8 @@
         "निर्मल सन्तों की संगति दे, मया करे महाराज गुरू ॥१ ॥"
       ],
       "romanLines": [
-        "Hardam Mujhko Unchi Mati De, Raam Naam Men Puran Rati De.",
-        "Nirmal Santon Ki Sangti De, Mayaa Kare Mahaaraaj Guru || 1 ||"
+        "Hardam Mujhko Oonchi Mati De, Raam Naam Mein Pooran Rati De.",
+        "Nirmal Santon Ki Sangati De, Mayaa Kare Mahaaraaj Guru || 1 ||"
       ]
     },
     {
@@ -36,7 +36,7 @@
       ],
       "romanLines": [
         "Man Meraa Hari Naam Dhyaave, Mukh Meraa Hari Ke Gun Gaave.",
-        "Buddhi Men Hari Kaa Bhaanaa Bhaave, Kar Kripaa Yah Aaj Guru || 2 ||"
+        "Buddhi Mein Hari Kaa Bhaanaa Bhaave, Kar Kripaa Yah Aaj Guru || 2 ||"
       ]
     },
     {
@@ -47,7 +47,7 @@
       ],
       "romanLines": [
         "Bhog Vishay Se Kare Niraalaa, Satguru Devo Prem Pyaalaa.",
-        "Hriday Men Kar Gyaan Ujaalaa, De Aatm Svaraaj Guru || 3 ||"
+        "Hriday Mein Kar Gyaan Ujaalaa, De Aatm Svaraaj Guru || 3 ||"
       ]
     },
     {
@@ -57,17 +57,8 @@
         "आदि अन्त मध्य कर रखवारी, राखो मेरी लाज गुरू ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Guru Karunaa Dhaari, Sun Lije Yah Vinay Hamaari.",
-        "Aadi Ant Madhy Kar Rakhvaari, Raakho Meri Laaj Guru || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ठ्य"
-      ],
-      "romanLines": [
-        "Thy"
+        "Kahe Teun Guru Karunaa Dhaari, Sun Leeje Yah Vinay Hamaari.",
+        "Aadi Ant Madhya Kar Rakhvaari, Raakho Meri Laaj Guru || 4 ||"
       ]
     }
   ],
@@ -87,30 +78,24 @@
     [
       "कहे टेऊँ गुरु करुणा धारी, सुन लीजे यह विनय हमारी ।",
       "आदि अन्त मध्य कर रखवारी, राखो मेरी लाज गुरू ॥४ ॥"
-    ],
-    [
-      "ठ्य"
     ]
   ],
   "romanLyrics": [
     [
-      "Hardam Mujhko Unchi Mati De, Raam Naam Men Puran Rati De.",
-      "Nirmal Santon Ki Sangti De, Mayaa Kare Mahaaraaj Guru || 1 ||"
+      "Hardam Mujhko Oonchi Mati De, Raam Naam Mein Pooran Rati De.",
+      "Nirmal Santon Ki Sangati De, Mayaa Kare Mahaaraaj Guru || 1 ||"
     ],
     [
       "Man Meraa Hari Naam Dhyaave, Mukh Meraa Hari Ke Gun Gaave.",
-      "Buddhi Men Hari Kaa Bhaanaa Bhaave, Kar Kripaa Yah Aaj Guru || 2 ||"
+      "Buddhi Mein Hari Kaa Bhaanaa Bhaave, Kar Kripaa Yah Aaj Guru || 2 ||"
     ],
     [
       "Bhog Vishay Se Kare Niraalaa, Satguru Devo Prem Pyaalaa.",
-      "Hriday Men Kar Gyaan Ujaalaa, De Aatm Svaraaj Guru || 3 ||"
+      "Hriday Mein Kar Gyaan Ujaalaa, De Aatm Svaraaj Guru || 3 ||"
     ],
     [
-      "Kahe Teun Guru Karunaa Dhaari, Sun Lije Yah Vinay Hamaari.",
-      "Aadi Ant Madhy Kar Rakhvaari, Raakho Meri Laaj Guru || 4 ||"
-    ],
-    [
-      "Thy"
+      "Kahe Teun Guru Karunaa Dhaari, Sun Leeje Yah Vinay Hamaari.",
+      "Aadi Ant Madhya Kar Rakhvaari, Raakho Meri Laaj Guru || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 124,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 88",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

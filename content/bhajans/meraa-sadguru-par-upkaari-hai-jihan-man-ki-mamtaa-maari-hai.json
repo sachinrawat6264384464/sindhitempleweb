@@ -30,8 +30,8 @@
       "romanLines": [
         "Thaa Moh Ne Mujhko Uljhaayaa, Puni Bahut Janam Se Bhatkaayaa.",
         "Guru Kripaa Karke Moh Ari Ko, Maari Gyaan Kataari Hai || 1 ||",
-        "Jis Kaaran Mainne Ghar Tyaagaa, Jaa Ban Khand Men Dhundhan Laagaa.",
-        "Guru Kripaa Kar Ghat Bhitar Vah, Dikhlaayi Murat Pyaari Hai || 2 ||"
+        "Jis Kaaran Mainne Ghar Tyaagaa, Jaa Ban Khand Mein Dhoondhan Laagaa.",
+        "Guru Kripaa Kar Ghat Bheetar Vah, Dikhlaayi Moorat Pyaari Hai || 2 ||"
       ]
     },
     {
@@ -42,7 +42,7 @@
       ],
       "romanLines": [
         "Jis Kaal Ne Sab Jag Khaay Liyaa, Guru Usse Mohi Bachaay Liyaa.",
-        "Kahe Teun Aise Guru Upar, Main Baar Baar Balihaari Hai || 3 ||"
+        "Kahe Teun Aise Guru Oopar, Main Baar Baar Balihaari Hai || 3 ||"
       ]
     }
   ],
@@ -62,12 +62,12 @@
     [
       "Thaa Moh Ne Mujhko Uljhaayaa, Puni Bahut Janam Se Bhatkaayaa.",
       "Guru Kripaa Karke Moh Ari Ko, Maari Gyaan Kataari Hai || 1 ||",
-      "Jis Kaaran Mainne Ghar Tyaagaa, Jaa Ban Khand Men Dhundhan Laagaa.",
-      "Guru Kripaa Kar Ghat Bhitar Vah, Dikhlaayi Murat Pyaari Hai || 2 ||"
+      "Jis Kaaran Mainne Ghar Tyaagaa, Jaa Ban Khand Mein Dhoondhan Laagaa.",
+      "Guru Kripaa Kar Ghat Bheetar Vah, Dikhlaayi Moorat Pyaari Hai || 2 ||"
     ],
     [
       "Jis Kaal Ne Sab Jag Khaay Liyaa, Guru Usse Mohi Bachaay Liyaa.",
-      "Kahe Teun Aise Guru Upar, Main Baar Baar Balihaari Hai || 3 ||"
+      "Kahe Teun Aise Guru Oopar, Main Baar Baar Balihaari Hai || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -86,5 +86,5 @@
   "overallOrder": 695,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 370",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

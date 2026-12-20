@@ -4,16 +4,16 @@
   "categoryId": "raag-sorath",
   "categoryName": "राग सोरठ",
   "romanCategoryName": "Raag Sorath",
-  "title": "सत्‌गुरु मुझ पर कृपा धारो,",
-  "romanTitle": "Sat‌Guru Mujh Par Kripaa Dhaaro,",
-  "firstLine": "Sat‌Guru Mujh Par Kripaa Dhaaro,",
+  "title": "सत्गुरु मुझ पर कृपा धारो,",
+  "romanTitle": "Satguru Mujh Par Kripaa Dhaaro,",
+  "firstLine": "Satguru Mujh Par Kripaa Dhaaro,",
   "heading": "।। राग सोरठ भजन ।। ११ ।। ५४२",
   "tek": [
-    "सत्‌गुरु मुझ पर कृपा धारो,",
+    "सत्गुरु मुझ पर कृपा धारो,",
     "इस विधि होवे मन हमारो ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sat‌Guru Mujh Par Kripaa Dhaaro,",
+    "Satguru Mujh Par Kripaa Dhaaro,",
     "Is Vidhi Hove Man Hamaaro (Tek)."
   ],
   "verses": [
@@ -31,23 +31,23 @@
     {
       "verseNumber": 2,
       "lines": [
-        "इस्तुति निन्‍्दा सम हो जावे, वैरी मीत नज़र ना आवे ।",
+        "इस्तुति निन्दा सम हो जावे, वैरी मीत नज़र ना आवे ।",
         "नीच ऊँच के माहिं, देखूं प्रभू प्यारो ॥२ ॥"
       ],
       "romanLines": [
-        "Istuti Nin‍Daa Sam Ho Jaave, Vairi Mit Nazar Naa Aave.",
-        "Nich Unch Ke Maahin, Dekhun Prabhu Pyaaro || 2 ||"
+        "Istuti Nindaa Sam Ho Jaave, Vairi Meet Nazar Naa Aave.",
+        "Neech Oonch Ke Maahin, Dekhoon Prabhu Pyaaro || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
         "हर्ष शोक पुनि मैं तूं नासे, मान अमान न सुख दुख भासे ।",
-        "होवे मुख के माहिं, हरदम ओड१म्‌ उच्चारो ॥३ ॥"
+        "होवे मुख के माहिं, हरदम ओम् उच्चारो ॥३ ॥"
       ],
       "romanLines": [
         "Harsh Shok Puni Main Tu Naase, Maan Amaan Na Sukh Dukh Bhaase.",
-        "Hove Mukh Ke Maahin, Hardam Od1M‌ Uchchaaro || 3 ||"
+        "Hove Mukh Ke Maahin, Hardam Om Uchchaaro || 3 ||"
       ]
     },
     {
@@ -58,16 +58,7 @@
       ],
       "romanLines": [
         "Kahe Teun Kab Ve Din Honge, Sukh Se Sam Ki Shaiyaa Songe.",
-        "Bhaase Sab Jag Mohi, Puran Brahm Pasaaro || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द्त्द"
-      ],
-      "romanLines": [
-        "Dtd"
+        "Bhaase Sab Jag Mohi, Pooran Brahm Pasaaro || 4 ||"
       ]
     }
   ],
@@ -77,19 +68,16 @@
       "होय न कब मन माहिं, रंचक मारो थारो ॥१ ॥"
     ],
     [
-      "इस्तुति निन्‍्दा सम हो जावे, वैरी मीत नज़र ना आवे ।",
+      "इस्तुति निन्दा सम हो जावे, वैरी मीत नज़र ना आवे ।",
       "नीच ऊँच के माहिं, देखूं प्रभू प्यारो ॥२ ॥"
     ],
     [
       "हर्ष शोक पुनि मैं तूं नासे, मान अमान न सुख दुख भासे ।",
-      "होवे मुख के माहिं, हरदम ओड१म्‌ उच्चारो ॥३ ॥"
+      "होवे मुख के माहिं, हरदम ओम् उच्चारो ॥३ ॥"
     ],
     [
       "कहे टेऊँ कब वे दिन होंगे, सुख से सम की शैया सोंगे ।",
       "भासे सब जग मोहि, पूरण ब्रह्म पसारो ॥४ ॥"
-    ],
-    [
-      "द्त्द"
     ]
   ],
   "romanLyrics": [
@@ -98,24 +86,21 @@
       "Hoy Na Kab Man Maahin, Ranchak Maaro Thaaro || 1 ||"
     ],
     [
-      "Istuti Nin‍Daa Sam Ho Jaave, Vairi Mit Nazar Naa Aave.",
-      "Nich Unch Ke Maahin, Dekhun Prabhu Pyaaro || 2 ||"
+      "Istuti Nindaa Sam Ho Jaave, Vairi Meet Nazar Naa Aave.",
+      "Neech Oonch Ke Maahin, Dekhoon Prabhu Pyaaro || 2 ||"
     ],
     [
       "Harsh Shok Puni Main Tu Naase, Maan Amaan Na Sukh Dukh Bhaase.",
-      "Hove Mukh Ke Maahin, Hardam Od1M‌ Uchchaaro || 3 ||"
+      "Hove Mukh Ke Maahin, Hardam Om Uchchaaro || 3 ||"
     ],
     [
       "Kahe Teun Kab Ve Din Honge, Sukh Se Sam Ki Shaiyaa Songe.",
-      "Bhaase Sab Jag Mohi, Puran Brahm Pasaaro || 4 ||"
-    ],
-    [
-      "Dtd"
+      "Bhaase Sab Jag Mohi, Pooran Brahm Pasaaro || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "सत्‌गुरु मुझ पर कृपा धारो,",
-    "Sat‌Guru Mujh Par Kripaa Dhaaro,",
+    "सत्गुरु मुझ पर कृपा धारो,",
+    "Satguru Mujh Par Kripaa Dhaaro,",
     "राग सोरठ भजन 11",
     "Raag Sorath Bhajan 11"
   ],
@@ -129,5 +114,5 @@
   "overallOrder": 541,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 296",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,111 @@
+{
+  "id": "bhajan-0706",
+  "slug": "raam-ko-sumarle-sankat-harle",
+  "categoryId": "raag-pahaari",
+  "categoryName": "राग पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "राम को सुमरले, संकट हरले,",
+  "romanTitle": "Raam Ko Sumarle, Sankat Harle,",
+  "firstLine": "Raam Ko Sumarle, Sankat Harle,",
+  "heading": "।। राग पहाड़ी भजन ।। ५९ ।। ७०७।।",
+  "tek": [
+    "राम को सुमरले, संकट हरले,",
+    "करो तुम एही कार, बेड़ा हो पल में पार ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Raam Ko Sumarle, Sankat Harle,",
+    "Karo Tum Ehi Kaar, Beraa Ho Pal Mein Paar (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "राम नाम का जाप उत्तम है, करता कोई कोई ।",
+        "जिसने राम से नेह लगाया, तिसकी मुक्ती होई ।",
+        "हरी ध्यान धरले ॥१ ॥"
+      ],
+      "romanLines": [
+        "Raam Naam Kaa Jaap Uttam Hai, Kartaa Koi Koi.",
+        "Jisne Raam Se Neh Lagaayaa, Tiski Mukti Hoi.",
+        "Hari Dhyaan Dharle || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "रोम रोम में राम बसाओ, ज्यों हनुमान बसाया ।",
+        "राम नाम बिन माला के, सब हीरे तोड़ गिराया ।",
+        "राम जप करले ॥२ ॥"
+      ],
+      "romanLines": [
+        "Rom Rom Mein Raam Basaao, Jyon Hanumaan Basaayaa.",
+        "Raam Naam Bin Maalaa Ke, Sab Heere Tor Giraayaa.",
+        "Raam Jap Karle || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "राम नाम बिन जग में तेरा, साथी कोई नाहीं ।",
+        "कहता टेऊँ तांते जपले, राम नाम मन माहीं ।",
+        "भव सिन्धु तरले ॥३ ॥"
+      ],
+      "romanLines": [
+        "Raam Naam Bin Jag Mein Teraa, Saathi Koi Naahin.",
+        "Kahtaa Teun Taante Japle, Raam Naam Man Maahin.",
+        "Bhav Sindhu Tarle || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "राम नाम का जाप उत्तम है, करता कोई कोई ।",
+      "जिसने राम से नेह लगाया, तिसकी मुक्ती होई ।",
+      "हरी ध्यान धरले ॥१ ॥"
+    ],
+    [
+      "रोम रोम में राम बसाओ, ज्यों हनुमान बसाया ।",
+      "राम नाम बिन माला के, सब हीरे तोड़ गिराया ।",
+      "राम जप करले ॥२ ॥"
+    ],
+    [
+      "राम नाम बिन जग में तेरा, साथी कोई नाहीं ।",
+      "कहता टेऊँ तांते जपले, राम नाम मन माहीं ।",
+      "भव सिन्धु तरले ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Raam Naam Kaa Jaap Uttam Hai, Kartaa Koi Koi.",
+      "Jisne Raam Se Neh Lagaayaa, Tiski Mukti Hoi.",
+      "Hari Dhyaan Dharle || 1 ||"
+    ],
+    [
+      "Rom Rom Mein Raam Basaao, Jyon Hanumaan Basaayaa.",
+      "Raam Naam Bin Maalaa Ke, Sab Heere Tor Giraayaa.",
+      "Raam Jap Karle || 2 ||"
+    ],
+    [
+      "Raam Naam Bin Jag Mein Teraa, Saathi Koi Naahin.",
+      "Kahtaa Teun Taante Japle, Raam Naam Man Maahin.",
+      "Bhav Sindhu Tarle || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "राम को सुमरले, संकट हरले,",
+    "Raam Ko Sumarle, Sankat Harle,",
+    "राग पहाड़ी भजन 59",
+    "Raag Pahaari Bhajan 59"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pahaari",
+    "bhajan"
+  ],
+  "displayOrder": 59,
+  "overallOrder": 706,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 375",
+  "updatedAt": "2026-12-20"
+}

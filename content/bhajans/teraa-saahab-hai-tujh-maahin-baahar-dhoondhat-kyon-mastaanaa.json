@@ -1,0 +1,105 @@
+{
+  "id": "bhajan-0915",
+  "slug": "teraa-saahab-hai-tujh-maahin-baahar-dhoondhat-kyon-mastaanaa",
+  "categoryId": "raag-jog",
+  "categoryName": "राग जोग",
+  "romanCategoryName": "Raag Jog",
+  "title": "तेरा साहब है तुझ माहिं, बाहर ढूंढत क्यों मस्ताना",
+  "romanTitle": "Teraa Saahab Hai Tujh Maahin, Baahar Dhoondhat Kyon Mastaanaa",
+  "firstLine": "Teraa Saahab Hai Tujh Maahin, Baahar Dhoondhat Kyon Mastaanaa (Tek).",
+  "heading": "।। राग जोग भजन ।। ८७ ।। ९१७ ।॥।",
+  "tek": [
+    "तेरा साहब है तुझ माहिं, बाहर ढूंढत क्यों मस्ताना ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Teraa Saahab Hai Tujh Maahin, Baahar Dhoondhat Kyon Mastaanaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "घर में मिलती घर की खोई, बाहर खोजत मिलत न सोई ।",
+        "गई वस्तु जहं खोजो ताहिं ॥१ ॥"
+      ],
+      "romanLines": [
+        "Ghar Mein Milti Ghar Ki Khoi, Baahar Khojat Milat Na Soi.",
+        "Gai Vastu Jahan Khojo Taahin || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जिस मिलने की आसा धारत, सो तुझ में यह वेद उचारत ।",
+        "वेद वचन मानत नहिं काहिं ॥२ ॥"
+      ],
+      "romanLines": [
+        "Jis Milne Ki Aasaa Dhaarat, So Tujh Mein Yah Ved Uchaarat.",
+        "Ved Vachan Maanat Nahin Kaahin || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "साहब बिन घट को ना खाली , सब में दमकत उसकी लाली ।",
+        "गुर बिन वह मिलती कब नाहिं ॥३ ॥",
+        "लोक जिसी को दूर बतावे, कहे टेऊँ गुरु पास लखातवे ।",
+        "बन्धन टूटे देखत जाहिं ॥४ ॥"
+      ],
+      "romanLines": [
+        "Saahab Bin Ghat Ko Naa Khaali, Sab Mein Damkat Uski Laali.",
+        "Gur Bin Vah Milti Kab Naahin || 3 ||",
+        "Lok Jisi Ko Door Bataave, Kahe Teun Guru Paas Lakhaatve.",
+        "Bandhan Toote Dekhat Jaahin || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "घर में मिलती घर की खोई, बाहर खोजत मिलत न सोई ।",
+      "गई वस्तु जहं खोजो ताहिं ॥१ ॥"
+    ],
+    [
+      "जिस मिलने की आसा धारत, सो तुझ में यह वेद उचारत ।",
+      "वेद वचन मानत नहिं काहिं ॥२ ॥"
+    ],
+    [
+      "साहब बिन घट को ना खाली , सब में दमकत उसकी लाली ।",
+      "गुर बिन वह मिलती कब नाहिं ॥३ ॥",
+      "लोक जिसी को दूर बतावे, कहे टेऊँ गुरु पास लखातवे ।",
+      "बन्धन टूटे देखत जाहिं ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ghar Mein Milti Ghar Ki Khoi, Baahar Khojat Milat Na Soi.",
+      "Gai Vastu Jahan Khojo Taahin || 1 ||"
+    ],
+    [
+      "Jis Milne Ki Aasaa Dhaarat, So Tujh Mein Yah Ved Uchaarat.",
+      "Ved Vachan Maanat Nahin Kaahin || 2 ||"
+    ],
+    [
+      "Saahab Bin Ghat Ko Naa Khaali, Sab Mein Damkat Uski Laali.",
+      "Gur Bin Vah Milti Kab Naahin || 3 ||",
+      "Lok Jisi Ko Door Bataave, Kahe Teun Guru Paas Lakhaatve.",
+      "Bandhan Toote Dekhat Jaahin || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "तेरा साहब है तुझ माहिं, बाहर ढूंढत क्यों मस्ताना",
+    "Teraa Saahab Hai Tujh Maahin, Baahar Dhoondhat Kyon Mastaanaa",
+    "राग जोग भजन 87",
+    "Raag Jog Bhajan 87"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-jog",
+    "bhajan"
+  ],
+  "displayOrder": 87,
+  "overallOrder": 915,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 481",
+  "updatedAt": "2026-12-20"
+}

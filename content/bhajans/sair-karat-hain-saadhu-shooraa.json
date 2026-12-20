@@ -1,0 +1,102 @@
+{
+  "id": "bhajan-0504",
+  "slug": "sair-karat-hain-saadhu-shooraa",
+  "categoryId": "raag-kohiyaari",
+  "categoryName": "राग कोहियारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "सैर करत हैं साधू शूरा,",
+  "romanTitle": "Sair Karat Hain Saadhu Shooraa,",
+  "firstLine": "Sair Karat Hain Saadhu Shooraa,",
+  "heading": "।। राग कोह्मारी भजन ।। २५ ।। ५०५।॥",
+  "tek": [
+    "सैर करत हैं साधू शूरा,",
+    "जग से रह कर न्यारा, प्रीतम प्यारा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Sair Karat Hain Saadhu Shooraa,",
+    "Jag Se Rah Kar Nyaaraa, Preetam Pyaaraa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सारी उम्र रहत सैलानी, करे न कहेँ चौबारा ॥१ ॥"
+      ],
+      "romanLines": [
+        "Saari Umr Rahat Sailaani, Kare Na Kahen Chaubaaraa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "खुद मस्ती में मस्त फिरे नित, ज्ञान करत गजकारा ॥२ ॥"
+      ],
+      "romanLines": [
+        "Khud Masti Mein Mast Phire Nit, Gyaan Karat Gajkaaraa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "आतप शीत सहारे निज पर, अवबरां करत उद्धारा ॥३ ॥"
+      ],
+      "romanLines": [
+        "Aatap Sheet Sahaare Nij Par, Avbaraan Karat Uddhaaraa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहता टेऊँ सर्व देश में, करहिं प्रेम प्रचारा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahtaa Teun Sarv Desh Mein, Karhin Prem Prachaaraa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सारी उम्र रहत सैलानी, करे न कहेँ चौबारा ॥१ ॥"
+    ],
+    [
+      "खुद मस्ती में मस्त फिरे नित, ज्ञान करत गजकारा ॥२ ॥"
+    ],
+    [
+      "आतप शीत सहारे निज पर, अवबरां करत उद्धारा ॥३ ॥"
+    ],
+    [
+      "कहता टेऊँ सर्व देश में, करहिं प्रेम प्रचारा ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saari Umr Rahat Sailaani, Kare Na Kahen Chaubaaraa || 1 ||"
+    ],
+    [
+      "Khud Masti Mein Mast Phire Nit, Gyaan Karat Gajkaaraa || 2 ||"
+    ],
+    [
+      "Aatap Sheet Sahaare Nij Par, Avbaraan Karat Uddhaaraa || 3 ||"
+    ],
+    [
+      "Kahtaa Teun Sarv Desh Mein, Karhin Prem Prachaaraa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सैर करत हैं साधू शूरा,",
+    "Sair Karat Hain Saadhu Shooraa,",
+    "राग कोहियारी भजन 25",
+    "Raag Kohiyaari Bhajan 25"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-kohiyaari",
+    "bhajan"
+  ],
+  "displayOrder": 25,
+  "overallOrder": 504,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 281",
+  "updatedAt": "2026-12-20"
+}

@@ -22,7 +22,7 @@
         "सो ठाकुर गुरुदेव दिखाया, अपने घटहिं मँझारी ॥१ ॥"
       ],
       "romanLines": [
-        "Jis Thaakur Ke Darshan Kaaran, Bahu Tirth Main Parse.",
+        "Jis Thaakur Ke Darshan Kaaran, Bahu Teerth Main Parse.",
         "So Thaakur Gurudev Dikhaayaa, Apne Ghathin Manjhaari || 1 ||"
       ]
     },
@@ -44,7 +44,7 @@
         "सत्गुरु दे बैराग विवेका, जम की चिन्त निवारी ॥३ ॥"
       ],
       "romanLines": [
-        "Bahut Janm Men Karm Kamaayaa, Jam Kaa Lekh Na Chukaa.",
+        "Bahut Janm Mein Karm Kamaayaa, Jam Kaa Lekh Na Chookaa.",
         "Satguru De Bairaag Vivekaa, Jam Ki Chint Nivaari || 3 ||"
       ]
     },
@@ -55,17 +55,8 @@
         "जिसने कृपा करके मेरी, जग में पैज सँवारी ॥४ ॥"
       ],
       "romanLines": [
-        "Kahtaa Teun Tin Lok Men, Satguru Sam Naa Koi.",
-        "Jisne Kripaa Karke Meri, Jag Men Paij Sanvaari || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ग््य"
-      ],
-      "romanLines": [
-        "Gy"
+        "Kahtaa Teun Teen Lok Mein, Satguru Sam Naa Koi.",
+        "Jisne Kripaa Karke Meri, Jag Mein Paij Sanvaari || 4 ||"
       ]
     }
   ],
@@ -85,14 +76,11 @@
     [
       "कहता टेऊँ तीन लोक में, सत्गुरु सम ना कोई ।",
       "जिसने कृपा करके मेरी, जग में पैज सँवारी ॥४ ॥"
-    ],
-    [
-      "ग््य"
     ]
   ],
   "romanLyrics": [
     [
-      "Jis Thaakur Ke Darshan Kaaran, Bahu Tirth Main Parse.",
+      "Jis Thaakur Ke Darshan Kaaran, Bahu Teerth Main Parse.",
       "So Thaakur Gurudev Dikhaayaa, Apne Ghathin Manjhaari || 1 ||"
     ],
     [
@@ -100,15 +88,12 @@
       "Ghat Ghat Maahin Lakhaayaa So Guru, Karke Gyaan Ujyaari || 2 ||"
     ],
     [
-      "Bahut Janm Men Karm Kamaayaa, Jam Kaa Lekh Na Chukaa.",
+      "Bahut Janm Mein Karm Kamaayaa, Jam Kaa Lekh Na Chookaa.",
       "Satguru De Bairaag Vivekaa, Jam Ki Chint Nivaari || 3 ||"
     ],
     [
-      "Kahtaa Teun Tin Lok Men, Satguru Sam Naa Koi.",
-      "Jisne Kripaa Karke Meri, Jag Men Paij Sanvaari || 4 ||"
-    ],
-    [
-      "Gy"
+      "Kahtaa Teun Teen Lok Mein, Satguru Sam Naa Koi.",
+      "Jisne Kripaa Karke Meri, Jag Mein Paij Sanvaari || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 275,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 168",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

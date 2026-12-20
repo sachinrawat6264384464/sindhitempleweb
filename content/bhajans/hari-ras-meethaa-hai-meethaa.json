@@ -1,0 +1,124 @@
+{
+  "id": "bhajan-0892",
+  "slug": "hari-ras-meethaa-hai-meethaa",
+  "categoryId": "raag-jog",
+  "categoryName": "राग जोग",
+  "romanCategoryName": "Raag Jog",
+  "title": "हरी रस मीठा है मीठा",
+  "romanTitle": "Hari Ras Meethaa Hai Meethaa",
+  "firstLine": "Hari Ras Meethaa Hai Meethaa (Tek).",
+  "heading": "।। राग जोग भजन ।। ६४ ।। ८९४ ॥।",
+  "tek": [
+    "हरी रस मीठा है मीठा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Hari Ras Meethaa Hai Meethaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जो जन चाखे सोई जाने, और न जाने कोई ।",
+        "तीन लोक में रस ना ऐसा, सन्तों लागे ईठा ॥१ ॥"
+      ],
+      "romanLines": [
+        "Jo Jan Chaakhe Soi Jaane, Aur Na Jaane Koi.",
+        "Teen Lok Mein Ras Naa Aisaa, Santon Laage Eethaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "आन रसों को जबहीं त्यागे, तबहीं यह रस आते ।",
+        "रस छोड़े बिन रस ना आवे, निश्चय कर मैं डीठा ॥? ॥२ ॥",
+        "ब्रह्मा पीया विष्णू पीया, शंकर नारद पीया ।",
+        "सनकादिक जनकादिक पीया, देके विष रस पीठा ॥३ ॥"
+      ],
+      "romanLines": [
+        "Aan Rason Ko Jabhin Tyaage, Tabhin Yah Ras Aate.",
+        "Ras Chhore Bin Ras Naa Aave, Nishchay Kar Main Deethaa || ? || 2 ||",
+        "Brahmaa Piyaa Vishnu Piyaa, Shankar Naarad Piyaa.",
+        "Sankaadik Jankaadik Piyaa, Deke Vish Ras Peethaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पीने से यह रस ना घटता, ना कब फीका होवे ।",
+        "अद्भुत महिमा है इस रस की, कहते वेद अनीठा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Peene Se Yah Ras Naa Ghattaa, Naa Kab Pheekaa Hove.",
+        "Adbhut Mahimaa Hai Is Ras Ki, Kahte Ved Aneethaa || 4 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जां पर सद्गुरु कृपा धारे, पीवे हरि रस सोई ।",
+        "कहे टेऊँ सो पीकर मैंने, तोड़ा जम का चीठा ॥५ ॥"
+      ],
+      "romanLines": [
+        "Jaan Par Sadguru Kripaa Dhaare, Peeve Hari Ras Soi.",
+        "Kahe Teun So Peekar Mainne, Toraa Jam Kaa Cheethaa || 5 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जो जन चाखे सोई जाने, और न जाने कोई ।",
+      "तीन लोक में रस ना ऐसा, सन्तों लागे ईठा ॥१ ॥"
+    ],
+    [
+      "आन रसों को जबहीं त्यागे, तबहीं यह रस आते ।",
+      "रस छोड़े बिन रस ना आवे, निश्चय कर मैं डीठा ॥? ॥२ ॥",
+      "ब्रह्मा पीया विष्णू पीया, शंकर नारद पीया ।",
+      "सनकादिक जनकादिक पीया, देके विष रस पीठा ॥३ ॥"
+    ],
+    [
+      "पीने से यह रस ना घटता, ना कब फीका होवे ।",
+      "अद्भुत महिमा है इस रस की, कहते वेद अनीठा ॥४ ॥"
+    ],
+    [
+      "जां पर सद्गुरु कृपा धारे, पीवे हरि रस सोई ।",
+      "कहे टेऊँ सो पीकर मैंने, तोड़ा जम का चीठा ॥५ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jo Jan Chaakhe Soi Jaane, Aur Na Jaane Koi.",
+      "Teen Lok Mein Ras Naa Aisaa, Santon Laage Eethaa || 1 ||"
+    ],
+    [
+      "Aan Rason Ko Jabhin Tyaage, Tabhin Yah Ras Aate.",
+      "Ras Chhore Bin Ras Naa Aave, Nishchay Kar Main Deethaa || ? || 2 ||",
+      "Brahmaa Piyaa Vishnu Piyaa, Shankar Naarad Piyaa.",
+      "Sankaadik Jankaadik Piyaa, Deke Vish Ras Peethaa || 3 ||"
+    ],
+    [
+      "Peene Se Yah Ras Naa Ghattaa, Naa Kab Pheekaa Hove.",
+      "Adbhut Mahimaa Hai Is Ras Ki, Kahte Ved Aneethaa || 4 ||"
+    ],
+    [
+      "Jaan Par Sadguru Kripaa Dhaare, Peeve Hari Ras Soi.",
+      "Kahe Teun So Peekar Mainne, Toraa Jam Kaa Cheethaa || 5 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "हरी रस मीठा है मीठा",
+    "Hari Ras Meethaa Hai Meethaa",
+    "राग जोग भजन 64",
+    "Raag Jog Bhajan 64"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-jog",
+    "bhajan"
+  ],
+  "displayOrder": 64,
+  "overallOrder": 892,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 471",
+  "updatedAt": "2026-12-20"
+}

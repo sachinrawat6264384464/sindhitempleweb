@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0618",
+  "slug": "sadguru-mere-ghar-mein-aayaa-khuliyaa-bhaag-savaayaa",
+  "categoryId": "raag-kalyaan",
+  "categoryName": "राग कल्याण",
+  "romanCategoryName": "Raag Kalyaan",
+  "title": "सद्गुरु मेरे घर में आया, खुलिया भाग सवाया",
+  "romanTitle": "Sadguru Mere Ghar Mein Aayaa, Khuliyaa Bhaag Savaayaa",
+  "firstLine": "Sadguru Mere Ghar Mein Aayaa, Khuliyaa Bhaag Savaayaa (Tek).",
+  "heading": "।॥। राग कल्याण भजन ।। १२ ।। ६१९।।",
+  "tek": [
+    "सद्गुरु मेरे घर में आया, खुलिया भाग सवाया ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Sadguru Mere Ghar Mein Aayaa, Khuliyaa Bhaag Savaayaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कर्म बीज जो पूर्व बोया, सोई फल अब प्रकट होया ।",
+        "जिसने आन मिलाया ॥१ ॥"
+      ],
+      "romanLines": [
+        "Karm Beej Jo Poorv Boyaa, Soi Phal Ab Prakat Hoyaa.",
+        "Jisne Aan Milaayaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दर्शन से प्रमोद भया है, दूख दर्द सब शोक गया है ।",
+        "सकल पाप मिट जाया ॥२ ॥"
+      ],
+      "romanLines": [
+        "Darshan Se Pramod Bhayaa Hai, Dukh Dard Sab Shok Gayaa Hai.",
+        "Sakal Paap Mit Jaayaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कोटि यज्ञ का फल है जोई, आज सखी मैं पाया सोई ।",
+        "आनन्द उर में छाया ॥३ ॥"
+      ],
+      "romanLines": [
+        "Koti Yagy Kaa Phal Hai Joi, Aaj Sakhi Main Paayaa Soi.",
+        "Aanand Ur Mein Chhaayaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सब कारज सरिया, भाव भक्ति से हृदय भरिया ।",
+        "सद्गुरु पद सिर नाया ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Sab Kaaraj Sariyaa, Bhaav Bhakti Se Hriday Bhariyaa.",
+        "Sadguru Pad Sir Naayaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "कर्म बीज जो पूर्व बोया, सोई फल अब प्रकट होया ।",
+      "जिसने आन मिलाया ॥१ ॥"
+    ],
+    [
+      "दर्शन से प्रमोद भया है, दूख दर्द सब शोक गया है ।",
+      "सकल पाप मिट जाया ॥२ ॥"
+    ],
+    [
+      "कोटि यज्ञ का फल है जोई, आज सखी मैं पाया सोई ।",
+      "आनन्द उर में छाया ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ सब कारज सरिया, भाव भक्ति से हृदय भरिया ।",
+      "सद्गुरु पद सिर नाया ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Karm Beej Jo Poorv Boyaa, Soi Phal Ab Prakat Hoyaa.",
+      "Jisne Aan Milaayaa || 1 ||"
+    ],
+    [
+      "Darshan Se Pramod Bhayaa Hai, Dukh Dard Sab Shok Gayaa Hai.",
+      "Sakal Paap Mit Jaayaa || 2 ||"
+    ],
+    [
+      "Koti Yagy Kaa Phal Hai Joi, Aaj Sakhi Main Paayaa Soi.",
+      "Aanand Ur Mein Chhaayaa || 3 ||"
+    ],
+    [
+      "Kahe Teun Sab Kaaraj Sariyaa, Bhaav Bhakti Se Hriday Bhariyaa.",
+      "Sadguru Pad Sir Naayaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सद्गुरु मेरे घर में आया, खुलिया भाग सवाया",
+    "Sadguru Mere Ghar Mein Aayaa, Khuliyaa Bhaag Savaayaa",
+    "राग कल्याण भजन 12",
+    "Raag Kalyaan Bhajan 12"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-kalyaan",
+    "bhajan"
+  ],
+  "displayOrder": 12,
+  "overallOrder": 618,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 331",
+  "updatedAt": "2026-12-20"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "bhajan-0366",
+  "slug": "phakeeri-hai-kathin-karni-khande-ki-dhaar-par-chalnaa",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "फकीरी है कठिन करनी, खण्डे की धार पर चलना",
+  "romanTitle": "Phakeeri Hai Kathin Karni, Khande Ki Dhaar Par Chalnaa",
+  "firstLine": "Phakeeri Hai Kathin Karni, Khande Ki Dhaar Par Chalnaa.",
+  "heading": "।। राग तिलंग भजन ॥। ३ ।। ३६७।।",
+  "tek": [
+    "फकीरी है कठिन करनी, खण्डे की धार पर चलना ।",
+    "पकानी शीख माखन की , बिरह की आग में जलना ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Phakeeri Hai Kathin Karni, Khande Ki Dhaar Par Chalnaa.",
+    "Pakaani Sheekh Maakhan Ki, Birah Ki Aag Mein Jalnaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "नहीं है काम कायर का, करेगा सूरमा कोई ।",
+        "हटाना पांच दैत्यों को, ममत मद मान को मलना ॥१ ॥",
+        "स्वर्ग लौं भोग जे सारे, तिनों की आस है तजनी ।",
+        "परम बैराग्य को धारे, मिटानी काम की कलना ॥२ ॥"
+      ],
+      "romanLines": [
+        "Nahin Hai Kaam Kaayar Kaa, Karegaa Soormaa Koi.",
+        "Hataanaa Paanch Daityon Ko, Mamat Mad Maan Ko Malnaa || 1 ||",
+        "Svarg Laun Bhog Je Saare, Tinon Ki Aas Hai Tajni.",
+        "Param Bairaagya Ko Dhaare, Mitaani Kaam Ki Kalnaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जगत से तोड़के नाता, निभानी प्रीति प्रभू से ।",
+        "धरे गुरुदेव में नृती, शब्द में सुरति को रलना ॥३ ॥"
+      ],
+      "romanLines": [
+        "Jagat Se Torke Naataa, Nibhaani Preeti Prabhu Se.",
+        "Dhare Gurudev Mein Nriti, Shabd Mein Surti Ko Ralnaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ सजन मेरे, फकीरी को अगर चाहो ।",
+        "कदम आगे उठा करके, पिछे नहिं पांव को वलना ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Sajan Mere, Phakeeri Ko Agar Chaaho.",
+        "Kadam Aage Uthaa Karke, Pichhe Nahin Paanv Ko Valnaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "नहीं है काम कायर का, करेगा सूरमा कोई ।",
+      "हटाना पांच दैत्यों को, ममत मद मान को मलना ॥१ ॥",
+      "स्वर्ग लौं भोग जे सारे, तिनों की आस है तजनी ।",
+      "परम बैराग्य को धारे, मिटानी काम की कलना ॥२ ॥"
+    ],
+    [
+      "जगत से तोड़के नाता, निभानी प्रीति प्रभू से ।",
+      "धरे गुरुदेव में नृती, शब्द में सुरति को रलना ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ सजन मेरे, फकीरी को अगर चाहो ।",
+      "कदम आगे उठा करके, पिछे नहिं पांव को वलना ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Nahin Hai Kaam Kaayar Kaa, Karegaa Soormaa Koi.",
+      "Hataanaa Paanch Daityon Ko, Mamat Mad Maan Ko Malnaa || 1 ||",
+      "Svarg Laun Bhog Je Saare, Tinon Ki Aas Hai Tajni.",
+      "Param Bairaagya Ko Dhaare, Mitaani Kaam Ki Kalnaa || 2 ||"
+    ],
+    [
+      "Jagat Se Torke Naataa, Nibhaani Preeti Prabhu Se.",
+      "Dhare Gurudev Mein Nriti, Shabd Mein Surti Ko Ralnaa || 3 ||"
+    ],
+    [
+      "Kahe Teun Sajan Mere, Phakeeri Ko Agar Chaaho.",
+      "Kadam Aage Uthaa Karke, Pichhe Nahin Paanv Ko Valnaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "फकीरी है कठिन करनी, खण्डे की धार पर चलना",
+    "Phakeeri Hai Kathin Karni, Khande Ki Dhaar Par Chalnaa",
+    "राग तिलंग भजन 3",
+    "Raag Tilang Bhajan 3"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 366,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 217",
+  "updatedAt": "2026-12-20"
+}

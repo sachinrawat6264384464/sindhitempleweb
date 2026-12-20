@@ -50,15 +50,6 @@
       "romanLines": [
         "Kahe Teun Le Saagar Sharni, Paao Nirbhay Vaasaa Ri || 4 ||"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ग््द्ध"
-      ],
-      "romanLines": [
-        "Gddh"
-      ]
     }
   ],
   "lyrics": [
@@ -73,9 +64,6 @@
     ],
     [
       "कहे टेऊँ ले सागर शरनी, पाओ निर्भय वासा री ॥४ ॥"
-    ],
-    [
-      "ग््द्ध"
     ]
   ],
   "romanLyrics": [
@@ -90,9 +78,6 @@
     ],
     [
       "Kahe Teun Le Saagar Sharni, Paao Nirbhay Vaasaa Ri || 4 ||"
-    ],
-    [
-      "Gddh"
     ]
   ],
   "alternateSpellings": [
@@ -111,5 +96,5 @@
   "overallOrder": 858,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 453",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

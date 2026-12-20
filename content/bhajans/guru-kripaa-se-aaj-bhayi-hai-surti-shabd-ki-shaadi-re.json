@@ -29,11 +29,11 @@
     {
       "verseNumber": 2,
       "lines": [
-        "शब्द पती से सुरति दुलहनी, मिल गई छोड़ उपाधी रे ॥ डे ॥",
+        "शब्द पती से सुरति दुलहनी, मिल गई छोड़ उपाधी रे ॥३ ॥",
         "प्राणायाम की डोली चढ़कर, नगर चले निज आदी रे ॥४ ॥"
       ],
       "romanLines": [
-        "Shabd Pati Se Surti Dulhani, Mil Gai Chhor Upaadhi Re || De ||",
+        "Shabd Pati Se Surti Dulahni, Mil Gai Chhor Upaadhi Re || 3 ||",
         "Praanaayaam Ki Doli Charhkar, Nagar Chale Nij Aadi Re || 4 ||"
       ]
     },
@@ -43,16 +43,7 @@
         "कहे टेऊँ कुल कारज होया, छूटी वाद विवादी रे ॥५ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Kul Kaaraj Hoyaa, Chhuti Vaad Vivaadi Re || 5 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "गदर"
-      ],
-      "romanLines": [
-        "Gadar"
+        "Kahe Teun Kul Kaaraj Hoyaa, Chhooti Vaad Vivaadi Re || 5 ||"
       ]
     }
   ],
@@ -62,14 +53,11 @@
       "रिल मिल सखियां मंगल गावे, रोम रोम अहलादी रे ॥२ ॥"
     ],
     [
-      "शब्द पती से सुरति दुलहनी, मिल गई छोड़ उपाधी रे ॥ डे ॥",
+      "शब्द पती से सुरति दुलहनी, मिल गई छोड़ उपाधी रे ॥३ ॥",
       "प्राणायाम की डोली चढ़कर, नगर चले निज आदी रे ॥४ ॥"
     ],
     [
       "कहे टेऊँ कुल कारज होया, छूटी वाद विवादी रे ॥५ ॥"
-    ],
-    [
-      "गदर"
     ]
   ],
   "romanLyrics": [
@@ -78,14 +66,11 @@
       "Ril Mil Sakhiyaan Mangal Gaave, Rom Rom Ahlaadi Re || 2 ||"
     ],
     [
-      "Shabd Pati Se Surti Dulhani, Mil Gai Chhor Upaadhi Re || De ||",
+      "Shabd Pati Se Surti Dulahni, Mil Gai Chhor Upaadhi Re || 3 ||",
       "Praanaayaam Ki Doli Charhkar, Nagar Chale Nij Aadi Re || 4 ||"
     ],
     [
-      "Kahe Teun Kul Kaaraj Hoyaa, Chhuti Vaad Vivaadi Re || 5 ||"
-    ],
-    [
-      "Gadar"
+      "Kahe Teun Kul Kaaraj Hoyaa, Chhooti Vaad Vivaadi Re || 5 ||"
     ]
   ],
   "alternateSpellings": [
@@ -104,5 +89,5 @@
   "overallOrder": 849,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 450",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

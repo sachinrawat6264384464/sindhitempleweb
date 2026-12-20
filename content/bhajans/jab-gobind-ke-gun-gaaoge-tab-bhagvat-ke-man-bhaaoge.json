@@ -25,7 +25,7 @@
       ],
       "romanLines": [
         "Jo Raam Naam Gun Gaataa Hai, So Bhav Saagar Tar Jaataa Hai.",
-        "Jab Lagan Hari Se Laaoge, Tab Jivan Saphal Banaa Oge || 1 ||"
+        "Jab Lagan Hari Se Laaoge, Tab Jeevan Saphal Banaa Oge || 1 ||"
       ]
     },
     {
@@ -36,7 +36,7 @@
       ],
       "romanLines": [
         "Jo Ahnish Raam Ko Rattaa Hai, Vo Jam Ki Phaasi Kattaa Hai.",
-        "Jab Hari Men Surti Samaaoge, Tab Sakle Paap Mitaa Oge || 2 ||"
+        "Jab Hari Mein Surti Samaaoge, Tab Sakle Paap Mitaa Oge || 2 ||"
       ]
     },
     {
@@ -46,7 +46,7 @@
         "जब परमेश्वर को ध्याओगे, तब सर्व सुखों को पाओगे ॥३ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Jo Hari Japtaa Hai, So Tin Taap Nahin Taptaa Hai.",
+        "Kahe Teun Jo Hari Japtaa Hai, So Teen Taap Nahin Taptaa Hai.",
         "Jab Parmeshvar Ko Dhyaaoge, Tab Sarv Sukhon Ko Paaoge || 3 ||"
       ]
     }
@@ -68,14 +68,14 @@
   "romanLyrics": [
     [
       "Jo Raam Naam Gun Gaataa Hai, So Bhav Saagar Tar Jaataa Hai.",
-      "Jab Lagan Hari Se Laaoge, Tab Jivan Saphal Banaa Oge || 1 ||"
+      "Jab Lagan Hari Se Laaoge, Tab Jeevan Saphal Banaa Oge || 1 ||"
     ],
     [
       "Jo Ahnish Raam Ko Rattaa Hai, Vo Jam Ki Phaasi Kattaa Hai.",
-      "Jab Hari Men Surti Samaaoge, Tab Sakle Paap Mitaa Oge || 2 ||"
+      "Jab Hari Mein Surti Samaaoge, Tab Sakle Paap Mitaa Oge || 2 ||"
     ],
     [
-      "Kahe Teun Jo Hari Japtaa Hai, So Tin Taap Nahin Taptaa Hai.",
+      "Kahe Teun Jo Hari Japtaa Hai, So Teen Taap Nahin Taptaa Hai.",
       "Jab Parmeshvar Ko Dhyaaoge, Tab Sarv Sukhon Ko Paaoge || 3 ||"
     ]
   ],
@@ -95,5 +95,5 @@
   "overallOrder": 696,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 370",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

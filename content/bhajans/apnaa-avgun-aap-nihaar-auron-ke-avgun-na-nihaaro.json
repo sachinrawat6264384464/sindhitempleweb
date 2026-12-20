@@ -23,7 +23,7 @@
       ],
       "romanLines": [
         "Avgun Drishti Jab Tak Hove, Gyaan Drishti Naa Tab Tak Hove.",
-        "Man Men Ye Hi Baat Vichaar, Bhul Na Kiske Aib Nikaaro || 1 ||"
+        "Man Mein Ye Hi Baat Vichaar, Bhool Na Kiske Aib Nikaaro || 1 ||"
       ]
     },
     {
@@ -33,8 +33,8 @@
         "भूण्ड मैल का करे अहार, भंवर सुगन्धि का करत अहारो ॥२ ॥"
       ],
       "romanLines": [
-        "Avgun Ko Dekhat Aajnyaani, Gun Ko Dekhat Gurumukh Jnyaani.",
-        "Bhund Mail Kaa Kare Ahaar, Bhanvar Sugandhi Kaa Karat Ahaaro || 2 ||"
+        "Avgun Ko Dekhat Aagyaani, Gun Ko Dekhat Gurumukh Gyaani.",
+        "Bhoond Mail Kaa Kare Ahaar, Bhanvar Sugandhi Kaa Karat Ahaaro || 2 ||"
       ]
     },
     {
@@ -44,28 +44,19 @@
         "दृढ़ भाव ये मन में धार, दर्पन दोष न दोष तुम्हारो ॥३ ॥"
       ],
       "romanLines": [
-        "Darpan Men Karhen Mukh Jaisaa, Disat Hai Apnaa Mukh Taisaa.",
-        "Drirh Bhaav Ye Man Men Dhaar, Darpan Dosh Na Dosh Tumhaaro || 3 ||"
+        "Darpan Mein Karhen Mukh Jaisaa, Deesat Hai Apnaa Mukh Taisaa.",
+        "Drirh Bhaav Ye Man Mein Dhaar, Darpan Dosh Na Dosh Tumhaaro || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ सत्‌ वचन सुनीजे, अवगुन को तज गुन को लीजे ।",
+        "कहे टेऊँ सत् वचन सुनीजे, अवगुन को तज गुन को लीजे ।",
         "ऐसे कहते वेद पुकार, गुण ग्राही का होय उद्धारो ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Sat‌ Vachan Sunije, Avgun Ko Taj Gun Ko Lije.",
+        "Kahe Teun Sat Vachan Suneeje, Avgun Ko Taj Gun Ko Leeje.",
         "Aise Kahte Ved Pukaar, Gun Graahi Kaa Hoy Uddhaaro || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ग्रह"
-      ],
-      "romanLines": [
-        "Grah"
       ]
     }
   ],
@@ -83,32 +74,26 @@
       "दृढ़ भाव ये मन में धार, दर्पन दोष न दोष तुम्हारो ॥३ ॥"
     ],
     [
-      "कहे टेऊँ सत्‌ वचन सुनीजे, अवगुन को तज गुन को लीजे ।",
+      "कहे टेऊँ सत् वचन सुनीजे, अवगुन को तज गुन को लीजे ।",
       "ऐसे कहते वेद पुकार, गुण ग्राही का होय उद्धारो ॥४ ॥"
-    ],
-    [
-      "ग्रह"
     ]
   ],
   "romanLyrics": [
     [
       "Avgun Drishti Jab Tak Hove, Gyaan Drishti Naa Tab Tak Hove.",
-      "Man Men Ye Hi Baat Vichaar, Bhul Na Kiske Aib Nikaaro || 1 ||"
+      "Man Mein Ye Hi Baat Vichaar, Bhool Na Kiske Aib Nikaaro || 1 ||"
     ],
     [
-      "Avgun Ko Dekhat Aajnyaani, Gun Ko Dekhat Gurumukh Jnyaani.",
-      "Bhund Mail Kaa Kare Ahaar, Bhanvar Sugandhi Kaa Karat Ahaaro || 2 ||"
+      "Avgun Ko Dekhat Aagyaani, Gun Ko Dekhat Gurumukh Gyaani.",
+      "Bhoond Mail Kaa Kare Ahaar, Bhanvar Sugandhi Kaa Karat Ahaaro || 2 ||"
     ],
     [
-      "Darpan Men Karhen Mukh Jaisaa, Disat Hai Apnaa Mukh Taisaa.",
-      "Drirh Bhaav Ye Man Men Dhaar, Darpan Dosh Na Dosh Tumhaaro || 3 ||"
+      "Darpan Mein Karhen Mukh Jaisaa, Deesat Hai Apnaa Mukh Taisaa.",
+      "Drirh Bhaav Ye Man Mein Dhaar, Darpan Dosh Na Dosh Tumhaaro || 3 ||"
     ],
     [
-      "Kahe Teun Sat‌ Vachan Sunije, Avgun Ko Taj Gun Ko Lije.",
+      "Kahe Teun Sat Vachan Suneeje, Avgun Ko Taj Gun Ko Leeje.",
       "Aise Kahte Ved Pukaar, Gun Graahi Kaa Hoy Uddhaaro || 4 ||"
-    ],
-    [
-      "Grah"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 872,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 460",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

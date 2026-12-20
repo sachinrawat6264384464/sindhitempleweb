@@ -21,11 +21,11 @@
       "verseNumber": 1,
       "lines": [
         "अस्ति भाति जो प्रिय स्वरूपा नाम रूप आधारा ।",
-        "सत्चित्‌ आनन्द अखण्ड अनादी अनुभव रूप अपारा ॥१ ॥"
+        "सत्चित् आनन्द अखण्ड अनादी अनुभव रूप अपारा ॥१ ॥"
       ],
       "romanLines": [
-        "Asti Bhaati Jo Priy Svarupaa Naam Rup Aadhaaraa.",
-        "Satchit‌ Aanand Akhand Anaadi Anubhav Rup Apaaraa || 1 ||"
+        "Asti Bhaati Jo Priy Svaroopaa Naam Roop Aadhaaraa.",
+        "Satchit Aanand Akhand Anaadi Anubhav Roop Apaaraa || 1 ||"
       ]
     },
     {
@@ -43,11 +43,11 @@
       "verseNumber": 3,
       "lines": [
         "ब्रह्मा विष्णू आदिक देवा जांको करत जुहारा ।",
-        "जिसकी महिमा मुनिवर गाके पावत कबहूँ न पारा ॥३े ॥ ।"
+        "जिसकी महिमा मुनिवर गाके पावत कबहूँ न पारा ॥३ ॥"
       ],
       "romanLines": [
         "Brahmaa Vishnu Aadik Devaa Jaanko Karat Juhaaraa.",
-        "Jiski Mahimaa Munivar Gaake Paavat Kabhun Na Paaraa || 3E ||"
+        "Jiski Mahimaa Munivar Gaake Paavat Kabhoon Na Paaraa || 3 ||"
       ]
     },
     {
@@ -57,7 +57,7 @@
         "कहे टेऊँ जिसके प्रकाशे प्रकाशत संसारा ॥४ ॥"
       ],
       "romanLines": [
-        "Jaanki Jyoti Nishdin Jagti Atishay Kar Ujiyaaraa.",
+        "Jaanki Jyoti Nishdin Jagati Atishay Kar Ujiyaaraa.",
         "Kahe Teun Jiske Prakaashe Prakaashat Sansaaraa || 4 ||"
       ]
     }
@@ -65,7 +65,7 @@
   "lyrics": [
     [
       "अस्ति भाति जो प्रिय स्वरूपा नाम रूप आधारा ।",
-      "सत्चित्‌ आनन्द अखण्ड अनादी अनुभव रूप अपारा ॥१ ॥"
+      "सत्चित् आनन्द अखण्ड अनादी अनुभव रूप अपारा ॥१ ॥"
     ],
     [
       "आना जाना जिसमें नाहीं जन्म न मरन विकारा ।",
@@ -73,7 +73,7 @@
     ],
     [
       "ब्रह्मा विष्णू आदिक देवा जांको करत जुहारा ।",
-      "जिसकी महिमा मुनिवर गाके पावत कबहूँ न पारा ॥३े ॥ ।"
+      "जिसकी महिमा मुनिवर गाके पावत कबहूँ न पारा ॥३ ॥"
     ],
     [
       "जांकी ज्योती निशदिन जगती अतिशय कर उजियारा ।",
@@ -82,8 +82,8 @@
   ],
   "romanLyrics": [
     [
-      "Asti Bhaati Jo Priy Svarupaa Naam Rup Aadhaaraa.",
-      "Satchit‌ Aanand Akhand Anaadi Anubhav Rup Apaaraa || 1 ||"
+      "Asti Bhaati Jo Priy Svaroopaa Naam Roop Aadhaaraa.",
+      "Satchit Aanand Akhand Anaadi Anubhav Roop Apaaraa || 1 ||"
     ],
     [
       "Aanaa Jaanaa Jismen Naahin Janm Na Maran Vikaaraa.",
@@ -91,10 +91,10 @@
     ],
     [
       "Brahmaa Vishnu Aadik Devaa Jaanko Karat Juhaaraa.",
-      "Jiski Mahimaa Munivar Gaake Paavat Kabhun Na Paaraa || 3E ||"
+      "Jiski Mahimaa Munivar Gaake Paavat Kabhoon Na Paaraa || 3 ||"
     ],
     [
-      "Jaanki Jyoti Nishdin Jagti Atishay Kar Ujiyaaraa.",
+      "Jaanki Jyoti Nishdin Jagati Atishay Kar Ujiyaaraa.",
       "Kahe Teun Jiske Prakaashe Prakaashat Sansaaraa || 4 ||"
     ]
   ],
@@ -114,5 +114,5 @@
   "overallOrder": 472,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 265",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,99 @@
+{
+  "id": "bhajan-0202",
+  "slug": "jagat-mein-keenaa-nahin-upkaar",
+  "categoryId": "raag-tori",
+  "categoryName": "राग तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "जगत में कीना नहिं उपकार",
+  "romanTitle": "Jagat Mein Keenaa Nahin Upkaar",
+  "firstLine": "Jagat Mein Keenaa Nahin Upkaar.",
+  "heading": "।। राग टोड़ी भजन ।। १० ।। २०२।॥।",
+  "tek": [
+    "जगत में कीना नहिं उपकार ।",
+    "निशदिन पेट भरन हित तुमने कर्म किये बदकार ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Jagat Mein Keenaa Nahin Upkaar.",
+    "Nishdin Pet Bharan Hit Tumne Karm Kiye Badkaar (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "आसा तृष्णा के वश होके कीने पाप अपार ।",
+        "नेक कर्म तुम एक न कीना पड़ा लोभ के लार ॥१ ॥"
+      ],
+      "romanLines": [
+        "Aasaa Trishnaa Ke Vash Hoke Keene Paap Apaar.",
+        "Nek Karm Tum Ek Na Keenaa Paraa Lobh Ke Laar || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मानुष तन दुर्लभ यह तुमने दिया भोग में डार ।",
+        "दीन जनों को सुख ना दीया तांते तोहि धिक्कार ॥२ ॥"
+      ],
+      "romanLines": [
+        "Maanush Tan Durlabh Yah Tumne Diyaa Bhog Mein Daar.",
+        "Deen Janon Ko Sukh Naa Diyaa Taante Tohi Dhikkaar || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दया धर्म बिन तेरा जीवन सारा है बेकार ।",
+        "कहे टेऊँ अब भी कछु करले जांते होय उद्धार ॥३ ॥"
+      ],
+      "romanLines": [
+        "Dayaa Dharm Bin Teraa Jeevan Saaraa Hai Bekaar.",
+        "Kahe Teun Ab Bhi Kachhu Karle Jaante Hoy Uddhaar || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आसा तृष्णा के वश होके कीने पाप अपार ।",
+      "नेक कर्म तुम एक न कीना पड़ा लोभ के लार ॥१ ॥"
+    ],
+    [
+      "मानुष तन दुर्लभ यह तुमने दिया भोग में डार ।",
+      "दीन जनों को सुख ना दीया तांते तोहि धिक्कार ॥२ ॥"
+    ],
+    [
+      "दया धर्म बिन तेरा जीवन सारा है बेकार ।",
+      "कहे टेऊँ अब भी कछु करले जांते होय उद्धार ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aasaa Trishnaa Ke Vash Hoke Keene Paap Apaar.",
+      "Nek Karm Tum Ek Na Keenaa Paraa Lobh Ke Laar || 1 ||"
+    ],
+    [
+      "Maanush Tan Durlabh Yah Tumne Diyaa Bhog Mein Daar.",
+      "Deen Janon Ko Sukh Naa Diyaa Taante Tohi Dhikkaar || 2 ||"
+    ],
+    [
+      "Dayaa Dharm Bin Teraa Jeevan Saaraa Hai Bekaar.",
+      "Kahe Teun Ab Bhi Kachhu Karle Jaante Hoy Uddhaar || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "जगत में कीना नहिं उपकार",
+    "Jagat Mein Keenaa Nahin Upkaar",
+    "राग तोड़ी भजन 10",
+    "Raag Tori Bhajan 10"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tori",
+    "bhajan"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 202,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 129",
+  "updatedAt": "2026-12-20"
+}

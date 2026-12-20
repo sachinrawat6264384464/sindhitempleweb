@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Sunle Prabhu Pyaare, Yah Hai Vinay Hamaari.",
-    "Dhar Naath Haath Mujh Par, Main Hun Sharan Tumhaari (Tek)."
+    "Dhar Naath Haath Mujh Par, Main Hoon Sharan Tumhaari (Tek)."
   ],
   "verses": [
     {
@@ -35,7 +35,7 @@
         "होगा उधार कैसे, चिन्ता मुझे है भारी ॥२ ॥"
       ],
       "romanLines": [
-        "Taakat Nahin Hai Tan Men, Nahin Bhaav Bhakti Man Men.",
+        "Taakat Nahin Hai Tan Mein, Nahin Bhaav Bhakti Man Mein.",
         "Hogaa Udhaar Kaise, Chintaa Mujhe Hai Bhaari || 2 ||"
       ]
     },
@@ -46,8 +46,8 @@
         "कीना न शुभ कर्म को , वृथा उम्र गुज़ारी ॥३ ॥"
       ],
       "romanLines": [
-        "Bachpan Gayaa Khelan Men, Yauvan Vishay Rasan Men.",
-        "Kinaa Na Shubh Karm Ko, Vrithaa Umr Guzaari || 3 ||"
+        "Bachpan Gayaa Khelan Mein, Yauvan Vishay Rasan Mein.",
+        "Keenaa Na Shubh Karm Ko, Vrithaa Umr Guzaari || 3 ||"
       ]
     },
     {
@@ -86,12 +86,12 @@
       "Karle Tu Paar Saagar, Pakre Bhujaa Bihaari || 1 ||"
     ],
     [
-      "Taakat Nahin Hai Tan Men, Nahin Bhaav Bhakti Man Men.",
+      "Taakat Nahin Hai Tan Mein, Nahin Bhaav Bhakti Man Mein.",
       "Hogaa Udhaar Kaise, Chintaa Mujhe Hai Bhaari || 2 ||"
     ],
     [
-      "Bachpan Gayaa Khelan Men, Yauvan Vishay Rasan Men.",
-      "Kinaa Na Shubh Karm Ko, Vrithaa Umr Guzaari || 3 ||"
+      "Bachpan Gayaa Khelan Mein, Yauvan Vishay Rasan Mein.",
+      "Keenaa Na Shubh Karm Ko, Vrithaa Umr Guzaari || 3 ||"
     ],
     [
       "Bahu Patit Tum Udhaare, Avgun Nahin Nihaare.",
@@ -114,5 +114,5 @@
   "overallOrder": 392,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 230",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

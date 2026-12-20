@@ -25,7 +25,7 @@
       ],
       "romanLines": [
         "Dayaa Ko Dhaaro Praani, Kshamaa Ki Raakho Khaani.",
-        "Bolo Nit Mithi Baani, De Naa Gaariyaan || 1 ||"
+        "Bolo Nit Meethi Baani, De Naa Gaariyaan || 1 ||"
       ]
     },
     {
@@ -35,8 +35,8 @@
         "कीजे नित पर के कामा, परम उदारियां ॥२ ॥"
       ],
       "romanLines": [
-        "Levo Tum Hari Kaa Naamaa, Devo Dinon Ko Daamaa.",
-        "Kije Nit Par Ke Kaamaa, Param Udaariyaan || 2 ||"
+        "Levo Tum Hari Kaa Naamaa, Devo Deenon Ko Daamaa.",
+        "Keeje Nit Par Ke Kaamaa, Param Udaariyaan || 2 ||"
       ]
     },
     {
@@ -47,7 +47,7 @@
       ],
       "romanLines": [
         "Bhramon Ki Matki Phoro, Bhogon Se Man Ko Moro.",
-        "Santon Se Jiu Joro, Taje Jag Yaariyaan || 3 ||"
+        "Santon Se Jeeu Joro, Taje Jag Yaariyaan || 3 ||"
       ]
     },
     {
@@ -58,7 +58,7 @@
       ],
       "romanLines": [
         "Aashaa Chintaa Ko Tyaago, Tore Trishnaa Ko Taago.",
-        "Kahe Teun Jaldi Jaago, Nind Se Pyaariyaan || 4 ||"
+        "Kahe Teun Jaldi Jaago, Neend Se Pyaariyaan || 4 ||"
       ]
     }
   ],
@@ -83,19 +83,19 @@
   "romanLyrics": [
     [
       "Dayaa Ko Dhaaro Praani, Kshamaa Ki Raakho Khaani.",
-      "Bolo Nit Mithi Baani, De Naa Gaariyaan || 1 ||"
+      "Bolo Nit Meethi Baani, De Naa Gaariyaan || 1 ||"
     ],
     [
-      "Levo Tum Hari Kaa Naamaa, Devo Dinon Ko Daamaa.",
-      "Kije Nit Par Ke Kaamaa, Param Udaariyaan || 2 ||"
+      "Levo Tum Hari Kaa Naamaa, Devo Deenon Ko Daamaa.",
+      "Keeje Nit Par Ke Kaamaa, Param Udaariyaan || 2 ||"
     ],
     [
       "Bhramon Ki Matki Phoro, Bhogon Se Man Ko Moro.",
-      "Santon Se Jiu Joro, Taje Jag Yaariyaan || 3 ||"
+      "Santon Se Jeeu Joro, Taje Jag Yaariyaan || 3 ||"
     ],
     [
       "Aashaa Chintaa Ko Tyaago, Tore Trishnaa Ko Taago.",
-      "Kahe Teun Jaldi Jaago, Nind Se Pyaariyaan || 4 ||"
+      "Kahe Teun Jaldi Jaago, Neend Se Pyaariyaan || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 236,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 147",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

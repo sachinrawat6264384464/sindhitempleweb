@@ -4,15 +4,15 @@
   "categoryId": "raag-jog",
   "categoryName": "राग जोग",
   "romanCategoryName": "Raag Jog",
-  "title": "सद्‌गुरु ये मुझ भेद बताओ, जन से माया क्यों लड़ती",
-  "romanTitle": "Sad‌Guru Ye Mujh Bhed Bataao, Jan Se Maayaa Kyon Larti",
-  "firstLine": "Sad‌Guru Ye Mujh Bhed Bataao, Jan Se Maayaa Kyon Larti (Tek).",
+  "title": "सद्गुरु ये मुझ भेद बताओ, जन से माया क्यों लड़ती",
+  "romanTitle": "Sadguru Ye Mujh Bhed Bataao, Jan Se Maayaa Kyon Larti",
+  "firstLine": "Sadguru Ye Mujh Bhed Bataao, Jan Se Maayaa Kyon Larti (Tek).",
   "heading": "।। राग जोग भजन ।। र४ ।। ८५४।॥",
   "tek": [
-    "सद्‌गुरु ये मुझ भेद बताओ, जन से माया क्यों लड़ती ॥ टेक ॥"
+    "सद्गुरु ये मुझ भेद बताओ, जन से माया क्यों लड़ती ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sad‌Guru Ye Mujh Bhed Bataao, Jan Se Maayaa Kyon Larti (Tek)."
+    "Sadguru Ye Mujh Bhed Bataao, Jan Se Maayaa Kyon Larti (Tek)."
   ],
   "verses": [
     {
@@ -39,7 +39,7 @@
         "हाथ पकड़ हरि खींचे जनको, पीछे माया जा पड़ती ॥३ ॥"
       ],
       "romanLines": [
-        "Haath Pakar Hari Khinche Janko, Pichhe Maayaa Jaa Parti || 3 ||"
+        "Haath Pakar Hari Kheenche Janko, Peechhe Maayaa Jaa Parti || 3 ||"
       ]
     },
     {
@@ -59,15 +59,6 @@
       "romanLines": [
         "Kahe Teun Hari Raakhaa Jan Kaa, Maayaa Tihan Sevaa Karti || 5 ||"
       ]
-    },
-    {
-      "verseNumber": 6,
-      "lines": [
-        "गदर"
-      ],
-      "romanLines": [
-        "Gadar"
-      ]
     }
   ],
   "lyrics": [
@@ -85,9 +76,6 @@
     ],
     [
       "कहे टेऊँ हरि राखा जन का, माया तिहं सेवा करती ॥५ ॥"
-    ],
-    [
-      "गदर"
     ]
   ],
   "romanLyrics": [
@@ -98,21 +86,18 @@
       "Aur Mujhe Shankaa Hai Manmen, Aakhir Kiski Ho Charhti || 2 ||"
     ],
     [
-      "Haath Pakar Hari Khinche Janko, Pichhe Maayaa Jaa Parti || 3 ||"
+      "Haath Pakar Hari Kheenche Janko, Peechhe Maayaa Jaa Parti || 3 ||"
     ],
     [
       "Hari Kripaa Se Daasi Bankar, Harijan Ke Pag Sir Dharti || 4 ||"
     ],
     [
       "Kahe Teun Hari Raakhaa Jan Kaa, Maayaa Tihan Sevaa Karti || 5 ||"
-    ],
-    [
-      "Gadar"
     ]
   ],
   "alternateSpellings": [
-    "सद्‌गुरु ये मुझ भेद बताओ, जन से माया क्यों लड़ती",
-    "Sad‌Guru Ye Mujh Bhed Bataao, Jan Se Maayaa Kyon Larti",
+    "सद्गुरु ये मुझ भेद बताओ, जन से माया क्यों लड़ती",
+    "Sadguru Ye Mujh Bhed Bataao, Jan Se Maayaa Kyon Larti",
     "राग जोग भजन 24",
     "Raag Jog Bhajan 24"
   ],
@@ -126,5 +111,5 @@
   "overallOrder": 852,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 451",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

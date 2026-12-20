@@ -1,0 +1,101 @@
+{
+  "id": "bhajan-0383",
+  "slug": "saajan-sukh-hai-raam-bhajan-mein",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "साजन सुख है राम भजन में,",
+  "romanTitle": "Saajan Sukh Hai Raam Bhajan Mein,",
+  "firstLine": "Saajan Sukh Hai Raam Bhajan Mein,",
+  "heading": "।। राग तिलंग भजन ।। २० ।। ३८४।।",
+  "tek": [
+    "साजन सुख है राम भजन में,",
+    "ना सुख सुन्दर मन्दिरों माहीं, ना सुख त्रिया पुत्रों माहीं ।",
+    "ना सुख माया मित्रों माहीं, ना सुख राग रतन में ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Saajan Sukh Hai Raam Bhajan Mein,",
+    "Naa Sukh Sundar Mandiron Maahin, Naa Sukh Triyaa Putron Maahin.",
+    "Naa Sukh Maayaa Mitron Maahin, Naa Sukh Raag Ratan Mein (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ना सुख शाहन शाही अन्दर, ना सुख मान बड़ाई अन्दर ।",
+        "ना सुख पढ़न पढ़ाई अन्दर, ना सुख देस रटन में ॥१ ॥"
+      ],
+      "romanLines": [
+        "Naa Sukh Shaahan Shaahi Andar, Naa Sukh Maan Baraai Andar.",
+        "Naa Sukh Parhan Parhaai Andar, Naa Sukh Des Ratan Mein || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ब्रह्मा विष्णू शंकर लोका, तामें रंचक सुख न विलोका ।",
+        "तीन भवन में भरिया शोका , ना सुख चिरजीवन में ॥२ ॥"
+      ],
+      "romanLines": [
+        "Brahmaa Vishnu Shankar Lokaa, Taamen Ranchak Sukh Na Vilokaa.",
+        "Teen Bhavan Mein Bhariyaa Shokaa, Naa Sukh Chirjeevan Mein || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सर्व त्याग गुरु शरणी आवे, मन थिर कर जो हरि गुन गावे ।",
+        "कहे टेऊँ सो सुख को पावे, पढ़ देखो वेदन में ॥३ ॥"
+      ],
+      "romanLines": [
+        "Sarv Tyaag Guru Sharni Aave, Man Thir Kar Jo Hari Gun Gaave.",
+        "Kahe Teun So Sukh Ko Paave, Parh Dekho Vedan Mein || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "ना सुख शाहन शाही अन्दर, ना सुख मान बड़ाई अन्दर ।",
+      "ना सुख पढ़न पढ़ाई अन्दर, ना सुख देस रटन में ॥१ ॥"
+    ],
+    [
+      "ब्रह्मा विष्णू शंकर लोका, तामें रंचक सुख न विलोका ।",
+      "तीन भवन में भरिया शोका , ना सुख चिरजीवन में ॥२ ॥"
+    ],
+    [
+      "सर्व त्याग गुरु शरणी आवे, मन थिर कर जो हरि गुन गावे ।",
+      "कहे टेऊँ सो सुख को पावे, पढ़ देखो वेदन में ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Naa Sukh Shaahan Shaahi Andar, Naa Sukh Maan Baraai Andar.",
+      "Naa Sukh Parhan Parhaai Andar, Naa Sukh Des Ratan Mein || 1 ||"
+    ],
+    [
+      "Brahmaa Vishnu Shankar Lokaa, Taamen Ranchak Sukh Na Vilokaa.",
+      "Teen Bhavan Mein Bhariyaa Shokaa, Naa Sukh Chirjeevan Mein || 2 ||"
+    ],
+    [
+      "Sarv Tyaag Guru Sharni Aave, Man Thir Kar Jo Hari Gun Gaave.",
+      "Kahe Teun So Sukh Ko Paave, Parh Dekho Vedan Mein || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "साजन सुख है राम भजन में,",
+    "Saajan Sukh Hai Raam Bhajan Mein,",
+    "राग तिलंग भजन 20",
+    "Raag Tilang Bhajan 20"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 20,
+  "overallOrder": 383,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 225",
+  "updatedAt": "2026-12-20"
+}

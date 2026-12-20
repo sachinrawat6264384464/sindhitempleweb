@@ -22,20 +22,18 @@
         "त्यों कर हरि अनुराग ॥१ ॥"
       ],
       "romanLines": [
-        "Karmi Jyon Karmani Men Jaage, Dharmi Dharm Dharan Men Jaage.",
+        "Karmi Jyon Karmani Mein Jaage, Dharmi Dharm Dharan Mein Jaage.",
         "Tyon Kar Hari Anuraag || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "गर्",
         "भोगी ज्यों भोगनि में जागे, जोगी जोग करन में जागे ।",
         "त्यों हरि के पद लाग ॥२ ॥"
       ],
       "romanLines": [
-        "Gar",
-        "Bhogi Jyon Bhogni Men Jaage, Jogi Jog Karan Men Jaage.",
+        "Bhogi Jyon Bhogni Mein Jaage, Jogi Jog Karan Mein Jaage.",
         "Tyon Hari Ke Pad Laag || 2 ||"
       ]
     },
@@ -46,7 +44,7 @@
         "त्यों हरि सुमरन जाग ॥३ ॥"
       ],
       "romanLines": [
-        "Saadhak Jyon Saadhan Men Jaage, Paathak Paath Parhan Men Jaage.",
+        "Saadhak Jyon Saadhan Mein Jaage, Paathak Paath Parhan Mein Jaage.",
         "Tyon Hari Sumran Jaag || 3 ||"
       ]
     },
@@ -57,7 +55,7 @@
         "खोलो अपना भाग ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Taj Nind Avidyaa, Dhaaro Hriday Aatm Vidyaa.",
+        "Kahe Teun Taj Neend Avidyaa, Dhaaro Hriday Aatm Vidyaa.",
         "Kholo Apnaa Bhaag || 4 ||"
       ]
     }
@@ -68,7 +66,6 @@
       "त्यों कर हरि अनुराग ॥१ ॥"
     ],
     [
-      "गर्",
       "भोगी ज्यों भोगनि में जागे, जोगी जोग करन में जागे ।",
       "त्यों हरि के पद लाग ॥२ ॥"
     ],
@@ -83,20 +80,19 @@
   ],
   "romanLyrics": [
     [
-      "Karmi Jyon Karmani Men Jaage, Dharmi Dharm Dharan Men Jaage.",
+      "Karmi Jyon Karmani Mein Jaage, Dharmi Dharm Dharan Mein Jaage.",
       "Tyon Kar Hari Anuraag || 1 ||"
     ],
     [
-      "Gar",
-      "Bhogi Jyon Bhogni Men Jaage, Jogi Jog Karan Men Jaage.",
+      "Bhogi Jyon Bhogni Mein Jaage, Jogi Jog Karan Mein Jaage.",
       "Tyon Hari Ke Pad Laag || 2 ||"
     ],
     [
-      "Saadhak Jyon Saadhan Men Jaage, Paathak Paath Parhan Men Jaage.",
+      "Saadhak Jyon Saadhan Mein Jaage, Paathak Paath Parhan Mein Jaage.",
       "Tyon Hari Sumran Jaag || 3 ||"
     ],
     [
-      "Kahe Teun Taj Nind Avidyaa, Dhaaro Hriday Aatm Vidyaa.",
+      "Kahe Teun Taj Neend Avidyaa, Dhaaro Hriday Aatm Vidyaa.",
       "Kholo Apnaa Bhaag || 4 ||"
     ]
   ],
@@ -116,5 +112,5 @@
   "overallOrder": 88,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 69",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

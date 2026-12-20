@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0743",
+  "slug": "toonhin-tu-toonhin-tu-toonhin-tu-toonhin-tu",
+  "categoryId": "raag-pilaa",
+  "categoryName": "राग पीला",
+  "romanCategoryName": "Raag Pilaa",
+  "title": "तूंहीं तूं, तूंहीं तूं, तूंहीं तूं, तूंहीं तूं",
+  "romanTitle": "Toonhin Tu, Toonhin Tu, Toonhin Tu, Toonhin Tu",
+  "firstLine": "Toonhin Tu, Toonhin Tu, Toonhin Tu, Toonhin Tu (Tek).",
+  "heading": "।। राग पीला भजन ।। २३ ।। ७४५।।",
+  "tek": [
+    "तूंहीं तूं, तूंहीं तूं, तूंहीं तूं, तूंहीं तूं ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Toonhin Tu, Toonhin Tu, Toonhin Tu, Toonhin Tu (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "तूंहीं अलख पुरुष अविनासी है, तूंहीं चेतन आनन्द रासी है ।",
+        "तूंहीं निज महिमा में वासी है ॥१ ॥"
+      ],
+      "romanLines": [
+        "Toonhin Alakh Purush Avinaasi Hai, Toonhin Chetan Aanand Raasi Hai.",
+        "Toonhin Nij Mahimaa Mein Vaasi Hai || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तूंहीं अक्षर ॐकार हरी, तूंहीं निर्गुण निरआकार हरी ।",
+        "तूंहीं सगुण रूप साकार हरी ॥२ ॥"
+      ],
+      "romanLines": [
+        "Toonhin Akshar Omkaar Hari, Toonhin Nirgun Niraakaar Hari.",
+        "Toonhin Sagun Roop Saakaar Hari || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "तूंहीं विष्णू अज त्रिपुरारी है, तूंहीं रामचन्द्र अवतारी है ।",
+        "तूंहीं नरसिंह कृष्ण मुरारी है ॥३ ॥"
+      ],
+      "romanLines": [
+        "Toonhin Vishnu Aj Tripuraari Hai, Toonhin Raamchandra Avtaari Hai.",
+        "Toonhin Narsinh Krishna Muraari Hai || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "तूंहीं कहे टेऊँ कर्तार सदा, तूंहीं साक्षी सर्व आधार सदा ।",
+        "तूंहीं अनुभव रूप अपार सदा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Toonhin Kahe Teun Kartaar Sadaa, Toonhin Saakshi Sarv Aadhaar Sadaa.",
+        "Toonhin Anubhav Roop Apaar Sadaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "तूंहीं अलख पुरुष अविनासी है, तूंहीं चेतन आनन्द रासी है ।",
+      "तूंहीं निज महिमा में वासी है ॥१ ॥"
+    ],
+    [
+      "तूंहीं अक्षर ॐकार हरी, तूंहीं निर्गुण निरआकार हरी ।",
+      "तूंहीं सगुण रूप साकार हरी ॥२ ॥"
+    ],
+    [
+      "तूंहीं विष्णू अज त्रिपुरारी है, तूंहीं रामचन्द्र अवतारी है ।",
+      "तूंहीं नरसिंह कृष्ण मुरारी है ॥३ ॥"
+    ],
+    [
+      "तूंहीं कहे टेऊँ कर्तार सदा, तूंहीं साक्षी सर्व आधार सदा ।",
+      "तूंहीं अनुभव रूप अपार सदा ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Toonhin Alakh Purush Avinaasi Hai, Toonhin Chetan Aanand Raasi Hai.",
+      "Toonhin Nij Mahimaa Mein Vaasi Hai || 1 ||"
+    ],
+    [
+      "Toonhin Akshar Omkaar Hari, Toonhin Nirgun Niraakaar Hari.",
+      "Toonhin Sagun Roop Saakaar Hari || 2 ||"
+    ],
+    [
+      "Toonhin Vishnu Aj Tripuraari Hai, Toonhin Raamchandra Avtaari Hai.",
+      "Toonhin Narsinh Krishna Muraari Hai || 3 ||"
+    ],
+    [
+      "Toonhin Kahe Teun Kartaar Sadaa, Toonhin Saakshi Sarv Aadhaar Sadaa.",
+      "Toonhin Anubhav Roop Apaar Sadaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "तूंहीं तूं, तूंहीं तूं, तूंहीं तूं, तूंहीं तूं",
+    "Toonhin Tu, Toonhin Tu, Toonhin Tu, Toonhin Tu",
+    "राग पीला भजन 22",
+    "Raag Pilaa Bhajan 22"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pilaa",
+    "bhajan"
+  ],
+  "displayOrder": 22,
+  "overallOrder": 743,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 394",
+  "updatedAt": "2026-12-20"
+}

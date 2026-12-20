@@ -1,0 +1,99 @@
+{
+  "id": "bhajan-0806",
+  "slug": "deenaa-deenaa-mainnoon-guru-prem-pyaalaa",
+  "categoryId": "raag-pilaa",
+  "categoryName": "राग पीला",
+  "romanCategoryName": "Raag Pilaa",
+  "title": "दीना दीना मैंनूं गुरु प्रेम प्याला,",
+  "romanTitle": "Deenaa Deenaa Mainnoon Guru Prem Pyaalaa,",
+  "firstLine": "Deenaa Deenaa Mainnoon Guru Prem Pyaalaa,",
+  "heading": "।। राग पीला भजन ।। ८६ ।। ८०८॥।",
+  "tek": [
+    "दीना दीना मैंनूं गुरु प्रेम प्याला,",
+    "प्रेम प्याला देके किया मतिवाला रे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Deenaa Deenaa Mainnoon Guru Prem Pyaalaa,",
+    "Prem Pyaalaa Deke Kiyaa Mativaalaa Re (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ले यकतारा हरि गुन गाऊँ, अपने रांवल को मैं राऊँ ।",
+        "और न भावे मोहि जग जंजाला रे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Le Yaktaaraa Hari Gun Gaaun, Apne Raanval Ko Main Raaun.",
+        "Aur Na Bhaave Mohi Jag Janjaalaa Re || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भेष फकीरी सिर पर धारे, ढूंढूं साजन बन बन प्यारे ।",
+        "तीन लजा का मैं तोड़कर ताला रे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Bhesh Phakeeri Sir Par Dhaare, Dhoondhoon Saajan Ban Ban Pyaare.",
+        "Teen Lajaa Kaa Main Torkar Taalaa Re || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ मम तड़फत जीया, कब पाऊँगा प्रीतम पीया ।",
+        "नस नस में लागा नेह निराला रे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Mam Tarphat Jiyaa, Kab Paaungaa Preetam Piyaa.",
+        "Nas Nas Mein Laagaa Neh Niraalaa Re || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "ले यकतारा हरि गुन गाऊँ, अपने रांवल को मैं राऊँ ।",
+      "और न भावे मोहि जग जंजाला रे ॥१ ॥"
+    ],
+    [
+      "भेष फकीरी सिर पर धारे, ढूंढूं साजन बन बन प्यारे ।",
+      "तीन लजा का मैं तोड़कर ताला रे ॥२ ॥"
+    ],
+    [
+      "कहे टेऊँ मम तड़फत जीया, कब पाऊँगा प्रीतम पीया ।",
+      "नस नस में लागा नेह निराला रे ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Le Yaktaaraa Hari Gun Gaaun, Apne Raanval Ko Main Raaun.",
+      "Aur Na Bhaave Mohi Jag Janjaalaa Re || 1 ||"
+    ],
+    [
+      "Bhesh Phakeeri Sir Par Dhaare, Dhoondhoon Saajan Ban Ban Pyaare.",
+      "Teen Lajaa Kaa Main Torkar Taalaa Re || 2 ||"
+    ],
+    [
+      "Kahe Teun Mam Tarphat Jiyaa, Kab Paaungaa Preetam Piyaa.",
+      "Nas Nas Mein Laagaa Neh Niraalaa Re || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "दीना दीना मैंनूं गुरु प्रेम प्याला,",
+    "Deenaa Deenaa Mainnoon Guru Prem Pyaalaa,",
+    "राग पीला भजन 85",
+    "Raag Pilaa Bhajan 85"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pilaa",
+    "bhajan"
+  ],
+  "displayOrder": 85,
+  "overallOrder": 806,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 428",
+  "updatedAt": "2026-12-20"
+}

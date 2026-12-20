@@ -24,7 +24,7 @@
       ],
       "romanLines": [
         "Prabhu Tujhko Laage Jei Sant Pyaare.",
-        "Ved Shaastr Puraan Jinke Git Uchchaare.",
+        "Ved Shaastra Puraan Jinke Geet Uchchaare.",
         "Aise Sant Janon Kaa Mujhse Mel Milaao || 1 ||"
       ]
     },
@@ -37,23 +37,21 @@
       ],
       "romanLines": [
         "Prabhu Teri Yaad Rahe Teraa Chintan Ho.",
-        "Mahimaa Teri Suntaa Rahun Teraa Darshan Ho.",
+        "Mahimaa Teri Suntaa Rahoon Teraa Darshan Ho.",
         "Shvaas Shvaas Se Apnaa Prabhu Naam Japaao || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "ठ्ठ",
         "मुमोझ्षिनि को मोक्ष दीजे ज्ञान ज्ञानियों को ।",
         "कर्म दीजे कर्मिनि को पुनि ध्यान ध्यानियों को ।",
         "मेरी तो हरि निज चरणों में प्रीति बढ़ा ओ ॥३ ॥"
       ],
       "romanLines": [
-        "Thth",
-        "Mumojhshini Ko Moksh Dije Gyaan Jnyaaniyon Ko.",
-        "Karm Dije Karmini Ko Puni Dhyaan Dhyaaniyon Ko.",
-        "Meri To Hari Nij Charnon Men Priti Barhaa O || 3 ||"
+        "Mumojhshini Ko Moksh Deeje Gyaan Gyaaniyon Ko.",
+        "Karm Deeje Karmini Ko Puni Dhyaan Dhyaaniyon Ko.",
+        "Meri To Hari Nij Charnon Mein Preeti Barhaa O || 3 ||"
       ]
     },
     {
@@ -65,7 +63,7 @@
       ],
       "romanLines": [
         "Karm Karaao Mujhse So Jo Bhaave Aapko.",
-        "Rahe Na Mere Jivan Men Kuchh Ansh Paap Ko.",
+        "Rahe Na Mere Jeevan Mein Kuchh Ansh Paap Ko.",
         "Kahe Teun Hari Avgun Mete Kanth Lagaao || 4 ||"
       ]
     }
@@ -82,7 +80,6 @@
       "श्वास श्वास से अपना प्रभू नाम जपाओ ॥२ ॥"
     ],
     [
-      "ठ्ठ",
       "मुमोझ्षिनि को मोक्ष दीजे ज्ञान ज्ञानियों को ।",
       "कर्म दीजे कर्मिनि को पुनि ध्यान ध्यानियों को ।",
       "मेरी तो हरि निज चरणों में प्रीति बढ़ा ओ ॥३ ॥"
@@ -96,23 +93,22 @@
   "romanLyrics": [
     [
       "Prabhu Tujhko Laage Jei Sant Pyaare.",
-      "Ved Shaastr Puraan Jinke Git Uchchaare.",
+      "Ved Shaastra Puraan Jinke Geet Uchchaare.",
       "Aise Sant Janon Kaa Mujhse Mel Milaao || 1 ||"
     ],
     [
       "Prabhu Teri Yaad Rahe Teraa Chintan Ho.",
-      "Mahimaa Teri Suntaa Rahun Teraa Darshan Ho.",
+      "Mahimaa Teri Suntaa Rahoon Teraa Darshan Ho.",
       "Shvaas Shvaas Se Apnaa Prabhu Naam Japaao || 2 ||"
     ],
     [
-      "Thth",
-      "Mumojhshini Ko Moksh Dije Gyaan Jnyaaniyon Ko.",
-      "Karm Dije Karmini Ko Puni Dhyaan Dhyaaniyon Ko.",
-      "Meri To Hari Nij Charnon Men Priti Barhaa O || 3 ||"
+      "Mumojhshini Ko Moksh Deeje Gyaan Gyaaniyon Ko.",
+      "Karm Deeje Karmini Ko Puni Dhyaan Dhyaaniyon Ko.",
+      "Meri To Hari Nij Charnon Mein Preeti Barhaa O || 3 ||"
     ],
     [
       "Karm Karaao Mujhse So Jo Bhaave Aapko.",
-      "Rahe Na Mere Jivan Men Kuchh Ansh Paap Ko.",
+      "Rahe Na Mere Jeevan Mein Kuchh Ansh Paap Ko.",
       "Kahe Teun Hari Avgun Mete Kanth Lagaao || 4 ||"
     ]
   ],
@@ -132,5 +128,5 @@
   "overallOrder": 157,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 107",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0592",
+  "slug": "pooran-sadguru-mohi-pilaai-bhar-kar-prem-pyaali-re",
+  "categoryId": "raag-purab",
+  "categoryName": "राग पूरब",
+  "romanCategoryName": "Raag Purab",
+  "title": "पूरण सद्गुरु मोहि पिलाई, भर कर प्रेम प्याली रे",
+  "romanTitle": "Pooran Sadguru Mohi Pilaai, Bhar Kar Prem Pyaali Re",
+  "firstLine": "Pooran Sadguru Mohi Pilaai, Bhar Kar Prem Pyaali Re (Tek).",
+  "heading": "।। राग पूरब भजन ।। २ ।। ५९३।।",
+  "tek": [
+    "पूरण सद्गुरु मोहि पिलाई, भर कर प्रेम प्याली रे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Pooran Sadguru Mohi Pilaai, Bhar Kar Prem Pyaali Re (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पीवत नाम नशा मोहि चढ़िया, खुल गई दिल की ताली रे ।4 ॥१ ॥"
+      ],
+      "romanLines": [
+        "Peevat Naam Nashaa Mohi Charhiyaa, Khul Gai Dil Ki Taali Re.4 || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ऊज्ञा अनुभव भानु अन्दर में, मिट गई अविद्या काली रे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Oogyaa Anubhav Bhaanu Andar Mein, Mit Gai Avidyaa Kaali Re || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "तन मन धन की सुधि सब भूली , देख लाल की लाली रे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Tan Man Dhan Ki Sudhi Sab Bhooli, Dekh Laal Ki Laali Re || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुरु कृपा करके, काटी जम की जाली रे ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Guru Kripaa Karke, Kaati Jam Ki Jaali Re || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पीवत नाम नशा मोहि चढ़िया, खुल गई दिल की ताली रे ।4 ॥१ ॥"
+    ],
+    [
+      "ऊज्ञा अनुभव भानु अन्दर में, मिट गई अविद्या काली रे ॥२ ॥"
+    ],
+    [
+      "तन मन धन की सुधि सब भूली , देख लाल की लाली रे ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ गुरु कृपा करके, काटी जम की जाली रे ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Peevat Naam Nashaa Mohi Charhiyaa, Khul Gai Dil Ki Taali Re.4 || 1 ||"
+    ],
+    [
+      "Oogyaa Anubhav Bhaanu Andar Mein, Mit Gai Avidyaa Kaali Re || 2 ||"
+    ],
+    [
+      "Tan Man Dhan Ki Sudhi Sab Bhooli, Dekh Laal Ki Laali Re || 3 ||"
+    ],
+    [
+      "Kahe Teun Guru Kripaa Karke, Kaati Jam Ki Jaali Re || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "पूरण सद्गुरु मोहि पिलाई, भर कर प्रेम प्याली रे",
+    "Pooran Sadguru Mohi Pilaai, Bhar Kar Prem Pyaali Re",
+    "राग पूरब भजन 2",
+    "Raag Purab Bhajan 2"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-purab",
+    "bhajan"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 592,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 322",
+  "updatedAt": "2026-12-20"
+}

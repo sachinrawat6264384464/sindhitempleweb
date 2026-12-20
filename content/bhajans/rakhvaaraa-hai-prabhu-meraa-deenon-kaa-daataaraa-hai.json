@@ -1,0 +1,97 @@
+{
+  "id": "bhajan-0292",
+  "slug": "rakhvaaraa-hai-prabhu-meraa-deenon-kaa-daataaraa-hai",
+  "categoryId": "raag-bhairvi",
+  "categoryName": "राग भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "रखवारा है, प्रभू मेरा दीनों का दातारा है",
+  "romanTitle": "Rakhvaaraa Hai, Prabhu Meraa Deenon Kaa Daataaraa Hai",
+  "firstLine": "Rakhvaaraa Hai, Prabhu Meraa Deenon Kaa Daataaraa Hai (Tek).",
+  "heading": "।। राग भैरवी भजन ।। ७७ ।। २९२।।",
+  "tek": [
+    "रखवारा है, प्रभू मेरा दीनों का दातारा है ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Rakhvaaraa Hai, Prabhu Meraa Deenon Kaa Daataaraa Hai (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दुख दूर करे, सब पाप हरे, जो मन में हरि का ध्यान धरे ।",
+        "ऐसा योग क्षेम अरु मोक्ष का भण्डारा है ॥१ ॥"
+      ],
+      "romanLines": [
+        "Dukh Door Kare, Sab Paap Hare, Jo Man Mein Hari Kaa Dhyaan Dhare.",
+        "Aisaa Yog Kshem Aru Moksh Kaa Bhandaaraa Hai || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दे शान्त सुमति, गुण ज्ञान शक्ति, जो राखे मन में भाव भक्ति ।",
+        "वो शरनि आये को निर्भय करने हारा है ॥२ ॥"
+      ],
+      "romanLines": [
+        "De Shaant Sumati, Gun Gyaan Shakti, Jo Raakhe Man Mein Bhaav Bhakti.",
+        "Vo Sharni Aaye Ko Nirbhay Karne Haaraa Hai || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "धन धान देत, सुख शान देत, अरु सर्व पदार्थ दान देत ।",
+        "कहे टेऊँ बह सर्व जगत आधारा है ॥३ ॥"
+      ],
+      "romanLines": [
+        "Dhan Dhaan Det, Sukh Shaan Det, Aru Sarv Padaarth Daan Det.",
+        "Kahe Teun Bah Sarv Jagat Aadhaaraa Hai || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दुख दूर करे, सब पाप हरे, जो मन में हरि का ध्यान धरे ।",
+      "ऐसा योग क्षेम अरु मोक्ष का भण्डारा है ॥१ ॥"
+    ],
+    [
+      "दे शान्त सुमति, गुण ज्ञान शक्ति, जो राखे मन में भाव भक्ति ।",
+      "वो शरनि आये को निर्भय करने हारा है ॥२ ॥"
+    ],
+    [
+      "धन धान देत, सुख शान देत, अरु सर्व पदार्थ दान देत ।",
+      "कहे टेऊँ बह सर्व जगत आधारा है ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dukh Door Kare, Sab Paap Hare, Jo Man Mein Hari Kaa Dhyaan Dhare.",
+      "Aisaa Yog Kshem Aru Moksh Kaa Bhandaaraa Hai || 1 ||"
+    ],
+    [
+      "De Shaant Sumati, Gun Gyaan Shakti, Jo Raakhe Man Mein Bhaav Bhakti.",
+      "Vo Sharni Aaye Ko Nirbhay Karne Haaraa Hai || 2 ||"
+    ],
+    [
+      "Dhan Dhaan Det, Sukh Shaan Det, Aru Sarv Padaarth Daan Det.",
+      "Kahe Teun Bah Sarv Jagat Aadhaaraa Hai || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "रखवारा है, प्रभू मेरा दीनों का दातारा है",
+    "Rakhvaaraa Hai, Prabhu Meraa Deenon Kaa Daataaraa Hai",
+    "राग भैरवी भजन 77",
+    "Raag Bhairvi Bhajan 77"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-bhairvi",
+    "bhajan"
+  ],
+  "displayOrder": 77,
+  "overallOrder": 292,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 177",
+  "updatedAt": "2026-12-20"
+}

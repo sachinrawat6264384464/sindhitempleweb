@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0092",
+  "slug": "taj-jhoothaa-tan-ahankaaraa-tu-aatm-roop-udaaraa",
+  "categoryId": "raag-aasaa",
+  "categoryName": "राग आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "तज झूठा तन अहंकारा, तूं आत्म रूप उदारा",
+  "romanTitle": "Taj Jhoothaa Tan Ahankaaraa, Tu Aatm Roop Udaaraa",
+  "firstLine": "Taj Jhoothaa Tan Ahankaaraa, Tu Aatm Roop Udaaraa (Tek).",
+  "heading": "।। राग आसा भजन ।। ३० ।। ९२।।",
+  "tek": [
+    "तज झूठा तन अहंकारा, तूं आत्म रूप उदारा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Taj Jhoothaa Tan Ahankaaraa, Tu Aatm Roop Udaaraa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जड़ चेतन मय सृष्टी सारी, माया जड़ दुख रूप असारी ।",
+        "तूं चेतन जाननहारा ॥१ ॥"
+      ],
+      "romanLines": [
+        "Jar Chetan May Srishti Saari, Maayaa Jar Dukh Roop Asaari.",
+        "Tu Chetan Jaananhaaraa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जन्म मरण है इस तन केरा, तन से सम्बन्ध नहीं कछु तेरा ।",
+        "तूं अजर अमर अविकारा ॥२ ॥"
+      ],
+      "romanLines": [
+        "Janm Maran Hai Is Tan Keraa, Tan Se Sambandh Nahin Kachhu Teraa.",
+        "Tu Ajar Amar Avikaaraa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कर्ता भोक्ता आना जाना, अन्तःकरण के जान सुजाना ।",
+        "तूं अक्रिय अचल अपारा ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kartaa Bhoktaa Aanaa Jaanaa, Antahkaran Ke Jaan Sujaanaa.",
+        "Tu Akriy Achal Apaaraa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "भूख प्यास है धर्म प्रान के, टेऊँ हर्ष शोक है मन के ।",
+        "तूं साक्षी सब से न्यारा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Bhookh Pyaas Hai Dharm Praan Ke, Teun Harsh Shok Hai Man Ke.",
+        "Tu Saakshi Sab Se Nyaaraa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जड़ चेतन मय सृष्टी सारी, माया जड़ दुख रूप असारी ।",
+      "तूं चेतन जाननहारा ॥१ ॥"
+    ],
+    [
+      "जन्म मरण है इस तन केरा, तन से सम्बन्ध नहीं कछु तेरा ।",
+      "तूं अजर अमर अविकारा ॥२ ॥"
+    ],
+    [
+      "कर्ता भोक्ता आना जाना, अन्तःकरण के जान सुजाना ।",
+      "तूं अक्रिय अचल अपारा ॥३ ॥"
+    ],
+    [
+      "भूख प्यास है धर्म प्रान के, टेऊँ हर्ष शोक है मन के ।",
+      "तूं साक्षी सब से न्यारा ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jar Chetan May Srishti Saari, Maayaa Jar Dukh Roop Asaari.",
+      "Tu Chetan Jaananhaaraa || 1 ||"
+    ],
+    [
+      "Janm Maran Hai Is Tan Keraa, Tan Se Sambandh Nahin Kachhu Teraa.",
+      "Tu Ajar Amar Avikaaraa || 2 ||"
+    ],
+    [
+      "Kartaa Bhoktaa Aanaa Jaanaa, Antahkaran Ke Jaan Sujaanaa.",
+      "Tu Akriy Achal Apaaraa || 3 ||"
+    ],
+    [
+      "Bhookh Pyaas Hai Dharm Praan Ke, Teun Harsh Shok Hai Man Ke.",
+      "Tu Saakshi Sab Se Nyaaraa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "तज झूठा तन अहंकारा, तूं आत्म रूप उदारा",
+    "Taj Jhoothaa Tan Ahankaaraa, Tu Aatm Roop Udaaraa",
+    "राग आसा भजन 30",
+    "Raag Aasaa Bhajan 30"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-aasaa",
+    "bhajan"
+  ],
+  "displayOrder": 30,
+  "overallOrder": 92,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 71",
+  "updatedAt": "2026-12-20"
+}

@@ -22,7 +22,7 @@
         "किया राज तख़त पर वास रे ॥१ ॥"
       ],
       "romanLines": [
-        "Raaj Kaamnaa Man Men Dhaare, Raam Sharan Sugriv Sidhaare.",
+        "Raaj Kaamnaa Man Mein Dhaare, Raam Sharan Sugreev Sidhaare.",
         "Kiyaa Raaj Takhat Par Vaas Re || 1 ||"
       ]
     },
@@ -33,7 +33,7 @@
         "किया वैकुण्ठ माहिं निवास रे ॥२ ॥"
       ],
       "romanLines": [
-        "Shabri Ne Man Priti Barhaai, Dekh Raam Ko Ati Harshaai.",
+        "Shabri Ne Man Preeti Barhaai, Dekh Raam Ko Ati Harshaai.",
         "Kiyaa Vaikunth Maahin Nivaas Re || 2 ||"
       ]
     },
@@ -44,8 +44,8 @@
         "भयी पूर्ण तांकी प्यास रे ॥३ ॥"
       ],
       "romanLines": [
-        "Bhakt Vibhishan Prem Lagaaye, Sharan Raam Ki Veg Sidhaaye.",
-        "Bhayi Purn Taanki Pyaas Re || 3 ||"
+        "Bhakt Vibheeshan Prem Lagaaye, Sharan Raam Ki Veg Sidhaaye.",
+        "Bhayi Poorn Taanki Pyaas Re || 3 ||"
       ]
     },
     {
@@ -55,7 +55,7 @@
         "यह साखी है इतिहास रे ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Jis Jaisi Pyaasaa, Raam Kare Tis Purn Aasaa.",
+        "Kahe Teun Jis Jaisi Pyaasaa, Raam Kare Tis Poorn Aasaa.",
         "Yah Saakhi Hai Itihaas Re || 4 ||"
       ]
     }
@@ -80,19 +80,19 @@
   ],
   "romanLyrics": [
     [
-      "Raaj Kaamnaa Man Men Dhaare, Raam Sharan Sugriv Sidhaare.",
+      "Raaj Kaamnaa Man Mein Dhaare, Raam Sharan Sugreev Sidhaare.",
       "Kiyaa Raaj Takhat Par Vaas Re || 1 ||"
     ],
     [
-      "Shabri Ne Man Priti Barhaai, Dekh Raam Ko Ati Harshaai.",
+      "Shabri Ne Man Preeti Barhaai, Dekh Raam Ko Ati Harshaai.",
       "Kiyaa Vaikunth Maahin Nivaas Re || 2 ||"
     ],
     [
-      "Bhakt Vibhishan Prem Lagaaye, Sharan Raam Ki Veg Sidhaaye.",
-      "Bhayi Purn Taanki Pyaas Re || 3 ||"
+      "Bhakt Vibheeshan Prem Lagaaye, Sharan Raam Ki Veg Sidhaaye.",
+      "Bhayi Poorn Taanki Pyaas Re || 3 ||"
     ],
     [
-      "Kahe Teun Jis Jaisi Pyaasaa, Raam Kare Tis Purn Aasaa.",
+      "Kahe Teun Jis Jaisi Pyaasaa, Raam Kare Tis Poorn Aasaa.",
       "Yah Saakhi Hai Itihaas Re || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 298,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 179",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -1,0 +1,102 @@
+{
+  "id": "bhajan-0900",
+  "slug": "ooth-musaaphir-kyon-tum-soyaa",
+  "categoryId": "raag-jog",
+  "categoryName": "राग जोग",
+  "romanCategoryName": "Raag Jog",
+  "title": "ऊठ मुसाफिर क्यों तुम सोया,",
+  "romanTitle": "Ooth Musaaphir Kyon Tum Soyaa,",
+  "firstLine": "Ooth Musaaphir Kyon Tum Soyaa,",
+  "heading": "।। राग जोग भजन ।। ७२ ।। ९०२ ॥।",
+  "tek": [
+    "ऊठ मुसाफिर क्यों तुम सोया,",
+    "जागन का यह अवसर होया ॥ टेक ॥ ।"
+  ],
+  "romanTek": [
+    "Ooth Musaaphir Kyon Tum Soyaa,",
+    "Jaagan Kaa Yah Avsar Hoyaa || Tek ||"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "लाख चौरासी जोणिनि सोके , दुख पाए तुम बहुता रोया ॥१ ॥"
+      ],
+      "romanLines": [
+        "Laakh Chauraasi Jonini Soke, Dukh Paae Tum Bahutaa Royaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मानुष तन शुभ अवसर माहीं , शुभ कर्मों का बीज न बोया ॥२ ॥"
+      ],
+      "romanLines": [
+        "Maanush Tan Shubh Avsar Maahin, Shubh Karmon Kaa Beej Na Boyaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "झूठ कपट प्रपंच करन में, श्वास अमोलक वृथा खोया ॥३ ॥"
+      ],
+      "romanLines": [
+        "Jhooth Kapat Prapanch Karan Mein, Shvaas Amolak Vrithaa Khoyaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ तुम गफ्लत करके, अपना आत्मराम न जोया ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Tum Gaphlat Karke, Apnaa Aatmaraam Na Joyaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "लाख चौरासी जोणिनि सोके , दुख पाए तुम बहुता रोया ॥१ ॥"
+    ],
+    [
+      "मानुष तन शुभ अवसर माहीं , शुभ कर्मों का बीज न बोया ॥२ ॥"
+    ],
+    [
+      "झूठ कपट प्रपंच करन में, श्वास अमोलक वृथा खोया ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ तुम गफ्लत करके, अपना आत्मराम न जोया ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Laakh Chauraasi Jonini Soke, Dukh Paae Tum Bahutaa Royaa || 1 ||"
+    ],
+    [
+      "Maanush Tan Shubh Avsar Maahin, Shubh Karmon Kaa Beej Na Boyaa || 2 ||"
+    ],
+    [
+      "Jhooth Kapat Prapanch Karan Mein, Shvaas Amolak Vrithaa Khoyaa || 3 ||"
+    ],
+    [
+      "Kahe Teun Tum Gaphlat Karke, Apnaa Aatmaraam Na Joyaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "ऊठ मुसाफिर क्यों तुम सोया,",
+    "Ooth Musaaphir Kyon Tum Soyaa,",
+    "राग जोग भजन 72",
+    "Raag Jog Bhajan 72"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-jog",
+    "bhajan"
+  ],
+  "displayOrder": 72,
+  "overallOrder": 900,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 475",
+  "updatedAt": "2026-12-20"
+}

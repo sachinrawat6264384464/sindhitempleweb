@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0062",
+  "slug": "door-desh-hai-jaanaa-tujhko-ooth-musaaphir-karo-tayaari",
+  "categoryId": "raag-prabhaati",
+  "categoryName": "राग प्रभाती",
+  "romanCategoryName": "Raag Prabhaati",
+  "title": "दूर देश है जाना तुझको, ऊठ मुसाफिर करो तयारी",
+  "romanTitle": "Door Desh Hai Jaanaa Tujhko, Ooth Musaaphir Karo Tayaari",
+  "firstLine": "Door Desh Hai Jaanaa Tujhko, Ooth Musaaphir Karo Tayaari (Tek).",
+  "heading": "।। राग प्रभाती भजन ।। ३० ।। ६२।।",
+  "tek": [
+    "दूर देश है जाना तुझको, ऊठ मुसाफिर करो तयारी ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Door Desh Hai Jaanaa Tujhko, Ooth Musaaphir Karo Tayaari (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "साथी तेरे गये सवेरे, लागी तुमको निद्रा प्यारी ॥१ ॥"
+      ],
+      "romanLines": [
+        "Saathi Tere Gaye Savere, Laagi Tumko Nidraa Pyaari || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "गाफ़िल गफ्लत कर ना इतनी , मंज़िल है अति दूर तुम्हारी ॥२ ॥"
+      ],
+      "romanLines": [
+        "Gaafil Gaphlat Kar Naa Itni, Manzil Hai Ati Door Tumhaari || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जागी अपना समर सम्भालो , अबहीं तुम करके हुशियारी ॥३ ॥"
+      ],
+      "romanLines": [
+        "Jaagi Apnaa Samar Sambhaalo, Abhin Tum Karke Hushiyaari || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सब सन्त पुकारे, फेर न मिल हैं ऐसी वारी ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Sab Sant Pukaare, Pher Na Mil Hain Aisi Vaari || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साथी तेरे गये सवेरे, लागी तुमको निद्रा प्यारी ॥१ ॥"
+    ],
+    [
+      "गाफ़िल गफ्लत कर ना इतनी , मंज़िल है अति दूर तुम्हारी ॥२ ॥"
+    ],
+    [
+      "जागी अपना समर सम्भालो , अबहीं तुम करके हुशियारी ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ सब सन्त पुकारे, फेर न मिल हैं ऐसी वारी ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saathi Tere Gaye Savere, Laagi Tumko Nidraa Pyaari || 1 ||"
+    ],
+    [
+      "Gaafil Gaphlat Kar Naa Itni, Manzil Hai Ati Door Tumhaari || 2 ||"
+    ],
+    [
+      "Jaagi Apnaa Samar Sambhaalo, Abhin Tum Karke Hushiyaari || 3 ||"
+    ],
+    [
+      "Kahe Teun Sab Sant Pukaare, Pher Na Mil Hain Aisi Vaari || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "दूर देश है जाना तुझको, ऊठ मुसाफिर करो तयारी",
+    "Door Desh Hai Jaanaa Tujhko, Ooth Musaaphir Karo Tayaari",
+    "राग प्रभाती भजन 30",
+    "Raag Prabhaati Bhajan 30"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-prabhaati",
+    "bhajan"
+  ],
+  "displayOrder": 30,
+  "overallOrder": 62,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 56",
+  "updatedAt": "2026-12-20"
+}

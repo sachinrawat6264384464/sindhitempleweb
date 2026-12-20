@@ -21,11 +21,11 @@
       "verseNumber": 1,
       "lines": [
         "मैं हूं पतित क्रोधी कामी, तुम गुरु पूरण पावन स्वामी ।",
-        "पाप मेरे परिहारो ॥8 ॥"
+        "पाप मेरे परिहारो ॥१ ॥"
       ],
       "romanLines": [
-        "Main Hun Patit Krodhi Kaami, Tum Guru Puran Paavan Svaami.",
-        "Paap Mere Parihaaro || 8 ||"
+        "Main Hoon Patit Krodhi Kaami, Tum Guru Pooran Paavan Svaami.",
+        "Paap Mere Parihaaro || 1 ||"
       ]
     },
     {
@@ -35,7 +35,7 @@
         "भवसागर से तारो ॥२ ॥"
       ],
       "romanLines": [
-        "Dubat Hun Main Bhavsindhu Maahin, Tum Guru Kevat Pakre Baahin.",
+        "Doobat Hoon Main Bhavsindhu Maahin, Tum Guru Kevat Pakre Baahin.",
         "Bhavsaagar Se Taaro || 2 ||"
       ]
     },
@@ -46,35 +46,26 @@
         "सगले दूख निवारो ॥३ ॥"
       ],
       "romanLines": [
-        "Main Bhogon Kar Hun Ati Rogi, Tumho Rog Rahit Guru Jogi.",
+        "Main Bhogon Kar Hoon Ati Rogi, Tumho Rog Rahit Guru Jogi.",
         "Sagle Dukh Nivaaro || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ मैं जीव अज्ञानी, तुम हो सद्‌गुरु ब्रह्म ज्ञानी ।",
+        "कहे टेऊँ मैं जीव अज्ञानी, तुम हो सद्गुरु ब्रह्म ज्ञानी ।",
         "दे ब्रह्म बोध उद्धारो ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Main Jiv Ajnyaani, Tum Ho Sad‌Guru Brahm Jnyaani.",
+        "Kahe Teun Main Jeev Agyaani, Tum Ho Sadguru Brahm Gyaani.",
         "De Brahm Bodh Uddhaaro || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द्द्"
-      ],
-      "romanLines": [
-        "Dd"
       ]
     }
   ],
   "lyrics": [
     [
       "मैं हूं पतित क्रोधी कामी, तुम गुरु पूरण पावन स्वामी ।",
-      "पाप मेरे परिहारो ॥8 ॥"
+      "पाप मेरे परिहारो ॥१ ॥"
     ],
     [
       "डूबत हूं मैं भवसिन्धु माहीं, तुम गुरु केवट पकड़े बाहीं ।",
@@ -85,32 +76,26 @@
       "सगले दूख निवारो ॥३ ॥"
     ],
     [
-      "कहे टेऊँ मैं जीव अज्ञानी, तुम हो सद्‌गुरु ब्रह्म ज्ञानी ।",
+      "कहे टेऊँ मैं जीव अज्ञानी, तुम हो सद्गुरु ब्रह्म ज्ञानी ।",
       "दे ब्रह्म बोध उद्धारो ॥४ ॥"
-    ],
-    [
-      "द्द्"
     ]
   ],
   "romanLyrics": [
     [
-      "Main Hun Patit Krodhi Kaami, Tum Guru Puran Paavan Svaami.",
-      "Paap Mere Parihaaro || 8 ||"
+      "Main Hoon Patit Krodhi Kaami, Tum Guru Pooran Paavan Svaami.",
+      "Paap Mere Parihaaro || 1 ||"
     ],
     [
-      "Dubat Hun Main Bhavsindhu Maahin, Tum Guru Kevat Pakre Baahin.",
+      "Doobat Hoon Main Bhavsindhu Maahin, Tum Guru Kevat Pakre Baahin.",
       "Bhavsaagar Se Taaro || 2 ||"
     ],
     [
-      "Main Bhogon Kar Hun Ati Rogi, Tumho Rog Rahit Guru Jogi.",
+      "Main Bhogon Kar Hoon Ati Rogi, Tumho Rog Rahit Guru Jogi.",
       "Sagle Dukh Nivaaro || 3 ||"
     ],
     [
-      "Kahe Teun Main Jiv Ajnyaani, Tum Ho Sad‌Guru Brahm Jnyaani.",
+      "Kahe Teun Main Jeev Agyaani, Tum Ho Sadguru Brahm Gyaani.",
       "De Brahm Bodh Uddhaaro || 4 ||"
-    ],
-    [
-      "Dd"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 650,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 347",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -22,8 +22,8 @@
         "रिलमिल गरजे बून्दें बरसे, दामिनि दमक बिराजे ॥१ ॥"
       ],
       "romanLines": [
-        "Indradeb Ki Aajnyaa Paakar, Jal Barsan Ko Aaye.",
-        "Rilmil Garje Bunden Barse, Daamini Damak Biraaje || 1 ||"
+        "Indradeb Ki Aagyaa Paakar, Jal Barsan Ko Aaye.",
+        "Rilmil Garje Boonden Barse, Daamini Damak Biraaje || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "जैसा भाव जिसी का होवे, तैसा ताहिं निवाजे ॥२ ॥"
       ],
       "romanLines": [
-        "Dharni Gir Taru Sip Sindhu Par, Baadal Nithin Barse.",
+        "Dharni Gir Taru Seep Sindhu Par, Baadal Nithin Barse.",
         "Jaisaa Bhaav Jisi Kaa Hove, Taisaa Taahin Nivaaje || 2 ||"
       ]
     },
@@ -44,8 +44,8 @@
         "इख मिठाई अहि में विष हो, नासे आक समाजे ॥३ ॥"
       ],
       "romanLines": [
-        "Mor Papihaa Mendhak Aadi, Dekh Badal Ko Harshe.",
-        "Ikh Mithaai Ahi Men Vish Ho, Naase Aak Samaaje || 3 ||"
+        "Mor Papeehaa Mendhak Aadi, Dekh Badal Ko Harshe.",
+        "Ikh Mithaai Ahi Mein Vish Ho, Naase Aak Samaaje || 3 ||"
       ]
     },
     {
@@ -57,15 +57,6 @@
       "romanLines": [
         "Kahe Teun Ghan Gagan Nivaasi, Nirveri Nishkaami.",
         "Hari Kripaa Se Darshan Dekar, Karhin Sarv Ke Kaaje || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ग््य्य"
-      ],
-      "romanLines": [
-        "Gyy"
       ]
     }
   ],
@@ -85,30 +76,24 @@
     [
       "कहे टेऊँ घन गगन निवासी, निर्वेरी निष्कामी ।",
       "हरि कृपा से दर्शन देकर, करहिं सर्व के काजे ॥४ ॥"
-    ],
-    [
-      "ग््य्य"
     ]
   ],
   "romanLyrics": [
     [
-      "Indradeb Ki Aajnyaa Paakar, Jal Barsan Ko Aaye.",
-      "Rilmil Garje Bunden Barse, Daamini Damak Biraaje || 1 ||"
+      "Indradeb Ki Aagyaa Paakar, Jal Barsan Ko Aaye.",
+      "Rilmil Garje Boonden Barse, Daamini Damak Biraaje || 1 ||"
     ],
     [
-      "Dharni Gir Taru Sip Sindhu Par, Baadal Nithin Barse.",
+      "Dharni Gir Taru Seep Sindhu Par, Baadal Nithin Barse.",
       "Jaisaa Bhaav Jisi Kaa Hove, Taisaa Taahin Nivaaje || 2 ||"
     ],
     [
-      "Mor Papihaa Mendhak Aadi, Dekh Badal Ko Harshe.",
-      "Ikh Mithaai Ahi Men Vish Ho, Naase Aak Samaaje || 3 ||"
+      "Mor Papeehaa Mendhak Aadi, Dekh Badal Ko Harshe.",
+      "Ikh Mithaai Ahi Mein Vish Ho, Naase Aak Samaaje || 3 ||"
     ],
     [
       "Kahe Teun Ghan Gagan Nivaasi, Nirveri Nishkaami.",
       "Hari Kripaa Se Darshan Dekar, Karhin Sarv Ke Kaaje || 4 ||"
-    ],
-    [
-      "Gyy"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 887,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 468",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

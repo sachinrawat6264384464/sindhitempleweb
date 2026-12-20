@@ -14,19 +14,19 @@
   ],
   "romanTek": [
     "Jaago Jaago Santon Ke Sang Se Jaago,",
-    "Apne Svarup Men Laago (Tek)."
+    "Apne Svaroop Mein Laago (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
         "मनुष जनम दुर्लभ संसारा, देवों को भी है यह प्यारा,",
-        "इसमें सुमरो सत्‌ करतारा, पावों पूरन मोक्ष द्वारा,",
+        "इसमें सुमरो सत् करतारा, पावों पूरन मोक्ष द्वारा,",
         "भोग विषय से तुम भागों ॥१ ॥"
       ],
       "romanLines": [
         "Manush Janam Durlabh Sansaaraa, Devon Ko Bhi Hai Yah Pyaaraa,",
-        "Ismen Sumro Sat‌ Kartaaraa, Paavon Puran Moksh Dvaaraa,",
+        "Ismen Sumro Sat Kartaaraa, Paavon Pooran Moksh Dvaaraa,",
         "Bhog Vishay Se Tum Bhaagon || 1 ||"
       ]
     },
@@ -38,7 +38,7 @@
         "अब तो अविद्या त्यागो ॥२ ॥"
       ],
       "romanLines": [
-        "Avidyaa Se Tum Gaaphil Hoyaa, Chauraasi Lakh Joni Men Soyaa,",
+        "Avidyaa Se Tum Gaaphil Hoyaa, Chauraasi Lakh Joni Mein Soyaa,",
         "Svaas Amolak Vrithaa Khoyaa, Ant Samay Tumne Bahu Royaa,",
         "Ab To Avidyaa Tyaago || 2 ||"
       ]
@@ -47,22 +47,20 @@
       "verseNumber": 3,
       "lines": [
         "अन्तर की अखियां तुम खोलो, देखो आतम राम अमोलो,",
-        "कहे टेऊँ ना मन को डोलो, सनतों से मिल शिवो१हम्‌ बोलो,",
-        "उर में धर अनुरागों ॥ ।डे ॥ ।",
-        "गर्ग"
+        "कहे टेऊँ ना मन को डोलो, सन्तों से मिल शिवोऽहम् बोलो,",
+        "उर में धर अनुरागों ॥३ ॥"
       ],
       "romanLines": [
         "Antar Ki Akhiyaan Tum Kholo, Dekho Aatam Raam Amolo,",
-        "Kahe Teun Naa Man Ko Dolo, Santon Se Mil Shivo1Ham‌ Bolo,",
-        "Ur Men Dhar Anuraagon || De ||",
-        "Garg"
+        "Kahe Teun Naa Man Ko Dolo, Santon Se Mil Shivoham Bolo,",
+        "Ur Mein Dhar Anuraagon || 3 ||"
       ]
     }
   ],
   "lyrics": [
     [
       "मनुष जनम दुर्लभ संसारा, देवों को भी है यह प्यारा,",
-      "इसमें सुमरो सत्‌ करतारा, पावों पूरन मोक्ष द्वारा,",
+      "इसमें सुमरो सत् करतारा, पावों पूरन मोक्ष द्वारा,",
       "भोग विषय से तुम भागों ॥१ ॥"
     ],
     [
@@ -72,27 +70,25 @@
     ],
     [
       "अन्तर की अखियां तुम खोलो, देखो आतम राम अमोलो,",
-      "कहे टेऊँ ना मन को डोलो, सनतों से मिल शिवो१हम्‌ बोलो,",
-      "उर में धर अनुरागों ॥ ।डे ॥ ।",
-      "गर्ग"
+      "कहे टेऊँ ना मन को डोलो, सन्तों से मिल शिवोऽहम् बोलो,",
+      "उर में धर अनुरागों ॥३ ॥"
     ]
   ],
   "romanLyrics": [
     [
       "Manush Janam Durlabh Sansaaraa, Devon Ko Bhi Hai Yah Pyaaraa,",
-      "Ismen Sumro Sat‌ Kartaaraa, Paavon Puran Moksh Dvaaraa,",
+      "Ismen Sumro Sat Kartaaraa, Paavon Pooran Moksh Dvaaraa,",
       "Bhog Vishay Se Tum Bhaagon || 1 ||"
     ],
     [
-      "Avidyaa Se Tum Gaaphil Hoyaa, Chauraasi Lakh Joni Men Soyaa,",
+      "Avidyaa Se Tum Gaaphil Hoyaa, Chauraasi Lakh Joni Mein Soyaa,",
       "Svaas Amolak Vrithaa Khoyaa, Ant Samay Tumne Bahu Royaa,",
       "Ab To Avidyaa Tyaago || 2 ||"
     ],
     [
       "Antar Ki Akhiyaan Tum Kholo, Dekho Aatam Raam Amolo,",
-      "Kahe Teun Naa Man Ko Dolo, Santon Se Mil Shivo1Ham‌ Bolo,",
-      "Ur Men Dhar Anuraagon || De ||",
-      "Garg"
+      "Kahe Teun Naa Man Ko Dolo, Santon Se Mil Shivoham Bolo,",
+      "Ur Mein Dhar Anuraagon || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -111,5 +107,5 @@
   "overallOrder": 822,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 436",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

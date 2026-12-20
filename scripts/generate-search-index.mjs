@@ -20,10 +20,10 @@ const index = [];
 
 for (const file of files) {
   const data = JSON.parse(fs.readFileSync(path.join(bhajansDir, file), "utf-8"));
-  const tekText = Array.isArray(data.tek) ? data.tek.join(" ") : "";
-  const rTekText = Array.isArray(data.romanTek) ? data.romanTek.join(" ") : "";
-  const lText = (tekText + " " + (Array.isArray(data.lyrics) ? data.lyrics.map((st) => st.join(" ")).join(" ") : "")).trim();
-  const rText = (rTekText + " " + (Array.isArray(data.romanLyrics) ? data.romanLyrics.map((st) => st.join(" ")).join(" ") : "")).trim();
+  const tekText = Array.isArray(data.tek) ? data.tek.join("\n") : "";
+  const rTekText = Array.isArray(data.romanTek) ? data.romanTek.join("\n") : "";
+  const lText = [tekText, Array.isArray(data.lyrics) ? data.lyrics.map((st) => st.join("\n")).join("\n") : ""].filter(Boolean).join("\n");
+  const rText = [rTekText, Array.isArray(data.romanLyrics) ? data.romanLyrics.map((st) => st.join("\n")).join("\n") : ""].filter(Boolean).join("\n");
 
   index.push({
     id: data.id,

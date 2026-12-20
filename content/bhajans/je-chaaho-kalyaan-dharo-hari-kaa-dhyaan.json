@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Je Chaaho Kalyaan, Dharo Hari Kaa Dhyaan,",
-    "Suno Suno Ai Sujaan, Prabhu Ko Bhulaanaa Mat Bhulke (Tek)."
+    "Suno Suno Ai Sujaan, Prabhu Ko Bhulaanaa Mat Bhoolke (Tek)."
   ],
   "verses": [
     {
@@ -35,8 +35,8 @@
         "यह झूठा है जहान, सच्चा प्रभू पहिचान ॥२ ॥"
       ],
       "romanLines": [
-        "Kyon Jag Ke Pare Ho Janjaal Men, Kuchh Chalte Na Tere Naal Men.",
-        "Yah Jhuthaa Hai Jahaan, Sachchaa Prabhu Pahichaan || 2 ||"
+        "Kyon Jag Ke Pare Ho Janjaal Mein, Kuchh Chalte Na Tere Naal Mein.",
+        "Yah Jhoothaa Hai Jahaan, Sachchaa Prabhu Pahichaan || 2 ||"
       ]
     },
     {
@@ -46,7 +46,7 @@
         "तजे तन अभिमान, करो हरी गुण गान ॥३ ॥"
       ],
       "romanLines": [
-        "Sadaa Saadh Sangti Men Jaayke, Kahe Teun Baitho Chitt Laayke.",
+        "Sadaa Saadh Sangati Mein Jaayke, Kahe Teun Baitho Chitt Laayke.",
         "Taje Tan Abhimaan, Karo Hari Gun Gaan || 3 ||"
       ]
     }
@@ -71,11 +71,11 @@
       "Japo Japo Bhagvaan, Paavo Sukh Mahaan || 1 ||"
     ],
     [
-      "Kyon Jag Ke Pare Ho Janjaal Men, Kuchh Chalte Na Tere Naal Men.",
-      "Yah Jhuthaa Hai Jahaan, Sachchaa Prabhu Pahichaan || 2 ||"
+      "Kyon Jag Ke Pare Ho Janjaal Mein, Kuchh Chalte Na Tere Naal Mein.",
+      "Yah Jhoothaa Hai Jahaan, Sachchaa Prabhu Pahichaan || 2 ||"
     ],
     [
-      "Sadaa Saadh Sangti Men Jaayke, Kahe Teun Baitho Chitt Laayke.",
+      "Sadaa Saadh Sangati Mein Jaayke, Kahe Teun Baitho Chitt Laayke.",
       "Taje Tan Abhimaan, Karo Hari Gun Gaan || 3 ||"
     ]
   ],
@@ -95,5 +95,5 @@
   "overallOrder": 80,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 66",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -22,7 +22,7 @@
         "प्यास लगी त्यों घोर ॥१ ॥"
       ],
       "romanLines": [
-        "Jyon Machhli Chaahat Jal Raasi, Papihaa Svaanti Bund Kaa Pyaasi.",
+        "Jyon Machhli Chaahat Jal Raasi, Papeehaa Svaanti Boond Kaa Pyaasi.",
         "Pyaas Lagi Tyon Ghor || 1 ||"
       ]
     },
@@ -44,7 +44,7 @@
         "ज्यों बादल को मोर ॥३ ॥"
       ],
       "romanLines": [
-        "Jaise Pati Ko Chaahat Naari, Jyon Raajaa Ko Niti Pyaari.",
+        "Jaise Pati Ko Chaahat Naari, Jyon Raajaa Ko Neeti Pyaari.",
         "Jyon Baadal Ko Mor || 3 ||"
       ]
     },
@@ -55,17 +55,8 @@
         "लगन लगी संझ भोर ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Mohi Nind Na Aave, Guru Darshan Bin Kachhu Naa Bhaave.",
+        "Kahe Teun Mohi Neend Na Aave, Guru Darshan Bin Kachhu Naa Bhaave.",
         "Lagan Lagi Sanjh Bhor || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द्त्ह"
-      ],
-      "romanLines": [
-        "Dth"
       ]
     }
   ],
@@ -85,14 +76,11 @@
     [
       "कहे टेऊँ मोहि नींद न आवे, गुरु दर्शन बिन कछु ना भावे ।",
       "लगन लगी संझ भोर ॥४ ॥"
-    ],
-    [
-      "द्त्ह"
     ]
   ],
   "romanLyrics": [
     [
-      "Jyon Machhli Chaahat Jal Raasi, Papihaa Svaanti Bund Kaa Pyaasi.",
+      "Jyon Machhli Chaahat Jal Raasi, Papeehaa Svaanti Boond Kaa Pyaasi.",
       "Pyaas Lagi Tyon Ghor || 1 ||"
     ],
     [
@@ -100,15 +88,12 @@
       "Jyon Chand Chaah Chakor || 2 ||"
     ],
     [
-      "Jaise Pati Ko Chaahat Naari, Jyon Raajaa Ko Niti Pyaari.",
+      "Jaise Pati Ko Chaahat Naari, Jyon Raajaa Ko Neeti Pyaari.",
       "Jyon Baadal Ko Mor || 3 ||"
     ],
     [
-      "Kahe Teun Mohi Nind Na Aave, Guru Darshan Bin Kachhu Naa Bhaave.",
+      "Kahe Teun Mohi Neend Na Aave, Guru Darshan Bin Kachhu Naa Bhaave.",
       "Lagan Lagi Sanjh Bhor || 4 ||"
-    ],
-    [
-      "Dth"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 759,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 402",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

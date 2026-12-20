@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0265",
+  "slug": "pyaare-pyaare-tum-antar-dekho-aatm-kaa-deedaar",
+  "categoryId": "raag-bhairvi",
+  "categoryName": "राग भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "प्यारे प्यारे तुम अन्तर देखो आत्म का दीदार",
+  "romanTitle": "Pyaare Pyaare Tum Antar Dekho Aatm Kaa Deedaar",
+  "firstLine": "Pyaare Pyaare Tum Antar Dekho Aatm Kaa Deedaar (Tek).",
+  "heading": "।। राग भैरवी भजन ।। ५० ।। २६५।।",
+  "tek": [
+    "प्यारे प्यारे तुम अन्तर देखो आत्म का दीदार ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Pyaare Pyaare Tum Antar Dekho Aatm Kaa Deedaar (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "देवी सम्पति चारों साधन धारो निज मन माहिं ।",
+        "गुरु मन्त्र का सुमरन करके खोलो दसम द्वार ॥१ ॥"
+      ],
+      "romanLines": [
+        "Devi Sampati Chaaron Saadhan Dhaaro Nij Man Maahin.",
+        "Guru Mantra Kaa Sumran Karke Kholo Dasam Dvaar || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "श्रवण मनन करे निदिध्यासन तत्त्वमसी को शोध ।",
+        "प्रत्यक्ष आत्म दर्शन पाए हरो मलिन अहंकार ॥२ ॥"
+      ],
+      "romanLines": [
+        "Shravan Manan Kare Nididhyaasan Tattvamsi Ko Shodh.",
+        "Pratyaksh Aatm Darshan Paae Haro Malin Ahankaar || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कंचन भूषण सूत वसन पुनि माटी बरतन जान ।",
+        "अस्ति भाति प्रिय ब्रह्म रूप है नाना जग आकार ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kanchan Bhooshan Soot Vasan Puni Maati Bartan Jaan.",
+        "Asti Bhaati Priy Brahm Roop Hai Naanaa Jag Aakaar || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ तुम द्वेत मिटाओ सत्गुरु के प्रसाद ।",
+        "जीव ब्रह्म इक रूप पछानो धारे उर वीचार ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Tum Dvet Mitaao Satguru Ke Prasaad.",
+        "Jeev Brahm Ik Roop Pachhaano Dhaare Ur Veechaar || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "देवी सम्पति चारों साधन धारो निज मन माहिं ।",
+      "गुरु मन्त्र का सुमरन करके खोलो दसम द्वार ॥१ ॥"
+    ],
+    [
+      "श्रवण मनन करे निदिध्यासन तत्त्वमसी को शोध ।",
+      "प्रत्यक्ष आत्म दर्शन पाए हरो मलिन अहंकार ॥२ ॥"
+    ],
+    [
+      "कंचन भूषण सूत वसन पुनि माटी बरतन जान ।",
+      "अस्ति भाति प्रिय ब्रह्म रूप है नाना जग आकार ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ तुम द्वेत मिटाओ सत्गुरु के प्रसाद ।",
+      "जीव ब्रह्म इक रूप पछानो धारे उर वीचार ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Devi Sampati Chaaron Saadhan Dhaaro Nij Man Maahin.",
+      "Guru Mantra Kaa Sumran Karke Kholo Dasam Dvaar || 1 ||"
+    ],
+    [
+      "Shravan Manan Kare Nididhyaasan Tattvamsi Ko Shodh.",
+      "Pratyaksh Aatm Darshan Paae Haro Malin Ahankaar || 2 ||"
+    ],
+    [
+      "Kanchan Bhooshan Soot Vasan Puni Maati Bartan Jaan.",
+      "Asti Bhaati Priy Brahm Roop Hai Naanaa Jag Aakaar || 3 ||"
+    ],
+    [
+      "Kahe Teun Tum Dvet Mitaao Satguru Ke Prasaad.",
+      "Jeev Brahm Ik Roop Pachhaano Dhaare Ur Veechaar || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "प्यारे प्यारे तुम अन्तर देखो आत्म का दीदार",
+    "Pyaare Pyaare Tum Antar Dekho Aatm Kaa Deedaar",
+    "राग भैरवी भजन 50",
+    "Raag Bhairvi Bhajan 50"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-bhairvi",
+    "bhajan"
+  ],
+  "displayOrder": 50,
+  "overallOrder": 265,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 163",
+  "updatedAt": "2026-12-20"
+}

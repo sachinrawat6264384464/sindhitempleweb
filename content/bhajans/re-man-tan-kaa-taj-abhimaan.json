@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Re Man Tan Kaa Taj Abhimaan.",
-    "Tan Abhimaani Mahaa Ajnyaani Paavat Narak Nidaan (Tek)."
+    "Tan Abhimaani Mahaa Agyaani Paavat Narak Nidaan (Tek)."
   ],
   "verses": [
     {
@@ -24,8 +24,8 @@
         "अहं बुद्धि तुम इसमें धारे भूला क्यों नादान ॥१ ॥"
       ],
       "romanLines": [
-        "Paanch Bhut Kaa Tan Yah Tere Rahne Kaa Sthaan.",
-        "Ahan Buddhi Tum Ismen Dhaare Bhulaa Kyon Naadaan || 1 ||"
+        "Paanch Bhoot Kaa Tan Yah Tere Rahne Kaa Sthaan.",
+        "Ahan Buddhi Tum Ismen Dhaare Bhoolaa Kyon Naadaan || 1 ||"
       ]
     },
     {
@@ -35,7 +35,7 @@
         "देख तिसे तुम करत ग्लानी प्रत्यक्ष यह प्रमान ॥२ ॥"
       ],
       "romanLines": [
-        "Khat Ras Bhojan Is Tan Sang Men Durgandh Hoy Mahaan.",
+        "Khat Ras Bhojan Is Tan Sang Mein Durgandh Hoy Mahaan.",
         "Dekh Tise Tum Karat Glaani Pratyaksh Yah Pramaan || 2 ||"
       ]
     },
@@ -57,7 +57,7 @@
         "गुरु कृपा से ताहिं पछानो लेकर आतम ज्ञान ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Jo Is Tan Bhitar Saakshi Purush Sujaan.",
+        "Kahe Teun Jo Is Tan Bheetar Saakshi Purush Sujaan.",
         "Guru Kripaa Se Taahin Pachhaano Lekar Aatam Gyaan || 4 ||"
       ]
     }
@@ -82,11 +82,11 @@
   ],
   "romanLyrics": [
     [
-      "Paanch Bhut Kaa Tan Yah Tere Rahne Kaa Sthaan.",
-      "Ahan Buddhi Tum Ismen Dhaare Bhulaa Kyon Naadaan || 1 ||"
+      "Paanch Bhoot Kaa Tan Yah Tere Rahne Kaa Sthaan.",
+      "Ahan Buddhi Tum Ismen Dhaare Bhoolaa Kyon Naadaan || 1 ||"
     ],
     [
-      "Khat Ras Bhojan Is Tan Sang Men Durgandh Hoy Mahaan.",
+      "Khat Ras Bhojan Is Tan Sang Mein Durgandh Hoy Mahaan.",
       "Dekh Tise Tum Karat Glaani Pratyaksh Yah Pramaan || 2 ||"
     ],
     [
@@ -94,7 +94,7 @@
       "Sarv Dvaar Se Mailaa Nikse Kis Par Karat Gumaan || 3 ||"
     ],
     [
-      "Kahe Teun Jo Is Tan Bhitar Saakshi Purush Sujaan.",
+      "Kahe Teun Jo Is Tan Bheetar Saakshi Purush Sujaan.",
       "Guru Kripaa Se Taahin Pachhaano Lekar Aatam Gyaan || 4 ||"
     ]
   ],
@@ -114,5 +114,5 @@
   "overallOrder": 253,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 158",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

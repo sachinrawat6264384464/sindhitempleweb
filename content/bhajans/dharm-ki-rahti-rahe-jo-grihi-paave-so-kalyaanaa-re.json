@@ -30,7 +30,7 @@
         "घर में जो अतिथी चल आवे, तांको दे सन्माना रे ॥२ ॥"
       ],
       "romanLines": [
-        "Ghar Men Jo Atithi Chal Aave, Taanko De Sanmaanaa Re || 2 ||"
+        "Ghar Mein Jo Atithi Chal Aave, Taanko De Sanmaanaa Re || 2 ||"
       ]
     },
     {
@@ -48,7 +48,7 @@
         "धर्म नीत से करे कमाई, दीनों को दे दाना रे ॥४ ॥"
       ],
       "romanLines": [
-        "Dharm Nit Se Kare Kamaai, Dinon Ko De Daanaa Re || 4 ||"
+        "Dharm Neet Se Kare Kamaai, Deenon Ko De Daanaa Re || 4 ||"
       ]
     },
     {
@@ -58,15 +58,6 @@
       ],
       "romanLines": [
         "Kahe Teun Yah Dharm Dhare Jo, Grihi So Parvaanaa Re || 5 ||"
-      ]
-    },
-    {
-      "verseNumber": 6,
-      "lines": [
-        "द्ठ"
-      ],
-      "romanLines": [
-        "Dth"
       ]
     }
   ],
@@ -85,9 +76,6 @@
     ],
     [
       "कहे टेऊँ यह धर्म धरे जो, गृही सो परवाना रे ॥५ ॥"
-    ],
-    [
-      "द्ठ"
     ]
   ],
   "romanLyrics": [
@@ -95,19 +83,16 @@
       "Maat Pitaa Guru Sant Sev Kar, Tyaage Tan Abhimaanaa Re || 1 ||"
     ],
     [
-      "Ghar Men Jo Atithi Chal Aave, Taanko De Sanmaanaa Re || 2 ||"
+      "Ghar Mein Jo Atithi Chal Aave, Taanko De Sanmaanaa Re || 2 ||"
     ],
     [
       "Tan Man Dhan Se Sab Ko Sukh De, Kare Na Kis Apmaanaa Re || 3 ||"
     ],
     [
-      "Dharm Nit Se Kare Kamaai, Dinon Ko De Daanaa Re || 4 ||"
+      "Dharm Neet Se Kare Kamaai, Deenon Ko De Daanaa Re || 4 ||"
     ],
     [
       "Kahe Teun Yah Dharm Dhare Jo, Grihi So Parvaanaa Re || 5 ||"
-    ],
-    [
-      "Dth"
     ]
   ],
   "alternateSpellings": [
@@ -126,5 +111,5 @@
   "overallOrder": 419,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 241",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

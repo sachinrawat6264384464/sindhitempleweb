@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0850",
+  "slug": "baadal-amrit-dhaaraa-barse-peevat-chaatrak-pyaaraa-re",
+  "categoryId": "raag-jog",
+  "categoryName": "राग जोग",
+  "romanCategoryName": "Raag Jog",
+  "title": "बादल अमृत धारा बरसे, पीवत चात्रक प्यारा रे",
+  "romanTitle": "Baadal Amrit Dhaaraa Barse, Peevat Chaatrak Pyaaraa Re",
+  "firstLine": "Baadal Amrit Dhaaraa Barse, Peevat Chaatrak Pyaaraa Re (Tek).",
+  "heading": "।। राग जोग भजन ।। २२ ।। ८५२।।",
+  "tek": [
+    "बादल अमृत धारा बरसे, पीवत चात्रक प्यारा रे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Baadal Amrit Dhaaraa Barse, Peevat Chaatrak Pyaaraa Re (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "चात्रक जीवन बून्द स्वांती, पीवत और न वारा रे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Chaatrak Jeevan Boond Svaanti, Peevat Aur Na Vaaraa Re || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सागर सर सरिता का पानी, लागे तांको खारा रे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Saagar Sar Saritaa Kaa Paani, Laage Taanko Khaaraa Re || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अन्त काल सिर करहिं न नीवां, ऊँचे चोंच पुकारा रे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Ant Kaal Sir Karhin Na Neevaan, Oonche Chonch Pukaaraa Re || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ इस अटल नियम पर, जाऊँ मैं बलिहारा रे ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Is Atal Niyam Par, Jaaun Main Balihaaraa Re || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "चात्रक जीवन बून्द स्वांती, पीवत और न वारा रे ॥१ ॥"
+    ],
+    [
+      "सागर सर सरिता का पानी, लागे तांको खारा रे ॥२ ॥"
+    ],
+    [
+      "अन्त काल सिर करहिं न नीवां, ऊँचे चोंच पुकारा रे ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ इस अटल नियम पर, जाऊँ मैं बलिहारा रे ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Chaatrak Jeevan Boond Svaanti, Peevat Aur Na Vaaraa Re || 1 ||"
+    ],
+    [
+      "Saagar Sar Saritaa Kaa Paani, Laage Taanko Khaaraa Re || 2 ||"
+    ],
+    [
+      "Ant Kaal Sir Karhin Na Neevaan, Oonche Chonch Pukaaraa Re || 3 ||"
+    ],
+    [
+      "Kahe Teun Is Atal Niyam Par, Jaaun Main Balihaaraa Re || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "बादल अमृत धारा बरसे, पीवत चात्रक प्यारा रे",
+    "Baadal Amrit Dhaaraa Barse, Peevat Chaatrak Pyaaraa Re",
+    "राग जोग भजन 22",
+    "Raag Jog Bhajan 22"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-jog",
+    "bhajan"
+  ],
+  "displayOrder": 22,
+  "overallOrder": 850,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 451",
+  "updatedAt": "2026-12-20"
+}

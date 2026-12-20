@@ -23,7 +23,7 @@
       ],
       "romanLines": [
         "Jis Tan Se Upkaar Na Hove, So Tan Hai Murdaaraa Re.",
-        "Maanush Ho Par Kaaj Na Karhin, Tihen Jivan Bekaaraa Re.4 || 1 ||"
+        "Maanush Ho Par Kaaj Na Karhin, Tihen Jeevan Bekaaraa Re.4 || 1 ||"
       ]
     },
     {
@@ -33,8 +33,8 @@
         "बांस सीप गिरि मोती देवे, सांप देहि मणि प्यारा रे ॥२ ॥"
       ],
       "romanLines": [
-        "Ghaas Khaay Pashu Dudh Pilaave, Phal De Birachh Apaaraa Re.",
-        "Baans Sip Giri Moti Deve, Saanp Dehi Mani Pyaaraa Re || 2 ||"
+        "Ghaas Khaay Pashu Doodh Pilaave, Phal De Birachh Apaaraa Re.",
+        "Baans Seep Giri Moti Deve, Saanp Dehi Mani Pyaaraa Re || 2 ||"
       ]
     },
     {
@@ -44,7 +44,7 @@
         "कुछ भी तुम उपकार न कीया, तांते तोहि धिकारा रे ॥३ ॥"
       ],
       "romanLines": [
-        "Mithe Mithe Bhojan Khaakar, Pike Thandaa Vaaraa Re.",
+        "Meethe Meethe Bhojan Khaakar, Peeke Thandaa Vaaraa Re.",
         "Kuchh Bhi Tum Upkaar Na Kiyaa, Taante Tohi Dhikaaraa Re || 3 ||"
       ]
     },
@@ -55,17 +55,8 @@
         "तन मन धन से पर हित करके, अपना करो उद्धारा रे ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Ajhun Nahin Bigri, Man Men Kar Vichaaraa Re.",
+        "Kahe Teun Ajhoon Nahin Bigri, Man Mein Kar Veechaaraa Re.",
         "Tan Man Dhan Se Par Hit Karke, Apnaa Karo Uddhaaraa Re || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द््ठ"
-      ],
-      "romanLines": [
-        "Dth"
       ]
     }
   ],
@@ -85,30 +76,24 @@
     [
       "कहे टेऊँ अजहूं नहिं बिगड़ी, मन में कर वीचारा रे ।",
       "तन मन धन से पर हित करके, अपना करो उद्धारा रे ॥४ ॥"
-    ],
-    [
-      "द््ठ"
     ]
   ],
   "romanLyrics": [
     [
       "Jis Tan Se Upkaar Na Hove, So Tan Hai Murdaaraa Re.",
-      "Maanush Ho Par Kaaj Na Karhin, Tihen Jivan Bekaaraa Re.4 || 1 ||"
+      "Maanush Ho Par Kaaj Na Karhin, Tihen Jeevan Bekaaraa Re.4 || 1 ||"
     ],
     [
-      "Ghaas Khaay Pashu Dudh Pilaave, Phal De Birachh Apaaraa Re.",
-      "Baans Sip Giri Moti Deve, Saanp Dehi Mani Pyaaraa Re || 2 ||"
+      "Ghaas Khaay Pashu Doodh Pilaave, Phal De Birachh Apaaraa Re.",
+      "Baans Seep Giri Moti Deve, Saanp Dehi Mani Pyaaraa Re || 2 ||"
     ],
     [
-      "Mithe Mithe Bhojan Khaakar, Pike Thandaa Vaaraa Re.",
+      "Meethe Meethe Bhojan Khaakar, Peeke Thandaa Vaaraa Re.",
       "Kuchh Bhi Tum Upkaar Na Kiyaa, Taante Tohi Dhikaaraa Re || 3 ||"
     ],
     [
-      "Kahe Teun Ajhun Nahin Bigri, Man Men Kar Vichaaraa Re.",
+      "Kahe Teun Ajhoon Nahin Bigri, Man Mein Kar Veechaaraa Re.",
       "Tan Man Dhan Se Par Hit Karke, Apnaa Karo Uddhaaraa Re || 4 ||"
-    ],
-    [
-      "Dth"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 784,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 414",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

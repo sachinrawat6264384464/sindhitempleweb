@@ -20,12 +20,12 @@
       "lines": [
         "देव लोक में अमृत जो है, सो ना अमृत जान ले ।",
         "कथा हरी की अमृत साचा, भूमी पर पहिचान ले ।",
-        "सब छोड़े घर के काज ॥8 ॥"
+        "सब छोड़े घर के काज ॥१ ॥"
       ],
       "romanLines": [
-        "Dev Lok Men Amrit Jo Hai, So Naa Amrit Jaan Le.",
-        "Kathaa Hari Ki Amrit Saachaa, Bhumi Par Pahichaan Le.",
-        "Sab Chhore Ghar Ke Kaaj || 8 ||"
+        "Dev Lok Mein Amrit Jo Hai, So Naa Amrit Jaan Le.",
+        "Kathaa Hari Ki Amrit Saachaa, Bhoomi Par Pahichaan Le.",
+        "Sab Chhore Ghar Ke Kaaj || 1 ||"
       ]
     },
     {
@@ -37,7 +37,7 @@
       ],
       "romanLines": [
         "Kathaa Hari Ki Jahan Nit Hove, Gobind Kaa Vah Gaam Hai.",
-        "Bah Tirth Vah Thaakuradvaaraa, Shiv Brahmaa Kaa Dhaam Hai.",
+        "Bah Teerth Vah Thaakuradvaaraa, Shiv Brahmaa Kaa Dhaam Hai.",
         "Tahan Aap Base Mahaaraaj || 2 ||"
       ]
     },
@@ -49,7 +49,7 @@
         "मिले मुक्ती का स्वराज ॥३ ॥"
       ],
       "romanLines": [
-        "Kathaa Hari Ki Bhup Parikshit, Jaise Sun Li Pyaar Se.",
+        "Kathaa Hari Ki Bhoop Pareekshit, Jaise Sun Li Pyaar Se.",
         "Taise Tum Bhi Kathaa Hari Ki, Sunle Nit Satkaar Se.",
         "Mile Mukti Kaa Svaraaj || 3 ||"
       ]
@@ -62,8 +62,8 @@
         "वह राखे तेरी लाज ॥४ ॥"
       ],
       "romanLines": [
-        "Kali Kaal Men Kathaa Hari Ki, Uttam Dharm Yah Maan Le.",
-        "Kahe Teun Phal Chaaron Deti, Shraddhaa Us Men Aan Le.",
+        "Kali Kaal Mein Kathaa Hari Ki, Uttam Dharm Yah Maan Le.",
+        "Kahe Teun Phal Chaaron Deti, Shraddhaa Us Mein Aan Le.",
         "Vah Raakhe Teri Laaj || 4 ||"
       ]
     }
@@ -72,7 +72,7 @@
     [
       "देव लोक में अमृत जो है, सो ना अमृत जान ले ।",
       "कथा हरी की अमृत साचा, भूमी पर पहिचान ले ।",
-      "सब छोड़े घर के काज ॥8 ॥"
+      "सब छोड़े घर के काज ॥१ ॥"
     ],
     [
       "कथा हरी की जहं नित होवे, गोबिन्द का वह गाम है ।",
@@ -92,23 +92,23 @@
   ],
   "romanLyrics": [
     [
-      "Dev Lok Men Amrit Jo Hai, So Naa Amrit Jaan Le.",
-      "Kathaa Hari Ki Amrit Saachaa, Bhumi Par Pahichaan Le.",
-      "Sab Chhore Ghar Ke Kaaj || 8 ||"
+      "Dev Lok Mein Amrit Jo Hai, So Naa Amrit Jaan Le.",
+      "Kathaa Hari Ki Amrit Saachaa, Bhoomi Par Pahichaan Le.",
+      "Sab Chhore Ghar Ke Kaaj || 1 ||"
     ],
     [
       "Kathaa Hari Ki Jahan Nit Hove, Gobind Kaa Vah Gaam Hai.",
-      "Bah Tirth Vah Thaakuradvaaraa, Shiv Brahmaa Kaa Dhaam Hai.",
+      "Bah Teerth Vah Thaakuradvaaraa, Shiv Brahmaa Kaa Dhaam Hai.",
       "Tahan Aap Base Mahaaraaj || 2 ||"
     ],
     [
-      "Kathaa Hari Ki Bhup Parikshit, Jaise Sun Li Pyaar Se.",
+      "Kathaa Hari Ki Bhoop Pareekshit, Jaise Sun Li Pyaar Se.",
       "Taise Tum Bhi Kathaa Hari Ki, Sunle Nit Satkaar Se.",
       "Mile Mukti Kaa Svaraaj || 3 ||"
     ],
     [
-      "Kali Kaal Men Kathaa Hari Ki, Uttam Dharm Yah Maan Le.",
-      "Kahe Teun Phal Chaaron Deti, Shraddhaa Us Men Aan Le.",
+      "Kali Kaal Mein Kathaa Hari Ki, Uttam Dharm Yah Maan Le.",
+      "Kahe Teun Phal Chaaron Deti, Shraddhaa Us Mein Aan Le.",
       "Vah Raakhe Teri Laaj || 4 ||"
     ]
   ],
@@ -128,5 +128,5 @@
   "overallOrder": 718,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 381",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

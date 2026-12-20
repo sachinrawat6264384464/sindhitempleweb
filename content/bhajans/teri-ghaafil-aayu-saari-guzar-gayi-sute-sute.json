@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Teri Ghaafil Aayu Saari, Guzar Gayi Sute Sute.",
-    "Aje Kiti Naa Hushiyaari, Guzar Gayi Sute Sute (Tek)."
+    "Aje Keeti Naa Hushiyaari, Guzar Gayi Sute Sute (Tek)."
   ],
   "verses": [
     {
@@ -24,7 +24,7 @@
         "कछु चेत्ता नाहिं अनारी ॥१ ॥"
       ],
       "romanLines": [
-        "Tain Baal Avasthaa Khoi, Kachhu Khelan Men Kachhu Roi.",
+        "Tain Baal Avasthaa Khoi, Kachhu Khelan Mein Kachhu Roi.",
         "Kachhu Chettaa Naahin Anaari || 1 ||"
       ]
     },
@@ -36,7 +36,7 @@
       ],
       "romanLines": [
         "Tain Yauvan Avasthaa Bhaai, Ras Bhogon Maahin Bitaai.",
-        "Kachhu Kitaa Naa Ahankaari || 2 ||"
+        "Kachhu Keetaa Naa Ahankaari || 2 ||"
       ]
     },
     {
@@ -53,12 +53,12 @@
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ ना कछु कीना, है धिकू धिक्‌ तेरा जीना ।",
+        "कहे टेऊँ ना कछु कीना, है धिकू धिक् तेरा जीना ।",
         "तैं जीती बाज़ी हारी ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Naa Kachhu Kinaa, Hai Dhiku Dhik‌ Teraa Jinaa.",
-        "Tain Jiti Baazi Haari || 4 ||"
+        "Kahe Teun Naa Kachhu Keenaa, Hai Dhiku Dhik Teraa Jeenaa.",
+        "Tain Jeeti Baazi Haari || 4 ||"
       ]
     }
   ],
@@ -76,26 +76,26 @@
       "कछु सोचा ना मति मारी ॥३ ॥"
     ],
     [
-      "कहे टेऊँ ना कछु कीना, है धिकू धिक्‌ तेरा जीना ।",
+      "कहे टेऊँ ना कछु कीना, है धिकू धिक् तेरा जीना ।",
       "तैं जीती बाज़ी हारी ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Tain Baal Avasthaa Khoi, Kachhu Khelan Men Kachhu Roi.",
+      "Tain Baal Avasthaa Khoi, Kachhu Khelan Mein Kachhu Roi.",
       "Kachhu Chettaa Naahin Anaari || 1 ||"
     ],
     [
       "Tain Yauvan Avasthaa Bhaai, Ras Bhogon Maahin Bitaai.",
-      "Kachhu Kitaa Naa Ahankaari || 2 ||"
+      "Kachhu Keetaa Naa Ahankaari || 2 ||"
     ],
     [
       "Tain Vriddh Avasthaa Saari, Moh Mamtaa Maahin Guzaari.",
       "Kachhu Sochaa Naa Mati Maari || 3 ||"
     ],
     [
-      "Kahe Teun Naa Kachhu Kinaa, Hai Dhiku Dhik‌ Teraa Jinaa.",
-      "Tain Jiti Baazi Haari || 4 ||"
+      "Kahe Teun Naa Kachhu Keenaa, Hai Dhiku Dhik Teraa Jeenaa.",
+      "Tain Jeeti Baazi Haari || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 740,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 393",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

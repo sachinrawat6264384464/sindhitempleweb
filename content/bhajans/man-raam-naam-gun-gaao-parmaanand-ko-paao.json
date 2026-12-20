@@ -19,11 +19,11 @@
       "verseNumber": 1,
       "lines": [
         "राम नाम है अमुल औषधी, गुरू वैद्य से लीजे ।",
-        "सँयम से वह सेवन करके, ममता रोग मिटाओ ॥8 ॥"
+        "सँयम से वह सेवन करके, ममता रोग मिटाओ ॥१ ॥"
       ],
       "romanLines": [
-        "Raam Naam Hai Amul Aushdhi, Guru Vaidy Se Lije.",
-        "Sanyam Se Vah Sevan Karke, Mamtaa Rog Mitaao || 8 ||"
+        "Raam Naam Hai Amul Aushdhi, Guru Vaidya Se Leeje.",
+        "Sanyam Se Vah Sevan Karke, Mamtaa Rog Mitaao || 1 ||"
       ]
     },
     {
@@ -33,8 +33,8 @@
         "पल पल उस अमृत को पीकर, जीवन अमर बनाओ ॥२ ॥"
       ],
       "romanLines": [
-        "Raamnaam Hai Amrit Mithaa, Dev Guru Se Lije.",
-        "Pal Pal Us Amrit Ko Pikar, Jivan Amar Banaao || 2 ||"
+        "Raamnaam Hai Amrit Meethaa, Dev Guru Se Leeje.",
+        "Pal Pal Us Amrit Ko Peekar, Jeevan Amar Banaao || 2 ||"
       ]
     },
     {
@@ -44,7 +44,7 @@
         "काम क्रोध मद वैरी मारे, निर्भय नगर बसाओ ॥३ ॥"
       ],
       "romanLines": [
-        "Raam Naam Hai Baan Amoghaa, Guru Shankar Se Lije.",
+        "Raam Naam Hai Baan Amoghaa, Guru Shankar Se Leeje.",
         "Kaam Krodh Mad Vairi Maare, Nirbhay Nagar Basaao || 3 ||"
       ]
     },
@@ -55,7 +55,7 @@
         "कहे टेऊँ दुख दरिद्रता हर, सुख के माहिं समाओ ॥४ ॥"
       ],
       "romanLines": [
-        "Raam Naam Hai Laal Amolak, Guru Saraaph Se Lije.",
+        "Raam Naam Hai Laal Amolak, Guru Saraaph Se Leeje.",
         "Kahe Teun Dukh Daridrataa Har, Sukh Ke Maahin Samaao || 4 ||"
       ]
     }
@@ -63,7 +63,7 @@
   "lyrics": [
     [
       "राम नाम है अमुल औषधी, गुरू वैद्य से लीजे ।",
-      "सँयम से वह सेवन करके, ममता रोग मिटाओ ॥8 ॥"
+      "सँयम से वह सेवन करके, ममता रोग मिटाओ ॥१ ॥"
     ],
     [
       "रामनाम है अमृत मीठा, देव गुरू से लीजे ।",
@@ -80,19 +80,19 @@
   ],
   "romanLyrics": [
     [
-      "Raam Naam Hai Amul Aushdhi, Guru Vaidy Se Lije.",
-      "Sanyam Se Vah Sevan Karke, Mamtaa Rog Mitaao || 8 ||"
+      "Raam Naam Hai Amul Aushdhi, Guru Vaidya Se Leeje.",
+      "Sanyam Se Vah Sevan Karke, Mamtaa Rog Mitaao || 1 ||"
     ],
     [
-      "Raamnaam Hai Amrit Mithaa, Dev Guru Se Lije.",
-      "Pal Pal Us Amrit Ko Pikar, Jivan Amar Banaao || 2 ||"
+      "Raamnaam Hai Amrit Meethaa, Dev Guru Se Leeje.",
+      "Pal Pal Us Amrit Ko Peekar, Jeevan Amar Banaao || 2 ||"
     ],
     [
-      "Raam Naam Hai Baan Amoghaa, Guru Shankar Se Lije.",
+      "Raam Naam Hai Baan Amoghaa, Guru Shankar Se Leeje.",
       "Kaam Krodh Mad Vairi Maare, Nirbhay Nagar Basaao || 3 ||"
     ],
     [
-      "Raam Naam Hai Laal Amolak, Guru Saraaph Se Lije.",
+      "Raam Naam Hai Laal Amolak, Guru Saraaph Se Leeje.",
       "Kahe Teun Dukh Daridrataa Har, Sukh Ke Maahin Samaao || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 278,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 170",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

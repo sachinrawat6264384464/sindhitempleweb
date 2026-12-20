@@ -4,17 +4,17 @@
   "categoryId": "raag-kohiyaari",
   "categoryName": "राग कोहियारी",
   "romanCategoryName": "Raag Kohiyaari",
-  "title": "सत्‌गुरु मेरा अन्तयमि,",
-  "romanTitle": "Sat‌Guru Meraa Antaymi,",
-  "firstLine": "Sat‌Guru Meraa Antaymi,",
+  "title": "सत्गुरु मेरा अन्तयमि,",
+  "romanTitle": "Satguru Meraa Antaymi,",
+  "firstLine": "Satguru Meraa Antaymi,",
   "heading": "।। राग कोदह्यारी भजन ।। ८ ।। ४८८ ।।",
   "tek": [
-    "सत्‌गुरु मेरा अन्तयमि,",
+    "सत्गुरु मेरा अन्तयमि,",
     "पूरन पर उपकारी, नित अवतारी ॥ टेक ॥"
   ],
   "romanTek": [
-    "Sat‌Guru Meraa Antaymi,",
-    "Puran Par Upkaari, Nit Avtaari (Tek)."
+    "Satguru Meraa Antaymi,",
+    "Pooran Par Upkaari, Nit Avtaari (Tek)."
   ],
   "verses": [
     {
@@ -35,7 +35,7 @@
         "अविद्या रैन निवारी, कर उजियारी ॥२ ॥"
       ],
       "romanLines": [
-        "Anubhav Jyoti Jagaae Ur Men,",
+        "Anubhav Jyoti Jagaae Ur Mein,",
         "Avidyaa Rain Nivaari, Kar Ujiyaari || 2 ||"
       ]
     },
@@ -86,7 +86,7 @@
       "Man Ki Mamtaa Maari, Durmati Taari || 1 ||"
     ],
     [
-      "Anubhav Jyoti Jagaae Ur Men,",
+      "Anubhav Jyoti Jagaae Ur Mein,",
       "Avidyaa Rain Nivaari, Kar Ujiyaari || 2 ||"
     ],
     [
@@ -99,8 +99,8 @@
     ]
   ],
   "alternateSpellings": [
-    "सत्‌गुरु मेरा अन्तयमि,",
-    "Sat‌Guru Meraa Antaymi,",
+    "सत्गुरु मेरा अन्तयमि,",
+    "Satguru Meraa Antaymi,",
     "राग कोहियारी भजन 8",
     "Raag Kohiyaari Bhajan 8"
   ],
@@ -114,5 +114,5 @@
   "overallOrder": 487,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 273",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

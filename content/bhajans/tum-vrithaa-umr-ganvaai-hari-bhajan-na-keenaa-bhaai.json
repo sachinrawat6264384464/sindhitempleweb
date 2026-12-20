@@ -1,0 +1,135 @@
+{
+  "id": "bhajan-0252",
+  "slug": "tum-vrithaa-umr-ganvaai-hari-bhajan-na-keenaa-bhaai",
+  "categoryId": "raag-bhairvi",
+  "categoryName": "राग भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "तुम वृथा उम्र गंवाई, हरि भजन न कीना भाई",
+  "romanTitle": "Tum Vrithaa Umr Ganvaai, Hari Bhajan Na Keenaa Bhaai",
+  "firstLine": "Tum Vrithaa Umr Ganvaai, Hari Bhajan Na Keenaa Bhaai (Tek).",
+  "heading": "।। राग भैरवी भजन ।। ३७ ।। २५२।।",
+  "tek": [
+    "तुम वृथा उम्र गंवाई, हरि भजन न कीना भाई ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Tum Vrithaa Umr Ganvaai, Hari Bhajan Na Keenaa Bhaai (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मात गर्भ में प्रतिज्ञा कीनी ताहिं दिया बिसराई ।",
+        "माया के तुम रस में पड़कर नहिं जपिया रघुराई ॥१ ॥"
+      ],
+      "romanLines": [
+        "Maat Garbh Mein Pratigyaa Keeni Taahin Diyaa Bisraai.",
+        "Maayaa Ke Tum Ras Mein Parkar Nahin Japiyaa Raghuraai || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पहले बाल अवस्था सारी खेलन माहिं बिताई ।",
+        "मूण्ढ रहा पुनि कुछ ना चेता नहिं हरि भक्ति कमाई ॥२ ॥"
+      ],
+      "romanLines": [
+        "Pahle Baal Avasthaa Saari Khelan Maahin Bitaai.",
+        "Moondh Rahaa Puni Kuchh Naa Chetaa Nahin Hari Bhakti Kamaai || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "यौवन में तुम मद के माते भोगों से रति लाई ।",
+        "लागी निशदिन नारी प्यारी नहिं हरि कीर्ति गाई ॥३ ॥"
+      ],
+      "romanLines": [
+        "Yauvan Mein Tum Mad Ke Maate Bhogon Se Rati Laai.",
+        "Laagi Nishdin Naari Pyaari Nahin Hari Keerti Gaai || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "बूढ़ापन में आशा तृष्णा ममता बहुत बढ़ाई ।",
+        "पराधीन हो दुख को पाया नहिं हरि से लिंव लाई ॥४ ॥"
+      ],
+      "romanLines": [
+        "Boorhaapan Mein Aashaa Trishnaa Mamtaa Bahut Barhaai.",
+        "Paraadheen Ho Dukh Ko Paayaa Nahin Hari Se Linv Laai || 4 ||"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "तीन अवस्था वृथा खोई मन में शान्ति न पाई ।",
+        "कहे टेऊँ अब भी तुम चेतो ले हरि की शरणाई ॥५ ॥"
+      ],
+      "romanLines": [
+        "Teen Avasthaa Vrithaa Khoi Man Mein Shaanti Na Paai.",
+        "Kahe Teun Ab Bhi Tum Cheto Le Hari Ki Sharnaai || 5 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मात गर्भ में प्रतिज्ञा कीनी ताहिं दिया बिसराई ।",
+      "माया के तुम रस में पड़कर नहिं जपिया रघुराई ॥१ ॥"
+    ],
+    [
+      "पहले बाल अवस्था सारी खेलन माहिं बिताई ।",
+      "मूण्ढ रहा पुनि कुछ ना चेता नहिं हरि भक्ति कमाई ॥२ ॥"
+    ],
+    [
+      "यौवन में तुम मद के माते भोगों से रति लाई ।",
+      "लागी निशदिन नारी प्यारी नहिं हरि कीर्ति गाई ॥३ ॥"
+    ],
+    [
+      "बूढ़ापन में आशा तृष्णा ममता बहुत बढ़ाई ।",
+      "पराधीन हो दुख को पाया नहिं हरि से लिंव लाई ॥४ ॥"
+    ],
+    [
+      "तीन अवस्था वृथा खोई मन में शान्ति न पाई ।",
+      "कहे टेऊँ अब भी तुम चेतो ले हरि की शरणाई ॥५ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Maat Garbh Mein Pratigyaa Keeni Taahin Diyaa Bisraai.",
+      "Maayaa Ke Tum Ras Mein Parkar Nahin Japiyaa Raghuraai || 1 ||"
+    ],
+    [
+      "Pahle Baal Avasthaa Saari Khelan Maahin Bitaai.",
+      "Moondh Rahaa Puni Kuchh Naa Chetaa Nahin Hari Bhakti Kamaai || 2 ||"
+    ],
+    [
+      "Yauvan Mein Tum Mad Ke Maate Bhogon Se Rati Laai.",
+      "Laagi Nishdin Naari Pyaari Nahin Hari Keerti Gaai || 3 ||"
+    ],
+    [
+      "Boorhaapan Mein Aashaa Trishnaa Mamtaa Bahut Barhaai.",
+      "Paraadheen Ho Dukh Ko Paayaa Nahin Hari Se Linv Laai || 4 ||"
+    ],
+    [
+      "Teen Avasthaa Vrithaa Khoi Man Mein Shaanti Na Paai.",
+      "Kahe Teun Ab Bhi Tum Cheto Le Hari Ki Sharnaai || 5 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "तुम वृथा उम्र गंवाई, हरि भजन न कीना भाई",
+    "Tum Vrithaa Umr Ganvaai, Hari Bhajan Na Keenaa Bhaai",
+    "राग भैरवी भजन 37",
+    "Raag Bhairvi Bhajan 37"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-bhairvi",
+    "bhajan"
+  ],
+  "displayOrder": 37,
+  "overallOrder": 252,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 157",
+  "updatedAt": "2026-12-20"
+}

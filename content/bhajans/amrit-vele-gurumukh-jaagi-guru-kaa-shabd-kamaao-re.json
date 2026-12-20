@@ -22,7 +22,7 @@
         "कुम्भक से फिर हृदय अन्तर, सारा शब्द चलाओ रे ॥१ ॥"
       ],
       "romanLines": [
-        "Pahlaa Pad Purak Se Mele, Dujaa Melo Rechak Se.",
+        "Pahlaa Pad Poorak Se Mele, Doojaa Melo Rechak Se.",
         "Kumbhak Se Phir Hriday Antar, Saaraa Shabd Chalaao Re || 1 ||"
       ]
     },
@@ -33,7 +33,7 @@
         "उलट सुलट कर सुमरन तांका, पाँचों भेद मिटाओ रे ॥२ ॥"
       ],
       "romanLines": [
-        "Pahlaa Pad Tum Brahm Pachhaano, Dujaa Maano Aatam Ko.",
+        "Pahlaa Pad Tum Brahm Pachhaano, Doojaa Maano Aatam Ko.",
         "Ulat Sulat Kar Sumran Taankaa, Paanchon Bhed Mitaao Re || 2 ||"
       ]
     },
@@ -41,14 +41,14 @@
       "verseNumber": 3,
       "lines": [
         "शब्द गुरू का सीप समाना, दो पद दो पुड़ जान तिसे ।",
-        "अभेद रूपी मोती तामें, अपनी वृत्ति लगाओ रे ॥ डे ॥",
+        "अभेद रूपी मोती तामें, अपनी वृत्ति लगाओ रे ॥३ ॥",
         "कहता टेऊँ पूरण गुरु से, सुमरण की विधि ले करके ।",
         "अजपा जाप जपे निशवासर, निर्भय नगर बसाओ रे ॥४ ॥"
       ],
       "romanLines": [
-        "Shabd Guru Kaa Sip Samaanaa, Do Pad Do Pur Jaan Tise.",
-        "Abhed Rupi Moti Taamen, Apni Vritti Lagaao Re || De ||",
-        "Kahtaa Teun Puran Guru Se, Sumran Ki Vidhi Le Karke.",
+        "Shabd Guru Kaa Seep Samaanaa, Do Pad Do Pur Jaan Tise.",
+        "Abhed Roopi Moti Taamen, Apni Vritti Lagaao Re || 3 ||",
+        "Kahtaa Teun Pooran Guru Se, Sumran Ki Vidhi Le Karke.",
         "Ajpaa Jaap Jape Nishvaasar, Nirbhay Nagar Basaao Re || 4 ||"
       ]
     }
@@ -64,24 +64,24 @@
     ],
     [
       "शब्द गुरू का सीप समाना, दो पद दो पुड़ जान तिसे ।",
-      "अभेद रूपी मोती तामें, अपनी वृत्ति लगाओ रे ॥ डे ॥",
+      "अभेद रूपी मोती तामें, अपनी वृत्ति लगाओ रे ॥३ ॥",
       "कहता टेऊँ पूरण गुरु से, सुमरण की विधि ले करके ।",
       "अजपा जाप जपे निशवासर, निर्भय नगर बसाओ रे ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
-      "Pahlaa Pad Purak Se Mele, Dujaa Melo Rechak Se.",
+      "Pahlaa Pad Poorak Se Mele, Doojaa Melo Rechak Se.",
       "Kumbhak Se Phir Hriday Antar, Saaraa Shabd Chalaao Re || 1 ||"
     ],
     [
-      "Pahlaa Pad Tum Brahm Pachhaano, Dujaa Maano Aatam Ko.",
+      "Pahlaa Pad Tum Brahm Pachhaano, Doojaa Maano Aatam Ko.",
       "Ulat Sulat Kar Sumran Taankaa, Paanchon Bhed Mitaao Re || 2 ||"
     ],
     [
-      "Shabd Guru Kaa Sip Samaanaa, Do Pad Do Pur Jaan Tise.",
-      "Abhed Rupi Moti Taamen, Apni Vritti Lagaao Re || De ||",
-      "Kahtaa Teun Puran Guru Se, Sumran Ki Vidhi Le Karke.",
+      "Shabd Guru Kaa Seep Samaanaa, Do Pad Do Pur Jaan Tise.",
+      "Abhed Roopi Moti Taamen, Apni Vritti Lagaao Re || 3 ||",
+      "Kahtaa Teun Pooran Guru Se, Sumran Ki Vidhi Le Karke.",
       "Ajpaa Jaap Jape Nishvaasar, Nirbhay Nagar Basaao Re || 4 ||"
     ]
   ],
@@ -101,5 +101,5 @@
   "overallOrder": 36,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 43",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

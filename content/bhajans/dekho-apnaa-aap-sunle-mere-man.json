@@ -22,7 +22,7 @@
         "जपले जाप अजाप ॥१ ॥"
       ],
       "romanLines": [
-        "Puran Guru Ki Shikshaa Paae, Baith Akelaa Dhyaan Lagaae.",
+        "Pooran Guru Ki Shikshaa Paae, Baith Akelaa Dhyaan Lagaae.",
         "Japle Jaap Ajaap || 1 ||"
       ]
     },
@@ -33,7 +33,7 @@
         "सब जग के हो बाप ॥२ ॥"
       ],
       "romanLines": [
-        "Paanch Tatv Kaa Tan Yah Naasi, Inkaa Drishtaa Tum Avinaasi.",
+        "Paanch Tatva Kaa Tan Yah Naasi, Inkaa Drishtaa Tum Avinaasi.",
         "Sab Jag Ke Ho Baap || 2 ||"
       ]
     },
@@ -44,7 +44,7 @@
         "लगे न तोहि सन्ताप ॥३ ॥"
       ],
       "romanLines": [
-        "Aanaa Jaanaa Tujh Men Naahin, Sthit Ho Tum Apne Maahin.",
+        "Aanaa Jaanaa Tujh Mein Naahin, Sthit Ho Tum Apne Maahin.",
         "Lage Na Tohi Santaap || 3 ||"
       ]
     },
@@ -55,17 +55,8 @@
         "जां महिं पुण्य न पाप ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun So Rup Tumhaaraa, Naam Rup Kaa Jo Aadhaaraa.",
-        "Jaan Mahin Puny Na Paap || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द्यठ"
-      ],
-      "romanLines": [
-        "Dyath"
+        "Kahe Teun So Roop Tumhaaraa, Naam Roop Kaa Jo Aadhaaraa.",
+        "Jaan Mahin Punya Na Paap || 4 ||"
       ]
     }
   ],
@@ -85,30 +76,24 @@
     [
       "कहे टेऊँ सो रूप तुम्हारा, नाम रूप का जो आधारा ।",
       "जां महिं पुण्य न पाप ॥४ ॥"
-    ],
-    [
-      "द्यठ"
     ]
   ],
   "romanLyrics": [
     [
-      "Puran Guru Ki Shikshaa Paae, Baith Akelaa Dhyaan Lagaae.",
+      "Pooran Guru Ki Shikshaa Paae, Baith Akelaa Dhyaan Lagaae.",
       "Japle Jaap Ajaap || 1 ||"
     ],
     [
-      "Paanch Tatv Kaa Tan Yah Naasi, Inkaa Drishtaa Tum Avinaasi.",
+      "Paanch Tatva Kaa Tan Yah Naasi, Inkaa Drishtaa Tum Avinaasi.",
       "Sab Jag Ke Ho Baap || 2 ||"
     ],
     [
-      "Aanaa Jaanaa Tujh Men Naahin, Sthit Ho Tum Apne Maahin.",
+      "Aanaa Jaanaa Tujh Mein Naahin, Sthit Ho Tum Apne Maahin.",
       "Lage Na Tohi Santaap || 3 ||"
     ],
     [
-      "Kahe Teun So Rup Tumhaaraa, Naam Rup Kaa Jo Aadhaaraa.",
-      "Jaan Mahin Puny Na Paap || 4 ||"
-    ],
-    [
-      "Dyath"
+      "Kahe Teun So Roop Tumhaaraa, Naam Roop Kaa Jo Aadhaaraa.",
+      "Jaan Mahin Punya Na Paap || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 685,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 364",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

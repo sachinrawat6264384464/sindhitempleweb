@@ -19,21 +19,21 @@
       "verseNumber": 1,
       "lines": [
         "भोग विषय से प्रीति लगाई, पाप कर्म में उम्र गँवाई ।",
-        "दान धर्म में दी नहिं पाई, कछु कीना नहिं उपकारा ॥8 ॥"
+        "दान धर्म में दी नहिं पाई, कछु कीना नहिं उपकारा ॥१ ॥"
       ],
       "romanLines": [
-        "Bhog Vishay Se Priti Lagaai, Paap Karm Men Umr Ganvaai.",
-        "Daan Dharm Men Di Nahin Paai, Kachhu Kinaa Nahin Upkaaraa || 8 ||"
+        "Bhog Vishay Se Preeti Lagaai, Paap Karm Mein Umr Ganvaai.",
+        "Daan Dharm Mein Di Nahin Paai, Kachhu Keenaa Nahin Upkaaraa || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
         "जाप ताप मैं कबहूँ न कीया, नेम व्रत में नहिं चित्त दीया ।",
-        "सनतों से कछु गुण ना लीया, नहिं तेरा नाम उच्चारा ॥२ ॥"
+        "सन्तों से कछु गुण ना लीया, नहिं तेरा नाम उच्चारा ॥२ ॥"
       ],
       "romanLines": [
-        "Jaap Taap Main Kabhun Na Kiyaa, Nem Vrat Men Nahin Chitt Diyaa.",
+        "Jaap Taap Main Kabhoon Na Kiyaa, Nem Vrat Mein Nahin Chitt Diyaa.",
         "Santon Se Kachhu Gun Naa Liyaa, Nahin Teraa Naam Uchchaaraa || 2 ||"
       ]
     },
@@ -45,18 +45,18 @@
       ],
       "romanLines": [
         "Kahe Teun Ab Kripaa Dhaaro, Janm Maran Kaa Dukh Nivaaro.",
-        "Bhav Saagar Se Paar Utaaro, Main Linaa Tab Aadhaaraa || 3 ||"
+        "Bhav Saagar Se Paar Utaaro, Main Leenaa Tab Aadhaaraa || 3 ||"
       ]
     }
   ],
   "lyrics": [
     [
       "भोग विषय से प्रीति लगाई, पाप कर्म में उम्र गँवाई ।",
-      "दान धर्म में दी नहिं पाई, कछु कीना नहिं उपकारा ॥8 ॥"
+      "दान धर्म में दी नहिं पाई, कछु कीना नहिं उपकारा ॥१ ॥"
     ],
     [
       "जाप ताप मैं कबहूँ न कीया, नेम व्रत में नहिं चित्त दीया ।",
-      "सनतों से कछु गुण ना लीया, नहिं तेरा नाम उच्चारा ॥२ ॥"
+      "सन्तों से कछु गुण ना लीया, नहिं तेरा नाम उच्चारा ॥२ ॥"
     ],
     [
       "कहे टेऊँ अब कृपा धारो, जन्म मरण का दूख निवारो ।",
@@ -65,16 +65,16 @@
   ],
   "romanLyrics": [
     [
-      "Bhog Vishay Se Priti Lagaai, Paap Karm Men Umr Ganvaai.",
-      "Daan Dharm Men Di Nahin Paai, Kachhu Kinaa Nahin Upkaaraa || 8 ||"
+      "Bhog Vishay Se Preeti Lagaai, Paap Karm Mein Umr Ganvaai.",
+      "Daan Dharm Mein Di Nahin Paai, Kachhu Keenaa Nahin Upkaaraa || 1 ||"
     ],
     [
-      "Jaap Taap Main Kabhun Na Kiyaa, Nem Vrat Men Nahin Chitt Diyaa.",
+      "Jaap Taap Main Kabhoon Na Kiyaa, Nem Vrat Mein Nahin Chitt Diyaa.",
       "Santon Se Kachhu Gun Naa Liyaa, Nahin Teraa Naam Uchchaaraa || 2 ||"
     ],
     [
       "Kahe Teun Ab Kripaa Dhaaro, Janm Maran Kaa Dukh Nivaaro.",
-      "Bhav Saagar Se Paar Utaaro, Main Linaa Tab Aadhaaraa || 3 ||"
+      "Bhav Saagar Se Paar Utaaro, Main Leenaa Tab Aadhaaraa || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -93,5 +93,5 @@
   "overallOrder": 402,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 235",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

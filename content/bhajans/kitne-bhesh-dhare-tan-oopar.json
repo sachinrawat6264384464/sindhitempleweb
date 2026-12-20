@@ -1,0 +1,118 @@
+{
+  "id": "bhajan-0488",
+  "slug": "kitne-bhesh-dhare-tan-oopar",
+  "categoryId": "raag-kohiyaari",
+  "categoryName": "राग कोहियारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "कितने भेष धरे तन ऊपर,",
+  "romanTitle": "Kitne Bhesh Dhare Tan Oopar,",
+  "firstLine": "Kitne Bhesh Dhare Tan Oopar,",
+  "heading": "।। राग कोद्यारी भजन ।। ९ ।। ४८९।।",
+  "tek": [
+    "कितने भेष धरे तन ऊपर,",
+    "गुरु बिन भटका खावे, मुक्ति न पावे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Kitne Bhesh Dhare Tan Oopar,",
+    "Guru Bin Bhatkaa Khaave, Mukti Na Paave (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "शिर पर जटा गले में माला,",
+        "अंग भभूति रमावे, मुक्ति न पावे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Shir Par Jataa Gale Mein Maalaa,",
+        "Ang Bhabhooti Ramaave, Mukti Na Paave || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सेल्ही पहरे सिंगी बजावे,",
+        "दर दर अलख जगावे, मुक्ति न पावे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Selhi Pahre Singi Bajaave,",
+        "Dar Dar Alakh Jagaave, Mukti Na Paave || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "काला पीला गेरू वस्त्र,",
+        "पहरे मूण्ड मुण्डावे, मुक्ति न पावे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kaalaa Peelaa Geru Vastra,",
+        "Pahre Moond Mundaave, Mukti Na Paave || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुरु ज्ञान बिना नर,",
+        "मानुष जन्म गँवावे, मुक्ति न पावे ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Guru Gyaan Binaa Nar,",
+        "Maanush Janm Ganvaave, Mukti Na Paave || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "शिर पर जटा गले में माला,",
+      "अंग भभूति रमावे, मुक्ति न पावे ॥१ ॥"
+    ],
+    [
+      "सेल्ही पहरे सिंगी बजावे,",
+      "दर दर अलख जगावे, मुक्ति न पावे ॥२ ॥"
+    ],
+    [
+      "काला पीला गेरू वस्त्र,",
+      "पहरे मूण्ड मुण्डावे, मुक्ति न पावे ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ गुरु ज्ञान बिना नर,",
+      "मानुष जन्म गँवावे, मुक्ति न पावे ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Shir Par Jataa Gale Mein Maalaa,",
+      "Ang Bhabhooti Ramaave, Mukti Na Paave || 1 ||"
+    ],
+    [
+      "Selhi Pahre Singi Bajaave,",
+      "Dar Dar Alakh Jagaave, Mukti Na Paave || 2 ||"
+    ],
+    [
+      "Kaalaa Peelaa Geru Vastra,",
+      "Pahre Moond Mundaave, Mukti Na Paave || 3 ||"
+    ],
+    [
+      "Kahe Teun Guru Gyaan Binaa Nar,",
+      "Maanush Janm Ganvaave, Mukti Na Paave || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "कितने भेष धरे तन ऊपर,",
+    "Kitne Bhesh Dhare Tan Oopar,",
+    "राग कोहियारी भजन 9",
+    "Raag Kohiyaari Bhajan 9"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-kohiyaari",
+    "bhajan"
+  ],
+  "displayOrder": 9,
+  "overallOrder": 488,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 273",
+  "updatedAt": "2026-12-20"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "bhajan-0218",
+  "slug": "suno-sajjan-meetaa-parho-gyaan-geetaa",
+  "categoryId": "raag-bhairvi",
+  "categoryName": "राग भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "सुनो सज्जन मीता, पढ़ो ज्ञान गीता",
+  "romanTitle": "Suno Sajjan Meetaa, Parho Gyaan Geetaa",
+  "firstLine": "Suno Sajjan Meetaa, Parho Gyaan Geetaa.",
+  "heading": "।। राग भैरवी भजन ।। ३ ।। २१८।॥।",
+  "tek": [
+    "सुनो सज्जन मीता, पढ़ो ज्ञान गीता ।",
+    "जन्म जात बीता, अमुल श्वास सारे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Suno Sajjan Meetaa, Parho Gyaan Geetaa.",
+    "Janm Jaat Beetaa, Amul Shvaas Saare (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "धर्म शील धारो, हरी हर उच्चारो ।",
+        "ममत मोह टारो, चलो चारु चारे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Dharm Sheel Dhaaro, Hari Har Uchchaaro.",
+        "Mamat Moh Taaro, Chalo Chaaru Chaare || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "करो सफल चोला, समय यह अमोला ।",
+        "बनो मीत गोला, गुरू के द्वारे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Karo Saphal Cholaa, Samay Yah Amolaa.",
+        "Bano Meet Golaa, Guru Ke Dvaare || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "वचन गुरु ध्याओ, सुरति को समाओ ।",
+        "कहे टेऊँ पावो, मुक्ति धाम प्यारे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Vachan Guru Dhyaao, Surti Ko Samaao.",
+        "Kahe Teun Paavo, Mukti Dhaam Pyaare || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "धर्म शील धारो, हरी हर उच्चारो ।",
+      "ममत मोह टारो, चलो चारु चारे ॥१ ॥"
+    ],
+    [
+      "करो सफल चोला, समय यह अमोला ।",
+      "बनो मीत गोला, गुरू के द्वारे ॥२ ॥"
+    ],
+    [
+      "वचन गुरु ध्याओ, सुरति को समाओ ।",
+      "कहे टेऊँ पावो, मुक्ति धाम प्यारे ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dharm Sheel Dhaaro, Hari Har Uchchaaro.",
+      "Mamat Moh Taaro, Chalo Chaaru Chaare || 1 ||"
+    ],
+    [
+      "Karo Saphal Cholaa, Samay Yah Amolaa.",
+      "Bano Meet Golaa, Guru Ke Dvaare || 2 ||"
+    ],
+    [
+      "Vachan Guru Dhyaao, Surti Ko Samaao.",
+      "Kahe Teun Paavo, Mukti Dhaam Pyaare || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सुनो सज्जन मीता, पढ़ो ज्ञान गीता",
+    "Suno Sajjan Meetaa, Parho Gyaan Geetaa",
+    "राग भैरवी भजन 3",
+    "Raag Bhairvi Bhajan 3"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-bhairvi",
+    "bhajan"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 218,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 137",
+  "updatedAt": "2026-12-20"
+}

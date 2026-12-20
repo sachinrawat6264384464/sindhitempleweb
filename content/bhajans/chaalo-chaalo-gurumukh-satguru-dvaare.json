@@ -4,17 +4,17 @@
   "categoryId": "raag-pilaa",
   "categoryName": "राग पीला",
   "romanCategoryName": "Raag Pilaa",
-  "title": "चालो चालो गुरुमुख सत्‌गुरु द्वारे,",
-  "romanTitle": "Chaalo Chaalo Gurumukh Sat‌Guru Dvaare,",
-  "firstLine": "Chaalo Chaalo Gurumukh Sat‌Guru Dvaare,",
+  "title": "चालो चालो गुरुमुख सत्गुरु द्वारे,",
+  "romanTitle": "Chaalo Chaalo Gurumukh Satguru Dvaare,",
+  "firstLine": "Chaalo Chaalo Gurumukh Satguru Dvaare,",
   "heading": "।। राग पीला भजन ॥। ८३ ।। ८०५॥।",
   "tek": [
-    "चालो चालो गुरुमुख सत्‌गुरु द्वारे,",
-    "सत्‌गुरु द्वारे मन में श्रद्धा धारे रे ॥ टेक ॥"
+    "चालो चालो गुरुमुख सत्गुरु द्वारे,",
+    "सत्गुरु द्वारे मन में श्रद्धा धारे रे ॥ टेक ॥"
   ],
   "romanTek": [
-    "Chaalo Chaalo Gurumukh Sat‌Guru Dvaare,",
-    "Sat‌Guru Dvaare Man Men Shraddhaa Dhaare Re (Tek)."
+    "Chaalo Chaalo Gurumukh Satguru Dvaare,",
+    "Satguru Dvaare Man Mein Shraddhaa Dhaare Re (Tek)."
   ],
   "verses": [
     {
@@ -35,7 +35,7 @@
         "हरिपुर भेजे तिस काज संबारे रे ॥२ ॥"
       ],
       "romanLines": [
-        "Vaikunth Ki Man Men Dhar Aasaa, Guru Pad Men Jo Karat Nivaasaa,",
+        "Vaikunth Ki Man Mein Dhar Aasaa, Guru Pad Mein Jo Karat Nivaasaa,",
         "Haripur Bheje Tis Kaaj Sambaare Re || 2 ||"
       ]
     },
@@ -57,8 +57,8 @@
         "गुरु पूरे के दर सब कुछ प्यारे रे ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Jis Mansaa Jaisi, Puri Kare Guru Taanki Taisi,",
-        "Guru Pure Ke Dar Sab Kuchh Pyaare Re || 4 ||"
+        "Kahe Teun Jis Mansaa Jaisi, Poori Kare Guru Taanki Taisi,",
+        "Guru Poore Ke Dar Sab Kuchh Pyaare Re || 4 ||"
       ]
     }
   ],
@@ -86,7 +86,7 @@
       "Mukti Karat Tis Shram Nivaare Re || 1 ||"
     ],
     [
-      "Vaikunth Ki Man Men Dhar Aasaa, Guru Pad Men Jo Karat Nivaasaa,",
+      "Vaikunth Ki Man Mein Dhar Aasaa, Guru Pad Mein Jo Karat Nivaasaa,",
       "Haripur Bheje Tis Kaaj Sambaare Re || 2 ||"
     ],
     [
@@ -94,13 +94,13 @@
       "Riddhi Siddhi Deke Tis Dukh Dard Taare Re || 3 ||"
     ],
     [
-      "Kahe Teun Jis Mansaa Jaisi, Puri Kare Guru Taanki Taisi,",
-      "Guru Pure Ke Dar Sab Kuchh Pyaare Re || 4 ||"
+      "Kahe Teun Jis Mansaa Jaisi, Poori Kare Guru Taanki Taisi,",
+      "Guru Poore Ke Dar Sab Kuchh Pyaare Re || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "चालो चालो गुरुमुख सत्‌गुरु द्वारे,",
-    "Chaalo Chaalo Gurumukh Sat‌Guru Dvaare,",
+    "चालो चालो गुरुमुख सत्गुरु द्वारे,",
+    "Chaalo Chaalo Gurumukh Satguru Dvaare,",
     "राग पीला भजन 82",
     "Raag Pilaa Bhajan 82"
   ],
@@ -114,5 +114,5 @@
   "overallOrder": 803,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 426",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

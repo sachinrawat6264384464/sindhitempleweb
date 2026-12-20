@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0418",
+  "slug": "sadguru-ke-sang-jaag-jigyaasu-gaao-govind-geet-saiyaan",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "सद्गुरु के संग जाग जिज्ञासू, गाओ गोविन्द गीत सैयां",
+  "romanTitle": "Sadguru Ke Sang Jaag Jigyaasu, Gaao Govind Geet Saiyaan",
+  "firstLine": "Sadguru Ke Sang Jaag Jigyaasu, Gaao Govind Geet Saiyaan (Tek).",
+  "heading": "।। राग तिलंग भजन ।। ५५ ।। ४१९।।",
+  "tek": [
+    "सद्गुरु के संग जाग जिज्ञासू, गाओ गोविन्द गीत सैयां ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Sadguru Ke Sang Jaag Jigyaasu, Gaao Govind Geet Saiyaan (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सद्गुरु के संग कर अभ्यासा, पाओ मन पर जीत सैयां ॥१ ॥"
+      ],
+      "romanLines": [
+        "Sadguru Ke Sang Kar Abhyaasaa, Paao Man Par Jeet Saiyaan || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सद्गुरु के संग सत्य वचन सुन, धारो मन प्रतीत सैयां ॥२ ॥"
+      ],
+      "romanLines": [
+        "Sadguru Ke Sang Satya Vachan Sun, Dhaaro Man Prateet Saiyaan || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सद्गुरु के संग पाये ज्ञाना, तोड़ो भ्रमन भीत सैयां ॥३ ॥"
+      ],
+      "romanLines": [
+        "Sadguru Ke Sang Paaye Gyaanaa, Toro Bhraman Bheet Saiyaan || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहता टेऊँ सद्गुरु के संग, सीखो सुमरन रीत सैयां ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahtaa Teun Sadguru Ke Sang, Seekho Sumran Reet Saiyaan || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सद्गुरु के संग कर अभ्यासा, पाओ मन पर जीत सैयां ॥१ ॥"
+    ],
+    [
+      "सद्गुरु के संग सत्य वचन सुन, धारो मन प्रतीत सैयां ॥२ ॥"
+    ],
+    [
+      "सद्गुरु के संग पाये ज्ञाना, तोड़ो भ्रमन भीत सैयां ॥३ ॥"
+    ],
+    [
+      "कहता टेऊँ सद्गुरु के संग, सीखो सुमरन रीत सैयां ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sadguru Ke Sang Kar Abhyaasaa, Paao Man Par Jeet Saiyaan || 1 ||"
+    ],
+    [
+      "Sadguru Ke Sang Satya Vachan Sun, Dhaaro Man Prateet Saiyaan || 2 ||"
+    ],
+    [
+      "Sadguru Ke Sang Paaye Gyaanaa, Toro Bhraman Bheet Saiyaan || 3 ||"
+    ],
+    [
+      "Kahtaa Teun Sadguru Ke Sang, Seekho Sumran Reet Saiyaan || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सद्गुरु के संग जाग जिज्ञासू, गाओ गोविन्द गीत सैयां",
+    "Sadguru Ke Sang Jaag Jigyaasu, Gaao Govind Geet Saiyaan",
+    "राग तिलंग भजन 55",
+    "Raag Tilang Bhajan 55"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 55,
+  "overallOrder": 418,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 241",
+  "updatedAt": "2026-12-20"
+}

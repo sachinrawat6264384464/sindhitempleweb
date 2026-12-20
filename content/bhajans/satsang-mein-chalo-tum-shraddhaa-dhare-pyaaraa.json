@@ -1,0 +1,107 @@
+{
+  "id": "bhajan-0814",
+  "slug": "satsang-mein-chalo-tum-shraddhaa-dhare-pyaaraa",
+  "categoryId": "raag-maanjh",
+  "categoryName": "राग मांझ",
+  "romanCategoryName": "Raag Maanjh",
+  "title": "सत्संग में चलो तुम, श्रद्धा धरे प्यारा",
+  "romanTitle": "Satsang Mein Chalo Tum, Shraddhaa Dhare Pyaaraa",
+  "firstLine": "Satsang Mein Chalo Tum, Shraddhaa Dhare Pyaaraa.",
+  "heading": "।। राग मांझ भजन ।। ३ ।। ८१६।॥।",
+  "tek": [
+    "सत्संग में चलो तुम, श्रद्धा धरे प्यारा ।",
+    "श्रवण करे वचन को, मन में करो विचारा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Satsang Mein Chalo Tum, Shraddhaa Dhare Pyaaraa.",
+    "Shravan Kare Vachan Ko, Man Mein Karo Vichaaraa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्संग के वचन से, अज्ञान नाश होवे ।",
+        "पावन अभेद ज्ञाना, उपजे हृदय मँझारा ।8 ॥१ ॥"
+      ],
+      "romanLines": [
+        "Satsang Ke Vachan Se, Agyaan Naash Hove.",
+        "Paavan Abhed Gyaanaa, Upje Hriday Manjhaaraa.8 || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संसार रोग भारी, सब जीव को लगा है ।",
+        "सत्संग की दवा से, मिट जात रोग सारा ॥२ ॥"
+      ],
+      "romanLines": [
+        "Sansaar Rog Bhaari, Sab Jeev Ko Lagaa Hai.",
+        "Satsang Ki Davaa Se, Mit Jaat Rog Saaraa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "व्यवहार पुनि परमार्थ, सत्संग माहिं सिद्ध हो ।",
+        "सुरतरु समान सतूसंग, फल देत है अपारा ॥३ ॥",
+        "भव सिन्धु माहिं जानो, सत्संग दृढ़ नौका ।",
+        "कहे टेऊँ ताहिं चढ़ कर, पल में तरो उदारा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Vyavhaar Puni Parmaarth, Satsang Maahin Siddh Ho.",
+        "Suratru Samaan Satoosang, Phal Det Hai Apaaraa || 3 ||",
+        "Bhav Sindhu Maahin Jaano, Satsang Drirh Naukaa.",
+        "Kahe Teun Taahin Charh Kar, Pal Mein Taro Udaaraa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्संग के वचन से, अज्ञान नाश होवे ।",
+      "पावन अभेद ज्ञाना, उपजे हृदय मँझारा ।8 ॥१ ॥"
+    ],
+    [
+      "संसार रोग भारी, सब जीव को लगा है ।",
+      "सत्संग की दवा से, मिट जात रोग सारा ॥२ ॥"
+    ],
+    [
+      "व्यवहार पुनि परमार्थ, सत्संग माहिं सिद्ध हो ।",
+      "सुरतरु समान सतूसंग, फल देत है अपारा ॥३ ॥",
+      "भव सिन्धु माहिं जानो, सत्संग दृढ़ नौका ।",
+      "कहे टेऊँ ताहिं चढ़ कर, पल में तरो उदारा ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satsang Ke Vachan Se, Agyaan Naash Hove.",
+      "Paavan Abhed Gyaanaa, Upje Hriday Manjhaaraa.8 || 1 ||"
+    ],
+    [
+      "Sansaar Rog Bhaari, Sab Jeev Ko Lagaa Hai.",
+      "Satsang Ki Davaa Se, Mit Jaat Rog Saaraa || 2 ||"
+    ],
+    [
+      "Vyavhaar Puni Parmaarth, Satsang Maahin Siddh Ho.",
+      "Suratru Samaan Satoosang, Phal Det Hai Apaaraa || 3 ||",
+      "Bhav Sindhu Maahin Jaano, Satsang Drirh Naukaa.",
+      "Kahe Teun Taahin Charh Kar, Pal Mein Taro Udaaraa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सत्संग में चलो तुम, श्रद्धा धरे प्यारा",
+    "Satsang Mein Chalo Tum, Shraddhaa Dhare Pyaaraa",
+    "राग मांझ भजन 3",
+    "Raag Maanjh Bhajan 3"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-maanjh",
+    "bhajan"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 814,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 432",
+  "updatedAt": "2026-12-20"
+}

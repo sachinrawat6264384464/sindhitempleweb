@@ -1,0 +1,97 @@
+{
+  "id": "bhajan-0316",
+  "slug": "santon-ki-yah-reeti-sanaatan-sabko-prem-pilaate-hain",
+  "categoryId": "raag-zilaa",
+  "categoryName": "राग ज़िला",
+  "romanCategoryName": "Raag Zilaa",
+  "title": "सन्तों की यह रीति सनातन, सबको प्रेम पिलाते हैं",
+  "romanTitle": "Santon Ki Yah Reeti Sanaatan, Sabko Prem Pilaate Hain",
+  "firstLine": "Santon Ki Yah Reeti Sanaatan, Sabko Prem Pilaate Hain (Tek).",
+  "heading": "।। राग ज़िला भजन ।। ३ ।। ३१६।।",
+  "tek": [
+    "सन्तों की यह रीति सनातन, सबको प्रेम पिलाते हैं ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Santon Ki Yah Reeti Sanaatan, Sabko Prem Pilaate Hain (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "काम क्रोध मद ताप कलेशा, जुगती साथ जलाते हैं ।",
+        "धर्म कर्म की नीत सिखाकर, सीधी राह चलाते हैं ॥१ ॥"
+      ],
+      "romanLines": [
+        "Kaam Krodh Mad Taap Kaleshaa, Jugti Saath Jalaate Hain.",
+        "Dharm Karm Ki Neet Sikhaakar, Seedhi Raah Chalaate Hain || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जड़ चेतन की ग्रन्थी खोले, निज स्वरूप मिलाते हैं ।",
+        "जीव ईश का भेद मिटाकर, एक ब्रह्म दिखलाते हैं ॥२ ॥"
+      ],
+      "romanLines": [
+        "Jar Chetan Ki Granthi Khole, Nij Svaroop Milaate Hain.",
+        "Jeev Ish Kaa Bhed Mitaakar, Ek Brahm Dikhlaate Hain || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "आतम का उपदेश बताकर, मन से जगत भुलाते हैं ।",
+        "कहता टेऊँ द्वन्द्व दूर कर, सम की सेज सुलाते हैं ॥३ ॥"
+      ],
+      "romanLines": [
+        "Aatam Kaa Updesh Bataakar, Man Se Jagat Bhulaate Hain.",
+        "Kahtaa Teun Dvandva Door Kar, Sam Ki Sej Sulaate Hain || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "काम क्रोध मद ताप कलेशा, जुगती साथ जलाते हैं ।",
+      "धर्म कर्म की नीत सिखाकर, सीधी राह चलाते हैं ॥१ ॥"
+    ],
+    [
+      "जड़ चेतन की ग्रन्थी खोले, निज स्वरूप मिलाते हैं ।",
+      "जीव ईश का भेद मिटाकर, एक ब्रह्म दिखलाते हैं ॥२ ॥"
+    ],
+    [
+      "आतम का उपदेश बताकर, मन से जगत भुलाते हैं ।",
+      "कहता टेऊँ द्वन्द्व दूर कर, सम की सेज सुलाते हैं ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kaam Krodh Mad Taap Kaleshaa, Jugti Saath Jalaate Hain.",
+      "Dharm Karm Ki Neet Sikhaakar, Seedhi Raah Chalaate Hain || 1 ||"
+    ],
+    [
+      "Jar Chetan Ki Granthi Khole, Nij Svaroop Milaate Hain.",
+      "Jeev Ish Kaa Bhed Mitaakar, Ek Brahm Dikhlaate Hain || 2 ||"
+    ],
+    [
+      "Aatam Kaa Updesh Bataakar, Man Se Jagat Bhulaate Hain.",
+      "Kahtaa Teun Dvandva Door Kar, Sam Ki Sej Sulaate Hain || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सन्तों की यह रीति सनातन, सबको प्रेम पिलाते हैं",
+    "Santon Ki Yah Reeti Sanaatan, Sabko Prem Pilaate Hain",
+    "राग ज़िला भजन 3",
+    "Raag Zilaa Bhajan 3"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-zilaa",
+    "bhajan"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 316,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 190",
+  "updatedAt": "2026-12-20"
+}

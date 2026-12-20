@@ -38,21 +38,12 @@
     {
       "verseNumber": 3,
       "lines": [
-        "सद्‌गुरु से मिल सम सुख पाओ, भेद भ्रम हरे भ्रान्ती ॥ डे ॥",
+        "सद्गुरु से मिल सम सुख पाओ, भेद भ्रम हरे भ्रान्ती ॥३ ॥",
         "कहे टेऊँ हरि सुमरण करके, लखले अपनी ज़ाती ॥४ ॥"
       ],
       "romanLines": [
-        "Sad‌Guru Se Mil Sam Sukh Paao, Bhed Bhram Hare Bhraanti || De ||",
+        "Sadguru Se Mil Sam Sukh Paao, Bhed Bhram Hare Bhraanti || 3 ||",
         "Kahe Teun Hari Sumran Karke, Lakhle Apni Zaati || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "द्द्"
-      ],
-      "romanLines": [
-        "Dd"
       ]
     }
   ],
@@ -64,11 +55,8 @@
       "चारों साधन को तुम साधे, ध्यान धरो दिन राती ॥२ ॥"
     ],
     [
-      "सद्‌गुरु से मिल सम सुख पाओ, भेद भ्रम हरे भ्रान्ती ॥ डे ॥",
+      "सद्गुरु से मिल सम सुख पाओ, भेद भ्रम हरे भ्रान्ती ॥३ ॥",
       "कहे टेऊँ हरि सुमरण करके, लखले अपनी ज़ाती ॥४ ॥"
-    ],
-    [
-      "द्द्"
     ]
   ],
   "romanLyrics": [
@@ -79,11 +67,8 @@
       "Chaaron Saadhan Ko Tum Saadhe, Dhyaan Dharo Din Raati || 2 ||"
     ],
     [
-      "Sad‌Guru Se Mil Sam Sukh Paao, Bhed Bhram Hare Bhraanti || De ||",
+      "Sadguru Se Mil Sam Sukh Paao, Bhed Bhram Hare Bhraanti || 3 ||",
       "Kahe Teun Hari Sumran Karke, Lakhle Apni Zaati || 4 ||"
-    ],
-    [
-      "Dd"
     ]
   ],
   "alternateSpellings": [
@@ -102,5 +87,5 @@
   "overallOrder": 63,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 56",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

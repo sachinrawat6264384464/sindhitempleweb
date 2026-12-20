@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Sadguru Param Udaariyaan,",
-    "Main Vaari Jaavaan Devo Ji Apnaa Didaariyaan (Tek)."
+    "Main Vaari Jaavaan Devo Ji Apnaa Deedaariyaan (Tek)."
   ],
   "verses": [
     {
@@ -24,7 +24,7 @@
         "खोलो अपना किवाड़ियां ॥१ ॥"
       ],
       "romanLines": [
-        "Dur Desh Se Sangti Aai, Darshan Khaatir Bahu Tarphaai.",
+        "Door Desh Se Sangati Aai, Darshan Khaatir Bahu Tarphaai.",
         "Kholo Apnaa Kivaariyaan || 1 ||"
       ]
     },
@@ -35,7 +35,7 @@
         "आये शरण तिहारियां ॥२ ॥"
       ],
       "romanLines": [
-        "Avgun Hamre Chit Na Dhaaro, Darshan De Sab Dosh Nivaaro.",
+        "Avgun Hamre Cheet Na Dhaaro, Darshan De Sab Dosh Nivaaro.",
         "Aaye Sharan Tihaariyaan || 2 ||"
       ]
     },
@@ -46,8 +46,8 @@
         "दूर करो दुख भारियां ॥३ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Ab Kripaa Kije, Sadguru Apnaa Darshan Dije.",
-        "Dur Karo Dukh Bhaariyaan || 3 ||"
+        "Kahe Teun Ab Kripaa Keeje, Sadguru Apnaa Darshan Deeje.",
+        "Door Karo Dukh Bhaariyaan || 3 ||"
       ]
     }
   ],
@@ -67,16 +67,16 @@
   ],
   "romanLyrics": [
     [
-      "Dur Desh Se Sangti Aai, Darshan Khaatir Bahu Tarphaai.",
+      "Door Desh Se Sangati Aai, Darshan Khaatir Bahu Tarphaai.",
       "Kholo Apnaa Kivaariyaan || 1 ||"
     ],
     [
-      "Avgun Hamre Chit Na Dhaaro, Darshan De Sab Dosh Nivaaro.",
+      "Avgun Hamre Cheet Na Dhaaro, Darshan De Sab Dosh Nivaaro.",
       "Aaye Sharan Tihaariyaan || 2 ||"
     ],
     [
-      "Kahe Teun Ab Kripaa Kije, Sadguru Apnaa Darshan Dije.",
-      "Dur Karo Dukh Bhaariyaan || 3 ||"
+      "Kahe Teun Ab Kripaa Keeje, Sadguru Apnaa Darshan Deeje.",
+      "Door Karo Dukh Bhaariyaan || 3 ||"
     ]
   ],
   "alternateSpellings": [
@@ -95,5 +95,5 @@
   "overallOrder": 120,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 86",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

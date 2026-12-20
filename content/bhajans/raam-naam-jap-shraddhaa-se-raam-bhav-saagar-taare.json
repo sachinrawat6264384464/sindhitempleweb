@@ -27,7 +27,7 @@
       ],
       "romanLines": [
         "Raam Naam Ke Naukaa Maahin Charhle Tu,",
-        "Bhav Saagar Se Sahje Paar Utrale Tu,",
+        "Bhav Saagar Se Sahje Paar Utarle Tu,",
         "Moksh Dhaam Ko Tum Paao, Dukh Nahin Hai Jaamen,",
         "Sadaa Sukhkaari || 1 ||"
       ]
@@ -36,15 +36,15 @@
       "verseNumber": 2,
       "lines": [
         "राम नाम का अमृत अहनिश पीजिये,",
-        "जीवन मुक्‍्ती होकर जग में जीजिये ।",
+        "जीवन मुक्ती होकर जग में जीजिये ।",
         "जन्म मरन का दूख हरो, फेर न आवो कबहूं,",
-        "गर्भ मंजझारी ॥२ ॥"
+        "गर्भ मँझारी ॥२ ॥"
       ],
       "romanLines": [
-        "Raam Naam Kaa Amrit Ahnish Pijiye,",
-        "Jivan Muk‍Ti Hokar Jag Men Jijiye.",
-        "Janm Maran Kaa Dukh Haro, Pher Na Aavo Kabhun,",
-        "Garbh Manjjhaari || 2 ||"
+        "Raam Naam Kaa Amrit Ahnish Peejiye,",
+        "Jeevan Mukti Hokar Jag Mein Jeejiye.",
+        "Janm Maran Kaa Dukh Haro, Pher Na Aavo Kabhoon,",
+        "Garbh Manjhaari || 2 ||"
       ]
     },
     {
@@ -58,7 +58,7 @@
       "romanLines": [
         "Raam Naam Bin Aur Na Mukh Se Boliye,",
         "Raam Naam Ko Hriday Andar Toliye.",
-        "Raam Naam Men Chit Laae, Darshan Karle Hari Kaa,",
+        "Raam Naam Mein Chit Laae, Darshan Karle Hari Kaa,",
         "Jo Hitkaari || 3 ||"
       ]
     },
@@ -71,7 +71,7 @@
         "सफली हो सारी ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun. Jag. Bhitar Saadhan Jete Hain,",
+        "Kahe Teun. Jag. Bheetar Saadhan Jete Hain,",
         "Raam Naam Ke Sumran Sam Nahin Tete Hain.",
         "Taante Sab Taj Raam Bhajo, Jaanke Sumran Se Aayu,",
         "Saphli Ho Saari || 4 ||"
@@ -87,9 +87,9 @@
     ],
     [
       "राम नाम का अमृत अहनिश पीजिये,",
-      "जीवन मुक्‍्ती होकर जग में जीजिये ।",
+      "जीवन मुक्ती होकर जग में जीजिये ।",
       "जन्म मरन का दूख हरो, फेर न आवो कबहूं,",
-      "गर्भ मंजझारी ॥२ ॥"
+      "गर्भ मँझारी ॥२ ॥"
     ],
     [
       "राम नाम बिन और न मुख से बोलिये,",
@@ -107,24 +107,24 @@
   "romanLyrics": [
     [
       "Raam Naam Ke Naukaa Maahin Charhle Tu,",
-      "Bhav Saagar Se Sahje Paar Utrale Tu,",
+      "Bhav Saagar Se Sahje Paar Utarle Tu,",
       "Moksh Dhaam Ko Tum Paao, Dukh Nahin Hai Jaamen,",
       "Sadaa Sukhkaari || 1 ||"
     ],
     [
-      "Raam Naam Kaa Amrit Ahnish Pijiye,",
-      "Jivan Muk‍Ti Hokar Jag Men Jijiye.",
-      "Janm Maran Kaa Dukh Haro, Pher Na Aavo Kabhun,",
-      "Garbh Manjjhaari || 2 ||"
+      "Raam Naam Kaa Amrit Ahnish Peejiye,",
+      "Jeevan Mukti Hokar Jag Mein Jeejiye.",
+      "Janm Maran Kaa Dukh Haro, Pher Na Aavo Kabhoon,",
+      "Garbh Manjhaari || 2 ||"
     ],
     [
       "Raam Naam Bin Aur Na Mukh Se Boliye,",
       "Raam Naam Ko Hriday Andar Toliye.",
-      "Raam Naam Men Chit Laae, Darshan Karle Hari Kaa,",
+      "Raam Naam Mein Chit Laae, Darshan Karle Hari Kaa,",
       "Jo Hitkaari || 3 ||"
     ],
     [
-      "Kahe Teun. Jag. Bhitar Saadhan Jete Hain,",
+      "Kahe Teun. Jag. Bheetar Saadhan Jete Hain,",
       "Raam Naam Ke Sumran Sam Nahin Tete Hain.",
       "Taante Sab Taj Raam Bhajo, Jaanke Sumran Se Aayu,",
       "Saphli Ho Saari || 4 ||"
@@ -146,5 +146,5 @@
   "overallOrder": 689,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 366",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

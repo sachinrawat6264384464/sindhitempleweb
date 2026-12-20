@@ -1,0 +1,99 @@
+{
+  "id": "bhajan-0371",
+  "slug": "pyaalaa-prem-kaa-chaaho-dharo-tum-sees-ki-dakshinaa",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "प्याला प्रेम का चाहो, धरो तुम सीस की दक्षिना",
+  "romanTitle": "Pyaalaa Prem Kaa Chaaho, Dharo Tum Sees Ki Dakshinaa",
+  "firstLine": "Pyaalaa Prem Kaa Chaaho, Dharo Tum Sees Ki Dakshinaa.",
+  "heading": "।। राग तिलंग भजन ।। ८ ।। ३७२",
+  "tek": [
+    "प्याला प्रेम का चाहो, धरो तुम सीस की दक्षिना ।",
+    "मिटाके मान तन मन का, नम्रता भाव को रखना ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Pyaalaa Prem Kaa Chaaho, Dharo Tum Sees Ki Dakshinaa.",
+    "Mitaake Maan Tan Man Kaa, Namrataa Bhaav Ko Rakhnaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गुरू की शरण में जाकर, करो तुम सेव श्रद्धा से ।",
+        "सचा उपदेश ले गुरु से, निजातम लाल को लखना ॥१ ॥"
+      ],
+      "romanLines": [
+        "Guru Ki Sharan Mein Jaakar, Karo Tum Sev Shraddhaa Se.",
+        "Sachaa Updesh Le Guru Se, Nijaatam Laal Ko Lakhnaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हटा मन के सकल फुरने, धरो तुम ध्यान आतम का ।",
+        "शब्द का सार तुम लेकर, अमी रस को सदा चखना ॥२ ॥"
+      ],
+      "romanLines": [
+        "Hataa Man Ke Sakal Phurne, Dharo Tum Dhyaan Aatam Kaa.",
+        "Shabd Kaa Saar Tum Lekar, Ami Ras Ko Sadaa Chakhnaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ कटे बन्धन, रहो जीवन मुक्ति जग में ।",
+        "लगे ना पाप पुण्य कोई, मिटे जम काल की जखना ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Kate Bandhan, Raho Jeevan Mukti Jag Mein.",
+        "Lage Naa Paap Punya Koi, Mite Jam Kaal Ki Jakhnaa || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "गुरू की शरण में जाकर, करो तुम सेव श्रद्धा से ।",
+      "सचा उपदेश ले गुरु से, निजातम लाल को लखना ॥१ ॥"
+    ],
+    [
+      "हटा मन के सकल फुरने, धरो तुम ध्यान आतम का ।",
+      "शब्द का सार तुम लेकर, अमी रस को सदा चखना ॥२ ॥"
+    ],
+    [
+      "कहे टेऊँ कटे बन्धन, रहो जीवन मुक्ति जग में ।",
+      "लगे ना पाप पुण्य कोई, मिटे जम काल की जखना ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Guru Ki Sharan Mein Jaakar, Karo Tum Sev Shraddhaa Se.",
+      "Sachaa Updesh Le Guru Se, Nijaatam Laal Ko Lakhnaa || 1 ||"
+    ],
+    [
+      "Hataa Man Ke Sakal Phurne, Dharo Tum Dhyaan Aatam Kaa.",
+      "Shabd Kaa Saar Tum Lekar, Ami Ras Ko Sadaa Chakhnaa || 2 ||"
+    ],
+    [
+      "Kahe Teun Kate Bandhan, Raho Jeevan Mukti Jag Mein.",
+      "Lage Naa Paap Punya Koi, Mite Jam Kaal Ki Jakhnaa || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "प्याला प्रेम का चाहो, धरो तुम सीस की दक्षिना",
+    "Pyaalaa Prem Kaa Chaaho, Dharo Tum Sees Ki Dakshinaa",
+    "राग तिलंग भजन 8",
+    "Raag Tilang Bhajan 8"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 8,
+  "overallOrder": 371,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 220",
+  "updatedAt": "2026-12-20"
+}

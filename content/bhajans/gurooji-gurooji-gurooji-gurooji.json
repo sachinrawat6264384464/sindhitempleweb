@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0742",
+  "slug": "gurooji-gurooji-gurooji-gurooji",
+  "categoryId": "raag-pilaa",
+  "categoryName": "राग पीला",
+  "romanCategoryName": "Raag Pilaa",
+  "title": "गुरूजी गुरूजी गुरूजी गुरूजी",
+  "romanTitle": "Gurooji Gurooji Gurooji Gurooji",
+  "firstLine": "Gurooji Gurooji Gurooji Gurooji (Tek).",
+  "heading": "।। राग पीला भजन ॥।। २२ ।। ७४४।॥।",
+  "tek": [
+    "गुरूजी गुरूजी गुरूजी गुरूजी ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Gurooji Gurooji Gurooji Gurooji (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "तुम सर्व देवन के देवा हो, तुम आनन्द रूप अखेवा हो ।",
+        "तुम आतम एक अभेवा हो ॥१ ॥"
+      ],
+      "romanLines": [
+        "Tum Sarv Devan Ke Devaa Ho, Tum Aanand Roop Akhevaa Ho.",
+        "Tum Aatam Ek Abhevaa Ho || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तुम आदि पुरुष अवतारी हो, तुम पावन परम उदारी हो ।",
+        "तुम पूरण पर उपकारी हो ॥२ ॥"
+      ],
+      "romanLines": [
+        "Tum Aadi Purush Avtaari Ho, Tum Paavan Param Udaari Ho.",
+        "Tum Pooran Par Upkaari Ho || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "तुम सब जग के पित माता हो, तुम दीनबन्धु सुखदाता हो ।",
+        "तुम तीन काल का ज्ञाता हो ॥३ ॥"
+      ],
+      "romanLines": [
+        "Tum Sab Jag Ke Pit Maataa Ho, Tum Deenbandhu Sukhdaataa Ho.",
+        "Tum Teen Kaal Kaa Gyaataa Ho || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "तुम पूरण प्रेम प्रकाशी हो, तुम अमर देश के वासी हो ।",
+        "तुम कहे टेऊँ सुखरासी हो ॥४ ॥"
+      ],
+      "romanLines": [
+        "Tum Pooran Prem Prakaashi Ho, Tum Amar Desh Ke Vaasi Ho.",
+        "Tum Kahe Teun Sukhraasi Ho || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "तुम सर्व देवन के देवा हो, तुम आनन्द रूप अखेवा हो ।",
+      "तुम आतम एक अभेवा हो ॥१ ॥"
+    ],
+    [
+      "तुम आदि पुरुष अवतारी हो, तुम पावन परम उदारी हो ।",
+      "तुम पूरण पर उपकारी हो ॥२ ॥"
+    ],
+    [
+      "तुम सब जग के पित माता हो, तुम दीनबन्धु सुखदाता हो ।",
+      "तुम तीन काल का ज्ञाता हो ॥३ ॥"
+    ],
+    [
+      "तुम पूरण प्रेम प्रकाशी हो, तुम अमर देश के वासी हो ।",
+      "तुम कहे टेऊँ सुखरासी हो ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tum Sarv Devan Ke Devaa Ho, Tum Aanand Roop Akhevaa Ho.",
+      "Tum Aatam Ek Abhevaa Ho || 1 ||"
+    ],
+    [
+      "Tum Aadi Purush Avtaari Ho, Tum Paavan Param Udaari Ho.",
+      "Tum Pooran Par Upkaari Ho || 2 ||"
+    ],
+    [
+      "Tum Sab Jag Ke Pit Maataa Ho, Tum Deenbandhu Sukhdaataa Ho.",
+      "Tum Teen Kaal Kaa Gyaataa Ho || 3 ||"
+    ],
+    [
+      "Tum Pooran Prem Prakaashi Ho, Tum Amar Desh Ke Vaasi Ho.",
+      "Tum Kahe Teun Sukhraasi Ho || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "गुरूजी गुरूजी गुरूजी गुरूजी",
+    "Gurooji Gurooji Gurooji Gurooji",
+    "राग पीला भजन 21",
+    "Raag Pilaa Bhajan 21"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pilaa",
+    "bhajan"
+  ],
+  "displayOrder": 21,
+  "overallOrder": 742,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 394",
+  "updatedAt": "2026-12-20"
+}

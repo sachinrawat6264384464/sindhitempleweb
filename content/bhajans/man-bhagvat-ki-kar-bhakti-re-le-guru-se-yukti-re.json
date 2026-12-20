@@ -23,8 +23,8 @@
         "हरि भक्ती देती मुक्ती रे ॥१ ॥"
       ],
       "romanLines": [
-        "Sarv Kaamnaa Chhor Jagat Ki, Aasaa Hari Ki Kije.",
-        "Man Buddhi Indriyaan Nishchal Karke, Naam Hari Kaa Lije.",
+        "Sarv Kaamnaa Chhor Jagat Ki, Aasaa Hari Ki Keeje.",
+        "Man Buddhi Indriyaan Nishchal Karke, Naam Hari Kaa Leeje.",
         "Hari Bhakti Deti Mukti Re || 1 ||"
       ]
     },
@@ -36,8 +36,8 @@
         "हरि भक्ती दे गुण शक्ती रे ॥२ ॥"
       ],
       "romanLines": [
-        "Hari Bhakti Hai Sab Te Unchi, Sarv Sukhon Ki Mulaa.",
-        "Mul Sinchan Se Sinchaa Jaave, Daar Paat Phal Phulaa.",
+        "Hari Bhakti Hai Sab Te Oonchi, Sarv Sukhon Ki Moolaa.",
+        "Mool Seenchan Se Seenchaa Jaave, Daar Paat Phal Phoolaa.",
         "Hari Bhakti De Gun Shakti Re || 2 ||"
       ]
     },
@@ -49,8 +49,8 @@
         "यह ईश्वर की है उक्ती रे ॥३ ॥"
       ],
       "romanLines": [
-        "Chatur Bhaanti Ke Bhakt Jagat Men, Mujhko Priy Hain Saare.",
-        "Taamen Nishkaami Nirmaani, Jnyaani Adhik Pyaare.",
+        "Chatur Bhaanti Ke Bhakt Jagat Mein, Mujhko Priy Hain Saare.",
+        "Taamen Nishkaami Nirmaani, Gyaani Adhik Pyaare.",
         "Yah Ishvar Ki Hai Ukti Re || 3 ||"
       ]
     },
@@ -63,17 +63,8 @@
       ],
       "romanLines": [
         "Soi Sant Guru Hai Soi, Maat Pitaa So Maano.",
-        "Kahe Teun So Saachaa Bandhu, Soi Mit Pachhaano.",
-        "Jo Hari Men Hi Anurakti Re || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "गठ्ठ"
-      ],
-      "romanLines": [
-        "Gathth"
+        "Kahe Teun So Saachaa Bandhu, Soi Meet Pachhaano.",
+        "Jo Hari Mein Hi Anurakti Re || 4 ||"
       ]
     }
   ],
@@ -97,34 +88,28 @@
       "सोई सन्त गुरू है सोई, मात पिता सो मानो ।",
       "कहे टेऊँ सो साचा बन्धू, सोई मीत पछानो ।",
       "जो हरि में ही अनुरक्ती रे ॥४ ॥"
-    ],
-    [
-      "गठ्ठ"
     ]
   ],
   "romanLyrics": [
     [
-      "Sarv Kaamnaa Chhor Jagat Ki, Aasaa Hari Ki Kije.",
-      "Man Buddhi Indriyaan Nishchal Karke, Naam Hari Kaa Lije.",
+      "Sarv Kaamnaa Chhor Jagat Ki, Aasaa Hari Ki Keeje.",
+      "Man Buddhi Indriyaan Nishchal Karke, Naam Hari Kaa Leeje.",
       "Hari Bhakti Deti Mukti Re || 1 ||"
     ],
     [
-      "Hari Bhakti Hai Sab Te Unchi, Sarv Sukhon Ki Mulaa.",
-      "Mul Sinchan Se Sinchaa Jaave, Daar Paat Phal Phulaa.",
+      "Hari Bhakti Hai Sab Te Oonchi, Sarv Sukhon Ki Moolaa.",
+      "Mool Seenchan Se Seenchaa Jaave, Daar Paat Phal Phoolaa.",
       "Hari Bhakti De Gun Shakti Re || 2 ||"
     ],
     [
-      "Chatur Bhaanti Ke Bhakt Jagat Men, Mujhko Priy Hain Saare.",
-      "Taamen Nishkaami Nirmaani, Jnyaani Adhik Pyaare.",
+      "Chatur Bhaanti Ke Bhakt Jagat Mein, Mujhko Priy Hain Saare.",
+      "Taamen Nishkaami Nirmaani, Gyaani Adhik Pyaare.",
       "Yah Ishvar Ki Hai Ukti Re || 3 ||"
     ],
     [
       "Soi Sant Guru Hai Soi, Maat Pitaa So Maano.",
-      "Kahe Teun So Saachaa Bandhu, Soi Mit Pachhaano.",
-      "Jo Hari Men Hi Anurakti Re || 4 ||"
-    ],
-    [
-      "Gathth"
+      "Kahe Teun So Saachaa Bandhu, Soi Meet Pachhaano.",
+      "Jo Hari Mein Hi Anurakti Re || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -143,5 +128,5 @@
   "overallOrder": 362,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 214",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

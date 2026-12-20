@@ -14,18 +14,18 @@
   ],
   "romanTek": [
     "Prabhuji Kar Kripaa Jan Jaani.",
-    "Sab Gun Sampann Tum Ho Svaami Main Hun Avgun Khaani (Tek)."
+    "Sab Gun Sampann Tum Ho Svaami Main Hoon Avgun Khaani (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
         "प्रबल है प्रभू तेरी माया मोहे मुनिवर ज्ञानी ।",
-        "मैं निर्बल किस लेखे माहीं अति हूं मूण्ड अज्ञानी ॥१ ॥१ ॥"
+        "मैं निर्बल किस लेखे माहीं अति हूं मूण्ड अज्ञानी ॥१ ॥"
       ],
       "romanLines": [
-        "Prabal Hai Prabhu Teri Maayaa Mohe Munivar Jnyaani.",
-        "Main Nirbal Kis Lekhe Maahin Ati Hun Mund Ajnyaani || 1 || 1 ||"
+        "Prabal Hai Prabhu Teri Maayaa Mohe Munivar Gyaani.",
+        "Main Nirbal Kis Lekhe Maahin Ati Hoon Moond Agyaani || 1 ||"
       ]
     },
     {
@@ -36,18 +36,18 @@
       ],
       "romanLines": [
         "Kete Tumne Daas Ubaare Kaami Krodhi Maani.",
-        "Avgun Unkaa Ek Na Dekhaa Dinaa Pad Nirbaani || 2 ||"
+        "Avgun Unkaa Ek Na Dekhaa Deenaa Pad Nirbaani || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
         "आदि जुगादी तेरी चाली वेदनि यही बखानी ।",
-        "अपने जन को कबहुं न छोड़त दीनबन्धु सुखदानी ॥ ३े ॥"
+        "अपने जन को कबहुं न छोड़त दीनबन्धु सुखदानी ॥३ ॥"
       ],
       "romanLines": [
         "Aadi Jugaadi Teri Chaali Vedni Yahi Bakhaani.",
-        "Apne Jan Ko Kabhun Na Chhorat Dinbandhu Sukhdaani || 3E ||"
+        "Apne Jan Ko Kabhun Na Chhorat Deenbandhu Sukhdaani || 3 ||"
       ]
     },
     {
@@ -57,15 +57,15 @@
         "कहे टेऊँ हरि मुझको दीजे परा भक्ति प्रधानी ॥४ ॥"
       ],
       "romanLines": [
-        "Main Bhikhaari Yah Var Maangun Daataa Dayaa Nidhaani.",
-        "Kahe Teun Hari Mujhko Dije Paraa Bhakti Pradhaani || 4 ||"
+        "Main Bheekhaari Yah Var Maangoon Daataa Dayaa Nidhaani.",
+        "Kahe Teun Hari Mujhko Deeje Paraa Bhakti Pradhaani || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
       "प्रबल है प्रभू तेरी माया मोहे मुनिवर ज्ञानी ।",
-      "मैं निर्बल किस लेखे माहीं अति हूं मूण्ड अज्ञानी ॥१ ॥१ ॥"
+      "मैं निर्बल किस लेखे माहीं अति हूं मूण्ड अज्ञानी ॥१ ॥"
     ],
     [
       "केते तुमने दास उबारे कामी क्रोधी मानी ।",
@@ -73,7 +73,7 @@
     ],
     [
       "आदि जुगादी तेरी चाली वेदनि यही बखानी ।",
-      "अपने जन को कबहुं न छोड़त दीनबन्धु सुखदानी ॥ ३े ॥"
+      "अपने जन को कबहुं न छोड़त दीनबन्धु सुखदानी ॥३ ॥"
     ],
     [
       "मैं भीखारी यह वर मांगूं दाता दया निधानी ।",
@@ -82,20 +82,20 @@
   ],
   "romanLyrics": [
     [
-      "Prabal Hai Prabhu Teri Maayaa Mohe Munivar Jnyaani.",
-      "Main Nirbal Kis Lekhe Maahin Ati Hun Mund Ajnyaani || 1 || 1 ||"
+      "Prabal Hai Prabhu Teri Maayaa Mohe Munivar Gyaani.",
+      "Main Nirbal Kis Lekhe Maahin Ati Hoon Moond Agyaani || 1 ||"
     ],
     [
       "Kete Tumne Daas Ubaare Kaami Krodhi Maani.",
-      "Avgun Unkaa Ek Na Dekhaa Dinaa Pad Nirbaani || 2 ||"
+      "Avgun Unkaa Ek Na Dekhaa Deenaa Pad Nirbaani || 2 ||"
     ],
     [
       "Aadi Jugaadi Teri Chaali Vedni Yahi Bakhaani.",
-      "Apne Jan Ko Kabhun Na Chhorat Dinbandhu Sukhdaani || 3E ||"
+      "Apne Jan Ko Kabhun Na Chhorat Deenbandhu Sukhdaani || 3 ||"
     ],
     [
-      "Main Bhikhaari Yah Var Maangun Daataa Dayaa Nidhaani.",
-      "Kahe Teun Hari Mujhko Dije Paraa Bhakti Pradhaani || 4 ||"
+      "Main Bheekhaari Yah Var Maangoon Daataa Dayaa Nidhaani.",
+      "Kahe Teun Hari Mujhko Deeje Paraa Bhakti Pradhaani || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 467,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 262",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

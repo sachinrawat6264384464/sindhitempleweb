@@ -1,0 +1,99 @@
+{
+  "id": "bhajan-0128",
+  "slug": "tum-jeet-jeet-jeet-karo",
+  "categoryId": "raag-aasaa",
+  "categoryName": "राग आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "तुम जीत जीत जीत करो",
+  "romanTitle": "Tum Jeet Jeet Jeet Karo",
+  "firstLine": "Tum Jeet Jeet Jeet Karo.",
+  "heading": "।। राग आसा भजन ।। ६६ ।। १२८।।",
+  "tek": [
+    "तुम जीत जीत जीत करो ।",
+    "पूरण गुरु से मन्त्र लेकर, मन दुश्मन पर जीत करो ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Tum Jeet Jeet Jeet Karo.",
+    "Pooran Guru Se Mantra Lekar, Man Dushman Par Jeet Karo (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पवन अश्व है मन असवारा, तांको रोको हृदय मँझारा ।",
+        "पीछे मन वश होय तुम्हारा , प्राणायाम से प्रीत करो ॥१ ॥"
+      ],
+      "romanLines": [
+        "Pavan Ashva Hai Man Asvaaraa, Taanko Roko Hriday Manjhaaraa.",
+        "Peechhe Man Vash Hoy Tumhaaraa, Praanaayaam Se Preet Karo || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "प्राणों रूपी लकड़ा गारे, ऊँचे नीचे चाढ़ उतारे ।",
+        "भूत रूप मन का बल हारे, अपने को निर्भीत करो ॥२ ॥"
+      ],
+      "romanLines": [
+        "Praanon Roopi Lakraa Gaare, Oonche Neeche Chaarh Utaare.",
+        "Bhoot Roop Man Kaa Bal Haare, Apne Ko Nirbheet Karo || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ मन जीते जोई, तांको दूख न व्यापे कोई ।",
+        "तुम भी जीते सुख पा सोई, गुरु बचने प्रतीत करो ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Man Jeete Joi, Taanko Dukh Na Vyaape Koi.",
+        "Tum Bhi Jeete Sukh Paa Soi, Guru Bachne Prateet Karo || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पवन अश्व है मन असवारा, तांको रोको हृदय मँझारा ।",
+      "पीछे मन वश होय तुम्हारा , प्राणायाम से प्रीत करो ॥१ ॥"
+    ],
+    [
+      "प्राणों रूपी लकड़ा गारे, ऊँचे नीचे चाढ़ उतारे ।",
+      "भूत रूप मन का बल हारे, अपने को निर्भीत करो ॥२ ॥"
+    ],
+    [
+      "कहे टेऊँ मन जीते जोई, तांको दूख न व्यापे कोई ।",
+      "तुम भी जीते सुख पा सोई, गुरु बचने प्रतीत करो ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Pavan Ashva Hai Man Asvaaraa, Taanko Roko Hriday Manjhaaraa.",
+      "Peechhe Man Vash Hoy Tumhaaraa, Praanaayaam Se Preet Karo || 1 ||"
+    ],
+    [
+      "Praanon Roopi Lakraa Gaare, Oonche Neeche Chaarh Utaare.",
+      "Bhoot Roop Man Kaa Bal Haare, Apne Ko Nirbheet Karo || 2 ||"
+    ],
+    [
+      "Kahe Teun Man Jeete Joi, Taanko Dukh Na Vyaape Koi.",
+      "Tum Bhi Jeete Sukh Paa Soi, Guru Bachne Prateet Karo || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "तुम जीत जीत जीत करो",
+    "Tum Jeet Jeet Jeet Karo",
+    "राग आसा भजन 66",
+    "Raag Aasaa Bhajan 66"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-aasaa",
+    "bhajan"
+  ],
+  "displayOrder": 66,
+  "overallOrder": 128,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 90",
+  "updatedAt": "2026-12-20"
+}

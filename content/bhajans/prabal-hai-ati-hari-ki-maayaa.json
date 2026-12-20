@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Prabal Hai Ati Hari Ki Maayaa,",
-    "Jisne Sab Jag Jiv Bhulaayaa (Tek)."
+    "Jisne Sab Jag Jeev Bhulaayaa (Tek)."
   ],
   "verses": [
     {
@@ -26,9 +26,9 @@
         "केते मद के सिन्धु बहाया ॥२ ॥"
       ],
       "romanLines": [
-        "Kete Shabd Sparsh Men Baandhe, Kete Rup Rason Men Saadhe.",
-        "Kete Gandh Ke Bich Galaayaa || 1 ||",
-        "Kete Kaam Krodh Men Jaare, Kete Laabh Moh Men Maare.",
+        "Kete Shabd Sparsh Mein Baandhe, Kete Roop Rason Mein Saadhe.",
+        "Kete Gandh Ke Beech Galaayaa || 1 ||",
+        "Kete Kaam Krodh Mein Jaare, Kete Laabh Moh Mein Maare.",
         "Kete Mad Ke Sindhu Bahaayaa || 2 ||"
       ]
     },
@@ -39,7 +39,7 @@
         "केते मुनिवर खाक मिलाया ॥३ ॥"
       ],
       "romanLines": [
-        "Kete Yogi Pandit Jnyaani, Kete Tyaagi Tapsi Dhyaani.",
+        "Kete Yogi Pandit Gyaani, Kete Tyaagi Tapsi Dhyaani.",
         "Kete Munivar Khaak Milaayaa || 3 ||"
       ]
     },
@@ -50,7 +50,7 @@
         "जिसने गुरु का चरण ध्याया ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Is Sabko Lutaa, Koi Isse Virlaa Chhutaa.",
+        "Kahe Teun Is Sabko Lootaa, Koi Isse Virlaa Chhootaa.",
         "Jisne Guru Kaa Charan Dhyaayaa || 4 ||"
       ]
     }
@@ -73,17 +73,17 @@
   ],
   "romanLyrics": [
     [
-      "Kete Shabd Sparsh Men Baandhe, Kete Rup Rason Men Saadhe.",
-      "Kete Gandh Ke Bich Galaayaa || 1 ||",
-      "Kete Kaam Krodh Men Jaare, Kete Laabh Moh Men Maare.",
+      "Kete Shabd Sparsh Mein Baandhe, Kete Roop Rason Mein Saadhe.",
+      "Kete Gandh Ke Beech Galaayaa || 1 ||",
+      "Kete Kaam Krodh Mein Jaare, Kete Laabh Moh Mein Maare.",
       "Kete Mad Ke Sindhu Bahaayaa || 2 ||"
     ],
     [
-      "Kete Yogi Pandit Jnyaani, Kete Tyaagi Tapsi Dhyaani.",
+      "Kete Yogi Pandit Gyaani, Kete Tyaagi Tapsi Dhyaani.",
       "Kete Munivar Khaak Milaayaa || 3 ||"
     ],
     [
-      "Kahe Teun Is Sabko Lutaa, Koi Isse Virlaa Chhutaa.",
+      "Kahe Teun Is Sabko Lootaa, Koi Isse Virlaa Chhootaa.",
       "Jisne Guru Kaa Charan Dhyaayaa || 4 ||"
     ]
   ],
@@ -103,5 +103,5 @@
   "overallOrder": 830,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 441",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

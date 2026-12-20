@@ -1,0 +1,118 @@
+{
+  "id": "bhajan-0215",
+  "slug": "samar-man-satnam-saakshi-saar",
+  "categoryId": "raag-tori",
+  "categoryName": "राग तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "समर मन सत्नाम साक्षी सार",
+  "romanTitle": "Samar Man Satnam Saakshi Saar",
+  "firstLine": "Samar Man Satnam Saakshi Saar.",
+  "heading": "।। राग टोड़ी भजन ।। २३ ।। २१५।।",
+  "tek": [
+    "समर मन सत्नाम साक्षी सार ।",
+    "सत्नाम साक्षी गुरु से लाखी, करके मन वीचार ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Samar Man Satnam Saakshi Saar.",
+    "Satnam Saakshi Guru Se Laakhi, Karke Man Veechaar (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्नाम साक्षी का मंत्र है, बन्धन काटन हार ।",
+        "दया करे गुरु देवे जिसको, तिसका होय उद्धार ॥१ ॥"
+      ],
+      "romanLines": [
+        "Satnam Saakshi Kaa Mantra Hai, Bandhan Kaatan Haar.",
+        "Dayaa Kare Guru Deve Jisko, Tiskaa Hoy Uddhaar || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्नाम साक्षी हृदय धारो, पाओ शान्ति भण्डार ।",
+        "अर्थ सहित तुम जान इसी को, पाओ मोक्ष द्वार ॥२ ॥"
+      ],
+      "romanLines": [
+        "Satnam Saakshi Hriday Dhaaro, Paao Shaanti Bhandaar.",
+        "Arth Sahit Tum Jaan Isi Ko, Paao Moksh Dvaar || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत् तो सत् है नाम निरोगी, साक्षी चिदू आकार ।",
+        "ब्रह्म स्वरूपी सत्नाम साक्षी, सब जग का आधार ॥३ ॥"
+      ],
+      "romanLines": [
+        "Sat To Sat Hai Naam Nirogi, Saakshi Chidu Aakaar.",
+        "Brahm Svaroopi Satnam Saakshi, Sab Jag Kaa Aadhaar || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जप सत्नाम साक्षी, निशिवासर हरबार ।",
+        "इस मंत्र के जाप करन से, टूटे जम का जार ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Jap Satnam Saakshi, Nishivaasar Harbaar.",
+        "Is Mantra Ke Jaap Karan Se, Toote Jam Kaa Jaar || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्नाम साक्षी का मंत्र है, बन्धन काटन हार ।",
+      "दया करे गुरु देवे जिसको, तिसका होय उद्धार ॥१ ॥"
+    ],
+    [
+      "सत्नाम साक्षी हृदय धारो, पाओ शान्ति भण्डार ।",
+      "अर्थ सहित तुम जान इसी को, पाओ मोक्ष द्वार ॥२ ॥"
+    ],
+    [
+      "सत् तो सत् है नाम निरोगी, साक्षी चिदू आकार ।",
+      "ब्रह्म स्वरूपी सत्नाम साक्षी, सब जग का आधार ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ जप सत्नाम साक्षी, निशिवासर हरबार ।",
+      "इस मंत्र के जाप करन से, टूटे जम का जार ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satnam Saakshi Kaa Mantra Hai, Bandhan Kaatan Haar.",
+      "Dayaa Kare Guru Deve Jisko, Tiskaa Hoy Uddhaar || 1 ||"
+    ],
+    [
+      "Satnam Saakshi Hriday Dhaaro, Paao Shaanti Bhandaar.",
+      "Arth Sahit Tum Jaan Isi Ko, Paao Moksh Dvaar || 2 ||"
+    ],
+    [
+      "Sat To Sat Hai Naam Nirogi, Saakshi Chidu Aakaar.",
+      "Brahm Svaroopi Satnam Saakshi, Sab Jag Kaa Aadhaar || 3 ||"
+    ],
+    [
+      "Kahe Teun Jap Satnam Saakshi, Nishivaasar Harbaar.",
+      "Is Mantra Ke Jaap Karan Se, Toote Jam Kaa Jaar || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "समर मन सत्नाम साक्षी सार",
+    "Samar Man Satnam Saakshi Saar",
+    "राग तोड़ी भजन 23",
+    "Raag Tori Bhajan 23"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tori",
+    "bhajan"
+  ],
+  "displayOrder": 23,
+  "overallOrder": 215,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 136",
+  "updatedAt": "2026-12-20"
+}

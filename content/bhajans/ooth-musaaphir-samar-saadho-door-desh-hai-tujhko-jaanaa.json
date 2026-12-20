@@ -1,0 +1,97 @@
+{
+  "id": "bhajan-0716",
+  "slug": "ooth-musaaphir-samar-saadho-door-desh-hai-tujhko-jaanaa",
+  "categoryId": "raag-pahaari",
+  "categoryName": "राग पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "ऊठ मुसाफिर समर साधो, दूर देश है तुझको जाना",
+  "romanTitle": "Ooth Musaaphir Samar Saadho, Door Desh Hai Tujhko Jaanaa",
+  "firstLine": "Ooth Musaaphir Samar Saadho, Door Desh Hai Tujhko Jaanaa (Tek).",
+  "heading": "।। राग पहाड़ी भजन ।। ६९ ।। ७१७।।",
+  "tek": [
+    "ऊठ मुसाफिर समर साधो, दूर देश है तुझको जाना ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Ooth Musaaphir Samar Saadho, Door Desh Hai Tujhko Jaanaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सन्त ग्रन्थ नित करत पुकारा, ऊँचे स्वर से गायके ।",
+        "पूर्ण श्रद्धा मन में धारे, वचन सुनो वह देकर काना ॥१ ॥"
+      ],
+      "romanLines": [
+        "Sant Granth Nit Karat Pukaaraa, Oonche Svar Se Gaayke.",
+        "Poorn Shraddhaa Man Mein Dhaare, Vachan Suno Vah Dekar Kaanaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सोवत सारी रैन गंवाई, दिवस गया व्यवहार में ।",
+        "अब भी तुम कुछ सोचत नाहीं ,देख दुनिया को भया दिवाना ॥२ ॥"
+      ],
+      "romanLines": [
+        "Sovat Saari Rain Ganvaai, Divas Gayaa Vyavhaar Mein.",
+        "Ab Bhi Tum Kuchh Sochat Naahin,Dekh Duniyaa Ko Bhayaa Divaanaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ अब करो तयारी,आलस को तुम त्याग के ।",
+        "वबणज ले लो शुभ कर्म का, हृदय हरि का धरो ध्याना ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Ab Karo Tayaari,Aalas Ko Tum Tyaag Ke.",
+        "Vabnaj Le Lo Shubh Karm Kaa, Hriday Hari Kaa Dharo Dhyaanaa || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सन्त ग्रन्थ नित करत पुकारा, ऊँचे स्वर से गायके ।",
+      "पूर्ण श्रद्धा मन में धारे, वचन सुनो वह देकर काना ॥१ ॥"
+    ],
+    [
+      "सोवत सारी रैन गंवाई, दिवस गया व्यवहार में ।",
+      "अब भी तुम कुछ सोचत नाहीं ,देख दुनिया को भया दिवाना ॥२ ॥"
+    ],
+    [
+      "कहे टेऊँ अब करो तयारी,आलस को तुम त्याग के ।",
+      "वबणज ले लो शुभ कर्म का, हृदय हरि का धरो ध्याना ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sant Granth Nit Karat Pukaaraa, Oonche Svar Se Gaayke.",
+      "Poorn Shraddhaa Man Mein Dhaare, Vachan Suno Vah Dekar Kaanaa || 1 ||"
+    ],
+    [
+      "Sovat Saari Rain Ganvaai, Divas Gayaa Vyavhaar Mein.",
+      "Ab Bhi Tum Kuchh Sochat Naahin,Dekh Duniyaa Ko Bhayaa Divaanaa || 2 ||"
+    ],
+    [
+      "Kahe Teun Ab Karo Tayaari,Aalas Ko Tum Tyaag Ke.",
+      "Vabnaj Le Lo Shubh Karm Kaa, Hriday Hari Kaa Dharo Dhyaanaa || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "ऊठ मुसाफिर समर साधो, दूर देश है तुझको जाना",
+    "Ooth Musaaphir Samar Saadho, Door Desh Hai Tujhko Jaanaa",
+    "राग पहाड़ी भजन 69",
+    "Raag Pahaari Bhajan 69"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pahaari",
+    "bhajan"
+  ],
+  "displayOrder": 69,
+  "overallOrder": 716,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 380",
+  "updatedAt": "2026-12-20"
+}

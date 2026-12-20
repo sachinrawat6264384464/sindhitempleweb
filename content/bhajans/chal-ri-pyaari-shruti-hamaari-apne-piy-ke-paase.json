@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Chal Ri Pyaari Shruti Hamaari Apne Piy Ke Paase.",
-    "Dhani Tumhaaraa Rup Udaaraa Base Sadaa Aakaase (Tek)."
+    "Dhani Tumhaaraa Roop Udaaraa Base Sadaa Aakaase (Tek)."
   ],
   "verses": [
     {
@@ -24,7 +24,7 @@
         "पकड़ धुनी को महा गुनी को, पहुंचोगी हरि वासे ॥१ ॥"
       ],
       "romanLines": [
-        "Chhor Jisam Ko Upar Jaanaa, Ek Thaan Par Naphs Tikaanaa.",
+        "Chhor Jisam Ko Oopar Jaanaa, Ek Thaan Par Naphs Tikaanaa.",
         "Pakar Dhuni Ko Mahaa Guni Ko, Pahunchogi Hari Vaase || 1 ||"
       ]
     },
@@ -36,7 +36,7 @@
       ],
       "romanLines": [
         "Smaran Karte Chhor Pasaaraa, Shabd Rassi Kaa Le Aadhaaraa.",
-        "Beghmapur Ko Chalnaa Dhur Ko, Jahaan Na Kaal Vinaase || 2 ||"
+        "Beghampur Ko Chalnaa Dhur Ko, Jahaan Na Kaal Vinaase || 2 ||"
       ]
     },
     {
@@ -58,7 +58,7 @@
       ],
       "romanLines": [
         "Teun Guru Yah Bhed Bataave, Guru Bin Aur Na Ko Batlaatve.",
-        "Guru Ki Charni Laago Sharni, Kaary Hovhin Raase || 4 ||"
+        "Guru Ki Charni Laago Sharni, Kaarya Hovhin Raase || 4 ||"
       ]
     }
   ],
@@ -82,12 +82,12 @@
   ],
   "romanLyrics": [
     [
-      "Chhor Jisam Ko Upar Jaanaa, Ek Thaan Par Naphs Tikaanaa.",
+      "Chhor Jisam Ko Oopar Jaanaa, Ek Thaan Par Naphs Tikaanaa.",
       "Pakar Dhuni Ko Mahaa Guni Ko, Pahunchogi Hari Vaase || 1 ||"
     ],
     [
       "Smaran Karte Chhor Pasaaraa, Shabd Rassi Kaa Le Aadhaaraa.",
-      "Beghmapur Ko Chalnaa Dhur Ko, Jahaan Na Kaal Vinaase || 2 ||"
+      "Beghampur Ko Chalnaa Dhur Ko, Jahaan Na Kaal Vinaase || 2 ||"
     ],
     [
       "Dhyaan Kalaa Se Man Thahraanaa,Khyaal Duniyaa Ke Nikat Na Laanaa.",
@@ -95,7 +95,7 @@
     ],
     [
       "Teun Guru Yah Bhed Bataave, Guru Bin Aur Na Ko Batlaatve.",
-      "Guru Ki Charni Laago Sharni, Kaary Hovhin Raase || 4 ||"
+      "Guru Ki Charni Laago Sharni, Kaarya Hovhin Raase || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 155,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 106",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

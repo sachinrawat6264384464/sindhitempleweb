@@ -4,15 +4,15 @@
   "categoryId": "raag-zilaa",
   "categoryName": "राग ज़िला",
   "romanCategoryName": "Raag Zilaa",
-  "title": "परम प्यारी प्रान अधारी, मुरली सद्‌गुरु वाली है",
-  "romanTitle": "Param Pyaari Praan Adhaari, Murli Sad‌Guru Vaali Hai",
-  "firstLine": "Param Pyaari Praan Adhaari, Murli Sad‌Guru Vaali Hai (Tek).",
+  "title": "परम प्यारी प्रान अधारी, मुरली सद्गुरु वाली है",
+  "romanTitle": "Param Pyaari Praan Adhaari, Murli Sadguru Vaali Hai",
+  "firstLine": "Param Pyaari Praan Adhaari, Murli Sadguru Vaali Hai (Tek).",
   "heading": "।। राग ज़िला भजन ।। १ ।। ३१४।।",
   "tek": [
-    "परम प्यारी प्रान अधारी, मुरली सद्‌गुरु वाली है ॥ टेक ॥"
+    "परम प्यारी प्रान अधारी, मुरली सद्गुरु वाली है ॥ टेक ॥"
   ],
   "romanTek": [
-    "Param Pyaari Praan Adhaari, Murli Sad‌Guru Vaali Hai (Tek)."
+    "Param Pyaari Praan Adhaari, Murli Sadguru Vaali Hai (Tek)."
   ],
   "verses": [
     {
@@ -33,7 +33,7 @@
         "जो जो सुनता सो वश होता, ज्यों मुरली प्रति व्याली है ॥२ ॥"
       ],
       "romanLines": [
-        "Jag Men Saaz Bajat Bahute Par, Iski Taan Niraali Hai.",
+        "Jag Mein Saaz Bajat Bahute Par, Iski Taan Niraali Hai.",
         "Jo Jo Suntaa So Vash Hotaa, Jyon Murli Prati Vyaali Hai || 2 ||"
       ]
     },
@@ -45,7 +45,7 @@
       ],
       "romanLines": [
         "Kahe Teun Yah Nirgun Murli, Amrit Ras Ki Aali Hai.",
-        "Ek Palak Nahin Bhulat Mujhse, Aadi Ant Rakhvaali Hai || 3 ||"
+        "Ek Palak Nahin Bhoolat Mujhse, Aadi Ant Rakhvaali Hai || 3 ||"
       ]
     }
   ],
@@ -69,17 +69,17 @@
       "Jiski Taan Sunat Hi Sabki, Hoi Mati Mativaali Hai || 1 ||"
     ],
     [
-      "Jag Men Saaz Bajat Bahute Par, Iski Taan Niraali Hai.",
+      "Jag Mein Saaz Bajat Bahute Par, Iski Taan Niraali Hai.",
       "Jo Jo Suntaa So Vash Hotaa, Jyon Murli Prati Vyaali Hai || 2 ||"
     ],
     [
       "Kahe Teun Yah Nirgun Murli, Amrit Ras Ki Aali Hai.",
-      "Ek Palak Nahin Bhulat Mujhse, Aadi Ant Rakhvaali Hai || 3 ||"
+      "Ek Palak Nahin Bhoolat Mujhse, Aadi Ant Rakhvaali Hai || 3 ||"
     ]
   ],
   "alternateSpellings": [
-    "परम प्यारी प्रान अधारी, मुरली सद्‌गुरु वाली है",
-    "Param Pyaari Praan Adhaari, Murli Sad‌Guru Vaali Hai",
+    "परम प्यारी प्रान अधारी, मुरली सद्गुरु वाली है",
+    "Param Pyaari Praan Adhaari, Murli Sadguru Vaali Hai",
     "राग ज़िला भजन 1",
     "Raag Zilaa Bhajan 1"
   ],
@@ -93,5 +93,5 @@
   "overallOrder": 314,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 189",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

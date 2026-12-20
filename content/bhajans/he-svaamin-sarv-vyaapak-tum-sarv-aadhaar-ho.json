@@ -4,17 +4,17 @@
   "categoryId": "raag-vihaag",
   "categoryName": "राग विहाग",
   "romanCategoryName": "Raag Vihaag",
-  "title": "हे स्वामिन्‌ सर्व व्यापक तुम सर्व आधार हो",
-  "romanTitle": "He Svaamin‌ Sarv Vyaapak Tum Sarv Aadhaar Ho",
-  "firstLine": "He Svaamin‌ Sarv Vyaapak Tum Sarv Aadhaar Ho.",
+  "title": "हे स्वामिन् सर्व व्यापक तुम सर्व आधार हो",
+  "romanTitle": "He Svaamin Sarv Vyaapak Tum Sarv Aadhaar Ho",
+  "firstLine": "He Svaamin Sarv Vyaapak Tum Sarv Aadhaar Ho.",
   "heading": "।। राग विहाग भजन ।। १८ ।। १७६।॥।",
   "tek": [
-    "हे स्वामिन्‌ सर्व व्यापक तुम सर्व आधार हो ।",
+    "हे स्वामिन् सर्व व्यापक तुम सर्व आधार हो ।",
     "दीन बन्धू ज्ञान सिन्धू महिर के भण्डार हो ॥ टेक ॥"
   ],
   "romanTek": [
-    "He Svaamin‌ Sarv Vyaapak Tum Sarv Aadhaar Ho.",
-    "Din Bandhu Gyaan Sindhu Mahir Ke Bhandaar Ho (Tek)."
+    "He Svaamin Sarv Vyaapak Tum Sarv Aadhaar Ho.",
+    "Deen Bandhu Gyaan Sindhu Mahir Ke Bhandaar Ho (Tek)."
   ],
   "verses": [
     {
@@ -24,7 +24,7 @@
         "पालना करके सर्व का फिर करत संहार हो ॥१ ॥"
       ],
       "romanLines": [
-        "Sarv Srishti Ke Rachaanehaar Tum Kartaar Ho.",
+        "Sarv Srishti Ke Rachaanhaar Tum Kartaar Ho.",
         "Paalnaa Karke Sarv Kaa Phir Karat Sanhaar Ho || 1 ||"
       ]
     },
@@ -47,16 +47,7 @@
       ],
       "romanLines": [
         "Kahat Teun Ot Meri Tum Hari Harbaar Ho.",
-        "Nain Chaahat Hain Hamaare Aap Kaa Didaar Ho || 3 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "ठ्ठ"
-      ],
-      "romanLines": [
-        "Thth"
+        "Nain Chaahat Hain Hamaare Aap Kaa Deedaar Ho || 3 ||"
       ]
     }
   ],
@@ -72,14 +63,11 @@
     [
       "कहत टेऊँ ओट मेरी तुम हरी हरबार हो ।",
       "नैन चाहत हैं हमारे आप का दीदार हो ॥३ ॥"
-    ],
-    [
-      "ठ्ठ"
     ]
   ],
   "romanLyrics": [
     [
-      "Sarv Srishti Ke Rachaanehaar Tum Kartaar Ho.",
+      "Sarv Srishti Ke Rachaanhaar Tum Kartaar Ho.",
       "Paalnaa Karke Sarv Kaa Phir Karat Sanhaar Ho || 1 ||"
     ],
     [
@@ -88,15 +76,12 @@
     ],
     [
       "Kahat Teun Ot Meri Tum Hari Harbaar Ho.",
-      "Nain Chaahat Hain Hamaare Aap Kaa Didaar Ho || 3 ||"
-    ],
-    [
-      "Thth"
+      "Nain Chaahat Hain Hamaare Aap Kaa Deedaar Ho || 3 ||"
     ]
   ],
   "alternateSpellings": [
-    "हे स्वामिन्‌ सर्व व्यापक तुम सर्व आधार हो",
-    "He Svaamin‌ Sarv Vyaapak Tum Sarv Aadhaar Ho",
+    "हे स्वामिन् सर्व व्यापक तुम सर्व आधार हो",
+    "He Svaamin Sarv Vyaapak Tum Sarv Aadhaar Ho",
     "राग विहाग भजन 18",
     "Raag Vihaag Bhajan 18"
   ],
@@ -110,5 +95,5 @@
   "overallOrder": 176,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 117",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

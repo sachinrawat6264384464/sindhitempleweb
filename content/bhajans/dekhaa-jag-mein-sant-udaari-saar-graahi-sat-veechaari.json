@@ -1,0 +1,105 @@
+{
+  "id": "bhajan-0522",
+  "slug": "dekhaa-jag-mein-sant-udaari-saar-graahi-sat-veechaari",
+  "categoryId": "raag-kohiyaari",
+  "categoryName": "राग कोहियारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "देखा जग में सन्त उदारी, सार ग्राही सत् वीचारी",
+  "romanTitle": "Dekhaa Jag Mein Sant Udaari, Saar Graahi Sat Veechaari",
+  "firstLine": "Dekhaa Jag Mein Sant Udaari, Saar Graahi Sat Veechaari (Tek).",
+  "heading": "।। राग कोह्लारी भजन ।। ४३ ।। ५२३।।",
+  "tek": [
+    "देखा जग में सन्त उदारी, सार ग्राही सत् वीचारी ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Dekhaa Jag Mein Sant Udaari, Saar Graahi Sat Veechaari (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सच ही देवे सच ही लेवे, सच ही देखे सच ही सेवे ।",
+        "सम दम आदिक षट्गुणधारी ॥१ ॥"
+      ],
+      "romanLines": [
+        "Sach Hi Deve Sach Hi Leve, Sach Hi Dekhe Sach Hi Seve.",
+        "Sam Dam Aadik Shatgundhaari || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अपने शिर पर दूख सहारहिं, सब जीवों के कष्ट निवारहिं ।",
+        "स्वार्थ बिन से पर उपकारी ॥? ॥२ ॥",
+        "अति कृपालू कृपा करहैं, जन्म मरन दुख को वे हरहैं ।",
+        "मात पिता ते अति हितकारी ॥३ ॥"
+      ],
+      "romanLines": [
+        "Apne Shir Par Dukh Sahaarhin, Sab Jeevon Ke Kasht Nivaarhin.",
+        "Svaarth Bin Se Par Upkaari || ? || 2 ||",
+        "Ati Kripaalu Kripaa Karhain, Janm Maran Dukh Ko Ve Harhain.",
+        "Maat Pitaa Te Ati Hitkaari || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ से ब्रह्म ज्ञानी, रहते आत्म अन्तर ध्यानी ।",
+        "जाऊँ तिन पर मैं बलिहारी ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Se Brahm Gyaani, Rahte Aatm Antar Dhyaani.",
+        "Jaaun Tin Par Main Balihaari || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सच ही देवे सच ही लेवे, सच ही देखे सच ही सेवे ।",
+      "सम दम आदिक षट्गुणधारी ॥१ ॥"
+    ],
+    [
+      "अपने शिर पर दूख सहारहिं, सब जीवों के कष्ट निवारहिं ।",
+      "स्वार्थ बिन से पर उपकारी ॥? ॥२ ॥",
+      "अति कृपालू कृपा करहैं, जन्म मरन दुख को वे हरहैं ।",
+      "मात पिता ते अति हितकारी ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ से ब्रह्म ज्ञानी, रहते आत्म अन्तर ध्यानी ।",
+      "जाऊँ तिन पर मैं बलिहारी ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sach Hi Deve Sach Hi Leve, Sach Hi Dekhe Sach Hi Seve.",
+      "Sam Dam Aadik Shatgundhaari || 1 ||"
+    ],
+    [
+      "Apne Shir Par Dukh Sahaarhin, Sab Jeevon Ke Kasht Nivaarhin.",
+      "Svaarth Bin Se Par Upkaari || ? || 2 ||",
+      "Ati Kripaalu Kripaa Karhain, Janm Maran Dukh Ko Ve Harhain.",
+      "Maat Pitaa Te Ati Hitkaari || 3 ||"
+    ],
+    [
+      "Kahe Teun Se Brahm Gyaani, Rahte Aatm Antar Dhyaani.",
+      "Jaaun Tin Par Main Balihaari || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "देखा जग में सन्त उदारी, सार ग्राही सत् वीचारी",
+    "Dekhaa Jag Mein Sant Udaari, Saar Graahi Sat Veechaari",
+    "राग कोहियारी भजन 43",
+    "Raag Kohiyaari Bhajan 43"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-kohiyaari",
+    "bhajan"
+  ],
+  "displayOrder": 43,
+  "overallOrder": 522,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 288",
+  "updatedAt": "2026-12-20"
+}

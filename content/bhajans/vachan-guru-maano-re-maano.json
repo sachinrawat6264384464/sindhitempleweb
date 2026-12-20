@@ -18,22 +18,22 @@
     {
       "verseNumber": 1,
       "lines": [
-        "वचन गुरू का जिसने माना, गुहज भेद तिहँं पाया ।",
+        "वचन गुरू का जिसने माना, गुहज भेद तिहँ पाया ।",
         "बिन माने किस भेद न जाना, वेदनि यही बखानो ॥१ ॥"
       ],
       "romanLines": [
-        "Vachan Guru Kaa Jisne Maanaa, Guhaj Bhed Tihann Paayaa.",
+        "Vachan Guru Kaa Jisne Maanaa, Guhaj Bhed Tihan Paayaa.",
         "Bin Maane Kis Bhed Na Jaanaa, Vedni Yahi Bakhaano || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "वचन गुरू का मानत है जो, तिह॑ं कछु दुर्लभ नाहीं ।",
+        "वचन गुरू का मानत है जो, तिहं कछु दुर्लभ नाहीं ।",
         "ऋद्धि सिद्धि नवनिधि मुक्ती तांके, घर की चेरी जानो ॥२ ॥"
       ],
       "romanLines": [
-        "Vachan Guru Kaa Maanat Hai Jo, Tihn Kachhu Durlabh Naahin.",
+        "Vachan Guru Kaa Maanat Hai Jo, Tihan Kachhu Durlabh Naahin.",
         "Riddhi Siddhi Navnidhi Mukti Taanke, Ghar Ki Cheri Jaano || 2 ||"
       ]
     },
@@ -51,12 +51,10 @@
     {
       "verseNumber": 4,
       "lines": [
-        "ग्रह",
         "बचन गुरू का नारद माने, मेटी जोनि चुरासी ।",
         "वचन गुरू का मान आरुणी, वेद का अर्थ पछानो ॥४ ॥"
       ],
       "romanLines": [
-        "Grah",
         "Bachan Guru Kaa Naarad Maane, Meti Joni Churaasi.",
         "Vachan Guru Kaa Maan Aaruni, Ved Kaa Arth Pachhaano || 4 ||"
       ]
@@ -68,18 +66,18 @@
         "कहे टेऊँ परमानन्द पाए, सर्व दुखों को हानो ॥५ ॥"
       ],
       "romanLines": [
-        "Vachan Guru Ke Paalan Men Kar, Tan Man Dhan Kurbaani.",
+        "Vachan Guru Ke Paalan Mein Kar, Tan Man Dhan Kurbaani.",
         "Kahe Teun Parmaanand Paae, Sarv Dukhon Ko Haano || 5 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "वचन गुरू का जिसने माना, गुहज भेद तिहँं पाया ।",
+      "वचन गुरू का जिसने माना, गुहज भेद तिहँ पाया ।",
       "बिन माने किस भेद न जाना, वेदनि यही बखानो ॥१ ॥"
     ],
     [
-      "वचन गुरू का मानत है जो, तिह॑ं कछु दुर्लभ नाहीं ।",
+      "वचन गुरू का मानत है जो, तिहं कछु दुर्लभ नाहीं ।",
       "ऋद्धि सिद्धि नवनिधि मुक्ती तांके, घर की चेरी जानो ॥२ ॥"
     ],
     [
@@ -87,7 +85,6 @@
       "आप हरी तिहें घर चल आवे, शबरी को प्रमानो ॥३ ॥"
     ],
     [
-      "ग्रह",
       "बचन गुरू का नारद माने, मेटी जोनि चुरासी ।",
       "वचन गुरू का मान आरुणी, वेद का अर्थ पछानो ॥४ ॥"
     ],
@@ -98,11 +95,11 @@
   ],
   "romanLyrics": [
     [
-      "Vachan Guru Kaa Jisne Maanaa, Guhaj Bhed Tihann Paayaa.",
+      "Vachan Guru Kaa Jisne Maanaa, Guhaj Bhed Tihan Paayaa.",
       "Bin Maane Kis Bhed Na Jaanaa, Vedni Yahi Bakhaano || 1 ||"
     ],
     [
-      "Vachan Guru Kaa Maanat Hai Jo, Tihn Kachhu Durlabh Naahin.",
+      "Vachan Guru Kaa Maanat Hai Jo, Tihan Kachhu Durlabh Naahin.",
       "Riddhi Siddhi Navnidhi Mukti Taanke, Ghar Ki Cheri Jaano || 2 ||"
     ],
     [
@@ -110,12 +107,11 @@
       "Aap Hari Tihen Ghar Chal Aave, Shabri Ko Pramaano || 3 ||"
     ],
     [
-      "Grah",
       "Bachan Guru Kaa Naarad Maane, Meti Joni Churaasi.",
       "Vachan Guru Kaa Maan Aaruni, Ved Kaa Arth Pachhaano || 4 ||"
     ],
     [
-      "Vachan Guru Ke Paalan Men Kar, Tan Man Dhan Kurbaani.",
+      "Vachan Guru Ke Paalan Mein Kar, Tan Man Dhan Kurbaani.",
       "Kahe Teun Parmaanand Paae, Sarv Dukhon Ko Haano || 5 ||"
     ]
   ],
@@ -135,5 +131,5 @@
   "overallOrder": 895,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 472",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

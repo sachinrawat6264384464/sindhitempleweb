@@ -16,7 +16,7 @@
   "romanTek": [
     "Maanush Cholaa Durlabh Paayaa, Bhajan Karo Bhagvaan Kaa.",
     "Bhajan Hari Kaa Nishdin Karnaa,",
-    "Ye Karttavy Insaan Kaa, Kahte Sant Hain (Tek)."
+    "Ye Karttavya Insaan Kaa, Kahte Sant Hain (Tek)."
   ],
   "verses": [
     {
@@ -25,13 +25,13 @@
         "तेज बिना ज्यों अग्नी सूनी, रवि सूना प्रकाश बिना ।",
         "चान्द बिना ज्यों यामिनि सूनी , सूना फूल सुवास बिना ।",
         "नीर बिना ज्यों सरिता सूनी , तन सूना ज्यों श्वास बिना ।",
-        "भजन बिना त्यों नर तन सूना, कहना वेद पुरान का ॥8 ॥"
+        "भजन बिना त्यों नर तन सूना, कहना वेद पुरान का ॥१ ॥"
       ],
       "romanLines": [
-        "Tej Binaa Jyon Agni Suni, Ravi Sunaa Prakaash Binaa.",
-        "Chaand Binaa Jyon Yaamini Suni, Sunaa Phul Suvaas Binaa.",
-        "Nir Binaa Jyon Saritaa Suni, Tan Sunaa Jyon Shvaas Binaa.",
-        "Bhajan Binaa Tyon Nar Tan Sunaa, Kahnaa Ved Puraan Kaa || 8 ||"
+        "Tej Binaa Jyon Agni Sooni, Ravi Soonaa Prakaash Binaa.",
+        "Chaand Binaa Jyon Yaamini Sooni, Soonaa Phool Suvaas Binaa.",
+        "Neer Binaa Jyon Saritaa Sooni, Tan Soonaa Jyon Shvaas Binaa.",
+        "Bhajan Binaa Tyon Nar Tan Soonaa, Kahnaa Ved Puraan Kaa || 1 ||"
       ]
     },
     {
@@ -43,7 +43,7 @@
         "भजन बिना त्यों कोय न पावे , आत्म पद कल्यान का ॥२ ॥"
       ],
       "romanLines": [
-        "Baadal Bin Jyon Nir Mile Naa, Bol Sake Naa Bain Binaa.",
+        "Baadal Bin Jyon Neer Mile Naa, Bol Sake Naa Bain Binaa.",
         "Dharm Binaa Jyon Svarg Mile Naa, Dekh Sake Naa Nain Binaa.",
         "Paap Binaa Jyon Narak Mile Naa, Thir Naa Hove Ain Binaa.",
         "Bhajan Binaa Tyon Koy Na Paave, Aatm Pad Kalyaan Kaa || 2 ||"
@@ -58,10 +58,10 @@
         "हरी भजन ही कारण है इक, ज्ञान ध्यान विज्ञान का ॥३ ॥"
       ],
       "romanLines": [
-        "Sarv Dharm Men Saar Dharm Ik, Hari Bhajan Ko Jaano Re.",
-        "Sab Mitron Men Mitr Sachaa Tum, Hari Bhajan Ko Maano Re.",
+        "Sarv Dharm Mein Saar Dharm Ik, Hari Bhajan Ko Jaano Re.",
+        "Sab Mitron Mein Mitra Sachaa Tum, Hari Bhajan Ko Maano Re.",
         "Sab Shaastron Kaa Saar Sahi Tum, Hari Bhajan Pahichaano Re.",
-        "Hari Bhajan Hi Kaaran Hai Ik, Gyaan Dhyaan Vijnyaan Kaa || 3 ||"
+        "Hari Bhajan Hi Kaaran Hai Ik, Gyaan Dhyaan Vigyaan Kaa || 3 ||"
       ]
     },
     {
@@ -73,10 +73,10 @@
         "हरी भजन बिन जन्म लेत वह, गर्दभ शूकर श्वान का ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Hari Bhajan Kare Jo, Tinon Lok Sudhaare So.",
+        "Kahe Teun Hari Bhajan Kare Jo, Teenon Lok Sudhaare So.",
         "Aap Sahit Apne Kul Taare, Taare Purush Apaare So.",
         "Bhagvat Se Jo Bemukh Rahtaa, Maanush Janm Bigaare So.",
-        "Hari Bhajan Bin Janm Let Vah, Gardabh Shukar Shvaan Kaa || 4 ||"
+        "Hari Bhajan Bin Janm Let Vah, Gardabh Shookar Shvaan Kaa || 4 ||"
       ]
     }
   ],
@@ -85,7 +85,7 @@
       "तेज बिना ज्यों अग्नी सूनी, रवि सूना प्रकाश बिना ।",
       "चान्द बिना ज्यों यामिनि सूनी , सूना फूल सुवास बिना ।",
       "नीर बिना ज्यों सरिता सूनी , तन सूना ज्यों श्वास बिना ।",
-      "भजन बिना त्यों नर तन सूना, कहना वेद पुरान का ॥8 ॥"
+      "भजन बिना त्यों नर तन सूना, कहना वेद पुरान का ॥१ ॥"
     ],
     [
       "बादल बिन ज्यों नीर मिले ना, बोल सके ना बैन बिना ।",
@@ -108,28 +108,28 @@
   ],
   "romanLyrics": [
     [
-      "Tej Binaa Jyon Agni Suni, Ravi Sunaa Prakaash Binaa.",
-      "Chaand Binaa Jyon Yaamini Suni, Sunaa Phul Suvaas Binaa.",
-      "Nir Binaa Jyon Saritaa Suni, Tan Sunaa Jyon Shvaas Binaa.",
-      "Bhajan Binaa Tyon Nar Tan Sunaa, Kahnaa Ved Puraan Kaa || 8 ||"
+      "Tej Binaa Jyon Agni Sooni, Ravi Soonaa Prakaash Binaa.",
+      "Chaand Binaa Jyon Yaamini Sooni, Soonaa Phool Suvaas Binaa.",
+      "Neer Binaa Jyon Saritaa Sooni, Tan Soonaa Jyon Shvaas Binaa.",
+      "Bhajan Binaa Tyon Nar Tan Soonaa, Kahnaa Ved Puraan Kaa || 1 ||"
     ],
     [
-      "Baadal Bin Jyon Nir Mile Naa, Bol Sake Naa Bain Binaa.",
+      "Baadal Bin Jyon Neer Mile Naa, Bol Sake Naa Bain Binaa.",
       "Dharm Binaa Jyon Svarg Mile Naa, Dekh Sake Naa Nain Binaa.",
       "Paap Binaa Jyon Narak Mile Naa, Thir Naa Hove Ain Binaa.",
       "Bhajan Binaa Tyon Koy Na Paave, Aatm Pad Kalyaan Kaa || 2 ||"
     ],
     [
-      "Sarv Dharm Men Saar Dharm Ik, Hari Bhajan Ko Jaano Re.",
-      "Sab Mitron Men Mitr Sachaa Tum, Hari Bhajan Ko Maano Re.",
+      "Sarv Dharm Mein Saar Dharm Ik, Hari Bhajan Ko Jaano Re.",
+      "Sab Mitron Mein Mitra Sachaa Tum, Hari Bhajan Ko Maano Re.",
       "Sab Shaastron Kaa Saar Sahi Tum, Hari Bhajan Pahichaano Re.",
-      "Hari Bhajan Hi Kaaran Hai Ik, Gyaan Dhyaan Vijnyaan Kaa || 3 ||"
+      "Hari Bhajan Hi Kaaran Hai Ik, Gyaan Dhyaan Vigyaan Kaa || 3 ||"
     ],
     [
-      "Kahe Teun Hari Bhajan Kare Jo, Tinon Lok Sudhaare So.",
+      "Kahe Teun Hari Bhajan Kare Jo, Teenon Lok Sudhaare So.",
       "Aap Sahit Apne Kul Taare, Taare Purush Apaare So.",
       "Bhagvat Se Jo Bemukh Rahtaa, Maanush Janm Bigaare So.",
-      "Hari Bhajan Bin Janm Let Vah, Gardabh Shukar Shvaan Kaa || 4 ||"
+      "Hari Bhajan Bin Janm Let Vah, Gardabh Shookar Shvaan Kaa || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -148,5 +148,5 @@
   "overallOrder": 140,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 97",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

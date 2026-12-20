@@ -18,12 +18,12 @@
     {
       "verseNumber": 1,
       "lines": [
-        "प्रत्यक्ष आतम को ना जानत, पाख्रह्म को दूर पछानत ।",
+        "प्रत्यक्ष आतम को ना जानत, पारब्रह्म को दूर पछानत ।",
         "बात न सूझत घर की ॥१ ॥"
       ],
       "romanLines": [
-        "Pratyaksh Aatam Ko Naa Jaanat, Paakhrahm Ko Dur Pachhaanat.",
-        "Baat Na Sujhat Ghar Ki || 1 ||"
+        "Pratyaksh Aatam Ko Naa Jaanat, Paarbrahm Ko Door Pachhaanat.",
+        "Baat Na Soojhat Ghar Ki || 1 ||"
       ]
     },
     {
@@ -33,8 +33,8 @@
         "ज्ञानी को गम जर की ॥२ ॥"
       ],
       "romanLines": [
-        "Lahar Tarang Chakkar Jal Ekaa, Murkh Maanat Taahin Anekaa.",
-        "Jnyaani Ko Gam Jar Ki || 2 ||"
+        "Lahar Tarang Chakkar Jal Ekaa, Moorkh Maanat Taahin Anekaa.",
+        "Gyaani Ko Gam Jar Ki || 2 ||"
       ]
     },
     {
@@ -44,7 +44,7 @@
         "जाति भुली तिस पर की ॥३ ॥"
       ],
       "romanLines": [
-        "Sinh Ajaa Sang Aap Bhulaayaa, Aur Sinh Nij Rup Lakhaayaa.",
+        "Sinh Ajaa Sang Aap Bhulaayaa, Aur Sinh Nij Roop Lakhaayaa.",
         "Jaati Bhuli Tis Par Ki || 3 ||"
       ]
     },
@@ -62,7 +62,7 @@
   ],
   "lyrics": [
     [
-      "प्रत्यक्ष आतम को ना जानत, पाख्रह्म को दूर पछानत ।",
+      "प्रत्यक्ष आतम को ना जानत, पारब्रह्म को दूर पछानत ।",
       "बात न सूझत घर की ॥१ ॥"
     ],
     [
@@ -80,15 +80,15 @@
   ],
   "romanLyrics": [
     [
-      "Pratyaksh Aatam Ko Naa Jaanat, Paakhrahm Ko Dur Pachhaanat.",
-      "Baat Na Sujhat Ghar Ki || 1 ||"
+      "Pratyaksh Aatam Ko Naa Jaanat, Paarbrahm Ko Door Pachhaanat.",
+      "Baat Na Soojhat Ghar Ki || 1 ||"
     ],
     [
-      "Lahar Tarang Chakkar Jal Ekaa, Murkh Maanat Taahin Anekaa.",
-      "Jnyaani Ko Gam Jar Ki || 2 ||"
+      "Lahar Tarang Chakkar Jal Ekaa, Moorkh Maanat Taahin Anekaa.",
+      "Gyaani Ko Gam Jar Ki || 2 ||"
     ],
     [
-      "Sinh Ajaa Sang Aap Bhulaayaa, Aur Sinh Nij Rup Lakhaayaa.",
+      "Sinh Ajaa Sang Aap Bhulaayaa, Aur Sinh Nij Roop Lakhaayaa.",
       "Jaati Bhuli Tis Par Ki || 3 ||"
     ],
     [
@@ -112,5 +112,5 @@
   "overallOrder": 83,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 67",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

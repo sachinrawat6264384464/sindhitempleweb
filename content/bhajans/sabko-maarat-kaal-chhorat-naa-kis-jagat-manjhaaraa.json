@@ -22,8 +22,8 @@
         "ऐसा वीर विशाल, हिरणाकशप भी तांसे हारा ॥१ ॥"
       ],
       "romanLines": [
-        "Bison Var Brahmaa Se Linaa, Var Ko Paay Garv Jihen Kinaa.",
-        "Aisaa Vir Vishaal, Hirnaakshap Bhi Taanse Haaraa || 1 ||"
+        "Beeson Var Brahmaa Se Leenaa, Var Ko Paay Garv Jihen Keenaa.",
+        "Aisaa Veer Vishaal, Hirnaakshap Bhi Taanse Haaraa || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "बांधा काल कराल, तिस रावण को भी संहारा ॥२ ॥"
       ],
       "romanLines": [
-        "Bis Bhujaayen Bishu Nainaa, Dash Shir Jaanko Bahuti Senaa.",
+        "Bees Bhujaayen Beeshu Nainaa, Dash Shir Jaanko Bahuti Senaa.",
         "Baandhaa Kaal Karaal, Tis Raavan Ko Bhi Sanhaaraa || 2 ||"
       ]
     },
@@ -58,15 +58,6 @@
         "Kahe Teun Le Kaal Kataari, Maar Giraavat Srishti Saari.",
         "Taante Sumar Akaal, Jaante Bhaage Kaal Karaaraa || 4 ||"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "त्र्द्"
-      ],
-      "romanLines": [
-        "Trd"
-      ]
     }
   ],
   "lyrics": [
@@ -85,18 +76,15 @@
     [
       "कहे टेऊँ ले काल कटारी, मार गिरावत सृष्टी सारी ।",
       "तांते सुमर अकाल, जांते भागे काल करारा ॥४ ॥"
-    ],
-    [
-      "त्र्द्"
     ]
   ],
   "romanLyrics": [
     [
-      "Bison Var Brahmaa Se Linaa, Var Ko Paay Garv Jihen Kinaa.",
-      "Aisaa Vir Vishaal, Hirnaakshap Bhi Taanse Haaraa || 1 ||"
+      "Beeson Var Brahmaa Se Leenaa, Var Ko Paay Garv Jihen Keenaa.",
+      "Aisaa Veer Vishaal, Hirnaakshap Bhi Taanse Haaraa || 1 ||"
     ],
     [
-      "Bis Bhujaayen Bishu Nainaa, Dash Shir Jaanko Bahuti Senaa.",
+      "Bees Bhujaayen Beeshu Nainaa, Dash Shir Jaanko Bahuti Senaa.",
       "Baandhaa Kaal Karaal, Tis Raavan Ko Bhi Sanhaaraa || 2 ||"
     ],
     [
@@ -106,9 +94,6 @@
     [
       "Kahe Teun Le Kaal Kataari, Maar Giraavat Srishti Saari.",
       "Taante Sumar Akaal, Jaante Bhaage Kaal Karaaraa || 4 ||"
-    ],
-    [
-      "Trd"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 435,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 247",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

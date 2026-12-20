@@ -22,7 +22,7 @@
         "सोच समझ के पांव धरो तुम, इधर उधर ना डालो ॥१ ॥"
       ],
       "romanLines": [
-        "Jis Maarg Men Guru Chalaave, Tis Maarg Men Chaliye.",
+        "Jis Maarg Mein Guru Chalaave, Tis Maarg Mein Chaliye.",
         "Soch Samajh Ke Paanv Dharo Tum, Idhar Udhar Naa Daalo || 1 ||"
       ]
     },
@@ -33,7 +33,7 @@
         "गुरु का मार्ग हरि से मेले, निर्भय करे निरालो ॥२ ॥"
       ],
       "romanLines": [
-        "Jete Maarg Aur Jagat Men, Tin Men Jam Kaa Jhagraa.",
+        "Jete Maarg Aur Jagat Mein, Tin Mein Jam Kaa Jhagraa.",
         "Guru Kaa Maarg Hari Se Mele, Nirbhay Kare Niraalo || 2 ||"
       ]
     },
@@ -44,8 +44,8 @@
         "पीपा छीपा कबीर चलिया, पीकर प्रेम प्यालो ॥३ ॥"
       ],
       "romanLines": [
-        "Gopichand Bharthari Raajaa, Gorakh Is Mag Chaliyaa.",
-        "Pipaa Chhipaa Kabir Chaliyaa, Pikar Prem Pyaalo || 3 ||"
+        "Gopeechand Bharthari Raajaa, Gorakh Is Mag Chaliyaa.",
+        "Peepaa Chheepaa Kabeer Chaliyaa, Peekar Prem Pyaalo || 3 ||"
       ]
     },
     {
@@ -55,17 +55,8 @@
         "कहे टेऊँ सो हरि से मिलता, पाए ज्ञान उजालो ॥४ ॥"
       ],
       "romanLines": [
-        "Is Maarg Men Jo Jan Chalhin, So Jan Hai Barbhaagi.",
+        "Is Maarg Mein Jo Jan Chalhin, So Jan Hai Barbhaagi.",
         "Kahe Teun So Hari Se Miltaa, Paae Gyaan Ujaalo || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "गर्ग"
-      ],
-      "romanLines": [
-        "Garg"
       ]
     }
   ],
@@ -85,30 +76,24 @@
     [
       "इस मार्ग में जो जन चलहीं, सो जन है बड़भागी ।",
       "कहे टेऊँ सो हरि से मिलता, पाए ज्ञान उजालो ॥४ ॥"
-    ],
-    [
-      "गर्ग"
     ]
   ],
   "romanLyrics": [
     [
-      "Jis Maarg Men Guru Chalaave, Tis Maarg Men Chaliye.",
+      "Jis Maarg Mein Guru Chalaave, Tis Maarg Mein Chaliye.",
       "Soch Samajh Ke Paanv Dharo Tum, Idhar Udhar Naa Daalo || 1 ||"
     ],
     [
-      "Jete Maarg Aur Jagat Men, Tin Men Jam Kaa Jhagraa.",
+      "Jete Maarg Aur Jagat Mein, Tin Mein Jam Kaa Jhagraa.",
       "Guru Kaa Maarg Hari Se Mele, Nirbhay Kare Niraalo || 2 ||"
     ],
     [
-      "Gopichand Bharthari Raajaa, Gorakh Is Mag Chaliyaa.",
-      "Pipaa Chhipaa Kabir Chaliyaa, Pikar Prem Pyaalo || 3 ||"
+      "Gopeechand Bharthari Raajaa, Gorakh Is Mag Chaliyaa.",
+      "Peepaa Chheepaa Kabeer Chaliyaa, Peekar Prem Pyaalo || 3 ||"
     ],
     [
-      "Is Maarg Men Jo Jan Chalhin, So Jan Hai Barbhaagi.",
+      "Is Maarg Mein Jo Jan Chalhin, So Jan Hai Barbhaagi.",
       "Kahe Teun So Hari Se Miltaa, Paae Gyaan Ujaalo || 4 ||"
-    ],
-    [
-      "Garg"
     ]
   ],
   "alternateSpellings": [
@@ -127,5 +112,5 @@
   "overallOrder": 893,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 471",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

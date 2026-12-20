@@ -1,0 +1,100 @@
+{
+  "id": "bhajan-0857",
+  "slug": "ootho-ootho-bhanvraa-yaanse-naatar-tum-pachhutaavengaa",
+  "categoryId": "raag-jog",
+  "categoryName": "राग जोग",
+  "romanCategoryName": "Raag Jog",
+  "title": "ऊठो ऊठो भंवरा यांसे, नातर तुम पछुतावेंगा",
+  "romanTitle": "Ootho Ootho Bhanvraa Yaanse, Naatar Tum Pachhutaavengaa",
+  "firstLine": "Ootho Ootho Bhanvraa Yaanse, Naatar Tum Pachhutaavengaa (Tek).",
+  "heading": "।। राग जोग भजन ।। २९ ।। ८५९॥।",
+  "tek": [
+    "ऊठो ऊठो भंवरा यांसे, नातर तुम पछुतावेंगा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Ootho Ootho Bhanvraa Yaanse, Naatar Tum Pachhutaavengaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सुन्दर पंकज देख न भूलो, सांझ पड़े मुरझावेंगा ॥१ ॥"
+      ],
+      "romanLines": [
+        "Sundar Pankaj Dekh Na Bhoolo, Saanjh Pare Murjhaavengaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "फूलों पर जो बैठ रहोगे, अन्त में तुम दुख पावेंगा ॥२ ॥"
+      ],
+      "romanLines": [
+        "Phoolon Par Jo Baith Rahoge, Ant Mein Tum Dukh Paavengaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मूर्ख माण न कर फूलों का, बर्फ पड़े गल जावेंगा ॥३ ॥"
+      ],
+      "romanLines": [
+        "Moorkh Maan Na Kar Phoolon Kaa, Barph Pare Gal Jaavengaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ ले केवल सुगन्धी, तब सुख माहिं समावेंगा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Le Keval Sugandhi, Tab Sukh Maahin Samaavengaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सुन्दर पंकज देख न भूलो, सांझ पड़े मुरझावेंगा ॥१ ॥"
+    ],
+    [
+      "फूलों पर जो बैठ रहोगे, अन्त में तुम दुख पावेंगा ॥२ ॥"
+    ],
+    [
+      "मूर्ख माण न कर फूलों का, बर्फ पड़े गल जावेंगा ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ ले केवल सुगन्धी, तब सुख माहिं समावेंगा ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sundar Pankaj Dekh Na Bhoolo, Saanjh Pare Murjhaavengaa || 1 ||"
+    ],
+    [
+      "Phoolon Par Jo Baith Rahoge, Ant Mein Tum Dukh Paavengaa || 2 ||"
+    ],
+    [
+      "Moorkh Maan Na Kar Phoolon Kaa, Barph Pare Gal Jaavengaa || 3 ||"
+    ],
+    [
+      "Kahe Teun Le Keval Sugandhi, Tab Sukh Maahin Samaavengaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "ऊठो ऊठो भंवरा यांसे, नातर तुम पछुतावेंगा",
+    "Ootho Ootho Bhanvraa Yaanse, Naatar Tum Pachhutaavengaa",
+    "राग जोग भजन 29",
+    "Raag Jog Bhajan 29"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-jog",
+    "bhajan"
+  ],
+  "displayOrder": 29,
+  "overallOrder": 857,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 453",
+  "updatedAt": "2026-12-20"
+}

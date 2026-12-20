@@ -23,7 +23,7 @@
       ],
       "romanLines": [
         "Prathme Bhojan Svalp Saadaa, Saatvik Chiknaa Paavan Ho.",
-        "Nem Tem Se Praan Rakshaa Hit, Apne Mukh Men Daaro Re || 1 ||"
+        "Nem Tem Se Praan Rakshaa Hit, Apne Mukh Mein Daaro Re || 1 ||"
       ]
     },
     {
@@ -33,32 +33,23 @@
         "सावधान हो यत्न करे तुम, आलस गफ्लत टारो रे ॥२ ॥"
       ],
       "romanLines": [
-        "Dujaa Ardh Raat Ko Uthke, Nain Nind Se Khol Zaraa.",
-        "Saavdhaan Ho Yatn Kare Tum, Aalas Gaphlat Taaro Re || 2 ||"
+        "Doojaa Ardh Raat Ko Uthke, Nain Neend Se Khol Zaraa.",
+        "Saavdhaan Ho Yatna Kare Tum, Aalas Gaphlat Taaro Re || 2 ||"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
         "तीजा बैठो जाय अकेला, जहाँ न कोई आय सके ।",
-        "बन पर्वत की कन्दरा हो वा, होवै गड़ किनारो रे ॥ डे ॥",
-        "चौथा पूर्ण श्रद्धा धारे, सत्‌गुरु से तुम मन्तर ले ।",
+        "बन पर्वत की कन्दरा हो वा, होवै गड़ किनारो रे ॥३ ॥",
+        "चौथा पूर्ण श्रद्धा धारे, सत्गुरु से तुम मन्तर ले ।",
         "कहता टेऊँ अर्थ सहित सो, स्वासों स्वास उचारो रे ॥४ ॥"
       ],
       "romanLines": [
-        "Tijaa Baitho Jaay Akelaa, Jahaan Na Koi Aay Sake.",
-        "Ban Parvat Ki Kandaraa Ho Vaa, Hovai Gar Kinaaro Re || De ||",
-        "Chauthaa Purn Shraddhaa Dhaare, Sat‌Guru Se Tum Mantar Le.",
+        "Teejaa Baitho Jaay Akelaa, Jahaan Na Koi Aay Sake.",
+        "Ban Parvat Ki Kandaraa Ho Vaa, Hovai Gar Kinaaro Re || 3 ||",
+        "Chauthaa Poorn Shraddhaa Dhaare, Satguru Se Tum Mantar Le.",
         "Kahtaa Teun Arth Sahit So, Svaason Svaas Uchaaro Re || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "द््य"
-      ],
-      "romanLines": [
-        "Dy"
       ]
     }
   ],
@@ -73,31 +64,25 @@
     ],
     [
       "तीजा बैठो जाय अकेला, जहाँ न कोई आय सके ।",
-      "बन पर्वत की कन्दरा हो वा, होवै गड़ किनारो रे ॥ डे ॥",
-      "चौथा पूर्ण श्रद्धा धारे, सत्‌गुरु से तुम मन्तर ले ।",
+      "बन पर्वत की कन्दरा हो वा, होवै गड़ किनारो रे ॥३ ॥",
+      "चौथा पूर्ण श्रद्धा धारे, सत्गुरु से तुम मन्तर ले ।",
       "कहता टेऊँ अर्थ सहित सो, स्वासों स्वास उचारो रे ॥४ ॥"
-    ],
-    [
-      "द््य"
     ]
   ],
   "romanLyrics": [
     [
       "Prathme Bhojan Svalp Saadaa, Saatvik Chiknaa Paavan Ho.",
-      "Nem Tem Se Praan Rakshaa Hit, Apne Mukh Men Daaro Re || 1 ||"
+      "Nem Tem Se Praan Rakshaa Hit, Apne Mukh Mein Daaro Re || 1 ||"
     ],
     [
-      "Dujaa Ardh Raat Ko Uthke, Nain Nind Se Khol Zaraa.",
-      "Saavdhaan Ho Yatn Kare Tum, Aalas Gaphlat Taaro Re || 2 ||"
+      "Doojaa Ardh Raat Ko Uthke, Nain Neend Se Khol Zaraa.",
+      "Saavdhaan Ho Yatna Kare Tum, Aalas Gaphlat Taaro Re || 2 ||"
     ],
     [
-      "Tijaa Baitho Jaay Akelaa, Jahaan Na Koi Aay Sake.",
-      "Ban Parvat Ki Kandaraa Ho Vaa, Hovai Gar Kinaaro Re || De ||",
-      "Chauthaa Purn Shraddhaa Dhaare, Sat‌Guru Se Tum Mantar Le.",
+      "Teejaa Baitho Jaay Akelaa, Jahaan Na Koi Aay Sake.",
+      "Ban Parvat Ki Kandaraa Ho Vaa, Hovai Gar Kinaaro Re || 3 ||",
+      "Chauthaa Poorn Shraddhaa Dhaare, Satguru Se Tum Mantar Le.",
       "Kahtaa Teun Arth Sahit So, Svaason Svaas Uchaaro Re || 4 ||"
-    ],
-    [
-      "Dy"
     ]
   ],
   "alternateSpellings": [
@@ -116,5 +101,5 @@
   "overallOrder": 46,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 48",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

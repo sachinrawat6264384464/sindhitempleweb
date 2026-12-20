@@ -23,7 +23,7 @@
       ],
       "romanLines": [
         "Satsang Ke Karne Se, Bahu Paapi Mukt Hoe.",
-        "Baalmik Sain Sadhnaa, Ajaamel Uddhaaraa Hai || 1 ||"
+        "Baalmeek Sain Sadhnaa, Ajaamel Uddhaaraa Hai || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "सब तप्त हरे मन की, दे शान्ति भण्डारा है ॥२ ॥"
       ],
       "romanLines": [
-        "Satsang Men Gyaan Barhe, Ajnyaan Dur Hove.",
+        "Satsang Mein Gyaan Barhe, Agyaan Door Hove.",
         "Sab Tapt Hare Man Ki, De Shaanti Bhandaaraa Hai || 2 ||"
       ]
     },
@@ -44,7 +44,7 @@
         "कहे टेऊँ वचन येही, वेदों ने उचारा है ॥३ ॥"
       ],
       "romanLines": [
-        "Santon Ki Sachchi Shikshaa, Mushkil Men Kaam Aave.",
+        "Santon Ki Sachchi Shikshaa, Mushkil Mein Kaam Aave.",
         "Kahe Teun Vachan Yehi, Vedon Ne Uchaaraa Hai || 3 ||"
       ]
     }
@@ -66,14 +66,14 @@
   "romanLyrics": [
     [
       "Satsang Ke Karne Se, Bahu Paapi Mukt Hoe.",
-      "Baalmik Sain Sadhnaa, Ajaamel Uddhaaraa Hai || 1 ||"
+      "Baalmeek Sain Sadhnaa, Ajaamel Uddhaaraa Hai || 1 ||"
     ],
     [
-      "Satsang Men Gyaan Barhe, Ajnyaan Dur Hove.",
+      "Satsang Mein Gyaan Barhe, Agyaan Door Hove.",
       "Sab Tapt Hare Man Ki, De Shaanti Bhandaaraa Hai || 2 ||"
     ],
     [
-      "Santon Ki Sachchi Shikshaa, Mushkil Men Kaam Aave.",
+      "Santon Ki Sachchi Shikshaa, Mushkil Mein Kaam Aave.",
       "Kahe Teun Vachan Yehi, Vedon Ne Uchaaraa Hai || 3 ||"
     ]
   ],
@@ -93,5 +93,5 @@
   "overallOrder": 708,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 377",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -10,11 +10,11 @@
   "heading": "।। राग कोह्ारी भजन ।। १४ ।। ४९४।।",
   "tek": [
     "आज हमारे भाग जगे हैं,",
-    "सद्‌गुरु घर में आया, दर्शन पाया ॥ टेक ॥"
+    "सद्गुरु घर में आया, दर्शन पाया ॥ टेक ॥"
   ],
   "romanTek": [
     "Aaj Hamaare Bhaag Jage Hain,",
-    "Sad‌Guru Ghar Men Aayaa, Darshan Paayaa (Tek)."
+    "Sadguru Ghar Mein Aayaa, Darshan Paayaa (Tek)."
   ],
   "verses": [
     {
@@ -24,7 +24,7 @@
         "बिरह बसन्ती लाया ॥१ ॥"
       ],
       "romanLines": [
-        "Phule Baag Chiman Phulvaari, Gagan Mandal Hoi Gulzaari.",
+        "Phoole Baag Chiman Phulvaari, Gagan Mandal Hoi Gulzaari.",
         "Birah Basanti Laayaa || 1 ||"
       ]
     },
@@ -46,7 +46,7 @@
         "सगले पाप मिटाया ॥३ ॥"
       ],
       "romanLines": [
-        "Kripaa Kar Guru Darshan Dinaa, Ghat Hi Men Sab Tirth Kinaa.",
+        "Kripaa Kar Guru Darshan Deenaa, Ghat Hi Mein Sab Teerth Keenaa.",
         "Sagle Paap Mitaayaa || 3 ||"
       ]
     },
@@ -82,7 +82,7 @@
   ],
   "romanLyrics": [
     [
-      "Phule Baag Chiman Phulvaari, Gagan Mandal Hoi Gulzaari.",
+      "Phoole Baag Chiman Phulvaari, Gagan Mandal Hoi Gulzaari.",
       "Birah Basanti Laayaa || 1 ||"
     ],
     [
@@ -90,7 +90,7 @@
       "Mil Kar Mangal Gaayaa || 2 ||"
     ],
     [
-      "Kripaa Kar Guru Darshan Dinaa, Ghat Hi Men Sab Tirth Kinaa.",
+      "Kripaa Kar Guru Darshan Deenaa, Ghat Hi Mein Sab Teerth Keenaa.",
       "Sagle Paap Mitaayaa || 3 ||"
     ],
     [
@@ -114,5 +114,5 @@
   "overallOrder": 493,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 276",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

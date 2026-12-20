@@ -1,0 +1,115 @@
+{
+  "id": "bhajan-0424",
+  "slug": "je-tum-jag-mein-sukh-ko-chaaho-raam-bhajan-nit-karnaa-re",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "जे तुम जग में सुख को चाहो, राम भजन नित करना रे",
+  "romanTitle": "Je Tum Jag Mein Sukh Ko Chaaho, Raam Bhajan Nit Karnaa Re",
+  "firstLine": "Je Tum Jag Mein Sukh Ko Chaaho, Raam Bhajan Nit Karnaa Re (Tek).",
+  "heading": "।। राग तिलंग भजन ।। ६१ ।। ४२५।॥।",
+  "tek": [
+    "जे तुम जग में सुख को चाहो, राम भजन नित करना रे ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Je Tum Jag Mein Sukh Ko Chaaho, Raam Bhajan Nit Karnaa Re (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "राम भजन से सब दुख मेटे, जम का लेख न भरना रे ॥१ ॥"
+      ],
+      "romanLines": [
+        "Raam Bhajan Se Sab Dukh Mete, Jam Kaa Lekh Na Bharnaa Re || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम भजन से निर्भय होके, काहूँ से ना डरना रे ॥२ ॥"
+      ],
+      "romanLines": [
+        "Raam Bhajan Se Nirbhay Hoke, Kaahoon Se Naa Darnaa Re || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "राम भजन से पांच क्लेशा, पाप ताप सब हरना रे ॥३ ॥"
+      ],
+      "romanLines": [
+        "Raam Bhajan Se Paanch Kleshaa, Paap Taap Sab Harnaa Re || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "राम भजन से निर्बन्धन हो, जीवन मुक्ति विचरना रे ॥४ ॥"
+      ],
+      "romanLines": [
+        "Raam Bhajan Se Nirbandhan Ho, Jeevan Mukti Vicharnaa Re || 4 ||"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहता टेऊँ राम भजन कर, भव सागर से तरना रे ॥५ ॥"
+      ],
+      "romanLines": [
+        "Kahtaa Teun Raam Bhajan Kar, Bhav Saagar Se Tarnaa Re || 5 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "राम भजन से सब दुख मेटे, जम का लेख न भरना रे ॥१ ॥"
+    ],
+    [
+      "राम भजन से निर्भय होके, काहूँ से ना डरना रे ॥२ ॥"
+    ],
+    [
+      "राम भजन से पांच क्लेशा, पाप ताप सब हरना रे ॥३ ॥"
+    ],
+    [
+      "राम भजन से निर्बन्धन हो, जीवन मुक्ति विचरना रे ॥४ ॥"
+    ],
+    [
+      "कहता टेऊँ राम भजन कर, भव सागर से तरना रे ॥५ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Raam Bhajan Se Sab Dukh Mete, Jam Kaa Lekh Na Bharnaa Re || 1 ||"
+    ],
+    [
+      "Raam Bhajan Se Nirbhay Hoke, Kaahoon Se Naa Darnaa Re || 2 ||"
+    ],
+    [
+      "Raam Bhajan Se Paanch Kleshaa, Paap Taap Sab Harnaa Re || 3 ||"
+    ],
+    [
+      "Raam Bhajan Se Nirbandhan Ho, Jeevan Mukti Vicharnaa Re || 4 ||"
+    ],
+    [
+      "Kahtaa Teun Raam Bhajan Kar, Bhav Saagar Se Tarnaa Re || 5 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "जे तुम जग में सुख को चाहो, राम भजन नित करना रे",
+    "Je Tum Jag Mein Sukh Ko Chaaho, Raam Bhajan Nit Karnaa Re",
+    "राग तिलंग भजन 61",
+    "Raag Tilang Bhajan 61"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 61,
+  "overallOrder": 424,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 243",
+  "updatedAt": "2026-12-20"
+}

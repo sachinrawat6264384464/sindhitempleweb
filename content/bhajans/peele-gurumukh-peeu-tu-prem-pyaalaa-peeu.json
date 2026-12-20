@@ -1,0 +1,97 @@
+{
+  "id": "bhajan-0737",
+  "slug": "peele-gurumukh-peeu-tu-prem-pyaalaa-peeu",
+  "categoryId": "raag-pilaa",
+  "categoryName": "राग पीला",
+  "romanCategoryName": "Raag Pilaa",
+  "title": "पीले गुरुमुख पीउ, तूं प्रेम प्याला पीउ",
+  "romanTitle": "Peele Gurumukh Peeu, Tu Prem Pyaalaa Peeu",
+  "firstLine": "Peele Gurumukh Peeu, Tu Prem Pyaalaa Peeu (Tek).",
+  "heading": "।। राग पीला भजन ।। १७ ।। ७३९।॥।",
+  "tek": [
+    "पीले गुरुमुख पीउ, तूं प्रेम प्याला पीउ ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Peele Gurumukh Peeu, Tu Prem Pyaalaa Peeu (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "प्रेम प्याला है मतिवाला, पीने से मध चढ़े निराला ।",
+        "भूले तन मन जीउ ॥१ ॥"
+      ],
+      "romanLines": [
+        "Prem Pyaalaa Hai Mativaalaa, Peene Se Madh Charhe Niraalaa.",
+        "Bhoole Tan Man Jeeu || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "प्रेम प्याला जिन जिन पीया, तिनको हरि ने दर्शन दीया ।",
+        "तुम भी पाओ पीउ ॥२ ॥"
+      ],
+      "romanLines": [
+        "Prem Pyaalaa Jin Jin Piyaa, Tinko Hari Ne Darshan Diyaa.",
+        "Tum Bhi Paao Peeu || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "प्रेम प्याला गुरु से लीजे, कहे टेऊँ पी जुग जुग जीजे ।",
+        "जीव से होवो शीउ ॥३ ॥"
+      ],
+      "romanLines": [
+        "Prem Pyaalaa Guru Se Leeje, Kahe Teun Pi Jug Jug Jeeje.",
+        "Jeev Se Hovo Sheeu || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रेम प्याला है मतिवाला, पीने से मध चढ़े निराला ।",
+      "भूले तन मन जीउ ॥१ ॥"
+    ],
+    [
+      "प्रेम प्याला जिन जिन पीया, तिनको हरि ने दर्शन दीया ।",
+      "तुम भी पाओ पीउ ॥२ ॥"
+    ],
+    [
+      "प्रेम प्याला गुरु से लीजे, कहे टेऊँ पी जुग जुग जीजे ।",
+      "जीव से होवो शीउ ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Prem Pyaalaa Hai Mativaalaa, Peene Se Madh Charhe Niraalaa.",
+      "Bhoole Tan Man Jeeu || 1 ||"
+    ],
+    [
+      "Prem Pyaalaa Jin Jin Piyaa, Tinko Hari Ne Darshan Diyaa.",
+      "Tum Bhi Paao Peeu || 2 ||"
+    ],
+    [
+      "Prem Pyaalaa Guru Se Leeje, Kahe Teun Pi Jug Jug Jeeje.",
+      "Jeev Se Hovo Sheeu || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "पीले गुरुमुख पीउ, तूं प्रेम प्याला पीउ",
+    "Peele Gurumukh Peeu, Tu Prem Pyaalaa Peeu",
+    "राग पीला भजन 16",
+    "Raag Pilaa Bhajan 16"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-pilaa",
+    "bhajan"
+  ],
+  "displayOrder": 16,
+  "overallOrder": 737,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 391",
+  "updatedAt": "2026-12-20"
+}

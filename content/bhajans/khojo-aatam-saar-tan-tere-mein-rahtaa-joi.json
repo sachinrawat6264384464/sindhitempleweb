@@ -1,0 +1,120 @@
+{
+  "id": "bhajan-0388",
+  "slug": "khojo-aatam-saar-tan-tere-mein-rahtaa-joi",
+  "categoryId": "raag-tilang",
+  "categoryName": "राग तिलंग",
+  "romanCategoryName": "Raag Tilang",
+  "title": "खोजो आतम सार, तन तेरे में रहता जोई",
+  "romanTitle": "Khojo Aatam Saar, Tan Tere Mein Rahtaa Joi",
+  "firstLine": "Khojo Aatam Saar, Tan Tere Mein Rahtaa Joi (Tek).",
+  "heading": "।। राग तिलंग भजन ।। २५ ।। ३८९।।",
+  "tek": [
+    "खोजो आतम सार, तन तेरे में रहता जोई ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Khojo Aatam Saar, Tan Tere Mein Rahtaa Joi (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अग्नी व्यापक ज्यों बन माहीं, देख सके यह नैन न ताहीं ।",
+        "घर्षण से निर्वार ॥१ ॥"
+      ],
+      "romanLines": [
+        "Agni Vyaapak Jyon Ban Maahin, Dekh Sake Yah Nain Na Taahin.",
+        "Gharshan Se Nirvaar || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "घृत व्यापक ज्यों पय अन्तर, जैसे तेल तिलों के भीतर ।",
+        "मथने से हो धार ॥२ ॥"
+      ],
+      "romanLines": [
+        "Ghrit Vyaapak Jyon Pay Antar, Jaise Tel Tilon Ke Bheetar.",
+        "Mathne Se Ho Dhaar || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ग्रान",
+        "गन्ध बिना ज्यों पुष्प न खाली , मेन्दी में ज्यों व्यापक लाली ।",
+        "मर्दन से इज़िहार ॥३ ॥"
+      ],
+      "romanLines": [
+        "Graan",
+        "Gandh Binaa Jyon Pushp Na Khaali, Mendi Mein Jyon Vyaapak Laali.",
+        "Mardan Se Izihaar || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ त्यों आतम तन में, होत विवेक से प्रगट छिन में ।",
+        "गुरु से ले वीचार ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Tyon Aatam Tan Mein, Hot Vivek Se Pragat Chhin Mein.",
+        "Guru Se Le Veechaar || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "अग्नी व्यापक ज्यों बन माहीं, देख सके यह नैन न ताहीं ।",
+      "घर्षण से निर्वार ॥१ ॥"
+    ],
+    [
+      "घृत व्यापक ज्यों पय अन्तर, जैसे तेल तिलों के भीतर ।",
+      "मथने से हो धार ॥२ ॥"
+    ],
+    [
+      "ग्रान",
+      "गन्ध बिना ज्यों पुष्प न खाली , मेन्दी में ज्यों व्यापक लाली ।",
+      "मर्दन से इज़िहार ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ त्यों आतम तन में, होत विवेक से प्रगट छिन में ।",
+      "गुरु से ले वीचार ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Agni Vyaapak Jyon Ban Maahin, Dekh Sake Yah Nain Na Taahin.",
+      "Gharshan Se Nirvaar || 1 ||"
+    ],
+    [
+      "Ghrit Vyaapak Jyon Pay Antar, Jaise Tel Tilon Ke Bheetar.",
+      "Mathne Se Ho Dhaar || 2 ||"
+    ],
+    [
+      "Graan",
+      "Gandh Binaa Jyon Pushp Na Khaali, Mendi Mein Jyon Vyaapak Laali.",
+      "Mardan Se Izihaar || 3 ||"
+    ],
+    [
+      "Kahe Teun Tyon Aatam Tan Mein, Hot Vivek Se Pragat Chhin Mein.",
+      "Guru Se Le Veechaar || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "खोजो आतम सार, तन तेरे में रहता जोई",
+    "Khojo Aatam Saar, Tan Tere Mein Rahtaa Joi",
+    "राग तिलंग भजन 25",
+    "Raag Tilang Bhajan 25"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-tilang",
+    "bhajan"
+  ],
+  "displayOrder": 25,
+  "overallOrder": 388,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 227",
+  "updatedAt": "2026-12-20"
+}

@@ -22,7 +22,7 @@
         "मानुष जन्म सुधार ॥१ ॥"
       ],
       "romanLines": [
-        "Apne Tan Kaa Svaarth Tyaago, Par Upkaar Men Ahnish Laago.",
+        "Apne Tan Kaa Svaarth Tyaago, Par Upkaar Mein Ahnish Laago.",
         "Maanush Janm Sudhaar || 1 ||"
       ]
     },
@@ -33,7 +33,7 @@
         "होया जय जयकार ॥२ ॥"
       ],
       "romanLines": [
-        "Par Upkaar Jisine Kiyaa, Tisne Jag Men Yash Ko Liyaa.",
+        "Par Upkaar Jiseene Kiyaa, Tisne Jag Mein Yash Ko Liyaa.",
         "Hoyaa Jay Jaykaar || 2 ||"
       ]
     },
@@ -44,8 +44,8 @@
         "छाय हरि दीदार ॥३ ॥"
       ],
       "romanLines": [
-        "Par Upkaar Dadhich Kamaayaa, Rantidev Ne Raaj Lutaayaa.",
-        "Chhaay Hari Didaar || 3 ||"
+        "Par Upkaar Dadheech Kamaayaa, Rantidev Ne Raaj Lutaayaa.",
+        "Chhaay Hari Deedaar || 3 ||"
       ]
     },
     {
@@ -55,7 +55,7 @@
         "करते देव जुहार ॥४ ॥"
       ],
       "romanLines": [
-        "Par Upkaar Men Jin Tan Dinaa, Kahe Teun Dhany Taankaa Jinaa.",
+        "Par Upkaar Mein Jin Tan Deenaa, Kahe Teun Dhanya Taankaa Jeenaa.",
         "Karte Dev Juhaar || 4 ||"
       ]
     }
@@ -80,19 +80,19 @@
   ],
   "romanLyrics": [
     [
-      "Apne Tan Kaa Svaarth Tyaago, Par Upkaar Men Ahnish Laago.",
+      "Apne Tan Kaa Svaarth Tyaago, Par Upkaar Mein Ahnish Laago.",
       "Maanush Janm Sudhaar || 1 ||"
     ],
     [
-      "Par Upkaar Jisine Kiyaa, Tisne Jag Men Yash Ko Liyaa.",
+      "Par Upkaar Jiseene Kiyaa, Tisne Jag Mein Yash Ko Liyaa.",
       "Hoyaa Jay Jaykaar || 2 ||"
     ],
     [
-      "Par Upkaar Dadhich Kamaayaa, Rantidev Ne Raaj Lutaayaa.",
-      "Chhaay Hari Didaar || 3 ||"
+      "Par Upkaar Dadheech Kamaayaa, Rantidev Ne Raaj Lutaayaa.",
+      "Chhaay Hari Deedaar || 3 ||"
     ],
     [
-      "Par Upkaar Men Jin Tan Dinaa, Kahe Teun Dhany Taankaa Jinaa.",
+      "Par Upkaar Mein Jin Tan Deenaa, Kahe Teun Dhanya Taankaa Jeenaa.",
       "Karte Dev Juhaar || 4 ||"
     ]
   ],
@@ -112,5 +112,5 @@
   "overallOrder": 660,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 352",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

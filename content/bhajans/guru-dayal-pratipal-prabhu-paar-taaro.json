@@ -31,7 +31,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "सर्व॑ सार तूं सतार अगम तूं अपारो ।",
+        "सर्व सार तूं सतार अगम तूं अपारो ।",
         "निरहंकार निर्विकार नाम दे उबारो ॥२ ॥"
       ],
       "romanLines": [
@@ -42,11 +42,11 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जीव पिण्ड ब्रह्मण्ड सर्व॑ तव पसारो ।",
+        "जीव पिण्ड ब्रह्मण्ड सर्व तव पसारो ।",
         "परम चण्ड हे अखण्ड नाथ मोहि सुधारों ॥३ ॥"
       ],
       "romanLines": [
-        "Jiv Pind Brahmand Sarv Tav Pasaaro.",
+        "Jeev Pind Brahmand Sarv Tav Pasaaro.",
         "Param Chand He Akhand Naath Mohi Sudhaaron || 3 ||"
       ]
     },
@@ -57,8 +57,8 @@
         "कहे टेऊँ ताप तीन पाप सब निवारो ॥४ ॥"
       ],
       "romanLines": [
-        "Vishwapal Tum Gopal Main Hun Baal Thaaro.",
-        "Kahe Teun Taap Tin Paap Sab Nivaaro || 4 ||"
+        "Vishwapal Tum Gopal Main Hoon Baal Thaaro.",
+        "Kahe Teun Taap Teen Paap Sab Nivaaro || 4 ||"
       ]
     }
   ],
@@ -68,11 +68,11 @@
       "तूं अकाल सर्वकाल कठिन काल टारो ॥१ ॥"
     ],
     [
-      "सर्व॑ सार तूं सतार अगम तूं अपारो ।",
+      "सर्व सार तूं सतार अगम तूं अपारो ।",
       "निरहंकार निर्विकार नाम दे उबारो ॥२ ॥"
     ],
     [
-      "जीव पिण्ड ब्रह्मण्ड सर्व॑ तव पसारो ।",
+      "जीव पिण्ड ब्रह्मण्ड सर्व तव पसारो ।",
       "परम चण्ड हे अखण्ड नाथ मोहि सुधारों ॥३ ॥"
     ],
     [
@@ -90,12 +90,12 @@
       "Nirhankaar Nirvikaar Naam De Ubaaro || 2 ||"
     ],
     [
-      "Jiv Pind Brahmand Sarv Tav Pasaaro.",
+      "Jeev Pind Brahmand Sarv Tav Pasaaro.",
       "Param Chand He Akhand Naath Mohi Sudhaaron || 3 ||"
     ],
     [
-      "Vishwapal Tum Gopal Main Hun Baal Thaaro.",
-      "Kahe Teun Taap Tin Paap Sab Nivaaro || 4 ||"
+      "Vishwapal Tum Gopal Main Hoon Baal Thaaro.",
+      "Kahe Teun Taap Teen Paap Sab Nivaaro || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -114,5 +114,5 @@
   "overallOrder": 1,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 26",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

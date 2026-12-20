@@ -14,7 +14,7 @@
   ],
   "romanTek": [
     "Man Gaan Gaan Gaan Karo.",
-    "Bhaav Bhakti Ko Man Men Dhaare,Govind Ke Gun Gaan Karo (Tek)."
+    "Bhaav Bhakti Ko Man Mein Dhaare,Govind Ke Gun Gaan Karo (Tek)."
   ],
   "verses": [
     {
@@ -25,17 +25,17 @@
       ],
       "romanLines": [
         "Naam Taje Jo Vishay Chitaare, Mritak Soi Jaan Pyaare.",
-        "So Jivit Jo Naam Uchaare, Taante Tum Hari Dhyaan Karo || 1 ||"
+        "So Jeevit Jo Naam Uchaare, Taante Tum Hari Dhyaan Karo || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "भोग आश जो मन में धारे, होय दुखी सो नर्क मंजझारे ।",
+        "भोग आश जो मन में धारे, होय दुखी सो नर्क मँझारे ।",
         "तांते भोग की आश निवारे, याद सदा भगवान करो ॥२ ॥"
       ],
       "romanLines": [
-        "Bhog Aash Jo Man Men Dhaare, Hoy Dukhi So Nark Manjjhaare.",
+        "Bhog Aash Jo Man Mein Dhaare, Hoy Dukhi So Nark Manjhaare.",
         "Taante Bhog Ki Aash Nivaare, Yaad Sadaa Bhagvaan Karo || 2 ||"
       ]
     },
@@ -46,28 +46,19 @@
         "समय गये होगा पछताना, अब हरि सुमरन दान करो ॥३ ॥"
       ],
       "romanLines": [
-        "Bhog Vishay Men Ulajh Ajaanaa, Manush Janam Ko Naahin Ganvaanaa.",
+        "Bhog Vishay Mein Ulajh Ajaanaa, Manush Janam Ko Naahin Ganvaanaa.",
         "Samay Gaye Hogaa Pachhtaanaa, Ab Hari Sumran Daan Karo || 3 ||"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "जो करना इस तन में करले, कहे टेऊँ सत्‌नाम सुमरले ।",
-        "सत्‌गुरु चरने सिर को धरले, अपना तुम कल्यान करो ॥४ ॥"
+        "जो करना इस तन में करले, कहे टेऊँ सत्नाम सुमरले ।",
+        "सत्गुरु चरने सिर को धरले, अपना तुम कल्यान करो ॥४ ॥"
       ],
       "romanLines": [
-        "Jo Karnaa Is Tan Men Karle, Kahe Teun Sat‌Naam Sumrale.",
-        "Sat‌Guru Charne Sir Ko Dharle, Apnaa Tum Kalyaan Karo || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "ठ्ठा"
-      ],
-      "romanLines": [
-        "Ththaa"
+        "Jo Karnaa Is Tan Mein Karle, Kahe Teun Satnam Sumarle.",
+        "Satguru Charne Sir Ko Dharle, Apnaa Tum Kalyaan Karo || 4 ||"
       ]
     }
   ],
@@ -77,7 +68,7 @@
       "सो जीवित जो नाम उचारे, तांते तुम हरि ध्यान करो ॥१ ॥"
     ],
     [
-      "भोग आश जो मन में धारे, होय दुखी सो नर्क मंजझारे ।",
+      "भोग आश जो मन में धारे, होय दुखी सो नर्क मँझारे ।",
       "तांते भोग की आश निवारे, याद सदा भगवान करो ॥२ ॥"
     ],
     [
@@ -85,32 +76,26 @@
       "समय गये होगा पछताना, अब हरि सुमरन दान करो ॥३ ॥"
     ],
     [
-      "जो करना इस तन में करले, कहे टेऊँ सत्‌नाम सुमरले ।",
-      "सत्‌गुरु चरने सिर को धरले, अपना तुम कल्यान करो ॥४ ॥"
-    ],
-    [
-      "ठ्ठा"
+      "जो करना इस तन में करले, कहे टेऊँ सत्नाम सुमरले ।",
+      "सत्गुरु चरने सिर को धरले, अपना तुम कल्यान करो ॥४ ॥"
     ]
   ],
   "romanLyrics": [
     [
       "Naam Taje Jo Vishay Chitaare, Mritak Soi Jaan Pyaare.",
-      "So Jivit Jo Naam Uchaare, Taante Tum Hari Dhyaan Karo || 1 ||"
+      "So Jeevit Jo Naam Uchaare, Taante Tum Hari Dhyaan Karo || 1 ||"
     ],
     [
-      "Bhog Aash Jo Man Men Dhaare, Hoy Dukhi So Nark Manjjhaare.",
+      "Bhog Aash Jo Man Mein Dhaare, Hoy Dukhi So Nark Manjhaare.",
       "Taante Bhog Ki Aash Nivaare, Yaad Sadaa Bhagvaan Karo || 2 ||"
     ],
     [
-      "Bhog Vishay Men Ulajh Ajaanaa, Manush Janam Ko Naahin Ganvaanaa.",
+      "Bhog Vishay Mein Ulajh Ajaanaa, Manush Janam Ko Naahin Ganvaanaa.",
       "Samay Gaye Hogaa Pachhtaanaa, Ab Hari Sumran Daan Karo || 3 ||"
     ],
     [
-      "Jo Karnaa Is Tan Men Karle, Kahe Teun Sat‌Naam Sumrale.",
-      "Sat‌Guru Charne Sir Ko Dharle, Apnaa Tum Kalyaan Karo || 4 ||"
-    ],
-    [
-      "Ththaa"
+      "Jo Karnaa Is Tan Mein Karle, Kahe Teun Satnam Sumarle.",
+      "Satguru Charne Sir Ko Dharle, Apnaa Tum Kalyaan Karo || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 132,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 92",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

@@ -4,15 +4,15 @@
   "categoryId": "raag-bhairvi",
   "categoryName": "राग भैरवी",
   "romanCategoryName": "Raag Bhairvi",
-  "title": "आवो आवो हे सद्‌गुरु स्वामी रहो हमारे पास",
-  "romanTitle": "Aavo Aavo He Sad‌Guru Svaami Raho Hamaare Paas",
-  "firstLine": "Aavo Aavo He Sad‌Guru Svaami Raho Hamaare Paas (Tek).",
+  "title": "आवो आवो हे सद्गुरु स्वामी रहो हमारे पास",
+  "romanTitle": "Aavo Aavo He Sadguru Svaami Raho Hamaare Paas",
+  "firstLine": "Aavo Aavo He Sadguru Svaami Raho Hamaare Paas (Tek).",
   "heading": "।। राग भैरवी भजन ।। ४८ ।। २६३।।",
   "tek": [
-    "आवो आवो हे सद्‌गुरु स्वामी रहो हमारे पास ॥ टेक ॥"
+    "आवो आवो हे सद्गुरु स्वामी रहो हमारे पास ॥ टेक ॥"
   ],
   "romanTek": [
-    "Aavo Aavo He Sad‌Guru Svaami Raho Hamaare Paas (Tek)."
+    "Aavo Aavo He Sadguru Svaami Raho Hamaare Paas (Tek)."
   ],
   "verses": [
     {
@@ -22,21 +22,19 @@
         "मन मन्दिर यह अति सुन्दर है तामें करिये वास ॥१ ॥"
       ],
       "romanLines": [
-        "Ik Kshan Dur Na Hovo Mujhse Nainen Karo Nivaas.",
+        "Ik Kshan Door Na Hovo Mujhse Nainen Karo Nivaas.",
         "Man Mandir Yah Ati Sundar Hai Taamen Kariye Vaas || 1 ||"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "गठ्ढ",
         "दो कर जोड़ करूँ तुम आगे वन्दन अरु अर्दास ।",
         "तन मन धन से सेवा करहूं सेवक बन कर ख़ास ॥२ ॥"
       ],
       "romanLines": [
-        "Gathdh",
-        "Do Kar Jor Karun Tum Aage Vandan Aru Ardaas.",
-        "Tan Man Dhan Se Sevaa Karhun Sevak Ban Kar Khaas || 2 ||"
+        "Do Kar Jor Karoon Tum Aage Vandan Aru Ardaas.",
+        "Tan Man Dhan Se Sevaa Karhoon Sevak Ban Kar Khaas || 2 ||"
       ]
     },
     {
@@ -57,7 +55,7 @@
         "दर्शन दे सब दूख हरो तुम हे सत्गुरु सुखरास ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Yah Vinay Sunije Puran Kariye Aas.",
+        "Kahe Teun Yah Vinay Suneeje Pooran Kariye Aas.",
         "Darshan De Sab Dukh Haro Tum He Satguru Sukhraas || 4 ||"
       ]
     }
@@ -68,7 +66,6 @@
       "मन मन्दिर यह अति सुन्दर है तामें करिये वास ॥१ ॥"
     ],
     [
-      "गठ्ढ",
       "दो कर जोड़ करूँ तुम आगे वन्दन अरु अर्दास ।",
       "तन मन धन से सेवा करहूं सेवक बन कर ख़ास ॥२ ॥"
     ],
@@ -83,26 +80,25 @@
   ],
   "romanLyrics": [
     [
-      "Ik Kshan Dur Na Hovo Mujhse Nainen Karo Nivaas.",
+      "Ik Kshan Door Na Hovo Mujhse Nainen Karo Nivaas.",
       "Man Mandir Yah Ati Sundar Hai Taamen Kariye Vaas || 1 ||"
     ],
     [
-      "Gathdh",
-      "Do Kar Jor Karun Tum Aage Vandan Aru Ardaas.",
-      "Tan Man Dhan Se Sevaa Karhun Sevak Ban Kar Khaas || 2 ||"
+      "Do Kar Jor Karoon Tum Aage Vandan Aru Ardaas.",
+      "Tan Man Dhan Se Sevaa Karhoon Sevak Ban Kar Khaas || 2 ||"
     ],
     [
       "Prem Bhakti Kaa Peg Pilaae Kaato Jam Ki Phaas.",
       "Nirmal Apnaa Naam Japaao Satguru Baarah Maas || 3 ||"
     ],
     [
-      "Kahe Teun Yah Vinay Sunije Puran Kariye Aas.",
+      "Kahe Teun Yah Vinay Suneeje Pooran Kariye Aas.",
       "Darshan De Sab Dukh Haro Tum He Satguru Sukhraas || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "आवो आवो हे सद्‌गुरु स्वामी रहो हमारे पास",
-    "Aavo Aavo He Sad‌Guru Svaami Raho Hamaare Paas",
+    "आवो आवो हे सद्गुरु स्वामी रहो हमारे पास",
+    "Aavo Aavo He Sadguru Svaami Raho Hamaare Paas",
     "राग भैरवी भजन 48",
     "Raag Bhairvi Bhajan 48"
   ],
@@ -116,5 +112,5 @@
   "overallOrder": 263,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 162",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

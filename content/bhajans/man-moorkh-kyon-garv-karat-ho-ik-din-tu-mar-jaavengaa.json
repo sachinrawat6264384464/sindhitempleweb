@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0843",
+  "slug": "man-moorkh-kyon-garv-karat-ho-ik-din-tu-mar-jaavengaa",
+  "categoryId": "raag-jog",
+  "categoryName": "राग जोग",
+  "romanCategoryName": "Raag Jog",
+  "title": "मन मूर्ख क्यों गर्व करत हो, इक दिन तूं मर जावेंगा",
+  "romanTitle": "Man Moorkh Kyon Garv Karat Ho, Ik Din Tu Mar Jaavengaa",
+  "firstLine": "Man Moorkh Kyon Garv Karat Ho, Ik Din Tu Mar Jaavengaa (Tek).",
+  "heading": "।। राग जोग भजन ।। १५ ।। ८४५।।",
+  "tek": [
+    "मन मूर्ख क्यों गर्व करत हो, इक दिन तूं मर जावेंगा ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Man Moorkh Kyon Garv Karat Ho, Ik Din Tu Mar Jaavengaa (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भूतों से हरि गात बनाया, प्रान कला को पाय चलाया ।",
+        "प्राण गये गिर जावेंगा ॥१ ॥"
+      ],
+      "romanLines": [
+        "Bhooton Se Hari Gaat Banaayaa, Praan Kalaa Ko Paay Chalaayaa.",
+        "Praan Gaye Gir Jaavengaa || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जिस तन को तुम रस से पोषत, रेशम के बहु वस्त्र ओढ़त ।",
+        "अगि में सो जर जावेंगा ॥२ ॥"
+      ],
+      "romanLines": [
+        "Jis Tan Ko Tum Ras Se Poshat, Resham Ke Bahu Vastra Orhat.",
+        "Agi Mein So Jar Jaavengaa || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पाप कर्म से माया जोड़ी, अन्त साथ ना चलती कौड़ी ।",
+        "कर खाली कर जावेंगा ॥३ ॥"
+      ],
+      "romanLines": [
+        "Paap Karm Se Maayaa Jori, Ant Saath Naa Chalti Kauri.",
+        "Kar Khaali Kar Jaavengaa || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सब सन्त पुकारे, अब भी साध संगति कर प्यारे ।",
+        "जांसे भव तर जावेंगा ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Sab Sant Pukaare, Ab Bhi Saadh Sangati Kar Pyaare.",
+        "Jaanse Bhav Tar Jaavengaa || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "भूतों से हरि गात बनाया, प्रान कला को पाय चलाया ।",
+      "प्राण गये गिर जावेंगा ॥१ ॥"
+    ],
+    [
+      "जिस तन को तुम रस से पोषत, रेशम के बहु वस्त्र ओढ़त ।",
+      "अगि में सो जर जावेंगा ॥२ ॥"
+    ],
+    [
+      "पाप कर्म से माया जोड़ी, अन्त साथ ना चलती कौड़ी ।",
+      "कर खाली कर जावेंगा ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ सब सन्त पुकारे, अब भी साध संगति कर प्यारे ।",
+      "जांसे भव तर जावेंगा ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Bhooton Se Hari Gaat Banaayaa, Praan Kalaa Ko Paay Chalaayaa.",
+      "Praan Gaye Gir Jaavengaa || 1 ||"
+    ],
+    [
+      "Jis Tan Ko Tum Ras Se Poshat, Resham Ke Bahu Vastra Orhat.",
+      "Agi Mein So Jar Jaavengaa || 2 ||"
+    ],
+    [
+      "Paap Karm Se Maayaa Jori, Ant Saath Naa Chalti Kauri.",
+      "Kar Khaali Kar Jaavengaa || 3 ||"
+    ],
+    [
+      "Kahe Teun Sab Sant Pukaare, Ab Bhi Saadh Sangati Kar Pyaare.",
+      "Jaanse Bhav Tar Jaavengaa || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "मन मूर्ख क्यों गर्व करत हो, इक दिन तूं मर जावेंगा",
+    "Man Moorkh Kyon Garv Karat Ho, Ik Din Tu Mar Jaavengaa",
+    "राग जोग भजन 15",
+    "Raag Jog Bhajan 15"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-jog",
+    "bhajan"
+  ],
+  "displayOrder": 15,
+  "overallOrder": 843,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 447",
+  "updatedAt": "2026-12-20"
+}

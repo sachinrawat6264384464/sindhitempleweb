@@ -1,0 +1,107 @@
+{
+  "id": "bhajan-0624",
+  "slug": "hansaa-maanasrovar-jaau",
+  "categoryId": "raag-kalyaan",
+  "categoryName": "राग कल्याण",
+  "romanCategoryName": "Raag Kalyaan",
+  "title": "हंसा मानसरोवर जाउ",
+  "romanTitle": "Hansaa Maanasrovar Jaau",
+  "firstLine": "Hansaa Maanasrovar Jaau.",
+  "heading": "।। राग कल्याण भजन ।। १८ ।। ६२५।।",
+  "tek": [
+    "हंसा मानसरोवर जाउ ।",
+    "साचा मोती हैं बहु तामें, चुन चुन के नित खाउ ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Hansaa Maanasrovar Jaau.",
+    "Saachaa Moti Hain Bahu Taamen, Chun Chun Ke Nit Khaau (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "यह तो सरवर मैला सारा, कीचड़ से बहु भरिया भारा ।",
+        "तेरा हो न निभाउ ॥१ ॥"
+      ],
+      "romanLines": [
+        "Yah To Sarvar Mailaa Saaraa, Keechar Se Bahu Bhariyaa Bhaaraa.",
+        "Teraa Ho Na Nibhaau || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "वायस बगुलों की यह टोली, तेरी तांसे बनत न बोली ।",
+        "भाइयों से गुण गाउ ॥२ ॥"
+      ],
+      "romanLines": [
+        "Vaayas Bagulon Ki Yah Toli, Teri Taanse Banat Na Boli.",
+        "Bhaaiyon Se Gun Gaau || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "देखन में ये रंग रंगीले, भीतर में हैं बहुत कटीले ।",
+        "इन संग दुख न उठाउ ॥३ ॥",
+        "कहे टेऊँ ये संग है झूठा, हंसों का संग अजब अनूठा ।",
+        "तासों नेह लगाउ ॥४ ॥"
+      ],
+      "romanLines": [
+        "Dekhan Mein Ye Rang Rangeele, Bheetar Mein Hain Bahut Kateele.",
+        "In Sang Dukh Na Uthaau || 3 ||",
+        "Kahe Teun Ye Sang Hai Jhoothaa, Hanson Kaa Sang Ajab Anoothaa.",
+        "Taason Neh Lagaau || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "यह तो सरवर मैला सारा, कीचड़ से बहु भरिया भारा ।",
+      "तेरा हो न निभाउ ॥१ ॥"
+    ],
+    [
+      "वायस बगुलों की यह टोली, तेरी तांसे बनत न बोली ।",
+      "भाइयों से गुण गाउ ॥२ ॥"
+    ],
+    [
+      "देखन में ये रंग रंगीले, भीतर में हैं बहुत कटीले ।",
+      "इन संग दुख न उठाउ ॥३ ॥",
+      "कहे टेऊँ ये संग है झूठा, हंसों का संग अजब अनूठा ।",
+      "तासों नेह लगाउ ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Yah To Sarvar Mailaa Saaraa, Keechar Se Bahu Bhariyaa Bhaaraa.",
+      "Teraa Ho Na Nibhaau || 1 ||"
+    ],
+    [
+      "Vaayas Bagulon Ki Yah Toli, Teri Taanse Banat Na Boli.",
+      "Bhaaiyon Se Gun Gaau || 2 ||"
+    ],
+    [
+      "Dekhan Mein Ye Rang Rangeele, Bheetar Mein Hain Bahut Kateele.",
+      "In Sang Dukh Na Uthaau || 3 ||",
+      "Kahe Teun Ye Sang Hai Jhoothaa, Hanson Kaa Sang Ajab Anoothaa.",
+      "Taason Neh Lagaau || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "हंसा मानसरोवर जाउ",
+    "Hansaa Maanasrovar Jaau",
+    "राग कल्याण भजन 18",
+    "Raag Kalyaan Bhajan 18"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-kalyaan",
+    "bhajan"
+  ],
+  "displayOrder": 18,
+  "overallOrder": 624,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 335",
+  "updatedAt": "2026-12-20"
+}

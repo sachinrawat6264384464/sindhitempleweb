@@ -29,11 +29,11 @@
     {
       "verseNumber": 2,
       "lines": [
-        "नौका के सम नाम हरी का, केवट सत्‌गुरु जानो ।",
+        "नौका के सम नाम हरी का, केवट सत्गुरु जानो ।",
         "केवट के बिन नाव कभी ना, पहुंचे पारग्राम ॥२ ॥"
       ],
       "romanLines": [
-        "Naukaa Ke Sam Naam Hari Kaa, Kevat Sat‌Guru Jaano.",
+        "Naukaa Ke Sam Naam Hari Kaa, Kevat Satguru Jaano.",
         "Kevat Ke Bin Naav Kabhi Naa, Pahunche Paaragraam || 2 ||"
       ]
     },
@@ -44,7 +44,7 @@
         "गुरु बिन कर्म धर्म नहिं फलते, गुरु बिन जन्म निकाम ॥३ ॥"
       ],
       "romanLines": [
-        "Guru Bin Mantr Mantr Naa Hai, Guru Bin Siddh Na Saadhan.",
+        "Guru Bin Mantra Mantra Naa Hai, Guru Bin Siddh Na Saadhan.",
         "Guru Bin Karm Dharm Nahin Phalte, Guru Bin Janm Nikaam || 3 ||"
       ]
     },
@@ -66,7 +66,7 @@
       "इतने पर भी जो गुरु देवे, जप तिहं आठों याम ॥१ ॥"
     ],
     [
-      "नौका के सम नाम हरी का, केवट सत्‌गुरु जानो ।",
+      "नौका के सम नाम हरी का, केवट सत्गुरु जानो ।",
       "केवट के बिन नाव कभी ना, पहुंचे पारग्राम ॥२ ॥"
     ],
     [
@@ -84,11 +84,11 @@
       "Itne Par Bhi Jo Guru Deve, Jap Tihan Aathon Yaam || 1 ||"
     ],
     [
-      "Naukaa Ke Sam Naam Hari Kaa, Kevat Sat‌Guru Jaano.",
+      "Naukaa Ke Sam Naam Hari Kaa, Kevat Satguru Jaano.",
       "Kevat Ke Bin Naav Kabhi Naa, Pahunche Paaragraam || 2 ||"
     ],
     [
-      "Guru Bin Mantr Mantr Naa Hai, Guru Bin Siddh Na Saadhan.",
+      "Guru Bin Mantra Mantra Naa Hai, Guru Bin Siddh Na Saadhan.",
       "Guru Bin Karm Dharm Nahin Phalte, Guru Bin Janm Nikaam || 3 ||"
     ],
     [
@@ -112,5 +112,5 @@
   "overallOrder": 909,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 478",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

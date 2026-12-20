@@ -1,0 +1,123 @@
+{
+  "id": "bhajan-0226",
+  "slug": "shivoham-shivoham-shivoham-bolo",
+  "categoryId": "raag-bhairvi",
+  "categoryName": "राग भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "शिवोऽहं शिवोऽहं शिवोऽहं बोलो,",
+  "romanTitle": "Shivoham Shivoham Shivoham Bolo,",
+  "firstLine": "Shivoham Shivoham Shivoham Bolo,",
+  "heading": "।। राग भैरवी भजन ।। ११ ।। २२६।।",
+  "tek": [
+    "शिवोऽहं शिवोऽहं शिवोऽहं बोलो,",
+    "सदा तुम जिज्ञासू शिवोऽहं बोलो ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Shivoham Shivoham Shivoham Bolo,",
+    "Sadaa Tum Jigyaasu Shivoham Bolo (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "विश्व में व्यापक परम रूप तूं,",
+        "इन्द्रियों से अगोचर अगम रूप तूं ।",
+        "सही सत् चिदानंद ब्रह्म रूप तूं,",
+        "भ्रम में भुली ना जीवोऽहं बोलो ॥१ ॥"
+      ],
+      "romanLines": [
+        "Vishva Mein Vyaapak Param Roop Tu,",
+        "Indriyon Se Agochar Agam Roop Tu.",
+        "Sahi Sat Chidaanand Brahm Roop Tu,",
+        "Bhram Mein Bhuli Naa Jivoham Bolo || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अग्नि ना जरावे अजर रूप तूं,",
+        "पवन ना उड़ावे अचर रूप तूं ।",
+        "मृत्यु ना नसावे अमर रूप तूं,",
+        "मिली देह से ना देहोऽहं बोलो ॥२ ॥"
+      ],
+      "romanLines": [
+        "Agni Naa Jaraave Ajar Roop Tu,",
+        "Pavan Naa Uraave Achar Roop Tu.",
+        "Mrityu Naa Nasaave Amar Roop Tu,",
+        "Mili Deh Se Naa Dehoham Bolo || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सर्व से परे सर्व आधार तूं,",
+        "सर्व रूप निर्गुन निराकार तूं ।",
+        "कहे टेऊँ निश्चे निरहंकार तूं,",
+        "द्वन्द्व में पड़ी ना दासोऽहं बोलो ॥३ ॥"
+      ],
+      "romanLines": [
+        "Sarv Se Pare Sarv Aadhaar Tu,",
+        "Sarv Roop Nirgun Niraakaar Tu.",
+        "Kahe Teun Nishche Nirhankaar Tu,",
+        "Dvandva Mein Pari Naa Daasoham Bolo || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "विश्व में व्यापक परम रूप तूं,",
+      "इन्द्रियों से अगोचर अगम रूप तूं ।",
+      "सही सत् चिदानंद ब्रह्म रूप तूं,",
+      "भ्रम में भुली ना जीवोऽहं बोलो ॥१ ॥"
+    ],
+    [
+      "अग्नि ना जरावे अजर रूप तूं,",
+      "पवन ना उड़ावे अचर रूप तूं ।",
+      "मृत्यु ना नसावे अमर रूप तूं,",
+      "मिली देह से ना देहोऽहं बोलो ॥२ ॥"
+    ],
+    [
+      "सर्व से परे सर्व आधार तूं,",
+      "सर्व रूप निर्गुन निराकार तूं ।",
+      "कहे टेऊँ निश्चे निरहंकार तूं,",
+      "द्वन्द्व में पड़ी ना दासोऽहं बोलो ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Vishva Mein Vyaapak Param Roop Tu,",
+      "Indriyon Se Agochar Agam Roop Tu.",
+      "Sahi Sat Chidaanand Brahm Roop Tu,",
+      "Bhram Mein Bhuli Naa Jivoham Bolo || 1 ||"
+    ],
+    [
+      "Agni Naa Jaraave Ajar Roop Tu,",
+      "Pavan Naa Uraave Achar Roop Tu.",
+      "Mrityu Naa Nasaave Amar Roop Tu,",
+      "Mili Deh Se Naa Dehoham Bolo || 2 ||"
+    ],
+    [
+      "Sarv Se Pare Sarv Aadhaar Tu,",
+      "Sarv Roop Nirgun Niraakaar Tu.",
+      "Kahe Teun Nishche Nirhankaar Tu,",
+      "Dvandva Mein Pari Naa Daasoham Bolo || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "शिवोऽहं शिवोऽहं शिवोऽहं बोलो,",
+    "Shivoham Shivoham Shivoham Bolo,",
+    "राग भैरवी भजन 11",
+    "Raag Bhairvi Bhajan 11"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-bhairvi",
+    "bhajan"
+  ],
+  "displayOrder": 11,
+  "overallOrder": 226,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 141",
+  "updatedAt": "2026-12-20"
+}

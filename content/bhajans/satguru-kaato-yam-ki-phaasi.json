@@ -4,17 +4,17 @@
   "categoryId": "raag-huseni",
   "categoryName": "राग हुसैनी",
   "romanCategoryName": "Raag Huseni",
-  "title": "सत्‌गुरु काटो यम की फासी",
-  "romanTitle": "Sat‌Guru Kaato Yam Ki Phaasi",
-  "firstLine": "Sat‌Guru Kaato Yam Ki Phaasi.",
+  "title": "सत्गुरु काटो यम की फासी",
+  "romanTitle": "Satguru Kaato Yam Ki Phaasi",
+  "firstLine": "Satguru Kaato Yam Ki Phaasi.",
   "heading": "।। राग हुसेनी भजन ।। १७ ।। ४७९।।",
   "tek": [
-    "सत्‌गुरु काटो यम की फासी ।",
+    "सत्गुरु काटो यम की फासी ।",
     "अपनी कृपा मुझ पर कीजे, दीजे पद अविनाशी ॥टेक ॥"
   ],
   "romanTek": [
-    "Sat‌Guru Kaato Yam Ki Phaasi.",
-    "Apni Kripaa Mujh Par Kije, Dije Pad Avinaashi (Tek)."
+    "Satguru Kaato Yam Ki Phaasi.",
+    "Apni Kripaa Mujh Par Keeje, Deeje Pad Avinaashi (Tek)."
   ],
   "verses": [
     {
@@ -23,7 +23,7 @@
         "मैं हूं पापी पाप हरो गुरु, तुम हो तीर्थ काशी ॥१ ॥"
       ],
       "romanLines": [
-        "Main Hun Paapi Paap Haro Guru, Tum Ho Tirth Kaashi || 1 ||"
+        "Main Hoon Paapi Paap Haro Guru, Tum Ho Teerth Kaashi || 1 ||"
       ]
     },
     {
@@ -41,7 +41,7 @@
         "बहुत जन्म का बिछुड़ा हूँ मैं, हरि मिलने का प्यासी ॥३ ॥"
       ],
       "romanLines": [
-        "Bahut Janm Kaa Bichhuraa Hun Main, Hari Milne Kaa Pyaasi || 3 ||"
+        "Bahut Janm Kaa Bichhuraa Hoon Main, Hari Milne Kaa Pyaasi || 3 ||"
       ]
     },
     {
@@ -70,21 +70,21 @@
   ],
   "romanLyrics": [
     [
-      "Main Hun Paapi Paap Haro Guru, Tum Ho Tirth Kaashi || 1 ||"
+      "Main Hoon Paapi Paap Haro Guru, Tum Ho Teerth Kaashi || 1 ||"
     ],
     [
       "Dayaa Kare Nij Naam Sunaao, Sarv Sukhon Ki Raashi || 2 ||"
     ],
     [
-      "Bahut Janm Kaa Bichhuraa Hun Main, Hari Milne Kaa Pyaasi || 3 ||"
+      "Bahut Janm Kaa Bichhuraa Hoon Main, Hari Milne Kaa Pyaasi || 3 ||"
     ],
     [
       "Kahe Teun Hari Mohi Milaao, Amarapur Kaa Vaasi || 4 ||"
     ]
   ],
   "alternateSpellings": [
-    "सत्‌गुरु काटो यम की फासी",
-    "Sat‌Guru Kaato Yam Ki Phaasi",
+    "सत्गुरु काटो यम की फासी",
+    "Satguru Kaato Yam Ki Phaasi",
     "राग हुसैनी भजन 17",
     "Raag Huseni Bhajan 17"
   ],
@@ -98,5 +98,5 @@
   "overallOrder": 478,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 268",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

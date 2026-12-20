@@ -1,0 +1,102 @@
+{
+  "id": "bhajan-0613",
+  "slug": "pyaare-satsang-mein-chal-aaiye",
+  "categoryId": "raag-kalyaan",
+  "categoryName": "राग कल्याण",
+  "romanCategoryName": "Raag Kalyaan",
+  "title": "प्यारे सत्संग में चल आइये",
+  "romanTitle": "Pyaare Satsang Mein Chal Aaiye",
+  "firstLine": "Pyaare Satsang Mein Chal Aaiye.",
+  "heading": "।। राग कल्याण भजन ।। ७ ।। ६१४।।",
+  "tek": [
+    "प्यारे सत्संग में चल आइये ।",
+    "बैठ सत्संग अमृत पीजे भाव भक्ति गुण गाईये ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Pyaare Satsang Mein Chal Aaiye.",
+    "Baith Satsang Amrit Peeje Bhaav Bhakti Gun Gaaiye (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दर्शन पाये प्रसन्न होवो, चोट न यम की खाईये ॥१ ॥"
+      ],
+      "romanLines": [
+        "Darshan Paaye Prasann Hovo, Chot Na Yam Ki Khaaiye || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मान त्यागे सेव कमाओ, मन की मैल मिटाईये ॥२ ॥"
+      ],
+      "romanLines": [
+        "Maan Tyaage Sev Kamaao, Man Ki Mail Mitaaiye || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "श्रद्धा धारे संत चरण की, धूली मस्तक लाईये ॥३ ॥"
+      ],
+      "romanLines": [
+        "Shraddhaa Dhaare Sant Charan Ki, Dhooli Mastak Laaiye || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ संतों के संग में, परमानन्द पद पाईये ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Santon Ke Sang Mein, Parmaanand Pad Paaiye || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दर्शन पाये प्रसन्न होवो, चोट न यम की खाईये ॥१ ॥"
+    ],
+    [
+      "मान त्यागे सेव कमाओ, मन की मैल मिटाईये ॥२ ॥"
+    ],
+    [
+      "श्रद्धा धारे संत चरण की, धूली मस्तक लाईये ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ संतों के संग में, परमानन्द पद पाईये ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Darshan Paaye Prasann Hovo, Chot Na Yam Ki Khaaiye || 1 ||"
+    ],
+    [
+      "Maan Tyaage Sev Kamaao, Man Ki Mail Mitaaiye || 2 ||"
+    ],
+    [
+      "Shraddhaa Dhaare Sant Charan Ki, Dhooli Mastak Laaiye || 3 ||"
+    ],
+    [
+      "Kahe Teun Santon Ke Sang Mein, Parmaanand Pad Paaiye || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "प्यारे सत्संग में चल आइये",
+    "Pyaare Satsang Mein Chal Aaiye",
+    "राग कल्याण भजन 7",
+    "Raag Kalyaan Bhajan 7"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-kalyaan",
+    "bhajan"
+  ],
+  "displayOrder": 7,
+  "overallOrder": 613,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 329",
+  "updatedAt": "2026-12-20"
+}

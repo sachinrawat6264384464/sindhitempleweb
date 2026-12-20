@@ -10,24 +10,22 @@
   "heading": "।। राग पीला भजन ।। ६८ ।। ७९०॥।",
   "tek": [
     "किसने कर्म गती नहिं टारी, गति कर्मों की प्रबल अपारी ।",
-    "हे सुजानो सत्‌ कर मानो ॥ टेक ॥"
+    "हे सुजानो सत् कर मानो ॥ टेक ॥"
   ],
   "romanTek": [
     "Kisne Karm Gati Nahin Taari, Gati Karmon Ki Prabal Apaari.",
-    "He Sujaano Sat‌ Kar Maano (Tek)."
+    "He Sujaano Sat Kar Maano (Tek)."
   ],
   "verses": [
     {
       "verseNumber": 1,
       "lines": [
-        "द्ठ्ठ",
         "देव दैत्यों ने किया जब क्षीर सागर को मथन ।",
         "ज़हर अमृत आदि निकले ताहिं से चौदह रतन ।",
         "मिली कर्मों से शिव विष भारी ॥१ ॥"
       ],
       "romanLines": [
-        "Dthth",
-        "Dev Daityon Ne Kiyaa Jab Kshir Saagar Ko Mathan.",
+        "Dev Daityon Ne Kiyaa Jab Ksheer Saagar Ko Mathan.",
         "Zahar Amrit Aadi Nikle Taahin Se Chaudah Ratan.",
         "Mili Karmon Se Shiv Vish Bhaari || 1 ||"
       ]
@@ -54,7 +52,7 @@
       ],
       "romanLines": [
         "Varsh Terah Paandavon Ne Bhogiyaa Banvaas Ji.",
-        "Karm Karke Nup Nal Ne Dukh Sahaa Ban Daas Ji.",
+        "Karm Karke Noop Nal Ne Dukh Sahaa Ban Daas Ji.",
         "Deh Sarp Ki Nahush Ne Dhaari || 3 ||"
       ]
     },
@@ -67,14 +65,13 @@
       ],
       "romanLines": [
         "Kahat Teun Karm Aage Zor Kiskaa Naa Chale.",
-        "Karm Ke Vash Srishti Saari Bij Kamon Kaa Phale.",
+        "Karm Ke Vash Srishti Saari Beej Kamon Kaa Phale.",
         "Bhogat Karm Ko Sab Nar Naari || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "द्ठ्ठ",
       "देव दैत्यों ने किया जब क्षीर सागर को मथन ।",
       "ज़हर अमृत आदि निकले ताहिं से चौदह रतन ।",
       "मिली कर्मों से शिव विष भारी ॥१ ॥"
@@ -97,8 +94,7 @@
   ],
   "romanLyrics": [
     [
-      "Dthth",
-      "Dev Daityon Ne Kiyaa Jab Kshir Saagar Ko Mathan.",
+      "Dev Daityon Ne Kiyaa Jab Ksheer Saagar Ko Mathan.",
       "Zahar Amrit Aadi Nikle Taahin Se Chaudah Ratan.",
       "Mili Karmon Se Shiv Vish Bhaari || 1 ||"
     ],
@@ -109,12 +105,12 @@
     ],
     [
       "Varsh Terah Paandavon Ne Bhogiyaa Banvaas Ji.",
-      "Karm Karke Nup Nal Ne Dukh Sahaa Ban Daas Ji.",
+      "Karm Karke Noop Nal Ne Dukh Sahaa Ban Daas Ji.",
       "Deh Sarp Ki Nahush Ne Dhaari || 3 ||"
     ],
     [
       "Kahat Teun Karm Aage Zor Kiskaa Naa Chale.",
-      "Karm Ke Vash Srishti Saari Bij Kamon Kaa Phale.",
+      "Karm Ke Vash Srishti Saari Beej Kamon Kaa Phale.",
       "Bhogat Karm Ko Sab Nar Naari || 4 ||"
     ]
   ],
@@ -134,5 +130,5 @@
   "overallOrder": 788,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 416",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

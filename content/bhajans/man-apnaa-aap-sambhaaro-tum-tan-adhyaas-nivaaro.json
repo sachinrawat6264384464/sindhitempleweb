@@ -19,13 +19,13 @@
       "verseNumber": 1,
       "lines": [
         "यह तन कारज भूतन केरा, जड़ परिणामी दुख का डेरा ।",
-        "सत्‌्चित्‌ आनन्द स्वरूप तेरा, यह निश्चय उर में धारो ॥१ ॥",
+        "सत्चित् आनन्द स्वरूप तेरा, यह निश्चय उर में धारो ॥१ ॥",
         "तन के गिरते तूं ना गिरता, तन के जरते तूं ना जरता ।",
         "तन के मरते तूं ना मरता, इस तन से तूं है न्यारो ॥२ ॥"
       ],
       "romanLines": [
-        "Yah Tan Kaaraj Bhutan Keraa, Jar Parinaami Dukh Kaa Deraa.",
-        "Sat‌Chit‌ Aanand Svarup Teraa, Yah Nishchay Ur Men Dhaaro || 1 ||",
+        "Yah Tan Kaaraj Bhootan Keraa, Jar Parinaami Dukh Kaa Deraa.",
+        "Satchit Aanand Svaroop Teraa, Yah Nishchay Ur Mein Dhaaro || 1 ||",
         "Tan Ke Girte Tu Naa Girtaa, Tan Ke Jarte Tu Naa Jartaa.",
         "Tan Ke Marte Tu Naa Martaa, Is Tan Se Tu Hai Nyaaro || 2 ||"
       ]
@@ -37,8 +37,8 @@
         "कर्मों से तन भोगत पीरा, नहिं तूं है भोगनहारो ॥३ ॥"
       ],
       "romanLines": [
-        "Chhin Chhin Paltat Jaat Shariraa, Tum Ho Chetan Ik Ras Dhiraa.",
-        "Karmon Se Tan Bhogat Piraa, Nahin Tu Hai Bhognahaaro || 3 ||"
+        "Chhin Chhin Paltat Jaat Shareeraa, Tum Ho Chetan Ik Ras Dheeraa.",
+        "Karmon Se Tan Bhogat Peeraa, Nahin Tu Hai Bhoganhaaro || 3 ||"
       ]
     },
     {
@@ -48,15 +48,15 @@
         "आतम में नित स्थित रहना, यह मानो वचन हमारो ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Sir Sarat Sahnaa, Apne Ko Tan Bhul Na Kahnaa.",
-        "Aatam Men Nit Sthit Rahnaa, Yah Maano Vachan Hamaaro || 4 ||"
+        "Kahe Teun Sir Sarat Sahnaa, Apne Ko Tan Bhool Na Kahnaa.",
+        "Aatam Mein Nit Sthit Rahnaa, Yah Maano Vachan Hamaaro || 4 ||"
       ]
     }
   ],
   "lyrics": [
     [
       "यह तन कारज भूतन केरा, जड़ परिणामी दुख का डेरा ।",
-      "सत्‌्चित्‌ आनन्द स्वरूप तेरा, यह निश्चय उर में धारो ॥१ ॥",
+      "सत्चित् आनन्द स्वरूप तेरा, यह निश्चय उर में धारो ॥१ ॥",
       "तन के गिरते तूं ना गिरता, तन के जरते तूं ना जरता ।",
       "तन के मरते तूं ना मरता, इस तन से तूं है न्यारो ॥२ ॥"
     ],
@@ -71,18 +71,18 @@
   ],
   "romanLyrics": [
     [
-      "Yah Tan Kaaraj Bhutan Keraa, Jar Parinaami Dukh Kaa Deraa.",
-      "Sat‌Chit‌ Aanand Svarup Teraa, Yah Nishchay Ur Men Dhaaro || 1 ||",
+      "Yah Tan Kaaraj Bhootan Keraa, Jar Parinaami Dukh Kaa Deraa.",
+      "Satchit Aanand Svaroop Teraa, Yah Nishchay Ur Mein Dhaaro || 1 ||",
       "Tan Ke Girte Tu Naa Girtaa, Tan Ke Jarte Tu Naa Jartaa.",
       "Tan Ke Marte Tu Naa Martaa, Is Tan Se Tu Hai Nyaaro || 2 ||"
     ],
     [
-      "Chhin Chhin Paltat Jaat Shariraa, Tum Ho Chetan Ik Ras Dhiraa.",
-      "Karmon Se Tan Bhogat Piraa, Nahin Tu Hai Bhognahaaro || 3 ||"
+      "Chhin Chhin Paltat Jaat Shareeraa, Tum Ho Chetan Ik Ras Dheeraa.",
+      "Karmon Se Tan Bhogat Peeraa, Nahin Tu Hai Bhoganhaaro || 3 ||"
     ],
     [
-      "Kahe Teun Sir Sarat Sahnaa, Apne Ko Tan Bhul Na Kahnaa.",
-      "Aatam Men Nit Sthit Rahnaa, Yah Maano Vachan Hamaaro || 4 ||"
+      "Kahe Teun Sir Sarat Sahnaa, Apne Ko Tan Bhool Na Kahnaa.",
+      "Aatam Mein Nit Sthit Rahnaa, Yah Maano Vachan Hamaaro || 4 ||"
     ]
   ],
   "alternateSpellings": [
@@ -101,5 +101,5 @@
   "overallOrder": 398,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 233",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

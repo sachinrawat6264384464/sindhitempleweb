@@ -21,11 +21,11 @@
       "verseNumber": 1,
       "lines": [
         "प्रभू इक प्रेम तेरे का, प्यासी रैन दिन मैं हूं ।",
-        "भरे तुम प्रेम का प्याला, पिलाओगे तो क्या होगा ॥8 ॥१ ॥"
+        "भरे तुम प्रेम का प्याला, पिलाओगे तो क्या होगा ॥१ ॥"
       ],
       "romanLines": [
-        "Prabhu Ik Prem Tere Kaa, Pyaasi Rain Din Main Hun.",
-        "Bhare Tum Prem Kaa Pyaalaa, Pilaaoge To Kyaa Hogaa || 8 || 1 ||"
+        "Prabhu Ik Prem Tere Kaa, Pyaasi Rain Din Main Hoon.",
+        "Bhare Tum Prem Kaa Pyaalaa, Pilaaoge To Kyaa Hogaa || 1 ||"
       ]
     },
     {
@@ -46,7 +46,7 @@
         "पदार्थ भाव भक्ती का, दिलाओगे तो क्या होगा ॥३ ॥"
       ],
       "romanLines": [
-        "Teri Darbaar Men Hargiz, Kami Kis Vastu Ki Naa Hai.",
+        "Teri Darbaar Mein Hargiz, Kami Kis Vastu Ki Naa Hai.",
         "Padaarth Bhaav Bhakti Kaa, Dilaaoge To Kyaa Hogaa || 3 ||"
       ]
     },
@@ -57,24 +57,15 @@
         "हरी निज हाथ से मुझको, उठाओगे तो क्या होगा ॥४ ॥"
       ],
       "romanLines": [
-        "Kahe Teun Taje Sabko, Paraa Hun Dvaar Par Tere.",
+        "Kahe Teun Taje Sabko, Paraa Hoon Dvaar Par Tere.",
         "Hari Nij Haath Se Mujhko, Uthaaoge To Kyaa Hogaa || 4 ||"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "द्द्ठ"
-      ],
-      "romanLines": [
-        "Ddth"
       ]
     }
   ],
   "lyrics": [
     [
       "प्रभू इक प्रेम तेरे का, प्यासी रैन दिन मैं हूं ।",
-      "भरे तुम प्रेम का प्याला, पिलाओगे तो क्या होगा ॥8 ॥१ ॥"
+      "भरे तुम प्रेम का प्याला, पिलाओगे तो क्या होगा ॥१ ॥"
     ],
     [
       "किये हैं पाप बहुतेरे, प्रभू तुम हो पतित पावन ।",
@@ -87,30 +78,24 @@
     [
       "कहे टेऊँ तजे सबको, पड़ा हूं द्वार पर तेरे ।",
       "हरी निज हाथ से मुझको, उठाओगे तो क्या होगा ॥४ ॥"
-    ],
-    [
-      "द्द्ठ"
     ]
   ],
   "romanLyrics": [
     [
-      "Prabhu Ik Prem Tere Kaa, Pyaasi Rain Din Main Hun.",
-      "Bhare Tum Prem Kaa Pyaalaa, Pilaaoge To Kyaa Hogaa || 8 || 1 ||"
+      "Prabhu Ik Prem Tere Kaa, Pyaasi Rain Din Main Hoon.",
+      "Bhare Tum Prem Kaa Pyaalaa, Pilaaoge To Kyaa Hogaa || 1 ||"
     ],
     [
       "Kiye Hain Paap Bahutere, Prabhu Tum Ho Patit Paavan.",
       "Dayaa Kar Daas Ke Avgun, Mitaaoge To Kyaa Hogaa || 2 ||"
     ],
     [
-      "Teri Darbaar Men Hargiz, Kami Kis Vastu Ki Naa Hai.",
+      "Teri Darbaar Mein Hargiz, Kami Kis Vastu Ki Naa Hai.",
       "Padaarth Bhaav Bhakti Kaa, Dilaaoge To Kyaa Hogaa || 3 ||"
     ],
     [
-      "Kahe Teun Taje Sabko, Paraa Hun Dvaar Par Tere.",
+      "Kahe Teun Taje Sabko, Paraa Hoon Dvaar Par Tere.",
       "Hari Nij Haath Se Mujhko, Uthaaoge To Kyaa Hogaa || 4 ||"
-    ],
-    [
-      "Ddth"
     ]
   ],
   "alternateSpellings": [
@@ -129,5 +114,5 @@
   "overallOrder": 671,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 357",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

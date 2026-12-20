@@ -20,11 +20,11 @@
     {
       "verseNumber": 1,
       "lines": [
-        "भोगों पीछे निशदिन धाया, साध सड्गति में ना कब आया ।",
+        "भोगों पीछे निशदिन धाया, साध संगति में ना कब आया ।",
         "प्रेम सुधारस नाहिं पीया ॥१ ॥"
       ],
       "romanLines": [
-        "Bhogon Pichhe Nishdin Dhaayaa, Saadh Sadgati Men Naa Kab Aayaa.",
+        "Bhogon Peechhe Nishdin Dhaayaa, Saadh Sangati Mein Naa Kab Aayaa.",
         "Prem Sudhaaras Naahin Piyaa || 1 ||"
       ]
     },
@@ -35,7 +35,7 @@
         "हाथों से ना दान दीया ॥२ ॥"
       ],
       "romanLines": [
-        "Paapon Men Man Kin Malinaa, Jap Tap Sanyam Karm Na Kinaa.",
+        "Paapon Mein Man Keen Maleenaa, Jap Tap Sanyam Karm Na Keenaa.",
         "Haathon Se Naa Daan Diyaa || 2 ||"
       ]
     },
@@ -46,7 +46,7 @@
         "नाम हरी का नाहिं लीया ॥३ ॥"
       ],
       "romanLines": [
-        "Murkh Tohi Bhayaa Abhimaanaa, Sant Vachan Nahin Suniyaa Kaanaa.",
+        "Moorkh Tohi Bhayaa Abhimaanaa, Sant Vachan Nahin Suniyaa Kaanaa.",
         "Naam Hari Kaa Naahin Liyaa || 3 ||"
       ]
     },
@@ -64,7 +64,7 @@
   ],
   "lyrics": [
     [
-      "भोगों पीछे निशदिन धाया, साध सड्गति में ना कब आया ।",
+      "भोगों पीछे निशदिन धाया, साध संगति में ना कब आया ।",
       "प्रेम सुधारस नाहिं पीया ॥१ ॥"
     ],
     [
@@ -82,15 +82,15 @@
   ],
   "romanLyrics": [
     [
-      "Bhogon Pichhe Nishdin Dhaayaa, Saadh Sadgati Men Naa Kab Aayaa.",
+      "Bhogon Peechhe Nishdin Dhaayaa, Saadh Sangati Mein Naa Kab Aayaa.",
       "Prem Sudhaaras Naahin Piyaa || 1 ||"
     ],
     [
-      "Paapon Men Man Kin Malinaa, Jap Tap Sanyam Karm Na Kinaa.",
+      "Paapon Mein Man Keen Maleenaa, Jap Tap Sanyam Karm Na Keenaa.",
       "Haathon Se Naa Daan Diyaa || 2 ||"
     ],
     [
-      "Murkh Tohi Bhayaa Abhimaanaa, Sant Vachan Nahin Suniyaa Kaanaa.",
+      "Moorkh Tohi Bhayaa Abhimaanaa, Sant Vachan Nahin Suniyaa Kaanaa.",
       "Naam Hari Kaa Naahin Liyaa || 3 ||"
     ],
     [
@@ -114,5 +114,5 @@
   "overallOrder": 326,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 195",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

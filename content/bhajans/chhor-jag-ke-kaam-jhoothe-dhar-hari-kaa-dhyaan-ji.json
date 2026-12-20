@@ -1,0 +1,99 @@
+{
+  "id": "bhajan-0174",
+  "slug": "chhor-jag-ke-kaam-jhoothe-dhar-hari-kaa-dhyaan-ji",
+  "categoryId": "raag-vihaag",
+  "categoryName": "राग विहाग",
+  "romanCategoryName": "Raag Vihaag",
+  "title": "छोड़ जग के काम झूठे धर हरी का ध्यान जी",
+  "romanTitle": "Chhor Jag Ke Kaam Jhoothe Dhar Hari Kaa Dhyaan Ji",
+  "firstLine": "Chhor Jag Ke Kaam Jhoothe Dhar Hari Kaa Dhyaan Ji.",
+  "heading": "।। राग विहाग भजन ।। १६ ।। १७४।।",
+  "tek": [
+    "छोड़ जग के काम झूठे धर हरी का ध्यान जी ।",
+    "प्रेम अमृत का प्याला पी करो गुन गान जी ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Chhor Jag Ke Kaam Jhoothe Dhar Hari Kaa Dhyaan Ji.",
+    "Prem Amrit Kaa Pyaalaa Pi Karo Gun Gaan Ji (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पांच तत्व के देह का तुम छोड़दे अभिमान जी ।",
+        "इस जगत में आपको तुम जानले महिमान जी ॥१ ॥"
+      ],
+      "romanLines": [
+        "Paanch Tatva Ke Deh Kaa Tum Chhorde Abhimaan Ji.",
+        "Is Jagat Mein Aapko Tum Jaanle Mahimaan Ji || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राज मन्दिर बाग सुन्दर तख़्त अर तूलान जी ।",
+        "कोटि लश्कर सर्व शस्त्र छोड़ गये सुल्तान जी ॥२ ॥"
+      ],
+      "romanLines": [
+        "Raaj Mandir Baag Sundar Takht Ar Toolaan Ji.",
+        "Koti Lashkar Sarv Shastra Chhor Gaye Sultaan Ji || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहत टेऊँ मुक्ति चाहो सीख मेरी मान जी ।",
+        "साध संगति बैठ के नित जप श्री भगवान जी ॥३ ॥"
+      ],
+      "romanLines": [
+        "Kahat Teun Mukti Chaaho Seekh Meri Maan Ji.",
+        "Saadh Sangati Baith Ke Nit Jap Shri Bhagvaan Ji || 3 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पांच तत्व के देह का तुम छोड़दे अभिमान जी ।",
+      "इस जगत में आपको तुम जानले महिमान जी ॥१ ॥"
+    ],
+    [
+      "राज मन्दिर बाग सुन्दर तख़्त अर तूलान जी ।",
+      "कोटि लश्कर सर्व शस्त्र छोड़ गये सुल्तान जी ॥२ ॥"
+    ],
+    [
+      "कहत टेऊँ मुक्ति चाहो सीख मेरी मान जी ।",
+      "साध संगति बैठ के नित जप श्री भगवान जी ॥३ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Paanch Tatva Ke Deh Kaa Tum Chhorde Abhimaan Ji.",
+      "Is Jagat Mein Aapko Tum Jaanle Mahimaan Ji || 1 ||"
+    ],
+    [
+      "Raaj Mandir Baag Sundar Takht Ar Toolaan Ji.",
+      "Koti Lashkar Sarv Shastra Chhor Gaye Sultaan Ji || 2 ||"
+    ],
+    [
+      "Kahat Teun Mukti Chaaho Seekh Meri Maan Ji.",
+      "Saadh Sangati Baith Ke Nit Jap Shri Bhagvaan Ji || 3 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "छोड़ जग के काम झूठे धर हरी का ध्यान जी",
+    "Chhor Jag Ke Kaam Jhoothe Dhar Hari Kaa Dhyaan Ji",
+    "राग विहाग भजन 16",
+    "Raag Vihaag Bhajan 16"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-vihaag",
+    "bhajan"
+  ],
+  "displayOrder": 16,
+  "overallOrder": 174,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 116",
+  "updatedAt": "2026-12-20"
+}

@@ -43,11 +43,11 @@
       "verseNumber": 3,
       "lines": [
         "ज्ञान कथा अआअज्ञान नसावे,",
-        "श्रुति समावे ब्रह्म मंजझारे ॥३ ॥"
+        "श्रुति समावे ब्रह्म मँझारे ॥३ ॥"
       ],
       "romanLines": [
-        "Gyaan Kathaa Aajnyaan Nasaave,",
-        "Shruti Samaave Brahm Manjjhaare || 3 ||"
+        "Gyaan Kathaa Aagyaan Nasaave,",
+        "Shruti Samaave Brahm Manjhaare || 3 ||"
       ]
     },
     {
@@ -73,7 +73,7 @@
     ],
     [
       "ज्ञान कथा अआअज्ञान नसावे,",
-      "श्रुति समावे ब्रह्म मंजझारे ॥३ ॥"
+      "श्रुति समावे ब्रह्म मँझारे ॥३ ॥"
     ],
     [
       "ज्ञान कथा जो सुने सुनावे,",
@@ -90,8 +90,8 @@
       "Jagat Anaatam Shram Nivaare || 2 ||"
     ],
     [
-      "Gyaan Kathaa Aajnyaan Nasaave,",
-      "Shruti Samaave Brahm Manjjhaare || 3 ||"
+      "Gyaan Kathaa Aagyaan Nasaave,",
+      "Shruti Samaave Brahm Manjhaare || 3 ||"
     ],
     [
       "Gyaan Kathaa Jo Sune Sunaave,",
@@ -114,5 +114,5 @@
   "overallOrder": 662,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 353",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

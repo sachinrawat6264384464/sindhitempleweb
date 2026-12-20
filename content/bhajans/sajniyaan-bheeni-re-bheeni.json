@@ -1,0 +1,116 @@
+{
+  "id": "bhajan-0882",
+  "slug": "sajniyaan-bheeni-re-bheeni",
+  "categoryId": "raag-jog",
+  "categoryName": "राग जोग",
+  "romanCategoryName": "Raag Jog",
+  "title": "सजनियां भीनी रे भीनी",
+  "romanTitle": "Sajniyaan Bheeni Re Bheeni",
+  "firstLine": "Sajniyaan Bheeni Re Bheeni (Tek).",
+  "heading": "।। राग जोग भजन ।। ५४ ।। ८८४।॥",
+  "tek": [
+    "सजनियां भीनी रे भीनी ॥ टेक ॥"
+  ],
+  "romanTek": [
+    "Sajniyaan Bheeni Re Bheeni (Tek)."
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सार शब्द में श्रुती भीनी, इष्ट रूप में नृती ।",
+        "ब्रह्म ज्ञान में वृत्ती भीनी, मगन भयी यह तीनी ॥१ ॥"
+      ],
+      "romanLines": [
+        "Saar Shabd Mein Shruti Bheeni, Isht Roop Mein Nriti.",
+        "Brahm Gyaan Mein Vritti Bheeni, Magan Bhayi Yah Teeni || 1 ||"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हरिगुन गावत रसना भीनी, कर इन्द्रिय पद परसे ।",
+        "श्रवण इन्द्रिय सुनकर भीनी , बुद्धि चेतन को चीनी ॥२ ॥"
+      ],
+      "romanLines": [
+        "Harigun Gaavat Rasnaa Bheeni, Kar Indriy Pad Parse.",
+        "Shravan Indriy Sunkar Bheeni, Buddhi Chetan Ko Cheeni || 2 ||"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पद इन्द्रिय सत्मार्ग भीनी, नासिक निर्गुण नामा ।",
+        "सब नाड़ी हरि सुमरण करके, राम सुधा रस पीनी ॥३ ॥"
+      ],
+      "romanLines": [
+        "Pad Indriy Satmaarg Bheeni, Naasik Nirgun Naamaa.",
+        "Sab Naari Hari Sumran Karke, Raam Sudhaa Ras Peeni || 3 ||"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुरु कृपा करके, सजनी सकल संवारी ।",
+        "ब्रह्मानन्द भया मन मेरे, विषय वासना खीनी ॥४ ॥"
+      ],
+      "romanLines": [
+        "Kahe Teun Guru Kripaa Karke, Sajni Sakal Sanvaari.",
+        "Brahmaanand Bhayaa Man Mere, Vishay Vaasnaa Kheeni || 4 ||"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सार शब्द में श्रुती भीनी, इष्ट रूप में नृती ।",
+      "ब्रह्म ज्ञान में वृत्ती भीनी, मगन भयी यह तीनी ॥१ ॥"
+    ],
+    [
+      "हरिगुन गावत रसना भीनी, कर इन्द्रिय पद परसे ।",
+      "श्रवण इन्द्रिय सुनकर भीनी , बुद्धि चेतन को चीनी ॥२ ॥"
+    ],
+    [
+      "पद इन्द्रिय सत्मार्ग भीनी, नासिक निर्गुण नामा ।",
+      "सब नाड़ी हरि सुमरण करके, राम सुधा रस पीनी ॥३ ॥"
+    ],
+    [
+      "कहे टेऊँ गुरु कृपा करके, सजनी सकल संवारी ।",
+      "ब्रह्मानन्द भया मन मेरे, विषय वासना खीनी ॥४ ॥"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saar Shabd Mein Shruti Bheeni, Isht Roop Mein Nriti.",
+      "Brahm Gyaan Mein Vritti Bheeni, Magan Bhayi Yah Teeni || 1 ||"
+    ],
+    [
+      "Harigun Gaavat Rasnaa Bheeni, Kar Indriy Pad Parse.",
+      "Shravan Indriy Sunkar Bheeni, Buddhi Chetan Ko Cheeni || 2 ||"
+    ],
+    [
+      "Pad Indriy Satmaarg Bheeni, Naasik Nirgun Naamaa.",
+      "Sab Naari Hari Sumran Karke, Raam Sudhaa Ras Peeni || 3 ||"
+    ],
+    [
+      "Kahe Teun Guru Kripaa Karke, Sajni Sakal Sanvaari.",
+      "Brahmaanand Bhayaa Man Mere, Vishay Vaasnaa Kheeni || 4 ||"
+    ]
+  ],
+  "alternateSpellings": [
+    "सजनियां भीनी रे भीनी",
+    "Sajniyaan Bheeni Re Bheeni",
+    "राग जोग भजन 54",
+    "Raag Jog Bhajan 54"
+  ],
+  "tags": [
+    "shri-amarapur-vaani",
+    "sadguru-swami-teunram",
+    "raag-jog",
+    "bhajan"
+  ],
+  "displayOrder": 54,
+  "overallOrder": 882,
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Hindi Edition), Page 466",
+  "updatedAt": "2026-12-20"
+}

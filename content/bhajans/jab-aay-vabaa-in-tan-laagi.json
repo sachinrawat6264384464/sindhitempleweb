@@ -24,7 +24,7 @@
         "देख अग्नि को डर भागी ॥१ ॥"
       ],
       "romanLines": [
-        "Saavan Chinti Pankh Jab Aave, Apne Ko Tab Patang Kahaave.",
+        "Saavan Cheenti Pankh Jab Aave, Apne Ko Tab Patang Kahaave.",
         "Dekh Agni Ko Dar Bhaagi || 1 ||"
       ]
     },
@@ -35,8 +35,8 @@
         "मछली में मन है रागी ॥२ ॥"
       ],
       "romanLines": [
-        "Maansarovar Bagulaa Jaave, Dekh Hans Ko Dhyaan Lagaave.",
-        "Machhli Men Man Hai Raagi || 2 ||"
+        "Maanasrovar Bagulaa Jaave, Dekh Hans Ko Dhyaan Lagaave.",
+        "Machhli Mein Man Hai Raagi || 2 ||"
       ]
     },
     {
@@ -46,7 +46,7 @@
         "हरि को सुमरत नहिं जागी ॥३ ॥"
       ],
       "romanLines": [
-        "Bhog Vishay Men Man Shramaaye, Maayaa Mad Men Gyaan Ganvaaye.",
+        "Bhog Vishay Mein Man Shramaaye, Maayaa Mad Mein Gyaan Ganvaaye.",
         "Hari Ko Sumrat Nahin Jaagi || 3 ||"
       ]
     },
@@ -57,7 +57,7 @@
         "कहे टेऊँ वे बड़भागी ॥४ ॥"
       ],
       "romanLines": [
-        "Mund Maran Se Dam Dam Darte, Sant Amar Bhaye Hari Sumrate.",
+        "Moond Maran Se Dam Dam Darte, Sant Amar Bhaye Hari Sumarte.",
         "Kahe Teun Ve Barbhaagi || 4 ||"
       ]
     }
@@ -82,19 +82,19 @@
   ],
   "romanLyrics": [
     [
-      "Saavan Chinti Pankh Jab Aave, Apne Ko Tab Patang Kahaave.",
+      "Saavan Cheenti Pankh Jab Aave, Apne Ko Tab Patang Kahaave.",
       "Dekh Agni Ko Dar Bhaagi || 1 ||"
     ],
     [
-      "Maansarovar Bagulaa Jaave, Dekh Hans Ko Dhyaan Lagaave.",
-      "Machhli Men Man Hai Raagi || 2 ||"
+      "Maanasrovar Bagulaa Jaave, Dekh Hans Ko Dhyaan Lagaave.",
+      "Machhli Mein Man Hai Raagi || 2 ||"
     ],
     [
-      "Bhog Vishay Men Man Shramaaye, Maayaa Mad Men Gyaan Ganvaaye.",
+      "Bhog Vishay Mein Man Shramaaye, Maayaa Mad Mein Gyaan Ganvaaye.",
       "Hari Ko Sumrat Nahin Jaagi || 3 ||"
     ],
     [
-      "Mund Maran Se Dam Dam Darte, Sant Amar Bhaye Hari Sumrate.",
+      "Moond Maran Se Dam Dam Darte, Sant Amar Bhaye Hari Sumarte.",
       "Kahe Teun Ve Barbhaagi || 4 ||"
     ]
   ],
@@ -114,5 +114,5 @@
   "overallOrder": 480,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 269",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }

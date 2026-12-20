@@ -18,12 +18,12 @@
     {
       "verseNumber": 1,
       "lines": [
-        "सत्‌कर्मों से मैल मिटाये, विक्षेप हर हरि भक्ति कमाए ।",
+        "सत्कर्मों से मैल मिटाये, विक्षेप हर हरि भक्ति कमाए ।",
         "ले गुरु ज्ञान की माम मनुवा, दूर करो अज्ञान अन्धारा ॥१ ॥"
       ],
       "romanLines": [
-        "Sat‌Karmon Se Mail Mitaaye, Vikshep Har Hari Bhakti Kamaae.",
-        "Le Guru Gyaan Ki Maam Manuvaa, Dur Karo Ajnyaan Andhaaraa || 1 ||"
+        "Satkarmon Se Mail Mitaaye, Vikshep Har Hari Bhakti Kamaae.",
+        "Le Guru Gyaan Ki Maam Manuvaa, Door Karo Agyaan Andhaaraa || 1 ||"
       ]
     },
     {
@@ -33,7 +33,7 @@
         "कर तुर्या विश्राम मनुवा, चेतन का जामें चिमकारा ॥२ ॥"
       ],
       "romanLines": [
-        "Jaagrat Svapn Sushupti Tinon, Mithyaa Jar Parinaami Chino.",
+        "Jaagrat Svapna Sushupti Teenon, Mithyaa Jar Parinaami Cheeno.",
         "Kar Turyaa Vishraam Manuvaa, Chetan Kaa Jaamen Chimkaaraa || 2 ||"
       ]
     },
@@ -44,14 +44,14 @@
         "पाओ सोई धाम मनुवा, कहे टेऊँ जो सर्व अधारा ॥३ ॥"
       ],
       "romanLines": [
-        "Aanand Rup Sadaa Avinaashi, Saakshi Chetan Svayan Prakaashi.",
+        "Aanand Roop Sadaa Avinaashi, Saakshi Chetan Svayan Prakaashi.",
         "Paao Soi Dhaam Manuvaa, Kahe Teun Jo Sarv Adhaaraa || 3 ||"
       ]
     }
   ],
   "lyrics": [
     [
-      "सत्‌कर्मों से मैल मिटाये, विक्षेप हर हरि भक्ति कमाए ।",
+      "सत्कर्मों से मैल मिटाये, विक्षेप हर हरि भक्ति कमाए ।",
       "ले गुरु ज्ञान की माम मनुवा, दूर करो अज्ञान अन्धारा ॥१ ॥"
     ],
     [
@@ -65,15 +65,15 @@
   ],
   "romanLyrics": [
     [
-      "Sat‌Karmon Se Mail Mitaaye, Vikshep Har Hari Bhakti Kamaae.",
-      "Le Guru Gyaan Ki Maam Manuvaa, Dur Karo Ajnyaan Andhaaraa || 1 ||"
+      "Satkarmon Se Mail Mitaaye, Vikshep Har Hari Bhakti Kamaae.",
+      "Le Guru Gyaan Ki Maam Manuvaa, Door Karo Agyaan Andhaaraa || 1 ||"
     ],
     [
-      "Jaagrat Svapn Sushupti Tinon, Mithyaa Jar Parinaami Chino.",
+      "Jaagrat Svapna Sushupti Teenon, Mithyaa Jar Parinaami Cheeno.",
       "Kar Turyaa Vishraam Manuvaa, Chetan Kaa Jaamen Chimkaaraa || 2 ||"
     ],
     [
-      "Aanand Rup Sadaa Avinaashi, Saakshi Chetan Svayan Prakaashi.",
+      "Aanand Roop Sadaa Avinaashi, Saakshi Chetan Svayan Prakaashi.",
       "Paao Soi Dhaam Manuvaa, Kahe Teun Jo Sarv Adhaaraa || 3 ||"
     ]
   ],
@@ -93,5 +93,5 @@
   "overallOrder": 166,
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Hindi Edition), Page 112",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-12-20"
 }
