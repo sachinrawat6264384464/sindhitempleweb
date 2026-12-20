@@ -236,7 +236,7 @@ export default function HomeLyricsPreview({ bhajans }: HomeLyricsPreviewProps) {
           {/* Quick link to read all */}
           <div className="pt-2 text-xs text-stone-500 flex items-center justify-between">
             <span>
-              Order #{selectedBhajan.displayOrder} • Demo content
+              Bhajan #{selectedBhajan.displayOrder} • Shri Amarapur Vaani
             </span>
             <Link
               href={`/bhajans/${selectedBhajan.slug}`}

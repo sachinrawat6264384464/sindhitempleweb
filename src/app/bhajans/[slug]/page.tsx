@@ -18,6 +18,8 @@ interface BhajanPageProps {
   };
 }
 
+export const revalidate = 60;
+
 export async function generateStaticParams() {
   const bhajans = await getAllBhajans();
   return bhajans.map((b) => ({

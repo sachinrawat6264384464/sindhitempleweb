@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BookOpen } from "lucide-react";
+import { ArrowDown, BookOpen } from "lucide-react";
 import {
   getAllCategories,
   getCategoryBySlug,
@@ -17,6 +17,8 @@ interface CategoryPageProps {
     slug: string;
   };
 }
+
+export const revalidate = 60;
 
 export async function generateStaticParams() {
   const categories = await getAllCategories();
@@ -97,13 +99,23 @@ export default async function CategoryDetailPage({ params }: CategoryPageProps) 
 
       {/* Category Header Card */}
       <header className="bg-white p-6 sm:p-10 rounded-3xl border border-stone-200/90 shadow-sm space-y-4">
-        <div className="flex items-center gap-2">
-          <div className="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center border border-amber-200">
-            <BookOpen className="w-5 h-5" aria-hidden="true" />
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-2">
+            <div className="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center border border-amber-200">
+              <BookOpen className="w-5 h-5" aria-hidden="true" />
+            </div>
+            <span className="text-xs font-semibold uppercase tracking-wider text-amber-800">
+              Devotional Category
+            </span>
           </div>
-          <span className="text-xs font-semibold uppercase tracking-wider text-amber-800">
-            Devotional Category
-          </span>
+
+          <a
+            href="#other-categories"
+            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#f9d5a6]/35 hover:bg-[#f9d5a6]/65 text-[#3b1e06] border border-[#e5be8d] text-xs font-semibold transition-colors shadow-2xs"
+          >
+            <span>Other Categories</span>
+            <ArrowDown className="w-3.5 h-3.5 text-[#8a4b12]" aria-hidden="true" />
+          </a>
         </div>
 
         <div>
@@ -120,7 +132,7 @@ export default async function CategoryDetailPage({ params }: CategoryPageProps) 
         </p>
 
         <div className="pt-3 border-t border-stone-100 flex items-center gap-4 text-xs text-stone-500">
-          <span>{categoryData.bhajans.length} demo bhajans in this category</span>
+          <span>{categoryData.bhajans.length} bhajans in this category</span>
           <span>•</span>
           <span>Updated: {categoryData.updatedAt}</span>
         </div>
@@ -143,7 +155,11 @@ export default async function CategoryDetailPage({ params }: CategoryPageProps) 
       </section>
 
       {/* Other Categories Switcher */}
-      <nav aria-label="Other categories" className="pt-8 border-t border-stone-200 space-y-4">
+      <nav
+        id="other-categories"
+        aria-label="Other categories"
+        className="scroll-mt-20 pt-8 border-t border-stone-200 space-y-4"
+      >
         <h3 className="text-sm font-bold uppercase tracking-wider text-stone-500">
           Other Categories
         </h3>

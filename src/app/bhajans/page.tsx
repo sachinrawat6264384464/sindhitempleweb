@@ -6,6 +6,8 @@ import BhajanLibraryClient from "@/components/BhajanLibraryClient";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
 
+export const revalidate = 60;
+
 export const metadata: Metadata = {
   title: "Bhajan Library — Search Devotional Lyrics & Chants",
   description:
