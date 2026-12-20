@@ -144,8 +144,11 @@ export default function Footer() {
 
         <div className="mt-12 pt-6 border-t border-stone-800 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 gap-4">
           <p>© {new Date().getFullYear()} {SITE_CONFIG.name}. Shri Amarapur Vaani.</p>
-          <p className="flex items-center gap-1">
-            Built with reverence for sacred devotional music.
+          <p className="flex items-center gap-1 text-stone-400">
+            Designed &amp; Developed by{" "}
+            <span className="text-[#f9d5a6] font-medium">Ritik Motwani</span>
+            {" & "}
+            <span className="text-[#f9d5a6] font-medium">Sachin Rawat</span>
           </p>
         </div>
       </div>

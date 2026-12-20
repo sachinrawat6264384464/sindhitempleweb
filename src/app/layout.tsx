@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import DemoBanner from "@/components/DemoBanner";
 import { SITE_CONFIG, getCanonicalUrl } from "@/lib/config";
 
 export const metadata: Metadata = {
@@ -59,9 +58,8 @@ export default function RootLayout({
         />
       </head>
       <body className="flex flex-col min-h-screen bg-[#FBF9F5] text-stone-900 antialiased selection:bg-amber-200 selection:text-amber-950">
-        <DemoBanner />
         <Navbar />
-        <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+        <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-3 pb-8 sm:pt-4 sm:pb-10">
           {children}
         </main>
         <Footer />

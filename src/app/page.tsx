@@ -8,7 +8,7 @@ import HomeLyricsPreview from "@/components/HomeLyricsPreview";
 import HeroBhajanSearch from "@/components/HeroBhajanSearch";
 import JsonLd from "@/components/JsonLd";
 
-export const revalidate = false; // SSG static build
+export const revalidate = 60; // ISR with Neon PostgreSQL
 
 export default async function HomePage() {
   const categories = await getAllCategories();
@@ -30,13 +30,13 @@ export default async function HomePage() {
   };
 
   return (
-    <div className="space-y-16">
+    <div className="space-y-12">
       <JsonLd data={websiteSchema} />
 
       {/* Hero Section */}
-      <section className="text-center max-w-4xl mx-auto pt-4 sm:pt-8 pb-4">
-        <div className="inline-flex items-center gap-3 mb-5 p-1.5 pr-4 rounded-full bg-[#f9d5a6]/35 border border-[#e5be8d] shadow-xs">
-          <div className="relative w-11 h-11 rounded-full overflow-hidden border border-[#e5be8d] bg-white shrink-0">
+      <section className="text-center max-w-4xl mx-auto pt-0 pb-2">
+        <div className="inline-flex items-center gap-3 mb-3 p-1.5 pr-4 rounded-full bg-[#f9d5a6]/35 border border-[#e5be8d] shadow-xs">
+          <div className="relative w-10 h-10 rounded-full overflow-hidden border border-[#e5be8d] bg-white shrink-0">
             <Image
               src="/image.png"
               alt="Shri Amarapur Darbar Official Logo"
@@ -50,14 +50,14 @@ export default async function HomePage() {
               श्री अमरापुर वाणी
             </p>
             <p className="text-[11px] text-[#5c3714]">
-              सद्गुरु स्वामी तेऊँराम जी महाराज • 921 भजन • 25 राग
+              सद्गुरु स्वामी तेऊँराम जी महाराज • {allBhajans.length} भजन • {categories.length} राग
             </p>
           </div>
         </div>
 
         <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-stone-900 tracking-tight leading-tight">
           सिंधी भजन लिरिक्स
-          <span className="block text-xl sm:text-2xl md:text-3xl font-sans font-medium text-[#7a3e0f] mt-3">
+          <span className="block text-xl sm:text-2xl md:text-3xl font-sans font-medium text-[#7a3e0f] mt-1.5">
             Devotional Bhajan Lyrics &amp; Transliteration
           </span>
         </h1>
@@ -65,6 +65,9 @@ export default async function HomePage() {
         {/* Hero Full-Text Search with Category Filter */}
         <HeroBhajanSearch categories={categories} totalBhajans={allBhajans.length} />
       </section>
+
+      {/* Interactive Live Lyrics Preview Section directly below Search */}
+      <HomeLyricsPreview bhajans={allBhajans.slice(0, 15)} />
 
       {/* Categories Grid */}
       <section aria-labelledby="categories-heading" className="space-y-6">
@@ -154,9 +157,6 @@ export default async function HomePage() {
           ))}
         </div>
       </section>
-
-      {/* Interactive Live Lyrics Preview Section right before footer */}
-      <HomeLyricsPreview bhajans={allBhajans.slice(0, 15)} />
     </div>
   );
 }
