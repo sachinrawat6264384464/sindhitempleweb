@@ -240,6 +240,34 @@ const DEFAULT_SYNONYM_GROUPS: Array<{
     language: "mixed",
     notes: "Aarti spelling variations",
   },
+  {
+    groupKey: "mene",
+    term: "mene",
+    synonyms: ["mainne", "maine", "मैंने"],
+    language: "mixed",
+    notes: "Colloquial Hinglish mene <-> mainne / मैंने",
+  },
+  {
+    groupKey: "kyon",
+    term: "kyu",
+    synonyms: ["kyon", "kyun", "क्यों", "काहे"],
+    language: "mixed",
+    notes: "Hinglish kyu <-> kyon / क्यों",
+  },
+  {
+    groupKey: "nahin",
+    term: "nahi",
+    synonyms: ["nahin", "naahin", "नहीं", "नाहीं"],
+    language: "mixed",
+    notes: "Hinglish nahi <-> nahin / नहीं",
+  },
+  {
+    groupKey: "mere",
+    term: "mere",
+    synonyms: ["mera", "meraa", "meri", "मेरे", "मेरा", "मेरी"],
+    language: "mixed",
+    notes: "Devotional possessives",
+  },
 ];
 
 function addVocabAgg(

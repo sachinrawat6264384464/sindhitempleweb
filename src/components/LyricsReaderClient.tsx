@@ -186,10 +186,10 @@ export default function LyricsReaderClient({
       {/* Reader Controls Toolbar */}
       <section
         aria-label="Lyrics Display Controls"
-        className="sticky top-20 z-30 bg-stone-900/95 text-stone-100 backdrop-blur-md p-3 sm:p-4 rounded-2xl shadow-lg border border-stone-800 flex flex-wrap items-center justify-between gap-3"
+        className="sticky top-17 sm:top-20 z-30 bg-stone-900/95 text-stone-100 backdrop-blur-md p-2.5 sm:p-4 rounded-2xl shadow-lg border border-stone-800 flex flex-wrap items-center justify-between gap-2 sm:gap-3"
       >
         {/* Script Selector Switch */}
-        <div className="flex items-center gap-1 bg-stone-800 p-1 rounded-xl">
+        <div className="flex flex-wrap items-center gap-1 bg-stone-800 p-1 rounded-xl">
           <button
             type="button"
             onClick={() => setActiveScript("hindi")}

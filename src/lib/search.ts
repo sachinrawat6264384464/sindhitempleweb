@@ -111,9 +111,15 @@ export function normalizePhonetic(text: string): string {
     let w = word;
 
     // Specific word synonyms / roots (Sindhi & Hindi Bhajan vocabulary)
+    if (/^(maine|mainne|mene|menne)$/.test(w)) return "maine";
+    if (/^(tumne|tumane)$/.test(w)) return "tumne";
+    if (/^(hamne|humne|humane)$/.test(w)) return "hamne";
+    if (/^(kyon|kyun|kyu|kyoon)$/.test(w)) return "kyon";
+    if (/^(nahin|nahi|naahin|nahiin)$/.test(w)) return "nahin";
     if (/^(mai|main|me|mein|men|maen|mei)$/.test(w)) return "mai";
     if (/^(tu|tun|toon|too)$/.test(w)) return "tu";
     if (/^(hun|hoon|hu|hoo)$/.test(w)) return "hun";
+    if (/^(hai|he|hain|hen)$/.test(w)) return "hai";
     if (/^(yah|yeh|ye)$/.test(w)) return "ya";
     if (/^(vah|voh|woh|wo|vo)$/.test(w)) return "va";
     if (/^(satnam|satnaam|satanam|satnaama)$/.test(w)) return "satnam";

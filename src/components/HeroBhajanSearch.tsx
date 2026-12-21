@@ -13,12 +13,27 @@ import {
   Loader2,
   CornerDownLeft,
 } from "lucide-react";
-import { Category } from "@/lib/types";
+import { Category, SearchRecord } from "@/lib/types";
+import { filterAndRankBhajans, findMatchingSnippet } from "@/lib/search";
 import type {
   AutocompleteSuggestion,
   SearchApiResponse,
 } from "@/lib/search-engine/types";
 import { HighlightText } from "./HighlightText";
+
+export interface SearchIndexItem {
+  id: string;
+  slug: string;
+  categoryId: string;
+  categoryName: string;
+  title: string;
+  romanTitle: string;
+  firstLine: string;
+  lyrics: string;
+  romanLyrics: string;
+  tags: string[];
+  displayOrder: number;
+}
 
 interface HeroBhajanSearchProps {
   categories: Category[];
@@ -35,6 +50,31 @@ const POPULAR_SUGGESTIONS = [
   { label: "राग प्रभाती", category: "raag-prabhaati" },
 ];
 
+// Client-side instant index cache so keystrokes render in <5ms while DB enriches
+let cachedIndex: SearchIndexItem[] | null = null;
+let indexFetchPromise: Promise<SearchIndexItem[]> | null = null;
+
+async function loadSearchIndex(): Promise<SearchIndexItem[]> {
+  if (cachedIndex) return cachedIndex;
+  if (indexFetchPromise) return indexFetchPromise;
+
+  indexFetchPromise = fetch("/search-index.json")
+    .then((res) => {
+      if (!res.ok) throw new Error("Failed to load search index");
+      return res.json();
+    })
+    .then((data: SearchIndexItem[]) => {
+      cachedIndex = data;
+      return data;
+    })
+    .catch(() => {
+      indexFetchPromise = null;
+      return [];
+    });
+
+  return indexFetchPromise;
+}
+
 export default function HeroBhajanSearch({
   categories,
   totalBhajans,
@@ -44,12 +84,22 @@ export default function HeroBhajanSearch({
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [noCorrect, setNoCorrect] = useState(false);
   const [isFocused, setIsFocused] = useState(false);
-  const [isLoading, setIsLoading] = useState(false);
+  const [isFetchingDb, setIsFetchingDb] = useState(false);
+  const [localIndex, setLocalIndex] = useState<SearchIndexItem[]>(cachedIndex || []);
   const [autocompleteItems, setAutocompleteItems] = useState<AutocompleteSuggestion[]>([]);
   const [searchResponse, setSearchResponse] = useState<SearchApiResponse | null>(null);
   const [activeIndex, setActiveIndex] = useState<number>(-1);
   const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+
+  // Preload instant index cleanly in background
+  useEffect(() => {
+    if (!cachedIndex) {
+      loadSearchIndex().then((data) => {
+        if (data.length > 0) setLocalIndex(data);
+      });
+    }
+  }, []);
 
   // Close dropdown when clicking outside
   useEffect(() => {
@@ -63,18 +113,80 @@ export default function HeroBhajanSearch({
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
-  // Debounced autocomplete + Neon PostgreSQL instant search with AbortController cancellation
+  const localSearchRecords = useMemo<SearchRecord[]>(() => {
+    return localIndex.map((b) => ({
+      id: b.id,
+      slug: b.slug,
+      categoryId: b.categoryId,
+      categoryName: b.categoryName,
+      title: b.title,
+      romanTitle: b.romanTitle,
+      firstLine: b.firstLine || "",
+      alternateSpellings: [],
+      tags: b.tags || [],
+      normalizedLyricsSnippet: `${b.lyrics || ""} ${b.romanLyrics || ""}`.slice(0, 400),
+      fullLyricsText: b.lyrics || "",
+      fullRomanLyricsText: b.romanLyrics || "",
+      hasHindi: Boolean(b.lyrics),
+      hasRoman: Boolean(b.romanLyrics),
+      displayOrder: b.displayOrder,
+      isDemo: false,
+    }));
+  }, [localIndex]);
+
+  // Sub-5ms local instant results shown immediately while DB RRF & spell-correction sync
+  const instantLocalResults = useMemo(() => {
+    const rawQuery = query.trim();
+    if ((!rawQuery && selectedCategory === "all") || localSearchRecords.length === 0) {
+      return { total: 0, items: [] as SearchApiResponse["results"] };
+    }
+    const ranked = filterAndRankBhajans(localSearchRecords, {
+      query: rawQuery,
+      categories: selectedCategory !== "all" ? [selectedCategory] : [],
+      tags: [],
+      script: "all",
+      sortBy: "relevance",
+    });
+    const highlightTerms = rawQuery
+      .toLowerCase()
+      .split(/\s+/)
+      .filter((t) => t.length >= 2);
+    return {
+      total: ranked.length,
+      items: ranked.slice(0, 7).map(({ record, score }) => ({
+        id: record.id,
+        slug: record.slug,
+        title: record.title,
+        romanTitle: record.romanTitle,
+        categoryId: record.categoryId,
+        categoryName: record.categoryName,
+        categoryRomanName: record.categoryName,
+        firstLine: record.firstLine,
+        tags: record.tags,
+        hasHindi: record.hasHindi,
+        hasRoman: record.hasRoman,
+        snippet:
+          (rawQuery
+            ? findMatchingSnippet(record, rawQuery) || record.firstLine || record.romanTitle
+            : record.firstLine || record.romanTitle) || "",
+        matchedTerms: highlightTerms,
+        score,
+      })),
+    };
+  }, [query, selectedCategory, localSearchRecords]);
+
+  // Debounced Neon PostgreSQL search + autocomplete enrichment
   useEffect(() => {
     const trimmed = query.trim();
     if (!trimmed && selectedCategory === "all") {
       setAutocompleteItems([]);
       setSearchResponse(null);
-      setIsLoading(false);
+      setIsFetchingDb(false);
       return;
     }
 
     const controller = new AbortController();
-    setIsLoading(true);
+    setIsFetchingDb(true);
     setActiveIndex(-1);
 
     const timer = setTimeout(async () => {
@@ -107,16 +219,14 @@ export default function HeroBhajanSearch({
         } else {
           setAutocompleteItems([]);
         }
-      } catch (err) {
-        if ((err as Error)?.name !== "AbortError") {
-          setSearchResponse(null);
-        }
+      } catch {
+        // Ignore aborts; instant local results remain visible
       } finally {
         if (!controller.signal.aborted) {
-          setIsLoading(false);
+          setIsFetchingDb(false);
         }
       }
-    }, 170);
+    }, 150);
 
     return () => {
       clearTimeout(timer);
@@ -135,12 +245,12 @@ export default function HeroBhajanSearch({
           originalQuery: query.trim(),
           correctedQuery: searchResponse?.correction.showingResultsFor ?? null,
           selectedBhajanId: bhajanId,
-          resultCount: searchResponse?.total ?? 0,
+          resultCount: searchResponse?.total ?? instantLocalResults.total,
           correctionAccepted: searchResponse?.correction.applied ? !noCorrect : null,
         }),
       }).catch(() => {});
     },
-    [query, searchResponse, noCorrect]
+    [query, searchResponse, instantLocalResults.total, noCorrect]
   );
 
   const handleSuggestionClick = (item: {
@@ -178,12 +288,24 @@ export default function HeroBhajanSearch({
     inputRef.current?.focus();
   }, []);
 
-  const displayResults = useMemo(
-    () => searchResponse?.results.slice(0, 7) ?? [],
-    [searchResponse]
-  );
+  const dbMatchesCurrentQuery =
+    searchResponse &&
+    searchResponse.query.trim().toLowerCase() === query.trim().toLowerCase();
 
-  // Unified keyboard navigation list: autocomplete items first (except exact title duplicates), then bhajan results
+  const displayResults = useMemo(() => {
+    if (dbMatchesCurrentQuery && searchResponse.results.length > 0) {
+      return searchResponse.results.slice(0, 7);
+    }
+    if (instantLocalResults.items.length > 0) {
+      return instantLocalResults.items;
+    }
+    return dbMatchesCurrentQuery ? searchResponse.results.slice(0, 7) : [];
+  }, [dbMatchesCurrentQuery, searchResponse, instantLocalResults]);
+
+  const totalCount = dbMatchesCurrentQuery
+    ? Math.max(searchResponse.total, instantLocalResults.total)
+    : instantLocalResults.total;
+
   const visibleAutocomplete = useMemo(
     () => autocompleteItems.filter((a) => a.type !== "title").slice(0, 4),
     [autocompleteItems]
@@ -197,7 +319,6 @@ export default function HeroBhajanSearch({
       setActiveIndex(-1);
       return;
     }
-
     if (e.key === "ArrowDown") {
       if (!isFocused) setIsFocused(true);
       if (totalNavigable > 0) {
@@ -206,7 +327,6 @@ export default function HeroBhajanSearch({
       }
       return;
     }
-
     if (e.key === "ArrowUp") {
       if (totalNavigable > 0) {
         e.preventDefault();
@@ -214,7 +334,6 @@ export default function HeroBhajanSearch({
       }
       return;
     }
-
     if (e.key === "Enter") {
       if (activeIndex >= 0 && activeIndex < totalNavigable) {
         e.preventDefault();
@@ -226,7 +345,6 @@ export default function HeroBhajanSearch({
         }
         return;
       }
-
       if (query.trim() || selectedCategory !== "all") {
         e.preventDefault();
         setIsFocused(false);
@@ -239,8 +357,7 @@ export default function HeroBhajanSearch({
   };
 
   const showDropdown = isFocused && (query.trim().length > 0 || selectedCategory !== "all");
-  const totalCount = searchResponse?.total ?? 0;
-  const correction = searchResponse?.correction;
+  const correction = dbMatchesCurrentQuery ? searchResponse.correction : undefined;
 
   return (
     <div ref={containerRef} className="relative w-full max-w-3xl mx-auto mt-4 text-left">
@@ -253,7 +370,7 @@ export default function HeroBhajanSearch({
         }`}
       >
         {/* Category Dropdown */}
-        <div className="relative sm:border-r border-[#e5be8d]/60 sm:max-w-[210px] shrink-0 border-b sm:border-b-0">
+        <div className="relative sm:border-r border-[#e5be8d]/60 w-full sm:w-auto sm:max-w-[210px] shrink-0 border-b sm:border-b-0">
           <label htmlFor="hero-category-select" className="sr-only">
             Select Raag / Category
           </label>
@@ -264,9 +381,9 @@ export default function HeroBhajanSearch({
               setSelectedCategory(e.target.value);
               setIsFocused(true);
             }}
-            className="w-full h-full py-3 sm:py-3.5 pl-4 pr-9 bg-transparent text-xs sm:text-sm font-semibold text-stone-800 focus:outline-none appearance-none cursor-pointer rounded-t-2xl sm:rounded-l-full sm:rounded-tr-none hover:bg-[#f9d5a6]/15 transition-colors"
+            className="w-full h-full py-2.5 sm:py-3.5 pl-4 pr-9 bg-transparent text-xs sm:text-sm font-semibold text-stone-800 focus:outline-none appearance-none cursor-pointer rounded-t-2xl sm:rounded-l-full sm:rounded-tr-none hover:bg-[#f9d5a6]/15 transition-colors"
           >
-            <option value="all">सभी 25 राग ({totalBhajans} भजन)</option>
+            <option value="all">सभी {categories.length || 25} राग ({totalBhajans} भजन)</option>
             {categories.map((cat) => (
               <option key={cat.id} value={cat.id}>
                 {cat.name}
@@ -280,9 +397,9 @@ export default function HeroBhajanSearch({
         </div>
 
         {/* Text Input Field */}
-        <div className="relative flex-1 flex items-center">
-          <div className="pl-4 sm:pl-3 pointer-events-none text-[#8a4b12]">
-            {isLoading ? (
+        <div className="relative flex-1 flex items-center min-w-0">
+          <div className="pl-3.5 sm:pl-3 pointer-events-none text-[#8a4b12] shrink-0">
+            {isFetchingDb && displayResults.length === 0 ? (
               <Loader2 className="w-5 h-5 text-[#8a4b12] animate-spin" aria-hidden="true" />
             ) : (
               <Search className="w-5 h-5 text-[#8a4b12]" aria-hidden="true" />
@@ -299,8 +416,8 @@ export default function HeroBhajanSearch({
             }}
             onFocus={() => setIsFocused(true)}
             onKeyDown={handleKeyDown}
-            placeholder="भजन शीर्षक, टेक, या बोल का कोई भी शब्द खोजें..."
-            className="w-full py-3.5 pl-3 pr-10 bg-transparent text-sm sm:text-base text-stone-900 placeholder:text-stone-400 focus:outline-none font-medium"
+            placeholder="भजन शीर्षक, टेक, या कोई भी शब्द खोजें..."
+            className="w-full min-w-0 py-3 sm:py-3.5 pl-2.5 sm:pl-3 pr-9 bg-transparent text-sm sm:text-base text-stone-900 placeholder:text-stone-400 focus:outline-none font-medium"
             aria-label="Search bhajans by title or lyrics words"
             aria-expanded={showDropdown}
             aria-autocomplete="list"
@@ -315,7 +432,7 @@ export default function HeroBhajanSearch({
                 setIsFocused(true);
                 inputRef.current?.focus();
               }}
-              className="p-1.5 mr-2 text-stone-400 hover:text-stone-700 rounded-full hover:bg-stone-100 transition-colors"
+              className="p-1.5 mr-1.5 text-stone-400 hover:text-stone-700 rounded-full hover:bg-stone-100 transition-colors shrink-0"
               aria-label="Clear search query"
             >
               <X className="w-4 h-4" />
@@ -324,7 +441,7 @@ export default function HeroBhajanSearch({
         </div>
 
         {/* Search Action Button */}
-        <div className="p-1 sm:p-1.5 flex items-center justify-end">
+        <div className="p-1.5 pt-0 sm:pt-1.5 flex items-center justify-end shrink-0">
           <Link
             href={
               query.trim() || selectedCategory !== "all"
@@ -342,7 +459,7 @@ export default function HeroBhajanSearch({
       </div>
 
       {/* Popular Suggestions Pills */}
-      <div className="flex flex-wrap items-center gap-1.5 mt-2.5 px-2">
+      <div className="flex flex-wrap items-center gap-1.5 mt-2.5 px-1 sm:px-2">
         <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#8a4b12]">
           <Sparkles className="w-3 h-3" />
           <span>सुझाव:</span>
@@ -352,27 +469,27 @@ export default function HeroBhajanSearch({
             key={idx}
             type="button"
             onClick={() => handleSuggestionClick(item)}
-            className="px-2.5 py-0.5 rounded-full text-xs font-medium bg-white/90 hover:bg-[#f9d5a6]/40 text-stone-700 hover:text-[#381c09] border border-[#e5be8d]/70 transition-colors shadow-2xs"
+            className="px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-medium bg-white/90 hover:bg-[#f9d5a6]/40 text-stone-700 hover:text-[#381c09] border border-[#e5be8d]/70 transition-colors shadow-2xs"
           >
             {item.label}
           </button>
         ))}
       </div>
 
-      {/* Floating Google-Like Autocomplete & Results Dropdown */}
+      {/* Floating Google-Like Autocomplete & Instant Results Dropdown */}
       {showDropdown && (
         <div
-          className="absolute left-0 right-0 top-full mt-2 z-50 bg-white rounded-2xl border border-[#e5be8d] shadow-2xl overflow-hidden"
+          className="absolute left-0 right-0 top-full mt-2 z-50 bg-white rounded-2xl border border-[#e5be8d] shadow-2xl overflow-hidden max-h-[75vh] flex flex-col"
           role="listbox"
         >
           {/* Header Bar */}
-          <div className="px-4 py-2.5 bg-[#f9d5a6]/25 border-b border-[#e5be8d]/60 flex items-center justify-between text-xs">
+          <div className="px-3 sm:px-4 py-2 bg-[#f9d5a6]/25 border-b border-[#e5be8d]/60 flex items-center justify-between text-xs shrink-0 gap-2">
             <span className="font-semibold text-[#3b1e06] flex items-center gap-1.5">
-              <Music2 className="w-3.5 h-3.5 text-[#8a4b12]" />
+              <Music2 className="w-3.5 h-3.5 text-[#8a4b12] shrink-0" />
               <span>
-                {isLoading && !searchResponse
+                {isFetchingDb && displayResults.length === 0
                   ? "खोजा जा रहा है..."
-                  : `${totalCount} भजन मिले ${selectedCategory !== "all" ? "(राग में)" : ""}`}
+                  : `${totalCount} भजन मिले${selectedCategory !== "all" ? " (राग में)" : ""}`}
               </span>
             </span>
             <span className="text-stone-500 text-[11px] hidden sm:inline">
@@ -382,7 +499,7 @@ export default function HeroBhajanSearch({
 
           {/* Google-Style Spell Correction / Did You Mean Bar */}
           {correction?.applied && correction.showingResultsFor && (
-            <div className="px-4 py-2 bg-amber-50/90 border-b border-amber-200/70 text-xs flex flex-wrap items-center gap-x-4 gap-y-1">
+            <div className="px-3 sm:px-4 py-2 bg-amber-50/90 border-b border-amber-200/70 text-xs flex flex-wrap items-center gap-x-3 gap-y-1 shrink-0">
               <span className="text-stone-700">
                 Showing results for{" "}
                 <strong className="text-amber-950 font-bold">
@@ -404,7 +521,7 @@ export default function HeroBhajanSearch({
           )}
 
           {!correction?.applied && correction?.didYouMean && (
-            <div className="px-4 py-2 bg-amber-50/60 border-b border-amber-200/60 text-xs flex items-center gap-2">
+            <div className="px-3 sm:px-4 py-2 bg-amber-50/60 border-b border-amber-200/60 text-xs flex flex-wrap items-center gap-2 shrink-0">
               <span className="text-stone-600">Did you mean:</span>
               <button
                 type="button"
@@ -418,7 +535,7 @@ export default function HeroBhajanSearch({
 
           {/* Autocomplete Vocabulary & Phrase Strip */}
           {visibleAutocomplete.length > 0 && (
-            <div className="px-3 py-2 bg-stone-50/70 border-b border-stone-100 flex flex-wrap items-center gap-1.5">
+            <div className="px-3 py-2 bg-stone-50/70 border-b border-stone-100 flex flex-wrap items-center gap-1.5 shrink-0">
               <span className="text-[10px] font-semibold uppercase tracking-wider text-stone-400 mr-1">
                 सुझाए गए शब्द:
               </span>
@@ -435,36 +552,27 @@ export default function HeroBhajanSearch({
                         : "bg-white text-stone-700 border-stone-200 hover:bg-amber-50 hover:border-amber-300"
                     }`}
                   >
-                    <Search className="w-3 h-3 opacity-60" />
-                    <span>{ac.text}</span>
-                    {ac.subtitle && (
-                      <span
-                        className={`text-[10px] ${
-                          isSelected ? "text-amber-100" : "text-stone-400"
-                        }`}
-                      >
-                        · {ac.subtitle}
-                      </span>
-                    )}
+                    <Search className="w-3 h-3 opacity-60 shrink-0" />
+                    <span className="truncate max-w-[140px] sm:max-w-none">{ac.text}</span>
                   </button>
                 );
               })}
             </div>
           )}
 
-          {/* Loading Skeleton */}
-          {isLoading && displayResults.length === 0 ? (
-            <div className="p-4 space-y-3">
-              {[1, 2, 3].map((i) => (
-                <div key={i} className="animate-pulse space-y-2 p-2">
-                  <div className="h-4 bg-stone-200 rounded w-1/3" />
-                  <div className="h-3 bg-stone-100 rounded w-2/3" />
-                </div>
-              ))}
-            </div>
-          ) : displayResults.length > 0 ? (
-            <div className="max-h-[380px] overflow-y-auto divide-y divide-stone-100">
-              {displayResults.map((bhajan, idx) => {
+          {/* Results List */}
+          <div className="overflow-y-auto divide-y divide-stone-100 flex-1">
+            {isFetchingDb && displayResults.length === 0 ? (
+              <div className="p-4 space-y-3">
+                {[1, 2, 3].map((i) => (
+                  <div key={i} className="animate-pulse space-y-2 p-2">
+                    <div className="h-4 bg-stone-200 rounded w-1/3" />
+                    <div className="h-3 bg-stone-100 rounded w-2/3" />
+                  </div>
+                ))}
+              </div>
+            ) : displayResults.length > 0 ? (
+              displayResults.map((bhajan, idx) => {
                 const navIdx = visibleAutocomplete.length + idx;
                 const isSelected = activeIndex === navIdx;
                 return (
@@ -472,20 +580,20 @@ export default function HeroBhajanSearch({
                     key={bhajan.id}
                     type="button"
                     onClick={() => handleSelectBhajan(bhajan.slug, bhajan.id)}
-                    className={`w-full p-3.5 sm:p-4 text-left transition-colors flex items-start justify-between gap-3 group ${
+                    className={`w-full p-3 sm:p-4 text-left transition-colors flex items-start justify-between gap-2.5 sm:gap-3 group ${
                       isSelected ? "bg-[#f9d5a6]/30" : "hover:bg-[#f9d5a6]/15"
                     }`}
                   >
-                    <div className="space-y-1 overflow-hidden">
-                      <div className="flex items-center gap-2">
-                        <span className="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-[#f9d5a6]/30 text-[#4a2a0d] border border-[#e5be8d]/60 shrink-0">
+                    <div className="space-y-1 min-w-0 flex-1">
+                      <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                        <span className="text-[10px] sm:text-[11px] font-semibold px-2 py-0.5 rounded-md bg-[#f9d5a6]/30 text-[#4a2a0d] border border-[#e5be8d]/60 shrink-0">
                           {bhajan.categoryName}
                         </span>
-                        <h4 className="font-serif text-base sm:text-lg font-bold text-stone-900 group-hover:text-[#7a3e0f] transition-colors truncate">
+                        <h4 className="font-serif text-sm sm:text-lg font-bold text-stone-900 group-hover:text-[#7a3e0f] transition-colors truncate">
                           <HighlightText text={bhajan.title} terms={bhajan.matchedTerms} />
                         </h4>
                       </div>
-                      <p className="text-xs text-stone-500 italic truncate pl-1">
+                      <p className="text-[11px] sm:text-xs text-stone-500 italic truncate pl-0.5">
                         <HighlightText
                           text={bhajan.romanTitle}
                           terms={bhajan.matchedTerms}
@@ -494,8 +602,8 @@ export default function HeroBhajanSearch({
 
                       {bhajan.snippet && (
                         <p className="text-xs text-stone-700 bg-stone-50 p-1.5 px-2.5 rounded-md border-l-2 border-[#e5be8d] font-serif leading-relaxed line-clamp-2">
-                          <span className="text-[10px] uppercase font-sans font-semibold text-[#8a4b12] mr-1 block sm:inline">
-                            लिरिक्स पंक्ति:
+                          <span className="text-[10px] uppercase font-sans font-semibold text-[#8a4b12] mr-1">
+                            लिरिक्स:
                           </span>
                           &ldquo;
                           <HighlightText text={bhajan.snippet} terms={bhajan.matchedTerms} />
@@ -514,50 +622,50 @@ export default function HeroBhajanSearch({
                     </div>
                   </button>
                 );
-              })}
-            </div>
-          ) : (
-            <div className="p-8 text-center space-y-3">
-              <p className="font-serif text-base font-bold text-stone-800">
-                कोई भजन नहीं मिला (&ldquo;{query}&rdquo;)
-              </p>
-              <p className="text-xs text-stone-500 max-w-sm mx-auto">
-                कृपया शब्द की वर्तनी जांचें, कोई अन्य शब्द टाइप करें, या नीचे दिए सुझाव चुनें।
-              </p>
-              {searchResponse?.suggestions?.zeroResultAlternatives &&
-                searchResponse.suggestions.zeroResultAlternatives.length > 0 && (
-                  <div className="flex flex-wrap justify-center gap-1.5 pt-1">
-                    {searchResponse.suggestions.zeroResultAlternatives.map((alt) => (
-                      <button
-                        key={alt}
-                        type="button"
-                        onClick={() => handleApplySuggestionTerm(alt, false)}
-                        className="px-2.5 py-1 rounded-full text-xs font-medium bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200"
-                      >
-                        Try &ldquo;{alt}&rdquo;
-                      </button>
-                    ))}
-                  </div>
-                )}
-              <div>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setQuery("");
-                    setSelectedCategory("all");
-                    setNoCorrect(false);
-                  }}
-                  className="mt-1 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#f9d5a6]/30 hover:bg-[#f9d5a6]/60 text-[#381c09] border border-[#e5be8d]"
-                >
-                  खोज रीसेट करें
-                </button>
+              })
+            ) : (
+              <div className="p-6 sm:p-8 text-center space-y-3">
+                <p className="font-serif text-base font-bold text-stone-800">
+                  कोई भजन नहीं मिला (&ldquo;{query}&rdquo;)
+                </p>
+                <p className="text-xs text-stone-500 max-w-sm mx-auto">
+                  कृपया शब्द की वर्तनी जांचें, कोई अन्य शब्द टाइप करें, या नीचे दिए सुझाव चुनें।
+                </p>
+                {dbMatchesCurrentQuery &&
+                  searchResponse.suggestions?.zeroResultAlternatives?.length > 0 && (
+                    <div className="flex flex-wrap justify-center gap-1.5 pt-1">
+                      {searchResponse.suggestions.zeroResultAlternatives.map((alt) => (
+                        <button
+                          key={alt}
+                          type="button"
+                          onClick={() => handleApplySuggestionTerm(alt, false)}
+                          className="px-2.5 py-1 rounded-full text-xs font-medium bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200"
+                        >
+                          Try &ldquo;{alt}&rdquo;
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                <div>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setQuery("");
+                      setSelectedCategory("all");
+                      setNoCorrect(false);
+                    }}
+                    className="mt-1 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#f9d5a6]/30 hover:bg-[#f9d5a6]/60 text-[#381c09] border border-[#e5be8d]"
+                  >
+                    खोज रीसेट करें
+                  </button>
+                </div>
               </div>
-            </div>
-          )}
+            )}
+          </div>
 
           {/* View All in Library Footer */}
           {totalCount > 7 && (
-            <div className="p-2.5 bg-stone-50 border-t border-stone-200 text-center">
+            <div className="p-2.5 bg-stone-50 border-t border-stone-200 text-center shrink-0">
               <Link
                 href={`/bhajans?q=${encodeURIComponent(query.trim())}${
                   selectedCategory !== "all" ? `&categories=${selectedCategory}` : ""

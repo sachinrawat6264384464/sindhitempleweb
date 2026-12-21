@@ -3,6 +3,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { SITE_CONFIG, getCanonicalUrl } from "@/lib/config";
+import { getNavCategories } from "@/lib/content";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
@@ -42,11 +43,16 @@ export const metadata: Metadata = {
       },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const { categories, totalBhajans } = await getNavCategories().catch(() => ({
+    categories: [],
+    totalBhajans: 919,
+  }));
+
   return (
     <html lang="en" className="scroll-smooth">
       <head>
@@ -57,9 +63,9 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="flex flex-col min-h-screen bg-[#FBF9F5] text-stone-900 antialiased selection:bg-amber-200 selection:text-amber-950">
-        <Navbar />
-        <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-3 pb-8 sm:pt-4 sm:pb-10">
+      <body className="flex flex-col min-h-screen bg-[#FBF9F5] text-stone-900 antialiased selection:bg-amber-200 selection:text-amber-950 overflow-x-hidden">
+        <Navbar categories={categories} totalBhajans={totalBhajans} />
+        <main className="flex-1 max-w-7xl w-full min-w-0 mx-auto px-3 sm:px-6 lg:px-8 pt-3 pb-8 sm:pt-4 sm:pb-10">
           {children}
         </main>
         <Footer />

@@ -37,7 +37,7 @@ export default function HomeLyricsPreview({ bhajans }: HomeLyricsPreviewProps) {
   return (
     <section
       aria-labelledby="live-lyrics-heading"
-      className="bg-white rounded-3xl p-6 sm:p-10 border border-stone-200/90 shadow-sm space-y-6"
+      className="bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-8 lg:p-10 border border-stone-200/90 shadow-sm space-y-5 sm:space-y-6 overflow-hidden"
     >
       {/* Section Header */}
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-[#e5be8d]/40 pb-5">
@@ -85,7 +85,7 @@ export default function HomeLyricsPreview({ bhajans }: HomeLyricsPreviewProps) {
       </div>
 
       {/* Bhajan Selector Tabs / Pills */}
-      <div className="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-thin">
+      <div className="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-thin max-w-full">
         {bhajans.map((bhajan, idx) => {
           const isSelected = idx === selectedIndex;
           return (
@@ -115,17 +115,17 @@ export default function HomeLyricsPreview({ bhajans }: HomeLyricsPreviewProps) {
 
       {/* Selected Bhajan Lyrics Display Card */}
       {selectedBhajan && (
-        <div className="bg-[#FAF8F5] rounded-2xl p-6 sm:p-8 border border-[#e5be8d]/60 space-y-6">
+        <div className="bg-[#FAF8F5] rounded-2xl p-4 sm:p-8 border border-[#e5be8d]/60 space-y-5 sm:space-y-6">
           {/* Header of selected bhajan */}
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#e5be8d]/50 pb-4">
-            <div>
-              <span className="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-white border border-[#e5be8d] text-[#4a2a0d] inline-block mb-1.5">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#e5be8d]/50 pb-4">
+            <div className="min-w-0">
+              <span className="text-[11px] sm:text-xs font-semibold px-2.5 py-0.5 rounded-md bg-white border border-[#e5be8d] text-[#4a2a0d] inline-block mb-1.5">
                 {selectedBhajan.categoryId.replace("-", " ").toUpperCase()}
               </span>
-              <h3 className="font-serif text-2xl sm:text-3xl font-bold text-stone-900">
+              <h3 className="font-serif text-xl sm:text-3xl font-bold text-stone-900 break-words">
                 {selectedBhajan.title}
               </h3>
-              <p className="text-stone-600 text-sm italic">
+              <p className="text-stone-600 text-xs sm:text-sm italic break-words">
                 {selectedBhajan.romanTitle}
               </p>
             </div>

@@ -52,67 +52,69 @@ export async function getAutocompleteSuggestions(
 
   const phoneticPrefix = toSafePhoneticTerm(norm);
 
-  // 1. Direct Bhajan Title matches (prefix / substring)
-  const titleRows = await query<TitleSlugRow>(
-    `SELECT b.slug, b.title, b.roman_title, COALESCE(c.name, '') AS cat_name
-     FROM bhajans b
-     LEFT JOIN categories c ON c.id = b.category_id
-     WHERE ($1::text[] IS NULL OR cardinality($1::text[]) = 0 OR b.category_id = ANY($1::text[]))
-       AND (
-         lower(b.title) LIKE $2 || '%'
-         OR lower(b.roman_title) LIKE $2 || '%'
-         OR lower(b.title) LIKE '%' || $2 || '%'
-         OR lower(b.roman_title) LIKE '%' || $2 || '%'
+  // Run title, vocabulary, and validated popular queries in parallel for minimum latency
+  const [titleRows, vocabRows, popRows] = await Promise.all([
+    query<TitleSlugRow>(
+      `SELECT b.slug, b.title, b.roman_title, COALESCE(c.name, '') AS cat_name
+       FROM bhajans b
+       LEFT JOIN categories c ON c.id = b.category_id
+       WHERE ($1::text[] IS NULL OR cardinality($1::text[]) = 0 OR b.category_id = ANY($1::text[]))
+         AND (
+           lower(b.title) LIKE $2 || '%'
+           OR lower(b.roman_title) LIKE $2 || '%'
+           OR lower(b.title) LIKE '%' || $2 || '%'
+           OR lower(b.roman_title) LIKE '%' || $2 || '%'
+         )
+       ORDER BY
+         CASE
+           WHEN lower(b.roman_title) LIKE $2 || '%' OR lower(b.title) LIKE $2 || '%' THEN 0
+           ELSE 1
+         END,
+         b.overall_order ASC
+       LIMIT $3`,
+      [cats, norm, Math.min(5, limit)]
+    ),
+    query<VocabAcRow>(
+      `SELECT term, normalized_term, term_type, language, doc_freq, total_freq,
+              similarity(normalized_term, $1)::double precision AS sim,
+              (normalized_term LIKE $1 || '%') AS exact_prefix
+       FROM search_vocabulary
+       WHERE (
+         normalized_term LIKE $1 || '%'
+         OR (char_length($1) >= 3 AND normalized_term % $1)
+         OR ($2 <> '' AND phonetic_term LIKE $2 || '%')
        )
-     ORDER BY
-       CASE
-         WHEN lower(b.roman_title) LIKE $2 || '%' OR lower(b.title) LIKE $2 || '%' THEN 0
-         ELSE 1
-       END,
-       b.overall_order ASC
-     LIMIT $3`,
-    [cats, norm, Math.min(5, limit)]
-  );
-
-  // 2. Database Vocabulary prefix + phrase + fuzzy matches
-  const vocabRows = await query<VocabAcRow>(
-    `SELECT term, normalized_term, term_type, language, doc_freq, total_freq,
-            similarity(normalized_term, $1)::double precision AS sim,
-            (normalized_term LIKE $1 || '%') AS exact_prefix
-     FROM search_vocabulary
-     WHERE (
-       normalized_term LIKE $1 || '%'
-       OR (char_length($1) >= 3 AND normalized_term % $1)
-       OR ($2 <> '' AND phonetic_term LIKE $2 || '%')
-     )
-     ORDER BY
-       (normalized_term LIKE $1 || '%') DESC,
-       CASE term_type
-         WHEN 'category' THEN 4
-         WHEN 'title' THEN 3
-         WHEN 'phrase' THEN 2
-         WHEN 'tag' THEN 1
-         ELSE 0
-       END DESC,
-       doc_freq DESC,
-       similarity(normalized_term, $1) DESC
-     LIMIT $3`,
-    [norm, phoneticPrefix, limit * 2]
-  );
-
-  // 3. Validated popular searches matching prefix (where previous search had > 0 results)
-  const popRows = await query<{ normalized_query: string; hits: number }>(
-    `SELECT normalized_query, COUNT(*)::int AS hits
-     FROM search_analytics
-     WHERE had_zero_results = false
-       AND result_count > 0
-       AND normalized_query LIKE $1 || '%'
-     GROUP BY normalized_query
-     HAVING COUNT(*) >= 1
-     ORDER BY COUNT(*) DESC
-     LIMIT 3`,
-    [norm]
-  );
+       ORDER BY
+         (normalized_term LIKE $1 || '%') DESC,
+         CASE term_type
+           WHEN 'category' THEN 4
+           WHEN 'title' THEN 3
+           WHEN 'phrase' THEN 2
+           WHEN 'tag' THEN 1
+           ELSE 0
+         END DESC,
+         doc_freq DESC,
+         similarity(normalized_term, $1) DESC
+       LIMIT $3`,
+      [norm, phoneticPrefix, limit * 2]
+    ),
+    // Only surface popular queries that are >= 3 searches AND backed by actual vocabulary
+    query<{ normalized_query: string; hits: number }>(
+      `SELECT sa.normalized_query, COUNT(*)::int AS hits
+       FROM search_analytics sa
+       WHERE sa.had_zero_results = false
+         AND sa.result_count > 0
+         AND sa.normalized_query LIKE $1 || '%'
+         AND EXISTS (
+           SELECT 1 FROM search_vocabulary sv WHERE sv.normalized_term = sa.normalized_query
+         )
+       GROUP BY sa.normalized_query
+       HAVING COUNT(*) >= 3
+       ORDER BY COUNT(*) DESC
+       LIMIT 2`,
+      [norm]
+    ),
+  ]);
 
   const seen = new Set<string>();
   const suggestions: AutocompleteSuggestion[] = [];

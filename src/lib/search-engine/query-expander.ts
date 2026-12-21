@@ -1,4 +1,5 @@
 import { query } from "@/lib/db";
+import { getSearchCacheVersion } from "./cache";
 import { normalizeLexicalText, toSafePhoneticTerm } from "./normalizer";
 import type { QueryExpansion, QueryUnderstanding } from "./types";
 
@@ -10,6 +11,34 @@ type SynonymRow = {
 
 const MAX_EXPANSIONS_PER_TERM = 4;
 const MAX_TOTAL_SEARCH_TOKENS = 18;
+
+declare global {
+  // eslint-disable-next-line no-var
+  var __activeSynonymsCache:
+    | { rows: SynonymRow[]; version: number; expiresAt: number }
+    | undefined;
+}
+
+async function getActiveSynonyms(): Promise<SynonymRow[]> {
+  const version = getSearchCacheVersion();
+  const now = Date.now();
+  const existing = globalThis.__activeSynonymsCache;
+  if (existing && existing.version === version && now < existing.expiresAt) {
+    return existing.rows;
+  }
+
+  const rows = await query<SynonymRow>(
+    `SELECT group_key, normalized_term, synonyms
+     FROM search_synonyms
+     WHERE enabled = true`
+  );
+  globalThis.__activeSynonymsCache = {
+    rows,
+    version,
+    expiresAt: now + 120_000,
+  };
+  return rows;
+}
 
 /**
  * Phase 9: Query Expansion Engine.
@@ -30,16 +59,12 @@ export async function expandQueryTerms(
     };
   }
 
-  const rows = await query<SynonymRow>(
-    `SELECT group_key, normalized_term, synonyms
-     FROM search_synonyms
-     WHERE enabled = true
-       AND (
-         normalized_term = ANY($1::text[])
-         OR synonyms && $1::text[]
-       )
-     LIMIT 30`,
-    [baseTokens]
+  const allRows = await getActiveSynonyms();
+  const baseSet = new Set(baseTokens);
+  const rows = allRows.filter(
+    (r) =>
+      baseSet.has(r.normalized_term) ||
+      (r.synonyms || []).some((s) => baseSet.has(normalizeLexicalText(s)))
   );
 
   const approvedSynonyms: QueryExpansion["approvedSynonyms"] = [];

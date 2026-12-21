@@ -1,4 +1,5 @@
 import { query } from "@/lib/db";
+import { getSearchCacheVersion } from "./cache";
 import { damerauLevenshteinDistance, editSimilarity, ngramJaccardSimilarity } from "./fuzzy";
 import { DEVOTIONAL_STOP_WORDS, toSafePhoneticTerm } from "./normalizer";
 import type {
@@ -7,6 +8,50 @@ import type {
   SpellCorrectionResult,
   TokenCorrection,
 } from "./types";
+
+interface KnownTermsCache {
+  terms: Set<string>;
+  version: number;
+  expiresAt: number;
+}
+
+declare global {
+  // eslint-disable-next-line no-var
+  var __knownVocabTermsCache: KnownTermsCache | undefined;
+}
+
+async function getKnownVocabularyTermsSet(): Promise<Set<string>> {
+  const version = getSearchCacheVersion();
+  const now = Date.now();
+  const existing = globalThis.__knownVocabTermsCache;
+  if (existing && existing.version === version && now < existing.expiresAt) {
+    return existing.terms;
+  }
+
+  const [vocabRows, synRows] = await Promise.all([
+    query<{ normalized_term: string }>(
+      `SELECT DISTINCT normalized_term
+       FROM search_vocabulary
+       WHERE term_type IN ('word', 'category', 'tag')`
+    ),
+    query<{ term: string }>(
+      `SELECT DISTINCT lower(t) AS term
+       FROM search_synonyms, UNNEST(ARRAY[normalized_term] || synonyms) AS t
+       WHERE enabled = true`
+    ),
+  ]);
+
+  const set = new Set<string>();
+  for (const r of vocabRows) set.add(r.normalized_term);
+  for (const r of synRows) set.add(r.term);
+
+  globalThis.__knownVocabTermsCache = {
+    terms: set,
+    version,
+    expiresAt: now + 300_000, // 5 min TTL, invalidated on cache version bump
+  };
+  return set;
+}
 
 export interface SpellCheckerConfig {
   highConfidenceThreshold: number;
@@ -72,32 +117,8 @@ export async function correctSpellingWithVocab(
     };
   }
 
-  // 1. Check which query tokens already exist verbatim in search_vocabulary OR active approved aliases (search_synonyms)
-  const [exactRes, synExactRes] = await Promise.all([
-    query<{
-      normalized_term: string;
-      is_protected: boolean;
-      doc_freq: number;
-    }>(
-      `SELECT normalized_term, bool_or(is_protected) AS is_protected, MAX(doc_freq)::int AS doc_freq
-       FROM search_vocabulary
-       WHERE normalized_term = ANY($1::text[])
-         AND term_type IN ('word', 'category', 'tag')
-       GROUP BY normalized_term`,
-      [tokens]
-    ),
-    query<{ term: string }>(
-      `SELECT DISTINCT t AS term
-       FROM search_synonyms, UNNEST(ARRAY[normalized_term] || synonyms) AS t
-       WHERE enabled = true AND lower(t) = ANY($1::text[])`,
-      [tokens]
-    ),
-  ]);
-
-  const exactSet = new Set<string>([
-    ...exactRes.map((r) => r.normalized_term),
-    ...synExactRes.map((r) => r.term.toLowerCase()),
-  ]);
+  // 1. Check which query tokens already exist verbatim in search_vocabulary OR active approved aliases (in-memory cached O(1) lookup)
+  const exactSet = await getKnownVocabularyTermsSet();
 
   const correctedTokens: string[] = [];
   const tokenCorrections: TokenCorrection[] = [];

@@ -52,10 +52,15 @@ export async function buildSearchSuggestions(
       : Promise.resolve([]),
 
     query<{ normalized_query: string; cnt: number }>(
-      `SELECT normalized_query, COUNT(*)::int AS cnt
-       FROM search_analytics
-       WHERE had_zero_results = false AND result_count > 0
-       GROUP BY normalized_query
+      `SELECT sa.normalized_query, COUNT(*)::int AS cnt
+       FROM search_analytics sa
+       WHERE sa.had_zero_results = false
+         AND sa.result_count > 0
+         AND EXISTS (
+           SELECT 1 FROM search_vocabulary sv WHERE sv.normalized_term = sa.normalized_query
+         )
+       GROUP BY sa.normalized_query
+       HAVING COUNT(*) >= 3
        ORDER BY COUNT(*) DESC
        LIMIT 5`
     ),

@@ -1,37 +1,73 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Menu, X, Instagram, Youtube } from "lucide-react";
+import { Menu, X, Instagram, Youtube, ChevronDown, Music2 } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/config";
+import type { NavCategoryItem } from "@/lib/content";
 
-const navLinks = [
-  { href: "/", label: "Home" },
-  { href: "/bhajans", label: "Bhajan Library (921)" },
-  { href: "/categories/raag-bhairav", label: "Raag Bhairav" },
-  { href: "/categories/raag-raamkali", label: "Raag Raamkali" },
-  { href: "/categories/raag-prabhaati", label: "Raag Prabhaati" },
-  { href: "/categories/raag-aasaa", label: "Raag Aasaa" },
-  { href: "/about", label: "About" },
-];
+interface NavbarProps {
+  categories?: NavCategoryItem[];
+  totalBhajans?: number;
+}
 
-export default function Navbar() {
+export default function Navbar({ categories = [], totalBhajans = 919 }: NavbarProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [raagDropdownOpen, setRaagDropdownOpen] = useState(false);
+  const [mobileRaagsOpen, setMobileRaagsOpen] = useState(false);
+  const dropdownRef = useRef<HTMLDivElement>(null);
   const pathname = usePathname();
+
+  const countLabel = totalBhajans > 0 ? totalBhajans : 919;
+  const libraryLabel = `Bhajan Library (${countLabel})`;
+  const raagLabel = `Raag (${categories.length || 25})`;
+
+  useEffect(() => {
+    function handleOutsideClick(e: MouseEvent) {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
+        setRaagDropdownOpen(false);
+      }
+    }
+    function handleEsc(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        setRaagDropdownOpen(false);
+      }
+    }
+    document.addEventListener("mousedown", handleOutsideClick);
+    document.addEventListener("keydown", handleEsc);
+    return () => {
+      document.removeEventListener("mousedown", handleOutsideClick);
+      document.removeEventListener("keydown", handleEsc);
+    };
+  }, []);
+
+  // Close menus on route change
+  useEffect(() => {
+    setRaagDropdownOpen(false);
+    setMobileMenuOpen(false);
+  }, [pathname]);
+
+  const isCategoryRoute = pathname.startsWith("/categories/");
+  const navItemClass = (active: boolean) =>
+    `px-3 py-1.5 rounded-lg text-sm font-medium transition-colors whitespace-nowrap ${
+      active
+        ? "bg-[#f9d5a6]/60 text-stone-900 font-semibold border border-[#e5be8d]"
+        : "text-stone-700 hover:text-stone-900 hover:bg-[#f9d5a6]/20"
+    }`;
 
   return (
     <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#f9d5a6]/70 shadow-xs transition-shadow">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo & Brand */}
           <Link
             href="/"
-            className="flex items-center gap-3 text-stone-900 group py-1"
+            className="flex items-center gap-2.5 sm:gap-3 text-stone-900 group py-1 min-w-0"
             aria-label={`${SITE_CONFIG.name} Home`}
           >
-            <div className="relative w-10 h-10 sm:w-11 sm:h-11 shrink-0 rounded-full overflow-hidden border border-[#e5be8d] shadow-xs group-hover:scale-105 transition-transform bg-[#f9d5a6]/30">
+            <div className="relative w-9 h-9 sm:w-11 sm:h-11 shrink-0 rounded-full overflow-hidden border border-[#e5be8d] shadow-xs group-hover:scale-105 transition-transform bg-[#f9d5a6]/30">
               <Image
                 src="/image.png"
                 alt="Amrapur Darbar Logo"
@@ -41,42 +77,114 @@ export default function Navbar() {
                 priority
               />
             </div>
-            <div className="flex flex-col">
-              <span className="font-serif text-lg sm:text-xl font-bold tracking-tight text-stone-900 group-hover:text-amber-800 transition-colors block leading-tight">
+            <div className="flex flex-col min-w-0">
+              <span className="font-serif text-base sm:text-xl font-bold tracking-tight text-stone-900 group-hover:text-amber-800 transition-colors block leading-tight truncate">
                 सिंधी भजन
               </span>
-              <span className="text-[11px] sm:text-xs text-amber-900/90 font-medium tracking-wide">
+              <span className="text-[10px] sm:text-xs text-amber-900/90 font-medium tracking-wide truncate">
                 Shri Amarapur Vaani
               </span>
             </div>
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-1" aria-label="Main Navigation">
-            {navLinks.map((link) => {
-              const isActive =
-                link.href === "/"
-                  ? pathname === "/"
-                  : pathname === link.href || pathname.startsWith(link.href + "/");
-              return (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${
-                    isActive
-                      ? "bg-[#f9d5a6]/60 text-stone-900 font-semibold border border-[#e5be8d]"
-                      : "text-stone-700 hover:text-stone-900 hover:bg-[#f9d5a6]/20"
+          <nav className="hidden lg:flex items-center gap-1.5" aria-label="Main Navigation">
+            <Link href="/" className={navItemClass(pathname === "/")}>
+              Home
+            </Link>
+
+            <Link
+              href="/bhajans"
+              className={navItemClass(
+                pathname === "/bhajans" || pathname.startsWith("/bhajans/")
+              )}
+            >
+              {libraryLabel}
+            </Link>
+
+            {/* Single Unified "Raag" Dropdown containing all 25 Raags */}
+            <div className="relative" ref={dropdownRef}>
+              <button
+                type="button"
+                onClick={() => setRaagDropdownOpen((o) => !o)}
+                aria-expanded={raagDropdownOpen}
+                aria-haspopup="menu"
+                className={`inline-flex items-center gap-1.5 ${navItemClass(isCategoryRoute)}`}
+              >
+                <Music2 className="w-3.5 h-3.5 text-[#8a4b12]" aria-hidden="true" />
+                <span>{raagLabel}</span>
+                <ChevronDown
+                  className={`w-4 h-4 transition-transform ${
+                    raagDropdownOpen ? "rotate-180" : ""
                   }`}
+                  aria-hidden="true"
+                />
+              </button>
+
+              {raagDropdownOpen && (
+                <div
+                  role="menu"
+                  aria-label="All Classical Raags"
+                  className="absolute left-1/2 -translate-x-1/2 top-full mt-2 w-[560px] max-w-[92vw] bg-white rounded-2xl border border-[#e5be8d] shadow-2xl p-3 z-50"
                 >
-                  {link.label}
-                </Link>
-              );
-            })}
+                  <div className="px-2 pb-2 mb-2 border-b border-stone-100 flex items-center justify-between text-xs">
+                    <span className="font-bold text-[#3b1e06]">
+                      सभी {categories.length} शास्त्रीय राग (All Classical Raags)
+                    </span>
+                    <Link
+                      href="/bhajans"
+                      onClick={() => setRaagDropdownOpen(false)}
+                      className="text-[#8a4b12] hover:underline font-semibold"
+                    >
+                      View all →
+                    </Link>
+                  </div>
+                  <div className="grid grid-cols-2 gap-1.5 max-h-[65vh] overflow-y-auto pr-1">
+                    {categories.map((cat) => {
+                      const active = pathname === `/categories/${cat.slug}`;
+                      return (
+                        <Link
+                          key={cat.id}
+                          href={`/categories/${cat.slug}`}
+                          role="menuitem"
+                          onClick={() => setRaagDropdownOpen(false)}
+                          className={`flex items-center justify-between px-3 py-2 rounded-xl text-xs transition-colors border ${
+                            active
+                              ? "bg-[#f9d5a6]/55 border-[#e5be8d] text-[#381c09] font-bold"
+                              : "border-transparent hover:bg-[#f9d5a6]/25 hover:border-[#e5be8d]/50 text-stone-800"
+                          }`}
+                        >
+                          <div className="min-w-0">
+                            <div className="font-serif font-bold text-sm truncate">
+                              {cat.name}
+                            </div>
+                            <div className="text-[11px] text-stone-500 truncate">
+                              {cat.romanName}
+                            </div>
+                          </div>
+                          {cat.bhajanCount > 0 && (
+                            <span className="ml-2 shrink-0 px-1.5 py-0.5 rounded-md bg-stone-100 text-stone-600 text-[10px] font-semibold">
+                              {cat.bhajanCount}
+                            </span>
+                          )}
+                        </Link>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+            </div>
+
+            <Link
+              href="/about"
+              className={navItemClass(pathname === "/about")}
+            >
+              About
+            </Link>
           </nav>
 
-          {/* Social Links, Search CTA & Mobile Menu Toggle */}
-          <div className="flex items-center gap-2">
-            {/* Social Media Links */}
+          {/* Social Links & Mobile Menu Toggle */}
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             <div className="hidden sm:flex items-center gap-1.5 border-r border-[#e5be8d]/60 pr-2 mr-1">
               <a
                 href={SITE_CONFIG.socialLinks.instagram}
@@ -119,39 +227,107 @@ export default function Navbar() {
 
       {/* Mobile Menu Drawer */}
       {mobileMenuOpen && (
-        <div className="lg:hidden border-t border-[#f9d5a6]/70 bg-white/98 px-4 pt-3 pb-6 shadow-xl animate-fadeIn">
+        <div className="lg:hidden border-t border-[#f9d5a6]/70 bg-white px-4 pt-3 pb-5 shadow-xl max-h-[82vh] overflow-y-auto">
           <nav className="flex flex-col gap-1.5" aria-label="Mobile Navigation">
-            {navLinks.map((link) => {
-              const isActive =
-                link.href === "/"
-                  ? pathname === "/"
-                  : pathname === link.href || pathname.startsWith(link.href + "/");
-              return (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className={`px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
-                    isActive
-                      ? "bg-[#f9d5a6]/60 text-stone-900 font-semibold border border-[#e5be8d]"
-                      : "text-stone-700 hover:bg-[#f9d5a6]/20"
+            <Link
+              href="/"
+              onClick={() => setMobileMenuOpen(false)}
+              className={`px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
+                pathname === "/"
+                  ? "bg-[#f9d5a6]/60 text-stone-900 font-semibold border border-[#e5be8d]"
+                  : "text-stone-700 hover:bg-[#f9d5a6]/20"
+              }`}
+            >
+              Home
+            </Link>
+
+            <Link
+              href="/bhajans"
+              onClick={() => setMobileMenuOpen(false)}
+              className={`px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
+                pathname === "/bhajans" || pathname.startsWith("/bhajans/")
+                  ? "bg-[#f9d5a6]/60 text-stone-900 font-semibold border border-[#e5be8d]"
+                  : "text-stone-700 hover:bg-[#f9d5a6]/20"
+              }`}
+            >
+              {libraryLabel}
+            </Link>
+
+            {/* Mobile Raag Dropdown Accordion */}
+            <div className="rounded-lg border border-[#e5be8d]/50 overflow-hidden bg-[#FAF8F5]">
+              <button
+                type="button"
+                onClick={() => setMobileRaagsOpen((o) => !o)}
+                aria-expanded={mobileRaagsOpen}
+                className={`w-full flex items-center justify-between px-3 py-2.5 text-sm font-semibold transition-colors ${
+                  isCategoryRoute
+                    ? "bg-[#f9d5a6]/50 text-[#381c09]"
+                    : "text-stone-800 hover:bg-[#f9d5a6]/20"
+                }`}
+              >
+                <span className="inline-flex items-center gap-2">
+                  <Music2 className="w-4 h-4 text-[#8a4b12]" aria-hidden="true" />
+                  <span>{raagLabel}</span>
+                </span>
+                <ChevronDown
+                  className={`w-4 h-4 transition-transform ${
+                    mobileRaagsOpen ? "rotate-180" : ""
                   }`}
-                >
-                  {link.label}
-                </Link>
-              );
-            })}
+                />
+              </button>
+
+              {mobileRaagsOpen && (
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-1 p-2 border-t border-[#e5be8d]/40 max-h-64 overflow-y-auto bg-white">
+                  {categories.map((cat) => {
+                    const active = pathname === `/categories/${cat.slug}`;
+                    return (
+                      <Link
+                        key={cat.id}
+                        href={`/categories/${cat.slug}`}
+                        onClick={() => setMobileMenuOpen(false)}
+                        className={`flex items-center justify-between px-2.5 py-2 rounded-lg text-xs transition-colors ${
+                          active
+                            ? "bg-[#f9d5a6]/55 text-[#381c09] font-bold"
+                            : "text-stone-700 hover:bg-[#f9d5a6]/20"
+                        }`}
+                      >
+                        <span className="truncate font-medium">
+                          {cat.name} ({cat.romanName})
+                        </span>
+                        {cat.bhajanCount > 0 && (
+                          <span className="ml-2 text-[10px] text-stone-500 shrink-0">
+                            {cat.bhajanCount}
+                          </span>
+                        )}
+                      </Link>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+
+            <Link
+              href="/about"
+              onClick={() => setMobileMenuOpen(false)}
+              className={`px-3 py-2.5 rounded-lg text-sm font-medium transition-colors ${
+                pathname === "/about"
+                  ? "bg-[#f9d5a6]/60 text-stone-900 font-semibold border border-[#e5be8d]"
+                  : "text-stone-700 hover:bg-[#f9d5a6]/20"
+              }`}
+            >
+              About
+            </Link>
           </nav>
 
           {/* Social Links inside Mobile Drawer */}
-          <div className="mt-4 pt-3 border-t border-[#e5be8d]/60 flex items-center justify-between">
+          <div className="mt-4 pt-3 border-t border-[#e5be8d]/60 flex items-center justify-between gap-2 flex-wrap">
             <span className="text-xs font-medium text-stone-600">Amrapur Darbar Social:</span>
             <div className="flex items-center gap-2">
               <a
                 href={SITE_CONFIG.socialLinks.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-1.5 px-2.5 py-1 text-xs rounded-md bg-[#f9d5a6]/30 text-stone-800 hover:bg-[#f9d5a6]/60 border border-[#e5be8d]"
+                className="flex items-center gap-1.5 px-2.5 py-1.5 text-xs rounded-md bg-[#f9d5a6]/30 text-stone-800 hover:bg-[#f9d5a6]/60 border border-[#e5be8d]"
               >
                 <Instagram className="w-3.5 h-3.5 text-pink-600" />
                 <span>Instagram</span>
@@ -160,7 +336,7 @@ export default function Navbar() {
                 href={SITE_CONFIG.socialLinks.youtube}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-1.5 px-2.5 py-1 text-xs rounded-md bg-[#f9d5a6]/30 text-stone-800 hover:bg-[#f9d5a6]/60 border border-[#e5be8d]"
+                className="flex items-center gap-1.5 px-2.5 py-1.5 text-xs rounded-md bg-[#f9d5a6]/30 text-stone-800 hover:bg-[#f9d5a6]/60 border border-[#e5be8d]"
               >
                 <Youtube className="w-3.5 h-3.5 text-red-600" />
                 <span>YouTube</span>

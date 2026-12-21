@@ -90,18 +90,23 @@ interface BhajanCache {
   expiresAt: number;
 }
 
-let cachedCategories: { data: Category[]; expiresAt: number } | null = null;
+export interface NavCategoryItem {
+  id: string;
+  slug: string;
+  name: string;
+  romanName: string;
+  bhajanCount: number;
+}
+
+let cachedCategories: { data: Category[]; nav: NavCategoryItem[]; totalBhajans: number; expiresAt: number } | null = null;
 let cachedBhajans: BhajanCache | null = null;
-let inflightCategories: Promise<Category[]> | null = null;
+let inflightCategories: Promise<{ data: Category[]; nav: NavCategoryItem[]; totalBhajans: number }> | null = null;
 let inflightBhajans: Promise<BhajanCache> | null = null;
 
-/**
- * Fetch all categories from Neon PostgreSQL ordered by display_order.
- */
-export async function getAllCategories(): Promise<Category[]> {
+async function loadCategoryStore() {
   const now = Date.now();
   if (cachedCategories && cachedCategories.expiresAt > now) {
-    return cachedCategories.data;
+    return cachedCategories;
   }
   if (!inflightCategories) {
     inflightCategories = query<CategoryRow & Record<string, unknown>>(
@@ -111,9 +116,18 @@ export async function getAllCategories(): Promise<Category[]> {
     )
       .then((rows) => {
         const data = rows.map(mapCategoryRow);
-        cachedCategories = { data, expiresAt: Date.now() + CACHE_TTL_MS };
+        const nav = rows.map((r) => ({
+          id: r.id,
+          slug: r.slug,
+          name: r.name,
+          romanName: r.roman_name,
+          bhajanCount: r.bhajan_count ?? 0,
+        }));
+        const totalBhajans = nav.reduce((sum, item) => sum + item.bhajanCount, 0);
+        const store = { data, nav, totalBhajans, expiresAt: Date.now() + CACHE_TTL_MS };
+        cachedCategories = store;
         inflightCategories = null;
-        return data;
+        return store;
       })
       .catch((err) => {
         inflightCategories = null;
@@ -121,6 +135,25 @@ export async function getAllCategories(): Promise<Category[]> {
       });
   }
   return inflightCategories;
+}
+
+/**
+ * Fetch all categories from Neon PostgreSQL ordered by display_order.
+ */
+export async function getAllCategories(): Promise<Category[]> {
+  const store = await loadCategoryStore();
+  return store.data;
+}
+
+/**
+ * Fetch lightweight Raag categories + total bhajan count for navigation dropdowns.
+ */
+export async function getNavCategories(): Promise<{
+  categories: NavCategoryItem[];
+  totalBhajans: number;
+}> {
+  const store = await loadCategoryStore();
+  return { categories: store.nav, totalBhajans: store.totalBhajans };
 }
 
 async function loadAllBhajanData(): Promise<BhajanCache> {
