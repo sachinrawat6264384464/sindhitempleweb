@@ -37,6 +37,7 @@ export interface SearchIndexItem {
   title: string;
   romanTitle: string;
   firstLine: string;
+  alternateSpellings?: string[];
   pageNumber?: number | null;
   pageLabel?: string;
   bhajanNumber?: number | null;
@@ -138,7 +139,7 @@ export default function HeroBhajanSearch({
       pageNumber: b.pageNumber ?? null,
       pageLabel: b.pageLabel || "",
       bhajanNumber: b.bhajanNumber ?? null,
-      alternateSpellings: [],
+      alternateSpellings: b.alternateSpellings || [],
       tags: b.tags || [],
       normalizedLyricsSnippet: `${b.lyrics || ""} ${b.romanLyrics || ""}`.slice(0, 400),
       fullLyricsText: b.lyrics || "",

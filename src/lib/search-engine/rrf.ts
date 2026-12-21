@@ -7,6 +7,7 @@
 export interface RrfWeights {
   exact: number;
   phrase: number;
+  coverage: number;
   fts: number;
   bm25: number;
   prefix: number;
@@ -20,6 +21,7 @@ export const DEFAULT_RRF_K = 60;
 export const DEFAULT_RRF_WEIGHTS: RrfWeights = {
   exact: 3.0,
   phrase: 2.2,
+  coverage: 2.8,
   fts: 1.6,
   bm25: 1.5,
   prefix: 1.1,

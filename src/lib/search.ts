@@ -329,7 +329,7 @@ function getPrepared(record: SearchRecord): PreparedRecord {
   const normAliases = (record.alternateSpellings || []).map((a) => normalizeSearchText(a));
   const specificTags = (record.tags || []).filter((t) => !BOILERPLATE_TAGS.has(t));
   const normTags = specificTags.map((t) => normalizeSearchText(t));
-  const fullLyrics = `${record.fullLyricsText || ""} ${record.fullRomanLyricsText || ""} ${record.normalizedLyricsSnippet || ""}`;
+  const fullLyrics = `${record.fullLyricsText || ""} ${record.fullRomanLyricsText || ""} ${record.normalizedLyricsSnippet || ""} ${normAliases.join(" ")}`;
   const normFullLyrics = normalizeSearchText(fullLyrics);
 
   const pTitle = normalizePhonetic(record.title);
@@ -454,33 +454,45 @@ export function filterAndRankBhajans(
         score += 150;
       }
 
-      // Direct token matches
+      // Direct token matches (avoid raw substring collisions on short <=3-char particles like "tu" in "satguru")
+      let matchedDistinctCount = 0;
+      let matchedContentCount = 0;
       for (const token of queryTokens) {
-        if (p.normTitle.includes(token) || p.normRomanTitle.includes(token)) score += 60;
-        if (p.normFirstLine.includes(token)) score += 40;
-        if (p.normAliases.some((a) => a.includes(token))) score += 30;
-        if (p.normFullLyrics.includes(token)) score += 20;
+        let matched = false;
+        if (token.length >= 4) {
+          if (p.normTitle.includes(token) || p.normRomanTitle.includes(token)) { score += 60; matched = true; }
+          if (p.normFirstLine.includes(token)) { score += 40; matched = true; }
+          if (p.normAliases.some((a) => a.includes(token))) { score += 45; matched = true; }
+          if (p.normFullLyrics.includes(token)) { score += 20; matched = true; }
+        } else {
+          const pTok = normalizePhonetic(token);
+          if (pTok && p.allPhoneticWordSet.has(pTok)) { score += 25; matched = true; }
+        }
+        if (matched) {
+          matchedDistinctCount += 1;
+          if (token.length >= 4) matchedContentCount += 1;
+        }
       }
 
       for (const pToken of phoneticTokens) {
         let tokenMatched = false;
         // Exact whole-word bonus so "ram" ranks above "vishraam"
         if (p.allPhoneticWordSet.has(pToken)) {
-          score += 45;
+          score += pToken.length >= 4 ? 55 : 20;
           tokenMatched = true;
         }
-        if (p.pTitle.includes(pToken) && (pToken.length >= 3 || p.allPhoneticWordSet.has(pToken))) {
+        if (pToken.length >= 4 && p.pTitle.includes(pToken)) {
           score += 60;
           tokenMatched = true;
-        } else if (p.pRomanTitle.includes(pToken) && (pToken.length >= 3 || p.allPhoneticWordSet.has(pToken))) {
+        } else if (pToken.length >= 4 && p.pRomanTitle.includes(pToken)) {
           score += 60;
           tokenMatched = true;
         }
-        if (p.pFirstLine.includes(pToken) && (pToken.length >= 3 || p.allPhoneticWordSet.has(pToken))) {
+        if (pToken.length >= 4 && p.pFirstLine.includes(pToken)) {
           score += 40;
           tokenMatched = true;
         }
-        if (pToken.length >= 3 && p.pLyrics.includes(pToken)) {
+        if (pToken.length >= 4 && p.pLyrics.includes(pToken)) {
           score += 20;
           tokenMatched = true;
         }
@@ -490,20 +502,33 @@ export function filterAndRankBhajans(
           const skel = toPhoneticSkeletonToken(pToken);
           const broad = toBroadPronunciationKey(pToken);
           if (skel.length >= 2 && p.allSkeletonWords.has(skel)) {
-            score += 15;
+            score += 18;
             tokenMatched = true;
           } else if (broad.length >= 2 && p.allBroadPronWords.has(broad)) {
             // Dialect / same-pronunciation variants (b<->v, y<->j, r<->d, aao<->aavo)
-            score += 10;
+            score += 12;
             tokenMatched = true;
           } else if (pToken.length >= 5) {
             for (const cand of p.allPhoneticWords) {
               if (cand.length >= 4 && isWithinEditDistance1(pToken, cand)) {
-                score += 8;
+                score += 10;
+                tokenMatched = true;
                 break;
               }
             }
           }
+          if (tokenMatched && pToken.length >= 4) {
+            matchedContentCount += 1;
+          }
+        }
+      }
+
+      if (queryTokens.length >= 2) {
+        score += matchedDistinctCount * matchedDistinctCount * 220 + matchedContentCount * 350;
+        const hasContentQueryTokens = queryTokens.some((t) => t.length >= 4);
+        // Prevent single short particle ("tu", "ka", "me") from flooding multi-word queries
+        if (hasContentQueryTokens && matchedContentCount === 0 && score < 120) {
+          score = 0;
         }
       }
 
@@ -540,7 +565,7 @@ export function findMatchingSnippet(record: SearchRecord, query: string): string
   const pQuery = normalizePhonetic(query);
   const spacelessPQuery = pQuery.replace(/\s+/g, "");
 
-  const combined = `${record.fullLyricsText || ""}\n${record.fullRomanLyricsText || ""}\n${record.firstLine || ""}`;
+  const combined = `${record.fullLyricsText || ""}\n${record.fullRomanLyricsText || ""}\n${record.firstLine || ""}\n${(record.alternateSpellings || []).join("\n")}`;
   const lines = combined.split(/[\n\r]+/);
 
   for (const line of lines) {

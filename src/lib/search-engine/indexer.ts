@@ -91,7 +91,7 @@ function extractPreparedFields(row: BhajanIndexRow) {
 
   const normalizedTitle = normalizeLexicalText(`${row.title} ${row.roman_title}`);
   const normalizedBody = normalizeLexicalText(
-    `${row.first_line} ${row.full_lyrics_text} ${row.full_roman_lyrics_text} ${row.cat_name || ""} ${row.cat_roman_name || ""}`
+    `${row.first_line} ${altSpellings.join(" ")} ${row.full_lyrics_text} ${row.full_roman_lyrics_text} ${row.cat_name || ""} ${row.cat_roman_name || ""}`
   );
   const combinedNormText = `${normalizedTitle} ${normalizedBody}`.trim();
 

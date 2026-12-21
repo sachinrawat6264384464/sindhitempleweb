@@ -57,6 +57,7 @@ for (const b of books) {
       title: data.title,
       romanTitle: data.romanTitle,
       firstLine: data.firstLine || "",
+      alternateSpellings: Array.isArray(data.alternateSpellings) ? data.alternateSpellings : [],
       lyrics: lText,
       romanLyrics: rText,
       tags: data.tags || [],

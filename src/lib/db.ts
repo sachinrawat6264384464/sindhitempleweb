@@ -84,7 +84,7 @@ declare global {
 
 export function getPool(): Pool {
   if (!globalThis.__neonPool) {
-    globalThis.__neonPool = new Pool({
+    const pool = new Pool({
       connectionString: getPooledDatabaseUrl(),
       max: 10,
       idleTimeoutMillis: 30000,
@@ -92,6 +92,11 @@ export function getPool(): Pool {
       keepAlive: true,
       keepAliveInitialDelayMillis: 10000,
     });
+    // Prevent idle Neon serverless TLS disconnects (ECONNRESET) from crashing the Node process
+    pool.on("error", (err) => {
+      console.error("[neon-pool] idle client error:", err.message);
+    });
+    globalThis.__neonPool = pool;
   }
   return globalThis.__neonPool;
 }

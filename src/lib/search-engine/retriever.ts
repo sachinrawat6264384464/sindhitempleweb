@@ -213,6 +213,11 @@ export async function retrieveAndRankBhajans(
     ? understanding.importantTokens
     : tokenizeNormalized(effectiveQueryNorm);
   const ftsAndStr = buildAndTsQueryString(importantTokens);
+  const contentTokens = importantTokens.filter((t) => Array.from(t).length >= 4);
+  const ftsContentOrStr = buildOrTsQueryString(
+    contentTokens.length > 0 ? contentTokens : importantTokens,
+    false
+  );
   const ftsOrStr = buildOrTsQueryString(importantTokens, false);
   const prefixTsStr = buildOrTsQueryString(understanding.prefixTokens, true);
   const synonymTsStr = buildOrTsQueryString(expansion.expandedTokens, false);
@@ -220,11 +225,11 @@ export async function retrieveAndRankBhajans(
     understanding.exactPhrases[0] || (importantTokens.length >= 2 ? effectiveQueryNorm : "");
   const phoneticString = expansion.phoneticVariants.join(" ");
 
-  const CANDIDATE_CAP = 80;
+  const CANDIDATE_CAP = 100;
 
   const rows = await query<SqlRetrievedRow>(
     `WITH filtered_bhajans AS (
-       SELECT id, title, roman_title, first_line, search_vector, phonetic_text
+       SELECT id, title, roman_title, first_line, search_vector, search_normalized_text, phonetic_text
        FROM bhajans
        WHERE ($8::text[] IS NULL OR cardinality($8::text[]) = 0 OR category_id = ANY($8::text[]))
          AND ($9::text IS NULL OR book_id = $9)
@@ -237,21 +242,32 @@ export async function retrieveAndRankBhajans(
          )
      ),
      candidate_ids AS (
-       -- Stage A/C: GIN Full-Text OR / Phrase / Prefix / Synonym matches
-       SELECT id FROM filtered_bhajans
-       WHERE ($4::text <> '' AND search_vector @@ to_tsquery('simple', $4))
-          OR ($5::text <> '' AND search_vector @@ to_tsquery('simple', $5))
-          OR ($6::text <> '' AND search_vector @@ to_tsquery('simple', $6))
-          OR ($2::text <> '' AND search_vector @@ phraseto_tsquery('simple', $2))
-       UNION
-       -- Stage E1: Fast GIN trigram title / roman_title / first_line matches
-       SELECT id FROM filtered_bhajans
-       WHERE title % $1 OR roman_title % $1 OR first_line % $1
-       UNION
-       -- Stage E2: Fast phonetic trigram fallback on bounded phonetic key
-       SELECT id FROM filtered_bhajans
-       WHERE ($7::text <> '' AND char_length($7) >= 4 AND phonetic_text %> $7)
-       LIMIT 140
+       SELECT id FROM (
+         -- Tier 0: ALL query tokens matched OR exact phrase/title match
+         SELECT id, 0 AS tier FROM filtered_bhajans
+         WHERE ($3::text <> '' AND search_vector @@ to_tsquery('simple', $3))
+            OR ($2::text <> '' AND (search_vector @@ phraseto_tsquery('simple', $2) OR search_normalized_text LIKE '%' || $2 || '%'))
+            OR lower(title) LIKE '%' || $1 || '%'
+            OR lower(roman_title) LIKE '%' || $1 || '%'
+         UNION ALL
+         -- Tier 1: Rare/content query tokens (>=4 chars) matched so common words ("tu") never crowd them out
+         SELECT id, 1 AS tier FROM filtered_bhajans
+         WHERE ($13::text <> '' AND search_vector @@ to_tsquery('simple', $13))
+         UNION ALL
+         -- Tier 2: General FTS OR / Prefix / Synonym / Trigram title/first-line matches
+         SELECT id, 2 AS tier FROM filtered_bhajans
+         WHERE ($4::text <> '' AND search_vector @@ to_tsquery('simple', $4))
+            OR ($5::text <> '' AND search_vector @@ to_tsquery('simple', $5))
+            OR ($6::text <> '' AND search_vector @@ to_tsquery('simple', $6))
+            OR title % $1 OR roman_title % $1 OR first_line % $1
+         UNION ALL
+         -- Tier 3: Fast phonetic trigram fallback on bounded phonetic key
+         SELECT id, 3 AS tier FROM filtered_bhajans
+         WHERE ($7::text <> '' AND char_length($7) >= 4 AND phonetic_text %> $7)
+       ) tiered
+       GROUP BY id
+       ORDER BY MIN(tier) ASC, id ASC
+       LIMIT 160
      ),
      scored AS (
        SELECT
@@ -279,7 +295,7 @@ export async function retrieveAndRankBhajans(
          -- Stage 2: Phrase matching
          (
            CASE WHEN $2::text <> '' AND b.search_vector @@ phraseto_tsquery('simple', $2) THEN 5.5
-                WHEN $2::text <> '' AND left(b.search_normalized_text, 500) LIKE '%' || $2 || '%' THEN 6.0
+                WHEN $2::text <> '' AND b.search_normalized_text LIKE '%' || $2 || '%' THEN 6.0
                 ELSE 0.0 END
          )::double precision AS phrase_score,
 
@@ -355,6 +371,7 @@ export async function retrieveAndRankBhajans(
       tags,
       script,
       CANDIDATE_CAP,
+      ftsContentOrStr,
     ]
   );
 
@@ -374,16 +391,40 @@ export async function retrieveAndRankBhajans(
     rows.map((r) => ({
       bhajanId: r.bhajan_id,
       titleText: `${r.title} ${r.roman_title} ${r.first_line} ${r.tek_text} ${r.roman_tek_text}`,
-      bodyText: `${r.full_lyrics_text} ${r.full_roman_lyrics_text}`,
+      bodyText: `${r.full_lyrics_text} ${r.full_roman_lyrics_text} ${(r.alternate_spellings || []).join(" ")}`,
       docLength: r.doc_length,
     })),
     corpusStats,
     dfMap
   );
 
+  // Distinct query-token coverage score (strongly prefers matching 2/3 or 3/3 words over repeating one particle like "tu")
+  const coverageScores = rows.map((r) => {
+    if (importantTokens.length < 2) return { id: r.bhajan_id, score: 0 };
+    const hay = normalizeLexicalText(
+      `${r.title} ${r.roman_title} ${r.first_line} ${(r.alternate_spellings || []).join(" ")} ${r.full_lyrics_text} ${r.full_roman_lyrics_text}`
+    );
+    const haySet = new Set(hay.split(" ").filter(Boolean));
+    let weightedHits = 0;
+    let contentHits = 0;
+    for (const tok of importantTokens) {
+      const matched = haySet.has(tok) || (Array.from(tok).length >= 4 && hay.includes(tok));
+      if (matched) {
+        const isContent = Array.from(tok).length >= 4;
+        if (isContent) contentHits += 1;
+        weightedHits += isContent ? 3 : 1;
+      }
+    }
+    return {
+      id: r.bhajan_id,
+      score: contentHits * 10 + weightedHits,
+    };
+  });
+
   // Stage 12: Reciprocal Rank Fusion (RRF) across all retrieval signals
   const exactRanks = buildRankMap(rows.map((r) => ({ id: r.bhajan_id, score: r.exact_score })));
   const phraseRanks = buildRankMap(rows.map((r) => ({ id: r.bhajan_id, score: r.phrase_score })));
+  const coverageRanks = buildRankMap(coverageScores);
   const ftsRanks = buildRankMap(rows.map((r) => ({ id: r.bhajan_id, score: r.fts_score })));
   const prefixRanks = buildRankMap(rows.map((r) => ({ id: r.bhajan_id, score: r.prefix_score })));
   const trigramRanks = buildRankMap(rows.map((r) => ({ id: r.bhajan_id, score: r.trigram_score })));
@@ -397,6 +438,7 @@ export async function retrieveAndRankBhajans(
     const signals = {
       exactRank: exactRanks.get(r.bhajan_id) ?? null,
       phraseRank: phraseRanks.get(r.bhajan_id) ?? null,
+      coverageRank: coverageRanks.get(r.bhajan_id) ?? null,
       ftsRank: ftsRanks.get(r.bhajan_id) ?? null,
       prefixRank: prefixRanks.get(r.bhajan_id) ?? null,
       trigramRank: trigramRanks.get(r.bhajan_id) ?? null,
@@ -411,6 +453,7 @@ export async function retrieveAndRankBhajans(
     signals.rrfScore = computeRrfScore({
       exact: signals.exactRank,
       phrase: signals.phraseRank,
+      coverage: signals.coverageRank,
       fts: signals.ftsRank,
       prefix: signals.prefixRank,
       trigram: signals.trigramRank,

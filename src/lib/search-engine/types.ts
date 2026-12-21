@@ -96,6 +96,7 @@ export interface RetrievedCandidate {
   signals: {
     exactRank: number | null;
     phraseRank: number | null;
+    coverageRank?: number | null;
     ftsRank: number | null;
     prefixRank: number | null;
     trigramRank: number | null;

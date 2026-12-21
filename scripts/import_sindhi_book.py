@@ -428,6 +428,7 @@ def make_bhajan_record(
     custom_heading: str | None = None,
     custom_tags: list | None = None,
     bhajan_num_override: int | None = None,
+    alternate_spellings: list | None = None,
 ):
     title_raw = dev_tek[0] if dev_tek else (dev_verses[0][0] if dev_verses else f"भजन {overall_num}")
     title = re.sub(r"[।॥\|,\s]+$", "", title_raw).strip()
@@ -469,7 +470,7 @@ def make_bhajan_record(
         "verses": verses_objs,
         "lyrics": dev_lyrics,
         "romanLyrics": rom_lyrics,
-        "alternateSpellings": [],
+        "alternateSpellings": alternate_spellings or [],
         "tags": tags,
         "displayOrder": disp_order,
         "overallOrder": overall_num,
@@ -853,6 +854,22 @@ def main():
         else:
             out_rom_tek, out_rom_verses = rom_tek, rom_verses
 
+        # Preserve differing raw lines from Amrapur_Vani_Sindhi_Roman_Hinglish.pdf as searchable alternateSpellings
+        repaired_flat_set = {
+            re.sub(r"[\s\|\.\,]+", " ", l).strip().lower()
+            for st in (([out_rom_tek] if out_rom_tek else []) + out_rom_verses)
+            for l in st
+        }
+        alt_spellings = []
+        seen_alt = set()
+        for raw_st in ([rom_tek] if rom_tek else []) + rom_verses:
+            for raw_l in raw_st:
+                cand = clean_hinglish_token_text(raw_l)
+                norm_cand = re.sub(r"[\s\|\.\,]+", " ", cand).strip().lower()
+                if len(norm_cand) >= 4 and norm_cand not in repaired_flat_set and norm_cand not in seen_alt:
+                    seen_alt.add(norm_cand)
+                    alt_spellings.append(cand)
+
         rec = make_bhajan_record(
             overall_num=num,
             cat_id=cat_id,
@@ -865,6 +882,7 @@ def main():
             rom_tek=out_rom_tek,
             rom_verses=out_rom_verses,
             used_slugs=used_slugs,
+            alternate_spellings=alt_spellings,
         )
         all_records.append(rec)
 
