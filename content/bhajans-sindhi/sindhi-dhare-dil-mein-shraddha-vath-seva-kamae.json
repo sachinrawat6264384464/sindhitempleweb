@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-dhare-dil-mein-shraddha-vath-seva-kamae",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dhare-dil-mein-shraddha-vath-seva-kamae",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "धारे दिलि में श्रद्धा बढ़ सेवा कमाए",
+  "romanTitle": "Dhare Dil Mein Shraddha Vath Seva Kamae",
+  "firstLine": "धारे दिलि में श्रद्धा बढ़ सेवा कमाए",
+  "heading": "।। रागु पीलो भजनु ।। 37 ।। 597 ।।",
+  "tek": [
+    "धारे दिलि में श्रद्धा बढ़ सेवा कमाए ।",
+    "सत्गुर सन्तनि सां सचो,प्रेमु लगाए रे, मोह मिटाए"
+  ],
+  "romanTek": [
+    "Dhare Dil Mein Shraddha Vath Seva Kamae",
+    "Satgur Santan Saan Sacho,Prem Lagae Re, Moh Mitaye"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्गुरू संतनि बिनु न सहारो,कलियुग में बियो कोन आधारो।",
+        "तिनिजे शरनि में बढ़ ज्ञानु पिराए रे ॥"
+      ],
+      "romanLines": [
+        "Satguru Santan Bin Na Saharokliyug Mein Biyo Kon Adharo",
+        "Tinije Sharan Mein Vadh Gyaan Pirae Re"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्युर सन्त संगी सुखदाई, अन्ति काल में थियनि सहाई ।",
+        "वचन तिनीजा दिसु दिलि में हण्डाए रे"
+      ],
+      "romanLines": [
+        "Satgur Sant Sangi Sukhdai, Ant Kaal Mein Thiyan Sahai",
+        "Vachan Tinija Dis Dil Mein Handae Re"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्गुरू सन्त शरणि जे आया, टेऊँ तिनिजी सफ़ली काया ।",
+        "जम जो लेखो तिनि छदियो चुकाए रे"
+      ],
+      "romanLines": [
+        "Satguru Sant Sharan Je Aya, Teun Tiniji Safli Kaya",
+        "Jam Jo Lekho Tin Chhadiyo Chukae Re"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "धारे दिलि में श्रद्धा बढ़ सेवा कमाए ।",
+      "सत्गुर सन्तनि सां सचो,प्रेमु लगाए रे, मोह मिटाए"
+    ],
+    [
+      "सत्गुरू संतनि बिनु न सहारो,कलियुग में बियो कोन आधारो।",
+      "तिनिजे शरनि में बढ़ ज्ञानु पिराए रे ॥"
+    ],
+    [
+      "सत्युर सन्त संगी सुखदाई, अन्ति काल में थियनि सहाई ।",
+      "वचन तिनीजा दिसु दिलि में हण्डाए रे"
+    ],
+    [
+      "सत्गुरू सन्त शरणि जे आया, टेऊँ तिनिजी सफ़ली काया ।",
+      "जम जो लेखो तिनि छदियो चुकाए रे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dhare Dil Mein Shraddha Vath Seva Kamae",
+      "Satgur Santan Saan Sacho,Prem Lagae Re, Moh Mitaye"
+    ],
+    [
+      "Satguru Santan Bin Na Saharokliyug Mein Biyo Kon Adharo",
+      "Tinije Sharan Mein Vadh Gyaan Pirae Re"
+    ],
+    [
+      "Satgur Sant Sangi Sukhdai, Ant Kaal Mein Thiyan Sahai",
+      "Vachan Tinija Dis Dil Mein Handae Re"
+    ],
+    [
+      "Satguru Sant Sharan Je Aya, Teun Tiniji Safli Kaya",
+      "Jam Jo Lekho Tin Chhadiyo Chukae Re"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 37,
+  "overallOrder": 597,
+  "bhajanNumber": 597,
+  "pageNumber": 329,
+  "pageLabel": "329",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 329",
+  "updatedAt": "2026-12-21"
+}

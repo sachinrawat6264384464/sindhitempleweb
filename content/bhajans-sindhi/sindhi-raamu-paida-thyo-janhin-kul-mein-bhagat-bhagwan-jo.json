@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-raamu-paida-thyo-janhin-kul-mein-bhagat-bhagwan-jo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-raamu-paida-thyo-janhin-kul-mein-bhagat-bhagwan-jo",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "रामु व्यापकु सर्व में सभु राम जो दीदारू आ",
+  "romanTitle": "Raamu Paida Thyo Janhin Kul Mein Bhagat Bhagwan Jo",
+  "firstLine": "रामु व्यापकु सर्व में सभु राम जो दीदारू आ",
+  "heading": "।। रागु भैरवी भजनु ।। 31 ।। 176 ।।",
+  "tek": [
+    "रामु व्यापकु सर्व में सभु राम जो दीदारू आ",
+    "रामु सभ रंग में रम्यो सभु राम जो जिन्सारु आ"
+  ],
+  "romanTek": [
+    "Raamu Paida Thyo Janhin Kul Mein Bhagat Bhagwan Jo",
+    "So Sada Abad Aa Kul Supatar Santan Jo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रामु सूरिजु अग्नि तारा रामु चन्द्र चारु आ",
+        "राम जी आ जोति सभमें राम जो चिमिकारु आ"
+      ],
+      "romanLines": [
+        "Raamu Rahe Bhaghnivan Je Bhagitia Mein Bharipur Tho",
+        "Desh Kul Je So Mathan Jhando Jhulae Shan Jo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "रामु राजा रामु प्रजा रामु पालनहारु आ ।",
+        "रामु मंगतो थी मंगे थो रामु ही दातारु आ"
+      ],
+      "romanLines": [
+        "Raamu Pyalo Prem Saan Pito Janhin Gurdev Jo",
+        "Bhav Bhagritia Saan Bhare So Hrido Har Insan Jo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "रामु अन्दरि रामु बाहरि रामु ही चौधारि आ",
+        "रामु जल में रामु थल में राम जो विस्तारु आ"
+      ],
+      "romanLines": [
+        "Raamu Vase Janhimen Sada Joti Sache Jagdish Ji",
+        "Bhal Tanhije Mein Rahe Chimiko Tanhin Nishan Jo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सजुनु निर्गुनु रामु ही निर्धारू आ ।",
+        "रामु ही सभु रांदि आहे रामु खेलणहारू आ"
+      ],
+      "romanLines": [
+        "Kahe Teun Gyaan Gun Varo Lakhan Mein Lal Ko",
+        "Tahin Mathan Sabhuko Kare Kuriban Pahtiji Jan Jo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "रामु व्यापकु सर्व में सभु राम जो दीदारू आ",
+      "रामु सभ रंग में रम्यो सभु राम जो जिन्सारु आ"
+    ],
+    [
+      "रामु सूरिजु अग्नि तारा रामु चन्द्र चारु आ",
+      "राम जी आ जोति सभमें राम जो चिमिकारु आ"
+    ],
+    [
+      "रामु राजा रामु प्रजा रामु पालनहारु आ ।",
+      "रामु मंगतो थी मंगे थो रामु ही दातारु आ"
+    ],
+    [
+      "रामु अन्दरि रामु बाहरि रामु ही चौधारि आ",
+      "रामु जल में रामु थल में राम जो विस्तारु आ"
+    ],
+    [
+      "कहे टेऊँ सजुनु निर्गुनु रामु ही निर्धारू आ ।",
+      "रामु ही सभु रांदि आहे रामु खेलणहारू आ"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Raamu Paida Thyo Janhin Kul Mein Bhagat Bhagwan Jo",
+      "So Sada Abad Aa Kul Supatar Santan Jo"
+    ],
+    [
+      "Raamu Rahe Bhaghnivan Je Bhagitia Mein Bharipur Tho",
+      "Desh Kul Je So Mathan Jhando Jhulae Shan Jo"
+    ],
+    [
+      "Raamu Pyalo Prem Saan Pito Janhin Gurdev Jo",
+      "Bhav Bhagritia Saan Bhare So Hrido Har Insan Jo"
+    ],
+    [
+      "Raamu Vase Janhimen Sada Joti Sache Jagdish Ji",
+      "Bhal Tanhije Mein Rahe Chimiko Tanhin Nishan Jo"
+    ],
+    [
+      "Kahe Teun Gyaan Gun Varo Lakhan Mein Lal Ko",
+      "Tahin Mathan Sabhuko Kare Kuriban Pahtiji Jan Jo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 31,
+  "overallOrder": 176,
+  "bhajanNumber": 176,
+  "pageNumber": 97,
+  "pageLabel": "97",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 97",
+  "updatedAt": "2026-12-21"
+}

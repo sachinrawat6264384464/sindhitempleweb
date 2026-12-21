@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-dhyan-hari-jo-dhar-dhar-dhar-iha-vel-thai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dhyan-hari-jo-dhar-dhar-dhar-iha-vel-thai",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "ध्यानु हरीअ जो धारि धारि धारि ईहा वेल थई",
+  "romanTitle": "Dhyan Hari Jo Dhar Dhar Dhar Iha Vel Thai",
+  "firstLine": "ध्यानु हरीअ जो धारि धारि धारि ईहा वेल थई",
+  "heading": "।। रागु आसा भजनु ।। 30 ।। 62 ।।",
+  "tek": [
+    "ध्यानु हरीअ जो धारि धारि धारि ईहा वेल थई"
+  ],
+  "romanTek": [
+    "Dhyan Hari Jo Dhar Dhar Dhar Iha Vel Thai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मानुषु जनमु वरी ना मिलंदुड, अहिड़ो भागु कदहिं ना खुलंदुड,",
+        "करि सुमरण जी कारि"
+      ],
+      "romanLines": [
+        "Manush Janam Vari Na Milandui, Ahiro Bhag Kadah Na Khulandui,",
+        "Kar Sumran Ji Kar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "साथी जिनि खे वेठें जाणी, औरब्रीअ में से थियनि न साणी,",
+        "मोह तिनींजो टारि"
+      ],
+      "romanLines": [
+        "Sathi Jin Khe Vethe Jaani, Auokhia Mein Se Thiyan Na Sani,",
+        "Moh Tininjo Tar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जपु तपु संजमु भक्ति भलाई, तोसां थींदा सदा सहाई,",
+        "तिनिखे दिलि में धारि"
+      ],
+      "romanLines": [
+        "Jap Tap Sanjam Bhakti Bhalai, Tosan Thinda Sada Sahai,",
+        "Tinikhe Dil Mein Dhar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ करि संगु संतनि जो, पीउ तूं प्यालो राम भजन जो,",
+        "बेड़ो जग मां तारि 4"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Sang Santan Jo, Piu Tu Pyalo Ram Bhajan Jo,",
+        "Bero Jag Maan Tar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "ध्यानु हरीअ जो धारि धारि धारि ईहा वेल थई"
+    ],
+    [
+      "मानुषु जनमु वरी ना मिलंदुड, अहिड़ो भागु कदहिं ना खुलंदुड,",
+      "करि सुमरण जी कारि"
+    ],
+    [
+      "साथी जिनि खे वेठें जाणी, औरब्रीअ में से थियनि न साणी,",
+      "मोह तिनींजो टारि"
+    ],
+    [
+      "जपु तपु संजमु भक्ति भलाई, तोसां थींदा सदा सहाई,",
+      "तिनिखे दिलि में धारि"
+    ],
+    [
+      "कहे टेऊँ करि संगु संतनि जो, पीउ तूं प्यालो राम भजन जो,",
+      "बेड़ो जग मां तारि 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dhyan Hari Jo Dhar Dhar Dhar Iha Vel Thai"
+    ],
+    [
+      "Manush Janam Vari Na Milandui, Ahiro Bhag Kadah Na Khulandui,",
+      "Kar Sumran Ji Kar"
+    ],
+    [
+      "Sathi Jin Khe Vethe Jaani, Auokhia Mein Se Thiyan Na Sani,",
+      "Moh Tininjo Tar"
+    ],
+    [
+      "Jap Tap Sanjam Bhakti Bhalai, Tosan Thinda Sada Sahai,",
+      "Tinikhe Dil Mein Dhar"
+    ],
+    [
+      "Kahe Teun Kar Sang Santan Jo, Piu Tu Pyalo Ram Bhajan Jo,",
+      "Bero Jag Maan Tar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 30,
+  "overallOrder": 62,
+  "bhajanNumber": 62,
+  "pageNumber": 33,
+  "pageLabel": "33",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 33",
+  "updatedAt": "2026-12-21"
+}

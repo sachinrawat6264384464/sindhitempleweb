@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-ain-ish-dhyan-tuhinjo-dil-mein-sada-lagayan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ain-ish-dhyan-tuhinjo-dil-mein-sada-lagayan",
+  "categoryId": "sindhi-raag-maanjh",
+  "categoryName": "रागु मांझु",
+  "romanCategoryName": "Raag Maanjh",
+  "title": "ऐ ईश ध्यानु तुंहिंजो, दिलि में सदा लगायां",
+  "romanTitle": "Ain Ish Dhyan Tuhinjo, Dil Mein Sada Lagayan",
+  "firstLine": "ऐ ईश ध्यानु तुंहिंजो, दिलि में सदा लगायां",
+  "heading": "।। रागु मांझु भजनु ।। 5 ।। 603 ।।",
+  "tek": [
+    "ऐ ईश ध्यानु तुंहिंजो, दिलि में सदा लगायां ।",
+    "कजि महिर तूं त मूंते, तो साणु मनु मिलायां"
+  ],
+  "romanTek": [
+    "Ain Ish Dhyan Tuhinjo, Dil Mein Sada Lagayan",
+    "Kaj Mahir Tu Ta Munte, To Saan Man Milayan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "निर्मानिता सचाई, हदे रखां सदाईं ।",
+        "आहे इच्छा इहाई, गुण ज्ञान खे पिरायां"
+      ],
+      "romanLines": [
+        "Nirmanita Sachai, Hride Rakhan Sadai",
+        "Aahe Ichchha Ihai, Gun Gyaan Khe Pirayan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हरिदमु करे नीज़ारी, तोखां मंगां मुरारी ।",
+        "भगिती दिजांइ प्यारी,जंहिं साणु दिलि रिझायां"
+      ],
+      "romanLines": [
+        "Hardam Kare Nizari, Tokhan Mangan Murari",
+        "Bhagiti Dijani Pyarijanhin Saan Dil Rijhayan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दुनियां खां ख्यालु मोड़े, जीउ जोग़ साणु जोड़े ।",
+        "टेऊँ लजाऊँ टठोड़े, तो साणु प्रीति पायां"
+      ],
+      "romanLines": [
+        "Duniya Khaan Khyal More, Jiu Jog Saan Jore",
+        "Teun Lajaun Tore, To Saan Priti Payan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "ऐ ईश ध्यानु तुंहिंजो, दिलि में सदा लगायां ।",
+      "कजि महिर तूं त मूंते, तो साणु मनु मिलायां"
+    ],
+    [
+      "निर्मानिता सचाई, हदे रखां सदाईं ।",
+      "आहे इच्छा इहाई, गुण ज्ञान खे पिरायां"
+    ],
+    [
+      "हरिदमु करे नीज़ारी, तोखां मंगां मुरारी ।",
+      "भगिती दिजांइ प्यारी,जंहिं साणु दिलि रिझायां"
+    ],
+    [
+      "दुनियां खां ख्यालु मोड़े, जीउ जोग़ साणु जोड़े ।",
+      "टेऊँ लजाऊँ टठोड़े, तो साणु प्रीति पायां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ain Ish Dhyan Tuhinjo, Dil Mein Sada Lagayan",
+      "Kaj Mahir Tu Ta Munte, To Saan Man Milayan"
+    ],
+    [
+      "Nirmanita Sachai, Hride Rakhan Sadai",
+      "Aahe Ichchha Ihai, Gun Gyaan Khe Pirayan"
+    ],
+    [
+      "Hardam Kare Nizari, Tokhan Mangan Murari",
+      "Bhagiti Dijani Pyarijanhin Saan Dil Rijhayan"
+    ],
+    [
+      "Duniya Khaan Khyal More, Jiu Jog Saan Jore",
+      "Teun Lajaun Tore, To Saan Priti Payan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-maanjh",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 603,
+  "bhajanNumber": 603,
+  "pageNumber": 333,
+  "pageLabel": "333",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 333",
+  "updatedAt": "2026-12-21"
+}

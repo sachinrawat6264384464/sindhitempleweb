@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-amut-vela-bhajan-karan-ji-bhajan-kariyo-he-bhai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-amut-vela-bhajan-karan-ji-bhajan-kariyo-he-bhai",
+  "categoryId": "sindhi-raag-raamkali",
+  "categoryName": "रागु रामकली",
+  "romanCategoryName": "Raag Raamkali",
+  "title": "अमृत वेला भजन करण जी, भजनु करियो हे भाई",
+  "romanTitle": "Amut Vela Bhajan Karan Ji, Bhajan Kariyo He Bhai",
+  "firstLine": "अमृत वेला भजन करण जी, भजनु करियो हे भाई",
+  "heading": "।। रागु रामकली भजनु ।। 8 ।। 12 ।।",
+  "tek": [
+    "अमृत वेला भजन करण जी, भजनु करियो हे भाई"
+  ],
+  "romanTek": [
+    "Amut Vela Bhajan Karan Ji, Bhajan Kariyo He Bhai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अमृत वेले हरि जसु ग़ायो, बी ना करियो वाई।",
+        "राम नाम जो सुमरनु करियो, छठियो पचर पराई"
+      ],
+      "romanLines": [
+        "Amrit Vele Hari Jas Garayo, Bi Na Kariyo Vai",
+        "Ram Naam Jo Sumran Kariyo, Chhadiyo Pachar Parai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अमृत वेले नामु जप्यो जनि, तनिजी उमिरि सजाई।",
+        "नाला तिनि जा प्रघट थियड़ा, जनि आ कई कमाई"
+      ],
+      "romanLines": [
+        "Amrit Vele Naam Japyo Jan, Taniji Umir Sajai",
+        "Nala Tin Ja Praghat Thiyra, Jan Aa Kai Kamai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ नितु जाजी सुमरियो, रामु नामु सुखदाई।",
+        "राम नाम जे सुमरन बिनु आ, सारी उमिरि अजाई"
+      ],
+      "romanLines": [
+        "Kahe Teun Nit Jaagi Sumriyo, Ram Naam Sukhdai",
+        "Ram Naam Je Sumran Bin Aa, Sari Umir Ajai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "अमृत वेला भजन करण जी, भजनु करियो हे भाई"
+    ],
+    [
+      "अमृत वेले हरि जसु ग़ायो, बी ना करियो वाई।",
+      "राम नाम जो सुमरनु करियो, छठियो पचर पराई"
+    ],
+    [
+      "अमृत वेले नामु जप्यो जनि, तनिजी उमिरि सजाई।",
+      "नाला तिनि जा प्रघट थियड़ा, जनि आ कई कमाई"
+    ],
+    [
+      "कहे टेऊँ नितु जाजी सुमरियो, रामु नामु सुखदाई।",
+      "राम नाम जे सुमरन बिनु आ, सारी उमिरि अजाई"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Amut Vela Bhajan Karan Ji, Bhajan Kariyo He Bhai"
+    ],
+    [
+      "Amrit Vele Hari Jas Garayo, Bi Na Kariyo Vai",
+      "Ram Naam Jo Sumran Kariyo, Chhadiyo Pachar Parai"
+    ],
+    [
+      "Amrit Vele Naam Japyo Jan, Taniji Umir Sajai",
+      "Nala Tin Ja Praghat Thiyra, Jan Aa Kai Kamai"
+    ],
+    [
+      "Kahe Teun Nit Jaagi Sumriyo, Ram Naam Sukhdai",
+      "Ram Naam Je Sumran Bin Aa, Sari Umir Ajai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-raamkali",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 8,
+  "overallOrder": 12,
+  "bhajanNumber": 12,
+  "pageNumber": 6,
+  "pageLabel": "6",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 6",
+  "updatedAt": "2026-12-21"
+}

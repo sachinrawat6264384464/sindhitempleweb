@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-jhati-andar-mein-paai-pritam",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jhati-andar-mein-paai-pritam",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "झाती अन्दर में पाइ प्रीतम",
+  "romanTitle": "Jhati Andar Mein Paai Pritam",
+  "firstLine": "झाती अन्दर में पाइ प्रीतम",
+  "heading": "।। रागु तिलंगु भजनु ।। 29 ।। 310 ।।",
+  "tek": [
+    "झाती अन्दर में पाइ प्रीतम ।",
+    "शब्द में सुरिति समाइ प्रीतम"
+  ],
+  "romanTek": [
+    "Jhati Andar Mein Paai Pritam",
+    "Shabd Mein Surti Samai Pritam"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पसु प्रभूअ खे पंहिंजे चोले। अखिड़ियूं खोले, अन्दरू फोले।",
+        "अनभै जोति जगाइ प्रीतम"
+      ],
+      "romanLines": [
+        "Pas Prabhu Khe Pahinje Chole | Akhiriyun Khole, Andar Phole",
+        "Anbhe Jot Jagai Pritam"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "लहठ लालण खे लिंव सां दोरे। कुबिध्या कोरे, मन खे मोड़े।",
+        "जण खां प्रीति हटाइ प्रीतम"
+      ],
+      "romanLines": [
+        "Lah Lalan Khe Liv Saan Dore | Kubidhya Kore, Man Khe More",
+        "Jag Khaan Priti Hatai Pritam"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बढ़ प्रभूअ खे पाण में जाणी। साफु सुन्ाणी, पाणु पछाणी।",
+        "रूह में रामु रीझाइ प्रीतम"
+      ],
+      "romanLines": [
+        "Vath Prabhu Khe Paan Mein Jaani | Saph Sunjani, Paan Pachhani",
+        "Ruh Mein Ram Rijhai Pritam"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ निजु दर्शनु पाए। नृति मिलाए, सहजि समाए ।",
+        "अनहदु नादु वजाइ प्रीतम"
+      ],
+      "romanLines": [
+        "Kahe Teun Nij Darshan Paaye | Nrit Milae, Sahaj Samae",
+        "Anhad Nad Vajai Pritam"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "झाती अन्दर में पाइ प्रीतम ।",
+      "शब्द में सुरिति समाइ प्रीतम"
+    ],
+    [
+      "पसु प्रभूअ खे पंहिंजे चोले। अखिड़ियूं खोले, अन्दरू फोले।",
+      "अनभै जोति जगाइ प्रीतम"
+    ],
+    [
+      "लहठ लालण खे लिंव सां दोरे। कुबिध्या कोरे, मन खे मोड़े।",
+      "जण खां प्रीति हटाइ प्रीतम"
+    ],
+    [
+      "बढ़ प्रभूअ खे पाण में जाणी। साफु सुन्ाणी, पाणु पछाणी।",
+      "रूह में रामु रीझाइ प्रीतम"
+    ],
+    [
+      "कहे टेऊँ निजु दर्शनु पाए। नृति मिलाए, सहजि समाए ।",
+      "अनहदु नादु वजाइ प्रीतम"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jhati Andar Mein Paai Pritam",
+      "Shabd Mein Surti Samai Pritam"
+    ],
+    [
+      "Pas Prabhu Khe Pahinje Chole | Akhiriyun Khole, Andar Phole",
+      "Anbhe Jot Jagai Pritam"
+    ],
+    [
+      "Lah Lalan Khe Liv Saan Dore | Kubidhya Kore, Man Khe More",
+      "Jag Khaan Priti Hatai Pritam"
+    ],
+    [
+      "Vath Prabhu Khe Paan Mein Jaani | Saph Sunjani, Paan Pachhani",
+      "Ruh Mein Ram Rijhai Pritam"
+    ],
+    [
+      "Kahe Teun Nij Darshan Paaye | Nrit Milae, Sahaj Samae",
+      "Anhad Nad Vajai Pritam"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 29,
+  "overallOrder": 310,
+  "bhajanNumber": 310,
+  "pageNumber": 175,
+  "pageLabel": "175",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 175",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-rah-ram-raza-te-razi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-rah-ram-raza-te-razi",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "रहु राम रज़ा ते राज़ी",
+  "romanTitle": "Rah Ram Raza Te Razi",
+  "firstLine": "रहु राम रज़ा ते राज़ी",
+  "heading": "।। रागु तिलंगु भजनु ।। 57 ।। 338 ।।",
+  "tek": [
+    "रहु राम रज़ा ते राज़ी ।",
+    "भाणो मजे भगिवत जो प्यारा खटु तूं हारियल बाज़ी"
+  ],
+  "romanTek": [
+    "Rah Ram Raza Te Razi",
+    "Bhano Manjj Bhagivat Jo Pyara Khat Tu Hariyal Bazi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जेकी करे भयिवानु तंहींमें जाणिजि पंहिंजी भलाई ।",
+        "लख शुकराना मञ्नु प्रभूअ जा जे सुखु चाहीं सदाई"
+      ],
+      "romanLines": [
+        "Jeki Kare Bhagwan Tanhimme Janij Panhiji Bhalai",
+        "Lakh Shukrana Maj Prabhu Ja Je Sukh Chahin Sadai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सर्व कला समर्थ हरि पूरणु जेकी करे सो पूरो ।",
+        "सभ में राज़ु रख्यलु आहि तंहिंजो समुझे को तंहिं सूरो"
+      ],
+      "romanLines": [
+        "Sarv Kala Samarth Hari Puran Jeki Kare So Puro",
+        "Sab Mein Raj Rakhyal Aahi Tanhijo Samujhe Ko Tanhtin Suro"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ जो सबुरू करे हरि तंहिंजा दुखड़ा हरे ।",
+        "भाणो मजे जो भगिवतु तंहिंजा नेठि भण्डार भरे"
+      ],
+      "romanLines": [
+        "Kahe Teun Jo Sabur Kare Hari Tanhinja Dukhra Hare",
+        "Bhano Manje Jo Bhagivat Tanhinja Neth Bhandar Bhare"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जननी"
+      ],
+      "romanLines": [
+        "Janni"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "रहु राम रज़ा ते राज़ी ।",
+      "भाणो मजे भगिवत जो प्यारा खटु तूं हारियल बाज़ी"
+    ],
+    [
+      "जेकी करे भयिवानु तंहींमें जाणिजि पंहिंजी भलाई ।",
+      "लख शुकराना मञ्नु प्रभूअ जा जे सुखु चाहीं सदाई"
+    ],
+    [
+      "सर्व कला समर्थ हरि पूरणु जेकी करे सो पूरो ।",
+      "सभ में राज़ु रख्यलु आहि तंहिंजो समुझे को तंहिं सूरो"
+    ],
+    [
+      "कहे टेऊँ जो सबुरू करे हरि तंहिंजा दुखड़ा हरे ।",
+      "भाणो मजे जो भगिवतु तंहिंजा नेठि भण्डार भरे"
+    ],
+    [
+      "जननी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Rah Ram Raza Te Razi",
+      "Bhano Manjj Bhagivat Jo Pyara Khat Tu Hariyal Bazi"
+    ],
+    [
+      "Jeki Kare Bhagwan Tanhimme Janij Panhiji Bhalai",
+      "Lakh Shukrana Maj Prabhu Ja Je Sukh Chahin Sadai"
+    ],
+    [
+      "Sarv Kala Samarth Hari Puran Jeki Kare So Puro",
+      "Sab Mein Raj Rakhyal Aahi Tanhijo Samujhe Ko Tanhtin Suro"
+    ],
+    [
+      "Kahe Teun Jo Sabur Kare Hari Tanhinja Dukhra Hare",
+      "Bhano Manje Jo Bhagivat Tanhinja Neth Bhandar Bhare"
+    ],
+    [
+      "Janni"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 57,
+  "overallOrder": 338,
+  "bhajanNumber": 338,
+  "pageNumber": 188,
+  "pageLabel": "188",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 188",
+  "updatedAt": "2026-12-21"
+}

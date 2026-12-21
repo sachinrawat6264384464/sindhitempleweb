@@ -1,0 +1,109 @@
+{
+  "id": "sindhi-dil-mein-thi-didar-hari-jo-ain-andar-ja-khol-ada-thek",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dil-mein-thi-didar-hari-jo-ain-andar-ja-khol-ada-thek",
+  "categoryId": "sindhi-raag-raamkali",
+  "categoryName": "रागु रामकली",
+  "romanCategoryName": "Raag Raamkali",
+  "title": "दिलि में थी दीदारु हरीअ जो ऐन अंदर जा खोलि अदा॥ ठेक्रा",
+  "romanTitle": "Dil Mein Thi Didar Hari Jo Ain Andar Ja Khol Ada || Thek",
+  "firstLine": "दिलि में थी दीदारु हरीअ जो ऐन अंदर जा खोलि अदा॥ ठेक्रा",
+  "heading": "।। रागु रामकली भजनु ।। 11 ।। 15 ।।",
+  "tek": [
+    "दिलि में थी दीदारु हरीअ जो ऐन अंदर जा खोलि अदा॥ ठेक्रा।",
+    "हरिदमु तोसां हरी रहे थो, बाहिरि ना तूं शोलि अदा।",
+    "सही सुनाणिजि दम पैहिंजे खे, जंहिं में लालु अमोलु अदा"
+  ],
+  "romanTek": [
+    "Dil Mein Thi Didar Hari Jo Ain Andar Ja Khol Ada || Thek |",
+    "Hardam Tosan Hari Rahe Tho, Bahir Na Tu Gol Ada",
+    "Sahi Sunjanij Dam Panhije Khe, Janhin Me Lal Amol Ada"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सर्व व्यापकु सर्व स्नेही, सारव्री आहि अदोलु अदा।",
+        "सोई साहिबु तोमें आहे, झंगु जबलु ना फोलि अदा"
+      ],
+      "romanLines": [
+        "Sarv Vyapak Sarv Snehi, Sakhi Aahi Adol Ada",
+        "Soi Sahib Tomen Aahe, Jhang Jabal Na Phol Ada"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जँहिं कारिण थो दूंजर दोरीं, सो आ तुंहिंजे कोलि अदा।",
+        "पैहिंजे अंदरि पाणु सुन्माणी, बोल तंहींसां बोलि अदा"
+      ],
+      "romanLines": [
+        "Janhin Karin Tho Dungar Dorin, So Aa Tuhinje Kol Ada",
+        "Panhije Andar Paan Sunjjhani, Bol Tanhinsan Bol Ada"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ गुरु कृपा सां तूं, तन पंहिंजे में तोलि अदा।",
+        "अंतरि आतमु दर्शनु पाए, आनंदु माणि अतोलु अदा"
+      ],
+      "romanLines": [
+        "Kahe Teun Guru Kripa Saan Tu, Tan Pahinje Mein Tol Ada",
+        "Antar Aatam Darshan Paaye, Anand Man Atol Ada"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दिलि में थी दीदारु हरीअ जो ऐन अंदर जा खोलि अदा॥ ठेक्रा।",
+      "हरिदमु तोसां हरी रहे थो, बाहिरि ना तूं शोलि अदा।",
+      "सही सुनाणिजि दम पैहिंजे खे, जंहिं में लालु अमोलु अदा"
+    ],
+    [
+      "सर्व व्यापकु सर्व स्नेही, सारव्री आहि अदोलु अदा।",
+      "सोई साहिबु तोमें आहे, झंगु जबलु ना फोलि अदा"
+    ],
+    [
+      "जँहिं कारिण थो दूंजर दोरीं, सो आ तुंहिंजे कोलि अदा।",
+      "पैहिंजे अंदरि पाणु सुन्माणी, बोल तंहींसां बोलि अदा"
+    ],
+    [
+      "कहे टेऊँ गुरु कृपा सां तूं, तन पंहिंजे में तोलि अदा।",
+      "अंतरि आतमु दर्शनु पाए, आनंदु माणि अतोलु अदा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dil Mein Thi Didar Hari Jo Ain Andar Ja Khol Ada || Thek |",
+      "Hardam Tosan Hari Rahe Tho, Bahir Na Tu Gol Ada",
+      "Sahi Sunjanij Dam Panhije Khe, Janhin Me Lal Amol Ada"
+    ],
+    [
+      "Sarv Vyapak Sarv Snehi, Sakhi Aahi Adol Ada",
+      "Soi Sahib Tomen Aahe, Jhang Jabal Na Phol Ada"
+    ],
+    [
+      "Janhin Karin Tho Dungar Dorin, So Aa Tuhinje Kol Ada",
+      "Panhije Andar Paan Sunjjhani, Bol Tanhinsan Bol Ada"
+    ],
+    [
+      "Kahe Teun Guru Kripa Saan Tu, Tan Pahinje Mein Tol Ada",
+      "Antar Aatam Darshan Paaye, Anand Man Atol Ada"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-raamkali",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 11,
+  "overallOrder": 15,
+  "bhajanNumber": 15,
+  "pageNumber": 8,
+  "pageLabel": "8",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 8",
+  "updatedAt": "2026-12-21"
+}

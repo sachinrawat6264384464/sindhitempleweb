@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-tosan-satguru-thindo-sani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-tosan-satguru-thindo-sani",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "तोसां सत्गुरू थींदो साणी",
+  "romanTitle": "Tosan Satguru Thindo Sani",
+  "firstLine": "तोसां सत्गुरू थींदो साणी",
+  "heading": "।। रागु तिलंगु भजनु ।। 31 ।। 312 ।।",
+  "tek": [
+    "तोसां सत्गुरू थींदो साणी ।",
+    "पढ़ प्रेम सां तंहिंजी बाणी"
+  ],
+  "romanTek": [
+    "Tosan Satguru Thindo Sani",
+    "Parh Prem Saan Tanhiji Bani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गफ़िलत जी छदि निंड हटाए । मन पंहिंजे जो माणु मिटाए।",
+        "रखु निविड़त थीउ निमाणी"
+      ],
+      "romanLines": [
+        "Gaphlat Ji Chhad Nind Hatae | Man Panhije Jo Man Mitaye",
+        "Rakh Nivirat Thiu Nimani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "नामु गुरनि जो यादि करे तूं। अडणु पंहिंजो आबादि करे तूं।",
+        "वढ़ जाण अलख जी जाणी"
+      ],
+      "romanLines": [
+        "Naam Guran Jo Yad Kare Tu | Angan Pahinjo Abad Kare Tu",
+        "Vadh Jan Alakh Ji Jaani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ गुन गोबिन्द जाए। राम पंहिंजे खे व रीझाए।",
+        "पीउ प्रेम सचे जो पाणी"
+      ],
+      "romanLines": [
+        "Kahe Teun Gun Gobind Ghae | Ram Pahinje Khe Vath Rijhae",
+        "Piu Prem Sache Jo Pani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "तोसां सत्गुरू थींदो साणी ।",
+      "पढ़ प्रेम सां तंहिंजी बाणी"
+    ],
+    [
+      "गफ़िलत जी छदि निंड हटाए । मन पंहिंजे जो माणु मिटाए।",
+      "रखु निविड़त थीउ निमाणी"
+    ],
+    [
+      "नामु गुरनि जो यादि करे तूं। अडणु पंहिंजो आबादि करे तूं।",
+      "वढ़ जाण अलख जी जाणी"
+    ],
+    [
+      "कहे टेऊँ गुन गोबिन्द जाए। राम पंहिंजे खे व रीझाए।",
+      "पीउ प्रेम सचे जो पाणी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tosan Satguru Thindo Sani",
+      "Parh Prem Saan Tanhiji Bani"
+    ],
+    [
+      "Gaphlat Ji Chhad Nind Hatae | Man Panhije Jo Man Mitaye",
+      "Rakh Nivirat Thiu Nimani"
+    ],
+    [
+      "Naam Guran Jo Yad Kare Tu | Angan Pahinjo Abad Kare Tu",
+      "Vadh Jan Alakh Ji Jaani"
+    ],
+    [
+      "Kahe Teun Gun Gobind Ghae | Ram Pahinje Khe Vath Rijhae",
+      "Piu Prem Sache Jo Pani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 31,
+  "overallOrder": 312,
+  "bhajanNumber": 312,
+  "pageNumber": 176,
+  "pageLabel": "176",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 176",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-sarityun-sant-sujan-aya-angan-asanje",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sarityun-sant-sujan-aya-angan-asanje",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "सरित्यूं संत सुजान, आया अडणि असांजे",
+  "romanTitle": "Sarityun Sant Sujan, Aya Angan Asanje",
+  "firstLine": "सरित्यूं संत सुजान, आया अडणि असांजे",
+  "heading": "।। रागु पहाड़ी भजनु ।। 3 ।। 448 ।।",
+  "tek": [
+    "सरित्यूं संत सुजान, आया अडणि असांजे"
+  ],
+  "romanTek": [
+    "Sarityun Sant Sujan, Aya Angan Asanje"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "तनु मनु जिनिजो आहि अरोगी, जीवनमुक्ती पूरण जोजी,",
+        "ज्ञानी से गुणवान"
+      ],
+      "romanLines": [
+        "Tan Man Jinijo Aahi Arogi, Jivnamukti Puran Jogi,",
+        "Gyani Se Gunvan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पर उपकारी पर दुखडहारी, परम वैराणी ब्रह्म विचारी,",
+        "निष्कामी निर्मान"
+      ],
+      "romanLines": [
+        "Par Upkari Par Dukhhari, Param Vairagi Brahm Vichari,",
+        "Nishkami Nirman"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सिक सां तिनिजी सेवा करियां, वचन सुणी छदे में धरियां,",
+        "कहे टेऊँ भणिवान"
+      ],
+      "romanLines": [
+        "Sik Saan Tiniji Seva Kariyan, Vachan Suni Hride Mein Dhariyan,",
+        "Kahe Teun Bhagivan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सरित्यूं संत सुजान, आया अडणि असांजे"
+    ],
+    [
+      "तनु मनु जिनिजो आहि अरोगी, जीवनमुक्ती पूरण जोजी,",
+      "ज्ञानी से गुणवान"
+    ],
+    [
+      "पर उपकारी पर दुखडहारी, परम वैराणी ब्रह्म विचारी,",
+      "निष्कामी निर्मान"
+    ],
+    [
+      "सिक सां तिनिजी सेवा करियां, वचन सुणी छदे में धरियां,",
+      "कहे टेऊँ भणिवान"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sarityun Sant Sujan, Aya Angan Asanje"
+    ],
+    [
+      "Tan Man Jinijo Aahi Arogi, Jivnamukti Puran Jogi,",
+      "Gyani Se Gunvan"
+    ],
+    [
+      "Par Upkari Par Dukhhari, Param Vairagi Brahm Vichari,",
+      "Nishkami Nirman"
+    ],
+    [
+      "Sik Saan Tiniji Seva Kariyan, Vachan Suni Hride Mein Dhariyan,",
+      "Kahe Teun Bhagivan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 448,
+  "bhajanNumber": 448,
+  "pageNumber": 248,
+  "pageLabel": "248",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 248",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "sindhi-manmukh-man-mein-gota-khai-khota-karm-kamae-tho",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-manmukh-man-mein-gota-khai-khota-karm-kamae-tho",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "मनमुखु मन में जोता रव्राई, रत्रोटा कर्म कमाए थो",
+  "romanTitle": "Manmukh Man Mein Gota Khai, Khota Karm Kamae Tho",
+  "firstLine": "मनमुखु मन में जोता रव्राई, रत्रोटा कर्म कमाए थो",
+  "heading": "।। रागु तिलंगु भजनु ।। 41 ।। 322 ।।",
+  "tek": [
+    "मनमुखु मन में जोता रव्राई, रत्रोटा कर्म कमाए थो"
+  ],
+  "romanTek": [
+    "Manmukh Man Mein Gota Khai, Khota Karm Kamae Tho"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सच खे त्यारो कच दे काहे, मूर्ख मूरु विञ्ाए थो"
+      ],
+      "romanLines": [
+        "Sach Khe Tyage Kach De Kahe, Murkh Mur Vinjaye Tho"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पर निंदिया जो पंहिंजे सिर ते, भारी बोझु उठाए थो"
+      ],
+      "romanLines": [
+        "Par Nindiya Jo Pahinje Sir Te, Bhari Bojh Uthae Tho"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मन जे पुठियां हली हमेशां, जग में चोटां खाए थो"
+      ],
+      "romanLines": [
+        "Man Je Puthiyan Hali Hamesha, Jag Mein Chotan Khae Tho"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ थी बेमुखु गुर खा, मानुषु जन्मु गंवाए थो"
+      ],
+      "romanLines": [
+        "Kahe Teun Thi Bemukh Gur Khaan, Manush Janm Ganvae Tho"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मनमुखु मन में जोता रव्राई, रत्रोटा कर्म कमाए थो"
+    ],
+    [
+      "सच खे त्यारो कच दे काहे, मूर्ख मूरु विञ्ाए थो"
+    ],
+    [
+      "पर निंदिया जो पंहिंजे सिर ते, भारी बोझु उठाए थो"
+    ],
+    [
+      "मन जे पुठियां हली हमेशां, जग में चोटां खाए थो"
+    ],
+    [
+      "कहे टेऊँ थी बेमुखु गुर खा, मानुषु जन्मु गंवाए थो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Manmukh Man Mein Gota Khai, Khota Karm Kamae Tho"
+    ],
+    [
+      "Sach Khe Tyage Kach De Kahe, Murkh Mur Vinjaye Tho"
+    ],
+    [
+      "Par Nindiya Jo Pahinje Sir Te, Bhari Bojh Uthae Tho"
+    ],
+    [
+      "Man Je Puthiyan Hali Hamesha, Jag Mein Chotan Khae Tho"
+    ],
+    [
+      "Kahe Teun Thi Bemukh Gur Khaan, Manush Janm Ganvae Tho"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 41,
+  "overallOrder": 322,
+  "bhajanNumber": 322,
+  "pageNumber": 180,
+  "pageLabel": "180",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 180",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-man-mohan-tunhiji-aahe-manthar-murli-murli",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-mohan-tunhiji-aahe-manthar-murli-murli",
+  "categoryId": "sindhi-raag-prabhaati",
+  "categoryName": "रागु प्रभाती",
+  "romanCategoryName": "Raag Prabhaati",
+  "title": "मन मोहन तुंहिंजी आहे मनठारु मुरली मुरली",
+  "romanTitle": "Man Mohan Tunhiji Aahe Manthar Murli Murli",
+  "firstLine": "मन मोहन तुंहिंजी आहे मनठारु मुरली मुरली",
+  "heading": "।। रागु प्रभाती भजनु ।। 14 ।। 30 ।।",
+  "tek": [
+    "मन मोहन तुंहिंजी आहे मनठारु मुरली मुरली।",
+    "घनश्याम तुंहिंजी आहे रामटारु मुरली मुरली"
+  ],
+  "romanTek": [
+    "Man Mohan Tunhiji Aahe Manthar Murli Murli",
+    "Ghanashyam Tunhiji Aahe Ramtar Murli Murli"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हिन मुरलीअ जडहिड़ो सुन्दरू आवाज़ु बियो को नाहे।",
+        "अनमोलु तुंहिंजी आहे रसदारु मुरली मुरली"
+      ],
+      "romanLines": [
+        "Hin Murli A Jahiro Sundar Avaj Biyo Ko Naahe",
+        "Anmol Tunhiji Aahe Rasdar Murli Murli"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हिन मुरलीअ मनड़ो मोहे वस में कयो आहि सभजो।",
+        "भगिवान तुंहिंजी आहे इसिरारु मुरली मुरली"
+      ],
+      "romanLines": [
+        "Hin Murlia Manro Mohe Vas Mein Kayo Aahi Sabhjo",
+        "Bhagivan Tunhiji Aahe Isirar Murli Murli"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हिन मुरलीअ तां बलिहारी जिन्दु जानि घोरियां सारी।",
+        "हरवार तुंहिंजी आहे आधारु मुरली मुरली"
+      ],
+      "romanLines": [
+        "Hin Murlia Taan Balihari Jind Jan Ghoriyan Sari",
+        "Harvar Tuhinji Aahe Aadhar Murli Murli"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ निर्गुण मुरलीअ मसितानु कयो मनु मुंहिंजो।",
+        "निर्बानु तुंहिंजी आहे निर्धारु मुरली मुरली"
+      ],
+      "romanLines": [
+        "Kahe Teun Nirgun Murlia Masitan Kayo Man Muhinjo",
+        "Nirban Tunhiji Aahe Nirdhar Murli Murli"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मन मोहन तुंहिंजी आहे मनठारु मुरली मुरली।",
+      "घनश्याम तुंहिंजी आहे रामटारु मुरली मुरली"
+    ],
+    [
+      "हिन मुरलीअ जडहिड़ो सुन्दरू आवाज़ु बियो को नाहे।",
+      "अनमोलु तुंहिंजी आहे रसदारु मुरली मुरली"
+    ],
+    [
+      "हिन मुरलीअ मनड़ो मोहे वस में कयो आहि सभजो।",
+      "भगिवान तुंहिंजी आहे इसिरारु मुरली मुरली"
+    ],
+    [
+      "हिन मुरलीअ तां बलिहारी जिन्दु जानि घोरियां सारी।",
+      "हरवार तुंहिंजी आहे आधारु मुरली मुरली"
+    ],
+    [
+      "कहे टेऊँ निर्गुण मुरलीअ मसितानु कयो मनु मुंहिंजो।",
+      "निर्बानु तुंहिंजी आहे निर्धारु मुरली मुरली"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Mohan Tunhiji Aahe Manthar Murli Murli",
+      "Ghanashyam Tunhiji Aahe Ramtar Murli Murli"
+    ],
+    [
+      "Hin Murli A Jahiro Sundar Avaj Biyo Ko Naahe",
+      "Anmol Tunhiji Aahe Rasdar Murli Murli"
+    ],
+    [
+      "Hin Murlia Manro Mohe Vas Mein Kayo Aahi Sabhjo",
+      "Bhagivan Tunhiji Aahe Isirar Murli Murli"
+    ],
+    [
+      "Hin Murlia Taan Balihari Jind Jan Ghoriyan Sari",
+      "Harvar Tuhinji Aahe Aadhar Murli Murli"
+    ],
+    [
+      "Kahe Teun Nirgun Murlia Masitan Kayo Man Muhinjo",
+      "Nirban Tunhiji Aahe Nirdhar Murli Murli"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-prabhaati",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 14,
+  "overallOrder": 30,
+  "bhajanNumber": 30,
+  "pageNumber": 16,
+  "pageLabel": "16",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 16",
+  "updatedAt": "2026-12-21"
+}

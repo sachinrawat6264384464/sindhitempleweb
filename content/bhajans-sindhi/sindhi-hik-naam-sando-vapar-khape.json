@@ -1,0 +1,94 @@
+{
+  "id": "sindhi-hik-naam-sando-vapar-khape",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-hik-naam-sando-vapar-khape",
+  "categoryId": "sindhi-raag-zilo",
+  "categoryName": "रागु ज़िलो",
+  "romanCategoryName": "Raag Zilo",
+  "title": "हिकु नाम संदो वापारु खपे",
+  "romanTitle": "Hik Naam Sando Vapar Khape",
+  "firstLine": "हिकु नाम संदो वापारु खपे",
+  "heading": "।। रागु ज़िलो भजनु ।। 5 ।। 269 ।।",
+  "tek": [
+    "हिकु नाम संदो वापारु खपे ।",
+    "बियो जग जो ना वर्हिवारू खपे"
+  ],
+  "romanTek": [
+    "Hik Naam Sando Vapar Khape",
+    "Biyo Jagh Jo Na Vahinvar Khape"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सचो नाम संदो वापारु सदा, आ जंहिं में लाभु अपारु सदा।",
+        "जो कटे कर्म जो जारु सदा,",
+        "सो सौदो मूं सुखकारु खपे"
+      ],
+      "romanLines": [
+        "Sacho Naam Sando Vapar Sada, Aa Janhin Mein Labh Apar Sada",
+        "Jo Kate Karm Jo Jar Sada,",
+        "So Saudo Mu Sukhkar Khape"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मां नाम सचे जी कारि कयां, थी जग में जीवन मुक्त जियां।",
+        "कहे टेऊँ सुखी त्रिलोकि थियां,",
+        "हरि भगति भाव भण्डारु खपे"
+      ],
+      "romanLines": [
+        "Maan Naam Sache Ji Kar Kayan, Thi Jag Mein Jivan Mukt Jiyan",
+        "Kahe Teun Sukhi Trilok Thiyan,",
+        "Hari Bhaghat Bhav Bhandar Khape"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हिकु नाम संदो वापारु खपे ।",
+      "बियो जग जो ना वर्हिवारू खपे"
+    ],
+    [
+      "सचो नाम संदो वापारु सदा, आ जंहिं में लाभु अपारु सदा।",
+      "जो कटे कर्म जो जारु सदा,",
+      "सो सौदो मूं सुखकारु खपे"
+    ],
+    [
+      "मां नाम सचे जी कारि कयां, थी जग में जीवन मुक्त जियां।",
+      "कहे टेऊँ सुखी त्रिलोकि थियां,",
+      "हरि भगति भाव भण्डारु खपे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hik Naam Sando Vapar Khape",
+      "Biyo Jagh Jo Na Vahinvar Khape"
+    ],
+    [
+      "Sacho Naam Sando Vapar Sada, Aa Janhin Mein Labh Apar Sada",
+      "Jo Kate Karm Jo Jar Sada,",
+      "So Saudo Mu Sukhkar Khape"
+    ],
+    [
+      "Maan Naam Sache Ji Kar Kayan, Thi Jag Mein Jivan Mukt Jiyan",
+      "Kahe Teun Sukhi Trilok Thiyan,",
+      "Hari Bhaghat Bhav Bhandar Khape"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-zilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 269,
+  "bhajanNumber": 269,
+  "pageNumber": 152,
+  "pageLabel": "152",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 152",
+  "updatedAt": "2026-12-21"
+}

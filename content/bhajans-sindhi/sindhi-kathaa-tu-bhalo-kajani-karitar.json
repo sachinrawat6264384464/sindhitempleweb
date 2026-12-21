@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-kathaa-tu-bhalo-kajani-karitar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kathaa-tu-bhalo-kajani-karitar",
+  "categoryId": "sindhi-raag-tori",
+  "categoryName": "रागु तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "कथा सुनि कोन कयुड़ वीचारू",
+  "romanTitle": "Kathaa Tu Bhalo Kajani Karitar",
+  "firstLine": "कथा सुनि कोन कयुड़ वीचारू",
+  "heading": "।। रागु तोड़ी भजनु ।। 2 ।। 138 ।।",
+  "tek": [
+    "कथा सुनि कोन कयुड़ वीचारू,",
+    "ऊजल देही ईएँ जंवायड़ बिना भजन करितार"
+  ],
+  "romanTek": [
+    "Kathaa Tu Bhalo Kajani Karitar",
+    "Dohan Munhijan De Na Disijani Pahinjo Birid Sambhar |"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कथा हरीअ जी आहे जग में, सभ कर्मनि खां सारू ।",
+        "सुणी सुणी नां समुझ पिरायड, जनमु कयुड़ बेकारू"
+      ],
+      "romanLines": [
+        "Kathaa Jeke Avgun Chayra Se Sab Mu Ta Manjhar",
+        "Khole Chha Maan Chai Budhayan Jaani Jannahar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मोह ममतु मतिसरुू ना छदियुड, कामु क्रोधु अहंकारु । प",
+        "करण लगें नितु पचर पराई, तांते तोहि धिकारु"
+      ],
+      "romanLines": [
+        "Moh Panhijan Khe Ta Disi Maan Ruan Tho Harivar",
+        "Agiyan Alae Chha Kanda Mu Aahe Dar Datar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "वणिजारो थी जंहिं लड़ आएँ, सो न कयुड़ वापारु ।",
+        "धरमराइ उति कीन छददींदुइ, पूरो कंदुइड आचार"
+      ],
+      "romanLines": [
+        "Vanijaaro Vinjnjayam Sumhande Nid Mein Dinhun Viyo Vahinvar",
+        "Umir Ajai Muhinji Vei Changi Kayam Na Kar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "मन जी मसु करि सुरिती लेखणि, थीउ तूं लिखणेहारू।",
+        "कहे टेऊँ लिखु रामु नामु उर, पाई मोक्ष द्वारू"
+      ],
+      "romanLines": [
+        "Man Teun Kar Jor Pukare Daya Kariyo Datar",
+        "Jian Vani Tian Bero Muhinjo Bhavsagar Maan Tar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "कथा सुनि कोन कयुड़ वीचारू,",
+      "ऊजल देही ईएँ जंवायड़ बिना भजन करितार"
+    ],
+    [
+      "कथा हरीअ जी आहे जग में, सभ कर्मनि खां सारू ।",
+      "सुणी सुणी नां समुझ पिरायड, जनमु कयुड़ बेकारू"
+    ],
+    [
+      "मोह ममतु मतिसरुू ना छदियुड, कामु क्रोधु अहंकारु । प",
+      "करण लगें नितु पचर पराई, तांते तोहि धिकारु"
+    ],
+    [
+      "वणिजारो थी जंहिं लड़ आएँ, सो न कयुड़ वापारु ।",
+      "धरमराइ उति कीन छददींदुइ, पूरो कंदुइड आचार"
+    ],
+    [
+      "मन जी मसु करि सुरिती लेखणि, थीउ तूं लिखणेहारू।",
+      "कहे टेऊँ लिखु रामु नामु उर, पाई मोक्ष द्वारू"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kathaa Tu Bhalo Kajani Karitar",
+      "Dohan Munhijan De Na Disijani Pahinjo Birid Sambhar |"
+    ],
+    [
+      "Kathaa Jeke Avgun Chayra Se Sab Mu Ta Manjhar",
+      "Khole Chha Maan Chai Budhayan Jaani Jannahar"
+    ],
+    [
+      "Moh Panhijan Khe Ta Disi Maan Ruan Tho Harivar",
+      "Agiyan Alae Chha Kanda Mu Aahe Dar Datar"
+    ],
+    [
+      "Vanijaaro Vinjnjayam Sumhande Nid Mein Dinhun Viyo Vahinvar",
+      "Umir Ajai Muhinji Vei Changi Kayam Na Kar"
+    ],
+    [
+      "Man Teun Kar Jor Pukare Daya Kariyo Datar",
+      "Jian Vani Tian Bero Muhinjo Bhavsagar Maan Tar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tori",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 138,
+  "bhajanNumber": 138,
+  "pageNumber": 76,
+  "pageLabel": "76",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 76",
+  "updatedAt": "2026-12-21"
+}

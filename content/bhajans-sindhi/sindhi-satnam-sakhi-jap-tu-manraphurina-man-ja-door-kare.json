@@ -1,0 +1,116 @@
+{
+  "id": "sindhi-satnam-sakhi-jap-tu-manraphurina-man-ja-door-kare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satnam-sakhi-jap-tu-manraphurina-man-ja-door-kare",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "सत्नाम साखी जपि तूं मनड़ा,फुरिणा मन जा दूरि करे",
+  "romanTitle": "Satnam Sakhi Jap Tu Manraphurina Man Ja Door Kare",
+  "firstLine": "सत्नाम साखी जपि तूं मनड़ा,फुरिणा मन जा दूरि करे",
+  "heading": "।। रागु भैरवी भजनु ।। 110 ।। 255 ।।",
+  "tek": [
+    "सत्नाम साखी जपि तूं मनड़ा,फुरिणा मन जा दूरि करे"
+  ],
+  "romanTek": [
+    "Satnam Sakhi Jap Tu Manraphurina Man Ja Door Kare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्नाम साखी मन्न्नु अनादी, सन्त जपे विया आदि जुयादी।",
+        "तन मन जी सभु कटे उपाधी, भणितीअ में भरपूरि करे"
+      ],
+      "romanLines": [
+        "Satnam Sakhi Mantr Anadi, Sant Jape Viya Adi Jugadi",
+        "Tan Man Ji Sab Kate Upadhi, Bhagitia Mein Bharpur Kare"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्नाम साखी नामु नियारो, भवसागर खां तारण हारो ।",
+        "जो सुमरे हरि लगे पियारो, कालु न तंहिं मजिबूर करे"
+      ],
+      "romanLines": [
+        "Satnam Sakhi Naam Niyaro, Bhavsagar Khaan Taran Haro",
+        "Jo Sumre Hari Lage Piyaro, Kaal Na Tahin Majibur Kare"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्नाम साखी जे त जपिनि था, तापनि में से कीन तपनि था।",
+        "कहे टेऊँ जग बन्धन कपिनि था, चित जी चिन्ता चूरि करे"
+      ],
+      "romanLines": [
+        "Satnam Sakhi Je Ta Japin Tha, Tapan Mein Se Kin Tapan Tha",
+        "Kahe Teun Jag Bandhan Kapin Tha, Chit Ji Chinta Chur Kare"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जननी"
+      ],
+      "romanLines": [
+        "Janni"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्नाम साखी जपि तूं मनड़ा,फुरिणा मन जा दूरि करे"
+    ],
+    [
+      "सत्नाम साखी मन्न्नु अनादी, सन्त जपे विया आदि जुयादी।",
+      "तन मन जी सभु कटे उपाधी, भणितीअ में भरपूरि करे"
+    ],
+    [
+      "सत्नाम साखी नामु नियारो, भवसागर खां तारण हारो ।",
+      "जो सुमरे हरि लगे पियारो, कालु न तंहिं मजिबूर करे"
+    ],
+    [
+      "सत्नाम साखी जे त जपिनि था, तापनि में से कीन तपनि था।",
+      "कहे टेऊँ जग बन्धन कपिनि था, चित जी चिन्ता चूरि करे"
+    ],
+    [
+      "जननी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satnam Sakhi Jap Tu Manraphurina Man Ja Door Kare"
+    ],
+    [
+      "Satnam Sakhi Mantr Anadi, Sant Jape Viya Adi Jugadi",
+      "Tan Man Ji Sab Kate Upadhi, Bhagitia Mein Bharpur Kare"
+    ],
+    [
+      "Satnam Sakhi Naam Niyaro, Bhavsagar Khaan Taran Haro",
+      "Jo Sumre Hari Lage Piyaro, Kaal Na Tahin Majibur Kare"
+    ],
+    [
+      "Satnam Sakhi Je Ta Japin Tha, Tapan Mein Se Kin Tapan Tha",
+      "Kahe Teun Jag Bandhan Kapin Tha, Chit Ji Chinta Chur Kare"
+    ],
+    [
+      "Janni"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 110,
+  "overallOrder": 255,
+  "bhajanNumber": 255,
+  "pageNumber": 144,
+  "pageLabel": "144",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 144",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-suhelo-hari-tu-suhelo-kajani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-suhelo-hari-tu-suhelo-kajani",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "सुहेलो हरी तूं सुहेलो कजांइ",
+  "romanTitle": "Suhelo Hari Tu Suhelo Kajani",
+  "firstLine": "सुहेलो हरी तूं सुहेलो कजांइ",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 13 ।। 545 ।।",
+  "tek": [
+    "सुहेलो हरी तूं सुहेलो कजांइ ।",
+    "मुंहिंजो अन्ति वेलो सुहेलो कजांडइ"
+  ],
+  "romanTek": [
+    "Suhelo Hari Tu Suhelo Kajani",
+    "Muhinjo Ant Velo Suhelo Kajani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अचनि जे कदर्हि वींहं दुखनि जा खणी ।",
+        "दुखनि में न दातर दुहदेलो कजांड"
+      ],
+      "romanLines": [
+        "Achan Je Kadashtin Dinhan Dukhan Ja Khani",
+        "Dukhan Mein Na Datar Duhelo Kajani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "खुश्युनि में गुज़ारियां हमेशां हरी।",
+        "न गजारे रामनि में राहेलो कजांइ"
+      ],
+      "romanLines": [
+        "Khushyun Mein Guzariyan Hamesha Hari",
+        "Na Gare Raman Mein Grihelo Kajani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हुजीं साणु मूंसां सदाईं हरी ।",
+        "विछोड़े संदो तूं न वेलो कजांइ"
+      ],
+      "romanLines": [
+        "Hujin Saan Munsan Sadai Hari",
+        "Vichhore Sando Tu Na Velo Kajani"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ मुंहिंजो अर्जु ही सुणी ।",
+        "अची अन्ति वेले तूं मेलो कजांडइ"
+      ],
+      "romanLines": [
+        "Kahe Teun Muhinjo Arj Hi Suni",
+        "Achi Ant Vele Tu Melo Kajani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सुहेलो हरी तूं सुहेलो कजांइ ।",
+      "मुंहिंजो अन्ति वेलो सुहेलो कजांडइ"
+    ],
+    [
+      "अचनि जे कदर्हि वींहं दुखनि जा खणी ।",
+      "दुखनि में न दातर दुहदेलो कजांड"
+    ],
+    [
+      "खुश्युनि में गुज़ारियां हमेशां हरी।",
+      "न गजारे रामनि में राहेलो कजांइ"
+    ],
+    [
+      "हुजीं साणु मूंसां सदाईं हरी ।",
+      "विछोड़े संदो तूं न वेलो कजांइ"
+    ],
+    [
+      "कहे टेऊँ मुंहिंजो अर्जु ही सुणी ।",
+      "अची अन्ति वेले तूं मेलो कजांडइ"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Suhelo Hari Tu Suhelo Kajani",
+      "Muhinjo Ant Velo Suhelo Kajani"
+    ],
+    [
+      "Achan Je Kadashtin Dinhan Dukhan Ja Khani",
+      "Dukhan Mein Na Datar Duhelo Kajani"
+    ],
+    [
+      "Khushyun Mein Guzariyan Hamesha Hari",
+      "Na Gare Raman Mein Grihelo Kajani"
+    ],
+    [
+      "Hujin Saan Munsan Sadai Hari",
+      "Vichhore Sando Tu Na Velo Kajani"
+    ],
+    [
+      "Kahe Teun Muhinjo Arj Hi Suni",
+      "Achi Ant Vele Tu Melo Kajani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 13,
+  "overallOrder": 545,
+  "bhajanNumber": 545,
+  "pageNumber": 303,
+  "pageLabel": "303",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 303",
+  "updatedAt": "2026-12-21"
+}

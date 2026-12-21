@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-prabhu-jahinjo-aa-rakhivar-var-vigo-na-thiye-tho-tanhijo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-prabhu-jahinjo-aa-rakhivar-var-vigo-na-thiye-tho-tanhijo",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "प्रभू जंहिंजो आ रसत्रिवारु, वारु विंगो ना थिए थो तंहिंजो",
+  "romanTitle": "Prabhu Jahinjo Aa Rakhivar, Var Vigo Na Thiye Tho Tanhijo",
+  "firstLine": "प्रभू जंहिंजो आ रसत्रिवारु, वारु विंगो ना थिए थो तंहिंजो",
+  "heading": "।। रागु जोगु भजनु ।। 24 ।। 629 ।।",
+  "tek": [
+    "प्रभू जंहिंजो आ रसत्रिवारु, वारु विंगो ना थिए थो तंहिंजो"
+  ],
+  "romanTek": [
+    "Prabhu Jahinjo Aa Rakhivar, Var Vigo Na Thiye Tho Tanhijo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दुश्मन तोड़े वेरु वधाइनि, चड़नि कुंडुनि खां अची सताइनि",
+        "पर जंहिं नज़र करे करितारु"
+      ],
+      "romanLines": [
+        "Dushman Tore Ver Vadhain, Chain Kundun Khaan Achi Satain",
+        "Par Janhin Nazar Kare Karitar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "समुंडछुलनि भलि जबल जलनि जे, धरिती धुदे तूफ़ान लगनि जे।",
+        "पर जंहिं महर करे मनठारू"
+      ],
+      "romanLines": [
+        "Samud Chhulan Bhal Jabal Jalan Je, Dhariti Dhude Tufan Lagan Je",
+        "Par Janhtin Mahar Kare Manthar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ताप टई भलि देहि दुखाइनि, कष्ट किरोड़ें अची कम्बाइनि।",
+        "पर जंहिं दया करे दातारु 3"
+      ],
+      "romanLines": [
+        "Taap Tai Bhal Deh Dukhain, Kasht Kirore Achi Kambain",
+        "Par Janhin Daya Kare Datar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ बढ़ शरणि राम जी, आश छदे तूं ख़लिक आम जी ।",
+        "जो जनु पकिड़े हरि आधार"
+      ],
+      "romanLines": [
+        "Kahe Teun Vath Sharan Ram Ji, Ash Chhade Tu Khalik Am Ji",
+        "Jo Jan Pakire Hari Aadhar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रभू जंहिंजो आ रसत्रिवारु, वारु विंगो ना थिए थो तंहिंजो"
+    ],
+    [
+      "दुश्मन तोड़े वेरु वधाइनि, चड़नि कुंडुनि खां अची सताइनि",
+      "पर जंहिं नज़र करे करितारु"
+    ],
+    [
+      "समुंडछुलनि भलि जबल जलनि जे, धरिती धुदे तूफ़ान लगनि जे।",
+      "पर जंहिं महर करे मनठारू"
+    ],
+    [
+      "ताप टई भलि देहि दुखाइनि, कष्ट किरोड़ें अची कम्बाइनि।",
+      "पर जंहिं दया करे दातारु 3"
+    ],
+    [
+      "कहे टेऊँ बढ़ शरणि राम जी, आश छदे तूं ख़लिक आम जी ।",
+      "जो जनु पकिड़े हरि आधार"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Prabhu Jahinjo Aa Rakhivar, Var Vigo Na Thiye Tho Tanhijo"
+    ],
+    [
+      "Dushman Tore Ver Vadhain, Chain Kundun Khaan Achi Satain",
+      "Par Janhin Nazar Kare Karitar"
+    ],
+    [
+      "Samud Chhulan Bhal Jabal Jalan Je, Dhariti Dhude Tufan Lagan Je",
+      "Par Janhtin Mahar Kare Manthar"
+    ],
+    [
+      "Taap Tai Bhal Deh Dukhain, Kasht Kirore Achi Kambain",
+      "Par Janhin Daya Kare Datar"
+    ],
+    [
+      "Kahe Teun Vath Sharan Ram Ji, Ash Chhade Tu Khalik Am Ji",
+      "Jo Jan Pakire Hari Aadhar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 24,
+  "overallOrder": 629,
+  "bhajanNumber": 629,
+  "pageNumber": 349,
+  "pageLabel": "349",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 349",
+  "updatedAt": "2026-12-21"
+}

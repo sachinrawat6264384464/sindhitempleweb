@@ -1,0 +1,104 @@
+{
+  "id": "sindhi-ishq-ajib-angan-mu-ayobirih-kai-barisat-adyun",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ishq-ajib-angan-mu-ayobirih-kai-barisat-adyun",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "इश्कु अजीबु अडणि मूं आयो,बिरिह कई बरिसाति अद्यूं",
+  "romanTitle": "Ishq Ajib Angan Mu Ayobirih Kai Barisat Adyun",
+  "firstLine": "इश्कु अजीबु अडणि मूं आयो,बिरिह कई बरिसाति अद्यूं",
+  "heading": "।। रागु तिलंगु भजनु ।। 37 ।। 318 ।।",
+  "tek": [
+    "इश्कु अजीबु अडणि मूं आयो,बिरिह कई बरिसाति अद्यूं"
+  ],
+  "romanTek": [
+    "Ishq Ajib Angan Mu Ayobirih Kai Barisat Adyun"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "महिबत मन में मौज मचाई, तलब रही ना ताति अच्यूं"
+      ],
+      "romanLines": [
+        "Mahibat Man Mein Mauj Machai, Talab Rahi Na Tat Adyu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "लोकनि खां थे पाणु लिकायुमि, इश्क कयो इसिबाति अच्यूं"
+      ],
+      "romanLines": [
+        "Lokan Khaan The Paan Likayum, Ishq Kayo Isibat Adyu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "इश्क उते कयो दाख़िलु मूंखे, जिते दींडु न राति अच्यूं"
+      ],
+      "romanLines": [
+        "Ishq Ute Kayo Dakhil Mukhe, Jite Dinhun Na Rat Adyu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सिर साफु सुन्ातुमि, मुहिकमु थी महिलाति अद्यूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Sir Saph Sunjatum, Muhikam Thi Mahilat Adyu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "इश्कु अजीबु अडणि मूं आयो,बिरिह कई बरिसाति अद्यूं"
+    ],
+    [
+      "महिबत मन में मौज मचाई, तलब रही ना ताति अच्यूं"
+    ],
+    [
+      "लोकनि खां थे पाणु लिकायुमि, इश्क कयो इसिबाति अच्यूं"
+    ],
+    [
+      "इश्क उते कयो दाख़िलु मूंखे, जिते दींडु न राति अच्यूं"
+    ],
+    [
+      "कहे टेऊँ सिर साफु सुन्ातुमि, मुहिकमु थी महिलाति अद्यूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ishq Ajib Angan Mu Ayobirih Kai Barisat Adyun"
+    ],
+    [
+      "Mahibat Man Mein Mauj Machai, Talab Rahi Na Tat Adyu"
+    ],
+    [
+      "Lokan Khaan The Paan Likayum, Ishq Kayo Isibat Adyu"
+    ],
+    [
+      "Ishq Ute Kayo Dakhil Mukhe, Jite Dinhun Na Rat Adyu"
+    ],
+    [
+      "Kahe Teun Sir Saph Sunjatum, Muhikam Thi Mahilat Adyu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 37,
+  "overallOrder": 318,
+  "bhajanNumber": 318,
+  "pageNumber": 178,
+  "pageLabel": "178",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 178",
+  "updatedAt": "2026-12-21"
+}

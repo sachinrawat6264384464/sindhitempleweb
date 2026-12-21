@@ -1,0 +1,119 @@
+{
+  "id": "sindhi-dil-tariphi-the-jinije-khatir-se-sant-sachara-aiya",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dil-tariphi-the-jinije-khatir-se-sant-sachara-aiya",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "दिलि तड़िफी थे जिनिजे ख़ातिरि, से सन्त सचारा आइया",
+  "romanTitle": "Dil Tariphi The Jinije Khatir, Se Sant Sachara Aiya",
+  "firstLine": "दिलि तड़िफी थे जिनिजे ख़ातिरि, से सन्त सचारा आइया",
+  "heading": "।। रागु पहाड़ी भजनु ।। 84 ।। 529 ।।",
+  "tek": [
+    "दिलि तड़िफी थे जिनिजे ख़ातिरि, से सन्त सचारा आइया ।",
+    "महिर करे मिसिकीन मथां दाता दिलिवारा आइया"
+  ],
+  "romanTek": [
+    "Dil Tariphi The Jinije Khatir, Se Sant Sachara Aiya",
+    "Mahir Kare Misikin Mathan Data Dilivara Aiya"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कडिड़ी महिमां तिनिजी जायां मां ।",
+        "लख थोरा तिनिजा भांयां मां ।",
+        "बाझ करे बालक ते पंहिंजी, परम पियारा आइया ॥॥॥",
+        "अजु दिलि खे बहारी आई आ",
+        "खुशी मन में खूबु समाई आ ।",
+        "कहिड़ी भेट धरियां तिनिजे अथियां,भरे पेर उदारा आइया"
+      ],
+      "romanLines": [
+        "Kahiri Mahiman Tiniji Gayan Maan",
+        "Lakh Thora Tinija Bhanyan Maan",
+        "Bajh Kare Balak Te Panhiji, Param Piyara Aiya"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कहे टेऊँ मंगल मनायां थो ।",
+        "मिली जीत तिनीसां जायां थो ।",
+        "करे दया दास ते दीनबन्धू, से अन्दर उजारा आइया"
+      ],
+      "romanLines": [
+        "Kahe Dil Khe Bahari Ai Aa",
+        "Khushi Man Mein Khub Samai Aa",
+        "Kahiri Bhet Dhariyan Tinije Agiyanbhare Per Udara Aiya"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जननी"
+      ],
+      "romanLines": [
+        "Janni Teun Mangal Manaya Tho",
+        "Mili Git Tinisan Gayan Tho",
+        "Kare Daya Das Te Dinbandhu, Se Andar Ujara Aiya"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दिलि तड़िफी थे जिनिजे ख़ातिरि, से सन्त सचारा आइया ।",
+      "महिर करे मिसिकीन मथां दाता दिलिवारा आइया"
+    ],
+    [
+      "कडिड़ी महिमां तिनिजी जायां मां ।",
+      "लख थोरा तिनिजा भांयां मां ।",
+      "बाझ करे बालक ते पंहिंजी, परम पियारा आइया ॥॥॥",
+      "अजु दिलि खे बहारी आई आ",
+      "खुशी मन में खूबु समाई आ ।",
+      "कहिड़ी भेट धरियां तिनिजे अथियां,भरे पेर उदारा आइया"
+    ],
+    [
+      "कहे टेऊँ मंगल मनायां थो ।",
+      "मिली जीत तिनीसां जायां थो ।",
+      "करे दया दास ते दीनबन्धू, से अन्दर उजारा आइया"
+    ],
+    [
+      "जननी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dil Tariphi The Jinije Khatir, Se Sant Sachara Aiya",
+      "Mahir Kare Misikin Mathan Data Dilivara Aiya"
+    ],
+    [
+      "Kahiri Mahiman Tiniji Gayan Maan",
+      "Lakh Thora Tinija Bhanyan Maan",
+      "Bajh Kare Balak Te Panhiji, Param Piyara Aiya"
+    ],
+    [
+      "Kahe Dil Khe Bahari Ai Aa",
+      "Khushi Man Mein Khub Samai Aa",
+      "Kahiri Bhet Dhariyan Tinije Agiyanbhare Per Udara Aiya"
+    ],
+    [
+      "Janni Teun Mangal Manaya Tho",
+      "Mili Git Tinisan Gayan Tho",
+      "Kare Daya Das Te Dinbandhu, Se Andar Ujara Aiya"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 84,
+  "overallOrder": 529,
+  "bhajanNumber": 529,
+  "pageNumber": 294,
+  "pageLabel": "294",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 294",
+  "updatedAt": "2026-12-21"
+}

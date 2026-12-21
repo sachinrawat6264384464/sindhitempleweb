@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-vadhu-lal-lal-lal-lahi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-vadhu-lal-lal-lal-lahi",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "वढु लालु लालु लालु लही",
+  "romanTitle": "Vadhu Lal Lal Lal Lahi",
+  "firstLine": "वढु लालु लालु लालु लही",
+  "heading": "।। रागु आसा भजनु ।। 34 ।। 66 ।।",
+  "tek": [
+    "वढु लालु लालु लालु लही।",
+    "झाती पाए जीअ पंहिंजे में लोचे वढ़ तूं लालु लही"
+  ],
+  "romanTek": [
+    "Vadhu Lal Lal Lal Lahi",
+    "Jhati Paaye Jia Panhije Mein Loche Vadh Tu Lal Lahi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "लालु परे कुछ तोखां नाहे, लालु अमोलकु तूंदी आहें।",
+        "छो न पाण खे पाण में पाएँ, हाल अन्दरि बरिहालु रही"
+      ],
+      "romanLines": [
+        "Laalu Pare Kuchh Tokhan Naahe, Lal Amolak Tunhi Aahe",
+        "Chho Na Paan Khe Paan Mein Paen, Hal Andar Barihal Rahi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अणद्ूँदे भोले त भुलायुइ, सचु छदे कच खे त कमायुइ।",
+        "कूड़े संग में धोखो पायुड, झूठो सिरि जंजालु सही"
+      ],
+      "romanLines": [
+        "Anhande Bhole Ta Bhulayui, Sach Chhade Kach Khe Ta Kamayui",
+        "Kure Sang Mein Dhokho Payui, Jhutho Sir Janjaal Sahi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दमक लाल जी आहि निराली, खुदी छदे तंहिं दिसे जो ख्याली।",
+        "सजे जग़त जो थे सो वाली, पल में करे निहालु मही"
+      ],
+      "romanLines": [
+        "Damak Lal Ji Aahi Nirali, Khudi Chhade Tahin Dise Jo Khyali",
+        "Saje Jagat Jo The So Vali, Pal Mein Kare Nihal Mahi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ टे पड़िदा लाहे, लालु अमोलकु दिसु तूं ठाहे।",
+        "पूरण पद खे बढ तूं पाए, चरन कमल णुर दयाल गही"
+      ],
+      "romanLines": [
+        "Kahe Teun Te Parida Laahe, Lal Amolak Dis Tu Thahe",
+        "Puran Pad Khe Vadh Tu Paaye, Charan Kamal Gur Dayal Gahi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "वढु लालु लालु लालु लही।",
+      "झाती पाए जीअ पंहिंजे में लोचे वढ़ तूं लालु लही"
+    ],
+    [
+      "लालु परे कुछ तोखां नाहे, लालु अमोलकु तूंदी आहें।",
+      "छो न पाण खे पाण में पाएँ, हाल अन्दरि बरिहालु रही"
+    ],
+    [
+      "अणद्ूँदे भोले त भुलायुइ, सचु छदे कच खे त कमायुइ।",
+      "कूड़े संग में धोखो पायुड, झूठो सिरि जंजालु सही"
+    ],
+    [
+      "दमक लाल जी आहि निराली, खुदी छदे तंहिं दिसे जो ख्याली।",
+      "सजे जग़त जो थे सो वाली, पल में करे निहालु मही"
+    ],
+    [
+      "कहे टेऊँ टे पड़िदा लाहे, लालु अमोलकु दिसु तूं ठाहे।",
+      "पूरण पद खे बढ तूं पाए, चरन कमल णुर दयाल गही"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Vadhu Lal Lal Lal Lahi",
+      "Jhati Paaye Jia Panhije Mein Loche Vadh Tu Lal Lahi"
+    ],
+    [
+      "Laalu Pare Kuchh Tokhan Naahe, Lal Amolak Tunhi Aahe",
+      "Chho Na Paan Khe Paan Mein Paen, Hal Andar Barihal Rahi"
+    ],
+    [
+      "Anhande Bhole Ta Bhulayui, Sach Chhade Kach Khe Ta Kamayui",
+      "Kure Sang Mein Dhokho Payui, Jhutho Sir Janjaal Sahi"
+    ],
+    [
+      "Damak Lal Ji Aahi Nirali, Khudi Chhade Tahin Dise Jo Khyali",
+      "Saje Jagat Jo The So Vali, Pal Mein Kare Nihal Mahi"
+    ],
+    [
+      "Kahe Teun Te Parida Laahe, Lal Amolak Dis Tu Thahe",
+      "Puran Pad Khe Vadh Tu Paaye, Charan Kamal Gur Dayal Gahi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 34,
+  "overallOrder": 66,
+  "bhajanNumber": 66,
+  "pageNumber": 35,
+  "pageLabel": "35",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 35",
+  "updatedAt": "2026-12-21"
+}

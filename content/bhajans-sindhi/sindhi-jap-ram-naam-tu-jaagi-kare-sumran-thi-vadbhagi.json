@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-jap-ram-naam-tu-jaagi-kare-sumran-thi-vadbhagi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jap-ram-naam-tu-jaagi-kare-sumran-thi-vadbhagi",
+  "categoryId": "sindhi-raag-khambhaat",
+  "categoryName": "रागु खंभातु",
+  "romanCategoryName": "Raag Khambhaat",
+  "title": "जपि रामु नामु तूं जाणी । करे सुमरनु थी वदभाणी",
+  "romanTitle": "Jap Ram Naam Tu Jaagi | Kare Sumran Thi Vadbhagi",
+  "firstLine": "जपि रामु नामु तूं जाणी । करे सुमरनु थी वदभाणी",
+  "heading": "।। रागु खंभातु भजनु ।। 14 ।। 395 ।।",
+  "tek": [
+    "जपि रामु नामु तूं जाणी । करे सुमरनु थी वदभाणी"
+  ],
+  "romanTek": [
+    "Jap Ram Naam Tu Jaagi | Kare Sumran Thi Vadbhagi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "काया माया जूठी जाणी, प्रभूअ खे करि हरिदमु साणी ।",
+        "दिसिजांइ पंहिंजो पाणु सुन्ञाणी, आंहीं सूरत सायी"
+      ],
+      "romanLines": [
+        "Kaya Maya Jutthi Jaani, Prabhu Khe Kar Hardam Sani",
+        "Disijani Pahinjo Paan Sunjjhani, Anhin Surat Sagi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कुठम्बु कबीलो साथी नांहे मतिलब जो परिवारू ।",
+        "अचु वज्मु जो ही जगत पसारो कूड़ो थई वर्डिवारु।",
+        "करि हाणे तूं त सुजायी"
+      ],
+      "romanLines": [
+        "Kutamb Kabilo Sathi Nanhe Matilab Jo Parivar",
+        "Ach Vanj Jo Hi Jagat Pasaro Kuro Thai Vahinvar",
+        "Kar Hane Tu Ta Sujagi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहता टेऊँ बंधन टोड़े, माया खां मुंहु पंहिंजो मोड़े।",
+        "प्रीति पकी प्रभूअ सां जोड़े, थी पूरो वैराणी"
+      ],
+      "romanLines": [
+        "Kahta Teun Bandhan Tore, Maya Khaan Muhun Pahinjo More",
+        "Priti Paki Prabhu Saan Jore, Thi Puro Vairagi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जपि रामु नामु तूं जाणी । करे सुमरनु थी वदभाणी"
+    ],
+    [
+      "काया माया जूठी जाणी, प्रभूअ खे करि हरिदमु साणी ।",
+      "दिसिजांइ पंहिंजो पाणु सुन्ञाणी, आंहीं सूरत सायी"
+    ],
+    [
+      "कुठम्बु कबीलो साथी नांहे मतिलब जो परिवारू ।",
+      "अचु वज्मु जो ही जगत पसारो कूड़ो थई वर्डिवारु।",
+      "करि हाणे तूं त सुजायी"
+    ],
+    [
+      "कहता टेऊँ बंधन टोड़े, माया खां मुंहु पंहिंजो मोड़े।",
+      "प्रीति पकी प्रभूअ सां जोड़े, थी पूरो वैराणी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jap Ram Naam Tu Jaagi | Kare Sumran Thi Vadbhagi"
+    ],
+    [
+      "Kaya Maya Jutthi Jaani, Prabhu Khe Kar Hardam Sani",
+      "Disijani Pahinjo Paan Sunjjhani, Anhin Surat Sagi"
+    ],
+    [
+      "Kutamb Kabilo Sathi Nanhe Matilab Jo Parivar",
+      "Ach Vanj Jo Hi Jagat Pasaro Kuro Thai Vahinvar",
+      "Kar Hane Tu Ta Sujagi"
+    ],
+    [
+      "Kahta Teun Bandhan Tore, Maya Khaan Muhun Pahinjo More",
+      "Priti Paki Prabhu Saan Jore, Thi Puro Vairagi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-khambhaat",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 14,
+  "overallOrder": 395,
+  "bhajanNumber": 395,
+  "pageNumber": 219,
+  "pageLabel": "219",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 219",
+  "updatedAt": "2026-12-21"
+}

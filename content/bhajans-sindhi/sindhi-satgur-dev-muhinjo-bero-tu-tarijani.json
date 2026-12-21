@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-satgur-dev-muhinjo-bero-tu-tarijani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-dev-muhinjo-bero-tu-tarijani",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "सत्युर देव मुंहिंजो, बेड़ो तूं तारिजांडइ",
+  "romanTitle": "Satgur Dev Muhinjo, Bero Tu Tarijani",
+  "firstLine": "सत्युर देव मुंहिंजो, बेड़ो तूं तारिजांडइ",
+  "heading": "।। रागु पीलो भजनु ।। 6 ।। 566 ।।",
+  "tek": [
+    "सत्युर देव मुंहिंजो, बेड़ो तूं तारिजांडइ"
+  ],
+  "romanTek": [
+    "Satgur Dev Muhinjo, Bero Tu Tarijani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भवरसिंधु आहे भारी, वन्मां थो वहंदो तंहिमें ।",
+        "संसनि जे छोलिनि मंझां, बेड़ो तूं तारिजांड"
+      ],
+      "romanLines": [
+        "Bhavsindh Aahe Bhari, Vanjan Tho Vahrido Tanhtime",
+        "Sansan Je Chholin Manjhan, Bero Tu Tarijani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "चिन्ता जो चकरू भारी, तृष्ना तूफ़ानु कहिरी ।",
+        "सूरनि जे सीर तिखीअ मां, बेड़ो तूं तारिजांड"
+      ],
+      "romanLines": [
+        "Chinta Jo Chakar Bhari, Trishna Tufan Kahiri",
+        "Suran Je Sir Tikhia Maan, Bero Tu Tarijani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जन्मु विव्मायुमि सारो, कया मूं पाप केई ।",
+        "अजामेल पापीअ जिऊअं, बेड़ो तूं तारिजांइ"
+      ],
+      "romanLines": [
+        "Janm Vinjayum Saro, Kaya Mu Paap Kei",
+        "Ajamel Papia Jiyan, Bero Tu Tarijani"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ अर्जु मुंहिजो, सुणिजि सबाझा सांईं।",
+        "जिएं तिएं नंगु सुञ्ाणी, बेड़ो तूं तारिजांड"
+      ],
+      "romanLines": [
+        "Kahe Teun Arj Muhinjo, Sunij Sabajha Sani",
+        "Jien Tien Nang Sunjani, Bero Tu Tarijani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्युर देव मुंहिंजो, बेड़ो तूं तारिजांडइ"
+    ],
+    [
+      "भवरसिंधु आहे भारी, वन्मां थो वहंदो तंहिमें ।",
+      "संसनि जे छोलिनि मंझां, बेड़ो तूं तारिजांड"
+    ],
+    [
+      "चिन्ता जो चकरू भारी, तृष्ना तूफ़ानु कहिरी ।",
+      "सूरनि जे सीर तिखीअ मां, बेड़ो तूं तारिजांड"
+    ],
+    [
+      "जन्मु विव्मायुमि सारो, कया मूं पाप केई ।",
+      "अजामेल पापीअ जिऊअं, बेड़ो तूं तारिजांइ"
+    ],
+    [
+      "कहे टेऊँ अर्जु मुंहिजो, सुणिजि सबाझा सांईं।",
+      "जिएं तिएं नंगु सुञ्ाणी, बेड़ो तूं तारिजांड"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Dev Muhinjo, Bero Tu Tarijani"
+    ],
+    [
+      "Bhavsindh Aahe Bhari, Vanjan Tho Vahrido Tanhtime",
+      "Sansan Je Chholin Manjhan, Bero Tu Tarijani"
+    ],
+    [
+      "Chinta Jo Chakar Bhari, Trishna Tufan Kahiri",
+      "Suran Je Sir Tikhia Maan, Bero Tu Tarijani"
+    ],
+    [
+      "Janm Vinjayum Saro, Kaya Mu Paap Kei",
+      "Ajamel Papia Jiyan, Bero Tu Tarijani"
+    ],
+    [
+      "Kahe Teun Arj Muhinjo, Sunij Sabajha Sani",
+      "Jien Tien Nang Sunjani, Bero Tu Tarijani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 566,
+  "bhajanNumber": 566,
+  "pageNumber": 312,
+  "pageLabel": "312",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 312",
+  "updatedAt": "2026-12-21"
+}

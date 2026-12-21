@@ -1,0 +1,91 @@
+{
+  "id": "sindhi-satgur-je-updesh-saan-jiare-marande-tu-jagan-vanande-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-je-updesh-saan-jiare-marande-tu-jagan-vanande-tu",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "सत्गुर जे उपदेश सां, जीअरे मरदें तूं, जयि व्णंदें तूं",
+  "romanTitle": "Satgur Je Updesh Saan, Jiare Marande Tu, Jagan Vanande Tu",
+  "firstLine": "सत्गुर जे उपदेश सां, जीअरे मरदें तूं, जयि व्णंदें तूं",
+  "heading": "।। रागु कोह्यारी भजनु ।। 18 ।। 371 ।।",
+  "tek": [
+    "सत्गुर जे उपदेश सां, जीअरे मरदें तूं, जयि व्णंदें तूं"
+  ],
+  "romanTek": [
+    "Satgur Je Updesh Saan, Jiare Marande Tu, Jagan Vanande Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मरण वारनि जो मानु थी, कुल्हे चढ़ेंदें तूं ॥ ॥",
+        "सांगो छदे सिर साह जो, ब्रह्म बणदें तूं"
+      ],
+      "romanLines": [
+        "Maran Varan Jo Man Thi, Kulhe Chadhunden Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "लादावा जे देश दे, पेरू खणंदें तूं"
+      ],
+      "romanLines": [
+        "Laadaavaa Chhade Sir Sah Jo, Brahm Banande Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ संसार खां, पारि तरदें तूं"
+      ],
+      "romanLines": [
+        "Kahe Je Desh De, Peru Khanande Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्गुर जे उपदेश सां, जीअरे मरदें तूं, जयि व्णंदें तूं"
+    ],
+    [
+      "मरण वारनि जो मानु थी, कुल्हे चढ़ेंदें तूं ॥ ॥",
+      "सांगो छदे सिर साह जो, ब्रह्म बणदें तूं"
+    ],
+    [
+      "लादावा जे देश दे, पेरू खणंदें तूं"
+    ],
+    [
+      "कहे टेऊँ संसार खां, पारि तरदें तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Je Updesh Saan, Jiare Marande Tu, Jagan Vanande Tu"
+    ],
+    [
+      "Maran Varan Jo Man Thi, Kulhe Chadhunden Tu"
+    ],
+    [
+      "Laadaavaa Chhade Sir Sah Jo, Brahm Banande Tu"
+    ],
+    [
+      "Kahe Je Desh De, Peru Khanande Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 18,
+  "overallOrder": 371,
+  "bhajanNumber": 371,
+  "pageNumber": 207,
+  "pageLabel": "207",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 207",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,143 @@
+{
+  "id": "sindhi-jag-mein-thi-aaen-insaan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jag-mein-thi-aaen-insaan",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "जण में थी आएं इन्सानु",
+  "romanTitle": "Jag Mein Thi Aaen Insaan",
+  "firstLine": "जण में थी आएं इन्सानु",
+  "heading": "।। रागु आसा भजनु ।। 21 ।। 53 ।।",
+  "tek": [
+    "जण में थी आएं इन्सानु,",
+    "कम इन्सानी करि तूं पियारा, कीन बणिजि हैवानु"
+  ],
+  "romanTek": [
+    "Jag Mein Thi Aaen Insaan,",
+    "Kam Insani Kar Tu Piyara, Kin Banij Hevan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "शान शर्म ऐं मान मर्म सां हलिजि रखी तूं ध्यानु।",
+        "चोरी यारी जूआ न करि तूं मासु न खाउ अजान"
+      ],
+      "romanLines": [
+        "Shan Sharm Ain Man Marm Saan Halij Rakhi Tu Dhyan",
+        "Chori Yari Jua Na Kar Tu Mas Na Khau Ajan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कपटु ईर्षा कढी अन्दर मां प्रेमु रखिजि प्रधानु।",
+        "सत्गुर अथियां सीसु निवाइजि हुजत छढे अभिमानु"
+      ],
+      "romanLines": [
+        "Kapat Irsha Kadhi Andar Maan Prem Rakhij Pradhan",
+        "Satgur Agiyan Sis Nivaij Hujat Chhade Abhiman"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "रसिना सां सचु बोलिजि मिठिड़ो कूड़ न बोलि सुजान।",
+        "कथा कीर्तनु सुणी कननि सां दुरिमति हरि अज्ञानु"
+      ],
+      "romanLines": [
+        "Rasina Saan Sach Bolij Mithiro Kur Na Bol Sujan",
+        "Katha Kirtan Suni Kanan Saan Durimti Hari Agyan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "अख्युनि सां दिसु सत्पुरुषनि खे ग़ैरत छढे जुमानु ।",
+        "टहिल हथनि सां करे हमेशां धन जो दे तूं दानु"
+      ],
+      "romanLines": [
+        "Akhyun Saan Dis Satpurushan Khe Shairat Chhade Guman",
+        "Tahil Hathan Saan Kare Hamesha Dhan Jo De Tu Dan"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहे टेऊँ धरि ध्यानु गुरनि जो सुमरि श्री भणिवानु ।",
+        "मन खे मारे शांती धारे करि पंहिंजो कल्यानु"
+      ],
+      "romanLines": [
+        "Kahe Teun Dhar Dhyan Guran Jo Sumar Shri Bhagwan",
+        "Man Khe Mare Shanti Dhare Kar Pahinjo Kalyan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जण में थी आएं इन्सानु,",
+      "कम इन्सानी करि तूं पियारा, कीन बणिजि हैवानु"
+    ],
+    [
+      "शान शर्म ऐं मान मर्म सां हलिजि रखी तूं ध्यानु।",
+      "चोरी यारी जूआ न करि तूं मासु न खाउ अजान"
+    ],
+    [
+      "कपटु ईर्षा कढी अन्दर मां प्रेमु रखिजि प्रधानु।",
+      "सत्गुर अथियां सीसु निवाइजि हुजत छढे अभिमानु"
+    ],
+    [
+      "रसिना सां सचु बोलिजि मिठिड़ो कूड़ न बोलि सुजान।",
+      "कथा कीर्तनु सुणी कननि सां दुरिमति हरि अज्ञानु"
+    ],
+    [
+      "अख्युनि सां दिसु सत्पुरुषनि खे ग़ैरत छढे जुमानु ।",
+      "टहिल हथनि सां करे हमेशां धन जो दे तूं दानु"
+    ],
+    [
+      "कहे टेऊँ धरि ध्यानु गुरनि जो सुमरि श्री भणिवानु ।",
+      "मन खे मारे शांती धारे करि पंहिंजो कल्यानु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jag Mein Thi Aaen Insaan,",
+      "Kam Insani Kar Tu Piyara, Kin Banij Hevan"
+    ],
+    [
+      "Shan Sharm Ain Man Marm Saan Halij Rakhi Tu Dhyan",
+      "Chori Yari Jua Na Kar Tu Mas Na Khau Ajan"
+    ],
+    [
+      "Kapat Irsha Kadhi Andar Maan Prem Rakhij Pradhan",
+      "Satgur Agiyan Sis Nivaij Hujat Chhade Abhiman"
+    ],
+    [
+      "Rasina Saan Sach Bolij Mithiro Kur Na Bol Sujan",
+      "Katha Kirtan Suni Kanan Saan Durimti Hari Agyan"
+    ],
+    [
+      "Akhyun Saan Dis Satpurushan Khe Shairat Chhade Guman",
+      "Tahil Hathan Saan Kare Hamesha Dhan Jo De Tu Dan"
+    ],
+    [
+      "Kahe Teun Dhar Dhyan Guran Jo Sumar Shri Bhagwan",
+      "Man Khe Mare Shanti Dhare Kar Pahinjo Kalyan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 21,
+  "overallOrder": 53,
+  "bhajanNumber": 53,
+  "pageNumber": 28,
+  "pageLabel": "28",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 28",
+  "updatedAt": "2026-12-21"
+}

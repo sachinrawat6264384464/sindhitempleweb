@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-de-tu-hardam-de-kuchh-dan-dukhyan-khe-de",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-de-tu-hardam-de-kuchh-dan-dukhyan-khe-de",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "दे तूं हरिदमु दे । कुछ दानु दुख्यनि खे दे",
+  "romanTitle": "De Tu Hardam De | Kuchh Dan Dukhyan Khe De",
+  "firstLine": "दे तूं हरिदमु दे । कुछ दानु दुख्यनि खे दे",
+  "heading": "।। रागु पीलो भजनु ।। 20 ।। 580 ।।",
+  "tek": [
+    "दे तूं हरिदमु दे । कुछ दानु दुख्यनि खे दे"
+  ],
+  "romanTek": [
+    "De Tu Hardam De | Kuchh Dan Dukhyan Khe De"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दुनिया दौलत माल ख़ज़ाना, बारा बज़ीचा छठे मकाना ।",
+        "तूं वेंदें हितां लद़े"
+      ],
+      "romanLines": [
+        "Duniya Daulat Mal Khazana, Bara Bazicha Chhade Makana",
+        "Tu Vede Hitan Ladhe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दीन दुख्यनि खे जेकी दींदे, सोई साणु हितां तूं नींदें ।",
+        "बियो वेंदें सभई छठे"
+      ],
+      "romanLines": [
+        "Din Dukhyan Khe Jeki Dinde, Soi Saan Hitan Tu Ninden",
+        "Biyo Vede Sabhi Chhade"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दान बिना धनु आहि अजायो, दानु करे करि सेघु सजायो।",
+        "दे दीननि खे त सदे"
+      ],
+      "romanLines": [
+        "Dan Bina Dhan Aahi Ajayo, Dan Kare Kar Segh Sajayo",
+        "De Dinan Khe Ta Sade"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "दानु दिनो ना कंहिंजो वेंदो, टेडँ औरब्रीअ में कमि ईदो ।",
+        "थो सुर्ग में जाइ अदे"
+      ],
+      "romanLines": [
+        "Dan Dino Na Kanhijo Vedo, Teu Aukhia Mein Kam Ido",
+        "Tho Surg Mein Jai Adhe"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दे तूं हरिदमु दे । कुछ दानु दुख्यनि खे दे"
+    ],
+    [
+      "दुनिया दौलत माल ख़ज़ाना, बारा बज़ीचा छठे मकाना ।",
+      "तूं वेंदें हितां लद़े"
+    ],
+    [
+      "दीन दुख्यनि खे जेकी दींदे, सोई साणु हितां तूं नींदें ।",
+      "बियो वेंदें सभई छठे"
+    ],
+    [
+      "दान बिना धनु आहि अजायो, दानु करे करि सेघु सजायो।",
+      "दे दीननि खे त सदे"
+    ],
+    [
+      "दानु दिनो ना कंहिंजो वेंदो, टेडँ औरब्रीअ में कमि ईदो ।",
+      "थो सुर्ग में जाइ अदे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "De Tu Hardam De | Kuchh Dan Dukhyan Khe De"
+    ],
+    [
+      "Duniya Daulat Mal Khazana, Bara Bazicha Chhade Makana",
+      "Tu Vede Hitan Ladhe"
+    ],
+    [
+      "Din Dukhyan Khe Jeki Dinde, Soi Saan Hitan Tu Ninden",
+      "Biyo Vede Sabhi Chhade"
+    ],
+    [
+      "Dan Bina Dhan Aahi Ajayo, Dan Kare Kar Segh Sajayo",
+      "De Dinan Khe Ta Sade"
+    ],
+    [
+      "Dan Dino Na Kanhijo Vedo, Teu Aukhia Mein Kam Ido",
+      "Tho Surg Mein Jai Adhe"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 20,
+  "overallOrder": 580,
+  "bhajanNumber": 580,
+  "pageNumber": 319,
+  "pageLabel": "319",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 319",
+  "updatedAt": "2026-12-21"
+}

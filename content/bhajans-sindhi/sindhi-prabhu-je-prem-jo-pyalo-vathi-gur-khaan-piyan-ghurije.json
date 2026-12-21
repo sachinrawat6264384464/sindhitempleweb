@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-prabhu-je-prem-jo-pyalo-vathi-gur-khaan-piyan-ghurije",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-prabhu-je-prem-jo-pyalo-vathi-gur-khaan-piyan-ghurije",
+  "categoryId": "sindhi-raag-kanso",
+  "categoryName": "रागु कंसो",
+  "romanCategoryName": "Raag Kanso",
+  "title": "प्रभूअ जे प्रेम जो प्यालो, वठी गुर खां पियणु घुरिजे",
+  "romanTitle": "Prabhu Je Prem Jo Pyalo, Vathi Gur Khaan Piyan Ghurije",
+  "firstLine": "प्रभूअ जे प्रेम जो प्यालो, वठी गुर खां पियणु घुरिजे",
+  "heading": "।। रागु कंसो भजनु ।। 10 ।। 437 ।।",
+  "tek": [
+    "प्रभूअ जे प्रेम जो प्यालो, वठी गुर खां पियणु घुरिजे ।",
+    "जुरूअ खे सीसु भेटा में, सचीअ सिक सां दियणु घुरिजे"
+  ],
+  "romanTek": [
+    "Prabhu Je Prem Jo Pyalo, Vathi Gur Khaan Piyan Ghurije",
+    "Garua Khe Sis Bheta Mein, Sachia Sik Saan Diyan Ghurije"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "लजाऊं लोक जूं लाहे, बधिजि संदिरो सचो साहे ।",
+        "प्रियनि जे पार दे काहे, नकी पुठिते हटणु घुरिजे"
+      ],
+      "romanLines": [
+        "Lajaaun Lok Jun Laahe, Badhij Sandiro Sacho Sahe",
+        "Prayan Je Par De Kahe, Naki Puthite Hatan Ghurije"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "छदढे अभिमानु तन धन जो, मिटाए मानु सभु मन जो।",
+        "छठे अरिमानु लोकनि जो, मरी जग में जियणु घुरिजे"
+      ],
+      "romanLines": [
+        "Chhade Abhiman Tan Dhan Jo, Mitaye Man Sab Man Jo",
+        "Ude Ariman Lokan Jo, Mari Jag Mein Jiyan Ghurije"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कटे कुल मोह जी जारी, छदे जफ़िलत करे त्यारी ।",
+        "खटी संसार मां सारी, समरुू सच जो खणणु घुरिजे"
+      ],
+      "romanLines": [
+        "Krate Kul Moh Ji Jari, Chhade Gafilat Kare Tyari",
+        "Vrati Sansar Maan Sari, Samar Sach Jo Khanan Ghurije"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ समुझ धारे, दीयो गुर ज्ञान जो बारे ।",
+        "खंधो जम काल जो वारे, निसंगु निरभै थियणु घुरिजे"
+      ],
+      "romanLines": [
+        "Kahe Teun Samujh Dhare, Diyo Gur Gyaan Jo Bare",
+        "Vrandho Jam Kaal Jo Vare, Nisang Nirbhai Thiyan Ghurije"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रभूअ जे प्रेम जो प्यालो, वठी गुर खां पियणु घुरिजे ।",
+      "जुरूअ खे सीसु भेटा में, सचीअ सिक सां दियणु घुरिजे"
+    ],
+    [
+      "लजाऊं लोक जूं लाहे, बधिजि संदिरो सचो साहे ।",
+      "प्रियनि जे पार दे काहे, नकी पुठिते हटणु घुरिजे"
+    ],
+    [
+      "छदढे अभिमानु तन धन जो, मिटाए मानु सभु मन जो।",
+      "छठे अरिमानु लोकनि जो, मरी जग में जियणु घुरिजे"
+    ],
+    [
+      "कटे कुल मोह जी जारी, छदे जफ़िलत करे त्यारी ।",
+      "खटी संसार मां सारी, समरुू सच जो खणणु घुरिजे"
+    ],
+    [
+      "कहे टेऊँ समुझ धारे, दीयो गुर ज्ञान जो बारे ।",
+      "खंधो जम काल जो वारे, निसंगु निरभै थियणु घुरिजे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Prabhu Je Prem Jo Pyalo, Vathi Gur Khaan Piyan Ghurije",
+      "Garua Khe Sis Bheta Mein, Sachia Sik Saan Diyan Ghurije"
+    ],
+    [
+      "Lajaaun Lok Jun Laahe, Badhij Sandiro Sacho Sahe",
+      "Prayan Je Par De Kahe, Naki Puthite Hatan Ghurije"
+    ],
+    [
+      "Chhade Abhiman Tan Dhan Jo, Mitaye Man Sab Man Jo",
+      "Ude Ariman Lokan Jo, Mari Jag Mein Jiyan Ghurije"
+    ],
+    [
+      "Krate Kul Moh Ji Jari, Chhade Gafilat Kare Tyari",
+      "Vrati Sansar Maan Sari, Samar Sach Jo Khanan Ghurije"
+    ],
+    [
+      "Kahe Teun Samujh Dhare, Diyo Gur Gyaan Jo Bare",
+      "Vrandho Jam Kaal Jo Vare, Nisang Nirbhai Thiyan Ghurije"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kanso",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 437,
+  "bhajanNumber": 437,
+  "pageNumber": 243,
+  "pageLabel": "243",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 243",
+  "updatedAt": "2026-12-21"
+}

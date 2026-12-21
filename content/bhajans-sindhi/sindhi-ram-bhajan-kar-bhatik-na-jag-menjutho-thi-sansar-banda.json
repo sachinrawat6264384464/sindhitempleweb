@@ -1,0 +1,93 @@
+{
+  "id": "sindhi-ram-bhajan-kar-bhatik-na-jag-menjutho-thi-sansar-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ram-bhajan-kar-bhatik-na-jag-menjutho-thi-sansar-banda",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "राम भजनु करि भटिकु न जग में,जूठो थी संसारू बन्दा",
+  "romanTitle": "Ram Bhajan Kar Bhatik Na Jag Menjutho Thi Sansar Banda",
+  "firstLine": "राम भजनु करि भटिकु न जग में,जूठो थी संसारू बन्दा",
+  "heading": "।। रागु तिलंगु भजनु ।। 39 ।। 320 ।।",
+  "tek": [
+    "राम भजनु करि भटिकु न जग में,जूठो थी संसारू बन्दा"
+  ],
+  "romanTek": [
+    "Ram Bhajan Kar Bhatik Na Jag Menjutho Thi Sansar Banda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "राम भजन बिनु संगि न कोई, मतिलब जो परिवारु बन्दा॥",
+        "राम भजन बिनु शांति मिले ना, हीला करीं हज़ारु बन्दा"
+      ],
+      "romanLines": [
+        "Ram Bhajan Bin Sang Na Koi, Matilab Jo Parivar Banda || 11",
+        "Ram Bhajan Bin Shanti Mile Na, Hila Karin Hazar Banda"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम भजन बिनु आहे जग में, मनुषु जनमु बेकारू बन्दा"
+      ],
+      "romanLines": [
+        "Ram Bhajan Bin Aahe Jag Mein, Manush Janam Bekar Banda"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ बी कारि छदे करि, राम भजन सां प्यारू बन्दा"
+      ],
+      "romanLines": [
+        "Kahe Teun Bi Kar Chhade Kar, Ram Bhajan Saan Pyar Banda"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "राम भजनु करि भटिकु न जग में,जूठो थी संसारू बन्दा"
+    ],
+    [
+      "राम भजन बिनु संगि न कोई, मतिलब जो परिवारु बन्दा॥",
+      "राम भजन बिनु शांति मिले ना, हीला करीं हज़ारु बन्दा"
+    ],
+    [
+      "राम भजन बिनु आहे जग में, मनुषु जनमु बेकारू बन्दा"
+    ],
+    [
+      "कहे टेऊँ बी कारि छदे करि, राम भजन सां प्यारू बन्दा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ram Bhajan Kar Bhatik Na Jag Menjutho Thi Sansar Banda"
+    ],
+    [
+      "Ram Bhajan Bin Sang Na Koi, Matilab Jo Parivar Banda || 11",
+      "Ram Bhajan Bin Shanti Mile Na, Hila Karin Hazar Banda"
+    ],
+    [
+      "Ram Bhajan Bin Aahe Jag Mein, Manush Janam Bekar Banda"
+    ],
+    [
+      "Kahe Teun Bi Kar Chhade Kar, Ram Bhajan Saan Pyar Banda"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 39,
+  "overallOrder": 320,
+  "bhajanNumber": 320,
+  "pageNumber": 179,
+  "pageLabel": "179",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 179",
+  "updatedAt": "2026-12-21"
+}

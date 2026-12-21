@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-satguru-thi-parmeshvar-panmanush-gurua-khe-na-tu-janij",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satguru-thi-parmeshvar-panmanush-gurua-khe-na-tu-janij",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "सत्गुरू थी परमेश्वर पाण,मनुषु गुरूअ खे ना तूं जाणिजि",
+  "romanTitle": "Satguru Thi Parmeshvar Panmanush Gurua Khe Na Tu Janij",
+  "firstLine": "सत्गुरू थी परमेश्वर पाण,मनुषु गुरूअ खे ना तूं जाणिजि",
+  "heading": "।। रागु जोगु भजनु ।। 59 ।। 664 ।।",
+  "tek": [
+    "सत्गुरू थी परमेश्वर पाण,मनुषु गुरूअ खे ना तूं जाणिजि"
+  ],
+  "romanTek": [
+    "Satguru Thi Parmeshvar Panmanush Gurua Khe Na Tu Janij"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत् चित् आनन्दु निर्युणु जोई, सत्गुरू बणिजी आयो सोई",
+        "इहो वेदनि जो आहि वख्याणु"
+      ],
+      "romanLines": [
+        "Sat Chit Anand Nirgun Joi, Satguru Baniji Ayo Soi",
+        "Iho Vedan Jo Aahi Vakhyan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्गुर में साहिबु थो बोले, पंहिंजे गुझ खे पाण थो खोले ।",
+        "जुरमुखु थी तंहिखे त सुन्नाणु"
+      ],
+      "romanLines": [
+        "Satgur Mein Sahib Tho Bole, Pahinje Gujh Khe Paan Tho Khole",
+        "Gurmukh Thi Tanhinkhe Ta Sujhan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्गुर खे जंहिं साफु सुञ्ातो, पारब्रह्म खे तंहिं आ पातो ।",
+        "समुझ इहा तूं पूरण जाणु"
+      ],
+      "romanLines": [
+        "Satgur Khe Jahin Saph Sujhato, Parabrahm Khe Tahin Aa Pato",
+        "Samujh Iha Tu Puran Jan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सत्गुर खे जो ब्रह्म पछाणे, कहे टेऊँ सो आनन्दु माणे ।",
+        "पाए पूरणु पदु निर्बाणु"
+      ],
+      "romanLines": [
+        "Satgur Khe Jo Brahm Pachhane, Kahe Teun So Anand Mane",
+        "Paaye Puran Pad Nirban"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्गुरू थी परमेश्वर पाण,मनुषु गुरूअ खे ना तूं जाणिजि"
+    ],
+    [
+      "सत् चित् आनन्दु निर्युणु जोई, सत्गुरू बणिजी आयो सोई",
+      "इहो वेदनि जो आहि वख्याणु"
+    ],
+    [
+      "सत्गुर में साहिबु थो बोले, पंहिंजे गुझ खे पाण थो खोले ।",
+      "जुरमुखु थी तंहिखे त सुन्नाणु"
+    ],
+    [
+      "सत्गुर खे जंहिं साफु सुञ्ातो, पारब्रह्म खे तंहिं आ पातो ।",
+      "समुझ इहा तूं पूरण जाणु"
+    ],
+    [
+      "सत्गुर खे जो ब्रह्म पछाणे, कहे टेऊँ सो आनन्दु माणे ।",
+      "पाए पूरणु पदु निर्बाणु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satguru Thi Parmeshvar Panmanush Gurua Khe Na Tu Janij"
+    ],
+    [
+      "Sat Chit Anand Nirgun Joi, Satguru Baniji Ayo Soi",
+      "Iho Vedan Jo Aahi Vakhyan"
+    ],
+    [
+      "Satgur Mein Sahib Tho Bole, Pahinje Gujh Khe Paan Tho Khole",
+      "Gurmukh Thi Tanhinkhe Ta Sujhan"
+    ],
+    [
+      "Satgur Khe Jahin Saph Sujhato, Parabrahm Khe Tahin Aa Pato",
+      "Samujh Iha Tu Puran Jan"
+    ],
+    [
+      "Satgur Khe Jo Brahm Pachhane, Kahe Teun So Anand Mane",
+      "Paaye Puran Pad Nirban"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 59,
+  "overallOrder": 664,
+  "bhajanNumber": 664,
+  "pageNumber": 368,
+  "pageLabel": "368",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 368",
+  "updatedAt": "2026-12-21"
+}

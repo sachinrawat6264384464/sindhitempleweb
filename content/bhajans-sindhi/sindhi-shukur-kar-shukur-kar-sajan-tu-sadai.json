@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-shukur-kar-shukur-kar-sajan-tu-sadai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-shukur-kar-shukur-kar-sajan-tu-sadai",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "शुकुरू करि शुकुरू करि, सजण तूं सदाई",
+  "romanTitle": "Shukur Kar Shukur Kar, Sajan Tu Sadai",
+  "firstLine": "शुकुरू करि शुकुरू करि, सजण तूं सदाई",
+  "heading": "।। रागु पहाड़ी भजनु ।। 10 ।। 455 ।।",
+  "tek": [
+    "शुकुरू करि शुकुरू करि, सजण तूं सदाई।",
+    "बिना शुकुर मुंह मां, कढिजि बी न वाई"
+  ],
+  "romanTek": [
+    "Shukur Kar Shukur Kar, Sajan Tu Sadai",
+    "Bina Shukur Munh Maan, Kadhij Bi Na Vai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रखे रामु जीएं, रहिजि राज़ी तंहिंते ।",
+        "करि न दांह कदहीं, रखी रंजु राई"
+      ],
+      "romanLines": [
+        "Rakhe Ram Jien, Rahij Razi Tanhinte",
+        "Kar Na Danhan Kadhhin, Rakhi Raj Rai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "रखी चाह चित में, घणो कीन घुरू तूं ।",
+        "प्रभूअ जे दिने ते, सबुरू धारि भाई"
+      ],
+      "romanLines": [
+        "Rakhi Chah Chit Mein, Ghano Kin Ghur Tu",
+        "Prabhu Je Dine Te, Sabur Dhar Bhai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "शुकुरू एँ सबुरू ही, वणे थो प्रभूअ खे ।",
+        "शुकुर रे न हरि खे, वणे जाल्हि काई"
+      ],
+      "romanLines": [
+        "Shukur Ain Sabur Hi, Vane Tho Prabhu Khe",
+        "Shukur Re Na Hari Khe, Vane Ghalh Kai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सबुरुू दिलि में धारे, शुकुरु बोलि मुंह सां।",
+        "कहे टेऊँ जंहिंसां, अघे सभु कमाई"
+      ],
+      "romanLines": [
+        "Sabur Dil Mein Dhare, Shukur Bol Munh Saan",
+        "Kahe Teun Janhinsan, Aghe Sab Kamai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "शुकुरू करि शुकुरू करि, सजण तूं सदाई।",
+      "बिना शुकुर मुंह मां, कढिजि बी न वाई"
+    ],
+    [
+      "रखे रामु जीएं, रहिजि राज़ी तंहिंते ।",
+      "करि न दांह कदहीं, रखी रंजु राई"
+    ],
+    [
+      "रखी चाह चित में, घणो कीन घुरू तूं ।",
+      "प्रभूअ जे दिने ते, सबुरू धारि भाई"
+    ],
+    [
+      "शुकुरू एँ सबुरू ही, वणे थो प्रभूअ खे ।",
+      "शुकुर रे न हरि खे, वणे जाल्हि काई"
+    ],
+    [
+      "सबुरुू दिलि में धारे, शुकुरु बोलि मुंह सां।",
+      "कहे टेऊँ जंहिंसां, अघे सभु कमाई"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Shukur Kar Shukur Kar, Sajan Tu Sadai",
+      "Bina Shukur Munh Maan, Kadhij Bi Na Vai"
+    ],
+    [
+      "Rakhe Ram Jien, Rahij Razi Tanhinte",
+      "Kar Na Danhan Kadhhin, Rakhi Raj Rai"
+    ],
+    [
+      "Rakhi Chah Chit Mein, Ghano Kin Ghur Tu",
+      "Prabhu Je Dine Te, Sabur Dhar Bhai"
+    ],
+    [
+      "Shukur Ain Sabur Hi, Vane Tho Prabhu Khe",
+      "Shukur Re Na Hari Khe, Vane Ghalh Kai"
+    ],
+    [
+      "Sabur Dil Mein Dhare, Shukur Bol Munh Saan",
+      "Kahe Teun Janhinsan, Aghe Sab Kamai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 455,
+  "bhajanNumber": 455,
+  "pageNumber": 252,
+  "pageLabel": "252",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 252",
+  "updatedAt": "2026-12-21"
+}

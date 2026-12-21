@@ -1,0 +1,117 @@
+{
+  "id": "sindhi-kar-tu-bhalai-vo-sab-saan-kar-tu-bhalai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kar-tu-bhalai-vo-sab-saan-kar-tu-bhalai",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "करि तूं भलाई वो सभ सां करि तूं भलाई",
+  "romanTitle": "Kar Tu Bhalai Vo Sab Saan Kar Tu Bhalai",
+  "firstLine": "करि तूं भलाई वो सभ सां करि तूं भलाई",
+  "heading": "।। रागु आसा भजनु ।। 57 ।। 89 ।।",
+  "tek": [
+    "करि तूं भलाई वो सभ सां करि तूं भलाई।",
+    "भुलिजी बि कजाइ कीन कंहिंसां बन्दा बुराई"
+  ],
+  "romanTek": [
+    "Kar Tu Bhalai Vo Sab Saan Kar Tu Bhalai",
+    "Bhuliji Ba Kajai Kin Kanhtinsan Banda Burai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भलाईअ जो फलु त मिठा नेठि थई भलो।",
+        "बुराईअ मां पैदा थिए दुखनि जो सलो।",
+        "संत सचनि आइहि इहा साख सुणाई ॥"
+      ],
+      "romanLines": [
+        "Bhalaia Jo Phal Ta Mitha Neth Thai Bhalo",
+        "Buraia Maan Paida Thiye Dukhan Jo Salo",
+        "Sant Sachan Aahi Iha Sakh Sunai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भले साणु भलो करे जगत में हरिको ।",
+        "बुरे साणु भलो करे विरिलो नरु को ।",
+        "ऋषी मुनी तंहिंजी सदा करिनि वदाई"
+      ],
+      "romanLines": [
+        "Bhale Saan Bhalo Kare Jagat Mein Hariko",
+        "Bure Saan Bhalo Kare Virilo Nar Ko",
+        "Rishi Muni Tanhiji Sada Karin Badhai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बुराईअ सां दुष्टबुधी दाढो थियो दुखी।",
+        "भलाईअ सां चन्द्रहासु सदा थियो सुरब्री।",
+        "कहे टेऊँ आहि प्रसिद्ध जाल्हि इहाई"
+      ],
+      "romanLines": [
+        "Buraia Saan Dushtabudhi Dadho Thiyo Dukhi",
+        "Bhalaia Saan Chandrahas Sada Thiyo Sukhi",
+        "Kahe Teun Aahi Prasiddh Galh Ihai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करि तूं भलाई वो सभ सां करि तूं भलाई।",
+      "भुलिजी बि कजाइ कीन कंहिंसां बन्दा बुराई"
+    ],
+    [
+      "भलाईअ जो फलु त मिठा नेठि थई भलो।",
+      "बुराईअ मां पैदा थिए दुखनि जो सलो।",
+      "संत सचनि आइहि इहा साख सुणाई ॥"
+    ],
+    [
+      "भले साणु भलो करे जगत में हरिको ।",
+      "बुरे साणु भलो करे विरिलो नरु को ।",
+      "ऋषी मुनी तंहिंजी सदा करिनि वदाई"
+    ],
+    [
+      "बुराईअ सां दुष्टबुधी दाढो थियो दुखी।",
+      "भलाईअ सां चन्द्रहासु सदा थियो सुरब्री।",
+      "कहे टेऊँ आहि प्रसिद्ध जाल्हि इहाई"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kar Tu Bhalai Vo Sab Saan Kar Tu Bhalai",
+      "Bhuliji Ba Kajai Kin Kanhtinsan Banda Burai"
+    ],
+    [
+      "Bhalaia Jo Phal Ta Mitha Neth Thai Bhalo",
+      "Buraia Maan Paida Thiye Dukhan Jo Salo",
+      "Sant Sachan Aahi Iha Sakh Sunai"
+    ],
+    [
+      "Bhale Saan Bhalo Kare Jagat Mein Hariko",
+      "Bure Saan Bhalo Kare Virilo Nar Ko",
+      "Rishi Muni Tanhiji Sada Karin Badhai"
+    ],
+    [
+      "Buraia Saan Dushtabudhi Dadho Thiyo Dukhi",
+      "Bhalaia Saan Chandrahas Sada Thiyo Sukhi",
+      "Kahe Teun Aahi Prasiddh Galh Ihai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 57,
+  "overallOrder": 89,
+  "bhajanNumber": 89,
+  "pageNumber": 49,
+  "pageLabel": "49",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 49",
+  "updatedAt": "2026-12-21"
+}

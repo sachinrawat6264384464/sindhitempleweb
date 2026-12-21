@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-sangi-milandam-shal-nene-maan-roz-niharya",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sangi-milandam-shal-nene-maan-roz-niharya",
+  "categoryId": "sindhi-raag-khambhaat",
+  "categoryName": "रागु खंभातु",
+  "romanCategoryName": "Raag Khambhaat",
+  "title": "सांगी मिलंदमि शाल, नेणे मां रोज़ु निहार्या",
+  "romanTitle": "Sangi Milandam Shal, Nene Maan Roz Niharya",
+  "firstLine": "सांगी मिलंदमि शाल, नेणे मां रोज़ु निहार्या",
+  "heading": "।। रागु खंभातु भजनु ।। 2 ।। 383 ।।",
+  "tek": [
+    "सांगी मिलंदमि शाल, नेणे मां रोज़ु निहार्या"
+  ],
+  "romanTek": [
+    "Sangi Milandam Shal, Nene Maan Roz Niharya"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सांगिनि जी मां सगड़ी आहियां, बे कंहिंजी मां असुली नाहियां।",
+        "सुञ् में जे रखिपाल, कदर्हि से कीन विसार्या ॥"
+      ],
+      "romanLines": [
+        "Sangin Ji Maan Sagri Aahiyan, Be Kanhiji Maan Asuli Nahiyan",
+        "Sunj Mein Je Rakhipal, Kadahtin Se Kin Visarya"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सांगिनि खे थो साहु संभारे, प्रेम पियालो वियड़ा पियारे ।",
+        "हीणा थियड़ा हाल, रोई राति गुज़ार्या"
+      ],
+      "romanLines": [
+        "Sangin Khe Tho Sah Sambhare, Prem Piyalo Viyra Piyare",
+        "Hina Thiyra Hal, Roi Rat Guzarya"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सांगिनि लड़ मां सेज विछाई, मिलंदा मूंखे जीअरे जाई ।",
+        "आसण तिनिजा उजाल, बान्हीं थी त बुहार्या"
+      ],
+      "romanLines": [
+        "Sangin Lad Maan Sej Vichhai, Milanda Munkhe Jiare Jai",
+        "Asan Tinija Ujal, Banhin Thi Ta Buharya"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ नींडुं लातुमि अग में,कोन दिसां थी जहिड़नि जग में।",
+        "आहिनि से त अकाल, जुड़ियो दिलि खे जियार्या"
+      ],
+      "romanLines": [
+        "Kahe Teun Ninhun Latum Ag Menkon Disan Thi Jahiran Jag Mein",
+        "Adhin Se Ta Akaal, Juriyo Dil Khe Jiyarya"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सांगी मिलंदमि शाल, नेणे मां रोज़ु निहार्या"
+    ],
+    [
+      "सांगिनि जी मां सगड़ी आहियां, बे कंहिंजी मां असुली नाहियां।",
+      "सुञ् में जे रखिपाल, कदर्हि से कीन विसार्या ॥"
+    ],
+    [
+      "सांगिनि खे थो साहु संभारे, प्रेम पियालो वियड़ा पियारे ।",
+      "हीणा थियड़ा हाल, रोई राति गुज़ार्या"
+    ],
+    [
+      "सांगिनि लड़ मां सेज विछाई, मिलंदा मूंखे जीअरे जाई ।",
+      "आसण तिनिजा उजाल, बान्हीं थी त बुहार्या"
+    ],
+    [
+      "कहे टेऊँ नींडुं लातुमि अग में,कोन दिसां थी जहिड़नि जग में।",
+      "आहिनि से त अकाल, जुड़ियो दिलि खे जियार्या"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sangi Milandam Shal, Nene Maan Roz Niharya"
+    ],
+    [
+      "Sangin Ji Maan Sagri Aahiyan, Be Kanhiji Maan Asuli Nahiyan",
+      "Sunj Mein Je Rakhipal, Kadahtin Se Kin Visarya"
+    ],
+    [
+      "Sangin Khe Tho Sah Sambhare, Prem Piyalo Viyra Piyare",
+      "Hina Thiyra Hal, Roi Rat Guzarya"
+    ],
+    [
+      "Sangin Lad Maan Sej Vichhai, Milanda Munkhe Jiare Jai",
+      "Asan Tinija Ujal, Banhin Thi Ta Buharya"
+    ],
+    [
+      "Kahe Teun Ninhun Latum Ag Menkon Disan Thi Jahiran Jag Mein",
+      "Adhin Se Ta Akaal, Juriyo Dil Khe Jiyarya"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-khambhaat",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 383,
+  "bhajanNumber": 383,
+  "pageNumber": 213,
+  "pageLabel": "213",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 213",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-sarityun-muhinjo-sang-santan-saan-lage",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sarityun-muhinjo-sang-santan-saan-lage",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "सरित्यूं मुंरहिजो सड संतनि सां लगे",
+  "romanTitle": "Sarityun Muhinjo Sang Santan Saan Lage",
+  "firstLine": "सरित्यूं मुंरहिजो सड संतनि सां लगे",
+  "heading": "।। रागु तिलंगु भजनु ।। 24 ।। 305 ।।",
+  "tek": [
+    "सरित्यूं मुंरहिजो सड संतनि सां लगे ।",
+    "नींहुं नऔओं मूं कीनकी लातो सिज चंड खां हो अरे"
+  ],
+  "romanTek": [
+    "Sarityun Muhinjo Sang Santan Saan Lage",
+    "Ninhun Naon Mu Kinki Lato Sij Chand Khaan Ho Age"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अंगु असुल जो लिखियलु आहे, केरु सघे ना तंहिंखे डाहे।",
+        "लोकु भली प्यो वे"
+      ],
+      "romanLines": [
+        "Ang Asul Jo Likhiyal Aahe, Ker Saghe Na Tanhikhe Dahe",
+        "Lok Bhali Pyo Vaje"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संतनि बख़िशियो धनु आ जोई, खाधे खरचे खुटे न सोई।",
+        "ठगु न कोई ठडे"
+      ],
+      "romanLines": [
+        "Santan Bakhishiyo Dhan Aa Joi, Khadhe Kharche Khute Na Soi",
+        "Thagh Na Koi Thage"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मन इन्द्रियुनि जो वेजु हटाए, संतनि सारुू दिनो समुझाए ।",
+        "झिलिमिलि जोती जज़े"
+      ],
+      "romanLines": [
+        "Man Indriyun Jo Veg Hatae, Santan Sar Dino Samujhae",
+        "Jhilimil Joti Jage"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "संगु संतनि जो कीन छदींदुसि, टेऊँ मनु तिनि साणु गदींदुसि।",
+        "पवंदुसि तिनि जे परे"
+      ],
+      "romanLines": [
+        "Sang Santan Jo Kin Chhadindus, Teun Man Tin Saan Gadhindus",
+        "Pavandus Tin Je Pane"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जननी"
+      ],
+      "romanLines": [
+        "Janni"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सरित्यूं मुंरहिजो सड संतनि सां लगे ।",
+      "नींहुं नऔओं मूं कीनकी लातो सिज चंड खां हो अरे"
+    ],
+    [
+      "अंगु असुल जो लिखियलु आहे, केरु सघे ना तंहिंखे डाहे।",
+      "लोकु भली प्यो वे"
+    ],
+    [
+      "संतनि बख़िशियो धनु आ जोई, खाधे खरचे खुटे न सोई।",
+      "ठगु न कोई ठडे"
+    ],
+    [
+      "मन इन्द्रियुनि जो वेजु हटाए, संतनि सारुू दिनो समुझाए ।",
+      "झिलिमिलि जोती जज़े"
+    ],
+    [
+      "संगु संतनि जो कीन छदींदुसि, टेऊँ मनु तिनि साणु गदींदुसि।",
+      "पवंदुसि तिनि जे परे"
+    ],
+    [
+      "जननी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sarityun Muhinjo Sang Santan Saan Lage",
+      "Ninhun Naon Mu Kinki Lato Sij Chand Khaan Ho Age"
+    ],
+    [
+      "Ang Asul Jo Likhiyal Aahe, Ker Saghe Na Tanhikhe Dahe",
+      "Lok Bhali Pyo Vaje"
+    ],
+    [
+      "Santan Bakhishiyo Dhan Aa Joi, Khadhe Kharche Khute Na Soi",
+      "Thagh Na Koi Thage"
+    ],
+    [
+      "Man Indriyun Jo Veg Hatae, Santan Sar Dino Samujhae",
+      "Jhilimil Joti Jage"
+    ],
+    [
+      "Sang Santan Jo Kin Chhadindus, Teun Man Tin Saan Gadhindus",
+      "Pavandus Tin Je Pane"
+    ],
+    [
+      "Janni"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 24,
+  "overallOrder": 305,
+  "bhajanNumber": 305,
+  "pageNumber": 172,
+  "pageLabel": "172",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 172",
+  "updatedAt": "2026-12-21"
+}

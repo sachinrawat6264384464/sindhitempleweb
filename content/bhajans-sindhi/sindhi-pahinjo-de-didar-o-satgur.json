@@ -1,0 +1,117 @@
+{
+  "id": "sindhi-pahinjo-de-didar-o-satgur",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-pahinjo-de-didar-o-satgur",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "पंहिंजो दे दीदारू, ओ सत्गुर",
+  "romanTitle": "Pahinjo De Didar, O Satgur",
+  "firstLine": "पंहिंजो दे दीदारू, ओ सत्गुर",
+  "heading": "।। रागु जोगु भजनु ।। 11 ।। 616 ।।",
+  "tek": [
+    "पंहिंजो दे दीदारू, ओ सत्गुर,",
+    "दर्शन जी सिक आहि घणी मूं"
+  ],
+  "romanTek": [
+    "Pahinjo De Didar, O Satgur,",
+    "Darshan Ji Sik Aahi Ghani Mu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्युर तुंहिंजे सिक में मूंखे पलि पति पूर पवनि।",
+        "यादि करे गुण जाल्रहियूं तुंहिंजूं नेणें नार वहनि ।",
+        "बियो न वणे वहिंवारू"
+      ],
+      "romanLines": [
+        "Satgur Tunhatije Sik Mein Munkhe Pal Pal Pur Pavan",
+        "Yad Kare Gun Galhiyun Tunhijun Nenen Nar Vahan",
+        "Biyo Na Vane Varhivaru"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दर्शन बिनु आ ज़हिर बराबरि जीअणु ही मुंहिंजो ।",
+        "मछुलीअ जो जिअं नीर बिना थिए जीअणु थो अंहिंजो।",
+        "दे दर्शनु दिलिठारु"
+      ],
+      "romanLines": [
+        "Darshan Bin Aa Zahar Barabar Jian Hi Muhinjo",
+        "Machhulia Jo Jiyan Nir Bina Thiye Jian Tho Anhijo",
+        "De Darshan Dilitharu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पलक सभाणी घड़ी सभायी साई मां भायां ।",
+        "कहे टेऊँ गुर दर्शनु तुंहिंजो जदहीं मां पायां ।",
+        "दर्शन तां बलिहारु 3"
+      ],
+      "romanLines": [
+        "Palak Sabhagi Ghari Sabhagi Sai Maan Bhayan",
+        "Kahe Teun Gur Darshan Tuhinjo Jadhin Maan Payan",
+        "Darshan Taan Balihar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पंहिंजो दे दीदारू, ओ सत्गुर,",
+      "दर्शन जी सिक आहि घणी मूं"
+    ],
+    [
+      "सत्युर तुंहिंजे सिक में मूंखे पलि पति पूर पवनि।",
+      "यादि करे गुण जाल्रहियूं तुंहिंजूं नेणें नार वहनि ।",
+      "बियो न वणे वहिंवारू"
+    ],
+    [
+      "दर्शन बिनु आ ज़हिर बराबरि जीअणु ही मुंहिंजो ।",
+      "मछुलीअ जो जिअं नीर बिना थिए जीअणु थो अंहिंजो।",
+      "दे दर्शनु दिलिठारु"
+    ],
+    [
+      "पलक सभाणी घड़ी सभायी साई मां भायां ।",
+      "कहे टेऊँ गुर दर्शनु तुंहिंजो जदहीं मां पायां ।",
+      "दर्शन तां बलिहारु 3"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Pahinjo De Didar, O Satgur,",
+      "Darshan Ji Sik Aahi Ghani Mu"
+    ],
+    [
+      "Satgur Tunhatije Sik Mein Munkhe Pal Pal Pur Pavan",
+      "Yad Kare Gun Galhiyun Tunhijun Nenen Nar Vahan",
+      "Biyo Na Vane Varhivaru"
+    ],
+    [
+      "Darshan Bin Aa Zahar Barabar Jian Hi Muhinjo",
+      "Machhulia Jo Jiyan Nir Bina Thiye Jian Tho Anhijo",
+      "De Darshan Dilitharu"
+    ],
+    [
+      "Palak Sabhagi Ghari Sabhagi Sai Maan Bhayan",
+      "Kahe Teun Gur Darshan Tuhinjo Jadhin Maan Payan",
+      "Darshan Taan Balihar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 11,
+  "overallOrder": 616,
+  "bhajanNumber": 616,
+  "pageNumber": 341,
+  "pageLabel": "341",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 341",
+  "updatedAt": "2026-12-21"
+}

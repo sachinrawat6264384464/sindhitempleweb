@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-sakhi-sirjanhar-saan-thi-zat-asanji",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sakhi-sirjanhar-saan-thi-zat-asanji",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "साखी सिरजणहारू, सा थी ज़ाति असांजी",
+  "romanTitle": "Sakhi Sirjanhar, Saan Thi Zat Asanji",
+  "firstLine": "साखी सिरजणहारू, सा थी ज़ाति असांजी",
+  "heading": "।। रागु पहाड़ी भजनु ।। 1 ।। 446 ।।",
+  "tek": [
+    "साखी सिरजणहारू, सा थी ज़ाति असांजी"
+  ],
+  "romanTek": [
+    "Sakhi Sirjanhar, Saan Thi Zat Asanji"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पंजनि ततनि जो पिठ्िरो आहे, तंहिंमें आतमु सारु ।",
+        "सा थी दाति असांजी"
+      ],
+      "romanLines": [
+        "Panjan Tatan Jo Pinjiro Aahe, Tanhime Aatam Sar",
+        "Saan Thi Dat Asanji"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अठई पहर अन्दर में जोई, अखण्डु ज्ञानु अपारु ।",
+        "सा थी बाति असांजी"
+      ],
+      "romanLines": [
+        "Athi Pahar Andar Mein Joi, Akhand Gyaan Apar",
+        "Saan Thi Bat Asanji"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अस्ति भाति प्रिय जो स्वरूपा, अनभै सुखु इसिरारू ।",
+        "सा थी शान्ति असांजी 3"
+      ],
+      "romanLines": [
+        "Ast Bhat Priy Jo Svarupa, Anbhe Sukh Isirar",
+        "Saan Thi Shanti Asanji"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहता टेऊँ लोक टिन्हीं में, चेतन जो चिमिकारु ।",
+        "सा थी क्रान्ति असांजी"
+      ],
+      "romanLines": [
+        "Krahta Teun Lok Tinhin Mein, Chetan Jo Chimikar",
+        "Saan Thi Krant Asanji"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साखी सिरजणहारू, सा थी ज़ाति असांजी"
+    ],
+    [
+      "पंजनि ततनि जो पिठ्िरो आहे, तंहिंमें आतमु सारु ।",
+      "सा थी दाति असांजी"
+    ],
+    [
+      "अठई पहर अन्दर में जोई, अखण्डु ज्ञानु अपारु ।",
+      "सा थी बाति असांजी"
+    ],
+    [
+      "अस्ति भाति प्रिय जो स्वरूपा, अनभै सुखु इसिरारू ।",
+      "सा थी शान्ति असांजी 3"
+    ],
+    [
+      "कहता टेऊँ लोक टिन्हीं में, चेतन जो चिमिकारु ।",
+      "सा थी क्रान्ति असांजी"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sakhi Sirjanhar, Saan Thi Zat Asanji"
+    ],
+    [
+      "Panjan Tatan Jo Pinjiro Aahe, Tanhime Aatam Sar",
+      "Saan Thi Dat Asanji"
+    ],
+    [
+      "Athi Pahar Andar Mein Joi, Akhand Gyaan Apar",
+      "Saan Thi Bat Asanji"
+    ],
+    [
+      "Ast Bhat Priy Jo Svarupa, Anbhe Sukh Isirar",
+      "Saan Thi Shanti Asanji"
+    ],
+    [
+      "Krahta Teun Lok Tinhin Mein, Chetan Jo Chimikar",
+      "Saan Thi Krant Asanji"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 446,
+  "bhajanNumber": 446,
+  "pageNumber": 247,
+  "pageLabel": "247",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 247",
+  "updatedAt": "2026-12-21"
+}

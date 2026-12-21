@@ -1,0 +1,143 @@
+{
+  "id": "sindhi-birih-je-bah-mein-ke-pyara-pachan-tha",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-birih-je-bah-mein-ke-pyara-pachan-tha",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "बिरिह जे बाहि में के प्यारा पचनि था",
+  "romanTitle": "Birih Je Bah Mein Ke Pyara Pachan Tha",
+  "firstLine": "बिरिह जे बाहि में के प्यारा पचनि था",
+  "heading": "।। रागु पीलो भजनु ।। 2 ।। 562 ।।",
+  "tek": [
+    "बिरिह जे बाहि में के प्यारा पचनि था ।",
+    "जीउ जलाए पंहिंजो रंगि रचनि था"
+  ],
+  "romanTek": [
+    "Birih Je Bah Mein Ke Pyara Pachan Tha",
+    "Jiu Jalae Pahinjo Rang Rachan Tha"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मुरली सर्प सुनि, सुरदे सुनि धुनि ।",
+        "दियाच जिऊअं पुनि, सीसु दियनि था"
+      ],
+      "romanLines": [
+        "Murli Sarp Sun, Surde Sun Dhun",
+        "Diyach Jiyan Pun, Sis Diyan Tha"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कुरंग सुनि नाद, भवर ले सुगन्ध ।",
+        "देखि चकोर चन्द, उला चुगनि था"
+      ],
+      "romanLines": [
+        "Kurag Sun Nad, Bhanvar Le Sugandh",
+        "Dekh Chakor Chand, Ula Chugan Tha"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मीना रहत जल, सूरा लड़त दल ।",
+        "दिसियो बादल, मोर नचनि था"
+      ],
+      "romanLines": [
+        "Mina Rahat Jal, Sura Larat Dal",
+        "Disiyo Badal, Mor Nachan Tha"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "मच में पई पतंग, साड़िनि सभु अंग ।",
+        "निरभे थी निसंग, जीअरे जलनि था"
+      ],
+      "romanLines": [
+        "Mach Mein Pai Patang, Sarin Sab Ang",
+        "Nirbhai Thi Nisang, Jiare Jalan Tha"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "टेऊँ लजाऊँ टोड़े, मन जूं वायूं मोड़े ।",
+        "जीवु ब्रह्म जोड़े, अमरू थियनि था"
+      ],
+      "romanLines": [
+        "Teun Lajaun Tore, Man Jun Vagun More",
+        "Jiv Brahm Jore, Amar Thiyan Tha"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बिरिह जे बाहि में के प्यारा पचनि था ।",
+      "जीउ जलाए पंहिंजो रंगि रचनि था"
+    ],
+    [
+      "मुरली सर्प सुनि, सुरदे सुनि धुनि ।",
+      "दियाच जिऊअं पुनि, सीसु दियनि था"
+    ],
+    [
+      "कुरंग सुनि नाद, भवर ले सुगन्ध ।",
+      "देखि चकोर चन्द, उला चुगनि था"
+    ],
+    [
+      "मीना रहत जल, सूरा लड़त दल ।",
+      "दिसियो बादल, मोर नचनि था"
+    ],
+    [
+      "मच में पई पतंग, साड़िनि सभु अंग ।",
+      "निरभे थी निसंग, जीअरे जलनि था"
+    ],
+    [
+      "टेऊँ लजाऊँ टोड़े, मन जूं वायूं मोड़े ।",
+      "जीवु ब्रह्म जोड़े, अमरू थियनि था"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Birih Je Bah Mein Ke Pyara Pachan Tha",
+      "Jiu Jalae Pahinjo Rang Rachan Tha"
+    ],
+    [
+      "Murli Sarp Sun, Surde Sun Dhun",
+      "Diyach Jiyan Pun, Sis Diyan Tha"
+    ],
+    [
+      "Kurag Sun Nad, Bhanvar Le Sugandh",
+      "Dekh Chakor Chand, Ula Chugan Tha"
+    ],
+    [
+      "Mina Rahat Jal, Sura Larat Dal",
+      "Disiyo Badal, Mor Nachan Tha"
+    ],
+    [
+      "Mach Mein Pai Patang, Sarin Sab Ang",
+      "Nirbhai Thi Nisang, Jiare Jalan Tha"
+    ],
+    [
+      "Teun Lajaun Tore, Man Jun Vagun More",
+      "Jiv Brahm Jore, Amar Thiyan Tha"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 562,
+  "bhajanNumber": 562,
+  "pageNumber": 310,
+  "pageLabel": "310",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 310",
+  "updatedAt": "2026-12-21"
+}

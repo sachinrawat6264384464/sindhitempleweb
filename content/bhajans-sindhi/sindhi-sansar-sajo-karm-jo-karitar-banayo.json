@@ -1,0 +1,119 @@
+{
+  "id": "sindhi-sansar-sajo-karm-jo-karitar-banayo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sansar-sajo-karm-jo-karitar-banayo",
+  "categoryId": "sindhi-raag-zilo",
+  "categoryName": "रागु ज़िलो",
+  "romanCategoryName": "Raag Zilo",
+  "title": "संसारू सजो कर्म जो करितार बणायो",
+  "romanTitle": "Sansar Sajo Karm Jo Karitar Banayo",
+  "firstLine": "संसारू सजो कर्म जो करितार बणायो",
+  "heading": "।। रागु ज़िलो भजनु ।। 13 ।। 277 ।।",
+  "tek": [
+    "संसारू सजो कर्म जो करितार बणायो ।",
+    "ही खेलु खिलायो"
+  ],
+  "romanTek": [
+    "Sansar Sajo Karm Jo Karitar Banayo",
+    "Hi Khel Khilayo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जन",
+        "सिरताजु बणी त्वरित जो को हुकुमु चलाए ।",
+        "किनिखे न मिले पिन्यो टुकुरु हीला हलाए ।",
+        "हिन कर्म आहि जगत सजे खे त नचायो"
+      ],
+      "romanLines": [
+        "Jan Bani Takhit Jo Ko Hukum Chalae",
+        "Kinikhe Na Mile Pinyo Tukur Hila Halae",
+        "Hin Karm Aahi Jagat Saje Khe Ta Nachayo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "के रोज माहिं रोजी बणी रोज़ु रड़नि था।",
+        "के जगत अन्दरि भोग भोगे खूब ठरनि था।",
+        "आ कर्म साणु सभिनि दुख सुख खे पिरायो"
+      ],
+      "romanLines": [
+        "Kre Rog Mah Rogi Bani Roj Raran Tha",
+        "Kre Jagat Andar Bhog Bhoge Khub Tharan Tha",
+        "Aa Karm Saan Sabhin Dukh Sukh Khe Pirayo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "थो कहे टेऊँ जीवु जहिड़ा कर्म कमाए ।",
+        "भावें हसे रड़े फलु तंहिंजो पिराए ।",
+        "भगिवान आहि कर्म संदो रंगु रचायो 3"
+      ],
+      "romanLines": [
+        "Tho Kahe Teun Jiv Jahira Karm Kamae",
+        "Bhavan Hase Rangre Phal Tanhinjo Pirae",
+        "Bhagivan Aahi Karm Sando Rag Rachayo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संसारू सजो कर्म जो करितार बणायो ।",
+      "ही खेलु खिलायो"
+    ],
+    [
+      "जन",
+      "सिरताजु बणी त्वरित जो को हुकुमु चलाए ।",
+      "किनिखे न मिले पिन्यो टुकुरु हीला हलाए ।",
+      "हिन कर्म आहि जगत सजे खे त नचायो"
+    ],
+    [
+      "के रोज माहिं रोजी बणी रोज़ु रड़नि था।",
+      "के जगत अन्दरि भोग भोगे खूब ठरनि था।",
+      "आ कर्म साणु सभिनि दुख सुख खे पिरायो"
+    ],
+    [
+      "थो कहे टेऊँ जीवु जहिड़ा कर्म कमाए ।",
+      "भावें हसे रड़े फलु तंहिंजो पिराए ।",
+      "भगिवान आहि कर्म संदो रंगु रचायो 3"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sansar Sajo Karm Jo Karitar Banayo",
+      "Hi Khel Khilayo"
+    ],
+    [
+      "Jan Bani Takhit Jo Ko Hukum Chalae",
+      "Kinikhe Na Mile Pinyo Tukur Hila Halae",
+      "Hin Karm Aahi Jagat Saje Khe Ta Nachayo"
+    ],
+    [
+      "Kre Rog Mah Rogi Bani Roj Raran Tha",
+      "Kre Jagat Andar Bhog Bhoge Khub Tharan Tha",
+      "Aa Karm Saan Sabhin Dukh Sukh Khe Pirayo"
+    ],
+    [
+      "Tho Kahe Teun Jiv Jahira Karm Kamae",
+      "Bhavan Hase Rangre Phal Tanhinjo Pirae",
+      "Bhagivan Aahi Karm Sando Rag Rachayo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-zilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 13,
+  "overallOrder": 277,
+  "bhajanNumber": 277,
+  "pageNumber": 156,
+  "pageLabel": "156",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 156",
+  "updatedAt": "2026-12-21"
+}

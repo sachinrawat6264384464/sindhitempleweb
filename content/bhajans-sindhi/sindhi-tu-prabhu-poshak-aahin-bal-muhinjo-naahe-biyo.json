@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-tu-prabhu-poshak-aahin-bal-muhinjo-naahe-biyo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-tu-prabhu-poshak-aahin-bal-muhinjo-naahe-biyo",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "तूं प्रभू पोषकु आहीं, बलु मुंहिंजो नाहे बियो",
+  "romanTitle": "Tu Prabhu Poshak Aahin, Bal Muhinjo Naahe Biyo",
+  "firstLine": "तूं प्रभू पोषकु आहीं, बलु मुंहिंजो नाहे बियो",
+  "heading": "।। रागु पीलो भजनु ।। 1 ।। 561 ।।",
+  "tek": [
+    "तूं प्रभू पोषकु आहीं, बलु मुंहिंजो नाहे बियो"
+  ],
+  "romanTek": [
+    "Tu Prabhu Poshak Aahin, Bal Muhinjo Naahe Biyo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मात पिता सुत नारी, मिट माइट ऐं भाई ।",
+        "सभु आहिनि सुख जा साथी, थे दुख में संगि न को ॥"
+      ],
+      "romanLines": [
+        "Mat Pita Sut Nari, Mit Mait Ain Bhai",
+        "Sab Aahin Sukh Ja Sathi, The Dukh Mein Sang Na Ko"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तूं शरनि पियनि जो पालकु, ऐं साक्षी आहीं सभ जो ।",
+        "ही दिलि जो दर्द सुनाणी, दुखु जन्म मरण कटिजो"
+      ],
+      "romanLines": [
+        "Tu Sharan Piyan Jo Palak, Ain Sakshi Aahin Sab Jo",
+        "Hi Dil Jo Dard Sujhani, Dukh Janm Maran Katijo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "रविदासु अजामेलु नामो, सधनो सैनो शबरी ।",
+        "गज गनिका ऐं गिध जडह़िड़ा, लख पापी तार्या तो"
+      ],
+      "romanLines": [
+        "Ravidas Ajamel Namo, Sadhno Seno Shabri",
+        "Gaj Janika Ain Gidh Jahira, Lakh Papi Tarya To"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ: हरिदमु मुंर्हिजो, तूं आहीं ओट अझो",
+        "हरि ताप विघ्न तन मन जा, ही अर्जु सुणी मुंहिंजो"
+      ],
+      "romanLines": [
+        "Kahe Teun Hardam Muhinjo, Tu Aahin Ot Ajho",
+        "Hari Taap Vighn Tan Man Ja, Hi Arj Suni Muhinjo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "तूं प्रभू पोषकु आहीं, बलु मुंहिंजो नाहे बियो"
+    ],
+    [
+      "मात पिता सुत नारी, मिट माइट ऐं भाई ।",
+      "सभु आहिनि सुख जा साथी, थे दुख में संगि न को ॥"
+    ],
+    [
+      "तूं शरनि पियनि जो पालकु, ऐं साक्षी आहीं सभ जो ।",
+      "ही दिलि जो दर्द सुनाणी, दुखु जन्म मरण कटिजो"
+    ],
+    [
+      "रविदासु अजामेलु नामो, सधनो सैनो शबरी ।",
+      "गज गनिका ऐं गिध जडह़िड़ा, लख पापी तार्या तो"
+    ],
+    [
+      "कहे टेऊँ: हरिदमु मुंर्हिजो, तूं आहीं ओट अझो",
+      "हरि ताप विघ्न तन मन जा, ही अर्जु सुणी मुंहिंजो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tu Prabhu Poshak Aahin, Bal Muhinjo Naahe Biyo"
+    ],
+    [
+      "Mat Pita Sut Nari, Mit Mait Ain Bhai",
+      "Sab Aahin Sukh Ja Sathi, The Dukh Mein Sang Na Ko"
+    ],
+    [
+      "Tu Sharan Piyan Jo Palak, Ain Sakshi Aahin Sab Jo",
+      "Hi Dil Jo Dard Sujhani, Dukh Janm Maran Katijo"
+    ],
+    [
+      "Ravidas Ajamel Namo, Sadhno Seno Shabri",
+      "Gaj Janika Ain Gidh Jahira, Lakh Papi Tarya To"
+    ],
+    [
+      "Kahe Teun Hardam Muhinjo, Tu Aahin Ot Ajho",
+      "Hari Taap Vighn Tan Man Ja, Hi Arj Suni Muhinjo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 561,
+  "bhajanNumber": 561,
+  "pageNumber": 309,
+  "pageLabel": "309",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 309",
+  "updatedAt": "2026-12-21"
+}

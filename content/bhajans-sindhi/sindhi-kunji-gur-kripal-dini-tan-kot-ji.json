@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-kunji-gur-kripal-dini-tan-kot-ji",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kunji-gur-kripal-dini-tan-kot-ji",
+  "categoryId": "sindhi-raag-saarang",
+  "categoryName": "रागु सारंगु",
+  "romanCategoryName": "Raag Saarang",
+  "title": "कुंजी गुर कृपाल, दिनी तन कोट जी",
+  "romanTitle": "Kunji Gur Kripal, Dini Tan Kot Ji",
+  "firstLine": "कुंजी गुर कृपाल, दिनी तन कोट जी",
+  "heading": "।। रागु सारंगु भजनु ।। 6 ।। 407 ।।",
+  "tek": [
+    "कुंजी गुर कृपाल, दिनी तन कोट जी"
+  ],
+  "romanTek": [
+    "Kunji Gur Kripal, Dini Tan Kot Ji"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्णुर मूंखे चयो विहारे, हीअ कुंजी तूं रस्त्रिजि संभारे,",
+        "स्वासनि में सभ काल"
+      ],
+      "romanLines": [
+        "Satgur Munkhe Chayo Vihare, Hia Kunji Tu Rakhij Sambhare,",
+        "Svasan Mein Sab Kaal"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कोट अन्दरि थी कोठी छोटी, तंहिंमें मिल्कियत आहे मोटी,",
+        "हीरा मोती लाल"
+      ],
+      "romanLines": [
+        "Kot Andar Thi Kothi Chhoti, Tanhimen Milkiyat Aahe Moti,",
+        "Hira Moti Lal"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कुंजी खणी तूं तालो लाहिजि, लाल अमोलक खे तूं पाइजि,",
+        "सदा रहिजि खुशिहाल"
+      ],
+      "romanLines": [
+        "Kunji Khani Tu Talo Lahij, Lal Amolak Khe Tu Paaij,",
+        "Sada Rahij Khushihal"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ मूं खोले तालो, पातो आतमु लालु उजालो,",
+        "छुटा जम जंजाल"
+      ],
+      "romanLines": [
+        "Kahe Teun Mu Khole Talo, Pato Aatam Lal Ujalo,",
+        "Chhuta Jam Janjaal"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जन"
+      ],
+      "romanLines": [
+        "Jan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "कुंजी गुर कृपाल, दिनी तन कोट जी"
+    ],
+    [
+      "सत्णुर मूंखे चयो विहारे, हीअ कुंजी तूं रस्त्रिजि संभारे,",
+      "स्वासनि में सभ काल"
+    ],
+    [
+      "कोट अन्दरि थी कोठी छोटी, तंहिंमें मिल्कियत आहे मोटी,",
+      "हीरा मोती लाल"
+    ],
+    [
+      "कुंजी खणी तूं तालो लाहिजि, लाल अमोलक खे तूं पाइजि,",
+      "सदा रहिजि खुशिहाल"
+    ],
+    [
+      "कहे टेऊँ मूं खोले तालो, पातो आतमु लालु उजालो,",
+      "छुटा जम जंजाल"
+    ],
+    [
+      "जन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kunji Gur Kripal, Dini Tan Kot Ji"
+    ],
+    [
+      "Satgur Munkhe Chayo Vihare, Hia Kunji Tu Rakhij Sambhare,",
+      "Svasan Mein Sab Kaal"
+    ],
+    [
+      "Kot Andar Thi Kothi Chhoti, Tanhimen Milkiyat Aahe Moti,",
+      "Hira Moti Lal"
+    ],
+    [
+      "Kunji Khani Tu Talo Lahij, Lal Amolak Khe Tu Paaij,",
+      "Sada Rahij Khushihal"
+    ],
+    [
+      "Kahe Teun Mu Khole Talo, Pato Aatam Lal Ujalo,",
+      "Chhuta Jam Janjaal"
+    ],
+    [
+      "Jan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-saarang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 407,
+  "bhajanNumber": 407,
+  "pageNumber": 226,
+  "pageLabel": "226",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 226",
+  "updatedAt": "2026-12-21"
+}

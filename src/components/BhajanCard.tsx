@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, Tag } from "lucide-react";
 import { SearchRecord, Bhajan } from "@/lib/types";
+import { formatBookPageMeta, getBookShortBadge, isSindhiEdition } from "@/lib/books";
 import { HighlightText } from "./HighlightText";
 
 interface BhajanCardProps {
@@ -24,19 +25,28 @@ export default function BhajanCard({
   const displayCategory =
     categoryName || ("categoryName" in bhajan ? bhajan.categoryName : bhajan.categoryId);
   const previewText = snippet || bhajan.firstLine;
+  const sindhi = isSindhiEdition(bhajan.bookId);
+  const primaryScriptBadge = getBookShortBadge(bhajan.bookId);
+  const footerMeta = formatBookPageMeta(bhajan);
 
   return (
     <article className="group bg-white rounded-2xl p-6 border border-[#e5be8d]/50 shadow-xs hover:shadow-md hover:border-[#f9d5a6] transition-all flex flex-col justify-between">
       <div>
         {/* Header badges */}
         <div className="flex items-center justify-between gap-2 mb-3">
-          <span className="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-[#f9d5a6]/35 text-[#3b1e06] border border-[#e5be8d]">
-            <BookOpen className="w-3 h-3 text-[#8a4b12]" aria-hidden="true" />
-            {displayCategory}
+          <span className="inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full bg-[#f9d5a6]/35 text-[#3b1e06] border border-[#e5be8d] max-w-[68%] truncate">
+            <BookOpen className="w-3 h-3 text-[#8a4b12] shrink-0" aria-hidden="true" />
+            <span className="truncate">{displayCategory}</span>
           </span>
-          <div className="flex items-center gap-1 text-[11px] font-medium text-stone-500">
-            <span className="px-1.5 py-0.5 rounded bg-[#f9d5a6]/20 border border-[#e5be8d]/50 text-stone-700">
-              Hindi
+          <div className="flex items-center gap-1 text-[11px] font-medium text-stone-500 shrink-0">
+            <span
+              className={`px-1.5 py-0.5 rounded border ${
+                sindhi
+                  ? "bg-amber-100/80 border-amber-300 text-amber-950 font-semibold"
+                  : "bg-[#f9d5a6]/20 border-[#e5be8d]/50 text-stone-700"
+              }`}
+            >
+              {primaryScriptBadge}
             </span>
             <span className="px-1.5 py-0.5 rounded bg-[#f9d5a6]/20 border border-[#e5be8d]/50 text-stone-700">
               Roman
@@ -89,8 +99,8 @@ export default function BhajanCard({
       </div>
 
       {/* Footer link */}
-      <div className="pt-3 border-t border-stone-100 flex items-center justify-between text-xs font-semibold text-amber-900 group-hover:text-amber-950">
-        <span className="text-[11px] text-[#8a4b12] font-medium">Shri Amarapur Vaani</span>
+      <div className="pt-3 border-t border-stone-100 flex items-center justify-between gap-2 text-xs font-semibold text-amber-900 group-hover:text-amber-950">
+        <span className="text-[11px] text-[#8a4b12] font-medium truncate">{footerMeta}</span>
         <Link
           href={`/bhajans/${bhajan.slug}`}
           onClick={() => onCardClick?.(bhajan.id)}

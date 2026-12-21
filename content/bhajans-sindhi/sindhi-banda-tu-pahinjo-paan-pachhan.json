@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-banda-tu-pahinjo-paan-pachhan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-banda-tu-pahinjo-paan-pachhan",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "बन्दा तूं पंहिंजो पाणु पछाणु",
+  "romanTitle": "Banda Tu Pahinjo Paan Pachhan",
+  "firstLine": "बन्दा तूं पंहिंजो पाणु पछाणु",
+  "heading": "।। रागु पहाड़ी भजनु ।। 53 ।। 498 ।।",
+  "tek": [
+    "बन्दा तूं पंहिंजो पाणु पछाणु"
+  ],
+  "romanTek": [
+    "Banda Tu Pahinjo Paan Pachhan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दिसु अन्दरि तूं झाती पाए, केरू बुधे ऐं केरू जाल्हाए ।",
+        "केरू जाणे थो जाणु"
+      ],
+      "romanLines": [
+        "Dis Andar Tu Jhati Paaye, Ker Budhe Ain Ker Galhae",
+        "Ker Jane Tho Jan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "केरु आह्नियां मां वें दुसि किथिड़े, कहिड़े कम लड़ आयुसि हितिड़े।",
+        "सो मकिसदु पहिचाणु"
+      ],
+      "romanLines": [
+        "Kre Aahiyan Maan Vendus Kithire, Kahire Kam Lai Ayus Hitire",
+        "So Makisad Pahichan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "छा देही ऐं छा जीवु आहे, छा माया ऐं छा शीवु आहे ।",
+        "सभखे साफु सुनाणु"
+      ],
+      "romanLines": [
+        "Chha Dehi Ain Chha Jiv Aahe, Chha Maya Ain Chha Shiv Aahe",
+        "Sabhkhe Saph Sunjan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ करे सत्युरु पूरणु, ज्ञानु वठी करि संसा चूरणु ।",
+        "पाइजि पदु निर्बाणु"
+      ],
+      "romanLines": [
+        "Kahe Teun Kare Satguru Puran, Gyaan Vathi Kar Sansa Churan",
+        "Paaij Pad Nirban"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डा"
+      ],
+      "romanLines": [
+        "Daa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बन्दा तूं पंहिंजो पाणु पछाणु"
+    ],
+    [
+      "दिसु अन्दरि तूं झाती पाए, केरू बुधे ऐं केरू जाल्हाए ।",
+      "केरू जाणे थो जाणु"
+    ],
+    [
+      "केरु आह्नियां मां वें दुसि किथिड़े, कहिड़े कम लड़ आयुसि हितिड़े।",
+      "सो मकिसदु पहिचाणु"
+    ],
+    [
+      "छा देही ऐं छा जीवु आहे, छा माया ऐं छा शीवु आहे ।",
+      "सभखे साफु सुनाणु"
+    ],
+    [
+      "कहे टेऊँ करे सत्युरु पूरणु, ज्ञानु वठी करि संसा चूरणु ।",
+      "पाइजि पदु निर्बाणु"
+    ],
+    [
+      "डा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Banda Tu Pahinjo Paan Pachhan"
+    ],
+    [
+      "Dis Andar Tu Jhati Paaye, Ker Budhe Ain Ker Galhae",
+      "Ker Jane Tho Jan"
+    ],
+    [
+      "Kre Aahiyan Maan Vendus Kithire, Kahire Kam Lai Ayus Hitire",
+      "So Makisad Pahichan"
+    ],
+    [
+      "Chha Dehi Ain Chha Jiv Aahe, Chha Maya Ain Chha Shiv Aahe",
+      "Sabhkhe Saph Sunjan"
+    ],
+    [
+      "Kahe Teun Kare Satguru Puran, Gyaan Vathi Kar Sansa Churan",
+      "Paaij Pad Nirban"
+    ],
+    [
+      "Daa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 53,
+  "overallOrder": 498,
+  "bhajanNumber": 498,
+  "pageNumber": 275,
+  "pageLabel": "275",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 275",
+  "updatedAt": "2026-12-21"
+}

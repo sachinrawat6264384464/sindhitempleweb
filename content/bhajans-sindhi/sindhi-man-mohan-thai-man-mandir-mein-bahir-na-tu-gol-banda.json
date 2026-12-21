@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-man-mohan-thai-man-mandir-mein-bahir-na-tu-gol-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-mohan-thai-man-mandir-mein-bahir-na-tu-gol-banda",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "मन मोहनु थई मन मन्दिर में ,बाहिरि ना तूं शोलि बन्दा",
+  "romanTitle": "Man Mohan Thai Man Mandir Mein,Bahir Na Tu Gol Banda",
+  "firstLine": "मन मोहनु थई मन मन्दिर में ,बाहिरि ना तूं शोलि बन्दा",
+  "heading": "।। रागु भैरवी भजनु ।। 112 ।। 257 ।।",
+  "tek": [
+    "मन मोहनु थई मन मन्दिर में ,बाहिरि ना तूं शोलि बन्दा"
+  ],
+  "romanTek": [
+    "Man Mohan Thai Man Mandir Mein,Bahir Na Tu Gol Banda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "झंगलनि जबलनि में तूं भटिकी, जनमु न पंहिंजो रोलि बन्दा।",
+        "पहिंजे अन्दरि झाती पाए, फिकिरु रखी तूं फोलि बन्दा ॥"
+      ],
+      "romanLines": [
+        "Jhangalan Jablan Mein Tu Bhatiki, Janam Na Pahinjo Rol Banda",
+        "Pahinje Andar Jhati Paaye, Phikir Rakhi Tu Phol Banda"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तन जो तनु आ मन जो मनु आ, सभ घटि बोले बोल बन्दा।",
+        "हरदमु तोसां साणु रहे सो, सारत्री रूपु अदोलु बन्दा"
+      ],
+      "romanLines": [
+        "Tan Jo Tan Aa Man Jo Man Aa, Sab Ghat Bole Bol Banda",
+        "Radam Tosan Saan Rahe So, Sakhi Roop Adol Banda"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ज्ञान जी कुंजी वठी गुरनि खां, अविद्या तालो खोलि बनदा।",
+        "अन्तरि आतमु दर्शनु पाए, तनु मनु तंहिंतां घोलि बन्दा"
+      ],
+      "romanLines": [
+        "Gyaan Ji Kunji Vathi Guran Khaan, Avidya Talo Khol Banda",
+        "Antar Aatam Darshan Paaye, Tan Man Tanhtintan Ghol Banda"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ तूं बाहिरिमुखु थी, दर दर ते ना दोलि बनदा।",
+        "अन्तर्मुखु थी निज आतम सा, हरिव्मु माणि कलोल बन्दा"
+      ],
+      "romanLines": [
+        "Kahe Teun Tu Bahirimukh Thi, Dar Dar Te Na Dol Banda",
+        "Antarmukh Thi Nij Aatam Saan, Hardam Man Kallol Banda"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मन मोहनु थई मन मन्दिर में ,बाहिरि ना तूं शोलि बन्दा"
+    ],
+    [
+      "झंगलनि जबलनि में तूं भटिकी, जनमु न पंहिंजो रोलि बन्दा।",
+      "पहिंजे अन्दरि झाती पाए, फिकिरु रखी तूं फोलि बन्दा ॥"
+    ],
+    [
+      "तन जो तनु आ मन जो मनु आ, सभ घटि बोले बोल बन्दा।",
+      "हरदमु तोसां साणु रहे सो, सारत्री रूपु अदोलु बन्दा"
+    ],
+    [
+      "ज्ञान जी कुंजी वठी गुरनि खां, अविद्या तालो खोलि बनदा।",
+      "अन्तरि आतमु दर्शनु पाए, तनु मनु तंहिंतां घोलि बन्दा"
+    ],
+    [
+      "कहे टेऊँ तूं बाहिरिमुखु थी, दर दर ते ना दोलि बनदा।",
+      "अन्तर्मुखु थी निज आतम सा, हरिव्मु माणि कलोल बन्दा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Mohan Thai Man Mandir Mein,Bahir Na Tu Gol Banda"
+    ],
+    [
+      "Jhangalan Jablan Mein Tu Bhatiki, Janam Na Pahinjo Rol Banda",
+      "Pahinje Andar Jhati Paaye, Phikir Rakhi Tu Phol Banda"
+    ],
+    [
+      "Tan Jo Tan Aa Man Jo Man Aa, Sab Ghat Bole Bol Banda",
+      "Radam Tosan Saan Rahe So, Sakhi Roop Adol Banda"
+    ],
+    [
+      "Gyaan Ji Kunji Vathi Guran Khaan, Avidya Talo Khol Banda",
+      "Antar Aatam Darshan Paaye, Tan Man Tanhtintan Ghol Banda"
+    ],
+    [
+      "Kahe Teun Tu Bahirimukh Thi, Dar Dar Te Na Dol Banda",
+      "Antarmukh Thi Nij Aatam Saan, Hardam Man Kallol Banda"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 112,
+  "overallOrder": 257,
+  "bhajanNumber": 257,
+  "pageNumber": 145,
+  "pageLabel": "145",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 145",
+  "updatedAt": "2026-12-21"
+}

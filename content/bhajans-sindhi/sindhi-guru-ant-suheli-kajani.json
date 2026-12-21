@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-guru-ant-suheli-kajani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-guru-ant-suheli-kajani",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "गुरू अन्ति सुहेली कजांइ",
+  "romanTitle": "Guru Ant Suheli Kajani",
+  "firstLine": "गुरू अन्ति सुहेली कजांइ",
+  "heading": "।। रागु पहाड़ी भजनु ।। 31 ।। 476 ।।",
+  "tek": [
+    "गुरू अन्ति सुहेली कजांइ ।",
+    "हिन भारी भवजल में, तूं नामु जहाज़ु दिजांइ"
+  ],
+  "romanTek": [
+    "Guru Ant Suheli Kajani",
+    "Hin Bhari Bhavjal Mein, Tu Naam Jahaj Dijani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दिसी कुननि सन्दा कड़िका ।",
+        "मच्छ मांगर ऐं वागु, दिलि खाए थी धड़िका"
+      ],
+      "romanLines": [
+        "Desi Kunan Sanda Karika",
+        "Machchh Mangar Ain Vagu, Dil Khae Thi Dharika"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मां शरणि तुंहिंजे आद्ियां ।",
+        "करि पारि गुरू पल में, थो चरिननि सिरु नायां"
+      ],
+      "romanLines": [
+        "Maan Sharan Tunhije Aahiyan",
+        "Kar Paar Guru Pal Mein, Tho Charinan Sir Nayan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "आइियां नीचु निमाणो मां ।",
+        "करि कृपा गुर मूंते, आहियां ऐबनि हाणो मां"
+      ],
+      "romanLines": [
+        "Adhiyan Nich Nimano Maan",
+        "Kar Kripa Gur Munte, Aahiyan Aiban Hano Maan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कर जोड़े ।",
+        "करि मुक्ति मूंखे स्वामी, सभु जग बन्धन टोड़े"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Jore",
+        "Kar Mukti Mukhe Svami, Sab Jag Bandhan Tore"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जननी"
+      ],
+      "romanLines": [
+        "Janni"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "गुरू अन्ति सुहेली कजांइ ।",
+      "हिन भारी भवजल में, तूं नामु जहाज़ु दिजांइ"
+    ],
+    [
+      "दिसी कुननि सन्दा कड़िका ।",
+      "मच्छ मांगर ऐं वागु, दिलि खाए थी धड़िका"
+    ],
+    [
+      "मां शरणि तुंहिंजे आद्ियां ।",
+      "करि पारि गुरू पल में, थो चरिननि सिरु नायां"
+    ],
+    [
+      "आइियां नीचु निमाणो मां ।",
+      "करि कृपा गुर मूंते, आहियां ऐबनि हाणो मां"
+    ],
+    [
+      "कहे टेऊँ कर जोड़े ।",
+      "करि मुक्ति मूंखे स्वामी, सभु जग बन्धन टोड़े"
+    ],
+    [
+      "जननी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Guru Ant Suheli Kajani",
+      "Hin Bhari Bhavjal Mein, Tu Naam Jahaj Dijani"
+    ],
+    [
+      "Desi Kunan Sanda Karika",
+      "Machchh Mangar Ain Vagu, Dil Khae Thi Dharika"
+    ],
+    [
+      "Maan Sharan Tunhije Aahiyan",
+      "Kar Paar Guru Pal Mein, Tho Charinan Sir Nayan"
+    ],
+    [
+      "Adhiyan Nich Nimano Maan",
+      "Kar Kripa Gur Munte, Aahiyan Aiban Hano Maan"
+    ],
+    [
+      "Kahe Teun Kar Jore",
+      "Kar Mukti Mukhe Svami, Sab Jag Bandhan Tore"
+    ],
+    [
+      "Janni"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 31,
+  "overallOrder": 476,
+  "bhajanNumber": 476,
+  "pageNumber": 263,
+  "pageLabel": "263",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 263",
+  "updatedAt": "2026-12-21"
+}

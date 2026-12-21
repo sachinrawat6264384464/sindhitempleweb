@@ -25,8 +25,9 @@ export async function GET(request: NextRequest) {
     const categories = catsRaw
       ? catsRaw.split(",").map((s) => s.trim()).filter(Boolean).slice(0, 25)
       : [];
+    const bookId = sanitizeQueryInput(searchParams.get("book"));
 
-    const data = await getAutocompleteSuggestions(q, { limit, categories });
+    const data = await getAutocompleteSuggestions(q, { limit, categories, bookId });
 
     return NextResponse.json(data, {
       status: 200,

@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-prabhat-lanun-lat-manng-dat-dihani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-prabhat-lanun-lat-manng-dat-dihani",
+  "categoryId": "sindhi-raag-prabhaati",
+  "categoryName": "रागु प्रभाती",
+  "romanCategoryName": "Raag Prabhaati",
+  "title": "प्रभाति लैंउ लाति मंडु दाति दिहाणी",
+  "romanTitle": "Prabhat Lanun Lat Manng Dat Dihani",
+  "firstLine": "प्रभाति लैंउ लाति मंडु दाति दिहाणी",
+  "heading": "।। रागु प्रभाती भजनु ।। 1 ।। 17 ।।",
+  "tek": [
+    "प्रभाति लैंउ लाति मंडु दाति दिहाणी,",
+    "करि ज़ाति इसिबाति वें राति विहाणी"
+  ],
+  "romanTek": [
+    "Prabhat Lanun Lat Manng Dat Dihani,",
+    "Kar Zat Isibat Vagya Rat Vihani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पौ शाम श्री राम सुखधामु सुञ्माणी,",
+        "जपि नामु पीउ जामु गुरु माम पछाणी"
+      ],
+      "romanLines": [
+        "Po Sham Shri Ram Sukhdham Sunjani,",
+        "Jap Naam Piu Jam Guru Mam Pachhani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दे स्वास अरिदास गुर पासि सियाणी,",
+        "अभियास में निवासु करि आस अबाणी"
+      ],
+      "romanLines": [
+        "De Swas Aridas Gur Pas Siyani,",
+        "Abhiyas Mein Nivas Kar As Abani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सति ज्ञानु विज्ञानु धरि ध्यानु जाणी,",
+        "छदि मानु अभिमानु ऐं शानु शहाणी"
+      ],
+      "romanLines": [
+        "Sat Gyaan Vigyan Dhar Dhyan Jaani,",
+        "Chhad Man Abhiman Ain Shan Shahani"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ टाल टे काल कटि जालु जमाणी,",
+        "रखु ख्यालु लडह्ट लालु थी निहालु निमाणी"
+      ],
+      "romanLines": [
+        "Teun Tal Te Kaal Kat Jal Jamani,",
+        "Rakh Khyal Lah Lal Thi Nihal Nimani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रभाति लैंउ लाति मंडु दाति दिहाणी,",
+      "करि ज़ाति इसिबाति वें राति विहाणी"
+    ],
+    [
+      "पौ शाम श्री राम सुखधामु सुञ्माणी,",
+      "जपि नामु पीउ जामु गुरु माम पछाणी"
+    ],
+    [
+      "दे स्वास अरिदास गुर पासि सियाणी,",
+      "अभियास में निवासु करि आस अबाणी"
+    ],
+    [
+      "सति ज्ञानु विज्ञानु धरि ध्यानु जाणी,",
+      "छदि मानु अभिमानु ऐं शानु शहाणी"
+    ],
+    [
+      "टेऊँ टाल टे काल कटि जालु जमाणी,",
+      "रखु ख्यालु लडह्ट लालु थी निहालु निमाणी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Prabhat Lanun Lat Manng Dat Dihani,",
+      "Kar Zat Isibat Vagya Rat Vihani"
+    ],
+    [
+      "Po Sham Shri Ram Sukhdham Sunjani,",
+      "Jap Naam Piu Jam Guru Mam Pachhani"
+    ],
+    [
+      "De Swas Aridas Gur Pas Siyani,",
+      "Abhiyas Mein Nivas Kar As Abani"
+    ],
+    [
+      "Sat Gyaan Vigyan Dhar Dhyan Jaani,",
+      "Chhad Man Abhiman Ain Shan Shahani"
+    ],
+    [
+      "Teun Tal Te Kaal Kat Jal Jamani,",
+      "Rakh Khyal Lah Lal Thi Nihal Nimani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-prabhaati",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 17,
+  "bhajanNumber": 17,
+  "pageNumber": 9,
+  "pageLabel": "9",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 9",
+  "updatedAt": "2026-12-21"
+}

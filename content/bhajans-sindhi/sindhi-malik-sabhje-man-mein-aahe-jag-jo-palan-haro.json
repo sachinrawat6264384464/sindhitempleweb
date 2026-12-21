@@ -1,0 +1,123 @@
+{
+  "id": "sindhi-malik-sabhje-man-mein-aahe-jag-jo-palan-haro",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-malik-sabhje-man-mein-aahe-jag-jo-palan-haro",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "मालिकु सभजे मन में आहे, जग जो पालन हारो",
+  "romanTitle": "Malik Sabhje Man Mein Aahe, Jag Jo Palan Haro",
+  "firstLine": "मालिकु सभजे मन में आहे, जग जो पालन हारो",
+  "heading": "।। रागु कोह्यारी भजनु ।। 12 ।। 365 ।।",
+  "tek": [
+    "मालिकु सभजे मन में आहे, जग जो पालन हारो,",
+    "प्रीतमु प्यारो"
+  ],
+  "romanTek": [
+    "Malik Sabhje Man Mein Aahe, Jag Jo Palan Haro,",
+    "Pritam Pyaro"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जंहिंजे ताकत सां जीवु जग में, कर्मु करे थो सारो"
+      ],
+      "romanLines": [
+        "Janhinje Takat Saan Jiv Jag Mein, Karm Kare Tho Saro"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जाग्रत सुपन सुषोपति जो सो, साक्षी सिरजणहारो"
+      ],
+      "romanLines": [
+        "Jagrat Supan Sushopat Jo So, Sakshi Sirjanharo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "नांहिं चवां किअं हरहंधि आहे, चेतन जो चिमिकारो"
+      ],
+      "romanLines": [
+        "Nanhin Chavan Kian Harhadh Aahe, Chetan Jo Chimikaro"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सो सर्व न्यापकु, आहे नभ जिऊअं न्यारो"
+      ],
+      "romanLines": [
+        "Kahe Teun So Sarv Vyapak, Aahe Nabh Jiyan Nyaro"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जन"
+      ],
+      "romanLines": [
+        "Jan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मालिकु सभजे मन में आहे, जग जो पालन हारो,",
+      "प्रीतमु प्यारो"
+    ],
+    [
+      "जंहिंजे ताकत सां जीवु जग में, कर्मु करे थो सारो"
+    ],
+    [
+      "जाग्रत सुपन सुषोपति जो सो, साक्षी सिरजणहारो"
+    ],
+    [
+      "नांहिं चवां किअं हरहंधि आहे, चेतन जो चिमिकारो"
+    ],
+    [
+      "कहे टेऊँ सो सर्व न्यापकु, आहे नभ जिऊअं न्यारो"
+    ],
+    [
+      "जन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Malik Sabhje Man Mein Aahe, Jag Jo Palan Haro,",
+      "Pritam Pyaro"
+    ],
+    [
+      "Janhinje Takat Saan Jiv Jag Mein, Karm Kare Tho Saro"
+    ],
+    [
+      "Jagrat Supan Sushopat Jo So, Sakshi Sirjanharo"
+    ],
+    [
+      "Nanhin Chavan Kian Harhadh Aahe, Chetan Jo Chimikaro"
+    ],
+    [
+      "Kahe Teun So Sarv Vyapak, Aahe Nabh Jiyan Nyaro"
+    ],
+    [
+      "Jan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 12,
+  "overallOrder": 365,
+  "bhajanNumber": 365,
+  "pageNumber": 204,
+  "pageLabel": "204",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 204",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-pehi-paan-mein-piu-pas-pas-tu-bathi-gurua-khaan-gas-gas-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-pehi-paan-mein-piu-pas-pas-tu-bathi-gurua-khaan-gas-gas-tu",
+  "categoryId": "sindhi-raag-kalyaan",
+  "categoryName": "रागु कल्याणु",
+  "romanCategoryName": "Raag Kalyaan",
+  "title": "पेही पाण में पीउ पसु पसु तूं, वठी गुरूअ खां गसु गसु तूं",
+  "romanTitle": "Pehi Paan Mein Piu Pas Pas Tu, Bathi Gurua Khaan Gas Gas Tu",
+  "firstLine": "पेही पाण में पीउ पसु पसु तूं, वठी गुरूअ खां गसु गसु तूं",
+  "heading": "।। रागु कल्याणु भजनु ।। 4 ।। 422 ।।",
+  "tek": [
+    "पेही पाण में पीउ पसु पसु तूं, वठी गुरूअ खां गसु गसु तूं"
+  ],
+  "romanTek": [
+    "Pehi Paan Mein Piu Pas Pas Tu, Bathi Gurua Khaan Gas Gas Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कामु क्रोधु लोभु मोह अहंकारा, पंजनि खे तूं वसि करि प्यारा।",
+        "कढी कलब मां कसु कसु तूं"
+      ],
+      "romanLines": [
+        "Kram Krodh Lobh Moh Ahankara, Panjan Khe Tu Vas Kar Pyara",
+        "Kadhi Kalab Maan Kas Kas Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जंगादी तीरथ थी तन में, भटिकीं छो थो भुलिजी बन में ।",
+        "रूह में तिनिखे रसु रसु तूं"
+      ],
+      "romanLines": [
+        "Jangadi Tirath Thi Tan Mein, Bhatikin Chho Tho Bhuliji Ban Mein",
+        "Ruh Mein Tinikhe Ras Ras Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ब्रह्म ज्ञान बिनु मुक्ति न भाई, ज्ञानु वठी सुखु माणि सदाईं ।",
+        "पाइ जग़त में जसु जसु तूं"
+      ],
+      "romanLines": [
+        "Brahm Gyaan Bin Mukti Na Bhai, Gyaan Vathi Sukh Man Sadai",
+        "Paai Jagat Mein Jas Jas Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ गुमु थी देस अगम में, धरिजि दरूनी ख्यालु खशम में।",
+        "हरि सां हिरिदे हसु हसु तूं"
+      ],
+      "romanLines": [
+        "Theu Jum Thi Des Agam Mein, Dharij Daruni Khyal Khasham Mein",
+        "Hari Saan Hiride Has Has Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पेही पाण में पीउ पसु पसु तूं, वठी गुरूअ खां गसु गसु तूं"
+    ],
+    [
+      "कामु क्रोधु लोभु मोह अहंकारा, पंजनि खे तूं वसि करि प्यारा।",
+      "कढी कलब मां कसु कसु तूं"
+    ],
+    [
+      "जंगादी तीरथ थी तन में, भटिकीं छो थो भुलिजी बन में ।",
+      "रूह में तिनिखे रसु रसु तूं"
+    ],
+    [
+      "ब्रह्म ज्ञान बिनु मुक्ति न भाई, ज्ञानु वठी सुखु माणि सदाईं ।",
+      "पाइ जग़त में जसु जसु तूं"
+    ],
+    [
+      "टेऊँ गुमु थी देस अगम में, धरिजि दरूनी ख्यालु खशम में।",
+      "हरि सां हिरिदे हसु हसु तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Pehi Paan Mein Piu Pas Pas Tu, Bathi Gurua Khaan Gas Gas Tu"
+    ],
+    [
+      "Kram Krodh Lobh Moh Ahankara, Panjan Khe Tu Vas Kar Pyara",
+      "Kadhi Kalab Maan Kas Kas Tu"
+    ],
+    [
+      "Jangadi Tirath Thi Tan Mein, Bhatikin Chho Tho Bhuliji Ban Mein",
+      "Ruh Mein Tinikhe Ras Ras Tu"
+    ],
+    [
+      "Brahm Gyaan Bin Mukti Na Bhai, Gyaan Vathi Sukh Man Sadai",
+      "Paai Jagat Mein Jas Jas Tu"
+    ],
+    [
+      "Theu Jum Thi Des Agam Mein, Dharij Daruni Khyal Khasham Mein",
+      "Hari Saan Hiride Has Has Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kalyaan",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 422,
+  "bhajanNumber": 422,
+  "pageNumber": 235,
+  "pageLabel": "235",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 235",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-loli-diyan-lal-tokhe-bhakti-gun-gyaan-sandi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-loli-diyan-lal-tokhe-bhakti-gun-gyaan-sandi",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "लोली दियां लाल तोखे, भक्ती गुण ज्ञान संदी",
+  "romanTitle": "Loli Diyan Lal Tokhe, Bhakti Gun Gyaan Sandi",
+  "firstLine": "लोली दियां लाल तोखे, भक्ती गुण ज्ञान संदी",
+  "heading": "।। रागु पीलो भजनु ।। 8 ।। 568 ।।",
+  "tek": [
+    "लोली दियां लाल तोखे, भक्ती गुण ज्ञान संदी"
+  ],
+  "romanTek": [
+    "Loli Diyan Lal Tokhe, Bhakti Gun Gyaan Sandi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "माउ पीउ सत्गुर देवनि, साधू महिमान सभजी।",
+        "सेवा करि हरिदमु जाणी, मूरत भणिवान संदी ॥"
+      ],
+      "romanLines": [
+        "Mau Piu Satgur Devan, Sadhu Mahiman Sabhji",
+        "Seva Kar Hardam Jaani, Murat Bhagivan Sandi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सील संतोष दया खे, दे में धारि सदाई ।",
+        "धर्म मथां कुरबानी तूं, करि धन जानि संदी"
+      ],
+      "romanLines": [
+        "Sil Santosh Daya Khe, Hride Mein Dhar Sadai",
+        "Dharm Mathan Kurbani Tu, Kar Dhan Jan Sandi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सन्तनि जो संगु करि तूं, सत्गुर खां ज्ञानु वठी।",
+        "धारिजि तूं ध्यानु छढे, चिता जहान संदी"
+      ],
+      "romanLines": [
+        "Santan Jo Sang Kar Tu, Satgur Khaan Gyaan Vathi",
+        "Dharij Tu Dhyan Chhade, Chita Jahan Sandi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "नाहीं तूं तनु मनु बुद्धि, आहीं तूं चेतनु शुद्धि ।",
+        "कहे टेऊँ पाइ पूरणु, पदिवी निर्बान संदी"
+      ],
+      "romanLines": [
+        "Nahi Tu Tan Man Buddhi, Aahin Tu Chetan Shuddh",
+        "Kahe Teun Paai Puran, Padivi Nirban Sandi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "लोली दियां लाल तोखे, भक्ती गुण ज्ञान संदी"
+    ],
+    [
+      "माउ पीउ सत्गुर देवनि, साधू महिमान सभजी।",
+      "सेवा करि हरिदमु जाणी, मूरत भणिवान संदी ॥"
+    ],
+    [
+      "सील संतोष दया खे, दे में धारि सदाई ।",
+      "धर्म मथां कुरबानी तूं, करि धन जानि संदी"
+    ],
+    [
+      "सन्तनि जो संगु करि तूं, सत्गुर खां ज्ञानु वठी।",
+      "धारिजि तूं ध्यानु छढे, चिता जहान संदी"
+    ],
+    [
+      "नाहीं तूं तनु मनु बुद्धि, आहीं तूं चेतनु शुद्धि ।",
+      "कहे टेऊँ पाइ पूरणु, पदिवी निर्बान संदी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Loli Diyan Lal Tokhe, Bhakti Gun Gyaan Sandi"
+    ],
+    [
+      "Mau Piu Satgur Devan, Sadhu Mahiman Sabhji",
+      "Seva Kar Hardam Jaani, Murat Bhagivan Sandi"
+    ],
+    [
+      "Sil Santosh Daya Khe, Hride Mein Dhar Sadai",
+      "Dharm Mathan Kurbani Tu, Kar Dhan Jan Sandi"
+    ],
+    [
+      "Santan Jo Sang Kar Tu, Satgur Khaan Gyaan Vathi",
+      "Dharij Tu Dhyan Chhade, Chita Jahan Sandi"
+    ],
+    [
+      "Nahi Tu Tan Man Buddhi, Aahin Tu Chetan Shuddh",
+      "Kahe Teun Paai Puran, Padivi Nirban Sandi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 8,
+  "overallOrder": 568,
+  "bhajanNumber": 568,
+  "pageNumber": 313,
+  "pageLabel": "313",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 313",
+  "updatedAt": "2026-12-21"
+}

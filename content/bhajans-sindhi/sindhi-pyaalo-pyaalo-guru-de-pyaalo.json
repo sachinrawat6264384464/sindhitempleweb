@@ -1,0 +1,125 @@
+{
+  "id": "sindhi-pyaalo-pyaalo-guru-de-pyaalo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-pyaalo-pyaalo-guru-de-pyaalo",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "प्यालो प्यालो गुरू दे प्यालो",
+  "romanTitle": "Pyaalo Pyaalo Guru De Pyaalo",
+  "firstLine": "प्यालो प्यालो गुरू दे प्यालो",
+  "heading": "।। रागु भैरवी भजनु ।। 43 ।। 188 ।।",
+  "tek": [
+    "प्यालो प्यालो गुरू दे प्यालो ।",
+    "भरे प्रेम वारो गुरू दे प्यालो"
+  ],
+  "romanTek": [
+    "Pyaalo Pyaalo Guru De Pyaalo.",
+    "Bhare Prem Vaaro Guru De Pyaalo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जगत में घणा मूं प्याला दिठा, गुलाबी शराबी सुठनि खां सुठा।",
+        "पर न प्रेम जहिड़ा बिया के मिठा,",
+        "पियण साणु जंहिंजे अन्दरि थे उजालो"
+      ],
+      "romanLines": [
+        "Jagat Mu Ajai Vinjai Guru,",
+        "Kayam Na Sachi Ka Kamai Guru",
+        "Tratam Han Tunhiji Sharnai Guru,",
+        "Narik Je Nahir Maan Guru Tar Bero"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बुलाशाह जंहिं लाइ पीरी छदी, वलीराम पंहिंजी वज़ीरी छदी ।",
+        "जोपीचन्द पीपे अमीरी छठी,",
+        "उडो प्रेम प्यालो भरे दे रसालो"
+      ],
+      "romanLines": [
+        "Bulaashaah Umir Mu Shubh Karam Na Kayo,",
+        "Gunahan Karan Mein Sharam Na Thiyo",
+        "Guru Sant Jo Man Maram Na Piyo,",
+        "Garibh Je Gahir Maan Guru Tar Bero"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जननी",
+        "कहे टेऊँ गोलो थी पाणी भरियां, सदा तुंहिंजे दर जी मां सेवा करियां।",
+        "कटे सीसु पंहिंजो अटियां तो धरियां,",
+        "दई प्रेम प्यालो कयो मूं सुखालो"
+      ],
+      "romanLines": [
+        "Janni Sando Man Tunhin Guru,",
+        "Nitanan Sando Tan Tunhin Guru",
+        "Nithanan Sando Than Tunhin Guru,",
+        "Kathin Hin Pahir Maan Guru Tar Bero"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्यालो प्यालो गुरू दे प्यालो ।",
+      "भरे प्रेम वारो गुरू दे प्यालो"
+    ],
+    [
+      "जगत में घणा मूं प्याला दिठा, गुलाबी शराबी सुठनि खां सुठा।",
+      "पर न प्रेम जहिड़ा बिया के मिठा,",
+      "पियण साणु जंहिंजे अन्दरि थे उजालो"
+    ],
+    [
+      "बुलाशाह जंहिं लाइ पीरी छदी, वलीराम पंहिंजी वज़ीरी छदी ।",
+      "जोपीचन्द पीपे अमीरी छठी,",
+      "उडो प्रेम प्यालो भरे दे रसालो"
+    ],
+    [
+      "जननी",
+      "कहे टेऊँ गोलो थी पाणी भरियां, सदा तुंहिंजे दर जी मां सेवा करियां।",
+      "कटे सीसु पंहिंजो अटियां तो धरियां,",
+      "दई प्रेम प्यालो कयो मूं सुखालो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Pyaalo Pyaalo Guru De Pyaalo.",
+      "Bhare Prem Vaaro Guru De Pyaalo"
+    ],
+    [
+      "Jagat Mu Ajai Vinjai Guru,",
+      "Kayam Na Sachi Ka Kamai Guru",
+      "Tratam Han Tunhiji Sharnai Guru,",
+      "Narik Je Nahir Maan Guru Tar Bero"
+    ],
+    [
+      "Bulaashaah Umir Mu Shubh Karam Na Kayo,",
+      "Gunahan Karan Mein Sharam Na Thiyo",
+      "Guru Sant Jo Man Maram Na Piyo,",
+      "Garibh Je Gahir Maan Guru Tar Bero"
+    ],
+    [
+      "Janni Sando Man Tunhin Guru,",
+      "Nitanan Sando Tan Tunhin Guru",
+      "Nithanan Sando Than Tunhin Guru,",
+      "Kathin Hin Pahir Maan Guru Tar Bero"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 43,
+  "overallOrder": 188,
+  "bhajanNumber": 188,
+  "pageNumber": 102,
+  "pageLabel": "102",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 102",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-bhulayo-na-bhagivat-jaghat-mein-bhuli",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-bhulayo-na-bhagivat-jaghat-mein-bhuli",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "भुलायो न भणिवतु जगत में भुली",
+  "romanTitle": "Bhulayo Na Bhagivat Jaghat Mein Bhuli",
+  "firstLine": "भुलायो न भणिवतु जगत में भुली",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 18 ।। 550 ।।",
+  "tek": [
+    "भुलायो न भणिवतु जगत में भुली,",
+    "जन्मु ना वित्यायो रसनि में रूली"
+  ],
+  "romanTek": [
+    "Bhulayo Na Bhagivat Jaghat Mein Bhuli,",
+    "Janm Na Vinjayo Rasan Mein Ruli"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "छदे भोग विषयूं जप्यो राम रत्रे,",
+        "जपे रामु पायो परम धाम खे"
+      ],
+      "romanLines": [
+        "Chhade Bhog Vishyun Japyo Ram Khe,",
+        "Jape Ram Payo Param Dham Khe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जगत जे चिटनि में न फासी पओ,",
+        "चिटनि जो चिर्टींदड़ त जोल्हे लहो"
+      ],
+      "romanLines": [
+        "Jaghat Je Chitan Mein Na Phasi Pao,",
+        "Chitan Jo Chitindar Ta Golhe Laho"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ सत्संग में नितु रही,",
+        "कयो जनमु सफलो जुणनि खे जही"
+      ],
+      "romanLines": [
+        "Kahe Teun Satsang Mein Nit Rahi,",
+        "Kayo Janam Saphlo Gunan Khe Gahi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "भुलायो न भणिवतु जगत में भुली,",
+      "जन्मु ना वित्यायो रसनि में रूली"
+    ],
+    [
+      "छदे भोग विषयूं जप्यो राम रत्रे,",
+      "जपे रामु पायो परम धाम खे"
+    ],
+    [
+      "जगत जे चिटनि में न फासी पओ,",
+      "चिटनि जो चिर्टींदड़ त जोल्हे लहो"
+    ],
+    [
+      "कहे टेऊँ सत्संग में नितु रही,",
+      "कयो जनमु सफलो जुणनि खे जही"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Bhulayo Na Bhagivat Jaghat Mein Bhuli,",
+      "Janm Na Vinjayo Rasan Mein Ruli"
+    ],
+    [
+      "Chhade Bhog Vishyun Japyo Ram Khe,",
+      "Jape Ram Payo Param Dham Khe"
+    ],
+    [
+      "Jaghat Je Chitan Mein Na Phasi Pao,",
+      "Chitan Jo Chitindar Ta Golhe Laho"
+    ],
+    [
+      "Kahe Teun Satsang Mein Nit Rahi,",
+      "Kayo Janam Saphlo Gunan Khe Gahi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 18,
+  "overallOrder": 550,
+  "bhajanNumber": 550,
+  "pageNumber": 305,
+  "pageLabel": "305",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 305",
+  "updatedAt": "2026-12-21"
+}

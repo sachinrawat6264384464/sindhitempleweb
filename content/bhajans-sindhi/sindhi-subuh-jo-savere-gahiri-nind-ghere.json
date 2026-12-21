@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-subuh-jo-savere-gahiri-nind-ghere",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-subuh-jo-savere-gahiri-nind-ghere",
+  "categoryId": "sindhi-raag-prabhaati",
+  "categoryName": "रागु प्रभाती",
+  "romanCategoryName": "Raag Prabhaati",
+  "title": "सुबुह जो सवेरे जहिरी निंड घेरे",
+  "romanTitle": "Subuh Jo Savere Gahiri Nind Ghere",
+  "firstLine": "सुबुह जो सवेरे जहिरी निंड घेरे",
+  "heading": "।। रागु प्रभाती भजनु ।। 6 ।। 22 ।।",
+  "tek": [
+    "सुबुह जो सवेरे जहिरी निंड घेरे,",
+    "अची आलसिनि खे कैंध भरि केरे"
+  ],
+  "romanTek": [
+    "Subuh Jo Savere Gahiri Nind Ghere,",
+    "Achi Alsin Khe Kendh Bhar Kere"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "इन्हीं अ निंड निहोड़िया विझी जाल जोड़िया,",
+        "लखें लहरि लोढ़िया भव सिन्धु भेरे"
+      ],
+      "romanLines": [
+        "Inhina Nind Nihoriya Vijhi Jal Jodya,",
+        "Lakhen Lahar Lorhiya Bhav Sindhu Bhere"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सुम्हीं उमिरि सारी हया तो जुज़ारी,",
+        "विझी कालु जारी नींदुइ स्वास सेरे 2"
+      ],
+      "romanLines": [
+        "Sumhin Umir Sari Hya To Guzari,",
+        "Vijhi Kaal Jari Nindui Swas Sere"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "छदे निंड निन््दोरा उथी जारु भोरा,",
+        "बुधीं कीन बोड़ा चवनि संत टेरे 3"
+      ],
+      "romanLines": [
+        "Chhade Nid Nindora Uthi Jag Bhora,",
+        "Budhin Kin Bora Chavan Sant Tere"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ काल टेई विज्ञाइ तूं न वेही,",
+        "पसिजि पाणु पेही दीओ बारि देरे 4"
+      ],
+      "romanLines": [
+        "Teun Kaal Tei Vinjai Tu Na Vehi,",
+        "Pasij Paan Pehi Dio Bar Dere"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सुबुह जो सवेरे जहिरी निंड घेरे,",
+      "अची आलसिनि खे कैंध भरि केरे"
+    ],
+    [
+      "इन्हीं अ निंड निहोड़िया विझी जाल जोड़िया,",
+      "लखें लहरि लोढ़िया भव सिन्धु भेरे"
+    ],
+    [
+      "सुम्हीं उमिरि सारी हया तो जुज़ारी,",
+      "विझी कालु जारी नींदुइ स्वास सेरे 2"
+    ],
+    [
+      "छदे निंड निन््दोरा उथी जारु भोरा,",
+      "बुधीं कीन बोड़ा चवनि संत टेरे 3"
+    ],
+    [
+      "टेऊँ काल टेई विज्ञाइ तूं न वेही,",
+      "पसिजि पाणु पेही दीओ बारि देरे 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Subuh Jo Savere Gahiri Nind Ghere,",
+      "Achi Alsin Khe Kendh Bhar Kere"
+    ],
+    [
+      "Inhina Nind Nihoriya Vijhi Jal Jodya,",
+      "Lakhen Lahar Lorhiya Bhav Sindhu Bhere"
+    ],
+    [
+      "Sumhin Umir Sari Hya To Guzari,",
+      "Vijhi Kaal Jari Nindui Swas Sere"
+    ],
+    [
+      "Chhade Nid Nindora Uthi Jag Bhora,",
+      "Budhin Kin Bora Chavan Sant Tere"
+    ],
+    [
+      "Teun Kaal Tei Vinjai Tu Na Vehi,",
+      "Pasij Paan Pehi Dio Bar Dere"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-prabhaati",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 22,
+  "bhajanNumber": 22,
+  "pageNumber": 12,
+  "pageLabel": "12",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 12",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "sindhi-man-mare-hal-hadhath-hare-hal-prabhu-je-tu-par-de",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-mare-hal-hadhath-hare-hal-prabhu-je-tu-par-de",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "मनु मारे हलु, हठ़ हारे हलु, प्रभूअ जे तूं पार दे",
+  "romanTitle": "Man Mare Hal, Hadhath Hare Hal, Prabhu Je Tu Par De",
+  "firstLine": "मनु मारे हलु, हठ़ हारे हलु, प्रभूअ जे तूं पार दे",
+  "heading": "।। रागु कोह्यारी भजनु ।। 15 ।। 368 ।।",
+  "tek": [
+    "मनु मारे हलु, हठ़ हारे हलु, प्रभूअ जे तूं पार दे"
+  ],
+  "romanTek": [
+    "Man Mare Hal, Hadhath Hare Hal, Prabhu Je Tu Par De"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "नींवों दरू दातार जो, कन्धु ढारे हलु"
+      ],
+      "romanLines": [
+        "Ninvon Dar Datar Jo, Kandh Dhare Hal"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मालिकु बेपरिवाहु थई, भउ धारे हलु"
+      ],
+      "romanLines": [
+        "Malik Beprivah Thai, Bhau Dhare Hal"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मुड़िदनि जे त मकान में, सतु सारे हलु"
+      ],
+      "romanLines": [
+        "Mungdin Je Ta Makan Mein, Sat Sare Hal"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कति कंबु भी, जीउ दारे हलु"
+      ],
+      "romanLines": [
+        "Kahe Teun Kat Kamb Bhi, Jiu Dare Hal"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मनु मारे हलु, हठ़ हारे हलु, प्रभूअ जे तूं पार दे"
+    ],
+    [
+      "नींवों दरू दातार जो, कन्धु ढारे हलु"
+    ],
+    [
+      "मालिकु बेपरिवाहु थई, भउ धारे हलु"
+    ],
+    [
+      "मुड़िदनि जे त मकान में, सतु सारे हलु"
+    ],
+    [
+      "कहे टेऊँ कति कंबु भी, जीउ दारे हलु"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Mare Hal, Hadhath Hare Hal, Prabhu Je Tu Par De"
+    ],
+    [
+      "Ninvon Dar Datar Jo, Kandh Dhare Hal"
+    ],
+    [
+      "Malik Beprivah Thai, Bhau Dhare Hal"
+    ],
+    [
+      "Mungdin Je Ta Makan Mein, Sat Sare Hal"
+    ],
+    [
+      "Kahe Teun Kat Kamb Bhi, Jiu Dare Hal"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 15,
+  "overallOrder": 368,
+  "bhajanNumber": 368,
+  "pageNumber": 205,
+  "pageLabel": "205",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 205",
+  "updatedAt": "2026-12-21"
+}

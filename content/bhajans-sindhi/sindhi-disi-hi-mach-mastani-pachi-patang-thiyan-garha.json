@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-disi-hi-mach-mastani-pachi-patang-thiyan-garha",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-disi-hi-mach-mastani-pachi-patang-thiyan-garha",
+  "categoryId": "sindhi-raag-kanso",
+  "categoryName": "रागु कंसो",
+  "romanCategoryName": "Raag Kanso",
+  "title": "दिसी ही मचु मस्तानी, पची पतंग थियनि जाढ़ा",
+  "romanTitle": "Disi Hi Mach Mastani, Pachi Patang Thiyan Garha",
+  "firstLine": "दिसी ही मचु मस्तानी, पची पतंग थियनि जाढ़ा",
+  "heading": "।। रागु कंसो भजनु ।। 6 ।। 433 ।।",
+  "tek": [
+    "दिसी ही मचु मस्तानी, पची पतंग थियनि जाढ़ा"
+  ],
+  "romanTek": [
+    "Disi Hi Mach Mastani, Pachi Patang Thiyan Garha"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "आहिनि से रूड् जा ज़रिदा, बिना मच नां बियो घुरंदा ।",
+        "दिसी मचु कीन से मुड़ंदा, सदे आया सजा पाड़ा"
+      ],
+      "romanLines": [
+        "Aahin Se Rui Ja Zarida, Bina Mach Naan Biyo Ghuranda",
+        "Disi Mach Kin Se Mudda, Sade Aya Saja Para"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अजण्नि जिअं इश्कु ही आहे, परिब्रनि दे बाज़ु जिअं काहे ।",
+        "बिना रत कीन ब्यो खाए, पखी कूकट करनि राड़ा"
+      ],
+      "romanLines": [
+        "Agn Jiyan Ishq Hi Aahe, Pariran De Baj Jiyan Kahe",
+        "Bina Rat Kin Byo Khae, Pakhi Kukat Karan Rara"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जल्या जे बिरिह बाहिनि सां, जलनि से कीन कख पन सां ।",
+        "तुरे तिनि ख्राकि हीरनि सां,खोल्या जिनि ख्याल जा ताड़ा 3",
+        "कहे टेऊँ जे काहिनि था, अनल जिअं ख्यालु लाइनि था ।",
+        "धरनि ते पु न पाइनि था, तिनी जम जा पना फाड़ा"
+      ],
+      "romanLines": [
+        "Jalya Je Birih Bahin Saan, Jalan Se Kin Kakh Pan Saan",
+        "Ture Tin Khak Hiran Saan,Kholya Jin Khyal Ja Tara"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दिसी ही मचु मस्तानी, पची पतंग थियनि जाढ़ा"
+    ],
+    [
+      "आहिनि से रूड् जा ज़रिदा, बिना मच नां बियो घुरंदा ।",
+      "दिसी मचु कीन से मुड़ंदा, सदे आया सजा पाड़ा"
+    ],
+    [
+      "अजण्नि जिअं इश्कु ही आहे, परिब्रनि दे बाज़ु जिअं काहे ।",
+      "बिना रत कीन ब्यो खाए, पखी कूकट करनि राड़ा"
+    ],
+    [
+      "जल्या जे बिरिह बाहिनि सां, जलनि से कीन कख पन सां ।",
+      "तुरे तिनि ख्राकि हीरनि सां,खोल्या जिनि ख्याल जा ताड़ा 3",
+      "कहे टेऊँ जे काहिनि था, अनल जिअं ख्यालु लाइनि था ।",
+      "धरनि ते पु न पाइनि था, तिनी जम जा पना फाड़ा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Disi Hi Mach Mastani, Pachi Patang Thiyan Garha"
+    ],
+    [
+      "Aahin Se Rui Ja Zarida, Bina Mach Naan Biyo Ghuranda",
+      "Disi Mach Kin Se Mudda, Sade Aya Saja Para"
+    ],
+    [
+      "Agn Jiyan Ishq Hi Aahe, Pariran De Baj Jiyan Kahe",
+      "Bina Rat Kin Byo Khae, Pakhi Kukat Karan Rara"
+    ],
+    [
+      "Jalya Je Birih Bahin Saan, Jalan Se Kin Kakh Pan Saan",
+      "Ture Tin Khak Hiran Saan,Kholya Jin Khyal Ja Tara"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kanso",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 433,
+  "bhajanNumber": 433,
+  "pageNumber": 241,
+  "pageLabel": "241",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 241",
+  "updatedAt": "2026-12-21"
+}

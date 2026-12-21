@@ -36,6 +36,8 @@ interface BhajanIndexRow {
   full_lyrics_text: string;
   full_roman_lyrics_text: string;
   phonetic_text: string;
+  page_number: number | null;
+  bhajan_number: number | null;
   existing_hash: string | null;
   existing_status: string | null;
 }
@@ -67,7 +69,13 @@ function extractPreparedFields(row: BhajanIndexRow) {
     .filter(Boolean)
     .join(" ");
 
-  const weightC = [cleanTags.join(" "), altSpellings.join(" "), row.heading || ""]
+  const weightC = [
+    cleanTags.join(" "),
+    altSpellings.join(" "),
+    row.heading || "",
+    row.page_number ? `page ${row.page_number} पृष्ठ ${row.page_number}` : "",
+    row.bhajan_number ? `bhajan ${row.bhajan_number}` : "",
+  ]
     .filter(Boolean)
     .join(" ");
 
@@ -136,7 +144,7 @@ export async function indexSingleBhajan(
     `SELECT b.id, b.book_id, b.category_id, c.name AS cat_name, c.roman_name AS cat_roman_name,
             b.title, b.roman_title, b.first_line, b.heading, b.tek, b.roman_tek,
             b.tags, b.alternate_spellings, b.full_lyrics_text, b.full_roman_lyrics_text,
-            b.phonetic_text, sd.content_hash AS existing_hash, sd.status AS existing_status
+            b.phonetic_text, b.page_number, b.bhajan_number, sd.content_hash AS existing_hash, sd.status AS existing_status
      FROM bhajans b
      LEFT JOIN categories c ON c.id = b.category_id
      LEFT JOIN search_documents sd ON sd.bhajan_id = b.id
@@ -265,7 +273,7 @@ export async function runSearchIndexing(
       `SELECT b.id, b.book_id, b.category_id, c.name AS cat_name, c.roman_name AS cat_roman_name,
               b.title, b.roman_title, b.first_line, b.heading, b.tek, b.roman_tek,
               b.tags, b.alternate_spellings, b.full_lyrics_text, b.full_roman_lyrics_text,
-              b.phonetic_text, sd.content_hash AS existing_hash, sd.status AS existing_status
+              b.phonetic_text, b.page_number, b.bhajan_number, sd.content_hash AS existing_hash, sd.status AS existing_status
        FROM bhajans b
        LEFT JOIN categories c ON c.id = b.category_id
        LEFT JOIN search_documents sd ON sd.bhajan_id = b.id

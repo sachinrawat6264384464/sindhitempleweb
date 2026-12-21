@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-prabhat-jo-piyare-jap-ram-naam-jaagi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-prabhat-jo-piyare-jap-ram-naam-jaagi",
+  "categoryId": "sindhi-raag-maanjh",
+  "categoryName": "रागु मांझु",
+  "romanCategoryName": "Raag Maanjh",
+  "title": "प्रभाति जो पियारे, जपि रामु नामु जाणी",
+  "romanTitle": "Prabhat Jo Piyare, Jap Ram Naam Jaagi",
+  "firstLine": "प्रभाति जो पियारे, जपि रामु नामु जाणी",
+  "heading": "।। रागु मांझु भजनु ।। 2 ।। 600 ।।",
+  "tek": [
+    "प्रभाति जो पियारे, जपि रामु नामु जाणी ।",
+    "निंडड़ी अरब्युनि जी टारे, जपि रामु नामु जाजी"
+  ],
+  "romanTek": [
+    "Prabhat Jo Piyare, Jap Ram Naam Jaagi",
+    "Nidri Akhyun Ji Tare, Jap Ram Naam Jaagi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पंछी उथी सुबुह जो, बोल्यूं मिठियूं था बोलिनि ।",
+        "तूं भी त निंड निवारे, जपि रामु नामु जाजी ॥"
+      ],
+      "romanLines": [
+        "Panchhi Uthi Subuh Jo, Bolyun Mithiyun Tha Bolin",
+        "Tu Bhi Ta Nid Nivare, Jap Ram Naam Jaagi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भवरा उथी सवेरे, गुजिकार सां जुजनि था ।",
+        "तूं भी अख्यूं उघाड़े, जपि रामु नामु जाजी"
+      ],
+      "romanLines": [
+        "Bhanvara Uthi Savere, Gunjikar Saan Gunjan Tha",
+        "Tu Bhi Akhyun Ughare, Jap Ram Naam Jaagi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "गुल फुल ख््रिड़ी सुगंधी, प्रभाति जो दियनि था ।",
+        "तूं भी त प्रेमु धारे, जपि रामु नामु जाणी"
+      ],
+      "romanLines": [
+        "Gul Phul Khiri Sugandhi, Prabhat Jo Diyan Tha",
+        "Tu Bhi Ta Prem Dhare, Jap Ram Naam Jaagi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ निंड तोखे, भणिवान खां भुलायो ।",
+        "निंड खे घरां निकारे, जपि रामु नामु जाजी"
+      ],
+      "romanLines": [
+        "Kahe Teun Nid Tokhe, Bhagivan Khaan Bhulayo",
+        "Nind Khe Gharan Nikare, Jap Ram Naam Jaagi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रभाति जो पियारे, जपि रामु नामु जाणी ।",
+      "निंडड़ी अरब्युनि जी टारे, जपि रामु नामु जाजी"
+    ],
+    [
+      "पंछी उथी सुबुह जो, बोल्यूं मिठियूं था बोलिनि ।",
+      "तूं भी त निंड निवारे, जपि रामु नामु जाजी ॥"
+    ],
+    [
+      "भवरा उथी सवेरे, गुजिकार सां जुजनि था ।",
+      "तूं भी अख्यूं उघाड़े, जपि रामु नामु जाजी"
+    ],
+    [
+      "गुल फुल ख््रिड़ी सुगंधी, प्रभाति जो दियनि था ।",
+      "तूं भी त प्रेमु धारे, जपि रामु नामु जाणी"
+    ],
+    [
+      "कहे टेऊँ निंड तोखे, भणिवान खां भुलायो ।",
+      "निंड खे घरां निकारे, जपि रामु नामु जाजी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Prabhat Jo Piyare, Jap Ram Naam Jaagi",
+      "Nidri Akhyun Ji Tare, Jap Ram Naam Jaagi"
+    ],
+    [
+      "Panchhi Uthi Subuh Jo, Bolyun Mithiyun Tha Bolin",
+      "Tu Bhi Ta Nid Nivare, Jap Ram Naam Jaagi"
+    ],
+    [
+      "Bhanvara Uthi Savere, Gunjikar Saan Gunjan Tha",
+      "Tu Bhi Akhyun Ughare, Jap Ram Naam Jaagi"
+    ],
+    [
+      "Gul Phul Khiri Sugandhi, Prabhat Jo Diyan Tha",
+      "Tu Bhi Ta Prem Dhare, Jap Ram Naam Jaagi"
+    ],
+    [
+      "Kahe Teun Nid Tokhe, Bhagivan Khaan Bhulayo",
+      "Nind Khe Gharan Nikare, Jap Ram Naam Jaagi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-maanjh",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 600,
+  "bhajanNumber": 600,
+  "pageNumber": 331,
+  "pageLabel": "331",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 331",
+  "updatedAt": "2026-12-21"
+}

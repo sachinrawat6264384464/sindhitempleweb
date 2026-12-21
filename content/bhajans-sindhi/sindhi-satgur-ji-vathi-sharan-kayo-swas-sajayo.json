@@ -1,0 +1,117 @@
+{
+  "id": "sindhi-satgur-ji-vathi-sharan-kayo-swas-sajayo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-ji-vathi-sharan-kayo-swas-sajayo",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "सत्गुर जी वठी शरणि कयो स्वासु सजायो",
+  "romanTitle": "Satgur Ji Vathi Sharan Kayo Swas Sajayo",
+  "firstLine": "सत्गुर जी वठी शरणि कयो स्वासु सजायो",
+  "heading": "।। रागु भैरवी भजनु ।। 71 ।। 216 ।।",
+  "tek": [
+    "सत्गुर जी वठी शरणि कयो स्वासु सजायो।",
+    "पापनि में पही कीन कयो वकक््तु अजायो"
+  ],
+  "romanTek": [
+    "Satgur Ji Vathi Sharan Kayo Swas Sajayo",
+    "Papan Mein Pahi Kin Kayo Vakt Ajayo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गुरदेव सचे खां वठी उपदेशु नाम जो,",
+        "जपि जापु जिज्ञासू बणी तूं सुबुह शाम जो,",
+        "गुर शब्द संदी तार सदा मन में वजायो"
+      ],
+      "romanLines": [
+        "Gurdev Sache Khaan Vathi Updesh Naam Jo,",
+        "Jap Jap Jigyasu Bani Tu Subuh Sham Jo,",
+        "Gur Shabd Sandi Tar Sada Man Mein Vajayo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "गुरदेव संदी सेव करे अन्दरू उजार्यों,",
+        "गुर ज्ञान संदीअ जोति सां अज्ञानु निवार्यो,",
+        "सभु संसा वहम साड़े भेद भरम भजायो"
+      ],
+      "romanLines": [
+        "Gurdev Sandi Sev Kare Andar Ujaryo,",
+        "Gur Gyaan Sandia Jot Saan Agyan Nivaryo,",
+        "Sab Sansa Vaham Sare Bhed Bharam Bhajayo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जुरदेव बिना मनुषु कदहि सुखु न लहे थो,",
+        "कहे टेऊँ सदा भारू थी जगतर में रहे थो,",
+        "तंहिं लोक ऐं परलोक अन्दरि पाणु लजायो"
+      ],
+      "romanLines": [
+        "Jurdev Bina Manush Kadhin Sukh Na Lahe Tho,",
+        "Kahe Teun Sada Bhar Thi Jagtar Mein Rahe Tho,",
+        "Tahin Lok Ain Parlok Andar Paan Lajayo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्गुर जी वठी शरणि कयो स्वासु सजायो।",
+      "पापनि में पही कीन कयो वकक््तु अजायो"
+    ],
+    [
+      "गुरदेव सचे खां वठी उपदेशु नाम जो,",
+      "जपि जापु जिज्ञासू बणी तूं सुबुह शाम जो,",
+      "गुर शब्द संदी तार सदा मन में वजायो"
+    ],
+    [
+      "गुरदेव संदी सेव करे अन्दरू उजार्यों,",
+      "गुर ज्ञान संदीअ जोति सां अज्ञानु निवार्यो,",
+      "सभु संसा वहम साड़े भेद भरम भजायो"
+    ],
+    [
+      "जुरदेव बिना मनुषु कदहि सुखु न लहे थो,",
+      "कहे टेऊँ सदा भारू थी जगतर में रहे थो,",
+      "तंहिं लोक ऐं परलोक अन्दरि पाणु लजायो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Ji Vathi Sharan Kayo Swas Sajayo",
+      "Papan Mein Pahi Kin Kayo Vakt Ajayo"
+    ],
+    [
+      "Gurdev Sache Khaan Vathi Updesh Naam Jo,",
+      "Jap Jap Jigyasu Bani Tu Subuh Sham Jo,",
+      "Gur Shabd Sandi Tar Sada Man Mein Vajayo"
+    ],
+    [
+      "Gurdev Sandi Sev Kare Andar Ujaryo,",
+      "Gur Gyaan Sandia Jot Saan Agyan Nivaryo,",
+      "Sab Sansa Vaham Sare Bhed Bharam Bhajayo"
+    ],
+    [
+      "Jurdev Bina Manush Kadhin Sukh Na Lahe Tho,",
+      "Kahe Teun Sada Bhar Thi Jagtar Mein Rahe Tho,",
+      "Tahin Lok Ain Parlok Andar Paan Lajayo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 71,
+  "overallOrder": 216,
+  "bhajanNumber": 216,
+  "pageNumber": 122,
+  "pageLabel": "122",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 122",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "sindhi-ajab-ditho-israr-jini-tin",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ajab-ditho-israr-jini-tin",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "अजबु दिठो इसरारू जिनी तिनि",
+  "romanTitle": "Ajab Ditho Israr Jini Tin",
+  "firstLine": "अजबु दिठो इसरारू जिनी तिनि",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 21 ।। 553 ।।",
+  "tek": [
+    "अजबु दिठो इसरारू जिनी तिनि,",
+    "चढ़ियो बिरिट्ठ बहारू अची"
+  ],
+  "romanTek": [
+    "Ajab Ditho Israr Jini Tin,",
+    "Chadhyo Birih Bahar Achi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "लिकी लोक खां लियड़ो पाए, मुहिबत में थ्या मड़िद मची"
+      ],
+      "romanLines": [
+        "Liki Lok Khaan Liyro Paaye, Muhibat Mein Thya Marid Machi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सांगो पंहिंजे सिर जो लाहे, पतंग जियां थ्या लालु पची"
+      ],
+      "romanLines": [
+        "Sango Pahinje Sir Jo Laahe, Patang Jiyan Thya Lal Pachi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कुदिरत जे गुझ खे जाणी से, सालिक कनि था कीन सची"
+      ],
+      "romanLines": [
+        "Kudirat Je Gujh Khe Jaani Se, Salik Kan Tha Kin Sachi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ से रमिज़ परूड़े, रावल जे रंगि रहिया रची"
+      ],
+      "romanLines": [
+        "Kahe Teun Se Ramiz Parure, Ranval Je Rang Rahiya Rachi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "अजबु दिठो इसरारू जिनी तिनि,",
+      "चढ़ियो बिरिट्ठ बहारू अची"
+    ],
+    [
+      "लिकी लोक खां लियड़ो पाए, मुहिबत में थ्या मड़िद मची"
+    ],
+    [
+      "सांगो पंहिंजे सिर जो लाहे, पतंग जियां थ्या लालु पची"
+    ],
+    [
+      "कुदिरत जे गुझ खे जाणी से, सालिक कनि था कीन सची"
+    ],
+    [
+      "कहे टेऊँ से रमिज़ परूड़े, रावल जे रंगि रहिया रची"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ajab Ditho Israr Jini Tin,",
+      "Chadhyo Birih Bahar Achi"
+    ],
+    [
+      "Liki Lok Khaan Liyro Paaye, Muhibat Mein Thya Marid Machi"
+    ],
+    [
+      "Sango Pahinje Sir Jo Laahe, Patang Jiyan Thya Lal Pachi"
+    ],
+    [
+      "Kudirat Je Gujh Khe Jaani Se, Salik Kan Tha Kin Sachi"
+    ],
+    [
+      "Kahe Teun Se Ramiz Parure, Ranval Je Rang Rahiya Rachi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 21,
+  "overallOrder": 553,
+  "bhajanNumber": 553,
+  "pageNumber": 307,
+  "pageLabel": "307",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 307",
+  "updatedAt": "2026-12-21"
+}

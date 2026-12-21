@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-uthi-jag-jiyra-sute-sal-thiyra",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-uthi-jag-jiyra-sute-sal-thiyra",
+  "categoryId": "sindhi-raag-prabhaati",
+  "categoryName": "रागु प्रभाती",
+  "romanCategoryName": "Raag Prabhaati",
+  "title": "उथी जाणु जियड़ा सुते साल थियड़ा",
+  "romanTitle": "Uthi Jag Jiyra Sute Sal Thiyra",
+  "firstLine": "उथी जाणु जियड़ा सुते साल थियड़ा",
+  "heading": "।। रागु प्रभाती भजनु ।। 8 ।। 24 ।।",
+  "tek": [
+    "उथी जाणु जियड़ा सुते साल थियड़ा।",
+    "हरीअ जे भजन बिनु वृथा स्वास वियड़ा"
+  ],
+  "romanTek": [
+    "Uthi Jag Jiyra Sute Sal Thiyra",
+    "Hari Je Bhajan Bin Vritha Swas Viyra"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रसनि में रूलाई उम्र तो अजाई।",
+        "विसारे हरीअ खे कूड़ा कौल कयड़ा"
+      ],
+      "romanLines": [
+        "Rasan Mein Rulai Umr To Ajai",
+        "Visare Hari Khe Kura Kaul Kayra"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सुरिति शब्द जोड़े दमनि साणु सोरे।",
+        "अलख लड़ अन्दर में लिकी पाइ लियड़ा"
+      ],
+      "romanLines": [
+        "Surti Shabd Jore Daman Saan Sore",
+        "Alakh Lai Andar Mein Liki Paai Liyra"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पढ़ी प्रेम पाती भग्मी भेद भ्रानती।",
+        "पाए शान्ति मन में सुखी घारि दींहड़ा"
+      ],
+      "romanLines": [
+        "Parhi Prem Pati Bhi Bhed Bhranti",
+        "Paaye Shanti Man Mein Sukhi Ghar Dinhara"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जपिजि नामु जाणी सदा बणु सुह्ाणी ।",
+        "कहे टेऊँँ ईहे वचन वेद चयड़ा"
+      ],
+      "romanLines": [
+        "Japij Naam Jaagi Sada Ban Suhani",
+        "Kahe Teun Ihe Vachan Ved Chayra"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "उथी जाणु जियड़ा सुते साल थियड़ा।",
+      "हरीअ जे भजन बिनु वृथा स्वास वियड़ा"
+    ],
+    [
+      "रसनि में रूलाई उम्र तो अजाई।",
+      "विसारे हरीअ खे कूड़ा कौल कयड़ा"
+    ],
+    [
+      "सुरिति शब्द जोड़े दमनि साणु सोरे।",
+      "अलख लड़ अन्दर में लिकी पाइ लियड़ा"
+    ],
+    [
+      "पढ़ी प्रेम पाती भग्मी भेद भ्रानती।",
+      "पाए शान्ति मन में सुखी घारि दींहड़ा"
+    ],
+    [
+      "जपिजि नामु जाणी सदा बणु सुह्ाणी ।",
+      "कहे टेऊँँ ईहे वचन वेद चयड़ा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Uthi Jag Jiyra Sute Sal Thiyra",
+      "Hari Je Bhajan Bin Vritha Swas Viyra"
+    ],
+    [
+      "Rasan Mein Rulai Umr To Ajai",
+      "Visare Hari Khe Kura Kaul Kayra"
+    ],
+    [
+      "Surti Shabd Jore Daman Saan Sore",
+      "Alakh Lai Andar Mein Liki Paai Liyra"
+    ],
+    [
+      "Parhi Prem Pati Bhi Bhed Bhranti",
+      "Paaye Shanti Man Mein Sukhi Ghar Dinhara"
+    ],
+    [
+      "Japij Naam Jaagi Sada Ban Suhani",
+      "Kahe Teun Ihe Vachan Ved Chayra"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-prabhaati",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 8,
+  "overallOrder": 24,
+  "bhajanNumber": 24,
+  "pageNumber": 13,
+  "pageLabel": "13",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 13",
+  "updatedAt": "2026-12-21"
+}

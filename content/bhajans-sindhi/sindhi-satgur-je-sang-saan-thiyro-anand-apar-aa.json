@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-satgur-je-sang-saan-thiyro-anand-apar-aa",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-je-sang-saan-thiyro-anand-apar-aa",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "सत्गुर जे संग सां थियड़ो, आनन्दु अपारु आ",
+  "romanTitle": "Satgur Je Sang Saan Thiyro, Anand Apar Aa",
+  "firstLine": "सत्गुर जे संग सां थियड़ो, आनन्दु अपारु आ",
+  "heading": "।। रागु पीलो भजनु ।। 3 ।। 563 ।।",
+  "tek": [
+    "सत्गुर जे संग सां थियड़ो, आनन्दु अपारु आ"
+  ],
+  "romanTek": [
+    "Satgur Je Sang Saan Thiyro, Anand Apar Aa"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्णुर जो दर्शनु पाए, दुख सभु दूरि थी व्या ।",
+        "प्रसन्नु थ्यो मुरहिजो जियड़ो, नेणें थ्यो ठारू आ"
+      ],
+      "romanLines": [
+        "Satgur Jo Darshan Paaye, Dukh Sab Door Thi Vya",
+        "Prasann Thyo Muhinjo Jiyro, Nenen Thyo Thar Aa"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्युर जो मन्तरू सुमरे, मनड़ो थियो इस्थिति मुंहिंजो।",
+        "अन्दरि मूं पाए लियड़ो, दिठो इसिरारु आ"
+      ],
+      "romanLines": [
+        "Satgur Jo Mantar Sumre, Manro Thiyo Isthit Muhinjo",
+        "Andar Mu Paaye Liyro, Ditho Isiraru Aa"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्युर जो ज्ञानु सुणी, मन में थियो आतम निश्चो ।",
+        "मिटी भ्रम भेदु वियड़ो, कटियो जम ज़ारू आ"
+      ],
+      "romanLines": [
+        "Satgur Jo Gyaan Suni, Man Mein Thiyo Aatam Nishcho",
+        "Miti Bhram Bhed Viyro, Katiyo Jam Jar Aa"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सत्गुरू मिलियो, धनु धनु थ्या भाय मुंहिंजा ।",
+        "अनभै जो जणियो दियड़ो, मिटियो अंधकारु आ"
+      ],
+      "romanLines": [
+        "Kahe Teun Satguru Miliyo, Dhan Dhan Thya Bhag Munhinja",
+        "Anbhai Jo Jagriyo Diyro, Mitiyo Andhakar Aa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्गुर जे संग सां थियड़ो, आनन्दु अपारु आ"
+    ],
+    [
+      "सत्णुर जो दर्शनु पाए, दुख सभु दूरि थी व्या ।",
+      "प्रसन्नु थ्यो मुरहिजो जियड़ो, नेणें थ्यो ठारू आ"
+    ],
+    [
+      "सत्युर जो मन्तरू सुमरे, मनड़ो थियो इस्थिति मुंहिंजो।",
+      "अन्दरि मूं पाए लियड़ो, दिठो इसिरारु आ"
+    ],
+    [
+      "सत्युर जो ज्ञानु सुणी, मन में थियो आतम निश्चो ।",
+      "मिटी भ्रम भेदु वियड़ो, कटियो जम ज़ारू आ"
+    ],
+    [
+      "कहे टेऊँ सत्गुरू मिलियो, धनु धनु थ्या भाय मुंहिंजा ।",
+      "अनभै जो जणियो दियड़ो, मिटियो अंधकारु आ"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Je Sang Saan Thiyro, Anand Apar Aa"
+    ],
+    [
+      "Satgur Jo Darshan Paaye, Dukh Sab Door Thi Vya",
+      "Prasann Thyo Muhinjo Jiyro, Nenen Thyo Thar Aa"
+    ],
+    [
+      "Satgur Jo Mantar Sumre, Manro Thiyo Isthit Muhinjo",
+      "Andar Mu Paaye Liyro, Ditho Isiraru Aa"
+    ],
+    [
+      "Satgur Jo Gyaan Suni, Man Mein Thiyo Aatam Nishcho",
+      "Miti Bhram Bhed Viyro, Katiyo Jam Jar Aa"
+    ],
+    [
+      "Kahe Teun Satguru Miliyo, Dhan Dhan Thya Bhag Munhinja",
+      "Anbhai Jo Jagriyo Diyro, Mitiyo Andhakar Aa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 563,
+  "bhajanNumber": 563,
+  "pageNumber": 311,
+  "pageLabel": "311",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 311",
+  "updatedAt": "2026-12-21"
+}

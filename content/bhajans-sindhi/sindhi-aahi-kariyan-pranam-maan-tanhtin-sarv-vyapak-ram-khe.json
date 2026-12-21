@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-aahi-kariyan-pranam-maan-tanhtin-sarv-vyapak-ram-khe",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-aahi-kariyan-pranam-maan-tanhtin-sarv-vyapak-ram-khe",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "आहि पैदा थ्यो जंहीं कुल में भगतु भगिवान जो",
+  "romanTitle": "Aahi Kariyan Pranam Maan Tanhtin Sarv Vyapak Ram Khe",
+  "firstLine": "आहि पैदा थ्यो जंहीं कुल में भगतु भगिवान जो",
+  "heading": "।। रागु भैरवी भजनु ।। 32 ।। 177 ।।",
+  "tek": [
+    "आहि पैदा थ्यो जंहीं कुल में भगतु भगिवान जो ।",
+    "सो सदा आबादु आ कुलु सुपातर संतान जो"
+  ],
+  "romanTek": [
+    "Aahi Kariyan Pranam Maan Tanhtin Sarv Vyapak Ram Khe",
+    "Naam Janhinje Japan Saan Tho Chit Lahe Aram Khe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जो रहे भणिवान जे भयितीअ में भरिपूरु थो ।",
+        "देश कुल जे सो मथां झंडो झुलाए शान जो ॥"
+      ],
+      "romanLines": [
+        "Jo Parivrayun Jiv Jatun Khe Rasae Roj Tho",
+        "Dhyan Tanhijo Jo Lagae So Lahe Vishram Khe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अमरु प्यालो प्रेम सां पीतो जंहीं गुरदेव जो ।",
+        "भाव भणितीअ सां भरे सो हृदो हर इन्सान जो"
+      ],
+      "romanLines": [
+        "Amru Suraj Jahin Banae Jagat Khe Roshan Kayo",
+        "Pavan Jal Dhariti Agn Saan Sukh Die Tho Am Khe"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "थी वसे जंहिंमें सदा जोती सचे जगदीश जी ।",
+        "भाल तंहिंजे में रहे चिमिको तंहीं नीशान जो"
+      ],
+      "romanLines": [
+        "Thi Janhijia Saan Sadai Tho Hale Sansar Hi",
+        "Jo Sada Bhaghtan Sande Puran Kare Tho Kam Khe"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ ज्ञान जुण वारो लखनि में लालु को ।",
+        "तंहिं मथां सभुको करे कुरिबानु परहिंजी जानि जो"
+      ],
+      "romanLines": [
+        "Kahe Teun Ot Unje Mein Rahi Dinhan Rat Maan",
+        "Tho Japyan Nit Nem Saan Parmatma Je Naam Khe"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आहि पैदा थ्यो जंहीं कुल में भगतु भगिवान जो ।",
+      "सो सदा आबादु आ कुलु सुपातर संतान जो"
+    ],
+    [
+      "जो रहे भणिवान जे भयितीअ में भरिपूरु थो ।",
+      "देश कुल जे सो मथां झंडो झुलाए शान जो ॥"
+    ],
+    [
+      "अमरु प्यालो प्रेम सां पीतो जंहीं गुरदेव जो ।",
+      "भाव भणितीअ सां भरे सो हृदो हर इन्सान जो"
+    ],
+    [
+      "थी वसे जंहिंमें सदा जोती सचे जगदीश जी ।",
+      "भाल तंहिंजे में रहे चिमिको तंहीं नीशान जो"
+    ],
+    [
+      "कहे टेऊँ ज्ञान जुण वारो लखनि में लालु को ।",
+      "तंहिं मथां सभुको करे कुरिबानु परहिंजी जानि जो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aahi Kariyan Pranam Maan Tanhtin Sarv Vyapak Ram Khe",
+      "Naam Janhinje Japan Saan Tho Chit Lahe Aram Khe"
+    ],
+    [
+      "Jo Parivrayun Jiv Jatun Khe Rasae Roj Tho",
+      "Dhyan Tanhijo Jo Lagae So Lahe Vishram Khe"
+    ],
+    [
+      "Amru Suraj Jahin Banae Jagat Khe Roshan Kayo",
+      "Pavan Jal Dhariti Agn Saan Sukh Die Tho Am Khe"
+    ],
+    [
+      "Thi Janhijia Saan Sadai Tho Hale Sansar Hi",
+      "Jo Sada Bhaghtan Sande Puran Kare Tho Kam Khe"
+    ],
+    [
+      "Kahe Teun Ot Unje Mein Rahi Dinhan Rat Maan",
+      "Tho Japyan Nit Nem Saan Parmatma Je Naam Khe"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 32,
+  "overallOrder": 177,
+  "bhajanNumber": 177,
+  "pageNumber": 97,
+  "pageLabel": "97",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 97",
+  "updatedAt": "2026-12-21"
+}

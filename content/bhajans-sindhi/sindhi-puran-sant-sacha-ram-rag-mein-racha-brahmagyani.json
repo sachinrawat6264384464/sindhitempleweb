@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-puran-sant-sacha-ram-rag-mein-racha-brahmagyani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-puran-sant-sacha-ram-rag-mein-racha-brahmagyani",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "पूरनु संत सचा, राम रंग में रचा, ब्रह्मज्ञानी",
+  "romanTitle": "Puran Sant Sacha, Ram Rag Mein Racha, Brahmagyani",
+  "firstLine": "पूरनु संत सचा, राम रंग में रचा, ब्रह्मज्ञानी",
+  "heading": "।। रागु पीलो भजनु ।। 32 ।। 592 ।।",
+  "tek": [
+    "पूरनु संत सचा, राम रंग में रचा, ब्रह्मज्ञानी ।",
+    "आया आया से संत सैलानी"
+  ],
+  "romanTek": [
+    "Puran Sant Sacha, Ram Rag Mein Racha, Brahmagyani",
+    "Aya Aya Se Sant Selani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सदा बादल जिअं उपकारी, सभ जीवनि जा हितकारी ।",
+        "वचन वरिखा करिनि, खाली हृदा भरिनि, दाता दानी"
+      ],
+      "romanLines": [
+        "Sada Badal Jiyan Upkari, Sab Jivan Ja Hitkari",
+        "Vachan Varikha Karin, Khali Hrida Bharin, Data Dani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जिते प्रेम सां पेर घुमाइनि, उहे अडण सदाईं सुहाइनि ।",
+        "कनि दिलि सां दया, ऐं मन सां मया, गुणनिखानी"
+      ],
+      "romanLines": [
+        "Jite Prem Saan Per Ghumain, Uhe Angan Sadai Suhain",
+        "Kan Dil Saan Daya, Ain Man Saan Maya, Gunnikhani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "राम नाम जी बाणी बुधाइनि, दई ज्ञानु अज्ञानु मिटाइनि ।",
+        "प्रेम प्याला भरे, दियनि कृपा करे, जीअ जानी"
+      ],
+      "romanLines": [
+        "Ram Naam Ji Bani Budhain, Dai Gyaan Agyan Mitain",
+        "Prem Pyala Bhare, Diyan Kripa Kare, Jia Jani"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कडिड़ी महिमा तिनीजी मां जायां ,कहे टेऊँ थो सीसु निवायां ।",
+        "करे तिनिजो दर्शनु, कया तनु मनु धनु, कुरिबानी"
+      ],
+      "romanLines": [
+        "Kahiri Mahima Tiniji Maan Gayan,Kahe Teun Tho Sis Nivayan",
+        "Kare Tinijo Darshan, Kayan Tan Man Dhan, Kuribani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पूरनु संत सचा, राम रंग में रचा, ब्रह्मज्ञानी ।",
+      "आया आया से संत सैलानी"
+    ],
+    [
+      "सदा बादल जिअं उपकारी, सभ जीवनि जा हितकारी ।",
+      "वचन वरिखा करिनि, खाली हृदा भरिनि, दाता दानी"
+    ],
+    [
+      "जिते प्रेम सां पेर घुमाइनि, उहे अडण सदाईं सुहाइनि ।",
+      "कनि दिलि सां दया, ऐं मन सां मया, गुणनिखानी"
+    ],
+    [
+      "राम नाम जी बाणी बुधाइनि, दई ज्ञानु अज्ञानु मिटाइनि ।",
+      "प्रेम प्याला भरे, दियनि कृपा करे, जीअ जानी"
+    ],
+    [
+      "कडिड़ी महिमा तिनीजी मां जायां ,कहे टेऊँ थो सीसु निवायां ।",
+      "करे तिनिजो दर्शनु, कया तनु मनु धनु, कुरिबानी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Puran Sant Sacha, Ram Rag Mein Racha, Brahmagyani",
+      "Aya Aya Se Sant Selani"
+    ],
+    [
+      "Sada Badal Jiyan Upkari, Sab Jivan Ja Hitkari",
+      "Vachan Varikha Karin, Khali Hrida Bharin, Data Dani"
+    ],
+    [
+      "Jite Prem Saan Per Ghumain, Uhe Angan Sadai Suhain",
+      "Kan Dil Saan Daya, Ain Man Saan Maya, Gunnikhani"
+    ],
+    [
+      "Ram Naam Ji Bani Budhain, Dai Gyaan Agyan Mitain",
+      "Prem Pyala Bhare, Diyan Kripa Kare, Jia Jani"
+    ],
+    [
+      "Kahiri Mahima Tiniji Maan Gayan,Kahe Teun Tho Sis Nivayan",
+      "Kare Tinijo Darshan, Kayan Tan Man Dhan, Kuribani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 32,
+  "overallOrder": 592,
+  "bhajanNumber": 592,
+  "pageNumber": 327,
+  "pageLabel": "327",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 327",
+  "updatedAt": "2026-12-21"
+}

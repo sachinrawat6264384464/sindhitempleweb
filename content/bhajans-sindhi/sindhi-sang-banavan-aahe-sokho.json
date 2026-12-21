@@ -1,0 +1,145 @@
+{
+  "id": "sindhi-sang-banavan-aahe-sokho",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sang-banavan-aahe-sokho",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "सांगु बणावणु आहे सौखो",
+  "romanTitle": "Sang Banavan Aahe Sokho",
+  "firstLine": "सांगु बणावणु आहे सौखो",
+  "heading": "।। रागु कोह्यारी भजनु ।। 2 ।। 355 ।।",
+  "tek": [
+    "सांगु बणावणु आहे सौखो,",
+    "आउ थो जाणां औरत्री फकीरी"
+  ],
+  "romanTek": [
+    "Sang Banavan Aahe Sokho,",
+    "Anu Tho Janan Okhi Phakiri"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "बांभण थी जे वेद वरख्राणिनि, जीव ईश जी सुधि न पछाणनि।",
+        "ग्रह भरम जी कनि बज़िगीरी"
+      ],
+      "romanLines": [
+        "Bambhan Thi Je Ved Vakhanin, Jiv Ish Ji Sudh Na Pachhanan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बावा थी निजु बोधु न बुधाइनि, छदे चेतन खे पथर पूजाइनि।",
+        "जोरु न साधिनि करनि अमीरी"
+      ],
+      "romanLines": [
+        "Baavaa Thi Niju Bodhu Na Budhaaini, Chhade Chetan Khe Pathar Pujaaini.",
+        "Joru Na Saadhini Karni Amiri"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कूक मुलां करि लोक सुणाइनि, अलट्ठु अकबरू सभ में न पाइनि।",
+        "आलिम सां से करनि गदीरी"
+      ],
+      "romanLines": [
+        "Kuk Mulaan Kari Lok Sunaaini, Alatthu Akbaru Sabh Men Na Paaini.",
+        "Aalim Saan Se Karni Gadiri"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जननी",
+        "सांगु बणाए शाह सदाइनि, धाणा फीणा तावीज़ हलाइनि।",
+        "करे पाखण्डु देखारिनि पीरी"
+      ],
+      "romanLines": [
+        "Janni",
+        "Saangu Banaae Shaah Sadaaini, Dhaanaa Phinaa Taaviz Halaaini.",
+        "Kare Paakhandu Dekhaarini Piri"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "टेऊँ अनल जिअं आशिक आहिनि, पु धरतीअ ते कदहिं न लाइनि।",
+        "घुमनि जगनु से गुणी जम्भीरी"
+      ],
+      "romanLines": [
+        "Teun Anal Jin Aashik Aahini, Pu Dharti Te Kadhin Na Laaini.",
+        "Ghumni Jagnu Se Guni Jambhiri"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सांगु बणावणु आहे सौखो,",
+      "आउ थो जाणां औरत्री फकीरी"
+    ],
+    [
+      "बांभण थी जे वेद वरख्राणिनि, जीव ईश जी सुधि न पछाणनि।",
+      "ग्रह भरम जी कनि बज़िगीरी"
+    ],
+    [
+      "बावा थी निजु बोधु न बुधाइनि, छदे चेतन खे पथर पूजाइनि।",
+      "जोरु न साधिनि करनि अमीरी"
+    ],
+    [
+      "कूक मुलां करि लोक सुणाइनि, अलट्ठु अकबरू सभ में न पाइनि।",
+      "आलिम सां से करनि गदीरी"
+    ],
+    [
+      "जननी",
+      "सांगु बणाए शाह सदाइनि, धाणा फीणा तावीज़ हलाइनि।",
+      "करे पाखण्डु देखारिनि पीरी"
+    ],
+    [
+      "टेऊँ अनल जिअं आशिक आहिनि, पु धरतीअ ते कदहिं न लाइनि।",
+      "घुमनि जगनु से गुणी जम्भीरी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sang Banavan Aahe Sokho,",
+      "Anu Tho Janan Okhi Phakiri"
+    ],
+    [
+      "Bambhan Thi Je Ved Vakhanin, Jiv Ish Ji Sudh Na Pachhanan"
+    ],
+    [
+      "Baavaa Thi Niju Bodhu Na Budhaaini, Chhade Chetan Khe Pathar Pujaaini.",
+      "Joru Na Saadhini Karni Amiri"
+    ],
+    [
+      "Kuk Mulaan Kari Lok Sunaaini, Alatthu Akbaru Sabh Men Na Paaini.",
+      "Aalim Saan Se Karni Gadiri"
+    ],
+    [
+      "Janni",
+      "Saangu Banaae Shaah Sadaaini, Dhaanaa Phinaa Taaviz Halaaini.",
+      "Kare Paakhandu Dekhaarini Piri"
+    ],
+    [
+      "Teun Anal Jin Aashik Aahini, Pu Dharti Te Kadhin Na Laaini.",
+      "Ghumni Jagnu Se Guni Jambhiri"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 355,
+  "bhajanNumber": 355,
+  "pageNumber": 198,
+  "pageLabel": "198",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 198",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-saro-jag-hi-jutho-jaani-tanhtisan-ninhun-na-laai-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-saro-jag-hi-jutho-jaani-tanhtisan-ninhun-na-laai-banda",
+  "categoryId": "sindhi-raag-prabhaati",
+  "categoryName": "रागु प्रभाती",
+  "romanCategoryName": "Raag Prabhaati",
+  "title": "सारो जणगु ही जूठो जाणी तंहिंसां नींहूँ न लाइ बन्दा",
+  "romanTitle": "Saro Jag Hi Jutho Jaani Tanhtisan Ninhun Na Laai Banda",
+  "firstLine": "सारो जणगु ही जूठो जाणी तंहिंसां नींहूँ न लाइ बन्दा",
+  "heading": "।। रागु प्रभाती भजनु ।। 13 ।। 29 ।।",
+  "tek": [
+    "सारो जणगु ही जूठो जाणी तंहिंसां नींहूँ न लाइ बन्दा"
+  ],
+  "romanTek": [
+    "Saro Jag Hi Jutho Jaani Tanhtisan Ninhun Na Laai Banda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भोग विषय जी आश त्याज़े विरिह्ठु वैराणु वसाइ बन्दा।",
+        "कालु सदा तूं समुझी सिर ते भगिवत खे न भुलाइ बन्दा॥"
+      ],
+      "romanLines": [
+        "Bhog Vishay Ji Ash Tyagne Virih Vairag Vasai Banda",
+        "Kaal Sada Tu Samujhi Sir Te Bhagivat Khe Na Bhulai Banda"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मूर्ख नर जे संगति खां नितु पंहिंजो पाणु बचाइ बनदा।",
+        "संतनि जो सत्संगु करे तूं मन जी मैल मिटाइ बन्दा"
+      ],
+      "romanLines": [
+        "Murkh Nar Je Sangat Khaan Nit Pahinjo Paan Bachai Banda",
+        "Santan Jo Satsang Kare Tu Man Ji Mel Mitai Banda"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मानुषु चोलो अथी अमोलो तँहिंखे सफलु बणाइ बन्दा।",
+        "कहे टेऊँ गुर शब्दु वठी तूं स्वासों स्वास कमाइ बन्दा"
+      ],
+      "romanLines": [
+        "Manush Cholo Athi Amolo Tanhinkhe Saphal Banai Banda",
+        "Kahe Teun Gur Shabd Vathi Tu Svason Swas Kamai Banda"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सारो जणगु ही जूठो जाणी तंहिंसां नींहूँ न लाइ बन्दा"
+    ],
+    [
+      "भोग विषय जी आश त्याज़े विरिह्ठु वैराणु वसाइ बन्दा।",
+      "कालु सदा तूं समुझी सिर ते भगिवत खे न भुलाइ बन्दा॥"
+    ],
+    [
+      "मूर्ख नर जे संगति खां नितु पंहिंजो पाणु बचाइ बनदा।",
+      "संतनि जो सत्संगु करे तूं मन जी मैल मिटाइ बन्दा"
+    ],
+    [
+      "मानुषु चोलो अथी अमोलो तँहिंखे सफलु बणाइ बन्दा।",
+      "कहे टेऊँ गुर शब्दु वठी तूं स्वासों स्वास कमाइ बन्दा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saro Jag Hi Jutho Jaani Tanhtisan Ninhun Na Laai Banda"
+    ],
+    [
+      "Bhog Vishay Ji Ash Tyagne Virih Vairag Vasai Banda",
+      "Kaal Sada Tu Samujhi Sir Te Bhagivat Khe Na Bhulai Banda"
+    ],
+    [
+      "Murkh Nar Je Sangat Khaan Nit Pahinjo Paan Bachai Banda",
+      "Santan Jo Satsang Kare Tu Man Ji Mel Mitai Banda"
+    ],
+    [
+      "Manush Cholo Athi Amolo Tanhinkhe Saphal Banai Banda",
+      "Kahe Teun Gur Shabd Vathi Tu Svason Swas Kamai Banda"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-prabhaati",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 13,
+  "overallOrder": 29,
+  "bhajanNumber": 29,
+  "pageNumber": 16,
+  "pageLabel": "16",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 16",
+  "updatedAt": "2026-12-21"
+}

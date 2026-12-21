@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-premi-pyara-ram-naam-na-visar-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-premi-pyara-ram-naam-na-visar-tu",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "प्रेमी प्यारा रामु नामु न विसारि तूं",
+  "romanTitle": "Premi Pyara Ram Naam Na Visar Tu",
+  "firstLine": "प्रेमी प्यारा रामु नामु न विसारि तूं",
+  "heading": "।। रागु आसा भजनु ।। 64 ।। 96 ।।",
+  "tek": [
+    "प्रेमी प्यारा रामु नामु न विसारि तूं ।",
+    "हीरो ही जनमु न हारि तूं"
+  ],
+  "romanTek": [
+    "Premi Pyara Ram Naam Na Visar Tu",
+    "Hiro Hi Janam Na Har Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अणियां जम जी वाट अणाई, रामु नामु उति थिए सहाई।",
+        "ध्यानु तँहिंजो मनि धारि तूं ॥"
+      ],
+      "romanLines": [
+        "Agiyan Jam Ji Vat Anai, Ram Naam Ut Thiye Sahai",
+        "Dhyan Tanhijo Man Dhar Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम नाम जी वदी वदियाई, सन्तनि ग्रन्थनि आहि सुणाई।",
+        "तँहिंखे अन्दरि उचारि तूं"
+      ],
+      "romanLines": [
+        "Ram Naam Ji Vadi Vadhiyai, Santan Granthan Aahi Sunai",
+        "Tanhikhe Andar Uchar Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "राम नाम बिनु ना को तुंहिंजो, जिनिखे जाणी थो तूं पैंहिंजो।",
+        "रामु जपे दिलि ठारि तूं"
+      ],
+      "romanLines": [
+        "Ram Naam Bin Na Ko Tuhinjo, Jinikhe Jaani Tho Tu Panhijo",
+        "Ram Jape Dil Thar Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ रटि रामु सदाई, लोक बिन्हीं में सुख खे पाई ।",
+        "जन्मु मरनु दुख टारि तूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Rat Ram Sadai, Lok Binhin Mein Sukh Khe Pai",
+        "Janm Maran Dukh Tar Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रेमी प्यारा रामु नामु न विसारि तूं ।",
+      "हीरो ही जनमु न हारि तूं"
+    ],
+    [
+      "अणियां जम जी वाट अणाई, रामु नामु उति थिए सहाई।",
+      "ध्यानु तँहिंजो मनि धारि तूं ॥"
+    ],
+    [
+      "राम नाम जी वदी वदियाई, सन्तनि ग्रन्थनि आहि सुणाई।",
+      "तँहिंखे अन्दरि उचारि तूं"
+    ],
+    [
+      "राम नाम बिनु ना को तुंहिंजो, जिनिखे जाणी थो तूं पैंहिंजो।",
+      "रामु जपे दिलि ठारि तूं"
+    ],
+    [
+      "कहे टेऊँ रटि रामु सदाई, लोक बिन्हीं में सुख खे पाई ।",
+      "जन्मु मरनु दुख टारि तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Premi Pyara Ram Naam Na Visar Tu",
+      "Hiro Hi Janam Na Har Tu"
+    ],
+    [
+      "Agiyan Jam Ji Vat Anai, Ram Naam Ut Thiye Sahai",
+      "Dhyan Tanhijo Man Dhar Tu"
+    ],
+    [
+      "Ram Naam Ji Vadi Vadhiyai, Santan Granthan Aahi Sunai",
+      "Tanhikhe Andar Uchar Tu"
+    ],
+    [
+      "Ram Naam Bin Na Ko Tuhinjo, Jinikhe Jaani Tho Tu Panhijo",
+      "Ram Jape Dil Thar Tu"
+    ],
+    [
+      "Kahe Teun Rat Ram Sadai, Lok Binhin Mein Sukh Khe Pai",
+      "Janm Maran Dukh Tar Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 64,
+  "overallOrder": 96,
+  "bhajanNumber": 96,
+  "pageNumber": 53,
+  "pageLabel": "53",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 53",
+  "updatedAt": "2026-12-21"
+}

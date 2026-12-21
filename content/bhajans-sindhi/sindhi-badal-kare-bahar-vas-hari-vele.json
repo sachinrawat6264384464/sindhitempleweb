@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-badal-kare-bahar-vas-hari-vele",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-badal-kare-bahar-vas-hari-vele",
+  "categoryId": "sindhi-raag-saarang",
+  "categoryName": "रागु सारंगु",
+  "romanCategoryName": "Raag Saarang",
+  "title": "बादल करे बहार, वसु हरि वेले",
+  "romanTitle": "Badal Kare Bahar, Vas Hari Vele",
+  "firstLine": "बादल करे बहार, वसु हरि वेले",
+  "heading": "।। रागु सारंगु भजनु ।। 1 ।। 402 ।।",
+  "tek": [
+    "बादल करे बहार, वसु हरि वेले"
+  ],
+  "romanTek": [
+    "Badal Kare Bahar, Vas Hari Vele"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जीव जन्तु सभु पखत्री पुकारिनि, सिपूं समुण्ड जूं नितु त निहारिनि,",
+        "ताड़ा करनि तंवार"
+      ],
+      "romanLines": [
+        "Jiv Jantu Sab Pakhi Pukarin, Sipu Samund Jun Nit Ta Niharin,",
+        "Tara Karan Tavar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "गायूं मेंहूं गाहु घुरनि थ्यूं, कटि दोलाओ दुख्यो परनि थ्यूं,",
+        "दुकरू कटि दातार"
+      ],
+      "romanLines": [
+        "Gayun Menhu Gah Ghuran Thyun, Kat Dolao Dukhyo Paran Thayun,",
+        "Dukar Kat Datar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पृथ्वी मोर रहनि था प्यासी, आड़ियूं अँबर लड़ आहिनि उदासी,",
+        "पति पति करनि पुकार"
+      ],
+      "romanLines": [
+        "Prithvi Mor Rahan Tha Pyasi, Aryu Anbar Lai Aahin Udasi,",
+        "Pal Pal Karan Pukar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कर जोड़ि अरिदासा, पूरणु करि तूं सभजी आसा,",
+        "जण जो करि जैकारू 4"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Jor Aridasa, Puran Kar Tu Sabhji Aasa,",
+        "Jag Jo Kar Jekar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बादल करे बहार, वसु हरि वेले"
+    ],
+    [
+      "जीव जन्तु सभु पखत्री पुकारिनि, सिपूं समुण्ड जूं नितु त निहारिनि,",
+      "ताड़ा करनि तंवार"
+    ],
+    [
+      "गायूं मेंहूं गाहु घुरनि थ्यूं, कटि दोलाओ दुख्यो परनि थ्यूं,",
+      "दुकरू कटि दातार"
+    ],
+    [
+      "पृथ्वी मोर रहनि था प्यासी, आड़ियूं अँबर लड़ आहिनि उदासी,",
+      "पति पति करनि पुकार"
+    ],
+    [
+      "कहे टेऊँ कर जोड़ि अरिदासा, पूरणु करि तूं सभजी आसा,",
+      "जण जो करि जैकारू 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Badal Kare Bahar, Vas Hari Vele"
+    ],
+    [
+      "Jiv Jantu Sab Pakhi Pukarin, Sipu Samund Jun Nit Ta Niharin,",
+      "Tara Karan Tavar"
+    ],
+    [
+      "Gayun Menhu Gah Ghuran Thyun, Kat Dolao Dukhyo Paran Thayun,",
+      "Dukar Kat Datar"
+    ],
+    [
+      "Prithvi Mor Rahan Tha Pyasi, Aryu Anbar Lai Aahin Udasi,",
+      "Pal Pal Karan Pukar"
+    ],
+    [
+      "Kahe Teun Kar Jor Aridasa, Puran Kar Tu Sabhji Aasa,",
+      "Jag Jo Kar Jekar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-saarang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 402,
+  "bhajanNumber": 402,
+  "pageNumber": 224,
+  "pageLabel": "224",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 224",
+  "updatedAt": "2026-12-21"
+}

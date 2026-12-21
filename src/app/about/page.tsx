@@ -49,8 +49,9 @@ export default function AboutPage() {
         </h1>
         <p className="text-stone-600 text-base sm:text-lg leading-relaxed">
           A serene devotional bhajan reader dedicated to preserving and sharing the sacred
-          compositions of <strong>Shri 1008 Sadguru Swami Teunram Ji Maharaj</strong> in both
-          Devanagari Hindi and phonetic Hinglish (Roman) script.
+          compositions of <strong>Shri 1008 Sadguru Swami Teunram Ji Maharaj</strong> across both the{" "}
+          <strong>Hindi Edition</strong> and <strong>Sindhi (Devanagari) Edition</strong> with
+          phonetic Hinglish (Roman) transliteration.
         </p>
       </header>
 
@@ -115,9 +116,10 @@ export default function AboutPage() {
             Maharaj &amp; Prem Prakash Mandal Trust, Amarapur Sthaan, Jaipur
           </p>
           <p>
-            <strong>Collection Scope:</strong> 919 authentic bhajans arranged across 25 classical
-            Indian musical Raags (Bhairav, Raamkali, Prabhaati, Aasaa, Vihaag, Bhairvi, Tilang,
-            Jog, and more)
+            <strong>Collection Scope:</strong> 1,597 sacred compositions across two authentic editions —
+            <strong> Hindi Edition</strong> (919 bhajans across 25 classical Raags) &amp;{" "}
+            <strong>Sindhi Edition</strong> (678 compositions: 670 bhajans across 25 Sindhi Raags,
+            108 Salok Mala, Shri Amarapur Dhun, Aartis &amp; Chhand-Pallav with original printed page numbers)
           </p>
         </div>
 
@@ -143,11 +145,11 @@ export default function AboutPage() {
           <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200/80 space-y-2">
             <div className="flex items-center gap-2 font-bold text-stone-900">
               <Languages className="w-4 h-4 text-amber-700" />
-              <span>Hindi &amp; Hinglish (Roman) Reading</span>
+              <span>Hindi, Sindhi &amp; Hinglish (Roman) Reading</span>
             </div>
             <p className="text-stone-600 text-xs sm:text-sm leading-relaxed">
-              Switch effortlessly between Devanagari Hindi, Hinglish (Roman) pronunciation, or view
-              both side-by-side on every bhajan page.
+              Switch effortlessly between Hindi Devanagari, Sindhi Devanagari, Hinglish (Roman)
+              pronunciation, or view both side-by-side on every bhajan page.
             </p>
           </div>
 
@@ -165,11 +167,11 @@ export default function AboutPage() {
           <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200/80 space-y-2">
             <div className="flex items-center gap-2 font-bold text-stone-900">
               <Music2 className="w-4 h-4 text-amber-700" />
-              <span>25 Classical Musical Raags</span>
+              <span>52 Classical Raag &amp; Sacred Sections</span>
             </div>
             <p className="text-stone-600 text-xs sm:text-sm leading-relaxed">
-              Browse bhajans arranged in their traditional Raag order, from early morning Raag
-              Bhairav and Prabhaati to evening Bhairvi, Tilang, and Jog.
+              Browse both Hindi (25 Raags) and Sindhi (25 Raags, Salok Mala 108, Aartis &amp; Dhun)
+              editions arranged in their traditional book sequence with real book page numbers.
             </p>
           </div>
 
@@ -194,7 +196,8 @@ export default function AboutPage() {
             <span>Start Reading &amp; Chanting</span>
           </h2>
           <p className="text-xs sm:text-sm text-[#5c3714]">
-            Explore all 919 sacred bhajans or search by your favorite Raag or verse.
+            Explore all 1,597 sacred compositions across Hindi &amp; Sindhi editions or search by
+            any word, Raag, or page.
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-3">

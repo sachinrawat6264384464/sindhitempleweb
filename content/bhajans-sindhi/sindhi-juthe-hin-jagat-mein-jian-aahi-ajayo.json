@@ -1,0 +1,115 @@
+{
+  "id": "sindhi-juthe-hin-jagat-mein-jian-aahi-ajayo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-juthe-hin-jagat-mein-jian-aahi-ajayo",
+  "categoryId": "sindhi-raag-prabhaati",
+  "categoryName": "रागु प्रभाती",
+  "romanCategoryName": "Raag Prabhaati",
+  "title": "जूठे हिन जगत में जीअणु आहि अजायो",
+  "romanTitle": "Juthe Hin Jagat Mein Jian Aahi Ajayo",
+  "firstLine": "जूठे हिन जगत में जीअणु आहि अजायो",
+  "heading": "।। रागु प्रभाती भजनु ।। 4 ।। 20 ।।",
+  "tek": [
+    "जूठे हिन जगत में जीअणु आहि अजायो।",
+    "करे महिर मालिक जनमु करि सजायो"
+  ],
+  "romanTek": [
+    "Juthe Hin Jagat Mein Jian Aahi Ajayo",
+    "Kare Mahir Malik Janam Kar Sajayo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "विषयुनि खां न कदहीं प्रभू पाणु पलियुमि,",
+        "दई बोधु बियनि खे सदा थे त झलियुमि।",
+        "इन्हीअ रीति सारो वक्तु मूं विञ्ञायो"
+      ],
+      "romanLines": [
+        "Vishyun Khaan Na Kadhin Prabhu Paan Paliyum,",
+        "Dai Bodh Biyan Khe Sada The Ta Jhaliyum"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "रसनि में लगी मां दुखी दीन थियड़सि,",
+        "निबलु थी निमाणी अची पेशि पियड़सि।",
+        "करे बाझ पैँहिंजी दुखनि खां बचायो"
+      ],
+      "romanLines": [
+        "Rasni Men Lagi Maan Dukhi Din Thiyrasi,",
+        "Niblu Thi Nimaani Achi Peshi Piyrasi.",
+        "Kare Baajh Painhinji Dukhni Khaan Bachaayo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ आहियां असुलु मां अज्ञानी,",
+        "दियो ज्ञान दीपकु जुरूदेव ज्ञानी।",
+        "भरम जो अन्दर मां अँधेरो मिटायो"
+      ],
+      "romanLines": [
+        "Kahe Teun Aahiyaan Asulu Maan Ajnyaani,",
+        "Diyo Gyaan Dipku Jurudev Jnyaani.",
+        "Bharam Jo Andar Maan Andhero Mitaayo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जूठे हिन जगत में जीअणु आहि अजायो।",
+      "करे महिर मालिक जनमु करि सजायो"
+    ],
+    [
+      "विषयुनि खां न कदहीं प्रभू पाणु पलियुमि,",
+      "दई बोधु बियनि खे सदा थे त झलियुमि।",
+      "इन्हीअ रीति सारो वक्तु मूं विञ्ञायो"
+    ],
+    [
+      "रसनि में लगी मां दुखी दीन थियड़सि,",
+      "निबलु थी निमाणी अची पेशि पियड़सि।",
+      "करे बाझ पैँहिंजी दुखनि खां बचायो"
+    ],
+    [
+      "कहे टेऊँ आहियां असुलु मां अज्ञानी,",
+      "दियो ज्ञान दीपकु जुरूदेव ज्ञानी।",
+      "भरम जो अन्दर मां अँधेरो मिटायो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Juthe Hin Jagat Mein Jian Aahi Ajayo",
+      "Kare Mahir Malik Janam Kar Sajayo"
+    ],
+    [
+      "Vishyun Khaan Na Kadhin Prabhu Paan Paliyum,",
+      "Dai Bodh Biyan Khe Sada The Ta Jhaliyum"
+    ],
+    [
+      "Rasni Men Lagi Maan Dukhi Din Thiyrasi,",
+      "Niblu Thi Nimaani Achi Peshi Piyrasi.",
+      "Kare Baajh Painhinji Dukhni Khaan Bachaayo"
+    ],
+    [
+      "Kahe Teun Aahiyaan Asulu Maan Ajnyaani,",
+      "Diyo Gyaan Dipku Jurudev Jnyaani.",
+      "Bharam Jo Andar Maan Andhero Mitaayo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-prabhaati",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 20,
+  "bhajanNumber": 20,
+  "pageNumber": 11,
+  "pageLabel": "11",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 11",
+  "updatedAt": "2026-12-21"
+}

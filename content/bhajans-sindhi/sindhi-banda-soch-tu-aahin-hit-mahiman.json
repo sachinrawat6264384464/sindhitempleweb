@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-banda-soch-tu-aahin-hit-mahiman",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-banda-soch-tu-aahin-hit-mahiman",
+  "categoryId": "sindhi-raag-kaamol",
+  "categoryName": "रागु कामोल",
+  "romanCategoryName": "Raag Kaamol",
+  "title": "बन्दा सोचि तूं, आहीं हिति महिमानु",
+  "romanTitle": "Banda Soch Tu, Aahin Hit Mahiman",
+  "firstLine": "बन्दा सोचि तूं, आहीं हिति महिमानु",
+  "heading": "।। रागु कामोल भजनु ।। 4 ।। 417 ।।",
+  "tek": [
+    "बन्दा सोचि तूं, आहीं हिति महिमानु"
+  ],
+  "romanTek": [
+    "Banda Soch Tu, Aahin Hit Mahiman"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जगतु मुसाफ़िरिखानो आहे, तंहिंमें वेहु न पाणु फसाए",
+        "समरू खणु को अण जो ठाहे, दया धर्मु ऐएं दानु"
+      ],
+      "romanLines": [
+        "Jagat Musaphirikhano Aahe, Tanhimmen Veh Na Paan Phasae",
+        "Samar Khan Ko Ag Jo Thahe, Daya Dharm Ain Dan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "धनु कुटम्बु ही नाहे तुंहिंजो, नाहकु भाई मूर्ख पंहिंजो ।",
+        "अन्ति समे में ना थे कंहिंजो, मतां करीं अभिमानु"
+      ],
+      "romanLines": [
+        "Dhan Kutamb Hi Naahe Tuhinjo, Nahak Bhani Murkh Pahinjo",
+        "Ant Same Mein Na The Kanhijo, Matan Karin Abhiman"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कंहिंजे लड़ थो कूड़ कमाई, हीरे जहिड़ो जनमु विव्माईं ।",
+        "लोक बिन्हीं छो पाणु लजाई, गाफिलु थी ऱालितानु"
+      ],
+      "romanLines": [
+        "Kanhije Lad Tho Kur Kamai, Hire Jahiro Janam Vinjai",
+        "Lok Binhin Chho Paan Lajai, Gaphil Thi Ghalitan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ करि राम भजनु तूं, जाणिजि साक्षी सत् चेतनु तूं।",
+        "मौज सचीअ में रही मणनु तूं, पाइजि पढु निर्बानु"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Ram Bhajan Tu, Janij Sakshi Sat Chetan Tu",
+        "Mauj Sachia Mein Rahi Magan Tu, Paaij Padh Nirban"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बन्दा सोचि तूं, आहीं हिति महिमानु"
+    ],
+    [
+      "जगतु मुसाफ़िरिखानो आहे, तंहिंमें वेहु न पाणु फसाए",
+      "समरू खणु को अण जो ठाहे, दया धर्मु ऐएं दानु"
+    ],
+    [
+      "धनु कुटम्बु ही नाहे तुंहिंजो, नाहकु भाई मूर्ख पंहिंजो ।",
+      "अन्ति समे में ना थे कंहिंजो, मतां करीं अभिमानु"
+    ],
+    [
+      "कंहिंजे लड़ थो कूड़ कमाई, हीरे जहिड़ो जनमु विव्माईं ।",
+      "लोक बिन्हीं छो पाणु लजाई, गाफिलु थी ऱालितानु"
+    ],
+    [
+      "कहे टेऊँ करि राम भजनु तूं, जाणिजि साक्षी सत् चेतनु तूं।",
+      "मौज सचीअ में रही मणनु तूं, पाइजि पढु निर्बानु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Banda Soch Tu, Aahin Hit Mahiman"
+    ],
+    [
+      "Jagat Musaphirikhano Aahe, Tanhimmen Veh Na Paan Phasae",
+      "Samar Khan Ko Ag Jo Thahe, Daya Dharm Ain Dan"
+    ],
+    [
+      "Dhan Kutamb Hi Naahe Tuhinjo, Nahak Bhani Murkh Pahinjo",
+      "Ant Same Mein Na The Kanhijo, Matan Karin Abhiman"
+    ],
+    [
+      "Kanhije Lad Tho Kur Kamai, Hire Jahiro Janam Vinjai",
+      "Lok Binhin Chho Paan Lajai, Gaphil Thi Ghalitan"
+    ],
+    [
+      "Kahe Teun Kar Ram Bhajan Tu, Janij Sakshi Sat Chetan Tu",
+      "Mauj Sachia Mein Rahi Magan Tu, Paaij Padh Nirban"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kaamol",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 417,
+  "bhajanNumber": 417,
+  "pageNumber": 232,
+  "pageLabel": "232",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 232",
+  "updatedAt": "2026-12-21"
+}

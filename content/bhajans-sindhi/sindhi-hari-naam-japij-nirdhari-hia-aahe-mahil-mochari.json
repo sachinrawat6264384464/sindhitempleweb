@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-hari-naam-japij-nirdhari-hia-aahe-mahil-mochari",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-hari-naam-japij-nirdhari-hia-aahe-mahil-mochari",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "हरि नामु जपिजि निर्धारी। हीअ आहे महिल मोचारी",
+  "romanTitle": "Hari Naam Japij Nirdhari | Hia Aahe Mahil Mochari",
+  "firstLine": "हरि नामु जपिजि निर्धारी। हीअ आहे महिल मोचारी",
+  "heading": "।। रागु तिलंगु भजनु ।। 51 ।। 332 ।।",
+  "tek": [
+    "हरि नामु जपिजि निर्धारी। हीअ आहे महिल मोचारी"
+  ],
+  "romanTek": [
+    "Hari Naam Japij Nirdhari | Hia Aahe Mahil Mochari"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जनमु सजायो थींदुड तदहीं, हरि जो नामु जपींदें जदहीं।",
+        "बिनु हरि नाम कीनकी कदहीं, खटंदें जग मां सारी ॥"
+      ],
+      "romanLines": [
+        "Janam Sajayo Thindui Tadhin, Hari Jo Naam Japinde Jadhin",
+        "Bin Hari Naam Kinki Kahin, Khatande Jag Maan Sari"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हरी नामु कयो जिनि आ संगी, से न दिसनि था कदहीं तंगी।",
+        "तिनिजो नंगु रखे थो नंगी, काटे कर्मनि जारी"
+      ],
+      "romanLines": [
+        "Hari Naam Kayo Jin Aa Sangi, Se Na Disan Tha Kadhhin Tangi",
+        "Tinijo Nang Rakhe Tho Nangi, Kate Karman Jari"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ हरि नामु उचारिजि, लेखो जम तो तुरितु निवारिजि।",
+        "पहिंजो मानुषु जनमु सुधारिजि, पाइजि पदु सुखकारी"
+      ],
+      "romanLines": [
+        "Kahe Teun Hari Naam Ucharij, Lekho Jam To Turit Nivarij",
+        "Pahinjo Manush Janam Sudharij, Paaij Padh Sukhkari"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हरि नामु जपिजि निर्धारी। हीअ आहे महिल मोचारी"
+    ],
+    [
+      "जनमु सजायो थींदुड तदहीं, हरि जो नामु जपींदें जदहीं।",
+      "बिनु हरि नाम कीनकी कदहीं, खटंदें जग मां सारी ॥"
+    ],
+    [
+      "हरी नामु कयो जिनि आ संगी, से न दिसनि था कदहीं तंगी।",
+      "तिनिजो नंगु रखे थो नंगी, काटे कर्मनि जारी"
+    ],
+    [
+      "कहे टेऊँ हरि नामु उचारिजि, लेखो जम तो तुरितु निवारिजि।",
+      "पहिंजो मानुषु जनमु सुधारिजि, पाइजि पदु सुखकारी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hari Naam Japij Nirdhari | Hia Aahe Mahil Mochari"
+    ],
+    [
+      "Janam Sajayo Thindui Tadhin, Hari Jo Naam Japinde Jadhin",
+      "Bin Hari Naam Kinki Kahin, Khatande Jag Maan Sari"
+    ],
+    [
+      "Hari Naam Kayo Jin Aa Sangi, Se Na Disan Tha Kadhhin Tangi",
+      "Tinijo Nang Rakhe Tho Nangi, Kate Karman Jari"
+    ],
+    [
+      "Kahe Teun Hari Naam Ucharij, Lekho Jam To Turit Nivarij",
+      "Pahinjo Manush Janam Sudharij, Paaij Padh Sukhkari"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 51,
+  "overallOrder": 332,
+  "bhajanNumber": 332,
+  "pageNumber": 185,
+  "pageLabel": "185",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 185",
+  "updatedAt": "2026-12-21"
+}

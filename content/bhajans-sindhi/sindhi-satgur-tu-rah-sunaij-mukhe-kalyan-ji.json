@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-satgur-tu-rah-sunaij-mukhe-kalyan-ji",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-tu-rah-sunaij-mukhe-kalyan-ji",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "सत्युर तूं राह सुणाइजि, मूंखे कल््यान जी",
+  "romanTitle": "Satgur Tu Rah Sunaij, Mukhe Kalyan Ji",
+  "firstLine": "सत्युर तूं राह सुणाइजि, मूंखे कल््यान जी",
+  "heading": "।। रागु आसा भजनु ।। 12 ।। 44 ।।",
+  "tek": [
+    "सत्युर तूं राह सुणाइजि, मूंखे कल््यान जी।",
+    "श्रद्धा सां वाट प्यारा, पुछु तूं विज्ञान जी"
+  ],
+  "romanTek": [
+    "Satgur Tu Rah Sunaij, Mukhe Kalyan Ji",
+    "Shraddha Saan Vat Pyara, Puchh Tu Vigyan Ji"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हिरिदो कींअं साफु कयां मां ? पापनि खां पासो करि तूं।",
+        "पापनि खां कींअं हटां मां ? भय करि भणिवान जी"
+      ],
+      "romanLines": [
+        "Hirido Ki An Saph Kayan Maan? Papan Khaan Paso Kar Tu",
+        "Papan Khaan Ki An Hatan Maan? Bhay Kar Bhagivan Ji"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जीवनु कीअं सफ़लो थींदो ? व्यरथु ना वक्तु विव्माइजि।",
+        "समों कीअं सफलो करियां ? मति वढु गुरु ज्ञान जी"
+      ],
+      "romanLines": [
+        "Jivan Kian Saflo Thindo? Vyarath Na Vakt Vinjaij",
+        "Samon Kian Saphlo Kariyan? Mati Vadh Guru Gyaan Ji"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्युरू कींअं ज्ञानु दींदो ? श्रद्धा सां सेवा करि तूं।",
+        "गुरू सेवा कीं अं करियां मां ? ममिता छदि मान जी"
+      ],
+      "romanLines": [
+        "Satguru Kian Gyaan Dindo? Shraddha Saan Seva Kar Tu",
+        "Guru Seva Kinan Kariyan Maan? Mamita Chhad Man Ji"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सत्युर मुंहिंजे, मन मां कींअं मानु वेंदो ?",
+        "जूठो तनु जाणी छदि तूं, आशा अभिमान जी"
+      ],
+      "romanLines": [
+        "Kahe Teun Satgur Muhinje, Man Maan Kinan Man Vedo?",
+        "Jutho Tan Jaani Chhad Tu, Asha Abhiman Ji"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्युर तूं राह सुणाइजि, मूंखे कल््यान जी।",
+      "श्रद्धा सां वाट प्यारा, पुछु तूं विज्ञान जी"
+    ],
+    [
+      "हिरिदो कींअं साफु कयां मां ? पापनि खां पासो करि तूं।",
+      "पापनि खां कींअं हटां मां ? भय करि भणिवान जी"
+    ],
+    [
+      "जीवनु कीअं सफ़लो थींदो ? व्यरथु ना वक्तु विव्माइजि।",
+      "समों कीअं सफलो करियां ? मति वढु गुरु ज्ञान जी"
+    ],
+    [
+      "सत्युरू कींअं ज्ञानु दींदो ? श्रद्धा सां सेवा करि तूं।",
+      "गुरू सेवा कीं अं करियां मां ? ममिता छदि मान जी"
+    ],
+    [
+      "कहे टेऊँ सत्युर मुंहिंजे, मन मां कींअं मानु वेंदो ?",
+      "जूठो तनु जाणी छदि तूं, आशा अभिमान जी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Tu Rah Sunaij, Mukhe Kalyan Ji",
+      "Shraddha Saan Vat Pyara, Puchh Tu Vigyan Ji"
+    ],
+    [
+      "Hirido Ki An Saph Kayan Maan? Papan Khaan Paso Kar Tu",
+      "Papan Khaan Ki An Hatan Maan? Bhay Kar Bhagivan Ji"
+    ],
+    [
+      "Jivan Kian Saflo Thindo? Vyarath Na Vakt Vinjaij",
+      "Samon Kian Saphlo Kariyan? Mati Vadh Guru Gyaan Ji"
+    ],
+    [
+      "Satguru Kian Gyaan Dindo? Shraddha Saan Seva Kar Tu",
+      "Guru Seva Kinan Kariyan Maan? Mamita Chhad Man Ji"
+    ],
+    [
+      "Kahe Teun Satgur Muhinje, Man Maan Kinan Man Vedo?",
+      "Jutho Tan Jaani Chhad Tu, Asha Abhiman Ji"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 12,
+  "overallOrder": 44,
+  "bhajanNumber": 44,
+  "pageNumber": 24,
+  "pageLabel": "24",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 24",
+  "updatedAt": "2026-12-21"
+}

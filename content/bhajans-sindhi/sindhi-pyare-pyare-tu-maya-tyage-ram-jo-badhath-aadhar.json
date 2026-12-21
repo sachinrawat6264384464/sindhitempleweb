@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-pyare-pyare-tu-maya-tyage-ram-jo-badhath-aadhar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-pyare-pyare-tu-maya-tyage-ram-jo-badhath-aadhar",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "प्यारे प्यारे तूं माया त्याग राम जो वढ़ आधारु",
+  "romanTitle": "Pyare Pyare Tu Maya Tyage Ram Jo Badhath Aadhar",
+  "firstLine": "प्यारे प्यारे तूं माया त्याग राम जो वढ़ आधारु",
+  "heading": "।। रागु भैरवी भजनु ।। 89 ।। 234 ।।",
+  "tek": [
+    "प्यारे प्यारे तूं माया त्याग राम जो वढ़ आधारु"
+  ],
+  "romanTek": [
+    "Pyare Pyare Tu Maya Tyage Ram Jo Badhath Aadhar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "राम बिना सुखु कहीं न पातो करे दिसिजि वीचारू ।",
+        "माया में जो फासे थो सो पाए दूखु अपारू ॥"
+      ],
+      "romanLines": [
+        "Ram Bina Sukh Kanhin Na Pato Kare Disij Vichar",
+        "Maya Mein Jo Phase Tho So Paaye Dukh Apar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "माया प्रभूअ खां त भुलाए विझी मोह जो जारू ।",
+        "पहिंजे वस में करे सभिनि खे पहुचाए जम द्वारू"
+      ],
+      "romanLines": [
+        "Maya Prabhu Khaan Ta Bhulae Vijhi Moh Jo Jar",
+        "Panhije Vas Mein Kare Sabhin Khe Pahuchae Jam Dar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "माया मोहिया ऋषी मुनी ऐं पढ़ियल पंडित हुश्यार ।",
+        "विरिलो को वैराणी तंहिंखां निकिरी थियो निर्वारु"
+      ],
+      "romanLines": [
+        "Maya Mohiya Rishi Muni Ain Parhiyal Pandit Hushyar",
+        "Virilo Ko Vairagi Tanhikhan Nikiri Thiyo Nirvar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुर कृपा सां तूं सुमरिजि सिरिणजहारू ।",
+        "माया जा सभु बंधन टोड़े पाइजि पदु निर्धारु"
+      ],
+      "romanLines": [
+        "Kahe Teun Gur Kripa Saan Tu Sumrij Sirinjahar",
+        "Maya Ja Sab Bandhan Tore Paaij Pad Nirdhar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्यारे प्यारे तूं माया त्याग राम जो वढ़ आधारु"
+    ],
+    [
+      "राम बिना सुखु कहीं न पातो करे दिसिजि वीचारू ।",
+      "माया में जो फासे थो सो पाए दूखु अपारू ॥"
+    ],
+    [
+      "माया प्रभूअ खां त भुलाए विझी मोह जो जारू ।",
+      "पहिंजे वस में करे सभिनि खे पहुचाए जम द्वारू"
+    ],
+    [
+      "माया मोहिया ऋषी मुनी ऐं पढ़ियल पंडित हुश्यार ।",
+      "विरिलो को वैराणी तंहिंखां निकिरी थियो निर्वारु"
+    ],
+    [
+      "कहे टेऊँ गुर कृपा सां तूं सुमरिजि सिरिणजहारू ।",
+      "माया जा सभु बंधन टोड़े पाइजि पदु निर्धारु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Pyare Pyare Tu Maya Tyage Ram Jo Badhath Aadhar"
+    ],
+    [
+      "Ram Bina Sukh Kanhin Na Pato Kare Disij Vichar",
+      "Maya Mein Jo Phase Tho So Paaye Dukh Apar"
+    ],
+    [
+      "Maya Prabhu Khaan Ta Bhulae Vijhi Moh Jo Jar",
+      "Panhije Vas Mein Kare Sabhin Khe Pahuchae Jam Dar"
+    ],
+    [
+      "Maya Mohiya Rishi Muni Ain Parhiyal Pandit Hushyar",
+      "Virilo Ko Vairagi Tanhikhan Nikiri Thiyo Nirvar"
+    ],
+    [
+      "Kahe Teun Gur Kripa Saan Tu Sumrij Sirinjahar",
+      "Maya Ja Sab Bandhan Tore Paaij Pad Nirdhar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 89,
+  "overallOrder": 234,
+  "bhajanNumber": 234,
+  "pageNumber": 131,
+  "pageLabel": "131",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 131",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-prabhu-khe-thi-prem-pyaro-prem-prabhu-saan-paaij-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-prabhu-khe-thi-prem-pyaro-prem-prabhu-saan-paaij-tu",
+  "categoryId": "sindhi-raag-zilo",
+  "categoryName": "रागु ज़िलो",
+  "romanCategoryName": "Raag Zilo",
+  "title": "प्रभूअ खे थी प्रेमु प्यारो प्रेमु प्रभूअ सां पाइजि तूं",
+  "romanTitle": "Prabhu Khe Thi Prem Pyaro Prem Prabhu Saan Paaij Tu",
+  "firstLine": "प्रभूअ खे थी प्रेमु प्यारो प्रेमु प्रभूअ सां पाइजि तूं",
+  "heading": "।। रागु ज़िलो भजनु ।। 7 ।। 271 ।।",
+  "tek": [
+    "प्रभूअ खे थी प्रेमु प्यारो प्रेमु प्रभूअ सां पाइजि तूं"
+  ],
+  "romanTek": [
+    "Prabhu Khe Thi Prem Pyaro Prem Prabhu Saan Paaij Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मन मां ममिता मोह मिटाए, दिलि मां दम्भु विञ्ञाइति तूं ।",
+        "लोक कुठम्ब खां मुंहड़ो मोड़े लिंव लालण सां लाइजि तूं"
+      ],
+      "romanLines": [
+        "Man Maan Mamita Moh Mitaye, Dil Maan Dambh Vinjait Tu",
+        "Lok Kutamb Khaan Munhanro Mor Liv Lalan Saan Laij Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "प्रेम बराबरि बियो को नाहे प्रेम जी रासि रचाइजि तूं ।",
+        "प्रेम बिना नां प्रभू परिचे दिलि में प्रेम वधाइजि तूं"
+      ],
+      "romanLines": [
+        "Prem Barabar Biyo Ko Naahe Prem Ji Ras Rachaij Tu",
+        "Prem Bina Naan Prabhu Pariche Dil Mein Prem Badhaij Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "प्रेम सचे खे दिलि में धारे तंहिंमें सुरिति लगाइजि तूं ।",
+        "ठेऊँ प्रेम हिंदोरे वेही गुण गोबिन्द जा जाइजि तूं"
+      ],
+      "romanLines": [
+        "Prem Sache Khe Dil Mein Dhare Tanhimmen Surti Lagaij Tu",
+        "Teun Prem Hindore Vehi Gun Gobind Ja Gaij Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रभूअ खे थी प्रेमु प्यारो प्रेमु प्रभूअ सां पाइजि तूं"
+    ],
+    [
+      "मन मां ममिता मोह मिटाए, दिलि मां दम्भु विञ्ञाइति तूं ।",
+      "लोक कुठम्ब खां मुंहड़ो मोड़े लिंव लालण सां लाइजि तूं"
+    ],
+    [
+      "प्रेम बराबरि बियो को नाहे प्रेम जी रासि रचाइजि तूं ।",
+      "प्रेम बिना नां प्रभू परिचे दिलि में प्रेम वधाइजि तूं"
+    ],
+    [
+      "प्रेम सचे खे दिलि में धारे तंहिंमें सुरिति लगाइजि तूं ।",
+      "ठेऊँ प्रेम हिंदोरे वेही गुण गोबिन्द जा जाइजि तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Prabhu Khe Thi Prem Pyaro Prem Prabhu Saan Paaij Tu"
+    ],
+    [
+      "Man Maan Mamita Moh Mitaye, Dil Maan Dambh Vinjait Tu",
+      "Lok Kutamb Khaan Munhanro Mor Liv Lalan Saan Laij Tu"
+    ],
+    [
+      "Prem Barabar Biyo Ko Naahe Prem Ji Ras Rachaij Tu",
+      "Prem Bina Naan Prabhu Pariche Dil Mein Prem Badhaij Tu"
+    ],
+    [
+      "Prem Sache Khe Dil Mein Dhare Tanhimmen Surti Lagaij Tu",
+      "Teun Prem Hindore Vehi Gun Gobind Ja Gaij Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-zilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 7,
+  "overallOrder": 271,
+  "bhajanNumber": 271,
+  "pageNumber": 153,
+  "pageLabel": "153",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 153",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,140 @@
+{
+  "id": "sindhi-matan-karin-tu-paap-o-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-matan-karin-tu-paap-o-banda",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "मतां करीं तूं पापु, ओ बन्दा",
+  "romanTitle": "Matan Karin Tu Paap, O Banda",
+  "firstLine": "मतां करीं तूं पापु, ओ बन्दा",
+  "heading": "।। रागु जोगु भजनु ।। 14 ।। 619 ।।",
+  "tek": [
+    "मतां करीं तूं पापु, ओ बन्दा,",
+    "कुछ भउ रखु तूं भरिवान जो"
+  ],
+  "romanTek": [
+    "Matan Karin Tu Paap, O Banda,",
+    "Kuchh Bhau Rakh Tu Bhagrivan Jo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "थोरे जीअण खातिर जग में पापु न करि कोई",
+        "मुए पुजाणां लेखों दींदें जमपुरि में रोई ।",
+        "सहद्दे उति संतापु"
+      ],
+      "romanLines": [
+        "Thore Jian Khatir Jag Mein Paap Na Kar Koi",
+        "Mue Pujanan Lekho Dinden Jampur Mein Roi",
+        "Sahde Ut Santap"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मिसिकीननि खे पीड़े जे तूं माया जोड़ींदें ।",
+        "आह रारीबनि जे सां आख्िरि दुखु तूं लोड़ींदें ।",
+        "दाढो थींदुड तापु"
+      ],
+      "romanLines": [
+        "Misikinan Khe Pire Je Tu Maya Jorinde",
+        "Ah Ghariban Je Saan Akhir Dukh Tu Lorinde",
+        "Dadho Thindui Taap"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अन्दरि वेई पड़िदा देई जे हिति पाप कंदें ।",
+        "चित्रगुप्तु लेखो कढंदुड उति लिकी न तूं सघदें ।",
+        "पोड़ कंदें पछितापु"
+      ],
+      "romanLines": [
+        "Andar Vei Parida Dei Je Hit Paap Kande",
+        "Chitrgupt Lekho Kadhdui Ut Liki Na Tu Saghde",
+        "Poi Kande Pachhitap"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कुभकर्म छठे करि शुभकर्मनि सा प्यारु।",
+        "लोक बिन्हीं में सुरिब्रयो थींदें मिलंदुड मो क्ष द्वारु।",
+        "करि प्रभूअ जो जापु"
+      ],
+      "romanLines": [
+        "Kahe Teun Kubhkarm Chhade Kar Shubhkarman Saan Pyar",
+        "Lok Binhin Mein Sukhiyo Thinde Milandui Moksh Dvar",
+        "Kar Prabhu Jo Jap"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मतां करीं तूं पापु, ओ बन्दा,",
+      "कुछ भउ रखु तूं भरिवान जो"
+    ],
+    [
+      "थोरे जीअण खातिर जग में पापु न करि कोई",
+      "मुए पुजाणां लेखों दींदें जमपुरि में रोई ।",
+      "सहद्दे उति संतापु"
+    ],
+    [
+      "मिसिकीननि खे पीड़े जे तूं माया जोड़ींदें ।",
+      "आह रारीबनि जे सां आख्िरि दुखु तूं लोड़ींदें ।",
+      "दाढो थींदुड तापु"
+    ],
+    [
+      "अन्दरि वेई पड़िदा देई जे हिति पाप कंदें ।",
+      "चित्रगुप्तु लेखो कढंदुड उति लिकी न तूं सघदें ।",
+      "पोड़ कंदें पछितापु"
+    ],
+    [
+      "कहे टेऊँ कुभकर्म छठे करि शुभकर्मनि सा प्यारु।",
+      "लोक बिन्हीं में सुरिब्रयो थींदें मिलंदुड मो क्ष द्वारु।",
+      "करि प्रभूअ जो जापु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Matan Karin Tu Paap, O Banda,",
+      "Kuchh Bhau Rakh Tu Bhagrivan Jo"
+    ],
+    [
+      "Thore Jian Khatir Jag Mein Paap Na Kar Koi",
+      "Mue Pujanan Lekho Dinden Jampur Mein Roi",
+      "Sahde Ut Santap"
+    ],
+    [
+      "Misikinan Khe Pire Je Tu Maya Jorinde",
+      "Ah Ghariban Je Saan Akhir Dukh Tu Lorinde",
+      "Dadho Thindui Taap"
+    ],
+    [
+      "Andar Vei Parida Dei Je Hit Paap Kande",
+      "Chitrgupt Lekho Kadhdui Ut Liki Na Tu Saghde",
+      "Poi Kande Pachhitap"
+    ],
+    [
+      "Kahe Teun Kubhkarm Chhade Kar Shubhkarman Saan Pyar",
+      "Lok Binhin Mein Sukhiyo Thinde Milandui Moksh Dvar",
+      "Kar Prabhu Jo Jap"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 14,
+  "overallOrder": 619,
+  "bhajanNumber": 619,
+  "pageNumber": 343,
+  "pageLabel": "343",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 343",
+  "updatedAt": "2026-12-21"
+}

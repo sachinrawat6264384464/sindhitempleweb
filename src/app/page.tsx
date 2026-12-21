@@ -3,6 +3,7 @@ import Image from "next/image";
 import { BookOpen, ArrowRight } from "lucide-react";
 import { getAllCategories, getAllBhajans } from "@/lib/content";
 import { SITE_CONFIG, getCanonicalUrl } from "@/lib/config";
+import { getBookEditionLabel, isSindhiEdition } from "@/lib/books";
 import BhajanCard from "@/components/BhajanCard";
 import HomeLyricsPreview from "@/components/HomeLyricsPreview";
 import HeroBhajanSearch from "@/components/HeroBhajanSearch";
@@ -13,6 +14,24 @@ export const revalidate = 60; // ISR with Neon PostgreSQL
 export default async function HomePage() {
   const categories = await getAllCategories();
   const allBhajans = await getAllBhajans();
+  const hindiCategories = categories.filter((c) => !isSindhiEdition(c.bookId));
+  const sindhiCategories = categories.filter((c) => isSindhiEdition(c.bookId));
+  const hindiBhajans = allBhajans.filter((b) => !isSindhiEdition(b.bookId));
+  const sindhiBhajans = allBhajans.filter((b) => isSindhiEdition(b.bookId));
+
+  // Show a balanced sample from both Hindi and Sindhi editions on home
+  const previewSample = [
+    ...hindiBhajans.slice(0, 8),
+    ...sindhiBhajans.slice(0, 7),
+  ];
+  const categoryShowcase = [
+    ...hindiCategories.slice(0, 4),
+    ...sindhiCategories.slice(0, 4),
+  ];
+  const featuredSelections = [
+    ...hindiBhajans.slice(0, 3),
+    ...sindhiBhajans.slice(0, 3),
+  ];
 
   // Structured data (WebSite schema)
   const websiteSchema = {
@@ -47,10 +66,10 @@ export default async function HomePage() {
           </div>
           <div className="text-left">
             <p className="text-xs font-bold text-[#3b1e06] uppercase tracking-wide">
-              श्री अमरापुर वाणी
+              श्री अमरापुर वाणी • Hindi &amp; Sindhi Editions
             </p>
             <p className="text-[11px] text-[#5c3714]">
-              सद्गुरु स्वामी तेऊँराम जी महाराज • {allBhajans.length} भजन • {categories.length} राग
+              सद्गुरु स्वामी तेऊँराम जी महाराज • {allBhajans.length} भजन • {categories.length} राग व खंड
             </p>
           </div>
         </div>
@@ -67,7 +86,7 @@ export default async function HomePage() {
       </section>
 
       {/* Interactive Live Lyrics Preview Section directly below Search */}
-      <HomeLyricsPreview bhajans={allBhajans.slice(0, 15)} />
+      <HomeLyricsPreview bhajans={previewSample} />
 
       {/* Categories Grid */}
       <section aria-labelledby="categories-heading" className="space-y-6">
@@ -80,7 +99,8 @@ export default async function HomePage() {
               Browse by Category (शास्त्रीय राग)
             </h2>
             <p className="text-sm text-stone-600 mt-1">
-              Select a classical musical Raag to view authentic sacred stanzas and chanting guides
+              Explore classical musical Raags across both Hindi ({hindiBhajans.length}) &amp; Sindhi (
+              {sindhiBhajans.length}) Editions
             </p>
           </div>
           <Link
@@ -93,8 +113,11 @@ export default async function HomePage() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {categories.slice(0, 8).map((category) => {
-            const count = allBhajans.filter((b) => b.categoryId === category.id).length;
+          {categoryShowcase.map((category) => {
+            const count =
+              category.bhajanCount ??
+              allBhajans.filter((b) => b.categoryId === category.id).length;
+            const sindhi = isSindhiEdition(category.bookId);
             return (
               <Link
                 key={category.id}
@@ -102,8 +125,19 @@ export default async function HomePage() {
                 className="group bg-white p-6 rounded-2xl border border-[#e5be8d]/50 shadow-xs hover:shadow-md hover:border-[#f9d5a6] transition-all flex flex-col justify-between"
               >
                 <div>
-                  <div className="w-10 h-10 rounded-xl bg-[#f9d5a6]/30 text-[#8a4b12] flex items-center justify-center mb-4 group-hover:scale-105 transition-transform border border-[#e5be8d]/60">
-                    <BookOpen className="w-5 h-5" aria-hidden="true" />
+                  <div className="flex items-center justify-between gap-2 mb-4">
+                    <div className="w-10 h-10 rounded-xl bg-[#f9d5a6]/30 text-[#8a4b12] flex items-center justify-center group-hover:scale-105 transition-transform border border-[#e5be8d]/60">
+                      <BookOpen className="w-5 h-5" aria-hidden="true" />
+                    </div>
+                    <span
+                      className={`px-2 py-0.5 rounded-full text-[10px] font-semibold border ${
+                        sindhi
+                          ? "bg-amber-100/80 text-amber-950 border-amber-300"
+                          : "bg-stone-100 text-stone-700 border-stone-200"
+                      }`}
+                    >
+                      {getBookEditionLabel(category.bookId)}
+                    </span>
                   </div>
                   <h3 className="font-serif text-xl font-bold text-stone-900 group-hover:text-[#7a3e0f] transition-colors mb-1">
                     {category.name}
@@ -152,7 +186,7 @@ export default async function HomePage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {allBhajans.slice(0, 6).map((bhajan) => (
+          {featuredSelections.map((bhajan) => (
             <BhajanCard key={bhajan.id} bhajan={bhajan} />
           ))}
         </div>

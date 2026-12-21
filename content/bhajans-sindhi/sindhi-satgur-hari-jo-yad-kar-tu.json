@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-satgur-hari-jo-yad-kar-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-hari-jo-yad-kar-tu",
+  "categoryId": "sindhi-raag-vihaag",
+  "categoryName": "रागु विहाग",
+  "romanCategoryName": "Raag Vihaag",
+  "title": "सत्गुर शाहनि शाह स्वामी",
+  "romanTitle": "Satgur Hari Jo Yad Kar Tu",
+  "firstLine": "सत्गुर शाहनि शाह स्वामी",
+  "heading": "।। रागु विहाग भजनु ।। 17 ।। 123 ।।",
+  "tek": [
+    "सत्गुर शाहनि शाह स्वामी,",
+    "भव सागर खां पारि उकारिजि"
+  ],
+  "romanTek": [
+    "Satgur Hari Jo Yad Kar Tu,",
+    "Umir Na Aphrad Vinjaij"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भव सागर में छोलियूं भारी, मछ कछ मांगर जीव अपारी।",
+        "कामिल मड़िद मलाह स्वामी, पंहिंजे बेड़े ते मूं चाढ़िजि ॥"
+      ],
+      "romanLines": [
+        "Bhav Laai Tu Aaen Jag Mein, Paan Phurae Veh Na Dag Mein",
+        "Kam Krodh Khe Mad Kar Tu Gafil Thi Na Janam Gambaij"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कामी क्रोधी एं अहकारी, लोभी मोही आहियां विकारी।",
+        "बख्शे दोह गुनाह स्वामी, लेखो धर्मराज जो वारिजि"
+      ],
+      "romanLines": [
+        "Kaami Musaphir Na Hiu Tuhinjo, Sar Sambhar Vatan Tu Pahijo",
+        "Hari Sumre Dil Shad Kar Tu, Chinta Mete Sab Sukh Paaij"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दुखनि मूंखे छदियो दुखाए, हाणे दासु शरनि तो आहे।",
+        "करि तूं महिर निगाह स्वामी, जनम मरण जो दुखड़ो टारिजि"
+      ],
+      "romanLines": [
+        "Dukhni Ja Khali Khyal Udae, Chhad Na Amolak Vakt Vinjaye",
+        "Santan Saan Sanvad Kar Tu Vyarth Na Tu Vad Vadhaij"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सुणु सत्गुर स्वामी, औरत्रीअ वेले थीउ तूं हामी।",
+        "हीणनि जा हमिराह स्वामी, बाझ संदो हथु मूंते धारिजि"
+      ],
+      "romanLines": [
+        "Kahe Teun Sundar Nar Dehi, Vishyun Mein Na Vinjaij Vehi",
+        "Tan Man Khe Abad Kar Tu, Devi Gun Jo Bag Lagaij"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्गुर शाहनि शाह स्वामी,",
+      "भव सागर खां पारि उकारिजि"
+    ],
+    [
+      "भव सागर में छोलियूं भारी, मछ कछ मांगर जीव अपारी।",
+      "कामिल मड़िद मलाह स्वामी, पंहिंजे बेड़े ते मूं चाढ़िजि ॥"
+    ],
+    [
+      "कामी क्रोधी एं अहकारी, लोभी मोही आहियां विकारी।",
+      "बख्शे दोह गुनाह स्वामी, लेखो धर्मराज जो वारिजि"
+    ],
+    [
+      "दुखनि मूंखे छदियो दुखाए, हाणे दासु शरनि तो आहे।",
+      "करि तूं महिर निगाह स्वामी, जनम मरण जो दुखड़ो टारिजि"
+    ],
+    [
+      "कहे टेऊँ सुणु सत्गुर स्वामी, औरत्रीअ वेले थीउ तूं हामी।",
+      "हीणनि जा हमिराह स्वामी, बाझ संदो हथु मूंते धारिजि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Hari Jo Yad Kar Tu,",
+      "Umir Na Aphrad Vinjaij"
+    ],
+    [
+      "Bhav Laai Tu Aaen Jag Mein, Paan Phurae Veh Na Dag Mein",
+      "Kam Krodh Khe Mad Kar Tu Gafil Thi Na Janam Gambaij"
+    ],
+    [
+      "Kaami Musaphir Na Hiu Tuhinjo, Sar Sambhar Vatan Tu Pahijo",
+      "Hari Sumre Dil Shad Kar Tu, Chinta Mete Sab Sukh Paaij"
+    ],
+    [
+      "Dukhni Ja Khali Khyal Udae, Chhad Na Amolak Vakt Vinjaye",
+      "Santan Saan Sanvad Kar Tu Vyarth Na Tu Vad Vadhaij"
+    ],
+    [
+      "Kahe Teun Sundar Nar Dehi, Vishyun Mein Na Vinjaij Vehi",
+      "Tan Man Khe Abad Kar Tu, Devi Gun Jo Bag Lagaij"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-vihaag",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 17,
+  "overallOrder": 123,
+  "bhajanNumber": 123,
+  "pageNumber": 68,
+  "pageLabel": "68",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 68",
+  "updatedAt": "2026-12-21"
+}

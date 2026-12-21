@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-prem-chavan-maan-saph-pyara-gharizanj-jo-sansaru-aa",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-prem-chavan-maan-saph-pyara-gharizanj-jo-sansaru-aa",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "प्रेम सां कपिड़ा रडे था संत कनि करितार लड़",
+  "romanTitle": "Prem Chavan Maan Saph Pyara Gharizanj Jo Sansaru Aa",
+  "firstLine": "प्रेम सां कपिड़ा रडे था संत कनि करितार लड़",
+  "heading": "।। रागु भैरवी भजनु ।। 34 ।। 179 ।।",
+  "tek": [
+    "प्रेम सां कपिड़ा रडे था संत कनि करितार लड़ ।",
+    "आम लोकनि रखे न आहे शौंकु सिरिजणहार लड़"
+  ],
+  "romanTek": [
+    "Prem Chavan Maan Saph Pyara Gharizanj Jo Sansaru Aa",
+    "Bina Matilab Ko Ba Mait Na Kutamb Parivar Aa"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "खल्क माया थी कमाए शान सुख सींगार लड़ ।",
+        "सन्त माया खे छदिनि था प्रियनि जे हिक प्यार लड़"
+      ],
+      "romanLines": [
+        "Khalk Ache Paiso Kamae Taan Lage Ghar Mein Mitho",
+        "Bin Kamaia Diyan Mahina Hiu Asul Bekar Aa"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "खल्क ममिता थी करे परिवार ऐं घरबार लड़ ।",
+        "मोहु कूड़े कुटम्ब जो साधू छदिनि सुख सार लड़"
+      ],
+      "romanLines": [
+        "Khalk Mein Paiso Nihare Thyan Yar Hazar Tha",
+        "Dhan Bina Naan Yar Bole Jutho Tinijo Pyar Aa"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "खल्क सारी थी जिए तकरार ऐं व्हिवार लड़ ।",
+        "सन्त जीअनि हरि भजन ऐं राम जे दीदार लड़"
+      ],
+      "romanLines": [
+        "Kahe Teun Samujh Siyana Sab Jagat Thi Rariz Jo",
+        "Ghariz Saan Sabhuko Puchhe Hik Ariz Bin Kartar Aa"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सैर कनि था सन्त पर उपकार लड़ ।",
+        "भेषु पाए जोशु साधिनि ब्रह्म जे वीचार लड़"
+      ],
+      "romanLines": [
+        "Kahe Teun Sair Kani Thaa Sant Par Upkaar Lar.",
+        "Bheshu Paae Joshu Saadhini Brahm Je Vichaar Lar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रेम सां कपिड़ा रडे था संत कनि करितार लड़ ।",
+      "आम लोकनि रखे न आहे शौंकु सिरिजणहार लड़"
+    ],
+    [
+      "खल्क माया थी कमाए शान सुख सींगार लड़ ।",
+      "सन्त माया खे छदिनि था प्रियनि जे हिक प्यार लड़"
+    ],
+    [
+      "खल्क ममिता थी करे परिवार ऐं घरबार लड़ ।",
+      "मोहु कूड़े कुटम्ब जो साधू छदिनि सुख सार लड़"
+    ],
+    [
+      "खल्क सारी थी जिए तकरार ऐं व्हिवार लड़ ।",
+      "सन्त जीअनि हरि भजन ऐं राम जे दीदार लड़"
+    ],
+    [
+      "कहे टेऊँ सैर कनि था सन्त पर उपकार लड़ ।",
+      "भेषु पाए जोशु साधिनि ब्रह्म जे वीचार लड़"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Prem Chavan Maan Saph Pyara Gharizanj Jo Sansaru Aa",
+      "Bina Matilab Ko Ba Mait Na Kutamb Parivar Aa"
+    ],
+    [
+      "Khalk Ache Paiso Kamae Taan Lage Ghar Mein Mitho",
+      "Bin Kamaia Diyan Mahina Hiu Asul Bekar Aa"
+    ],
+    [
+      "Khalk Mein Paiso Nihare Thyan Yar Hazar Tha",
+      "Dhan Bina Naan Yar Bole Jutho Tinijo Pyar Aa"
+    ],
+    [
+      "Kahe Teun Samujh Siyana Sab Jagat Thi Rariz Jo",
+      "Ghariz Saan Sabhuko Puchhe Hik Ariz Bin Kartar Aa"
+    ],
+    [
+      "Kahe Teun Sair Kani Thaa Sant Par Upkaar Lar.",
+      "Bheshu Paae Joshu Saadhini Brahm Je Vichaar Lar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 34,
+  "overallOrder": 179,
+  "bhajanNumber": 179,
+  "pageNumber": 98,
+  "pageLabel": "98",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 98",
+  "updatedAt": "2026-12-21"
+}

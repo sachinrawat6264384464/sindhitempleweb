@@ -1,0 +1,156 @@
+{
+  "id": "sindhi-hiu-manush-janm-na-har-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-hiu-manush-janm-na-har-banda",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "हीउ मानुषु जनमु न हारि बन्दा",
+  "romanTitle": "Hiu Manush Janm Na Har Banda",
+  "firstLine": "हीउ मानुषु जनमु न हारि बन्दा",
+  "heading": "।। रागु पीलो भजनु ।। 22 ।। 582 ।।",
+  "tek": [
+    "हीउ मानुषु जनमु न हारि बन्दा ।",
+    "करि भक्तीअ जी तूं कारि बन्दा"
+  ],
+  "romanTek": [
+    "Hiu Manush Janm Na Har Banda",
+    "Kar Bhaktia Ji Tu Kar Banda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हरिरोज़ु मौतु तुंहिंजे, सिर ते पियो पुकारे ।",
+        "बोड़ा नथो बुधीं सदु, आख्िरि छददींदुड़ मारे ।",
+        "रखी मन में ख़ौफु मरण जो तूं,",
+        "करि यादि हरि हरिवारि बन्दा ॥"
+      ],
+      "romanLines": [
+        "Hariroj Maut Tunhije, Sir Te Piyo Pukare",
+        "Bora Natho Budhin Sad, Akhir Chhadindui Mare",
+        "Rakhi Man Mein Khoph Maran Jo Tu,",
+        "Kar Yad Hari Harivar Banda"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मन में विरारु धारे, रस भोग त्यारु करि तूं ।",
+        "अवणुण कढी अन्दर खे, शुभ गुणनि साणु भरि तूं ।",
+        "मन सहिति विकारनि खे पकिड़े,",
+        "सभु दुश्मन पंहिंजा मारि बन्दा"
+      ],
+      "romanLines": [
+        "Man Mein Virag Dhare, Ras Bhog Tyag Kar Tu",
+        "Avgun Kadhi Andar Khe, Shubh Gunan Saan Bhar Tu",
+        "Man Sahit Vikaran Khe Pakinge,",
+        "Sab Dushman Panhija Mar Banda"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संसार जे समुंड मां, जे पारि थियणु चांहीं ।",
+        "श्रद्धा रखी चढ़िजि तूं, सत्संग जहाज़ मांहीं ।",
+        "करे तनु मनु पंहिंजो इस्थिरि तूं,",
+        "थीउ भवसागर खां पारि बन्दा"
+      ],
+      "romanLines": [
+        "Sasar Je Samud Ma, Je Par Thayan Chahi",
+        "Shraddha Rakhi Charhij Tu, Satsang Jahaj Mahin",
+        "Kare Tan Man Pahinjo Isthir Tu,",
+        "Thiu Bhavsagar Khaan Paar Banda"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जुरदेव द्वार जो ही, तूं दासु थी पियारा ।",
+        "दे भेट सिरु गुरनि खे, उपदेशु वढु उदारा ।",
+        "कहे टेऊँ नामु जपे गुर जो,",
+        "दुखु जन्म मरण जो टारि बन्दा"
+      ],
+      "romanLines": [
+        "Jagurdev Dvar Jo Hi, Tu Das Thi Piyara",
+        "De Bhet Sir Guran Khe, Updesh Vath Udara",
+        "Kahe Teun Naam Jape Gur Jo,",
+        "Dukh Janm Maran Jo Tar Banda"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हीउ मानुषु जनमु न हारि बन्दा ।",
+      "करि भक्तीअ जी तूं कारि बन्दा"
+    ],
+    [
+      "हरिरोज़ु मौतु तुंहिंजे, सिर ते पियो पुकारे ।",
+      "बोड़ा नथो बुधीं सदु, आख्िरि छददींदुड़ मारे ।",
+      "रखी मन में ख़ौफु मरण जो तूं,",
+      "करि यादि हरि हरिवारि बन्दा ॥"
+    ],
+    [
+      "मन में विरारु धारे, रस भोग त्यारु करि तूं ।",
+      "अवणुण कढी अन्दर खे, शुभ गुणनि साणु भरि तूं ।",
+      "मन सहिति विकारनि खे पकिड़े,",
+      "सभु दुश्मन पंहिंजा मारि बन्दा"
+    ],
+    [
+      "संसार जे समुंड मां, जे पारि थियणु चांहीं ।",
+      "श्रद्धा रखी चढ़िजि तूं, सत्संग जहाज़ मांहीं ।",
+      "करे तनु मनु पंहिंजो इस्थिरि तूं,",
+      "थीउ भवसागर खां पारि बन्दा"
+    ],
+    [
+      "जुरदेव द्वार जो ही, तूं दासु थी पियारा ।",
+      "दे भेट सिरु गुरनि खे, उपदेशु वढु उदारा ।",
+      "कहे टेऊँ नामु जपे गुर जो,",
+      "दुखु जन्म मरण जो टारि बन्दा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hiu Manush Janm Na Har Banda",
+      "Kar Bhaktia Ji Tu Kar Banda"
+    ],
+    [
+      "Hariroj Maut Tunhije, Sir Te Piyo Pukare",
+      "Bora Natho Budhin Sad, Akhir Chhadindui Mare",
+      "Rakhi Man Mein Khoph Maran Jo Tu,",
+      "Kar Yad Hari Harivar Banda"
+    ],
+    [
+      "Man Mein Virag Dhare, Ras Bhog Tyag Kar Tu",
+      "Avgun Kadhi Andar Khe, Shubh Gunan Saan Bhar Tu",
+      "Man Sahit Vikaran Khe Pakinge,",
+      "Sab Dushman Panhija Mar Banda"
+    ],
+    [
+      "Sasar Je Samud Ma, Je Par Thayan Chahi",
+      "Shraddha Rakhi Charhij Tu, Satsang Jahaj Mahin",
+      "Kare Tan Man Pahinjo Isthir Tu,",
+      "Thiu Bhavsagar Khaan Paar Banda"
+    ],
+    [
+      "Jagurdev Dvar Jo Hi, Tu Das Thi Piyara",
+      "De Bhet Sir Guran Khe, Updesh Vath Udara",
+      "Kahe Teun Naam Jape Gur Jo,",
+      "Dukh Janm Maran Jo Tar Banda"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 22,
+  "overallOrder": 582,
+  "bhajanNumber": 582,
+  "pageNumber": 320,
+  "pageLabel": "320",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 320",
+  "updatedAt": "2026-12-21"
+}

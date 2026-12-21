@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { BookOpen, Copy, Check, ArrowRight, Music2 } from "lucide-react";
+import { formatBookPageMeta, getDevanagariScriptLabel } from "@/lib/books";
 import { Bhajan } from "@/lib/types";
 
 interface HomeLyricsPreviewProps {
@@ -68,7 +69,7 @@ export default function HomeLyricsPreview({ bhajans }: HomeLyricsPreviewProps) {
                 : "text-stone-700 hover:text-stone-900"
             }`}
           >
-            हिंदी (Devanagari)
+            {getDevanagariScriptLabel(selectedBhajan?.bookId)}
           </button>
           <button
             type="button"
@@ -119,9 +120,14 @@ export default function HomeLyricsPreview({ bhajans }: HomeLyricsPreviewProps) {
           {/* Header of selected bhajan */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#e5be8d]/50 pb-4">
             <div className="min-w-0">
-              <span className="text-[11px] sm:text-xs font-semibold px-2.5 py-0.5 rounded-md bg-white border border-[#e5be8d] text-[#4a2a0d] inline-block mb-1.5">
-                {selectedBhajan.categoryId.replace("-", " ").toUpperCase()}
-              </span>
+              <div className="flex flex-wrap items-center gap-1.5 mb-1.5">
+                <span className="text-[11px] sm:text-xs font-semibold px-2.5 py-0.5 rounded-md bg-white border border-[#e5be8d] text-[#4a2a0d] inline-block">
+                  {selectedBhajan.categoryId.replace(/^sindhi-/, "").replace(/-/g, " ").toUpperCase()}
+                </span>
+                <span className="text-[11px] font-medium px-2 py-0.5 rounded-md bg-amber-100/70 border border-amber-300 text-amber-950 inline-block">
+                  {formatBookPageMeta(selectedBhajan)}
+                </span>
+              </div>
               <h3 className="font-serif text-xl sm:text-3xl font-bold text-stone-900 break-words">
                 {selectedBhajan.title}
               </h3>

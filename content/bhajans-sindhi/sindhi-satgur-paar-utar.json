@@ -1,0 +1,137 @@
+{
+  "id": "sindhi-satgur-paar-utar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-paar-utar",
+  "categoryId": "sindhi-raag-kalyaan",
+  "categoryName": "रागु कल्याणु",
+  "romanCategoryName": "Raag Kalyaan",
+  "title": "सत्णुर पारि उतारि",
+  "romanTitle": "Satgur Paar Utar",
+  "firstLine": "सत्णुर पारि उतारि",
+  "heading": "।। रागु कल्याणु भजनु ।। 1 ।। 419 ।।",
+  "tek": [
+    "सत्णुर पारि उतारि।",
+    "आंउ पेई आहियां नदीअ किनारे"
+  ],
+  "romanTek": [
+    "Satgur Paar Utar",
+    "Anu Pei Aahiyan Nadia Kinare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "बेड़ी दरियाह में दके दिहाड़ी गुरू ।",
+        "तार मंझां तूं तारि"
+      ],
+      "romanLines": [
+        "Beri Dariyah Mein Dake Dihari Guru",
+        "Tar Manjhan Tu Tar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "वखरुू विधुमि घणो अवणुण वारो गुरू ।",
+        "सही सघे ना भारू"
+      ],
+      "romanLines": [
+        "Vakhar Vidhum Ghano Avgun Varo Guru"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "वाअ विकारनि जा वधणु न दियनि गुरू ।",
+        "विघ्न अची सभु वारि"
+      ],
+      "romanLines": [
+        "Vaa Vikaarni Jaa Vadhnu Na Diyni Guru.",
+        "Vighn Achi Sabhu Vaari"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ करियो कृपा मूंते गुरू ।",
+        "आइड्ियां तो आधारि"
+      ],
+      "romanLines": [
+        "Kahe Teun Kariyo Kripaa Munte Guru.",
+        "Aaidiyaan To Aadhaari"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्णुर पारि उतारि।",
+      "आंउ पेई आहियां नदीअ किनारे"
+    ],
+    [
+      "बेड़ी दरियाह में दके दिहाड़ी गुरू ।",
+      "तार मंझां तूं तारि"
+    ],
+    [
+      "वखरुू विधुमि घणो अवणुण वारो गुरू ।",
+      "सही सघे ना भारू"
+    ],
+    [
+      "वाअ विकारनि जा वधणु न दियनि गुरू ।",
+      "विघ्न अची सभु वारि"
+    ],
+    [
+      "कहे टेऊँ करियो कृपा मूंते गुरू ।",
+      "आइड्ियां तो आधारि"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Paar Utar",
+      "Anu Pei Aahiyan Nadia Kinare"
+    ],
+    [
+      "Beri Dariyah Mein Dake Dihari Guru",
+      "Tar Manjhan Tu Tar"
+    ],
+    [
+      "Vakhar Vidhum Ghano Avgun Varo Guru"
+    ],
+    [
+      "Vaa Vikaarni Jaa Vadhnu Na Diyni Guru.",
+      "Vighn Achi Sabhu Vaari"
+    ],
+    [
+      "Kahe Teun Kariyo Kripaa Munte Guru.",
+      "Aaidiyaan To Aadhaari"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kalyaan",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 419,
+  "bhajanNumber": 419,
+  "pageNumber": 233,
+  "pageLabel": "233",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 233",
+  "updatedAt": "2026-12-21"
+}

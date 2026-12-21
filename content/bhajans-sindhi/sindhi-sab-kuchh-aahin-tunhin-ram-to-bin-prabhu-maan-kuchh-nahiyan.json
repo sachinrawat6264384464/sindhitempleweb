@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-sab-kuchh-aahin-tunhin-ram-to-bin-prabhu-maan-kuchh-nahiyan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sab-kuchh-aahin-tunhin-ram-to-bin-prabhu-maan-kuchh-nahiyan",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "सभु कुछ आहीं तूंहीं राम, तो बिनु प्रभू मां कुछ नाहियां",
+  "romanTitle": "Sab Kuchh Aahin Tunhin Ram, To Bin Prabhu Maan Kuchh Nahiyan",
+  "firstLine": "सभु कुछ आहीं तूंहीं राम, तो बिनु प्रभू मां कुछ नाहियां",
+  "heading": "।। रागु जोगु भजनु ।। 25 ।। 630 ।।",
+  "tek": [
+    "सभु कुछ आहीं तूंहीं राम, तो बिनु प्रभू मां कुछ नाहियां"
+  ],
+  "romanTek": [
+    "Sab Kuchh Aahin Tunhin Ram, To Bin Prabhu Maan Kuchh Nahiyan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हुयुमि अरे ना हाणे आहियां, पोड़ न हूँदुसि इएं थो भांयां ।",
+        "पोड़ अगे हाणे तूं शाम"
+      ],
+      "romanLines": [
+        "Huyum Aje Na Hane Aahiyan, Poi Na Hundus Ien Tho Bhanyan",
+        "Poi Age Hane Tu Sham"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मां जी सूरत तोई धारी, मां आहे ना तोखां न्यारी ।",
+        "तोमें मां जो अन्ति मुकामु"
+      ],
+      "romanLines": [
+        "Maan Ji Surat Toi Dhari, Maan Aahe Na Tokhan Nyari",
+        "Tomen Maan Jo Ant Mukam"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "तूंढीं इन्द्रियूं तनु भी तूंहीं, तूंहीं बुद्धि चितु मनु भी तूंडीं ।",
+        "अन्दरि बाहिर तूं सुखधामु"
+      ],
+      "romanLines": [
+        "Tunhin Indriyun Tan Bhi Tuhin, Tunhin Buddhi Chit Man Bhi Tunhin",
+        "Andar Bahir Tu Sukhdham"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "गुर समुझायो ऐनु इशारो, तूंहीं हरि आहीं जणु सारो ।",
+        "टेऊँ तूं सभजो विश्रामु"
+      ],
+      "romanLines": [
+        "Gur Samujhayo Ain Isharo, Tunhin Hari Aahin Jag Saro",
+        "Teun Tu Sabhjo Vishram"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सभु कुछ आहीं तूंहीं राम, तो बिनु प्रभू मां कुछ नाहियां"
+    ],
+    [
+      "हुयुमि अरे ना हाणे आहियां, पोड़ न हूँदुसि इएं थो भांयां ।",
+      "पोड़ अगे हाणे तूं शाम"
+    ],
+    [
+      "मां जी सूरत तोई धारी, मां आहे ना तोखां न्यारी ।",
+      "तोमें मां जो अन्ति मुकामु"
+    ],
+    [
+      "तूंढीं इन्द्रियूं तनु भी तूंहीं, तूंहीं बुद्धि चितु मनु भी तूंडीं ।",
+      "अन्दरि बाहिर तूं सुखधामु"
+    ],
+    [
+      "गुर समुझायो ऐनु इशारो, तूंहीं हरि आहीं जणु सारो ।",
+      "टेऊँ तूं सभजो विश्रामु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sab Kuchh Aahin Tunhin Ram, To Bin Prabhu Maan Kuchh Nahiyan"
+    ],
+    [
+      "Huyum Aje Na Hane Aahiyan, Poi Na Hundus Ien Tho Bhanyan",
+      "Poi Age Hane Tu Sham"
+    ],
+    [
+      "Maan Ji Surat Toi Dhari, Maan Aahe Na Tokhan Nyari",
+      "Tomen Maan Jo Ant Mukam"
+    ],
+    [
+      "Tunhin Indriyun Tan Bhi Tuhin, Tunhin Buddhi Chit Man Bhi Tunhin",
+      "Andar Bahir Tu Sukhdham"
+    ],
+    [
+      "Gur Samujhayo Ain Isharo, Tunhin Hari Aahin Jag Saro",
+      "Teun Tu Sabhjo Vishram"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 25,
+  "overallOrder": 630,
+  "bhajanNumber": 630,
+  "pageNumber": 349,
+  "pageLabel": "349",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 349",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,140 @@
+{
+  "id": "sindhi-kar-na-kadahtin-itabar-o-pyara",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kar-na-kadahtin-itabar-o-pyara",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "करि न कदर्हि इताबरू, ओ प्यारा",
+  "romanTitle": "Kar Na Kadahtin Itabar, O Pyara",
+  "firstLine": "करि न कदर्हि इताबरू, ओ प्यारा",
+  "heading": "।। रागु जोगु भजनु ।। 15 ।। 620 ।।",
+  "tek": [
+    "करि न कदर्हि इताबरू, ओ प्यारा,",
+    "हिन धन जोभन परिवार ते"
+  ],
+  "romanTek": [
+    "Kar Na Kadahtin Itabar, O Pyara,",
+    "Hin Dhan Jobhan Parivar Te"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दर्शन मात्र धनु दौलत आ कंहिंसां नेभट् नांहिं।",
+        "ईदे वेंदे दे दुख दाढा दाइणि तन मन मांहिं ।",
+        "तंहिंसां करि ना प्यारु"
+      ],
+      "romanLines": [
+        "Darshan Matr Dhan Daulat Aa Kanhinsan Nebhah Nanhin",
+        "Ide Vede De Dukh Dadha Dain Tan Man Manh",
+        "Tanhinsan Kar Na Pyar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जोभनु भी आ चार दिहाड़ा चाह भर्यो चुटिको ।",
+        "वेंदे वेरम कीन करे सो दई तनखे झटिको ।",
+        "तंहिंजो छठि अहकारु"
+      ],
+      "romanLines": [
+        "Jobhan Bhi Aa Char Dihara Chah Bharya Chutiko",
+        "Vede Veram Kin Kare So Dai Tankhe Jhatiko",
+        "Tanhijo Chhad Ahankar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कुटम्ब कबीले जो भी जाणिजि पहर पलक मेलो।",
+        "अन्ति न साणु हले को वेंदें नेठि तूं अकेलो।",
+        "तिनिखां थीउ निर्वारू"
+      ],
+      "romanLines": [
+        "Kutamb Kabile Jo Bhi Janij Pahar Palak Melo",
+        "Ant Na Saan Hale Ko Vede Neth Tu Akelo",
+        "Tinikhan Thiu Nirvar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "तांते संतनि संगु करे तूं पाइजि गुणु ऐं ज्ञानु।",
+        "टेऊँ मोह मिटाए सभ जो धरि आतम जो ध्यानु।",
+        "पाइजि पढदु निर्धारू"
+      ],
+      "romanLines": [
+        "Tante Santan Sang Kare Tu Paaij Gun Ain Gyaan",
+        "Teun Moh Mitaye Sab Jo Dhar Aatam Jo Dhyan",
+        "Paaij Pad Nirdhar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करि न कदर्हि इताबरू, ओ प्यारा,",
+      "हिन धन जोभन परिवार ते"
+    ],
+    [
+      "दर्शन मात्र धनु दौलत आ कंहिंसां नेभट् नांहिं।",
+      "ईदे वेंदे दे दुख दाढा दाइणि तन मन मांहिं ।",
+      "तंहिंसां करि ना प्यारु"
+    ],
+    [
+      "जोभनु भी आ चार दिहाड़ा चाह भर्यो चुटिको ।",
+      "वेंदे वेरम कीन करे सो दई तनखे झटिको ।",
+      "तंहिंजो छठि अहकारु"
+    ],
+    [
+      "कुटम्ब कबीले जो भी जाणिजि पहर पलक मेलो।",
+      "अन्ति न साणु हले को वेंदें नेठि तूं अकेलो।",
+      "तिनिखां थीउ निर्वारू"
+    ],
+    [
+      "तांते संतनि संगु करे तूं पाइजि गुणु ऐं ज्ञानु।",
+      "टेऊँ मोह मिटाए सभ जो धरि आतम जो ध्यानु।",
+      "पाइजि पढदु निर्धारू"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kar Na Kadahtin Itabar, O Pyara,",
+      "Hin Dhan Jobhan Parivar Te"
+    ],
+    [
+      "Darshan Matr Dhan Daulat Aa Kanhinsan Nebhah Nanhin",
+      "Ide Vede De Dukh Dadha Dain Tan Man Manh",
+      "Tanhinsan Kar Na Pyar"
+    ],
+    [
+      "Jobhan Bhi Aa Char Dihara Chah Bharya Chutiko",
+      "Vede Veram Kin Kare So Dai Tankhe Jhatiko",
+      "Tanhijo Chhad Ahankar"
+    ],
+    [
+      "Kutamb Kabile Jo Bhi Janij Pahar Palak Melo",
+      "Ant Na Saan Hale Ko Vede Neth Tu Akelo",
+      "Tinikhan Thiu Nirvar"
+    ],
+    [
+      "Tante Santan Sang Kare Tu Paaij Gun Ain Gyaan",
+      "Teun Moh Mitaye Sab Jo Dhar Aatam Jo Dhyan",
+      "Paaij Pad Nirdhar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 15,
+  "overallOrder": 620,
+  "bhajanNumber": 620,
+  "pageNumber": 343,
+  "pageLabel": "343",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 343",
+  "updatedAt": "2026-12-21"
+}

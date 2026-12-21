@@ -1,0 +1,104 @@
+{
+  "id": "sindhi-datar-lai-maan-dungar-doriyan-des-phiran-pardes-adyun",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-datar-lai-maan-dungar-doriyan-des-phiran-pardes-adyun",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "दातर लड़ मां दूंगर दोरियां, देसु फिरां परदेसु अद्यूं",
+  "romanTitle": "Datar Lai Maan Dungar Doriyan, Des Phiran Pardes Adyun",
+  "firstLine": "दातर लड़ मां दूंगर दोरियां, देसु फिरां परदेसु अद्यूं",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 22 ।। 554 ।।",
+  "tek": [
+    "दातर लड़ मां दूंगर दोरियां, देसु फिरां परदेसु अद्यूं"
+  ],
+  "romanTek": [
+    "Datar Lai Maan Dungar Doriyan, Des Phiran Pardes Adyun"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दिलि में दर्द दुखाए पातो, विरिह संदो मूं वेसु अद्यूं"
+      ],
+      "romanLines": [
+        "Dil Mein Dard Dukhae Pato, Virih Sando Mu Ves Adyu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "खाक लगाए सिर पंहिंजे ते, लाथुमि सभई लिबेसु अच्यूं"
+      ],
+      "romanLines": [
+        "Khrak Lagae Sir Panhije Te, Lathum Sabhi Libes Adyun"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "प्रियनि लाइ जोणी थी दरि दरि, अलखु चवां आदेसु अद्यूं"
+      ],
+      "romanLines": [
+        "Priyan Laai Jogi Thi Dar Dar, Alakh Chava Ades Adyu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "ठेडँ प्रियनि बिनु दिलि देवानी, प्रेम कयो परिवेसु अद्यूं"
+      ],
+      "romanLines": [
+        "Theu Priyan Bin Dil Devani, Prem Kayo Parives Adyu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दातर लड़ मां दूंगर दोरियां, देसु फिरां परदेसु अद्यूं"
+    ],
+    [
+      "दिलि में दर्द दुखाए पातो, विरिह संदो मूं वेसु अद्यूं"
+    ],
+    [
+      "खाक लगाए सिर पंहिंजे ते, लाथुमि सभई लिबेसु अच्यूं"
+    ],
+    [
+      "प्रियनि लाइ जोणी थी दरि दरि, अलखु चवां आदेसु अद्यूं"
+    ],
+    [
+      "ठेडँ प्रियनि बिनु दिलि देवानी, प्रेम कयो परिवेसु अद्यूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Datar Lai Maan Dungar Doriyan, Des Phiran Pardes Adyun"
+    ],
+    [
+      "Dil Mein Dard Dukhae Pato, Virih Sando Mu Ves Adyu"
+    ],
+    [
+      "Khrak Lagae Sir Panhije Te, Lathum Sabhi Libes Adyun"
+    ],
+    [
+      "Priyan Laai Jogi Thi Dar Dar, Alakh Chava Ades Adyu"
+    ],
+    [
+      "Theu Priyan Bin Dil Devani, Prem Kayo Parives Adyu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 22,
+  "overallOrder": 554,
+  "bhajanNumber": 554,
+  "pageNumber": 307,
+  "pageLabel": "307",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 307",
+  "updatedAt": "2026-12-21"
+}

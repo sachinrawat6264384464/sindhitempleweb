@@ -1,0 +1,123 @@
+{
+  "id": "sindhi-kar-man-darshan-dil-daripan-mein",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kar-man-darshan-dil-daripan-mein",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "करि मन दर्शनु दिलि दरिपन में",
+  "romanTitle": "Kar Man Darshan Dil Daripan Mein",
+  "firstLine": "करि मन दर्शनु दिलि दरिपन में",
+  "heading": "।। रागु भैरवी भजनु ।। 56 ।। 201 ।।",
+  "tek": [
+    "करि मन दर्शनु दिलि दरिपन में ।",
+    "रीझी वेहु न रसनि में"
+  ],
+  "romanTek": [
+    "Kar Man Darshan Dil Daripan Mein",
+    "Rijhi Veh Na Rasan Mein"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कामु क्रोधु लोभु मोह गीरभु, करि न प्रीति पंजनि में ॥"
+      ],
+      "romanLines": [
+        "Kam Krodh Lobh Moh Girabh, Kar Na Priti Panjan Mein"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पंजनि कलेशनि खां करि पासो, तपु न टिनि तापनि में"
+      ],
+      "romanLines": [
+        "Panjan Kaleshan Khaan Kar Paso, Tap Na Tin Tapan Mein"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बेमुखनि जे संग खे त्याग, रखु तूं सिक संतनि में"
+      ],
+      "romanLines": [
+        "Bemukhan Je Sang Khe Tyage, Rakh Tu Sik Santan Mein"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सत् शब्द सां सुरिति मिलाए, सुमरनु करि स्वासनि में"
+      ],
+      "romanLines": [
+        "Sat Shabd Saan Surti Milae, Sumran Kar Svasan Mein"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहे टेऊँ गुर ज्ञानु पिराए, भुलिजि न तूं भरिमनि में"
+      ],
+      "romanLines": [
+        "Kahe Teun Gur Gyaan Pirae, Bhulij Na Tu Bhariman Mein"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करि मन दर्शनु दिलि दरिपन में ।",
+      "रीझी वेहु न रसनि में"
+    ],
+    [
+      "कामु क्रोधु लोभु मोह गीरभु, करि न प्रीति पंजनि में ॥"
+    ],
+    [
+      "पंजनि कलेशनि खां करि पासो, तपु न टिनि तापनि में"
+    ],
+    [
+      "बेमुखनि जे संग खे त्याग, रखु तूं सिक संतनि में"
+    ],
+    [
+      "सत् शब्द सां सुरिति मिलाए, सुमरनु करि स्वासनि में"
+    ],
+    [
+      "कहे टेऊँ गुर ज्ञानु पिराए, भुलिजि न तूं भरिमनि में"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kar Man Darshan Dil Daripan Mein",
+      "Rijhi Veh Na Rasan Mein"
+    ],
+    [
+      "Kam Krodh Lobh Moh Girabh, Kar Na Priti Panjan Mein"
+    ],
+    [
+      "Panjan Kaleshan Khaan Kar Paso, Tap Na Tin Tapan Mein"
+    ],
+    [
+      "Bemukhan Je Sang Khe Tyage, Rakh Tu Sik Santan Mein"
+    ],
+    [
+      "Sat Shabd Saan Surti Milae, Sumran Kar Svasan Mein"
+    ],
+    [
+      "Kahe Teun Gur Gyaan Pirae, Bhulij Na Tu Bhariman Mein"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 56,
+  "overallOrder": 201,
+  "bhajanNumber": 201,
+  "pageNumber": 112,
+  "pageLabel": "112",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 112",
+  "updatedAt": "2026-12-21"
+}

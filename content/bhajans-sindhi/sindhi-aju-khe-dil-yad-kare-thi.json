@@ -1,0 +1,122 @@
+{
+  "id": "sindhi-aju-khe-dil-yad-kare-thi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-aju-khe-dil-yad-kare-thi",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "अजु साहिब जा शुकिराना। मोहि मिलिया सन्त सुजाना",
+  "romanTitle": "Aju Khe Dil Yad Kare Thi",
+  "firstLine": "अजु साहिब जा शुकिराना। मोहि मिलिया सन्त सुजाना",
+  "heading": "।। रागु भैरवी भजनु ।। 50 ।। 195 ।।",
+  "tek": [
+    "अजु साहिब जा शुकिराना। मोहि मिलिया सन्त सुजाना"
+  ],
+  "romanTek": [
+    "Aju Khe Dil Yad Kare Thi",
+    "Tin Ria Muhinji Kan Sare Thi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सन्त सचा स्वरूपु हरीअ जो तंहिं में भेदु न कोई ।",
+        "सन्त हरीअ में भेदु रखनि जे आहिनि से त अजाना"
+      ],
+      "romanLines": [
+        "Santan Lai Maan Pur Pachayan, Dam Dam Dunhan Dard Dukhayan",
+        "Bah Birah Ji Andar Bare Thi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "साहिब में थी सन्त समायल सन्तनि में आ सांईं ।",
+        "हरि संतनि जो सन्त हरीअ जा समुझ रखी दिसु सियाना"
+      ],
+      "romanLines": [
+        "Santan Khe Maan Har Har Sariyan, Ruande Ruande Rat Guzariyan",
+        "Nenan Maan Vai Nid Pare Thi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संतनि जो उपकारू जगत में सभ जीवनि ते आहे ।",
+        "सन्त सचा अवतारु वठी कनि किरोड़नि जो कल्याना"
+      ],
+      "romanLines": [
+        "Santan Bin Mu Nanhin Karari, Sunjajh Thi Bhayan Duniya Sari",
+        "Ghrinityun Mein Jind Roj Gare Thi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "साहिब जी कई संत मिटाइनि संत जी हरि ना मेटे ।",
+        "कहे टेऊँ संतनि जी महिमां जाइनि वेद पुराना"
+      ],
+      "romanLines": [
+        "Saahib Teun Se Kadhhin Ida, Daya Kare Shal Darshan Dinda",
+        "Tin Lai Dilri Roj Rare Thi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "अजु साहिब जा शुकिराना। मोहि मिलिया सन्त सुजाना"
+    ],
+    [
+      "सन्त सचा स्वरूपु हरीअ जो तंहिं में भेदु न कोई ।",
+      "सन्त हरीअ में भेदु रखनि जे आहिनि से त अजाना"
+    ],
+    [
+      "साहिब में थी सन्त समायल सन्तनि में आ सांईं ।",
+      "हरि संतनि जो सन्त हरीअ जा समुझ रखी दिसु सियाना"
+    ],
+    [
+      "संतनि जो उपकारू जगत में सभ जीवनि ते आहे ।",
+      "सन्त सचा अवतारु वठी कनि किरोड़नि जो कल्याना"
+    ],
+    [
+      "साहिब जी कई संत मिटाइनि संत जी हरि ना मेटे ।",
+      "कहे टेऊँ संतनि जी महिमां जाइनि वेद पुराना"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aju Khe Dil Yad Kare Thi",
+      "Tin Ria Muhinji Kan Sare Thi"
+    ],
+    [
+      "Santan Lai Maan Pur Pachayan, Dam Dam Dunhan Dard Dukhayan",
+      "Bah Birah Ji Andar Bare Thi"
+    ],
+    [
+      "Santan Khe Maan Har Har Sariyan, Ruande Ruande Rat Guzariyan",
+      "Nenan Maan Vai Nid Pare Thi"
+    ],
+    [
+      "Santan Bin Mu Nanhin Karari, Sunjajh Thi Bhayan Duniya Sari",
+      "Ghrinityun Mein Jind Roj Gare Thi"
+    ],
+    [
+      "Saahib Teun Se Kadhhin Ida, Daya Kare Shal Darshan Dinda",
+      "Tin Lai Dilri Roj Rare Thi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 50,
+  "overallOrder": 195,
+  "bhajanNumber": 195,
+  "pageNumber": 108,
+  "pageLabel": "108",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 108",
+  "updatedAt": "2026-12-21"
+}

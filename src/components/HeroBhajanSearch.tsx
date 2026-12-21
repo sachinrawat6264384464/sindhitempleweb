@@ -19,16 +19,27 @@ import type {
   AutocompleteSuggestion,
   SearchApiResponse,
 } from "@/lib/search-engine/types";
+import {
+  BOOK_FILTER_OPTIONS,
+  BookFilterValue,
+  formatBookPageMeta,
+  HINDI_BOOK_ID,
+  isSindhiEdition,
+} from "@/lib/books";
 import { HighlightText } from "./HighlightText";
 
 export interface SearchIndexItem {
   id: string;
   slug: string;
+  bookId?: string;
   categoryId: string;
   categoryName: string;
   title: string;
   romanTitle: string;
   firstLine: string;
+  pageNumber?: number | null;
+  pageLabel?: string;
+  bhajanNumber?: number | null;
   lyrics: string;
   romanLyrics: string;
   tags: string[];
@@ -81,6 +92,7 @@ export default function HeroBhajanSearch({
 }: HeroBhajanSearchProps) {
   const router = useRouter();
   const [query, setQuery] = useState("");
+  const [selectedBook, setSelectedBook] = useState<BookFilterValue>("all");
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [noCorrect, setNoCorrect] = useState(false);
   const [isFocused, setIsFocused] = useState(false);
@@ -117,11 +129,15 @@ export default function HeroBhajanSearch({
     return localIndex.map((b) => ({
       id: b.id,
       slug: b.slug,
+      bookId: b.bookId || HINDI_BOOK_ID,
       categoryId: b.categoryId,
       categoryName: b.categoryName,
       title: b.title,
       romanTitle: b.romanTitle,
       firstLine: b.firstLine || "",
+      pageNumber: b.pageNumber ?? null,
+      pageLabel: b.pageLabel || "",
+      bhajanNumber: b.bhajanNumber ?? null,
       alternateSpellings: [],
       tags: b.tags || [],
       normalizedLyricsSnippet: `${b.lyrics || ""} ${b.romanLyrics || ""}`.slice(0, 400),
@@ -134,15 +150,24 @@ export default function HeroBhajanSearch({
     }));
   }, [localIndex]);
 
+  const visibleCategories = useMemo(() => {
+    if (selectedBook === "all") return categories;
+    return categories.filter((c) => (c.bookId || HINDI_BOOK_ID) === selectedBook);
+  }, [categories, selectedBook]);
+
   // Sub-5ms local instant results shown immediately while DB RRF & spell-correction sync
   const instantLocalResults = useMemo(() => {
     const rawQuery = query.trim();
-    if ((!rawQuery && selectedCategory === "all") || localSearchRecords.length === 0) {
+    if (
+      (!rawQuery && selectedCategory === "all" && selectedBook === "all") ||
+      localSearchRecords.length === 0
+    ) {
       return { total: 0, items: [] as SearchApiResponse["results"] };
     }
     const ranked = filterAndRankBhajans(localSearchRecords, {
       query: rawQuery,
       categories: selectedCategory !== "all" ? [selectedCategory] : [],
+      bookId: selectedBook !== "all" ? selectedBook : undefined,
       tags: [],
       script: "all",
       sortBy: "relevance",
@@ -156,12 +181,16 @@ export default function HeroBhajanSearch({
       items: ranked.slice(0, 7).map(({ record, score }) => ({
         id: record.id,
         slug: record.slug,
+        bookId: record.bookId,
         title: record.title,
         romanTitle: record.romanTitle,
         categoryId: record.categoryId,
         categoryName: record.categoryName,
         categoryRomanName: record.categoryName,
         firstLine: record.firstLine,
+        pageNumber: record.pageNumber ?? null,
+        pageLabel: record.pageLabel || "",
+        bhajanNumber: record.bhajanNumber ?? null,
         tags: record.tags,
         hasHindi: record.hasHindi,
         hasRoman: record.hasRoman,
@@ -173,7 +202,7 @@ export default function HeroBhajanSearch({
         score,
       })),
     };
-  }, [query, selectedCategory, localSearchRecords]);
+  }, [query, selectedCategory, selectedBook, localSearchRecords]);
 
   // Debounced Neon PostgreSQL search + autocomplete enrichment
   useEffect(() => {
@@ -195,17 +224,19 @@ export default function HeroBhajanSearch({
           selectedCategory !== "all"
             ? `&categories=${encodeURIComponent(selectedCategory)}`
             : "";
+        const bookParam =
+          selectedBook !== "all" ? `&book=${encodeURIComponent(selectedBook)}` : "";
         const ncParam = noCorrect ? "&noCorrect=1" : "";
 
         const searchPromise = fetch(
-          `/api/search?q=${encodeURIComponent(trimmed)}&limit=7${catParam}${ncParam}`,
+          `/api/search?q=${encodeURIComponent(trimmed)}&limit=7${catParam}${bookParam}${ncParam}`,
           { signal: controller.signal }
         ).then((r) => (r.ok ? r.json() : null));
 
         const acPromise =
           trimmed.length >= 2
             ? fetch(
-                `/api/search/autocomplete?q=${encodeURIComponent(trimmed)}&limit=5${catParam}`,
+                `/api/search/autocomplete?q=${encodeURIComponent(trimmed)}&limit=5${catParam}${bookParam}`,
                 { signal: controller.signal }
               ).then((r) => (r.ok ? r.json() : null))
             : Promise.resolve(null);
@@ -232,7 +263,7 @@ export default function HeroBhajanSearch({
       clearTimeout(timer);
       controller.abort();
     };
-  }, [query, selectedCategory, noCorrect]);
+  }, [query, selectedCategory, selectedBook, noCorrect]);
 
   const trackClick = useCallback(
     (bhajanId: string) => {
@@ -345,13 +376,16 @@ export default function HeroBhajanSearch({
         }
         return;
       }
-      if (query.trim() || selectedCategory !== "all") {
+      if (query.trim() || selectedCategory !== "all" || selectedBook !== "all") {
         e.preventDefault();
         setIsFocused(false);
         const catParam =
           selectedCategory !== "all" ? `&categories=${selectedCategory}` : "";
+        const bookParam = selectedBook !== "all" ? `&book=${selectedBook}` : "";
         const ncParam = noCorrect ? "&noCorrect=1" : "";
-        router.push(`/bhajans?q=${encodeURIComponent(query.trim())}${catParam}${ncParam}`);
+        router.push(
+          `/bhajans?q=${encodeURIComponent(query.trim())}${catParam}${bookParam}${ncParam}`
+        );
       }
     }
   };
@@ -361,6 +395,30 @@ export default function HeroBhajanSearch({
 
   return (
     <div ref={containerRef} className="relative w-full max-w-3xl mx-auto mt-4 text-left">
+      {/* Optional Edition Filter Pills (Default = All Books) */}
+      <div className="flex flex-wrap items-center justify-center gap-1.5 mb-2.5">
+        {BOOK_FILTER_OPTIONS.map((opt) => {
+          const active = selectedBook === opt.id;
+          return (
+            <button
+              key={opt.id}
+              type="button"
+              onClick={() => {
+                setSelectedBook(opt.id);
+                setSelectedCategory("all");
+              }}
+              className={`px-3 py-1 rounded-full text-xs font-semibold border transition-all ${
+                active
+                  ? "bg-[#f9d5a6] text-[#381c09] border-[#e5be8d] shadow-2xs"
+                  : "bg-white/90 text-stone-700 border-[#e5be8d]/60 hover:bg-[#f9d5a6]/30"
+              }`}
+            >
+              {opt.hiLabel} • {opt.shortLabel}
+            </button>
+          );
+        })}
+      </div>
+
       {/* Search Bar with Category Dropdown */}
       <div
         className={`relative flex flex-col sm:flex-row items-stretch bg-white rounded-2xl sm:rounded-full border-2 transition-all shadow-md ${
@@ -370,7 +428,7 @@ export default function HeroBhajanSearch({
         }`}
       >
         {/* Category Dropdown */}
-        <div className="relative sm:border-r border-[#e5be8d]/60 w-full sm:w-auto sm:max-w-[210px] shrink-0 border-b sm:border-b-0">
+        <div className="relative sm:border-r border-[#e5be8d]/60 w-full sm:w-auto sm:max-w-[215px] shrink-0 border-b sm:border-b-0">
           <label htmlFor="hero-category-select" className="sr-only">
             Select Raag / Category
           </label>
@@ -383,10 +441,20 @@ export default function HeroBhajanSearch({
             }}
             className="w-full h-full py-2.5 sm:py-3.5 pl-4 pr-9 bg-transparent text-xs sm:text-sm font-semibold text-stone-800 focus:outline-none appearance-none cursor-pointer rounded-t-2xl sm:rounded-l-full sm:rounded-tr-none hover:bg-[#f9d5a6]/15 transition-colors"
           >
-            <option value="all">सभी {categories.length || 25} राग ({totalBhajans} भजन)</option>
-            {categories.map((cat) => (
+            <option value="all">
+              सभी {visibleCategories.length || 52} राग (
+              {selectedBook === "all"
+                ? `${totalBhajans} भजन`
+                : selectedBook === HINDI_BOOK_ID
+                ? "Hindi Edition"
+                : "Sindhi Edition"}
+              )
+            </option>
+            {visibleCategories.map((cat) => (
               <option key={cat.id} value={cat.id}>
-                {cat.name}
+                {selectedBook === "all" && isSindhiEdition(cat.bookId)
+                  ? `[Sindhi] ${cat.name}`
+                  : cat.name}
               </option>
             ))}
           </select>
@@ -444,10 +512,12 @@ export default function HeroBhajanSearch({
         <div className="p-1.5 pt-0 sm:pt-1.5 flex items-center justify-end shrink-0">
           <Link
             href={
-              query.trim() || selectedCategory !== "all"
+              query.trim() || selectedCategory !== "all" || selectedBook !== "all"
                 ? `/bhajans?q=${encodeURIComponent(query.trim())}${
                     selectedCategory !== "all" ? `&categories=${selectedCategory}` : ""
-                  }${noCorrect ? "&noCorrect=1" : ""}`
+                  }${selectedBook !== "all" ? `&book=${selectedBook}` : ""}${
+                    noCorrect ? "&noCorrect=1" : ""
+                  }`
                 : "/bhajans"
             }
             className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-xl sm:rounded-full bg-[#f9d5a6] hover:bg-[#f4be77] text-[#381c09] text-xs sm:text-sm font-bold border border-[#e5be8d] shadow-xs transition-all active:scale-95"
@@ -589,6 +659,9 @@ export default function HeroBhajanSearch({
                         <span className="text-[10px] sm:text-[11px] font-semibold px-2 py-0.5 rounded-md bg-[#f9d5a6]/30 text-[#4a2a0d] border border-[#e5be8d]/60 shrink-0">
                           {bhajan.categoryName}
                         </span>
+                        <span className="text-[10px] font-medium px-1.5 py-0.5 rounded bg-stone-100 text-stone-600 border border-stone-200 shrink-0">
+                          {formatBookPageMeta(bhajan)}
+                        </span>
                         <h4 className="font-serif text-sm sm:text-lg font-bold text-stone-900 group-hover:text-[#7a3e0f] transition-colors truncate">
                           <HighlightText text={bhajan.title} terms={bhajan.matchedTerms} />
                         </h4>
@@ -669,7 +742,9 @@ export default function HeroBhajanSearch({
               <Link
                 href={`/bhajans?q=${encodeURIComponent(query.trim())}${
                   selectedCategory !== "all" ? `&categories=${selectedCategory}` : ""
-                }${noCorrect ? "&noCorrect=1" : ""}`}
+                }${selectedBook !== "all" ? `&book=${selectedBook}` : ""}${
+                  noCorrect ? "&noCorrect=1" : ""
+                }`}
                 className="inline-flex items-center gap-1.5 text-xs font-bold text-[#8a4b12] hover:text-[#381c09]"
                 onClick={() => setIsFocused(false)}
               >

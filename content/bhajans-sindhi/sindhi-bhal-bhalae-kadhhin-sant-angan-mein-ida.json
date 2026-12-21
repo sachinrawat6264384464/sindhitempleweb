@@ -1,0 +1,117 @@
+{
+  "id": "sindhi-bhal-bhalae-kadhhin-sant-angan-mein-ida",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-bhal-bhalae-kadhhin-sant-angan-mein-ida",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "भालु भलाए कदहहीं, संत अडण में ईदा",
+  "romanTitle": "Bhal Bhalae Kadhhin, Sant Angan Mein Ida",
+  "firstLine": "भालु भलाए कदहहीं, संत अडण में ईदा",
+  "heading": "।। रागु जोगु भजनु ।। 6 ।। 611 ।।",
+  "tek": [
+    "भालु भलाए कदहहीं, संत अडण में ईदा ।",
+    "दर्शन सां सभु दुखड़ा, लहिज़े में लाहींदा"
+  ],
+  "romanTek": [
+    "Bhal Bhalae Kadhhin, Sant Angan Mein Ida",
+    "Darshan Saan Sab Dukhra, Lahize Mein Lahinda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जिनिजे लड़ मां दमि दमि, नेण रत्रण्यो थी निहारियां।",
+        "रातों दींहां रोई, आबु अख्युनि मां हारियां ।",
+        "बाझ करे बान्हीअ ते, दर्शनु सेई दींदा"
+      ],
+      "romanLines": [
+        "Jinije Lai Maan Dam Dam, Nen Khanyo Thi Nihariyan",
+        "Rato Dinhan Roi, Ab Akhyun Maan Hariyan",
+        "Bajh Kare Banhia Te, Darshan Sei Dinda"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अठई पहर चित में, यादि पवनि था जेई ।",
+        "साइत हिक ना विसिरनि, साजन संत सेई ।",
+        "मुंहिंजे सिक खे समुझी, राति अची शल रहंदा"
+      ],
+      "romanLines": [
+        "Athi Pahar Chit Mein, Yad Pavan Tha Jei",
+        "Sait Hik Na Visiran, Sajan Sant Sei",
+        "Munhije Sik Khe Samujhi, Rat Achi Shal Rahanda"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "टेऊँ चवे मां तिनितां, सिरू सारो ही घोरियां ।",
+        "दर्द समूरो दिलि जो, अथियां तिनिजे ओरियां ।",
+        "हालु सुणी हीणीअ जो, हरिदमु हामी थींदा"
+      ],
+      "romanLines": [
+        "Teun Chave Maan Tinitan, Sir Saro Hi Ghoriya",
+        "Dard Samuro Dil Jo, Agriyan Tinije Oriyan",
+        "Hal Suni Hinia Jo, Hardam Hami Thinda"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "भालु भलाए कदहहीं, संत अडण में ईदा ।",
+      "दर्शन सां सभु दुखड़ा, लहिज़े में लाहींदा"
+    ],
+    [
+      "जिनिजे लड़ मां दमि दमि, नेण रत्रण्यो थी निहारियां।",
+      "रातों दींहां रोई, आबु अख्युनि मां हारियां ।",
+      "बाझ करे बान्हीअ ते, दर्शनु सेई दींदा"
+    ],
+    [
+      "अठई पहर चित में, यादि पवनि था जेई ।",
+      "साइत हिक ना विसिरनि, साजन संत सेई ।",
+      "मुंहिंजे सिक खे समुझी, राति अची शल रहंदा"
+    ],
+    [
+      "टेऊँ चवे मां तिनितां, सिरू सारो ही घोरियां ।",
+      "दर्द समूरो दिलि जो, अथियां तिनिजे ओरियां ।",
+      "हालु सुणी हीणीअ जो, हरिदमु हामी थींदा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Bhal Bhalae Kadhhin, Sant Angan Mein Ida",
+      "Darshan Saan Sab Dukhra, Lahize Mein Lahinda"
+    ],
+    [
+      "Jinije Lai Maan Dam Dam, Nen Khanyo Thi Nihariyan",
+      "Rato Dinhan Roi, Ab Akhyun Maan Hariyan",
+      "Bajh Kare Banhia Te, Darshan Sei Dinda"
+    ],
+    [
+      "Athi Pahar Chit Mein, Yad Pavan Tha Jei",
+      "Sait Hik Na Visiran, Sajan Sant Sei",
+      "Munhije Sik Khe Samujhi, Rat Achi Shal Rahanda"
+    ],
+    [
+      "Teun Chave Maan Tinitan, Sir Saro Hi Ghoriya",
+      "Dard Samuro Dil Jo, Agriyan Tinije Oriyan",
+      "Hal Suni Hinia Jo, Hardam Hami Thinda"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 611,
+  "bhajanNumber": 611,
+  "pageNumber": 338,
+  "pageLabel": "338",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 338",
+  "updatedAt": "2026-12-21"
+}

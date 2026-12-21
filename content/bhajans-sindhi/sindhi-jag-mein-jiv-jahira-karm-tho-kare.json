@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-jag-mein-jiv-jahira-karm-tho-kare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jag-mein-jiv-jahira-karm-tho-kare",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "जण में जीवु जहिड़ा कर्म थो करे",
+  "romanTitle": "Jag Mein Jiv Jahira Karm Tho Kare",
+  "firstLine": "जण में जीवु जहिड़ा कर्म थो करे",
+  "heading": "।। रागु तिलंगु भजनु ।। 26 ।। 307 ।।",
+  "tek": [
+    "जण में जीवु जहिड़ा कर्म थो करे ।",
+    "भोगे तंहिंजे फल खे सोई रोए भावें रड़े"
+  ],
+  "romanTek": [
+    "Jag Mein Jiv Jahira Karm Tho Kare",
+    "Bhoge Tanhije Phal Khe Soi Roe Bhaven Rare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जणु कर्मनि जी खेती आहे, जो जा पोखे सो सा खाए",
+        "टारे कीनकी टरे ॥"
+      ],
+      "romanLines": [
+        "Jag Karman Ji Kheti Aahe, Jo Ja Pokhe So Saan Khae",
+        "Tare Kinki Tare"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कर्मनि सां हरि सृष्टि रचाई, भोगे जीवु कर्मु फलु भाई ।",
+        "कर्मनि सां जमे मरे"
+      ],
+      "romanLines": [
+        "Karman Saan Hari Srishti Rachai, Bhoge Jiv Karm Phal Bhai",
+        "Karman Saan Jame Mare"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पुण्यु कर्मु आड़े सुखदाई, पापु कर्मु आहे दुखदाई ।",
+        "दिसु तूं ध्यानु धरे"
+      ],
+      "romanLines": [
+        "Puny Karm Aahe Sukhdai, Paap Karm Aahe Dukhdai",
+        "Dis Tu Dhyan Dhare"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ कर्मु संगी आ सभजो, सत् कर्मनि सां हितु करि पंहिंजो।",
+        "जहिंसां बेड़ो तरे"
+      ],
+      "romanLines": [
+        "Teun Karm Sangi Aa Sabhjo, Sat Karman Saan Hit Kar Pahinjo",
+        "Janhinsan Bero Tare"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जण में जीवु जहिड़ा कर्म थो करे ।",
+      "भोगे तंहिंजे फल खे सोई रोए भावें रड़े"
+    ],
+    [
+      "जणु कर्मनि जी खेती आहे, जो जा पोखे सो सा खाए",
+      "टारे कीनकी टरे ॥"
+    ],
+    [
+      "कर्मनि सां हरि सृष्टि रचाई, भोगे जीवु कर्मु फलु भाई ।",
+      "कर्मनि सां जमे मरे"
+    ],
+    [
+      "पुण्यु कर्मु आड़े सुखदाई, पापु कर्मु आहे दुखदाई ।",
+      "दिसु तूं ध्यानु धरे"
+    ],
+    [
+      "टेऊँ कर्मु संगी आ सभजो, सत् कर्मनि सां हितु करि पंहिंजो।",
+      "जहिंसां बेड़ो तरे"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jag Mein Jiv Jahira Karm Tho Kare",
+      "Bhoge Tanhije Phal Khe Soi Roe Bhaven Rare"
+    ],
+    [
+      "Jag Karman Ji Kheti Aahe, Jo Ja Pokhe So Saan Khae",
+      "Tare Kinki Tare"
+    ],
+    [
+      "Karman Saan Hari Srishti Rachai, Bhoge Jiv Karm Phal Bhai",
+      "Karman Saan Jame Mare"
+    ],
+    [
+      "Puny Karm Aahe Sukhdai, Paap Karm Aahe Dukhdai",
+      "Dis Tu Dhyan Dhare"
+    ],
+    [
+      "Teun Karm Sangi Aa Sabhjo, Sat Karman Saan Hit Kar Pahinjo",
+      "Janhinsan Bero Tare"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 26,
+  "overallOrder": 307,
+  "bhajanNumber": 307,
+  "pageNumber": 173,
+  "pageLabel": "173",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 173",
+  "updatedAt": "2026-12-21"
+}

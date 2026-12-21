@@ -1,0 +1,117 @@
+{
+  "id": "sindhi-sant-samagam-sar-aa-jag-mein",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sant-samagam-sar-aa-jag-mein",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "संत समागमु सारू, आ जग में",
+  "romanTitle": "Sant Samagam Sar, Aa Jag Mein",
+  "firstLine": "संत समागमु सारू, आ जग में",
+  "heading": "।। रागु जोगु भजनु ।। 12 ।। 617 ।।",
+  "tek": [
+    "संत समागमु सारू, आ जग में,",
+    "संतनि तां बलिहारु वां मां"
+  ],
+  "romanTek": [
+    "Sant Samagam Sar, Aa Jag Mein,",
+    "Santan Taan Balihar Vanjan Maan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संतनि जे सूरत खे धारे प्रभू आयो आहि ।",
+        "जीवनि जे तारण लड़ हरि ही बेखु बणायो आहि",
+        "शुभु तिनिजो दीदार"
+      ],
+      "romanLines": [
+        "Santan Je Surat Khe Dhare Prabhu Ayo Aahi",
+        "Jivan Je Taran Lai Hari Hi Bekh Banayo Aahi",
+        "Shubh Tinijo Didar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अमरदेस में संत रहनि था जन्मु मरणु जिति नांहिं ।",
+        "ज्ञान तसख्रित ते आसणु तिनिजो सुखी रहनि मन मांहिं।",
+        "ज्ञान जो कनि प्रचारुू"
+      ],
+      "romanLines": [
+        "Amrades Mein Sant Rahan Tha Janm Maran Jit Nanhin",
+        "Gyaan Tarkharit Te Asan Tinijo Sukhi Rahan Man Manh",
+        "Gyaan Jo Kan Prachar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ शुभ कर्मनि सां थे प्रभू थो प्रसननु ।",
+        "प्रभूअ जे कृपा सां थे थो संतनि जो दर्शनु ।",
+        "संत मुक्ति जो द्वारू"
+      ],
+      "romanLines": [
+        "Kashth Tauom Shubh Karman Saan The Prabhu Tho Prasann",
+        "Prabhu Je Kripa Saan The Tho Santan Jo Darshan",
+        "Sant Mukti Jo Dvaru"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संत समागमु सारू, आ जग में,",
+      "संतनि तां बलिहारु वां मां"
+    ],
+    [
+      "संतनि जे सूरत खे धारे प्रभू आयो आहि ।",
+      "जीवनि जे तारण लड़ हरि ही बेखु बणायो आहि",
+      "शुभु तिनिजो दीदार"
+    ],
+    [
+      "अमरदेस में संत रहनि था जन्मु मरणु जिति नांहिं ।",
+      "ज्ञान तसख्रित ते आसणु तिनिजो सुखी रहनि मन मांहिं।",
+      "ज्ञान जो कनि प्रचारुू"
+    ],
+    [
+      "कहे टेऊँ शुभ कर्मनि सां थे प्रभू थो प्रसननु ।",
+      "प्रभूअ जे कृपा सां थे थो संतनि जो दर्शनु ।",
+      "संत मुक्ति जो द्वारू"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sant Samagam Sar, Aa Jag Mein,",
+      "Santan Taan Balihar Vanjan Maan"
+    ],
+    [
+      "Santan Je Surat Khe Dhare Prabhu Ayo Aahi",
+      "Jivan Je Taran Lai Hari Hi Bekh Banayo Aahi",
+      "Shubh Tinijo Didar"
+    ],
+    [
+      "Amrades Mein Sant Rahan Tha Janm Maran Jit Nanhin",
+      "Gyaan Tarkharit Te Asan Tinijo Sukhi Rahan Man Manh",
+      "Gyaan Jo Kan Prachar"
+    ],
+    [
+      "Kashth Tauom Shubh Karman Saan The Prabhu Tho Prasann",
+      "Prabhu Je Kripa Saan The Tho Santan Jo Darshan",
+      "Sant Mukti Jo Dvaru"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 12,
+  "overallOrder": 617,
+  "bhajanNumber": 617,
+  "pageNumber": 341,
+  "pageLabel": "341",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 341",
+  "updatedAt": "2026-12-21"
+}

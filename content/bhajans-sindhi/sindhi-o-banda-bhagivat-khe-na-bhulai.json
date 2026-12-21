@@ -1,0 +1,126 @@
+{
+  "id": "sindhi-o-banda-bhagivat-khe-na-bhulai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-o-banda-bhagivat-khe-na-bhulai",
+  "categoryId": "sindhi-raag-kalyaan",
+  "categoryName": "रागु कल्याणु",
+  "romanCategoryName": "Raag Kalyaan",
+  "title": "ओ बनन्दा भणिवत खे न भुलाइ",
+  "romanTitle": "O Banda Bhagivat Khe Na Bhulai",
+  "firstLine": "ओ बनन्दा भणिवत खे न भुलाइ",
+  "heading": "।। रागु कल्याणु भजनु ।। 9 ।। 427 ।।",
+  "tek": [
+    "ओ बनन्दा भणिवत खे न भुलाइ।",
+    "भोग रसनि में रीझी पंहिंजो, मानुषु तनु न रुलाइ"
+  ],
+  "romanTek": [
+    "O Banda Bhagivat Khe Na Bhulai",
+    "Bhog Rasan Mein Rijhi Pahijo, Manush Tan Na Rulai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मानुषु तनु चंदन सम जाणिजि, तंहिंमें आनन्द सुगन्धी माणिजि।",
+        "साड़े कीन वित्माइ"
+      ],
+      "romanLines": [
+        "Manush Tan Chandan Sam Janij, Tanhhime Anand Sugandhi Manij",
+        "Sare Kin Vinjai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "डक",
+        "मानुषु तनु स्वराजु पिराए, तंहिंमें वढु शुभ कर्म कमाए । प",
+        "ग़फ़िलत में न जंवाइ"
+      ],
+      "romanLines": [
+        "Dak Tan Svaraj Pirae, Tahtime Vadh Shubh Karm Kamae",
+        "Rafilat Mein Na Ganvai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मानुषु तनु हीरनि जी खाणी, तंहिंजो पूरो कदुरू सुनाणी ।",
+        "लेखे हरि जे लाइ 3"
+      ],
+      "romanLines": [
+        "Manush Tan Hiran Ji Khani, Tanhijo Puro Kadur Sunjani",
+        "Lekhe Hari Je Laai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ मानुषु तनु सुर चाहिनि, शास्तर भी जसु तंहिंजो जाइनि।",
+        "सो तूं सफलु बणाइ"
+      ],
+      "romanLines": [
+        "Teun Manush Tan Sur Chahin, Shastar Bhi Jas Tanhhijo Gain",
+        "So Tu Saphal Banai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "ओ बनन्दा भणिवत खे न भुलाइ।",
+      "भोग रसनि में रीझी पंहिंजो, मानुषु तनु न रुलाइ"
+    ],
+    [
+      "मानुषु तनु चंदन सम जाणिजि, तंहिंमें आनन्द सुगन्धी माणिजि।",
+      "साड़े कीन वित्माइ"
+    ],
+    [
+      "डक",
+      "मानुषु तनु स्वराजु पिराए, तंहिंमें वढु शुभ कर्म कमाए । प",
+      "ग़फ़िलत में न जंवाइ"
+    ],
+    [
+      "मानुषु तनु हीरनि जी खाणी, तंहिंजो पूरो कदुरू सुनाणी ।",
+      "लेखे हरि जे लाइ 3"
+    ],
+    [
+      "टेऊँ मानुषु तनु सुर चाहिनि, शास्तर भी जसु तंहिंजो जाइनि।",
+      "सो तूं सफलु बणाइ"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "O Banda Bhagivat Khe Na Bhulai",
+      "Bhog Rasan Mein Rijhi Pahijo, Manush Tan Na Rulai"
+    ],
+    [
+      "Manush Tan Chandan Sam Janij, Tanhhime Anand Sugandhi Manij",
+      "Sare Kin Vinjai"
+    ],
+    [
+      "Dak Tan Svaraj Pirae, Tahtime Vadh Shubh Karm Kamae",
+      "Rafilat Mein Na Ganvai"
+    ],
+    [
+      "Manush Tan Hiran Ji Khani, Tanhijo Puro Kadur Sunjani",
+      "Lekhe Hari Je Laai"
+    ],
+    [
+      "Teun Manush Tan Sur Chahin, Shastar Bhi Jas Tanhhijo Gain",
+      "So Tu Saphal Banai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kalyaan",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 9,
+  "overallOrder": 427,
+  "bhajanNumber": 427,
+  "pageNumber": 237,
+  "pageLabel": "237",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 237",
+  "updatedAt": "2026-12-21"
+}

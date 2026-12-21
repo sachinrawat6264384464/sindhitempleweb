@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-dukhan-je-poitan-sukhra-sigha-idi-sigha-idi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dukhan-je-poitan-sukhra-sigha-idi-sigha-idi",
+  "categoryId": "sindhi-raag-sorath",
+  "categoryName": "रागु सोरठि",
+  "romanCategoryName": "Raag Sorath",
+  "title": "दुखनि जे पोइतां सुखड़ा, सिघा ईंदइ सिघा ईदइ",
+  "romanTitle": "Dukhan Je Poitan Sukhra, Sigha Idi Sigha Idi",
+  "firstLine": "दुखनि जे पोइतां सुखड़ा, सिघा ईंदइ सिघा ईदइ",
+  "heading": "।। रागु सोरठि भजनु ।। 3 ।। 374 ।।",
+  "tek": [
+    "दुखनि जे पोइतां सुखड़ा, सिघा ईंदइ सिघा ईदइ।",
+    "अदा आराम जा दींहड़ा, सिघा ईद सिघा ईद"
+  ],
+  "romanTek": [
+    "Dukhan Je Poitan Sukhra, Sigha Idi Sigha Idi",
+    "Ada Aram Ja Dinhara, Sigha Idi Sigha Idi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "समुझु तूं सूर साजन जा, सचे सुख जो सनेहो आ",
+        "प्रियनि जे पार जा खतड़ा, सिघा ईद सिघा ईदड"
+      ],
+      "romanLines": [
+        "Samujh Tu Sur Sajan Ja, Sache Sukh Jo Saneho Aa",
+        "Priyan Je Par Ja Khatra, Sigha Idi Sigha Idi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "रखी दिलि में कद्हि कतिरो, कुसण वेले मतां कुरिकीं।",
+        "मथां महिबत संदा मींहड़ा, सिघा ईदडइ सिघा ईदड"
+      ],
+      "romanLines": [
+        "Rakhi Dil Mein Kad Katiro, Kusan Vele Matan Kuriki",
+        "Mathan Mahibat Sanda Minhara, Sigha Idi Sigha Idi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दुखनि में दढ़ दिजांड दिलि खे, दरी तूं दूरि ना भजिजांइ।",
+        "ततल दींह नेठि थी थधड़ा, सिघा ईदइ सिघा ईदड"
+      ],
+      "romanLines": [
+        "Dukhan Mein Dadh Dijani Dil Khe, Dari Tu Door Na Bhajijani",
+        "Tatal Dinh Neth Thi Thadhra, Sigha Idi Sigha Idi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सदा सिक में, सहिजि तूं सिर मथां सखित्यूं।",
+        "हली पाणहीं पिरीं तकिड़ा, सिघा ईदइ सिघा ईंदड़"
+      ],
+      "romanLines": [
+        "Kahe Teun Sada Sik Mein, Sahij Tu Sir Mathan Sakhityun",
+        "Hali Panhin Pirin Takira, Sigha Iddai Sigha Iddai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दुखनि जे पोइतां सुखड़ा, सिघा ईंदइ सिघा ईदइ।",
+      "अदा आराम जा दींहड़ा, सिघा ईद सिघा ईद"
+    ],
+    [
+      "समुझु तूं सूर साजन जा, सचे सुख जो सनेहो आ",
+      "प्रियनि जे पार जा खतड़ा, सिघा ईद सिघा ईदड"
+    ],
+    [
+      "रखी दिलि में कद्हि कतिरो, कुसण वेले मतां कुरिकीं।",
+      "मथां महिबत संदा मींहड़ा, सिघा ईदडइ सिघा ईदड"
+    ],
+    [
+      "दुखनि में दढ़ दिजांड दिलि खे, दरी तूं दूरि ना भजिजांइ।",
+      "ततल दींह नेठि थी थधड़ा, सिघा ईदइ सिघा ईदड"
+    ],
+    [
+      "कहे टेऊँ सदा सिक में, सहिजि तूं सिर मथां सखित्यूं।",
+      "हली पाणहीं पिरीं तकिड़ा, सिघा ईदइ सिघा ईंदड़"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dukhan Je Poitan Sukhra, Sigha Idi Sigha Idi",
+      "Ada Aram Ja Dinhara, Sigha Idi Sigha Idi"
+    ],
+    [
+      "Samujh Tu Sur Sajan Ja, Sache Sukh Jo Saneho Aa",
+      "Priyan Je Par Ja Khatra, Sigha Idi Sigha Idi"
+    ],
+    [
+      "Rakhi Dil Mein Kad Katiro, Kusan Vele Matan Kuriki",
+      "Mathan Mahibat Sanda Minhara, Sigha Idi Sigha Idi"
+    ],
+    [
+      "Dukhan Mein Dadh Dijani Dil Khe, Dari Tu Door Na Bhajijani",
+      "Tatal Dinh Neth Thi Thadhra, Sigha Idi Sigha Idi"
+    ],
+    [
+      "Kahe Teun Sada Sik Mein, Sahij Tu Sir Mathan Sakhityun",
+      "Hali Panhin Pirin Takira, Sigha Iddai Sigha Iddai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-sorath",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 374,
+  "bhajanNumber": 374,
+  "pageNumber": 208,
+  "pageLabel": "208",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 208",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-seva-saan-man-laai-tu-char-padarth-paai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-seva-saan-man-laai-tu-char-padarth-paai",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "सेवा सां मनु लाइ, तूं चारि पदार्थ पाइ",
+  "romanTitle": "Seva Saan Man Laai, Tu Char Padarth Paai",
+  "firstLine": "सेवा सां मनु लाइ, तूं चारि पदार्थ पाइ",
+  "heading": "।। रागु पीलो भजनु ।। 17 ।। 577 ।।",
+  "tek": [
+    "सेवा सां मनु लाइ, तूं चारि पदार्थ पाइ"
+  ],
+  "romanTek": [
+    "Seva Saan Man Laai, Tu Char Padarth Paai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संत गुरनि जी सेवा करि तूं, सेवा सां मलु मन जी हरि तूं,",
+        "ही हृदो साफु बणाइ ॥"
+      ],
+      "romanLines": [
+        "Sant Guran Ji Seva Kar Tu, Seva Saan Mal Man Ji Hari Tu,",
+        "Hi Hrido Saph Banai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दीन ग़रीब अनाथनि जी तूं, मिसिकीननि मुहिताजनि जी तूं,",
+        "नितु सिक सां सेव कमाइ"
+      ],
+      "romanLines": [
+        "Din Raghrib Anathan Ji Tu, Misikinan Muhitajan Ji Tu,",
+        "Nit Sik Saan Sev Kamai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दरि पेही जो अचे प्राणी, साहिब जी सा सूरत ज़ाणी,",
+        "तूं तंहिंखे सुखु पहुचाइ"
+      ],
+      "romanLines": [
+        "Dar Pehi Jo Ache Prani, Sahib Ji Saan Surat Jaani,",
+        "Tu Tanhikhe Sukh Pahuchai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सेवा में सुखु आहि समायलु, टेऊँ दे श्रद्धा सां सभु फलु,",
+        "सा सेवा कीन भुलाइ"
+      ],
+      "romanLines": [
+        "Seva Mein Sukh Aahi Samayal, Teun De Shraddha Saan Sab Phal,",
+        "Saan Seva Kin Bhulai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सेवा सां मनु लाइ, तूं चारि पदार्थ पाइ"
+    ],
+    [
+      "संत गुरनि जी सेवा करि तूं, सेवा सां मलु मन जी हरि तूं,",
+      "ही हृदो साफु बणाइ ॥"
+    ],
+    [
+      "दीन ग़रीब अनाथनि जी तूं, मिसिकीननि मुहिताजनि जी तूं,",
+      "नितु सिक सां सेव कमाइ"
+    ],
+    [
+      "दरि पेही जो अचे प्राणी, साहिब जी सा सूरत ज़ाणी,",
+      "तूं तंहिंखे सुखु पहुचाइ"
+    ],
+    [
+      "सेवा में सुखु आहि समायलु, टेऊँ दे श्रद्धा सां सभु फलु,",
+      "सा सेवा कीन भुलाइ"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Seva Saan Man Laai, Tu Char Padarth Paai"
+    ],
+    [
+      "Sant Guran Ji Seva Kar Tu, Seva Saan Mal Man Ji Hari Tu,",
+      "Hi Hrido Saph Banai"
+    ],
+    [
+      "Din Raghrib Anathan Ji Tu, Misikinan Muhitajan Ji Tu,",
+      "Nit Sik Saan Sev Kamai"
+    ],
+    [
+      "Dar Pehi Jo Ache Prani, Sahib Ji Saan Surat Jaani,",
+      "Tu Tanhikhe Sukh Pahuchai"
+    ],
+    [
+      "Seva Mein Sukh Aahi Samayal, Teun De Shraddha Saan Sab Phal,",
+      "Saan Seva Kin Bhulai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 17,
+  "overallOrder": 577,
+  "bhajanNumber": 577,
+  "pageNumber": 318,
+  "pageLabel": "318",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 318",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-saan-suhini-siyani-kayo-janhin-sanng-ta-sunjjhani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-saan-suhini-siyani-kayo-janhin-sanng-ta-sunjjhani",
+  "categoryId": "sindhi-raag-khambhaat",
+  "categoryName": "रागु खंभातु",
+  "romanCategoryName": "Raag Khambhaat",
+  "title": "सा सुहिणी सियाणी, कयो जंहिं संडु त सुन्ाणी",
+  "romanTitle": "Saan Suhini Siyani, Kayo Janhin Sanng Ta Sunjjhani",
+  "firstLine": "सा सुहिणी सियाणी, कयो जंहिं संडु त सुन्ाणी",
+  "heading": "।। रागु खंभातु भजनु ।। 3 ।। 384 ।।",
+  "tek": [
+    "सा सुहिणी सियाणी, कयो जंहिं संडु त सुन्ाणी"
+  ],
+  "romanTek": [
+    "Saan Suhini Siyani, Kayo Janhin Sanng Ta Sunjjhani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "साहड़ जंहिंखे सुरिकी दीती,लोक कनूं तंहिं लिकि छिपि पीती।",
+        "साह कनूं वलि सोघी कीती, नींहं कई निमाणी"
+      ],
+      "romanLines": [
+        "Sahar Janhikhe Suriki Ditilok Kanun Tahin Lik Chhip Piti",
+        "Sah Kanun Val Soghi Kiti, Ninh Kai Nimani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "घड़ो खणी जा घिड़ी हमेशा, तुरहो तुंबो हो ना तंहिंसां ।",
+        "मिलंदी हुई हरि रोज़ मेहर सां, पारि तरी पाणी"
+      ],
+      "romanLines": [
+        "Gharo Khani Ja Ghiri Hamesha, Turho Tumbo Ho Na Tanhinsan",
+        "Milandi Hui Hari Roz Mehar Saan, Paar Tari Pani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दोज़ख बिहिश्त दी आश न करंदी,गिला जीबत भरि ना दरंदी।",
+        "दम ते कदमु हरिदमु धरदी, अरिशि थे उदाणी"
+      ],
+      "romanLines": [
+        "Dozakh Bihisht Di Ash Na Karandigila Gibat Bhar Na Darandi",
+        "Dam Te Kadam Hardam Dharandi, Arish The Udani"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ: धनु सुहिणी साई, मेहर सां जंहिं निरिति मिलाई ।",
+        "साहड़ में जंहिं सुरिति समाई, मौज तंहीं माणी"
+      ],
+      "romanLines": [
+        "Kahe Teun Dhan Suhini Sai, Mehar Saan Janhtin Nirit Milai",
+        "Sahar Mein Janhin Surti Samai, Mauj Tanhin Mani"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सा सुहिणी सियाणी, कयो जंहिं संडु त सुन्ाणी"
+    ],
+    [
+      "साहड़ जंहिंखे सुरिकी दीती,लोक कनूं तंहिं लिकि छिपि पीती।",
+      "साह कनूं वलि सोघी कीती, नींहं कई निमाणी"
+    ],
+    [
+      "घड़ो खणी जा घिड़ी हमेशा, तुरहो तुंबो हो ना तंहिंसां ।",
+      "मिलंदी हुई हरि रोज़ मेहर सां, पारि तरी पाणी"
+    ],
+    [
+      "दोज़ख बिहिश्त दी आश न करंदी,गिला जीबत भरि ना दरंदी।",
+      "दम ते कदमु हरिदमु धरदी, अरिशि थे उदाणी"
+    ],
+    [
+      "कहे टेऊँ: धनु सुहिणी साई, मेहर सां जंहिं निरिति मिलाई ।",
+      "साहड़ में जंहिं सुरिति समाई, मौज तंहीं माणी"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saan Suhini Siyani, Kayo Janhin Sanng Ta Sunjjhani"
+    ],
+    [
+      "Sahar Janhikhe Suriki Ditilok Kanun Tahin Lik Chhip Piti",
+      "Sah Kanun Val Soghi Kiti, Ninh Kai Nimani"
+    ],
+    [
+      "Gharo Khani Ja Ghiri Hamesha, Turho Tumbo Ho Na Tanhinsan",
+      "Milandi Hui Hari Roz Mehar Saan, Paar Tari Pani"
+    ],
+    [
+      "Dozakh Bihisht Di Ash Na Karandigila Gibat Bhar Na Darandi",
+      "Dam Te Kadam Hardam Dharandi, Arish The Udani"
+    ],
+    [
+      "Kahe Teun Dhan Suhini Sai, Mehar Saan Janhtin Nirit Milai",
+      "Sahar Mein Janhin Surti Samai, Mauj Tanhin Mani"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-khambhaat",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 384,
+  "bhajanNumber": 384,
+  "pageNumber": 213,
+  "pageLabel": "213",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 213",
+  "updatedAt": "2026-12-21"
+}

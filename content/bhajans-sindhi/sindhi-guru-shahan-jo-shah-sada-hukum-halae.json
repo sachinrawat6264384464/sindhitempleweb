@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-guru-shahan-jo-shah-sada-hukum-halae",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-guru-shahan-jo-shah-sada-hukum-halae",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "गुरू शाहनि जो शाहु सदा हुकुमु हलाए",
+  "romanTitle": "Guru Shahan Jo Shah Sada Hukum Halae",
+  "firstLine": "गुरू शाहनि जो शाहु सदा हुकुमु हलाए",
+  "heading": "।। रागु जोगु भजनु ।। 3 ।। 608 ।।",
+  "tek": [
+    "गुरू शाहनि जो शाहु सदा हुकुमु हलाए ।",
+    "गुझी ज़ाल्हि संदो भेदु, सचो साफु सुणाए"
+  ],
+  "romanTek": [
+    "Guru Shahan Jo Shah Sada Hukum Halae",
+    "Gujhi Gharalh Sando Bhed, Sacho Saph Sunae"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सजो जगतु रचे पाण, अजबु ख्रेल खिलाए",
+        "रही ख़ालिकु अन्दरि ख़लक, वेठो मौज मचाए"
+      ],
+      "romanLines": [
+        "Sajo Jaghat Rache Paan, Ajab Khel Khilae",
+        "Rahi Khalik Andar Khalak, Vetho Moj Machae"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "धरे जनमु जग़त काणि, वदो जोगु कमाए ।",
+        "वठी जाण लहे पाणु, अमरु पाठु पढ़ाए"
+      ],
+      "romanLines": [
+        "Dhare Janam Jagat Kan, Vado Jog Kamae",
+        "Varthi Jan Lahe Paan, Amar Path Parhae"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "करे बसंत जिअं बहार, अंगें अतुर लगाए ।",
+        "कटे कालु करे लालु, जनमु मरणु मिटाए"
+      ],
+      "romanLines": [
+        "Kare Basant Jiyan Bahar, Ange Atur Lagae",
+        "Kate Kaal Kare Lal, Janam Maran Mitaye"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ टेई लोक, जुगति साणु जजाए ।",
+        "दई शब्द संदी राह, अगम देखि रसाए"
+      ],
+      "romanLines": [
+        "Kahe Teun Tei Lok, Jugat Saan Jaghae",
+        "Dai Shabd Sandi Rah, Agam Des Rasae"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "गुरू शाहनि जो शाहु सदा हुकुमु हलाए ।",
+      "गुझी ज़ाल्हि संदो भेदु, सचो साफु सुणाए"
+    ],
+    [
+      "सजो जगतु रचे पाण, अजबु ख्रेल खिलाए",
+      "रही ख़ालिकु अन्दरि ख़लक, वेठो मौज मचाए"
+    ],
+    [
+      "धरे जनमु जग़त काणि, वदो जोगु कमाए ।",
+      "वठी जाण लहे पाणु, अमरु पाठु पढ़ाए"
+    ],
+    [
+      "करे बसंत जिअं बहार, अंगें अतुर लगाए ।",
+      "कटे कालु करे लालु, जनमु मरणु मिटाए"
+    ],
+    [
+      "कहे टेऊँ टेई लोक, जुगति साणु जजाए ।",
+      "दई शब्द संदी राह, अगम देखि रसाए"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Guru Shahan Jo Shah Sada Hukum Halae",
+      "Gujhi Gharalh Sando Bhed, Sacho Saph Sunae"
+    ],
+    [
+      "Sajo Jaghat Rache Paan, Ajab Khel Khilae",
+      "Rahi Khalik Andar Khalak, Vetho Moj Machae"
+    ],
+    [
+      "Dhare Janam Jagat Kan, Vado Jog Kamae",
+      "Varthi Jan Lahe Paan, Amar Path Parhae"
+    ],
+    [
+      "Kare Basant Jiyan Bahar, Ange Atur Lagae",
+      "Kate Kaal Kare Lal, Janam Maran Mitaye"
+    ],
+    [
+      "Kahe Teun Tei Lok, Jugat Saan Jaghae",
+      "Dai Shabd Sandi Rah, Agam Des Rasae"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 608,
+  "bhajanNumber": 608,
+  "pageNumber": 336,
+  "pageLabel": "336",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 336",
+  "updatedAt": "2026-12-21"
+}

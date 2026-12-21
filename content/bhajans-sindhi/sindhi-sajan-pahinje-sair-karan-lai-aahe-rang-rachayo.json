@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-sajan-pahinje-sair-karan-lai-aahe-rang-rachayo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sajan-pahinje-sair-karan-lai-aahe-rang-rachayo",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "साजन पंहिंजे सैर करण लड़, आहे रंगु रचायो",
+  "romanTitle": "Sajan Pahinje Sair Karan Lai, Aahe Rang Rachayo",
+  "firstLine": "साजन पंहिंजे सैर करण लड़, आहे रंगु रचायो",
+  "heading": "।। रागु कोह्यारी भजनु ।। 10 ।। 363 ।।",
+  "tek": [
+    "साजन पंहिंजे सैर करण लड़, आहे रंगु रचायो ।",
+    "बाणु बणायो"
+  ],
+  "romanTek": [
+    "Sajan Pahinje Sair Karan Lai, Aahe Rang Rachayo",
+    "Bag Banayo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "खालिक खे थी खुवाश खलिक जी, खलिके खेलु रिब्रलायो।",
+        "पाणु छिपायो"
+      ],
+      "romanLines": [
+        "Khalik Khe Thi Khuvash Khalik Ji, Khalike Khel Khilayo",
+        "Paan Chhipayo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "डक",
+        "बाज़ीगर जिअं बाज़ी लाए, पुतिल्युनि नाचु नचायो ।",
+        "रूह रिझायो"
+      ],
+      "romanLines": [
+        "Dak Jiyan Bazi Lae, Putilyun Nach Nachayo",
+        "Ruh Rijhayo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पाणही स्वामी सेवकु थियड़ो, पाणही पाणु लखायो",
+        "भरमु भुलायो"
+      ],
+      "romanLines": [
+        "Panhi Svami Sevak Thiyro, Panhi Paan Lakhayo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुरु कृपा सां मूं, सभ घटि दर्शनु पायो ।",
+        "दर्द मिटायो"
+      ],
+      "romanLines": [
+        "Kahe Teun Guru Kripaa Saan Mun, Sabh Ghati Darshanu Paayo.",
+        "Dard Mitaayo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साजन पंहिंजे सैर करण लड़, आहे रंगु रचायो ।",
+      "बाणु बणायो"
+    ],
+    [
+      "खालिक खे थी खुवाश खलिक जी, खलिके खेलु रिब्रलायो।",
+      "पाणु छिपायो"
+    ],
+    [
+      "डक",
+      "बाज़ीगर जिअं बाज़ी लाए, पुतिल्युनि नाचु नचायो ।",
+      "रूह रिझायो"
+    ],
+    [
+      "पाणही स्वामी सेवकु थियड़ो, पाणही पाणु लखायो",
+      "भरमु भुलायो"
+    ],
+    [
+      "कहे टेऊँ गुरु कृपा सां मूं, सभ घटि दर्शनु पायो ।",
+      "दर्द मिटायो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sajan Pahinje Sair Karan Lai, Aahe Rang Rachayo",
+      "Bag Banayo"
+    ],
+    [
+      "Khalik Khe Thi Khuvash Khalik Ji, Khalike Khel Khilayo",
+      "Paan Chhipayo"
+    ],
+    [
+      "Dak Jiyan Bazi Lae, Putilyun Nach Nachayo",
+      "Ruh Rijhayo"
+    ],
+    [
+      "Panhi Svami Sevak Thiyro, Panhi Paan Lakhayo"
+    ],
+    [
+      "Kahe Teun Guru Kripaa Saan Mun, Sabh Ghati Darshanu Paayo.",
+      "Dard Mitaayo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 363,
+  "bhajanNumber": 363,
+  "pageNumber": 203,
+  "pageLabel": "203",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 203",
+  "updatedAt": "2026-12-21"
+}

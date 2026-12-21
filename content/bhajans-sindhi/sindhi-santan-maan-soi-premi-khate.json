@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-santan-maan-soi-premi-khate",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santan-maan-soi-premi-khate",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "संतनि मां सोई प्रेमी खटे",
+  "romanTitle": "Santan Maan Soi Premi Khate",
+  "firstLine": "संतनि मां सोई प्रेमी खटे",
+  "heading": "।। रागु तिलंगु भजनु ।। 25 ।। 306 ।।",
+  "tek": [
+    "संतनि मां सोई प्रेमी खटे।",
+    "जो तन मन जो मानु मिटाए सिरु संतनि में सटे"
+  ],
+  "romanTek": [
+    "Santan Maan Soi Premi Khate",
+    "Jo Tan Man Jo Man Mitaye Sir Santan Mein Sate"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कुल कुटम्ब जो मोह हटाए, श्रद्धा सां नितु टहिल कमाए।",
+        "दुख दिसी ना हटे"
+      ],
+      "romanLines": [
+        "Kul Kutamb Jo Moh Hatae, Shraddha Saan Nit Tahil Kamae",
+        "Dukh Disi Na Hate"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पाणु लखाए कदर्हि न पंहिंजो, अवणुणु कीन दिसे बे कंहिंजो।",
+        "पाड़ पाप जी पटे"
+      ],
+      "romanLines": [
+        "Paan Lakhae Kadhat Na Pahijo, Avgun Kin Dise Be Kanhinjo",
+        "Par Paap Ji Pate"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "फुरिना मन जा सभई घटाए, कथा कीर्तन सां लिंव लाए।",
+        "राम नाम खे रटे"
+      ],
+      "romanLines": [
+        "Phurina Man Ja Sabhi Ghatae, Katha Kirtan Saan Limb Lae",
+        "Ram Naam Khe Rate"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जो प्रीती पाए, आख्व्रिरि ताई तोड़ि निभाए।",
+        "मुंहड़ो कदहि न मटे"
+      ],
+      "romanLines": [
+        "Kahe Teun Jo Priti Paaye, Akhir Tai Tor Nibhae",
+        "Munharo Kad Na Mate"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संतनि मां सोई प्रेमी खटे।",
+      "जो तन मन जो मानु मिटाए सिरु संतनि में सटे"
+    ],
+    [
+      "कुल कुटम्ब जो मोह हटाए, श्रद्धा सां नितु टहिल कमाए।",
+      "दुख दिसी ना हटे"
+    ],
+    [
+      "पाणु लखाए कदर्हि न पंहिंजो, अवणुणु कीन दिसे बे कंहिंजो।",
+      "पाड़ पाप जी पटे"
+    ],
+    [
+      "फुरिना मन जा सभई घटाए, कथा कीर्तन सां लिंव लाए।",
+      "राम नाम खे रटे"
+    ],
+    [
+      "कहे टेऊँ जो प्रीती पाए, आख्व्रिरि ताई तोड़ि निभाए।",
+      "मुंहड़ो कदहि न मटे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santan Maan Soi Premi Khate",
+      "Jo Tan Man Jo Man Mitaye Sir Santan Mein Sate"
+    ],
+    [
+      "Kul Kutamb Jo Moh Hatae, Shraddha Saan Nit Tahil Kamae",
+      "Dukh Disi Na Hate"
+    ],
+    [
+      "Paan Lakhae Kadhat Na Pahijo, Avgun Kin Dise Be Kanhinjo",
+      "Par Paap Ji Pate"
+    ],
+    [
+      "Phurina Man Ja Sabhi Ghatae, Katha Kirtan Saan Limb Lae",
+      "Ram Naam Khe Rate"
+    ],
+    [
+      "Kahe Teun Jo Priti Paaye, Akhir Tai Tor Nibhae",
+      "Munharo Kad Na Mate"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 25,
+  "overallOrder": 306,
+  "bhajanNumber": 306,
+  "pageNumber": 173,
+  "pageLabel": "173",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 173",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-thi-satgur-maan-svali",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-thi-satgur-maan-svali",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "थी सत्गुर मां स्वाली",
+  "romanTitle": "Thi Satgur Maan Svali",
+  "firstLine": "थी सत्गुर मां स्वाली",
+  "heading": "।। रागु पहाड़ी भजनु ।। 28 ।। 473 ।।",
+  "tek": [
+    "थी सत्गुर मां स्वाली ।",
+    "दर तुंहिंजे ते आयुसि, छदि मूंखे ना खाली"
+  ],
+  "romanTek": [
+    "Thi Satgur Maan Svali",
+    "Dar Tuhinje Te Ayus, Chhad Munkhe Na Khali"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हिकु दानु इहो चाहियां ।",
+        "रही संतनि जे संग में, गुण जोबिन्द जा जायां"
+      ],
+      "romanLines": [
+        "Hik Dan Iho Chahiyan",
+        "Rahi Santan Je Sang Mein, Gun Gobind Ja Gayan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बियो सत्युर दे सुमती ।",
+        "रखु शरनि सदा पंहिंजे,कटि कुबिध्या ऐं कुमती"
+      ],
+      "romanLines": [
+        "Biyo Satgur De Sumti",
+        "Rakh Sharan Sada Pahinje,Kat Kubidhya Ain Kumti"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "टियों शुभ जुण जी रासी ।",
+        "ऐं ज्ञानु सचो देई, कटि कर्मनि जी फासी"
+      ],
+      "romanLines": [
+        "Tiyon Shubh Gun Ji Rasi",
+        "Ain Gyaan Sacho Dei, Kat Karman Ji Phasi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "चोथों हरि दर्शन आशा ।",
+        "कहे टेऊँ मनि आहे, करि पूरी सा प्यासा"
+      ],
+      "romanLines": [
+        "Chothon Hari Darshan Asha",
+        "Kahe Teun Man Aahe, Kar Puri Saan Pyasa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "थी सत्गुर मां स्वाली ।",
+      "दर तुंहिंजे ते आयुसि, छदि मूंखे ना खाली"
+    ],
+    [
+      "हिकु दानु इहो चाहियां ।",
+      "रही संतनि जे संग में, गुण जोबिन्द जा जायां"
+    ],
+    [
+      "बियो सत्युर दे सुमती ।",
+      "रखु शरनि सदा पंहिंजे,कटि कुबिध्या ऐं कुमती"
+    ],
+    [
+      "टियों शुभ जुण जी रासी ।",
+      "ऐं ज्ञानु सचो देई, कटि कर्मनि जी फासी"
+    ],
+    [
+      "चोथों हरि दर्शन आशा ।",
+      "कहे टेऊँ मनि आहे, करि पूरी सा प्यासा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Thi Satgur Maan Svali",
+      "Dar Tuhinje Te Ayus, Chhad Munkhe Na Khali"
+    ],
+    [
+      "Hik Dan Iho Chahiyan",
+      "Rahi Santan Je Sang Mein, Gun Gobind Ja Gayan"
+    ],
+    [
+      "Biyo Satgur De Sumti",
+      "Rakh Sharan Sada Pahinje,Kat Kubidhya Ain Kumti"
+    ],
+    [
+      "Tiyon Shubh Gun Ji Rasi",
+      "Ain Gyaan Sacho Dei, Kat Karman Ji Phasi"
+    ],
+    [
+      "Chothon Hari Darshan Asha",
+      "Kahe Teun Man Aahe, Kar Puri Saan Pyasa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 28,
+  "overallOrder": 473,
+  "bhajanNumber": 473,
+  "pageNumber": 262,
+  "pageLabel": "262",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 262",
+  "updatedAt": "2026-12-21"
+}

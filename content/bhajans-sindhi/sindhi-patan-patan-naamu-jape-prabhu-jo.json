@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-patan-patan-naamu-jape-prabhu-jo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-patan-patan-naamu-jape-prabhu-jo",
+  "categoryId": "sindhi-raag-dhanaashri",
+  "categoryName": "रागु धनाश्री",
+  "romanCategoryName": "Raag Dhanaashri",
+  "title": "पतन पतन नामु जपे प्रभूअ जो",
+  "romanTitle": "Patan Patan Naamu Jape Prabhu Jo",
+  "firstLine": "पतन पतन नामु जपे प्रभूअ जो",
+  "heading": "।। रागु धनाश्री भजनु ।। 8 ।। 134 ।।",
+  "tek": [
+    "पतन पतन नामु जपे प्रभूअ जो,",
+    "मानुष देही सफ़ली करि तूं"
+  ],
+  "romanTek": [
+    "Patan Patan Naamu Jape Prabhu Jo,",
+    "Maanush Dehi Safli Kari Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सिक समुझ विश्वासु वधाए, हिरिदे में वैरागु वसाए,",
+        "जुरमुख वब्नु सत्युर जे दरि तूं"
+      ],
+      "romanLines": [
+        "Sik Teun Jag Bandhan Tore, Gur Mantar Mein Man Khe Jore,",
+        "Gharij Adi Aatam Ghar Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जूठी प्रीति जगत जी जाणिजि, संतनि जे संग में सुखु माणिजि,",
+        "छदे कुटम्ब कूड़े जी भरि तूं"
+      ],
+      "romanLines": [
+        "Juthi Katan Ji Kar Tu Hardam,",
+        "Muhibat Makiri Mor Sakhi Ri"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्गुर सां तूं प्रीती पाइजि, नातो तंहिंसां तोड़ि निभाइजि,",
+        "पेरुू न पोइते प्यारा धरि तूं"
+      ],
+      "romanLines": [
+        "Satgur Munan Mein Pal Pal Paaye,",
+        "Dadhi Badh Tu Dor Sakhi Ri"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जग बंधन टोड़े, गुर मन्तर में मन खे जोड़े,",
+        "घारिजि आदी आतम घरि तूं"
+      ],
+      "romanLines": [
+        "Kahe Pahar Atan Vehi,",
+        "Chit Saan Charikho Chor Sakhi Ri"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पतन पतन नामु जपे प्रभूअ जो,",
+      "मानुष देही सफ़ली करि तूं"
+    ],
+    [
+      "सिक समुझ विश्वासु वधाए, हिरिदे में वैरागु वसाए,",
+      "जुरमुख वब्नु सत्युर जे दरि तूं"
+    ],
+    [
+      "जूठी प्रीति जगत जी जाणिजि, संतनि जे संग में सुखु माणिजि,",
+      "छदे कुटम्ब कूड़े जी भरि तूं"
+    ],
+    [
+      "सत्गुर सां तूं प्रीती पाइजि, नातो तंहिंसां तोड़ि निभाइजि,",
+      "पेरुू न पोइते प्यारा धरि तूं"
+    ],
+    [
+      "कहे टेऊँ जग बंधन टोड़े, गुर मन्तर में मन खे जोड़े,",
+      "घारिजि आदी आतम घरि तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Patan Patan Naamu Jape Prabhu Jo,",
+      "Maanush Dehi Safli Kari Tu"
+    ],
+    [
+      "Sik Teun Jag Bandhan Tore, Gur Mantar Mein Man Khe Jore,",
+      "Gharij Adi Aatam Ghar Tu"
+    ],
+    [
+      "Juthi Katan Ji Kar Tu Hardam,",
+      "Muhibat Makiri Mor Sakhi Ri"
+    ],
+    [
+      "Satgur Munan Mein Pal Pal Paaye,",
+      "Dadhi Badh Tu Dor Sakhi Ri"
+    ],
+    [
+      "Kahe Pahar Atan Vehi,",
+      "Chit Saan Charikho Chor Sakhi Ri"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-dhanaashri",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 8,
+  "overallOrder": 134,
+  "bhajanNumber": 134,
+  "pageNumber": 74,
+  "pageLabel": "74",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 74",
+  "updatedAt": "2026-12-21"
+}

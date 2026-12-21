@@ -1,0 +1,86 @@
+{
+  "id": "sindhi-naanhin-khe-je-pain-chahin-sahijani-sakhityun-sur-ada",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-naanhin-khe-je-pain-chahin-sahijani-sakhityun-sur-ada",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "नांहिं सुखेलो मुहिबत मार्ु, पुरिझी पेरु त पाइ बन्दा",
+  "romanTitle": "Naanhin Khe Je Pain Chahin Sahijani Sakhityun Sur Ada",
+  "firstLine": "नांहिं सुखेलो मुहिबत मार्ु, पुरिझी पेरु त पाइ बन्दा",
+  "heading": "।। रागु भैरवी भजनु ।। 13 ।। 158 ।।",
+  "tek": [
+    "नांहिं सुखेलो मुहिबत मार्ु, पुरिझी पेरु त पाइ बन्दा"
+  ],
+  "romanTek": [
+    "Naanhin Khe Je Pain Chahin Sahijani Sakhityun Sur Ada"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "वाट कठिनु आ प्रेम पंथ जी, नां कायर जी जाइ बंदा।",
+        "हिन मार्ग में जीअरे मरिणो, करिणो सीसु फ़िदाइ बंदा॥"
+      ],
+      "romanLines": [
+        "Vaat Kuharo Vadho Van Khe Jie Kare Chakchur Ada",
+        "Tien Sajan Ja Sur Sahare Paka Pachaij Pur Ada"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पहिले नींहुं लग़ाइजि समुझी, पोइ न तूं पछुताइ बन्दा।",
+        "नींहू लगाइणु तोड़ि निभाइणु,वीरनि जो कमु आहि बन्दा 2",
+        "राह इश्क में रत जूं नंदियूं, समुझी विख त वधाइ बन्दा ।",
+        "टेऊँ जे थी प्यास पसण जी, तां सिर सांगो लाहि बन्दा"
+      ],
+      "romanLines": [
+        "Pahile Gulan Jo Koi Paaye Koi Vasae Dhur Ada",
+        "Hal Binhin Mein Rah Hik Jahiro Vir Na Banj Vahilur Ada"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "नांहिं सुखेलो मुहिबत मार्ु, पुरिझी पेरु त पाइ बन्दा"
+    ],
+    [
+      "वाट कठिनु आ प्रेम पंथ जी, नां कायर जी जाइ बंदा।",
+      "हिन मार्ग में जीअरे मरिणो, करिणो सीसु फ़िदाइ बंदा॥"
+    ],
+    [
+      "पहिले नींहुं लग़ाइजि समुझी, पोइ न तूं पछुताइ बन्दा।",
+      "नींहू लगाइणु तोड़ि निभाइणु,वीरनि जो कमु आहि बन्दा 2",
+      "राह इश्क में रत जूं नंदियूं, समुझी विख त वधाइ बन्दा ।",
+      "टेऊँ जे थी प्यास पसण जी, तां सिर सांगो लाहि बन्दा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Naanhin Khe Je Pain Chahin Sahijani Sakhityun Sur Ada"
+    ],
+    [
+      "Vaat Kuharo Vadho Van Khe Jie Kare Chakchur Ada",
+      "Tien Sajan Ja Sur Sahare Paka Pachaij Pur Ada"
+    ],
+    [
+      "Pahile Gulan Jo Koi Paaye Koi Vasae Dhur Ada",
+      "Hal Binhin Mein Rah Hik Jahiro Vir Na Banj Vahilur Ada"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 13,
+  "overallOrder": 158,
+  "bhajanNumber": 158,
+  "pageNumber": 88,
+  "pageLabel": "88",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 88",
+  "updatedAt": "2026-12-21"
+}

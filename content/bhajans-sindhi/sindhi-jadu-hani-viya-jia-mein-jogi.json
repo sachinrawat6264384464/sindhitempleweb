@@ -1,0 +1,95 @@
+{
+  "id": "sindhi-jadu-hani-viya-jia-mein-jogi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jadu-hani-viya-jia-mein-jogi",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "जादू हणी विया जीअ में जोणी",
+  "romanTitle": "Jadu Hani Viya Jia Mein Jogi",
+  "firstLine": "जादू हणी विया जीअ में जोणी",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 26 ।। 558 ।।",
+  "tek": [
+    "जादू हणी विया जीअ में जोणी,",
+    "लूंअ लूंअ तिनिखे सारे अमां"
+  ],
+  "romanTek": [
+    "Jadu Hani Viya Jia Mein Jogi,",
+    "Luna Luna Tinikhe Sare Aman"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "बाझ करे बान्हीअ ते वियड़ा, प्रेम पियालो पियारे अमां ॥",
+        "चंगु चोरे चितु चरियो करे विया, मेख मुहिबत जी मारे अमां"
+      ],
+      "romanLines": [
+        "Bajh Kare Banhia Te Viyra, Prem Piyalo Piyare Aman"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पति पति पंध पुछां मां तिनिजा, दे दसु विया कंहिं पाड़े अमां"
+      ],
+      "romanLines": [
+        "Pati Chore Chit Chariyo Kare Viya, Mekh Muhibat Ji Mare Aman"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे ठेऊँ से जोगी वियड़ा, मुअल दिलि त जियारे अमां"
+      ],
+      "romanLines": [
+        "Kahe Pal Pandh Puchhan Maan Tinija, De Das Viya Kanh Pare Aman"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जादू हणी विया जीअ में जोणी,",
+      "लूंअ लूंअ तिनिखे सारे अमां"
+    ],
+    [
+      "बाझ करे बान्हीअ ते वियड़ा, प्रेम पियालो पियारे अमां ॥",
+      "चंगु चोरे चितु चरियो करे विया, मेख मुहिबत जी मारे अमां"
+    ],
+    [
+      "पति पति पंध पुछां मां तिनिजा, दे दसु विया कंहिं पाड़े अमां"
+    ],
+    [
+      "कहे ठेऊँ से जोगी वियड़ा, मुअल दिलि त जियारे अमां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jadu Hani Viya Jia Mein Jogi,",
+      "Luna Luna Tinikhe Sare Aman"
+    ],
+    [
+      "Bajh Kare Banhia Te Viyra, Prem Piyalo Piyare Aman"
+    ],
+    [
+      "Pati Chore Chit Chariyo Kare Viya, Mekh Muhibat Ji Mare Aman"
+    ],
+    [
+      "Kahe Pal Pandh Puchhan Maan Tinija, De Das Viya Kanh Pare Aman"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 26,
+  "overallOrder": 558,
+  "bhajanNumber": 558,
+  "pageNumber": 308,
+  "pageLabel": "308",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 308",
+  "updatedAt": "2026-12-21"
+}

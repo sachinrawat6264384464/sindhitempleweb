@@ -1,0 +1,138 @@
+{
+  "id": "sindhi-vanmaan-santni-taan-balihaaru-sadaa",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-vanmaan-santni-taan-balihaaru-sadaa",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "वन्मां संतनि तां बलिहारू सदा",
+  "romanTitle": "Vanmaan Santni Taan Balihaaru Sadaa",
+  "firstLine": "वन्मां संतनि तां बलिहारू सदा",
+  "heading": "।। रागु पीलो भजनु ।। 24 ।। 584 ।।",
+  "tek": [
+    "वन्मां संतनि तां बलिहारू सदा ।",
+    "आहिनि ईश्वर जो अवतारु सदा"
+  ],
+  "romanTek": [
+    "Vanmaan Santni Taan Balihaaru Sadaa.",
+    "Aahini Ishvar Jo Avtaaru Sadaa"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "राम जे रंग में रता से रहनि दींह ऐं राति था ।",
+        "वचन जी वरिखा वसाए दियनि मन खे शान्ति था ।",
+        "कनि जीवनि जो उपकारुू सदा"
+      ],
+      "romanLines": [
+        "Ram Je Rang Mein Rata Se Rahan Dinh Ain Rat Tha",
+        "Vachan Ji Varikha Vasae Diyan Man Khe Shanti Tha",
+        "Kan Jivan Jo Upkar Sada"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जोग जे जुयितीअ सां दिलि खे दियनि आरामु था ।",
+        "बोध बेड़े में चढ़ाए पारि कनि सुखधाम था ।",
+        "कनि प्रेमिनि जो निस्तारू सदा"
+      ],
+      "romanLines": [
+        "Jog Je Jugitia Saan Dil Khe Diyan Aram Tha",
+        "Bodh Bere Mein Charhae Paar Kan Sukhdham Tha",
+        "Kan Premin Jo Nistar Sada"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ज्ञान जे उपदेश सां से कनि श्रम सभु नाशु था ।",
+        "तम अविद्या जी मिटाए कनि ब्रह्म प्रकाशु था ।",
+        "दई जुणनि संदो जुलिज़ारु सदा"
+      ],
+      "romanLines": [
+        "Gyaan Je Updesh Saan Se Kan Bhram Sab Nash Tha",
+        "Tam Avidya Ji Mitaye Kan Brahm Prakash Tha",
+        "Dai Gunan Sando Gulizar Sada"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सुमति देई कुमति खे कनि दूरि था ।",
+        "प्रेम भक्तीअ साणु हृदो कनि भरे भरिपूरु था ।",
+        "कनि जग में जय जयकारु सदा 4"
+      ],
+      "romanLines": [
+        "Kahe Teun Sumti Dei Kumti Khe Kan Door Tha",
+        "Prem Bhaktia Saan Hrido Kan Bhare Bharipur Tha"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "वन्मां संतनि तां बलिहारू सदा ।",
+      "आहिनि ईश्वर जो अवतारु सदा"
+    ],
+    [
+      "राम जे रंग में रता से रहनि दींह ऐं राति था ।",
+      "वचन जी वरिखा वसाए दियनि मन खे शान्ति था ।",
+      "कनि जीवनि जो उपकारुू सदा"
+    ],
+    [
+      "जोग जे जुयितीअ सां दिलि खे दियनि आरामु था ।",
+      "बोध बेड़े में चढ़ाए पारि कनि सुखधाम था ।",
+      "कनि प्रेमिनि जो निस्तारू सदा"
+    ],
+    [
+      "ज्ञान जे उपदेश सां से कनि श्रम सभु नाशु था ।",
+      "तम अविद्या जी मिटाए कनि ब्रह्म प्रकाशु था ।",
+      "दई जुणनि संदो जुलिज़ारु सदा"
+    ],
+    [
+      "कहे टेऊँ सुमति देई कुमति खे कनि दूरि था ।",
+      "प्रेम भक्तीअ साणु हृदो कनि भरे भरिपूरु था ।",
+      "कनि जग में जय जयकारु सदा 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Vanmaan Santni Taan Balihaaru Sadaa.",
+      "Aahini Ishvar Jo Avtaaru Sadaa"
+    ],
+    [
+      "Ram Je Rang Mein Rata Se Rahan Dinh Ain Rat Tha",
+      "Vachan Ji Varikha Vasae Diyan Man Khe Shanti Tha",
+      "Kan Jivan Jo Upkar Sada"
+    ],
+    [
+      "Jog Je Jugitia Saan Dil Khe Diyan Aram Tha",
+      "Bodh Bere Mein Charhae Paar Kan Sukhdham Tha",
+      "Kan Premin Jo Nistar Sada"
+    ],
+    [
+      "Gyaan Je Updesh Saan Se Kan Bhram Sab Nash Tha",
+      "Tam Avidya Ji Mitaye Kan Brahm Prakash Tha",
+      "Dai Gunan Sando Gulizar Sada"
+    ],
+    [
+      "Kahe Teun Sumti Dei Kumti Khe Kan Door Tha",
+      "Prem Bhaktia Saan Hrido Kan Bhare Bharipur Tha"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 24,
+  "overallOrder": 584,
+  "bhajanNumber": 584,
+  "pageNumber": 321,
+  "pageLabel": "321",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 321",
+  "updatedAt": "2026-12-21"
+}

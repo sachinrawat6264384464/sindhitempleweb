@@ -1,0 +1,118 @@
+{
+  "id": "sindhi-manra-ghaflat-mein-na-guzar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-manra-ghaflat-mein-na-guzar",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "मनड़ा ग़फ़िलत में न जुज़ारि",
+  "romanTitle": "Manra Ghaflat Mein Na Guzar",
+  "firstLine": "मनड़ा ग़फ़िलत में न जुज़ारि",
+  "heading": "।। रागु आसा भजनु ।। 36 ।। 68 ।।",
+  "tek": [
+    "मनड़ा ग़फ़िलत में न जुज़ारि"
+  ],
+  "romanTek": [
+    "Manra Ghaflat Mein Na Guzar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ज़फ़िलत तोखे जीउ बणायो, ब्रह्म भाव खां आहि भुलायो,",
+        "हाणे पाणु संभारि"
+      ],
+      "romanLines": [
+        "Zafilat Tokhe Jiu Banayo, Brahm Bhav Khaan Aahi Bhulayo,"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ऱफ़िलत निंड मां अखिड़ियूं खोले ,आतम राम खे लड्ठ तूं गोले,",
+        "वेही नितु वीचारि"
+      ],
+      "romanLines": [
+        "Filat Nind Maan Akhiriyun Khole,Aatam Raam Khe Ladth Tu Gole,",
+        "Vehi Nitu Vichaari"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "गोबिन्दु तुंहिंजे घर में आहे, गुर गम सां दिसु झाती पाए,",
+        "बाहिरि कीन निहारि"
+      ],
+      "romanLines": [
+        "Gobindu Tunhinje Ghar Men Aahe, Gur Gam Saan Disu Jhaati Paae,",
+        "Baahiri Kin Nihaari"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ तूं पाणु पछाणिजि, साक्षी चेतनु सही सुञ्ाणिजि,",
+        "भोला भरम निवारि"
+      ],
+      "romanLines": [
+        "Kahe Teun Tu Paanu Pachhaaniji, Saakshi Chetnu Sahi Sunyaaniji,",
+        "Bholaa Bharam Nivaari"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मनड़ा ग़फ़िलत में न जुज़ारि"
+    ],
+    [
+      "ज़फ़िलत तोखे जीउ बणायो, ब्रह्म भाव खां आहि भुलायो,",
+      "हाणे पाणु संभारि"
+    ],
+    [
+      "ऱफ़िलत निंड मां अखिड़ियूं खोले ,आतम राम खे लड्ठ तूं गोले,",
+      "वेही नितु वीचारि"
+    ],
+    [
+      "गोबिन्दु तुंहिंजे घर में आहे, गुर गम सां दिसु झाती पाए,",
+      "बाहिरि कीन निहारि"
+    ],
+    [
+      "कहे टेऊँ तूं पाणु पछाणिजि, साक्षी चेतनु सही सुञ्ाणिजि,",
+      "भोला भरम निवारि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Manra Ghaflat Mein Na Guzar"
+    ],
+    [
+      "Zafilat Tokhe Jiu Banayo, Brahm Bhav Khaan Aahi Bhulayo,"
+    ],
+    [
+      "Filat Nind Maan Akhiriyun Khole,Aatam Raam Khe Ladth Tu Gole,",
+      "Vehi Nitu Vichaari"
+    ],
+    [
+      "Gobindu Tunhinje Ghar Men Aahe, Gur Gam Saan Disu Jhaati Paae,",
+      "Baahiri Kin Nihaari"
+    ],
+    [
+      "Kahe Teun Tu Paanu Pachhaaniji, Saakshi Chetnu Sahi Sunyaaniji,",
+      "Bholaa Bharam Nivaari"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 36,
+  "overallOrder": 68,
+  "bhajanNumber": 68,
+  "pageNumber": 37,
+  "pageLabel": "37",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 37",
+  "updatedAt": "2026-12-21"
+}

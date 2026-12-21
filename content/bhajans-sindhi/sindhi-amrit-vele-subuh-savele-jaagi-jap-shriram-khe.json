@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-amrit-vele-subuh-savele-jaagi-jap-shriram-khe",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-amrit-vele-subuh-savele-jaagi-jap-shriram-khe",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "अमृत वेले, सुबुह सवेले, जाजी जपि श्रीराम खे",
+  "romanTitle": "Amrit Vele, Subuh Savele, Jaagi Jap Shriram Khe",
+  "firstLine": "अमृत वेले, सुबुह सवेले, जाजी जपि श्रीराम खे",
+  "heading": "।। रागु पहाड़ी भजनु ।। 71 ।। 516 ।।",
+  "tek": [
+    "अमृत वेले, सुबुह सवेले, जाजी जपि श्रीराम खे"
+  ],
+  "romanTek": [
+    "Amrit Vele, Subuh Savele, Jaagi Jap Shriram Khe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अमृत वेले जी उपमा, संत सुणाइनि था महिमा ।",
+        "गैर कढी तूं अन्दर मां, सुमरि सचे सुखधाम खे ॥"
+      ],
+      "romanLines": [
+        "Amrit Vele Ji Upma, Sant Sunain Tha Mahima",
+        "Gair Kadhi Tu Andar Maan, Sumar Sache Sukhdham Khe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "व्यर्थु ही ना वेलो करि, सत्संग मांहिं सुहेलो करि ।",
+        "मन मोहन सां मेलो करि, पाइजि मुक्ति मुदाम खे"
+      ],
+      "romanLines": [
+        "Vyarthu Hi Na Velo Kar, Satsang Manht Suhelo Kar",
+        "Man Mohan Saan Melo Kar, Paaij Mukti Mudam Khe"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मनुषु जनमु प्रभाति थी, जँहिंमें हरीअ जी दाति थी ।",
+        "बियूं जूणियूं सभु राति थी, हिन में जपि हरिनाम खे"
+      ],
+      "romanLines": [
+        "Manushu Janam Prabhat Thi, Janhvimen Hari Ji Dat Thi",
+        "Biyun Juniyun Sab Rat Thi, Hin Mein Jap Harinam Khe"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ शान्ती चाहीं जे, मेटणु भ्रान्ती चाहीं जे ।",
+        "पाइणु क्रान्ती चाहीं जे, छठि ग़फ़िलत जे जाम खे"
+      ],
+      "romanLines": [
+        "Theu Shanti Chahin Je, Metan Bhranti Chahin Je",
+        "Pain Kranti Chahin Je, Chhad Rafilat Je Gam Khe"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "अमृत वेले, सुबुह सवेले, जाजी जपि श्रीराम खे"
+    ],
+    [
+      "अमृत वेले जी उपमा, संत सुणाइनि था महिमा ।",
+      "गैर कढी तूं अन्दर मां, सुमरि सचे सुखधाम खे ॥"
+    ],
+    [
+      "व्यर्थु ही ना वेलो करि, सत्संग मांहिं सुहेलो करि ।",
+      "मन मोहन सां मेलो करि, पाइजि मुक्ति मुदाम खे"
+    ],
+    [
+      "मनुषु जनमु प्रभाति थी, जँहिंमें हरीअ जी दाति थी ।",
+      "बियूं जूणियूं सभु राति थी, हिन में जपि हरिनाम खे"
+    ],
+    [
+      "टेऊँ शान्ती चाहीं जे, मेटणु भ्रान्ती चाहीं जे ।",
+      "पाइणु क्रान्ती चाहीं जे, छठि ग़फ़िलत जे जाम खे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Amrit Vele, Subuh Savele, Jaagi Jap Shriram Khe"
+    ],
+    [
+      "Amrit Vele Ji Upma, Sant Sunain Tha Mahima",
+      "Gair Kadhi Tu Andar Maan, Sumar Sache Sukhdham Khe"
+    ],
+    [
+      "Vyarthu Hi Na Velo Kar, Satsang Manht Suhelo Kar",
+      "Man Mohan Saan Melo Kar, Paaij Mukti Mudam Khe"
+    ],
+    [
+      "Manushu Janam Prabhat Thi, Janhvimen Hari Ji Dat Thi",
+      "Biyun Juniyun Sab Rat Thi, Hin Mein Jap Harinam Khe"
+    ],
+    [
+      "Theu Shanti Chahin Je, Metan Bhranti Chahin Je",
+      "Pain Kranti Chahin Je, Chhad Rafilat Je Gam Khe"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 71,
+  "overallOrder": 516,
+  "bhajanNumber": 516,
+  "pageNumber": 287,
+  "pageLabel": "287",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 287",
+  "updatedAt": "2026-12-21"
+}

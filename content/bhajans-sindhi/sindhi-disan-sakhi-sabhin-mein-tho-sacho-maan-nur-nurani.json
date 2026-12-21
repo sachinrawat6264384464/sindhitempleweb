@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-disan-sakhi-sabhin-mein-tho-sacho-maan-nur-nurani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-disan-sakhi-sabhin-mein-tho-sacho-maan-nur-nurani",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "दिसां साखी सभिनि में थो सचो मां नूरू नूरानी",
+  "romanTitle": "Disan Sakhi Sabhin Mein Tho Sacho Maan Nur Nurani",
+  "firstLine": "दिसां साखी सभिनि में थो सचो मां नूरू नूरानी",
+  "heading": "।। रागु आसा भजनु ।। 5 ।। 37 ।।",
+  "tek": [
+    "दिसां साखी सभिनि में थो सचो मां नूरू नूरानी।",
+    "कयां तंहिंजे मथां पंहिंजो सजो सिरु साहु कुर्बानी"
+  ],
+  "romanTek": [
+    "Disan Sakhi Sabhin Mein Tho Sacho Maan Nur Nurani",
+    "Kayan Tanhthije Mathan Pahinjo Sajo Sir Sah Kurbani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पाए मूं पाण में झाती, दिठो रोशनु दींहां राती।",
+        "कयुमि हिकु पाणु इस्बाती, जुदा सो नाहिं दमु जानी"
+      ],
+      "romanLines": [
+        "Paaye Mu Paan Mein Jhati, Ditho Roshan Dinhan Rati",
+        "Kayum Hik Paan Isbati, Juda So Nah Dam Jani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मंझां नासूत जे निकिरी, मुलिकु मलिकूतु माणियो मुं।",
+        "जलाए जोशु जबिरूती, कयो मूं नफ़िस खे फ़ानी"
+      ],
+      "romanLines": [
+        "Manjhan Nasut Je Nikiri, Mulik Malikut Maniyo Mu",
+        "Jalae Josh Jabiruti, Kayo Mu Nafis Khe Fani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "लगनि लाइूत सां लाए, बिरह जी बाहि भड़िकाए।",
+        "पतंग जिअं पाणु पचवाए, सुन्ातुमि शाह सुल्तानी"
+      ],
+      "romanLines": [
+        "Lagan Lahut Saan Lae, Birah Ji Bah Bharikae",
+        "Patang Jiyan Paan Pachvae, Sunjatum Shah Sultani"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कर जोड़े कहे टेऊँ, लगी हैरत पसी हाइू।",
+        "दिसी बेरंगु बका बाहू, माणियुमि बेचूनु निर्बानी"
+      ],
+      "romanLines": [
+        "Kar Jore Kahe Teun, Lagi Hairat Pasi Hah",
+        "Disi Berang Baka Bahu, Maniyum Bechun Nirbani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दिसां साखी सभिनि में थो सचो मां नूरू नूरानी।",
+      "कयां तंहिंजे मथां पंहिंजो सजो सिरु साहु कुर्बानी"
+    ],
+    [
+      "पाए मूं पाण में झाती, दिठो रोशनु दींहां राती।",
+      "कयुमि हिकु पाणु इस्बाती, जुदा सो नाहिं दमु जानी"
+    ],
+    [
+      "मंझां नासूत जे निकिरी, मुलिकु मलिकूतु माणियो मुं।",
+      "जलाए जोशु जबिरूती, कयो मूं नफ़िस खे फ़ानी"
+    ],
+    [
+      "लगनि लाइूत सां लाए, बिरह जी बाहि भड़िकाए।",
+      "पतंग जिअं पाणु पचवाए, सुन्ातुमि शाह सुल्तानी"
+    ],
+    [
+      "कर जोड़े कहे टेऊँ, लगी हैरत पसी हाइू।",
+      "दिसी बेरंगु बका बाहू, माणियुमि बेचूनु निर्बानी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Disan Sakhi Sabhin Mein Tho Sacho Maan Nur Nurani",
+      "Kayan Tanhthije Mathan Pahinjo Sajo Sir Sah Kurbani"
+    ],
+    [
+      "Paaye Mu Paan Mein Jhati, Ditho Roshan Dinhan Rati",
+      "Kayum Hik Paan Isbati, Juda So Nah Dam Jani"
+    ],
+    [
+      "Manjhan Nasut Je Nikiri, Mulik Malikut Maniyo Mu",
+      "Jalae Josh Jabiruti, Kayo Mu Nafis Khe Fani"
+    ],
+    [
+      "Lagan Lahut Saan Lae, Birah Ji Bah Bharikae",
+      "Patang Jiyan Paan Pachvae, Sunjatum Shah Sultani"
+    ],
+    [
+      "Kar Jore Kahe Teun, Lagi Hairat Pasi Hah",
+      "Disi Berang Baka Bahu, Maniyum Bechun Nirbani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 37,
+  "bhajanNumber": 37,
+  "pageNumber": 20,
+  "pageLabel": "20",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 20",
+  "updatedAt": "2026-12-21"
+}

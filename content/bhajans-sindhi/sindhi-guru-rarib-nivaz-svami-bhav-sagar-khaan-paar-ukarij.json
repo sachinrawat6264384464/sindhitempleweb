@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-guru-rarib-nivaz-svami-bhav-sagar-khaan-paar-ukarij",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-guru-rarib-nivaz-svami-bhav-sagar-khaan-paar-ukarij",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "गुरू रारीब निवाज़ स्वामी,भव सागर खां पारि उकारिजि",
+  "romanTitle": "Guru Rarib Nivaz Svami,Bhav Sagar Khaan Paar Ukarij",
+  "firstLine": "गुरू रारीब निवाज़ स्वामी,भव सागर खां पारि उकारिजि",
+  "heading": "।। रागु जोगु भजनु ।। 29 ।। 634 ।।",
+  "tek": [
+    "गुरू रारीब निवाज़ स्वामी,भव सागर खां पारि उकारिजि"
+  ],
+  "romanTek": [
+    "Guru Rarib Nivaz Svami,Bhav Sagar Khaan Paar Ukarij"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "छदे आसरा ब्या सभु साईं, वर्तमि तुंहिजी शरणि सदाईं ।",
+        "रखु तूं मुंहिजी लाज स्वामी, दया करे दुख दरिद निवारिजि"
+      ],
+      "romanLines": [
+        "Chhade Asra Bya Sab Sai, Vartam Tunhiji Sharan Sadai",
+        "Rakh Tu Munhiji Laj Svami, Daya Kare Dukh Darid Nivarij"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जूठी दुनियां जी आ यारी, सत्गुर तूं आहीं हितकारी ।",
+        "महिर करे महराज स्वामी,बिणिड़ियल मुंहिंजा काज संवारिजि"
+      ],
+      "romanLines": [
+        "Juthi Duniya Ji Aa Yari, Satgur Tu Aahin Hitkari",
+        "Mahir Kare Mahraj Svami,/Bigidyil Muhija Kaj Sanvarij |"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "नालो तुंहिंजो शरनी पालकु, कण्ठि लगायो पंहिंजो बालकु।",
+        "संतनि जा सिरिताज स्वामी, बाझ करे मूं गोदि विह्ारिजि"
+      ],
+      "romanLines": [
+        "Nalo Tuhinjo Sharni Palak, Kanth Lagayo Panhijo Balak",
+        "Santan Ja Siritaj Svami, Bajh Kare Mu God Viharij"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "दातर मुंहिंजा दोह न दिसिजांड़, हरिदमु कृपा दृष्टी धरिजांड।",
+        "भक्तीअ जो दे दाजु स्वामी, कहे टेऊँ तूं कीन विसारिजि"
+      ],
+      "romanLines": [
+        "Datar Munhija Doh Na Disijani, Hardam Kripa Drishti Dharijani",
+        "Bhaktia Jo De Daj Svami, Kahe Teun Tu Kin Visarij"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "गुरू रारीब निवाज़ स्वामी,भव सागर खां पारि उकारिजि"
+    ],
+    [
+      "छदे आसरा ब्या सभु साईं, वर्तमि तुंहिजी शरणि सदाईं ।",
+      "रखु तूं मुंहिजी लाज स्वामी, दया करे दुख दरिद निवारिजि"
+    ],
+    [
+      "जूठी दुनियां जी आ यारी, सत्गुर तूं आहीं हितकारी ।",
+      "महिर करे महराज स्वामी,बिणिड़ियल मुंहिंजा काज संवारिजि"
+    ],
+    [
+      "नालो तुंहिंजो शरनी पालकु, कण्ठि लगायो पंहिंजो बालकु।",
+      "संतनि जा सिरिताज स्वामी, बाझ करे मूं गोदि विह्ारिजि"
+    ],
+    [
+      "दातर मुंहिंजा दोह न दिसिजांड़, हरिदमु कृपा दृष्टी धरिजांड।",
+      "भक्तीअ जो दे दाजु स्वामी, कहे टेऊँ तूं कीन विसारिजि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Guru Rarib Nivaz Svami,Bhav Sagar Khaan Paar Ukarij"
+    ],
+    [
+      "Chhade Asra Bya Sab Sai, Vartam Tunhiji Sharan Sadai",
+      "Rakh Tu Munhiji Laj Svami, Daya Kare Dukh Darid Nivarij"
+    ],
+    [
+      "Juthi Duniya Ji Aa Yari, Satgur Tu Aahin Hitkari",
+      "Mahir Kare Mahraj Svami,/Bigidyil Muhija Kaj Sanvarij |"
+    ],
+    [
+      "Nalo Tuhinjo Sharni Palak, Kanth Lagayo Panhijo Balak",
+      "Santan Ja Siritaj Svami, Bajh Kare Mu God Viharij"
+    ],
+    [
+      "Datar Munhija Doh Na Disijani, Hardam Kripa Drishti Dharijani",
+      "Bhaktia Jo De Daj Svami, Kahe Teun Tu Kin Visarij"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 29,
+  "overallOrder": 634,
+  "bhajanNumber": 634,
+  "pageNumber": 352,
+  "pageLabel": "352",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 352",
+  "updatedAt": "2026-12-21"
+}

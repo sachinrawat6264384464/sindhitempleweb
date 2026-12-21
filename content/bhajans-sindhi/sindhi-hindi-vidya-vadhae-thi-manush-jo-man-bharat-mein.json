@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-hindi-vidya-vadhae-thi-manush-jo-man-bharat-mein",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-hindi-vidya-vadhae-thi-manush-jo-man-bharat-mein",
+  "categoryId": "sindhi-raag-sorath",
+  "categoryName": "रागु सोरठि",
+  "romanCategoryName": "Raag Sorath",
+  "title": "हिन्दी विद्या वधाए थी, मनुष जो मानु भारत में",
+  "romanTitle": "Hindi Vidya Vadhae Thi, Manush Jo Man Bharat Mein",
+  "firstLine": "हिन्दी विद्या वधाए थी, मनुष जो मानु भारत में",
+  "heading": "।। रागु सोरठि भजनु ।। 10 ।। 381 ।।",
+  "tek": [
+    "हिन्दी विद्या वधाए थी, मनुष जो मानु भारत में"
+  ],
+  "romanTek": [
+    "Hindi Vidya Vadhae Thi, Manush Jo Man Bharat Mein"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हिन्दी विद्या सेखारे थी कर्म ऐं धर्म जी नीती ।",
+        "हिन्दी विद्या सदा दे थी, सचो गुणु ज्ञानु भारत में ॥"
+      ],
+      "romanLines": [
+        "Hindi Vidya Sekhare Thi Karm Ain Dharm Ji Niti",
+        "Hindi Vidya Sada De Thi, Sacho Gun Gyaan Bharat Mein"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हिन्दी विद्या पढ़ो चित सां सदा बोल्यो हिन्दी बोली ।",
+        "हिन्दी विद्या बणाए थी, सचो विद्वानु भारत में"
+      ],
+      "romanLines": [
+        "Hindi Vidya Parho Chit Saan Sada Bolyo Hindi Boli",
+        "Hindi Vidya Banae Thi, Sacho Vidvan Bharat Mein"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "असुल खां आहि भारत जी संस्कृत ऐं हिन्दी विद्या ।",
+        "हिन्दी विद्या उपाए थी, सचो गुणिवानु भारत में"
+      ],
+      "romanLines": [
+        "Asul Khaan Aahi Bharat Ji Sanskrit Ain Hindi Vidya",
+        "Hindi Vidya Upae Thi, Sacho Gunivan Bharat Mein"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ हिन्दी विद्या सिखो सुखु शानु जे चाहियो ।",
+        "हिन्दी विद्या सभिनि जो थी, करे कल्यानु भारत में"
+      ],
+      "romanLines": [
+        "Kahe Teun Hindi Vidya Sikho Sukh Shan Je Chahiyo",
+        "Hindi Vidya Sabhin Jo Thi, Kare Kalyan Bharat Mein"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हिन्दी विद्या वधाए थी, मनुष जो मानु भारत में"
+    ],
+    [
+      "हिन्दी विद्या सेखारे थी कर्म ऐं धर्म जी नीती ।",
+      "हिन्दी विद्या सदा दे थी, सचो गुणु ज्ञानु भारत में ॥"
+    ],
+    [
+      "हिन्दी विद्या पढ़ो चित सां सदा बोल्यो हिन्दी बोली ।",
+      "हिन्दी विद्या बणाए थी, सचो विद्वानु भारत में"
+    ],
+    [
+      "असुल खां आहि भारत जी संस्कृत ऐं हिन्दी विद्या ।",
+      "हिन्दी विद्या उपाए थी, सचो गुणिवानु भारत में"
+    ],
+    [
+      "कहे टेऊँ हिन्दी विद्या सिखो सुखु शानु जे चाहियो ।",
+      "हिन्दी विद्या सभिनि जो थी, करे कल्यानु भारत में"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hindi Vidya Vadhae Thi, Manush Jo Man Bharat Mein"
+    ],
+    [
+      "Hindi Vidya Sekhare Thi Karm Ain Dharm Ji Niti",
+      "Hindi Vidya Sada De Thi, Sacho Gun Gyaan Bharat Mein"
+    ],
+    [
+      "Hindi Vidya Parho Chit Saan Sada Bolyo Hindi Boli",
+      "Hindi Vidya Banae Thi, Sacho Vidvan Bharat Mein"
+    ],
+    [
+      "Asul Khaan Aahi Bharat Ji Sanskrit Ain Hindi Vidya",
+      "Hindi Vidya Upae Thi, Sacho Gunivan Bharat Mein"
+    ],
+    [
+      "Kahe Teun Hindi Vidya Sikho Sukh Shan Je Chahiyo",
+      "Hindi Vidya Sabhin Jo Thi, Kare Kalyan Bharat Mein"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-sorath",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 381,
+  "bhajanNumber": 381,
+  "pageNumber": 212,
+  "pageLabel": "212",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 212",
+  "updatedAt": "2026-12-21"
+}

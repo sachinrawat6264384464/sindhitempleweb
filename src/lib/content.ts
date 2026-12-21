@@ -34,6 +34,9 @@ interface BhajanRow {
   tags: string[];
   display_order: number;
   overall_order: number | null;
+  bhajan_number?: number | null;
+  page_number?: number | null;
+  page_label?: string | null;
   is_demo: boolean;
   source: string;
   updated_at: string;
@@ -44,11 +47,13 @@ interface BhajanRow {
 function mapCategoryRow(row: CategoryRow): Category {
   return {
     id: row.id,
+    bookId: row.book_id,
     slug: row.slug,
     name: row.name,
     romanName: row.roman_name,
     description: row.description,
     displayOrder: row.display_order,
+    bhajanCount: row.bhajan_count ?? 0,
     updatedAt: row.updated_at,
   };
 }
@@ -56,6 +61,7 @@ function mapCategoryRow(row: CategoryRow): Category {
 function mapBhajanRow(row: BhajanRow): Bhajan {
   return {
     id: row.id,
+    bookId: row.book_id,
     slug: row.slug,
     categoryId: row.category_id,
     categoryName: row.category_name,
@@ -73,6 +79,9 @@ function mapBhajanRow(row: BhajanRow): Bhajan {
     tags: Array.isArray(row.tags) ? row.tags : [],
     displayOrder: row.display_order,
     overallOrder: row.overall_order ?? undefined,
+    bhajanNumber: row.bhajan_number ?? null,
+    pageNumber: row.page_number ?? null,
+    pageLabel: row.page_label || "",
     isDemo: Boolean(row.is_demo),
     source: row.source,
     updatedAt: row.updated_at,
@@ -92,6 +101,7 @@ interface BhajanCache {
 
 export interface NavCategoryItem {
   id: string;
+  bookId: string;
   slug: string;
   name: string;
   romanName: string;
@@ -118,6 +128,7 @@ async function loadCategoryStore() {
         const data = rows.map(mapCategoryRow);
         const nav = rows.map((r) => ({
           id: r.id,
+          bookId: r.book_id,
           slug: r.slug,
           name: r.name,
           romanName: r.roman_name,
@@ -167,11 +178,12 @@ async function loadAllBhajanData(): Promise<BhajanCache> {
               b.slug, b.title, b.roman_title, b.first_line, b.heading,
               b.tek, b.roman_tek, b.verses, b.lyrics, b.roman_lyrics,
               b.alternate_spellings, b.tags, b.display_order, b.overall_order,
+              b.bhajan_number, b.page_number, b.page_label,
               b.is_demo, b.source, b.updated_at,
               b.full_lyrics_text, b.full_roman_lyrics_text
        FROM bhajans b
        JOIN categories c ON c.id = b.category_id
-       ORDER BY b.display_order ASC, b.overall_order ASC`
+       ORDER BY b.book_id ASC, b.display_order ASC, b.overall_order ASC`
     )
       .then((rows) => {
         const data: Bhajan[] = [];
@@ -193,6 +205,7 @@ async function loadAllBhajanData(): Promise<BhajanCache> {
           const fullRomanLyricsText = row.full_roman_lyrics_text || "";
           searchIndex.push({
             id: bhajan.id,
+            bookId: bhajan.bookId,
             slug: bhajan.slug,
             categoryId: bhajan.categoryId,
             categoryName: row.category_name || bhajan.categoryId,
@@ -208,6 +221,10 @@ async function loadAllBhajanData(): Promise<BhajanCache> {
             hasHindi: bhajan.lyrics.length > 0,
             hasRoman: bhajan.romanLyrics.length > 0,
             displayOrder: bhajan.displayOrder,
+            overallOrder: bhajan.overallOrder,
+            bhajanNumber: bhajan.bhajanNumber ?? null,
+            pageNumber: bhajan.pageNumber ?? null,
+            pageLabel: bhajan.pageLabel || "",
             isDemo: bhajan.isDemo,
           });
         }

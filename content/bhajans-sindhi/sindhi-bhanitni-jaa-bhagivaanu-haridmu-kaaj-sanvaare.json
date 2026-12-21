@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-bhanitni-jaa-bhagivaanu-haridmu-kaaj-sanvaare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-bhanitni-jaa-bhagivaanu-haridmu-kaaj-sanvaare",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "भणितनि जा भगिवानु, हरिदमु काज संवारे",
+  "romanTitle": "Bhanitni Jaa Bhagivaanu, Haridmu Kaaj Sanvaare",
+  "firstLine": "भणितनि जा भगिवानु, हरिदमु काज संवारे",
+  "heading": "।। रागु पहाड़ी भजनु ।। 5 ।। 450 ।।",
+  "tek": [
+    "भणितनि जा भगिवानु, हरिदमु काज संवारे"
+  ],
+  "romanTek": [
+    "Bhanitni Jaa Bhagivaanu, Haridmu Kaaj Sanvaare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भगत कबीर जी पेज रख्याई, पाण कबीरू थी यज्ञु कयाईं,",
+        "दिलि घुरियो दे दानु ॥"
+      ],
+      "romanLines": [
+        "Bhagat Kabir Ji Pej Rakhyai, Paan Kabir Thi Yagya Kayai,",
+        "Dil Ghuriyo De Dan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अर्जन जो बणियो रथवाही, रणभूमीअ में थियो सहाई,",
+        "प्रेमु दिसी प्रधानु"
+      ],
+      "romanLines": [
+        "Arjan Jo Baniyo Rathvahi, Ranbhumia Mein Thiyo Sahai,",
+        "Prem Disi Pradhan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सैने खातिरि बणियो नाई, सधने जी सभु विपति हटाई,",
+        "महिर करे महिरिवानु"
+      ],
+      "romanLines": [
+        "Sene Khatir Baniyo Nai, Sadhne Ji Sab Vipat Hatai,",
+        "Mahir Kare Mahirivan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "भगितनि लड़ अवतारु धरे थो, कहे टेऊँ दुख दूरि करे थो,",
+        "दाता थी दयावानु"
+      ],
+      "romanLines": [
+        "Bhagitan Lai Avtar Dhare Tho, Kahe Teun Dukh Door Kare Tho,",
+        "Data Thi Dayavan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "भणितनि जा भगिवानु, हरिदमु काज संवारे"
+    ],
+    [
+      "भगत कबीर जी पेज रख्याई, पाण कबीरू थी यज्ञु कयाईं,",
+      "दिलि घुरियो दे दानु ॥"
+    ],
+    [
+      "अर्जन जो बणियो रथवाही, रणभूमीअ में थियो सहाई,",
+      "प्रेमु दिसी प्रधानु"
+    ],
+    [
+      "सैने खातिरि बणियो नाई, सधने जी सभु विपति हटाई,",
+      "महिर करे महिरिवानु"
+    ],
+    [
+      "भगितनि लड़ अवतारु धरे थो, कहे टेऊँ दुख दूरि करे थो,",
+      "दाता थी दयावानु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Bhanitni Jaa Bhagivaanu, Haridmu Kaaj Sanvaare"
+    ],
+    [
+      "Bhagat Kabir Ji Pej Rakhyai, Paan Kabir Thi Yagya Kayai,",
+      "Dil Ghuriyo De Dan"
+    ],
+    [
+      "Arjan Jo Baniyo Rathvahi, Ranbhumia Mein Thiyo Sahai,",
+      "Prem Disi Pradhan"
+    ],
+    [
+      "Sene Khatir Baniyo Nai, Sadhne Ji Sab Vipat Hatai,",
+      "Mahir Kare Mahirivan"
+    ],
+    [
+      "Bhagitan Lai Avtar Dhare Tho, Kahe Teun Dukh Door Kare Tho,",
+      "Data Thi Dayavan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 450,
+  "bhajanNumber": 450,
+  "pageNumber": 249,
+  "pageLabel": "249",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 249",
+  "updatedAt": "2026-12-21"
+}

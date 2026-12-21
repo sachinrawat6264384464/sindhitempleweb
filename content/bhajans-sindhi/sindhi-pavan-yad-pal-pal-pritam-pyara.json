@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-pavan-yad-pal-pal-pritam-pyara",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-pavan-yad-pal-pal-pritam-pyara",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "पवनि यादि पति पत्लि, प्रीतम प्यारा",
+  "romanTitle": "Pavan Yad Pal Pal, Pritam Pyara",
+  "firstLine": "पवनि यादि पति पत्लि, प्रीतम प्यारा",
+  "heading": "।। रागु पहाड़ी भजनु ।। 9 ।। 454 ।।",
+  "tek": [
+    "पवनि यादि पति पत्लि, प्रीतम प्यारा ।",
+    "कदर्हि कीन विसिरनि, सजण से सचारा"
+  ],
+  "romanTek": [
+    "Pavan Yad Pal Pal, Pritam Pyara",
+    "Kadashtin Kin Visiran, Sajan Se Sachara"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जदर्हि खां जुदाई, कई आहि जोशिनि ।",
+        "तद्हि खां अख्युनि मां, वहनि नीर नारा"
+      ],
+      "romanLines": [
+        "Jadah Khaan Judai, Kai Aahi Jogin",
+        "Tadah Khaan Akhyun Maan, Vahan Nir Nara"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मिठो बियो न मूंखे, प्रियनि रे लगे थो ।",
+        "मिलनि शाल मूंसां, जीअ जा जियारा"
+      ],
+      "romanLines": [
+        "Mitho Biyo Na Munkhe, Priyan Re Lage Tho",
+        "Milan Shal Munsan, Jia Ja Jiyara"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दिठुमि जांचे जय में, संदनि मदु न को ई।",
+        "दई प्रेमु व्या जे, खसे ख्याल सारा"
+      ],
+      "romanLines": [
+        "Dithum Janche Jag Mein, Sandan Mad Na Koi",
+        "Dai Prem Vya Je, Khase Khyal Sara"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कहिड़ियूं, कयां तिनिजूं जाल्हियूं।",
+        "जुणनि ज्ञान भणितीअ, जा से भण्डारा"
+      ],
+      "romanLines": [
+        "Kahe Teun Kahiriyun, Kayan Tinijun Galhiyun",
+        "Gunan Gyaan Bhagitia, Ja Se Bhandara"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "लनननननीद"
+      ],
+      "romanLines": [
+        "Lannannanid"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पवनि यादि पति पत्लि, प्रीतम प्यारा ।",
+      "कदर्हि कीन विसिरनि, सजण से सचारा"
+    ],
+    [
+      "जदर्हि खां जुदाई, कई आहि जोशिनि ।",
+      "तद्हि खां अख्युनि मां, वहनि नीर नारा"
+    ],
+    [
+      "मिठो बियो न मूंखे, प्रियनि रे लगे थो ।",
+      "मिलनि शाल मूंसां, जीअ जा जियारा"
+    ],
+    [
+      "दिठुमि जांचे जय में, संदनि मदु न को ई।",
+      "दई प्रेमु व्या जे, खसे ख्याल सारा"
+    ],
+    [
+      "कहे टेऊँ कहिड़ियूं, कयां तिनिजूं जाल्हियूं।",
+      "जुणनि ज्ञान भणितीअ, जा से भण्डारा"
+    ],
+    [
+      "लनननननीद"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Pavan Yad Pal Pal, Pritam Pyara",
+      "Kadashtin Kin Visiran, Sajan Se Sachara"
+    ],
+    [
+      "Jadah Khaan Judai, Kai Aahi Jogin",
+      "Tadah Khaan Akhyun Maan, Vahan Nir Nara"
+    ],
+    [
+      "Mitho Biyo Na Munkhe, Priyan Re Lage Tho",
+      "Milan Shal Munsan, Jia Ja Jiyara"
+    ],
+    [
+      "Dithum Janche Jag Mein, Sandan Mad Na Koi",
+      "Dai Prem Vya Je, Khase Khyal Sara"
+    ],
+    [
+      "Kahe Teun Kahiriyun, Kayan Tinijun Galhiyun",
+      "Gunan Gyaan Bhagitia, Ja Se Bhandara"
+    ],
+    [
+      "Lannannanid"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 9,
+  "overallOrder": 454,
+  "bhajanNumber": 454,
+  "pageNumber": 251,
+  "pageLabel": "251",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 251",
+  "updatedAt": "2026-12-21"
+}

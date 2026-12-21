@@ -1,0 +1,119 @@
+{
+  "id": "sindhi-satgur-je-murat-mein-gum-thinde-tu-sukh-lahde-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-je-murat-mein-gum-thinde-tu-sukh-lahde-tu",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "सत्युर जे मूरत में, युमु थींदें तूं, सुखु लहदें तूं",
+  "romanTitle": "Satgur Je Murat Mein, Gum Thinde Tu, Sukh Lahde Tu",
+  "firstLine": "सत्युर जे मूरत में, युमु थींदें तूं, सुखु लहदें तूं",
+  "heading": "।। रागु कोह्यारी भजनु ।। 13 ।। 366 ।।",
+  "tek": [
+    "सत्युर जे मूरत में, युमु थींदें तूं, सुखु लहदें तूं"
+  ],
+  "romanTek": [
+    "Satgur Je Murat Mein, Gum Thinde Tu, Sukh Lahde Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सिदिकु सबूरी सादिगी, मनि रखंदें तूं, सुखु लहदें तूं"
+      ],
+      "romanLines": [
+        "Sidik Saburi Sadigi, Man Rakhande Tu, Sukh Lahde Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "फुरननि जे फंद खां छुटी, मरी जीअंदें तूं, सुखु लहदें तूं"
+      ],
+      "romanLines": [
+        "Phurnan Je Phand Khaan Chhuti, Mari Jiande Tu, Sukh Lahde Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "वहिदत वारे विरूंह जो, प्यालो पीअरदें तूं, सुखु लहदें तूं"
+      ],
+      "romanLines": [
+        "Vahidat Vare Viruh Jo, Pyalo Piande Tu, Sukh Lahde Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "बेख़ुदि वारे बहर में, टबी दींदें तूं, सुखु लहंदें तूं"
+      ],
+      "romanLines": [
+        "Bekhnud Vare Bahar Mein, Tubi Dinde Tu, Sukh Lahande Tu"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहे टेऊँ भटिकणु छदे, घरि ईदें तूं, सुखु लहदें तूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Bhatikan Chhade, Ghar Ide Tu, Sukh Lahde Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्युर जे मूरत में, युमु थींदें तूं, सुखु लहदें तूं"
+    ],
+    [
+      "सिदिकु सबूरी सादिगी, मनि रखंदें तूं, सुखु लहदें तूं"
+    ],
+    [
+      "फुरननि जे फंद खां छुटी, मरी जीअंदें तूं, सुखु लहदें तूं"
+    ],
+    [
+      "वहिदत वारे विरूंह जो, प्यालो पीअरदें तूं, सुखु लहदें तूं"
+    ],
+    [
+      "बेख़ुदि वारे बहर में, टबी दींदें तूं, सुखु लहंदें तूं"
+    ],
+    [
+      "कहे टेऊँ भटिकणु छदे, घरि ईदें तूं, सुखु लहदें तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Je Murat Mein, Gum Thinde Tu, Sukh Lahde Tu"
+    ],
+    [
+      "Sidik Saburi Sadigi, Man Rakhande Tu, Sukh Lahde Tu"
+    ],
+    [
+      "Phurnan Je Phand Khaan Chhuti, Mari Jiande Tu, Sukh Lahde Tu"
+    ],
+    [
+      "Vahidat Vare Viruh Jo, Pyalo Piande Tu, Sukh Lahde Tu"
+    ],
+    [
+      "Bekhnud Vare Bahar Mein, Tubi Dinde Tu, Sukh Lahande Tu"
+    ],
+    [
+      "Kahe Teun Bhatikan Chhade, Ghar Ide Tu, Sukh Lahde Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 13,
+  "overallOrder": 366,
+  "bhajanNumber": 366,
+  "pageNumber": 205,
+  "pageLabel": "205",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 205",
+  "updatedAt": "2026-12-21"
+}

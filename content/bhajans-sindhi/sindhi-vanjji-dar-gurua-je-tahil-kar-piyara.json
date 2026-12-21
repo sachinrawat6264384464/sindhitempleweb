@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-vanjji-dar-gurua-je-tahil-kar-piyara",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-vanjji-dar-gurua-je-tahil-kar-piyara",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "वन्ी दरि गुरूअ जे, टहिल करि पियारा",
+  "romanTitle": "Vanjji Dar Gurua Je, Tahil Kar Piyara",
+  "firstLine": "वन्ी दरि गुरूअ जे, टहिल करि पियारा",
+  "heading": "।। रागु पहाड़ी भजनु ।। 11 ।। 456 ।।",
+  "tek": [
+    "वन्ी दरि गुरूअ जे, टहिल करि पियारा ।",
+    "वठी शब्दु गुर खां, अन्दरि करि उचारा"
+  ],
+  "romanTek": [
+    "Vanjji Dar Gurua Je, Tahil Kar Piyara",
+    "Vathi Shabd Gur Khaan, Andar Kar Uchara"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सुरिति खे जुरूअ जे, शब्द में लगाए ।",
+        "धरे ध्यानु दिलि में, दिसिजि तूं निज़ारा"
+      ],
+      "romanLines": [
+        "Surti Khe Gurua Je, Shabd Mein Lagae",
+        "Dhare Dhyan Dil Mein, Disij Tu Nigyara"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "रखी प्रेमु श्रद्धा, करे संगु जुरनि जो ।",
+        "सुणी वचन यथार्थु, वेही करि विचारा"
+      ],
+      "romanLines": [
+        "Rakhi Prem Shraddha, Kare Sang Guran Jo",
+        "Suni Vachan Yatharth, Vehi Kar Vichara"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ काटे, बन्धन सभु जगत जा ।",
+        "ब्रह्म ज्ञान सां तूं, पाइजि मोक्ष द्वारा 3"
+      ],
+      "romanLines": [
+        "Kahe Teun Kate, Bandhan Sab Jagat Ja",
+        "Brahm Gyaan Saan Tu, Paaij Moksh Dvara"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जननी"
+      ],
+      "romanLines": [
+        "Janni"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "वन्ी दरि गुरूअ जे, टहिल करि पियारा ।",
+      "वठी शब्दु गुर खां, अन्दरि करि उचारा"
+    ],
+    [
+      "सुरिति खे जुरूअ जे, शब्द में लगाए ।",
+      "धरे ध्यानु दिलि में, दिसिजि तूं निज़ारा"
+    ],
+    [
+      "रखी प्रेमु श्रद्धा, करे संगु जुरनि जो ।",
+      "सुणी वचन यथार्थु, वेही करि विचारा"
+    ],
+    [
+      "कहे टेऊँ काटे, बन्धन सभु जगत जा ।",
+      "ब्रह्म ज्ञान सां तूं, पाइजि मोक्ष द्वारा 3"
+    ],
+    [
+      "जननी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Vanjji Dar Gurua Je, Tahil Kar Piyara",
+      "Vathi Shabd Gur Khaan, Andar Kar Uchara"
+    ],
+    [
+      "Surti Khe Gurua Je, Shabd Mein Lagae",
+      "Dhare Dhyan Dil Mein, Disij Tu Nigyara"
+    ],
+    [
+      "Rakhi Prem Shraddha, Kare Sang Guran Jo",
+      "Suni Vachan Yatharth, Vehi Kar Vichara"
+    ],
+    [
+      "Kahe Teun Kate, Bandhan Sab Jagat Ja",
+      "Brahm Gyaan Saan Tu, Paaij Moksh Dvara"
+    ],
+    [
+      "Janni"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 11,
+  "overallOrder": 456,
+  "bhajanNumber": 456,
+  "pageNumber": 252,
+  "pageLabel": "252",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 252",
+  "updatedAt": "2026-12-21"
+}

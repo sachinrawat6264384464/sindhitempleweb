@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-munhija-man-prem-rakhi-hal-satsang-mein-harivar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-munhija-man-prem-rakhi-hal-satsang-mein-harivar",
+  "categoryId": "sindhi-raag-zilo",
+  "categoryName": "रागु ज़िलो",
+  "romanCategoryName": "Raag Zilo",
+  "title": "मुंहिंजा मन प्रेमु रखी हलु सत्संग में हरिवारि",
+  "romanTitle": "Munhija Man Prem Rakhi Hal Satsang Mein Harivar",
+  "firstLine": "मुंहिंजा मन प्रेमु रखी हलु सत्संग में हरिवारि",
+  "heading": "।। रागु ज़िलो भजनु ।। 9 ।। 273 ।।",
+  "tek": [
+    "मुंहिंजा मन प्रेमु रखी हलु सत्संग में हरिवारि"
+  ],
+  "romanTek": [
+    "Munhija Man Prem Rakhi Hal Satsang Mein Harivar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्संगु समुझी मोक्ष द्वारो तंहिंसां करि तूं प्यारू ।",
+        "जनम मरण जो रोगु मिटाए करि पंहिंजो निस्तारु"
+      ],
+      "romanLines": [
+        "Satsang Samujhi Moksh Dvaro Tanhhisan Kar Tu Pyar",
+        "Janam Maran Jo Rogh Mitaye Kar Pahinjo Nistar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संतनि जो संगु सीतलु आहे तपति मिटावणहारू ।",
+        "श्रद्धा सां सत् वचन सुणी तूं दिलि पंहिंजीअ खे ठारि"
+      ],
+      "romanLines": [
+        "Santan Jo Sang Sital Aahe Tapat Mitavnahar",
+        "Shraddha Saan Sat Vachan Suni Tu Dil Pahijia Khe Thar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संतनि जो संगु निर्मलु आहे मैलु उतारण हारू ।",
+        "भाव भगति सां टहिल करे तूं पाइ पदार्थ चारि"
+      ],
+      "romanLines": [
+        "Santan Jo Sang Nirmal Aahe Mel Utaran Har",
+        "Bhav Bhagat Saan Tahil Kare Tu Paai Padarth Char"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "साध संगति जी औषधि खाई पाप कलेश निवारि।",
+        "कहे टेऊँ सत्संग मां थींदुड पल में बेड़ो पारि"
+      ],
+      "romanLines": [
+        "Sadh Sangat Ji Oshadh Khai Paap Kalesh Nivar",
+        "Kahe Teun Satsang Maan Thindui Pal Mein Bero Paar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मुंहिंजा मन प्रेमु रखी हलु सत्संग में हरिवारि"
+    ],
+    [
+      "सत्संगु समुझी मोक्ष द्वारो तंहिंसां करि तूं प्यारू ।",
+      "जनम मरण जो रोगु मिटाए करि पंहिंजो निस्तारु"
+    ],
+    [
+      "संतनि जो संगु सीतलु आहे तपति मिटावणहारू ।",
+      "श्रद्धा सां सत् वचन सुणी तूं दिलि पंहिंजीअ खे ठारि"
+    ],
+    [
+      "संतनि जो संगु निर्मलु आहे मैलु उतारण हारू ।",
+      "भाव भगति सां टहिल करे तूं पाइ पदार्थ चारि"
+    ],
+    [
+      "साध संगति जी औषधि खाई पाप कलेश निवारि।",
+      "कहे टेऊँ सत्संग मां थींदुड पल में बेड़ो पारि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Munhija Man Prem Rakhi Hal Satsang Mein Harivar"
+    ],
+    [
+      "Satsang Samujhi Moksh Dvaro Tanhhisan Kar Tu Pyar",
+      "Janam Maran Jo Rogh Mitaye Kar Pahinjo Nistar"
+    ],
+    [
+      "Santan Jo Sang Sital Aahe Tapat Mitavnahar",
+      "Shraddha Saan Sat Vachan Suni Tu Dil Pahijia Khe Thar"
+    ],
+    [
+      "Santan Jo Sang Nirmal Aahe Mel Utaran Har",
+      "Bhav Bhagat Saan Tahil Kare Tu Paai Padarth Char"
+    ],
+    [
+      "Sadh Sangat Ji Oshadh Khai Paap Kalesh Nivar",
+      "Kahe Teun Satsang Maan Thindui Pal Mein Bero Paar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-zilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 9,
+  "overallOrder": 273,
+  "bhajanNumber": 273,
+  "pageNumber": 154,
+  "pageLabel": "154",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 154",
+  "updatedAt": "2026-12-21"
+}

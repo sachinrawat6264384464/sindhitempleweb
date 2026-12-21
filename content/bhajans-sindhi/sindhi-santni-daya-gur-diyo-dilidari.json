@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-santni-daya-gur-diyo-dilidari",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santni-daya-gur-diyo-dilidari",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "संतनि में आहे रामु, श्रद्धा सां करि परिनामु",
+  "romanTitle": "Santni Daya Gur Diyo Dilidari",
+  "firstLine": "संतनि में आहे रामु, श्रद्धा सां करि परिनामु",
+  "heading": "।। रागु भैरवी भजनु ।। 1 ।। 146 ।।",
+  "tek": [
+    "संतनि में आहे रामु, श्रद्धा सां करि परिनामु ।",
+    "सेवा करे पाइ सो सुखधामु"
+  ],
+  "romanTek": [
+    "Santni Daya Gur Diyo Dilidari,",
+    "Diyo Dilidari Maan Vanjan Balihari"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सन्त जो दर्शनु हरि जो दर्शनु, दर्शन सां थे तनु मनु परिसनु,",
+        "सन्त सगुण थी सुन्दरु श्यामु"
+      ],
+      "romanLines": [
+        "Shubh Karm Ja Sadhan Sekhariyokasht Vighn Sab Paap Nivariyo,",
+        "Visire Na Visarin Tu Mohan Murari"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सन्त जी बाणी हरि जी बाणी, जिनि धारी तिनि मुक्ती माणी,",
+        "पुरि करे प्रेम जो दियनि था जामु"
+      ],
+      "romanLines": [
+        "Svasan Saan Sat Shabd Ratayo, Phurina Man Ja Sarv Mitayo,",
+        "Param Udari Ahiyo Par Upkari"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सन्त जी सेवा हरि जी सेवा, जिनि कई तिनिये मिलिया मेवा,",
+        "रहनि सदा से था निष्कामु"
+      ],
+      "romanLines": [
+        "Sant Bhagat Jo Pyalo Pilayo, Vichhungaryil Viriti Svarup Milayo,",
+        "Brahm Vichari Ahiyo Nit Avtari"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सन्त जी दाया हरि जी दाया,महिर सां जिनि दुख दरिद मिटाया,",
+        "कहे टेऊँ कनि पूरणु कामु"
+      ],
+      "romanLines": [
+        "Sant Teun Kar Jor Pukare, Aur Tyag Ayo Sharan Tumhare,",
+        "Gyaan Katari Khani Kat Jam Jari"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संतनि में आहे रामु, श्रद्धा सां करि परिनामु ।",
+      "सेवा करे पाइ सो सुखधामु"
+    ],
+    [
+      "सन्त जो दर्शनु हरि जो दर्शनु, दर्शन सां थे तनु मनु परिसनु,",
+      "सन्त सगुण थी सुन्दरु श्यामु"
+    ],
+    [
+      "सन्त जी बाणी हरि जी बाणी, जिनि धारी तिनि मुक्ती माणी,",
+      "पुरि करे प्रेम जो दियनि था जामु"
+    ],
+    [
+      "सन्त जी सेवा हरि जी सेवा, जिनि कई तिनिये मिलिया मेवा,",
+      "रहनि सदा से था निष्कामु"
+    ],
+    [
+      "सन्त जी दाया हरि जी दाया,महिर सां जिनि दुख दरिद मिटाया,",
+      "कहे टेऊँ कनि पूरणु कामु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santni Daya Gur Diyo Dilidari,",
+      "Diyo Dilidari Maan Vanjan Balihari"
+    ],
+    [
+      "Shubh Karm Ja Sadhan Sekhariyokasht Vighn Sab Paap Nivariyo,",
+      "Visire Na Visarin Tu Mohan Murari"
+    ],
+    [
+      "Svasan Saan Sat Shabd Ratayo, Phurina Man Ja Sarv Mitayo,",
+      "Param Udari Ahiyo Par Upkari"
+    ],
+    [
+      "Sant Bhagat Jo Pyalo Pilayo, Vichhungaryil Viriti Svarup Milayo,",
+      "Brahm Vichari Ahiyo Nit Avtari"
+    ],
+    [
+      "Sant Teun Kar Jor Pukare, Aur Tyag Ayo Sharan Tumhare,",
+      "Gyaan Katari Khani Kat Jam Jari"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 146,
+  "bhajanNumber": 146,
+  "pageNumber": 80,
+  "pageLabel": "80",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 80",
+  "updatedAt": "2026-12-21"
+}

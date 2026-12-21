@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-ram-naam-jo-sumran-kar-tu-chho-tho-paap-kamai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ram-naam-jo-sumran-kar-tu-chho-tho-paap-kamai",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "राम नाम जो सुमरनु करि तूं, छो थो पाप कमाई",
+  "romanTitle": "Ram Naam Jo Sumran Kar Tu, Chho Tho Paap Kamai",
+  "firstLine": "राम नाम जो सुमरनु करि तूं, छो थो पाप कमाई",
+  "heading": "।। रागु कोह्यारी भजनु ।। 9 ।। 362 ।।",
+  "tek": [
+    "राम नाम जो सुमरनु करि तूं, छो थो पाप कमाई ।",
+    "जनमु विद्माईं"
+  ],
+  "romanTek": [
+    "Ram Naam Jo Sumran Kar Tu, Chho Tho Paap Kamai",
+    "Janam Vinjai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कूड़ी काया कूड़ी माया, बादल जी हीअ जाणिजि छाया।",
+        "तंहिंसां छो नींहुं लाई ॥"
+      ],
+      "romanLines": [
+        "Kuri Kaya Kuri Maya, Badal Ji Hia Janij Chhaya",
+        "Tanhinsan Chho Ninhun Lai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "आख्विरि तोखे हलिणो आहे, अंति चिख्या में जलिणो आहे।",
+        "छो थो मोह वधाई"
+      ],
+      "romanLines": [
+        "Aribrar Tokhe Halino Aahe, Ant Chikhya Mein Jalino Aahe",
+        "Chho Tho Moh Badhai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ख़ासु खज़ानो दिसु तूं खोले, चेतनु तुंहिंजे आहे चोले ।",
+        "बाहरि छो वाझाई"
+      ],
+      "romanLines": [
+        "Khras Khazano Dis Tu Khole, Chetan Tuhinje Aahe Chole",
+        "Bahar Chho Vajhai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ हरि सुमरि सवेरो, चोरासीअ जो कटि तूं फेरो ।",
+        "छो थो रूह रुलाईं"
+      ],
+      "romanLines": [
+        "Kahe Teun Hari Sumar Savero, Chorasia Jo Kat Tu Phero",
+        "Chho Tho Ruh Rulai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "राम नाम जो सुमरनु करि तूं, छो थो पाप कमाई ।",
+      "जनमु विद्माईं"
+    ],
+    [
+      "कूड़ी काया कूड़ी माया, बादल जी हीअ जाणिजि छाया।",
+      "तंहिंसां छो नींहुं लाई ॥"
+    ],
+    [
+      "आख्विरि तोखे हलिणो आहे, अंति चिख्या में जलिणो आहे।",
+      "छो थो मोह वधाई"
+    ],
+    [
+      "ख़ासु खज़ानो दिसु तूं खोले, चेतनु तुंहिंजे आहे चोले ।",
+      "बाहरि छो वाझाई"
+    ],
+    [
+      "कहे टेऊँ हरि सुमरि सवेरो, चोरासीअ जो कटि तूं फेरो ।",
+      "छो थो रूह रुलाईं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ram Naam Jo Sumran Kar Tu, Chho Tho Paap Kamai",
+      "Janam Vinjai"
+    ],
+    [
+      "Kuri Kaya Kuri Maya, Badal Ji Hia Janij Chhaya",
+      "Tanhinsan Chho Ninhun Lai"
+    ],
+    [
+      "Aribrar Tokhe Halino Aahe, Ant Chikhya Mein Jalino Aahe",
+      "Chho Tho Moh Badhai"
+    ],
+    [
+      "Khras Khazano Dis Tu Khole, Chetan Tuhinje Aahe Chole",
+      "Bahar Chho Vajhai"
+    ],
+    [
+      "Kahe Teun Hari Sumar Savero, Chorasia Jo Kat Tu Phero",
+      "Chho Tho Ruh Rulai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 9,
+  "overallOrder": 362,
+  "bhajanNumber": 362,
+  "pageNumber": 203,
+  "pageLabel": "203",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 203",
+  "updatedAt": "2026-12-21"
+}

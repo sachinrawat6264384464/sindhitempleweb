@@ -1,0 +1,121 @@
+{
+  "id": "sindhi-sadh-sangat-mein-hali-piyara-sik-saan-jap-satnam",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sadh-sangat-mein-hali-piyara-sik-saan-jap-satnam",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "साध संगति में हली पियारा सिक सां जपि सत्नामु",
+  "romanTitle": "Sadh Sangat Mein Hali Piyara Sik Saan Jap Satnam",
+  "firstLine": "साध संगति में हली पियारा सिक सां जपि सत्नामु",
+  "heading": "।। रागु पहाड़ी भजनु ।। 55 ।। 500 ।।",
+  "tek": [
+    "साध संगति में हली पियारा सिक सां जपि सत्नामु,",
+    "जंहिंमां पाई तूं आरामु ।",
+    "हरि सुमरन बिनु मिले न कंहिंखे प्रभू पूरणु कामु"
+  ],
+  "romanTek": [
+    "Sadh Sangat Mein Hali Piyara Sik Saan Jap Satnam,",
+    "Janhtiman Pai Tu Aram",
+    "Hari Sumran Bin Mile Na Kanhinkhe Prabhu Puran Kam"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रामु जपे जे भगत बणी विया, मालिक जे मनि सेई वणी विया।",
+        "पाए जीवनमुक्ति मणी विया, काटे आवागमन आअणी विया ।",
+        "राम कृपा सां सभुको तिनिखे पियो करे प्रणामु"
+      ],
+      "romanLines": [
+        "Ram Jape Je Bhagat Bani Viya, Malik Je Man Sei Vani Viya",
+        "Paaye Jivnamukt Mani Viya, Kate Avagman Ani Viya",
+        "Ram Kripa Saan Sabhuko Tinikhe Piyo Kare Pranam"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम जपण में आहे आनन्दु, मिले जंहींसां पदु परमानन्दु ।",
+        "भरे मन में गुण ज्ञान सुगन्धु, काटे कर्म काल जो फंदु ।",
+        "जन्म मरण जो चकरु मिटाए दे थो सुख जो धामु"
+      ],
+      "romanLines": [
+        "Ram Japan Mein Ahe Anand, Mile Jahisa Padh Parmansand",
+        "Bhare Man Mein Gun Gyaan Sughandh, Kate Karm Kaal Jo Phand",
+        "Janm Maran Jo Chakar Mitaye De Tho Sukh Jo Dham"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ करि संतनि सुहिबत, राम नाम जी सिखु तूं मुहिबत।",
+        "कढी कामु कावड़ि ऐं कुलिफ़त, रखु अन्दर में एको उलिफ़त।",
+        "सेवा करि तूं तिनिजी सिक सां रही सदा निष्कामु"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Santan Suhibat, Ram Naam Ji Sikh Tu Muhibat",
+        "Kadhi Kam Kavar Ain Kulifat, Rakh Andar Mein Eko Ulifat",
+        "Seva Kar Tu Tiniji Sik Saan Rahi Sada Nishkam"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साध संगति में हली पियारा सिक सां जपि सत्नामु,",
+      "जंहिंमां पाई तूं आरामु ।",
+      "हरि सुमरन बिनु मिले न कंहिंखे प्रभू पूरणु कामु"
+    ],
+    [
+      "रामु जपे जे भगत बणी विया, मालिक जे मनि सेई वणी विया।",
+      "पाए जीवनमुक्ति मणी विया, काटे आवागमन आअणी विया ।",
+      "राम कृपा सां सभुको तिनिखे पियो करे प्रणामु"
+    ],
+    [
+      "राम जपण में आहे आनन्दु, मिले जंहींसां पदु परमानन्दु ।",
+      "भरे मन में गुण ज्ञान सुगन्धु, काटे कर्म काल जो फंदु ।",
+      "जन्म मरण जो चकरु मिटाए दे थो सुख जो धामु"
+    ],
+    [
+      "कहे टेऊँ करि संतनि सुहिबत, राम नाम जी सिखु तूं मुहिबत।",
+      "कढी कामु कावड़ि ऐं कुलिफ़त, रखु अन्दर में एको उलिफ़त।",
+      "सेवा करि तूं तिनिजी सिक सां रही सदा निष्कामु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sadh Sangat Mein Hali Piyara Sik Saan Jap Satnam,",
+      "Janhtiman Pai Tu Aram",
+      "Hari Sumran Bin Mile Na Kanhinkhe Prabhu Puran Kam"
+    ],
+    [
+      "Ram Jape Je Bhagat Bani Viya, Malik Je Man Sei Vani Viya",
+      "Paaye Jivnamukt Mani Viya, Kate Avagman Ani Viya",
+      "Ram Kripa Saan Sabhuko Tinikhe Piyo Kare Pranam"
+    ],
+    [
+      "Ram Japan Mein Ahe Anand, Mile Jahisa Padh Parmansand",
+      "Bhare Man Mein Gun Gyaan Sughandh, Kate Karm Kaal Jo Phand",
+      "Janm Maran Jo Chakar Mitaye De Tho Sukh Jo Dham"
+    ],
+    [
+      "Kahe Teun Kar Santan Suhibat, Ram Naam Ji Sikh Tu Muhibat",
+      "Kadhi Kam Kavar Ain Kulifat, Rakh Andar Mein Eko Ulifat",
+      "Seva Kar Tu Tiniji Sik Saan Rahi Sada Nishkam"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 55,
+  "overallOrder": 500,
+  "bhajanNumber": 500,
+  "pageNumber": 276,
+  "pageLabel": "276",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 276",
+  "updatedAt": "2026-12-21"
+}

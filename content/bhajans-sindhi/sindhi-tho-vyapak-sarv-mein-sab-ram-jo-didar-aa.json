@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-tho-vyapak-sarv-mein-sab-ram-jo-didar-aa",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-tho-vyapak-sarv-mein-sab-ram-jo-didar-aa",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "थो लिकाए पाप पापी जे करीं सँसार खां",
+  "romanTitle": "Tho Vyapak Sarv Mein Sab Ram Jo Didar Aa",
+  "firstLine": "थो लिकाए पाप पापी जे करीं सँसार खां",
+  "heading": "।। रागु भैरवी भजनु ।। 30 ।। 175 ।।",
+  "tek": [
+    "थो लिकाए पाप पापी जे करीं सँसार खां ।",
+    "से लिकल हरिणिज़ि न रहंदड प्रभूअ जाणणहार खां"
+  ],
+  "romanTek": [
+    "Tho Vyapak Sarv Mein Sab Ram Jo Didar Aa",
+    "Ram Sab Rang Mein Ramyo Sab Ram Jo Jinsar Aa"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जे लिकी तूं पाप माण्हुनि खां कंदें गुझ जोह में ।",
+        "से छिपाए कीन सघंदें कदहिं सत् करितार खां"
+      ],
+      "romanLines": [
+        "Je Surij Agn Tara Ram Chandr Char Aa",
+        "Ram Ji Aa Jot Sabhmen Ram Jo Chimikar Aa"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "चंडु सूरिजु पवनु पाणी अग्नि भूं आकासु भी ।",
+        "था दिसनि सभु दोह तुंहिंजा जे करीं गेंवार खां"
+      ],
+      "romanLines": [
+        "Chandu Raja Ram Praja Ram Palnahar Aa",
+        "Ram Mangato Thi Mange Tho Ram Hi Dataru Aa"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "चित्रगुप्ता भी लिखनि था मनुष जे पुण्य पाप खे ।",
+        "शाहिदी दिलि भी दिए थी दिसु पुछी वीचार खां"
+      ],
+      "romanLines": [
+        "Chitraguptaa Andar Ram Bahar Ram Hi Chaudhar Aa",
+        "Ram Jal Mein Ram Thal Mein Ram Jo Vistaru Aa"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ पाप सां दुखु नीच जूणीअ में मिले ।",
+        "नामु जपि शुभ कर्म करि डिजु पाप जे वहिंवार खां"
+      ],
+      "romanLines": [
+        "Kahe Teun Sagun Nirgun Ram Hi Nirdhar Aa",
+        "Ram Hi Sab Rand Aahe Ram Khelnahar Aa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "थो लिकाए पाप पापी जे करीं सँसार खां ।",
+      "से लिकल हरिणिज़ि न रहंदड प्रभूअ जाणणहार खां"
+    ],
+    [
+      "जे लिकी तूं पाप माण्हुनि खां कंदें गुझ जोह में ।",
+      "से छिपाए कीन सघंदें कदहिं सत् करितार खां"
+    ],
+    [
+      "चंडु सूरिजु पवनु पाणी अग्नि भूं आकासु भी ।",
+      "था दिसनि सभु दोह तुंहिंजा जे करीं गेंवार खां"
+    ],
+    [
+      "चित्रगुप्ता भी लिखनि था मनुष जे पुण्य पाप खे ।",
+      "शाहिदी दिलि भी दिए थी दिसु पुछी वीचार खां"
+    ],
+    [
+      "कहे टेऊँ पाप सां दुखु नीच जूणीअ में मिले ।",
+      "नामु जपि शुभ कर्म करि डिजु पाप जे वहिंवार खां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tho Vyapak Sarv Mein Sab Ram Jo Didar Aa",
+      "Ram Sab Rang Mein Ramyo Sab Ram Jo Jinsar Aa"
+    ],
+    [
+      "Je Surij Agn Tara Ram Chandr Char Aa",
+      "Ram Ji Aa Jot Sabhmen Ram Jo Chimikar Aa"
+    ],
+    [
+      "Chandu Raja Ram Praja Ram Palnahar Aa",
+      "Ram Mangato Thi Mange Tho Ram Hi Dataru Aa"
+    ],
+    [
+      "Chitraguptaa Andar Ram Bahar Ram Hi Chaudhar Aa",
+      "Ram Jal Mein Ram Thal Mein Ram Jo Vistaru Aa"
+    ],
+    [
+      "Kahe Teun Sagun Nirgun Ram Hi Nirdhar Aa",
+      "Ram Hi Sab Rand Aahe Ram Khelnahar Aa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 30,
+  "overallOrder": 175,
+  "bhajanNumber": 175,
+  "pageNumber": 96,
+  "pageLabel": "96",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 96",
+  "updatedAt": "2026-12-21"
+}

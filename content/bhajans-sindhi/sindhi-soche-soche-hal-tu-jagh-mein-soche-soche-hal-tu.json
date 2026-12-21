@@ -1,0 +1,117 @@
+{
+  "id": "sindhi-soche-soche-hal-tu-jagh-mein-soche-soche-hal-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-soche-soche-hal-tu-jagh-mein-soche-soche-hal-tu",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "सोचे सोचे हलु तूं, जग में सोचे सोचे हलु तूं",
+  "romanTitle": "Soche Soche Hal Tu, Jagh Mein Soche Soche Hal Tu",
+  "firstLine": "सोचे सोचे हलु तूं, जग में सोचे सोचे हलु तूं",
+  "heading": "।। रागु भैरवी भजनु ।। 75 ।। 220 ।।",
+  "tek": [
+    "सोचे सोचे हलु तूं, जग में सोचे सोचे हलु तूं ।",
+    "भजनु करि भणिवान जो कटि पाप जो मलु तूं"
+  ],
+  "romanTek": [
+    "Soche Soche Hal Tu, Jagh Mein Soche Soche Hal Tu",
+    "Bhajan Kar Bhagivan Jo Kat Paap Jo Mal Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भजन बिनु भणिवानु कदहीं कीन थे राज़ी,",
+        "मस्त मन खे जीति जग में वठु खटी बाज़ी,",
+        "भोग विषयुनि में भुलाइजि नां प्रभू पलु तूं"
+      ],
+      "romanLines": [
+        "Bhajan Bin Bhagwan Kadhin Kin The Razi,",
+        "Mast Man Khe Jit Jag Mein Bath Khati Bazi,",
+        "Bhog Vishyun Mein Bhulaij Naan Prabhu Pal Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भजन बिनु भणिवान जे बियो कोन थी संगी,",
+        "दिलि दुनियां खां तूं हटाए नामु जपि नंगी,",
+        "जुणनि रूपी धनु कठो करि त्याजे वलु छलु तूं"
+      ],
+      "romanLines": [
+        "Bhajan Bin Bhagivan Je Biyo Kon Thi Sangi,",
+        "Dil Duniya Khaan Tu Hatae Naam Jap Nangi,",
+        "Gunan Rupi Dhan Katho Kar Tyage Bal Chhal Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ समुझु प्यारे दिसु करे वीचारू,",
+        "भवसागर मां हरि भजन बिनु कीन थे त उद्धारू,",
+        "राम जो नितु ध्यानु धरि जपि नामु निर्मलु तूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Samujh Pyare Dis Kare Vichar,",
+        "Bhavsagar Maan Hari Bhajan Bin Kin The Ta Udddhar,",
+        "Ram Jo Nit Dhyan Dhar Jap Naam Nirmal Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सोचे सोचे हलु तूं, जग में सोचे सोचे हलु तूं ।",
+      "भजनु करि भणिवान जो कटि पाप जो मलु तूं"
+    ],
+    [
+      "भजन बिनु भणिवानु कदहीं कीन थे राज़ी,",
+      "मस्त मन खे जीति जग में वठु खटी बाज़ी,",
+      "भोग विषयुनि में भुलाइजि नां प्रभू पलु तूं"
+    ],
+    [
+      "भजन बिनु भणिवान जे बियो कोन थी संगी,",
+      "दिलि दुनियां खां तूं हटाए नामु जपि नंगी,",
+      "जुणनि रूपी धनु कठो करि त्याजे वलु छलु तूं"
+    ],
+    [
+      "कहे टेऊँ समुझु प्यारे दिसु करे वीचारू,",
+      "भवसागर मां हरि भजन बिनु कीन थे त उद्धारू,",
+      "राम जो नितु ध्यानु धरि जपि नामु निर्मलु तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Soche Soche Hal Tu, Jagh Mein Soche Soche Hal Tu",
+      "Bhajan Kar Bhagivan Jo Kat Paap Jo Mal Tu"
+    ],
+    [
+      "Bhajan Bin Bhagwan Kadhin Kin The Razi,",
+      "Mast Man Khe Jit Jag Mein Bath Khati Bazi,",
+      "Bhog Vishyun Mein Bhulaij Naan Prabhu Pal Tu"
+    ],
+    [
+      "Bhajan Bin Bhagivan Je Biyo Kon Thi Sangi,",
+      "Dil Duniya Khaan Tu Hatae Naam Jap Nangi,",
+      "Gunan Rupi Dhan Katho Kar Tyage Bal Chhal Tu"
+    ],
+    [
+      "Kahe Teun Samujh Pyare Dis Kare Vichar,",
+      "Bhavsagar Maan Hari Bhajan Bin Kin The Ta Udddhar,",
+      "Ram Jo Nit Dhyan Dhar Jap Naam Nirmal Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 75,
+  "overallOrder": 220,
+  "bhajanNumber": 220,
+  "pageNumber": 124,
+  "pageLabel": "124",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 124",
+  "updatedAt": "2026-12-21"
+}

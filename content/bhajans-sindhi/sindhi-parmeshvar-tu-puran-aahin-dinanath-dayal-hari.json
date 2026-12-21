@@ -1,0 +1,118 @@
+{
+  "id": "sindhi-parmeshvar-tu-puran-aahin-dinanath-dayal-hari",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-parmeshvar-tu-puran-aahin-dinanath-dayal-hari",
+  "categoryId": "sindhi-raag-raamkali",
+  "categoryName": "रागु रामकली",
+  "romanCategoryName": "Raag Raamkali",
+  "title": "परमेश्वर तूं पूरनु आहीं दीनानाथ दयालु हरी",
+  "romanTitle": "Parmeshvar Tu Puran Aahin Dinanath Dayal Hari",
+  "firstLine": "परमेश्वर तूं पूरनु आहीं दीनानाथ दयालु हरी",
+  "heading": "।। रागु रामकली भजनु ।। 1 ।। 5 ।।",
+  "tek": [
+    "परमेश्वर तूं पूरनु आहीं दीनानाथ दयालु हरी"
+  ],
+  "romanTek": [
+    "Parmeshvar Tu Puran Aahin Dinanath Dayal Hari"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अँगु अँगु मुंहिंजो ऐबनि भरियो कहिड़ो करियां हालु हरी।",
+        "मूं पापीअ खे पावनु करियो जम जो काटे जालु हरी ॥"
+      ],
+      "romanLines": [
+        "Angu Priti Prabhu Ji Aahe, Kahe Teun Ja Tor Nibhae",
+        "Hin Lok Parlok Manjhara"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जपु तपु संयमु कोन कयो मूं ब्रतु न नेमु विशालु हरी।",
+        "करमहीण ते कृपा करियो जाणी पंहिंजो बालु हरी"
+      ],
+      "romanLines": [
+        "Japu Raag Raamkali Bhajan || 1"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जुज जुग में जिअँ निज भक्तनि जी पैज रख्यड रस्रिपाल हरी।",
+        "मुहिंजी भी तिअँ लाज बचाए नंगु पालिजि नंगपाल हरी"
+      ],
+      "romanLines": [
+        "Juj Ang Muhinjo Aiban Bhariyo Kahiro Kariyan Hal Hari",
+        "Mu Papia Khe Pavan Kariyo Jam Jo Kate Jal Hari"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ ही अरिज़ु अघायो करुणासिन्धु कृपाल हरी।",
+        "ज्ञानु गरीबी ज्ञाता देई मूंखे कयो निहालु हरी"
+      ],
+      "romanLines": [
+        "Kahe Tap Sanyam Kon Kayo Mu Vrat Na Nem Vishal Hari",
+        "Karmahin Te Kripa Kariyo Jaani Pahinjo Bal Hari"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "परमेश्वर तूं पूरनु आहीं दीनानाथ दयालु हरी"
+    ],
+    [
+      "अँगु अँगु मुंहिंजो ऐबनि भरियो कहिड़ो करियां हालु हरी।",
+      "मूं पापीअ खे पावनु करियो जम जो काटे जालु हरी ॥"
+    ],
+    [
+      "जपु तपु संयमु कोन कयो मूं ब्रतु न नेमु विशालु हरी।",
+      "करमहीण ते कृपा करियो जाणी पंहिंजो बालु हरी"
+    ],
+    [
+      "जुज जुग में जिअँ निज भक्तनि जी पैज रख्यड रस्रिपाल हरी।",
+      "मुहिंजी भी तिअँ लाज बचाए नंगु पालिजि नंगपाल हरी"
+    ],
+    [
+      "कहे टेऊँ ही अरिज़ु अघायो करुणासिन्धु कृपाल हरी।",
+      "ज्ञानु गरीबी ज्ञाता देई मूंखे कयो निहालु हरी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Parmeshvar Tu Puran Aahin Dinanath Dayal Hari"
+    ],
+    [
+      "Angu Priti Prabhu Ji Aahe, Kahe Teun Ja Tor Nibhae",
+      "Hin Lok Parlok Manjhara"
+    ],
+    [
+      "Japu Raag Raamkali Bhajan || 1"
+    ],
+    [
+      "Juj Ang Muhinjo Aiban Bhariyo Kahiro Kariyan Hal Hari",
+      "Mu Papia Khe Pavan Kariyo Jam Jo Kate Jal Hari"
+    ],
+    [
+      "Kahe Tap Sanyam Kon Kayo Mu Vrat Na Nem Vishal Hari",
+      "Karmahin Te Kripa Kariyo Jaani Pahinjo Bal Hari"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-raamkali",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 5,
+  "bhajanNumber": 5,
+  "pageNumber": 2,
+  "pageLabel": "2",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 2",
+  "updatedAt": "2026-12-21"
+}

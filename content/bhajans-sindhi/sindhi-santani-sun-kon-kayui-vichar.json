@@ -1,0 +1,131 @@
+{
+  "id": "sindhi-santani-sun-kon-kayui-vichar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santani-sun-kon-kayui-vichar",
+  "categoryId": "sindhi-raag-tori",
+  "categoryName": "रागु तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "सन्तनि जो सुणु ज्ञानु गुरुमुख",
+  "romanTitle": "Santani Sun Kon Kayui Vichar",
+  "firstLine": "सन्तनि जो सुणु ज्ञानु गुरुमुख",
+  "heading": "।। रागु तोड़ी भजनु ।। 1 ।। 137 ।।",
+  "tek": [
+    "सन्तनि जो सुणु ज्ञानु गुरुमुख,",
+    "महिल इहा थई ज्ञान पाइण जी"
+  ],
+  "romanTek": [
+    "Santani Sun Kon Kayui Vichar,",
+    "Ujal Dehi Ien Ganvayi Bina Bhajan Karitar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भागनि सां घरि आया तुहिंजे, सालिक सन्त सुजान ॥"
+      ],
+      "romanLines": [
+        "Bhaagni Hari Ji Aahe Jag Mein, Sab Karman Khaan Sar",
+        "Suni Suni Naan Samujh Pirayi, Janam Kayui Bekar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "वब्णण पुजाणां मुश्किलि मिलंदड, ज्ञानी से जुणिवान"
+      ],
+      "romanLines": [
+        "Vabnan Mamat Matisar Na Chhadiyui, Kam Krodh Ahankar",
+        "Karan Lagen Nit Pachar Parai, Tante Toh Dhikar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "श्रद्धा धारे पुछु तूं तिनिखां, कीअं मिले भणिवानु"
+      ],
+      "romanLines": [
+        "Shraddhaa Thi Janhin Lai Aen, So Na Kayui Vapar",
+        "Dharmarai Ut Kin Chhadindui, Puro Kandui Acharu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सन्त सुणाइनि जेकी तोखे, तंहिंजो धरि तूं ध्यानु"
+      ],
+      "romanLines": [
+        "Sant Ji Mas Kar Suriti Lekhan, Thiu Tu Likhnehar",
+        "Kahe Teun Likh Ram Naam Ur, Pai Moksh Dvar"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहे टेऊँ सा रहति रही तूं, पंहिंजो करि कल्यानु"
+      ],
+      "romanLines": [
+        "Kahe Teun Saa Rahti Rahi Tu, Panhinjo Kari Kalyaanu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सन्तनि जो सुणु ज्ञानु गुरुमुख,",
+      "महिल इहा थई ज्ञान पाइण जी"
+    ],
+    [
+      "भागनि सां घरि आया तुहिंजे, सालिक सन्त सुजान ॥"
+    ],
+    [
+      "वब्णण पुजाणां मुश्किलि मिलंदड, ज्ञानी से जुणिवान"
+    ],
+    [
+      "श्रद्धा धारे पुछु तूं तिनिखां, कीअं मिले भणिवानु"
+    ],
+    [
+      "सन्त सुणाइनि जेकी तोखे, तंहिंजो धरि तूं ध्यानु"
+    ],
+    [
+      "कहे टेऊँ सा रहति रही तूं, पंहिंजो करि कल्यानु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santani Sun Kon Kayui Vichar,",
+      "Ujal Dehi Ien Ganvayi Bina Bhajan Karitar"
+    ],
+    [
+      "Bhaagni Hari Ji Aahe Jag Mein, Sab Karman Khaan Sar",
+      "Suni Suni Naan Samujh Pirayi, Janam Kayui Bekar"
+    ],
+    [
+      "Vabnan Mamat Matisar Na Chhadiyui, Kam Krodh Ahankar",
+      "Karan Lagen Nit Pachar Parai, Tante Toh Dhikar"
+    ],
+    [
+      "Shraddhaa Thi Janhin Lai Aen, So Na Kayui Vapar",
+      "Dharmarai Ut Kin Chhadindui, Puro Kandui Acharu"
+    ],
+    [
+      "Sant Ji Mas Kar Suriti Lekhan, Thiu Tu Likhnehar",
+      "Kahe Teun Likh Ram Naam Ur, Pai Moksh Dvar"
+    ],
+    [
+      "Kahe Teun Saa Rahti Rahi Tu, Panhinjo Kari Kalyaanu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tori",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 137,
+  "bhajanNumber": 137,
+  "pageNumber": 75,
+  "pageLabel": "75",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 75",
+  "updatedAt": "2026-12-21"
+}

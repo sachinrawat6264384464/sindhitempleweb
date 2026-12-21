@@ -1,0 +1,91 @@
+{
+  "id": "sindhi-sant-sacha-je-parmeshvar-ja-sab-jo-mangan-khar-ada",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sant-sacha-je-parmeshvar-ja-sab-jo-mangan-khar-ada",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "सन्त सचा जे परमेश्वर जा, सभ जो मांगनि खैरु अदा",
+  "romanTitle": "Sant Sacha Je Parmeshvar Ja, Sab Jo Mangan Khar Ada",
+  "firstLine": "सन्त सचा जे परमेश्वर जा, सभ जो मांगनि खैरु अदा",
+  "heading": "।। रागु तिलंगु भजनु ।। 63 ।। 344 ।।",
+  "tek": [
+    "सन्त सचा जे परमेश्वर जा, सभ जो मांगनि खैरु अदा"
+  ],
+  "romanTek": [
+    "Sant Sacha Je Parmeshvar Ja, Sab Jo Mangan Khar Ada"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भलो चवे या बुरो चवे को, कंहिं सां कनि ना वैरु अदा ॥",
+        "बे दावा थी दुनियां अन्दरि, सालिक कनि था सैरु अदा"
+      ],
+      "romanLines": [
+        "Bhalo Chave Ya Buro Chave Ko, Kahin Saan Kan Na Vair Ada"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "साहिब जी सभु सूरत जाणीं, रखनि न मन में गैर अदा"
+      ],
+      "romanLines": [
+        "Saahib Dava Thi Duniya Andar, Salik Kan Tha Ser Ada"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँँ से माय वसाइनि, जिते रखनि हू पेरा अदा"
+      ],
+      "romanLines": [
+        "Kahe Ji Sab Surat Jaani, Rakhan Na Man Mein Shair Ada"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सन्त सचा जे परमेश्वर जा, सभ जो मांगनि खैरु अदा"
+    ],
+    [
+      "भलो चवे या बुरो चवे को, कंहिं सां कनि ना वैरु अदा ॥",
+      "बे दावा थी दुनियां अन्दरि, सालिक कनि था सैरु अदा"
+    ],
+    [
+      "साहिब जी सभु सूरत जाणीं, रखनि न मन में गैर अदा"
+    ],
+    [
+      "कहे टेऊँँ से माय वसाइनि, जिते रखनि हू पेरा अदा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sant Sacha Je Parmeshvar Ja, Sab Jo Mangan Khar Ada"
+    ],
+    [
+      "Bhalo Chave Ya Buro Chave Ko, Kahin Saan Kan Na Vair Ada"
+    ],
+    [
+      "Saahib Dava Thi Duniya Andar, Salik Kan Tha Ser Ada"
+    ],
+    [
+      "Kahe Ji Sab Surat Jaani, Rakhan Na Man Mein Shair Ada"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 63,
+  "overallOrder": 344,
+  "bhajanNumber": 344,
+  "pageNumber": 192,
+  "pageLabel": "192",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 192",
+  "updatedAt": "2026-12-21"
+}

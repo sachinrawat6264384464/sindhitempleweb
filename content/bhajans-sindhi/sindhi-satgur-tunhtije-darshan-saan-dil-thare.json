@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-satgur-tunhtije-darshan-saan-dil-thare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-tunhtije-darshan-saan-dil-thare",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "सत्युर तुंहिंजे दर्शन सां दिलि ठरे",
+  "romanTitle": "Satgur Tunhtije Darshan Saan Dil Thare",
+  "firstLine": "सत्युर तुंहिंजे दर्शन सां दिलि ठरे",
+  "heading": "।। रागु तिलंगु भजनु ।। 23 ।। 304 ।।",
+  "tek": [
+    "सत्युर तुंहिंजे दर्शन सां दिलि ठरे ।",
+    "दर्शन सां सभु पाप मिटनि था दुर्मति मन जी टरे"
+  ],
+  "romanTek": [
+    "Satgur Tunhtije Darshan Saan Dil Thare",
+    "Darshan Saan Sab Paap Mitan Tha Durmat Man Ji Tare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्णुर तो दरि अचनि सुवाली, मूरि न मोटनि सेई खाली।",
+        "कारजु तिनिजो सरे"
+      ],
+      "romanLines": [
+        "Satgur To Dar Achan Suvali, Mur Na Motan Sei Khali",
+        "Karaj Tinijo Sare"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्गुर तो दरि टहिल कमाइनि, चारि पदारथ सेई पाइनि।",
+        "भारु तिनींजो वरे"
+      ],
+      "romanLines": [
+        "Satgur To Dar Tahil Kamain, Char Padarath Sei Pain",
+        "Bhag Tininjo Vare"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्युर तुंहिंजो नामु जपिनि जे, नर्क अग्नि में कीन तपनि से।",
+        "जमु भी तिनिखां दरे"
+      ],
+      "romanLines": [
+        "Satgur Tuhinjo Naam Japin Je, Nark Agn Mein Kin Tapan Se",
+        "Jam Bhi Tinikhan Dare"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सुणु सत्गुर स्वामी, हीणनि जो तूं आहीं हामी ।",
+        "शरनि पवे सो तरे 4"
+      ],
+      "romanLines": [
+        "Kahe Teun Sun Satgur Svami, Hinan Jo Tu Aahin Hami",
+        "Sharan Pave So Tare"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्युर तुंहिंजे दर्शन सां दिलि ठरे ।",
+      "दर्शन सां सभु पाप मिटनि था दुर्मति मन जी टरे"
+    ],
+    [
+      "सत्णुर तो दरि अचनि सुवाली, मूरि न मोटनि सेई खाली।",
+      "कारजु तिनिजो सरे"
+    ],
+    [
+      "सत्गुर तो दरि टहिल कमाइनि, चारि पदारथ सेई पाइनि।",
+      "भारु तिनींजो वरे"
+    ],
+    [
+      "सत्युर तुंहिंजो नामु जपिनि जे, नर्क अग्नि में कीन तपनि से।",
+      "जमु भी तिनिखां दरे"
+    ],
+    [
+      "कहे टेऊँ सुणु सत्गुर स्वामी, हीणनि जो तूं आहीं हामी ।",
+      "शरनि पवे सो तरे 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Tunhtije Darshan Saan Dil Thare",
+      "Darshan Saan Sab Paap Mitan Tha Durmat Man Ji Tare"
+    ],
+    [
+      "Satgur To Dar Achan Suvali, Mur Na Motan Sei Khali",
+      "Karaj Tinijo Sare"
+    ],
+    [
+      "Satgur To Dar Tahil Kamain, Char Padarath Sei Pain",
+      "Bhag Tininjo Vare"
+    ],
+    [
+      "Satgur Tuhinjo Naam Japin Je, Nark Agn Mein Kin Tapan Se",
+      "Jam Bhi Tinikhan Dare"
+    ],
+    [
+      "Kahe Teun Sun Satgur Svami, Hinan Jo Tu Aahin Hami",
+      "Sharan Pave So Tare"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 23,
+  "overallOrder": 304,
+  "bhajanNumber": 304,
+  "pageNumber": 172,
+  "pageLabel": "172",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 172",
+  "updatedAt": "2026-12-21"
+}

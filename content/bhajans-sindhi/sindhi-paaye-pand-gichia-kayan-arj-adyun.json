@@ -1,0 +1,155 @@
+{
+  "id": "sindhi-paaye-pand-gichia-kayan-arj-adyun",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-paaye-pand-gichia-kayan-arj-adyun",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "पाए पांदु शिचीअ कयां अर्जु अ््यूं",
+  "romanTitle": "Paaye Pand Gichia Kayan Arj Adyun",
+  "firstLine": "पाए पांदु शिचीअ कयां अर्जु अ््यूं",
+  "heading": "।। रागु तिलंगु भजनु ।। 1 ।। 282 ।।",
+  "tek": [
+    "पाए पांदु शिचीअ कयां अर्जु अ््यूं,",
+    "लगो आहे नींहु नेणनि जो"
+  ],
+  "romanTek": [
+    "Paaye Pand Gichia Kayan Arj Adyun",
+    "Lago Aahe Ninhun Nenan Jo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कचीअ जो कौलु मूं कयड़ो, वठी वासींग जिअं वयड़ो।",
+        "दाढो दंगु लगणु, से झाड़ें विझणु,",
+        "छुटणु नांहे फट फीणनि जो ॥"
+      ],
+      "romanLines": [
+        "Krachia Jo Kol Mu Kayro, Vathi Vasing Jiyan Vayro",
+        "Dadho Dang Lagan, Save Jharu Vijhan;",
+        "Chhutan Nanhe Pha Phinan Jo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "चारण जे चंग खां सुहिणो, मिरुनि मुशिताकु मन मुहिणो।",
+        "पहिजो पाणु कुहणु, ऐं वढे दियणु,",
+        "इहो कमु आहि लखीणनि जो"
+      ],
+      "romanLines": [
+        "Charan Je Chang Khaan Suhino, Mirun Mushitak Man Muhino",
+        "Pahinjo Paan Kuhan, Ain Vadhe Diyan,",
+        "Iho Kam Aahi Lakhinan Jo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अठारें खंड खां त परे, अखण्डु जिति जोति थी त बरे ।",
+        "उति पाणु लखणाु, ऐं ध्यानु धरणु,",
+        "इहो कमु नांहिं हीणनि जो"
+      ],
+      "romanLines": [
+        "Athar Khand Khaan Ta Pare, Akhand Jit Jot Thi Ta Bare",
+        "Ut Paan Lakhan, Ain Dhyan Dharan,",
+        "Iho Kam Nanhin Hinan Jo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कर जोड़े कहे टेऊँ, प्यालो मस्तु पीतो मूं ।",
+        "सो5हम् भरे पियणु, ऐं बे खे दियणु,",
+        "सचो ही दानु सेणनि जो"
+      ],
+      "romanLines": [
+        "Kar Jore Kahe Teun, Pyalo Mast Pito Mu",
+        "Soham Bhare Piyan, Ain Be Khe Diyan,",
+        "Sacho Hi Dan Senan Jo"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डी"
+      ],
+      "romanLines": [
+        "Di"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पाए पांदु शिचीअ कयां अर्जु अ््यूं,",
+      "लगो आहे नींहु नेणनि जो"
+    ],
+    [
+      "कचीअ जो कौलु मूं कयड़ो, वठी वासींग जिअं वयड़ो।",
+      "दाढो दंगु लगणु, से झाड़ें विझणु,",
+      "छुटणु नांहे फट फीणनि जो ॥"
+    ],
+    [
+      "चारण जे चंग खां सुहिणो, मिरुनि मुशिताकु मन मुहिणो।",
+      "पहिजो पाणु कुहणु, ऐं वढे दियणु,",
+      "इहो कमु आहि लखीणनि जो"
+    ],
+    [
+      "अठारें खंड खां त परे, अखण्डु जिति जोति थी त बरे ।",
+      "उति पाणु लखणाु, ऐं ध्यानु धरणु,",
+      "इहो कमु नांहिं हीणनि जो"
+    ],
+    [
+      "कर जोड़े कहे टेऊँ, प्यालो मस्तु पीतो मूं ।",
+      "सो5हम् भरे पियणु, ऐं बे खे दियणु,",
+      "सचो ही दानु सेणनि जो"
+    ],
+    [
+      "डी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Paaye Pand Gichia Kayan Arj Adyun",
+      "Lago Aahe Ninhun Nenan Jo"
+    ],
+    [
+      "Krachia Jo Kol Mu Kayro, Vathi Vasing Jiyan Vayro",
+      "Dadho Dang Lagan, Save Jharu Vijhan;",
+      "Chhutan Nanhe Pha Phinan Jo"
+    ],
+    [
+      "Charan Je Chang Khaan Suhino, Mirun Mushitak Man Muhino",
+      "Pahinjo Paan Kuhan, Ain Vadhe Diyan,",
+      "Iho Kam Aahi Lakhinan Jo"
+    ],
+    [
+      "Athar Khand Khaan Ta Pare, Akhand Jit Jot Thi Ta Bare",
+      "Ut Paan Lakhan, Ain Dhyan Dharan,",
+      "Iho Kam Nanhin Hinan Jo"
+    ],
+    [
+      "Kar Jore Kahe Teun, Pyalo Mast Pito Mu",
+      "Soham Bhare Piyan, Ain Be Khe Diyan,",
+      "Sacho Hi Dan Senan Jo"
+    ],
+    [
+      "Di"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 282,
+  "bhajanNumber": 282,
+  "pageNumber": 159,
+  "pageLabel": "159",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 159",
+  "updatedAt": "2026-12-21"
+}

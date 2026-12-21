@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-jur-gyaan-de-hari-dhyan-de",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jur-gyaan-de-hari-dhyan-de",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "जुर ज्ञानु दे, हरि ध्यानु दे",
+  "romanTitle": "Jur Gyaan De, Hari Dhyan De",
+  "firstLine": "जुर ज्ञानु दे, हरि ध्यानु दे",
+  "heading": "।। रागु पहाड़ी भजनु ।। 76 ।। 521 ।।",
+  "tek": [
+    "जुर ज्ञानु दे, हरि ध्यानु दे,",
+    "जंहिंसां सफ़लो जनमु करियां"
+  ],
+  "romanTek": [
+    "Jur Gyaan De, Hari Dhyan De,",
+    "Janhhisan Saflo Janam Kariyan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "आज्ञा तुंहिंजी रोज़ु मन्मां, भेरो तो दर तां न भन्नां ।",
+        "भोग विषय दे कीन व्मा, चित्तु हरि चरिननि में त धरियां"
+      ],
+      "romanLines": [
+        "Agya Tunhiji Roz Manjan, Bhero To Dar Taan Na Bhanjan",
+        "Bhog Vishay De Kin Vanjan, Chitt Hari Charinan Mein Ta Dhariya"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्गुर मूंखे दे सुमती, मन मुंहिंजे मां कढ़ कुमती ।",
+        "सत् कर्मनि जी दे शक्ती, जंहिंसां मन जी मैलु हरियां"
+      ],
+      "romanLines": [
+        "Satgur Munkhe De Sumti, Man Munhije Maan Kadh Kumti",
+        "Sat Karman Ji De Shakti, Janhisan Man Ji Mel Hariyan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ गुर भक्ती दे, जोश कला जी जुरिती दे ।",
+        "बन्धन काटे मुक्ती दे, हिरिदो आनन्द साणु भरियां"
+      ],
+      "romanLines": [
+        "Kahe Teun Gur Bhakti De, Jog Kala Ji Jugiti De",
+        "Bandhan Kate Mukti De, Hirido Anand Saan Bhariya"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "डर"
+      ],
+      "romanLines": [
+        "Dar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जुर ज्ञानु दे, हरि ध्यानु दे,",
+      "जंहिंसां सफ़लो जनमु करियां"
+    ],
+    [
+      "आज्ञा तुंहिंजी रोज़ु मन्मां, भेरो तो दर तां न भन्नां ।",
+      "भोग विषय दे कीन व्मा, चित्तु हरि चरिननि में त धरियां"
+    ],
+    [
+      "सत्गुर मूंखे दे सुमती, मन मुंहिंजे मां कढ़ कुमती ।",
+      "सत् कर्मनि जी दे शक्ती, जंहिंसां मन जी मैलु हरियां"
+    ],
+    [
+      "कहे टेऊँ गुर भक्ती दे, जोश कला जी जुरिती दे ।",
+      "बन्धन काटे मुक्ती दे, हिरिदो आनन्द साणु भरियां"
+    ],
+    [
+      "डर"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jur Gyaan De, Hari Dhyan De,",
+      "Janhhisan Saflo Janam Kariyan"
+    ],
+    [
+      "Agya Tunhiji Roz Manjan, Bhero To Dar Taan Na Bhanjan",
+      "Bhog Vishay De Kin Vanjan, Chitt Hari Charinan Mein Ta Dhariya"
+    ],
+    [
+      "Satgur Munkhe De Sumti, Man Munhije Maan Kadh Kumti",
+      "Sat Karman Ji De Shakti, Janhisan Man Ji Mel Hariyan"
+    ],
+    [
+      "Kahe Teun Gur Bhakti De, Jog Kala Ji Jugiti De",
+      "Bandhan Kate Mukti De, Hirido Anand Saan Bhariya"
+    ],
+    [
+      "Dar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 76,
+  "overallOrder": 521,
+  "bhajanNumber": 521,
+  "pageNumber": 289,
+  "pageLabel": "289",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 289",
+  "updatedAt": "2026-12-21"
+}

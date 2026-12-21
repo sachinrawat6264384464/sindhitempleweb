@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-janhinje-rag-rag-ramiyo-ram-aa",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-janhinje-rag-rag-ramiyo-ram-aa",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "जंहिंजे रग रण रमियो रामु आ",
+  "romanTitle": "Janhinje Rag Rag Ramiyo Ram Aa",
+  "firstLine": "जंहिंजे रग रण रमियो रामु आ",
+  "heading": "।। रागु भैरवी भजनु ।। 116 ।। 261 ।।",
+  "tek": [
+    "जंहिंजे रग रण रमियो रामु आ,",
+    "मुंहिंजो तंहिंखे नितु प्रणामु आ"
+  ],
+  "romanTek": [
+    "Janhinje Rag Rag Ramiyo Ram Aa,",
+    "Muhinjo Tanhinkhe Nit Pranam Aa"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पाण जपे हरि बियनि खे जपाए, पाण तरी ब्ियनि पारि पुजाए।",
+        "जंहिं पीतो प्रेम जो जामु आ"
+      ],
+      "romanLines": [
+        "Paan Jape Hari Biyan Khe Japae, Paan Tari Biyan Paar Pujae",
+        "Janh Pito Prem Jo Jam Aa"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम रूपु जणगु सारो जाणे, गैर न मन में कंहिं लड़ आणे ।",
+        "जंहिंजी बाणी मधुरु तमामु आ"
+      ],
+      "romanLines": [
+        "Ram Roop Jag Saro Jane, Gair Na Man Mein Kahin Lai Ane",
+        "Janhinji Bani Madhur Tamam Aa"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बुरो करे तंहिं करे भलाई, सभ मां गुणु जो खणे सदाईं ।",
+        "जेको निर्वैरी निष्कामु आ"
+      ],
+      "romanLines": [
+        "Buro Kare Tahin Kare Bhalai, Sab Maan Gun Jo Khane Sadai",
+        "Jeko Nirvari Nishkam Aa"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सभु भेदु मिटाए, सभ जीवनि खे सुखु पहुचाए ।",
+        "जंहिंजे मन चित्त में आरामु आ"
+      ],
+      "romanLines": [
+        "Kahe Teun Sab Bhed Mitaye, Sab Jivan Khe Sukh Pahuchae",
+        "Janhije Man Chitt Mein Aram Aa"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डर"
+      ],
+      "romanLines": [
+        "Dar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जंहिंजे रग रण रमियो रामु आ,",
+      "मुंहिंजो तंहिंखे नितु प्रणामु आ"
+    ],
+    [
+      "पाण जपे हरि बियनि खे जपाए, पाण तरी ब्ियनि पारि पुजाए।",
+      "जंहिं पीतो प्रेम जो जामु आ"
+    ],
+    [
+      "राम रूपु जणगु सारो जाणे, गैर न मन में कंहिं लड़ आणे ।",
+      "जंहिंजी बाणी मधुरु तमामु आ"
+    ],
+    [
+      "बुरो करे तंहिं करे भलाई, सभ मां गुणु जो खणे सदाईं ।",
+      "जेको निर्वैरी निष्कामु आ"
+    ],
+    [
+      "कहे टेऊँ सभु भेदु मिटाए, सभ जीवनि खे सुखु पहुचाए ।",
+      "जंहिंजे मन चित्त में आरामु आ"
+    ],
+    [
+      "डर"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Janhinje Rag Rag Ramiyo Ram Aa,",
+      "Muhinjo Tanhinkhe Nit Pranam Aa"
+    ],
+    [
+      "Paan Jape Hari Biyan Khe Japae, Paan Tari Biyan Paar Pujae",
+      "Janh Pito Prem Jo Jam Aa"
+    ],
+    [
+      "Ram Roop Jag Saro Jane, Gair Na Man Mein Kahin Lai Ane",
+      "Janhinji Bani Madhur Tamam Aa"
+    ],
+    [
+      "Buro Kare Tahin Kare Bhalai, Sab Maan Gun Jo Khane Sadai",
+      "Jeko Nirvari Nishkam Aa"
+    ],
+    [
+      "Kahe Teun Sab Bhed Mitaye, Sab Jivan Khe Sukh Pahuchae",
+      "Janhije Man Chitt Mein Aram Aa"
+    ],
+    [
+      "Dar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 116,
+  "overallOrder": 261,
+  "bhajanNumber": 261,
+  "pageNumber": 147,
+  "pageLabel": "147",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 147",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "sindhi-mukhe-jogi-yad-pavan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-mukhe-jogi-yad-pavan",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "मूंखे जोगी यादि पवनि",
+  "romanTitle": "Mukhe Jogi Yad Pavan",
+  "firstLine": "मूंखे जोगी यादि पवनि",
+  "heading": "।। रागु भैरवी भजनु ।। 59 ।। 204 ।।",
+  "tek": [
+    "मूंखे जोगी यादि पवनि ।",
+    "जिनि नाम जो दानु दिनों, से सामी शाल मिलनि"
+  ],
+  "romanTek": [
+    "Mukhe Jogi Yad Pavan",
+    "Jin Naam Jo Dan Dinon, Se Sami Shal Milan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जिते जोगिनि कया देरा, उते खूबु मता मेड़ा।",
+        "तिनि जोथिनि धारां से, थ्यूं मढ़ियूं कीन सुहनि"
+      ],
+      "romanLines": [
+        "Jite Jogin Kaya Dera, Ute Khub Mata Mera",
+        "Tin Jogin Dharan Se, Thyun Marhiyun Kin Suhan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जिनि जोगिनि जाणायो, हरि रंगु सचो लायो ।",
+        "तिनि संतनि खे सारे, था नेंणें नार वहनि"
+      ],
+      "romanLines": [
+        "Jin Jogin Jaghrayo, Hari Rag Sacho Layo",
+        "Tin Santan Khe Sare, Tha Nenen Nar Vahan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "करे अनभै जी बोली, दरी दिलि जी जिनि खोली।",
+        "तिनि सामिनि जा मूंखे, शल दर्शन सेघु थियनि"
+      ],
+      "romanLines": [
+        "Krare Anbhe Ji Boli, Dari Dil Ji Jin Kholi",
+        "Tin Samin Ja Munkhe, Shal Darshan Segh Thiyan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जन",
+        "उठे दींहं कद्हिं थींदा, करे महिर अडणि ईंदा ।",
+        "कहे टेऊँ दरसु दई, शल मूंखे पंहिंजो कनि"
+      ],
+      "romanLines": [
+        "Jan",
+        "Uthe Dinhan Kadhin Thindaa, Kare Mahir Adni Indaa.",
+        "Kahe Teun Darsu Dai, Shal Munkhe Panhinjo Kani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मूंखे जोगी यादि पवनि ।",
+      "जिनि नाम जो दानु दिनों, से सामी शाल मिलनि"
+    ],
+    [
+      "जिते जोगिनि कया देरा, उते खूबु मता मेड़ा।",
+      "तिनि जोथिनि धारां से, थ्यूं मढ़ियूं कीन सुहनि"
+    ],
+    [
+      "जिनि जोगिनि जाणायो, हरि रंगु सचो लायो ।",
+      "तिनि संतनि खे सारे, था नेंणें नार वहनि"
+    ],
+    [
+      "करे अनभै जी बोली, दरी दिलि जी जिनि खोली।",
+      "तिनि सामिनि जा मूंखे, शल दर्शन सेघु थियनि"
+    ],
+    [
+      "जन",
+      "उठे दींहं कद्हिं थींदा, करे महिर अडणि ईंदा ।",
+      "कहे टेऊँ दरसु दई, शल मूंखे पंहिंजो कनि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Mukhe Jogi Yad Pavan",
+      "Jin Naam Jo Dan Dinon, Se Sami Shal Milan"
+    ],
+    [
+      "Jite Jogin Kaya Dera, Ute Khub Mata Mera",
+      "Tin Jogin Dharan Se, Thyun Marhiyun Kin Suhan"
+    ],
+    [
+      "Jin Jogin Jaghrayo, Hari Rag Sacho Layo",
+      "Tin Santan Khe Sare, Tha Nenen Nar Vahan"
+    ],
+    [
+      "Krare Anbhe Ji Boli, Dari Dil Ji Jin Kholi",
+      "Tin Samin Ja Munkhe, Shal Darshan Segh Thiyan"
+    ],
+    [
+      "Jan",
+      "Uthe Dinhan Kadhin Thindaa, Kare Mahir Adni Indaa.",
+      "Kahe Teun Darsu Dai, Shal Munkhe Panhinjo Kani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 59,
+  "overallOrder": 204,
+  "bhajanNumber": 204,
+  "pageNumber": 113,
+  "pageLabel": "113",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 113",
+  "updatedAt": "2026-12-21"
+}

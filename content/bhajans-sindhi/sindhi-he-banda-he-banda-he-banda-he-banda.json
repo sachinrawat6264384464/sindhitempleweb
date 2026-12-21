@@ -1,0 +1,134 @@
+{
+  "id": "sindhi-he-banda-he-banda-he-banda-he-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-he-banda-he-banda-he-banda-he-banda",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "हे बन्दा हे बन्दा हे बन्दा हे बन्दा",
+  "romanTitle": "He Banda He Banda He Banda He Banda",
+  "firstLine": "हे बन्दा हे बन्दा हे बन्दा हे बन्दा",
+  "heading": "।। रागु पीलो भजनु ।। 38 ।। 598 ।।",
+  "tek": [
+    "हे बन्दा हे बन्दा हे बन्दा हे बन्दा"
+  ],
+  "romanTek": [
+    "He Banda He Banda He Banda He Banda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "न तो जनमु पाए शुभु कर्मु कयो ।",
+        "न तो धन मंझां कुछ धर्मु कयो ।",
+        "न तो पाप कर्म खां शर्मु कयो"
+      ],
+      "romanLines": [
+        "Na To Janam Paaye Shubh Karm Kayo",
+        "Na To Dhan Manjhan Kuchh Dharm Kayo",
+        "Na To Paap Karm Khaan Sharm Kayo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "न तो नामु हरीअ जो यादि कयो ।",
+        "न तो दुखियनि जो चितु शादि कयो ।",
+        "न तो मन दुश्मन खे मादु कयो"
+      ],
+      "romanLines": [
+        "Na To Naam Hari Jo Yad Kayo",
+        "Na To Dukhiyan Jo Chit Shad Kayo",
+        "Na To Man Dushman Khe Mad Kayo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "न तो माया खां मनु दूरि कयो",
+        "न तो चिन्ता खे चकचूरू कयो ।",
+        "न तो भाउ हदे भरिपूरू कयो"
+      ],
+      "romanLines": [
+        "Na To Maya Khaan Man Door Kayo",
+        "Na To Chinta Khe Chakchur Kayo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "न तो कहे टेऊँ उपकारू कयो ।",
+        "न तो सच संदो वर्हिवारू कयो ।",
+        "न तो राज़ी सत्कर्तारु कयो"
+      ],
+      "romanLines": [
+        "Na To Kahe Teun Upkaaru Kayo.",
+        "Na To Sach Sando Varhivaaru Kayo.",
+        "Na To Raazi Satkartaaru Kayo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हे बन्दा हे बन्दा हे बन्दा हे बन्दा"
+    ],
+    [
+      "न तो जनमु पाए शुभु कर्मु कयो ।",
+      "न तो धन मंझां कुछ धर्मु कयो ।",
+      "न तो पाप कर्म खां शर्मु कयो"
+    ],
+    [
+      "न तो नामु हरीअ जो यादि कयो ।",
+      "न तो दुखियनि जो चितु शादि कयो ।",
+      "न तो मन दुश्मन खे मादु कयो"
+    ],
+    [
+      "न तो माया खां मनु दूरि कयो",
+      "न तो चिन्ता खे चकचूरू कयो ।",
+      "न तो भाउ हदे भरिपूरू कयो"
+    ],
+    [
+      "न तो कहे टेऊँ उपकारू कयो ।",
+      "न तो सच संदो वर्हिवारू कयो ।",
+      "न तो राज़ी सत्कर्तारु कयो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "He Banda He Banda He Banda He Banda"
+    ],
+    [
+      "Na To Janam Paaye Shubh Karm Kayo",
+      "Na To Dhan Manjhan Kuchh Dharm Kayo",
+      "Na To Paap Karm Khaan Sharm Kayo"
+    ],
+    [
+      "Na To Naam Hari Jo Yad Kayo",
+      "Na To Dukhiyan Jo Chit Shad Kayo",
+      "Na To Man Dushman Khe Mad Kayo"
+    ],
+    [
+      "Na To Maya Khaan Man Door Kayo",
+      "Na To Chinta Khe Chakchur Kayo"
+    ],
+    [
+      "Na To Kahe Teun Upkaaru Kayo.",
+      "Na To Sach Sando Varhivaaru Kayo.",
+      "Na To Raazi Satkartaaru Kayo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 38,
+  "overallOrder": 598,
+  "bhajanNumber": 598,
+  "pageNumber": 330,
+  "pageLabel": "330",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 330",
+  "updatedAt": "2026-12-21"
+}

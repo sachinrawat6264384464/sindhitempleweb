@@ -1,0 +1,107 @@
+{
+  "id": "sindhi-chhadthi-saan-nit-pyar-kar-tu-jo-pujae-paar-tho",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-chhadthi-saan-nit-pyar-kar-tu-jo-pujae-paar-tho",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "छदठि माणु अजायो इयाणा, कुछ सोचि समुझु तूं सियाणा ॥टिक",
+  "romanTitle": "Chhadthi Saan Nit Pyar Kar Tu Jo Pujae Paar Tho",
+  "firstLine": "छदठि माणु अजायो इयाणा, कुछ सोचि समुझु तूं सियाणा ॥टिक",
+  "heading": "।। रागु भैरवी भजनु ।। 24 ।। 169 ।।",
+  "tek": [
+    "छदठि माणु अजायो इयाणा, कुछ सोचि समुझु तूं सियाणा ॥टिक॥",
+    "हिन दुनिया में रहिणो नाहे, अजु सुभाणे हलिणो आहे।",
+    "ब टे दींह तूं चुरांदें दाणा"
+  ],
+  "romanTek": [
+    "Chhadthi Saan Nit Pyar Kar Tu Jo Pujae Paar Tho",
+    "Paap Khaan Tu Dar Hamesha Jo Kare Sanhar Tho"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कूड़ी आहे काया माया, रहे न थिरि जिअँ वण जी छाया।",
+        "तूं तँहिंते करि नां माणा"
+      ],
+      "romanLines": [
+        "Kuri Papi Chho Karin Tho Paap Jo Phal Thi Buro",
+        "Lok Ain Parlok Dukh De Vas Nark Duvar Tho"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "धन जोभन जो बांवरु छदि तूं, गोबिन्द सां मनु पंहिंजो गदि तूं।",
+        "रखी निविड़त हलिजि निमाणा"
+      ],
+      "romanLines": [
+        "Dharm Khe Nar Dhar Dil Mein Dharm Jo Phal Thi Sutho",
+        "Lok Ain Parlok Sukh De Vas Svarn Manjhar Tho"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ सत् कर्म कमाइजि, समरू सचो तूं अग़ लड़ ठाहिजि।",
+        "न त रुअंदें मरण पुजाणा"
+      ],
+      "romanLines": [
+        "Kahe Dukh Jo Aahi Karan Paap Jo Chintan Buro",
+        "Paap Kare Nang Jiyan Akhir Kare Parihar Tho"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "छदठि माणु अजायो इयाणा, कुछ सोचि समुझु तूं सियाणा ॥टिक॥",
+      "हिन दुनिया में रहिणो नाहे, अजु सुभाणे हलिणो आहे।",
+      "ब टे दींह तूं चुरांदें दाणा"
+    ],
+    [
+      "कूड़ी आहे काया माया, रहे न थिरि जिअँ वण जी छाया।",
+      "तूं तँहिंते करि नां माणा"
+    ],
+    [
+      "धन जोभन जो बांवरु छदि तूं, गोबिन्द सां मनु पंहिंजो गदि तूं।",
+      "रखी निविड़त हलिजि निमाणा"
+    ],
+    [
+      "कहे टेऊँ सत् कर्म कमाइजि, समरू सचो तूं अग़ लड़ ठाहिजि।",
+      "न त रुअंदें मरण पुजाणा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Chhadthi Saan Nit Pyar Kar Tu Jo Pujae Paar Tho",
+      "Paap Khaan Tu Dar Hamesha Jo Kare Sanhar Tho"
+    ],
+    [
+      "Kuri Papi Chho Karin Tho Paap Jo Phal Thi Buro",
+      "Lok Ain Parlok Dukh De Vas Nark Duvar Tho"
+    ],
+    [
+      "Dharm Khe Nar Dhar Dil Mein Dharm Jo Phal Thi Sutho",
+      "Lok Ain Parlok Sukh De Vas Svarn Manjhar Tho"
+    ],
+    [
+      "Kahe Dukh Jo Aahi Karan Paap Jo Chintan Buro",
+      "Paap Kare Nang Jiyan Akhir Kare Parihar Tho"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 24,
+  "overallOrder": 169,
+  "bhajanNumber": 169,
+  "pageNumber": 93,
+  "pageLabel": "93",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 93",
+  "updatedAt": "2026-12-21"
+}

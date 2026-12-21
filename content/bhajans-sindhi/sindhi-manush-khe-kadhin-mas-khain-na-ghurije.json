@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-manush-khe-kadhin-mas-khain-na-ghurije",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-manush-khe-kadhin-mas-khain-na-ghurije",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "मनुष खे कदहिं मासु खाइणु न घुरिजे",
+  "romanTitle": "Manush Khe Kadhin Mas Khain Na Ghurije",
+  "firstLine": "मनुष खे कदहिं मासु खाइणु न घुरिजे",
+  "heading": "।। रागु पहाड़ी भजनु ।। 8 ।। 453 ।।",
+  "tek": [
+    "मनुष खे कदहिं मासु खाइणु न घुरिजे।",
+    "अशुद्धि खाज में दिलि लगाइणु न घुरिजे"
+  ],
+  "romanTek": [
+    "Manush Khe Kadhin Mas Khain Na Ghurije",
+    "Ashuddh Khaj Mein Dil Lagain Na Ghurije"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "करणु जीव हिंसा वदो पापु आहे ।",
+        "गले कंहिंजे काती वहाइणु न घुरिजे ॥"
+      ],
+      "romanLines": [
+        "Kraran Jiv Hinsa Vado Paap Aahe",
+        "Gale Kanhinje Kati Vahain Na Ghurije"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बखे मासु जोई नरिक में वज्ने सो ।",
+        "वब्मी नरिक में जीउ जलाइणु न घुरिजे"
+      ],
+      "romanLines": [
+        "Bakhe Mas Joi Narik Mein Vanje So",
+        "Vanjji Narik Mein Jiu Jalain Na Ghurije"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बखण मास वारो पसूं आहि जग में ।",
+        "मनुषु तनु पशुनि जिअं बणाइणु न घुरिजे"
+      ],
+      "romanLines": [
+        "Brakhan Mas Varo Pasu Aahi Jag Mein",
+        "Manush Tan Pashun Jiyan Banain Na Ghurije"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ खो ले ग्रन्थ संत चवनि था ।",
+        "कदर्हि जीव कंहिंखे सताइणु न घुरिजे"
+      ],
+      "romanLines": [
+        "Kahe Teun Khole Granth Sant Chavan Tha",
+        "Kadahtin Jiv Kanhikhe Satain Na Ghurije"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मनुष खे कदहिं मासु खाइणु न घुरिजे।",
+      "अशुद्धि खाज में दिलि लगाइणु न घुरिजे"
+    ],
+    [
+      "करणु जीव हिंसा वदो पापु आहे ।",
+      "गले कंहिंजे काती वहाइणु न घुरिजे ॥"
+    ],
+    [
+      "बखे मासु जोई नरिक में वज्ने सो ।",
+      "वब्मी नरिक में जीउ जलाइणु न घुरिजे"
+    ],
+    [
+      "बखण मास वारो पसूं आहि जग में ।",
+      "मनुषु तनु पशुनि जिअं बणाइणु न घुरिजे"
+    ],
+    [
+      "कहे टेऊँ खो ले ग्रन्थ संत चवनि था ।",
+      "कदर्हि जीव कंहिंखे सताइणु न घुरिजे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Manush Khe Kadhin Mas Khain Na Ghurije",
+      "Ashuddh Khaj Mein Dil Lagain Na Ghurije"
+    ],
+    [
+      "Kraran Jiv Hinsa Vado Paap Aahe",
+      "Gale Kanhinje Kati Vahain Na Ghurije"
+    ],
+    [
+      "Bakhe Mas Joi Narik Mein Vanje So",
+      "Vanjji Narik Mein Jiu Jalain Na Ghurije"
+    ],
+    [
+      "Brakhan Mas Varo Pasu Aahi Jag Mein",
+      "Manush Tan Pashun Jiyan Banain Na Ghurije"
+    ],
+    [
+      "Kahe Teun Khole Granth Sant Chavan Tha",
+      "Kadahtin Jiv Kanhikhe Satain Na Ghurije"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 8,
+  "overallOrder": 453,
+  "bhajanNumber": 453,
+  "pageNumber": 251,
+  "pageLabel": "251",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 251",
+  "updatedAt": "2026-12-21"
+}

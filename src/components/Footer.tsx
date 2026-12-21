@@ -31,7 +31,8 @@ export default function Footer() {
             </div>
             <p className="text-sm text-stone-400 max-w-md leading-relaxed">
               Devotional reader for sacred Sindhi bhajans composed by Shri 1008 Sadguru Swami
-              Teunram Ji Maharaj, with side-by-side Hindi script, Roman transliteration, and fast search.
+              Teunram Ji Maharaj, with side-by-side Hindi, Sindhi Devanagari, and Roman
+              transliteration, plus instant search.
             </p>
 
             {/* Official Social Media Channels */}
@@ -62,9 +63,10 @@ export default function Footer() {
             </div>
 
             <div className="p-3 rounded-lg bg-stone-800/80 border border-stone-700/60 text-xs text-stone-300 leading-relaxed max-w-lg">
-              <strong className="text-[#f9d5a6] font-semibold">Source:</strong> Shri Amarapur Vaani —
-              Composed by Shri 1008 Sadguru Swami Teunram Ji Maharaj (Prem Prakash Mandal, Jaipur).
-              Featuring 921 authentic sacred bhajans arranged across 25 classical Raags.
+              <strong className="text-[#f9d5a6] font-semibold">Source:</strong> Shri Amarapur Vaani
+              (Hindi &amp; Sindhi Editions) — Composed by Shri 1008 Sadguru Swami Teunram Ji
+              Maharaj (Prem Prakash Mandal, Jaipur). Featuring 1,597 sacred bhajans, saloks &amp;
+              aartis across 52 Raag sections.
             </div>
           </div>
 

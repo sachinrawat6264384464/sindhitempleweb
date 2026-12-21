@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-sukhras-tu-avinas-tu-satgur-jo-hi-gyaan-thi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sukhras-tu-avinas-tu-satgur-jo-hi-gyaan-thi",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "सुखरासि तूं, अविनासु तूं, सत्गुर जो ही ज्ञानु थी",
+  "romanTitle": "Sukhras Tu, Avinas Tu, Satgur Jo Hi Gyaan Thi",
+  "firstLine": "सुखरासि तूं, अविनासु तूं, सत्गुर जो ही ज्ञानु थी",
+  "heading": "।। रागु पहाड़ी भजनु ।। 74 ।। 519 ।।",
+  "tek": [
+    "सुखरासि तूं, अविनासु तूं, सत्गुर जो ही ज्ञानु थी"
+  ],
+  "romanTek": [
+    "Sukhras Tu, Avinas Tu, Satgur Jo Hi Gyaan Thi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "छदि बी जूठी जाण खे, तृष्णा वारीअ ताण खे ।",
+        "अलखु पुरुषु लख्त्रि पाण खे, सन्तनि जो ही बयानु थी"
+      ],
+      "romanLines": [
+        "Chhad Bi Juthi Jan Khe, Trishna Varia Tan Khe",
+        "Alakh Purush Lakh Paan Khe, Santan Jo Hi Bayan Thi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "विवेकु करि ही वेही तूं, मनु इन्द्रियूं ना देही तूं ।",
+        "साक्षी ब्रह्मु सनेही तूं, वेदनि जो वख्यानु थी"
+      ],
+      "romanLines": [
+        "Vivek Kar Hi Vehi Tu, Man Indriyun Na Dehi Tu",
+        "Sakshi Brahm Sanehi Tu, Vedan Jo Vakhyan Thi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत् चित् आनन्दु आंहिं तूं, अफुर अवस्था मांहिं तूं ।",
+        "जग विक्षेप में नांहिं तूं, शास्त्रनि जो प्रमानु थी"
+      ],
+      "romanLines": [
+        "Sat Chit Anand Anhin Tu, Aphur Avastha Manhin Tu",
+        "Jag Vikshep Mein Nanhin Tu, Shastran Jo Praman Thi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सत्यगुर शब्दु ध्याए वढ़, संसा भ्रम मिटाए वढ़ु ।",
+        "कहे टेऊँ सो पाए वढ़, जो पदु नितु निर्बानु थी"
+      ],
+      "romanLines": [
+        "Satgur Shabd Dhyae Vadh, Sansa Bhram Mitaye Vadh",
+        "Kahe Teun So Paaye Vath, Jo Pad Nit Nirban Thi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सुखरासि तूं, अविनासु तूं, सत्गुर जो ही ज्ञानु थी"
+    ],
+    [
+      "छदि बी जूठी जाण खे, तृष्णा वारीअ ताण खे ।",
+      "अलखु पुरुषु लख्त्रि पाण खे, सन्तनि जो ही बयानु थी"
+    ],
+    [
+      "विवेकु करि ही वेही तूं, मनु इन्द्रियूं ना देही तूं ।",
+      "साक्षी ब्रह्मु सनेही तूं, वेदनि जो वख्यानु थी"
+    ],
+    [
+      "सत् चित् आनन्दु आंहिं तूं, अफुर अवस्था मांहिं तूं ।",
+      "जग विक्षेप में नांहिं तूं, शास्त्रनि जो प्रमानु थी"
+    ],
+    [
+      "सत्यगुर शब्दु ध्याए वढ़, संसा भ्रम मिटाए वढ़ु ।",
+      "कहे टेऊँ सो पाए वढ़, जो पदु नितु निर्बानु थी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sukhras Tu, Avinas Tu, Satgur Jo Hi Gyaan Thi"
+    ],
+    [
+      "Chhad Bi Juthi Jan Khe, Trishna Varia Tan Khe",
+      "Alakh Purush Lakh Paan Khe, Santan Jo Hi Bayan Thi"
+    ],
+    [
+      "Vivek Kar Hi Vehi Tu, Man Indriyun Na Dehi Tu",
+      "Sakshi Brahm Sanehi Tu, Vedan Jo Vakhyan Thi"
+    ],
+    [
+      "Sat Chit Anand Anhin Tu, Aphur Avastha Manhin Tu",
+      "Jag Vikshep Mein Nanhin Tu, Shastran Jo Praman Thi"
+    ],
+    [
+      "Satgur Shabd Dhyae Vadh, Sansa Bhram Mitaye Vadh",
+      "Kahe Teun So Paaye Vath, Jo Pad Nit Nirban Thi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 74,
+  "overallOrder": 519,
+  "bhajanNumber": 519,
+  "pageNumber": 288,
+  "pageLabel": "288",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 288",
+  "updatedAt": "2026-12-21"
+}

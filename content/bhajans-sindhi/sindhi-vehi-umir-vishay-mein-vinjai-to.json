@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-vehi-umir-vishay-mein-vinjai-to",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-vehi-umir-vishay-mein-vinjai-to",
+  "categoryId": "sindhi-raag-kalyaan",
+  "categoryName": "रागु कल्याणु",
+  "romanCategoryName": "Raag Kalyaan",
+  "title": "वेही उमिरि विषय में विव्माई तो",
+  "romanTitle": "Vehi Umir Vishay Mein Vinjai To",
+  "firstLine": "वेही उमिरि विषय में विव्माई तो",
+  "heading": "।। रागु कल्याणु भजनु ।। 5 ।। 423 ।।",
+  "tek": [
+    "वेही उमिरि विषय में विव्माई तो,",
+    "कई सच जी कान कमाई तो"
+  ],
+  "romanTek": [
+    "Vehi Umir Vishay Mein Vinjai To,",
+    "Kai Sach Ji Kan Kamai To"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "बालापनु रांदियुनि में रोल्युड, रामु नामु ना मुख सां बोल्युइ।",
+        "कान पई कल काई तो"
+      ],
+      "romanLines": [
+        "Baalaapnu Randiyun Mein Rolyui, Ram Naam Na Mukh Saan Bolyui",
+        "Kan Pai Kal Kai To"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जोभनु गंवायुड़ हठ में भरिजी, काम क्रोध मद लोभ में अड़िजी।",
+        "प्रीति न हरि सां पाई तो"
+      ],
+      "romanLines": [
+        "Jobhan Ganvayui Hath Mein Bhariji, Kam Krodh Mad Lobh Mein Ariji",
+        "Priti Na Hari Saan Pai To"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बूढापण में मोह वधायुड, सत्संयु ना शुभु कर्मु कमायुइ।",
+        "जारी ममत विछाई तो"
+      ],
+      "romanLines": [
+        "Budhaapan Mein Moh Vadhayui, Satsang Na Shubh Karm Kamayui",
+        "Jari Mamat Vichhai To"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ सारी उमिरि गंवायड, राम भजन सां दिलि ना लायइ ।",
+        "मानुष देह लजाई तो"
+      ],
+      "romanLines": [
+        "Theu Sari Umir Ganvayi, Ram Bhajan Saan Dil Na Layi",
+        "Manush Deh Lajai To"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डर"
+      ],
+      "romanLines": [
+        "Dar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "वेही उमिरि विषय में विव्माई तो,",
+      "कई सच जी कान कमाई तो"
+    ],
+    [
+      "बालापनु रांदियुनि में रोल्युड, रामु नामु ना मुख सां बोल्युइ।",
+      "कान पई कल काई तो"
+    ],
+    [
+      "जोभनु गंवायुड़ हठ में भरिजी, काम क्रोध मद लोभ में अड़िजी।",
+      "प्रीति न हरि सां पाई तो"
+    ],
+    [
+      "बूढापण में मोह वधायुड, सत्संयु ना शुभु कर्मु कमायुइ।",
+      "जारी ममत विछाई तो"
+    ],
+    [
+      "टेऊँ सारी उमिरि गंवायड, राम भजन सां दिलि ना लायइ ।",
+      "मानुष देह लजाई तो"
+    ],
+    [
+      "डर"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Vehi Umir Vishay Mein Vinjai To,",
+      "Kai Sach Ji Kan Kamai To"
+    ],
+    [
+      "Baalaapnu Randiyun Mein Rolyui, Ram Naam Na Mukh Saan Bolyui",
+      "Kan Pai Kal Kai To"
+    ],
+    [
+      "Jobhan Ganvayui Hath Mein Bhariji, Kam Krodh Mad Lobh Mein Ariji",
+      "Priti Na Hari Saan Pai To"
+    ],
+    [
+      "Budhaapan Mein Moh Vadhayui, Satsang Na Shubh Karm Kamayui",
+      "Jari Mamat Vichhai To"
+    ],
+    [
+      "Theu Sari Umir Ganvayi, Ram Bhajan Saan Dil Na Layi",
+      "Manush Deh Lajai To"
+    ],
+    [
+      "Dar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kalyaan",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 423,
+  "bhajanNumber": 423,
+  "pageNumber": 235,
+  "pageLabel": "235",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 235",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-he-sansari-chit-udari-bhavina-tu-kar-bhali",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-he-sansari-chit-udari-bhavina-tu-kar-bhali",
+  "categoryId": "sindhi-raag-vihaag",
+  "categoryName": "रागु विहाग",
+  "romanCategoryName": "Raag Vihaag",
+  "title": "हे संसारी चित उदारी, भाविना तूं करि भली",
+  "romanTitle": "He Sansari Chit Udari, Bhavina Tu Kar Bhali",
+  "firstLine": "हे संसारी चित उदारी, भाविना तूं करि भली",
+  "heading": "।। रागु विहाग भजनु ।। 5 ।। 111 ।।",
+  "tek": [
+    "हे संसारी चित उदारी, भाविना तूं करि भली।",
+    "करि हुश्यारी बणु विचारी, ग़ैर वारी छदि गली"
+  ],
+  "romanTek": [
+    "He Sansari Chit Udari, Bhavina Tu Kar Bhali",
+    "Kar Hushyari Ban Vichari, Gair Vari Chhad Gali"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सति कर्मु साबुणु खणी तूं, साफु दिलि खे करि सदा।",
+        "मैल पापनि जी मिटाए, वासिना जी पटि वली"
+      ],
+      "romanLines": [
+        "Sat Karm Sabun Khani Tu, Saph Dil Khe Kar Sada",
+        "Mail Papan Ji Mitaye, Vasina Ji Pat Vali"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "शब्द सां सुरिती मिलाए, भजनु करि एकान्ति में ।",
+        "जगत जा फुरिना हटाए, गुरू मूरत में रह रली"
+      ],
+      "romanLines": [
+        "Shabd Saan Suriti Milae, Bhajan Kar Ekant Mein",
+        "Jagat Ja Phurina Hatae, Guru Murat Mein Rah Rali"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ज्ञान जो प्रकाशु पाए, मेटि तम अविद्या सन्दी।",
+        "ब्रह्म जो सुखु अचलु पाए, बुद्धि विवेकी करि बली"
+      ],
+      "romanLines": [
+        "Gyaan Jo Prakash Paaye, Met Tam Avidya Sandi",
+        "Brahm Jo Sukh Achal Paaye, Buddhi Viveki Kar Bali"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहत टेऊँ सुमरि सोइहँँ, सम करे वीचार खे।",
+        "ब्रह्मु साक्षी जाणु हिकु तूं, लहिर जिअं सागर चली"
+      ],
+      "romanLines": [
+        "Kahat Teun Sumar Sohan, Sam Kare Vichar Khe",
+        "Brahm Sakshi Jan Hik Tu, Lahir Jia Sagar Chali"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हे संसारी चित उदारी, भाविना तूं करि भली।",
+      "करि हुश्यारी बणु विचारी, ग़ैर वारी छदि गली"
+    ],
+    [
+      "सति कर्मु साबुणु खणी तूं, साफु दिलि खे करि सदा।",
+      "मैल पापनि जी मिटाए, वासिना जी पटि वली"
+    ],
+    [
+      "शब्द सां सुरिती मिलाए, भजनु करि एकान्ति में ।",
+      "जगत जा फुरिना हटाए, गुरू मूरत में रह रली"
+    ],
+    [
+      "ज्ञान जो प्रकाशु पाए, मेटि तम अविद्या सन्दी।",
+      "ब्रह्म जो सुखु अचलु पाए, बुद्धि विवेकी करि बली"
+    ],
+    [
+      "कहत टेऊँ सुमरि सोइहँँ, सम करे वीचार खे।",
+      "ब्रह्मु साक्षी जाणु हिकु तूं, लहिर जिअं सागर चली"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "He Sansari Chit Udari, Bhavina Tu Kar Bhali",
+      "Kar Hushyari Ban Vichari, Gair Vari Chhad Gali"
+    ],
+    [
+      "Sat Karm Sabun Khani Tu, Saph Dil Khe Kar Sada",
+      "Mail Papan Ji Mitaye, Vasina Ji Pat Vali"
+    ],
+    [
+      "Shabd Saan Suriti Milae, Bhajan Kar Ekant Mein",
+      "Jagat Ja Phurina Hatae, Guru Murat Mein Rah Rali"
+    ],
+    [
+      "Gyaan Jo Prakash Paaye, Met Tam Avidya Sandi",
+      "Brahm Jo Sukh Achal Paaye, Buddhi Viveki Kar Bali"
+    ],
+    [
+      "Kahat Teun Sumar Sohan, Sam Kare Vichar Khe",
+      "Brahm Sakshi Jan Hik Tu, Lahir Jia Sagar Chali"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-vihaag",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 111,
+  "bhajanNumber": 111,
+  "pageNumber": 62,
+  "pageLabel": "62",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 62",
+  "updatedAt": "2026-12-21"
+}

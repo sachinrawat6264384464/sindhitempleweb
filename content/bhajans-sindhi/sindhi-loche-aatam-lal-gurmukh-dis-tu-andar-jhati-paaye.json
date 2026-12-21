@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-loche-aatam-lal-gurmukh-dis-tu-andar-jhati-paaye",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-loche-aatam-lal-gurmukh-dis-tu-andar-jhati-paaye",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "लोचे आतमु लालु गुरमुख, दिसु तूं अन्दरि झाती पाए",
+  "romanTitle": "Loche Aatam Lal Gurmukh, Dis Tu Andar Jhati Paaye",
+  "firstLine": "लोचे आतमु लालु गुरमुख, दिसु तूं अन्दरि झाती पाए",
+  "heading": "।। रागु जोगु भजनु ।। 40 ।। 645 ।।",
+  "tek": [
+    "लोचे आतमु लालु गुरमुख, दिसु तूं अन्दरि झाती पाए"
+  ],
+  "romanTek": [
+    "Loche Aatam Lal Gurmukh, Dis Tu Andar Jhati Paaye"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "लोचण धारां लालु मिले ना, गुर बिनु बियो हीअ गाल्हि सले ना।",
+        "गुर खां पुछु अहिवालु"
+      ],
+      "romanLines": [
+        "Lochan Dhara Lal Mile Na, Gur Bin Biyo Hia Galh Sale Na",
+        "Gur Khaan Puchh Ahival"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "थोरो सुम्हु एँ थोरो खाइजि, थोरो घुमु थोरो जाल्हाइजि ।",
+        "खामु कढी छदि ख्यालु"
+      ],
+      "romanLines": [
+        "Thoro Sumh Ain Thoro Khaij, Thoro Ghum Thoro Galhaij",
+        "Kham Kadhi Chhad Khyal"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अविद्या जो छदि पड़िदो लाहे, लालु अमोलकु दिसु तूं ठाहे ।",
+        "थींदे पोइ निहालु"
+      ],
+      "romanLines": [
+        "Avidya Jo Chhad Parido Laahe, Lal Amolak Dis Tu Thahe",
+        "Thinde Poi Nihal"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "आतमु लालु जदहिं तूं दिसंदें, तदहीं जन्म मरण खां छुटंदें ।",
+        "टेऊँ कटे जमकालु"
+      ],
+      "romanLines": [
+        "Aatam Lal Jadah Tu Disande, Tadhhin Janm Maran Khaan Chhutanden",
+        "Teun Kate Jamkal"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "लोचे आतमु लालु गुरमुख, दिसु तूं अन्दरि झाती पाए"
+    ],
+    [
+      "लोचण धारां लालु मिले ना, गुर बिनु बियो हीअ गाल्हि सले ना।",
+      "गुर खां पुछु अहिवालु"
+    ],
+    [
+      "थोरो सुम्हु एँ थोरो खाइजि, थोरो घुमु थोरो जाल्हाइजि ।",
+      "खामु कढी छदि ख्यालु"
+    ],
+    [
+      "अविद्या जो छदि पड़िदो लाहे, लालु अमोलकु दिसु तूं ठाहे ।",
+      "थींदे पोइ निहालु"
+    ],
+    [
+      "आतमु लालु जदहिं तूं दिसंदें, तदहीं जन्म मरण खां छुटंदें ।",
+      "टेऊँ कटे जमकालु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Loche Aatam Lal Gurmukh, Dis Tu Andar Jhati Paaye"
+    ],
+    [
+      "Lochan Dhara Lal Mile Na, Gur Bin Biyo Hia Galh Sale Na",
+      "Gur Khaan Puchh Ahival"
+    ],
+    [
+      "Thoro Sumh Ain Thoro Khaij, Thoro Ghum Thoro Galhaij",
+      "Kham Kadhi Chhad Khyal"
+    ],
+    [
+      "Avidya Jo Chhad Parido Laahe, Lal Amolak Dis Tu Thahe",
+      "Thinde Poi Nihal"
+    ],
+    [
+      "Aatam Lal Jadah Tu Disande, Tadhhin Janm Maran Khaan Chhutanden",
+      "Teun Kate Jamkal"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 40,
+  "overallOrder": 645,
+  "bhajanNumber": 645,
+  "pageNumber": 357,
+  "pageLabel": "357",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 357",
+  "updatedAt": "2026-12-21"
+}

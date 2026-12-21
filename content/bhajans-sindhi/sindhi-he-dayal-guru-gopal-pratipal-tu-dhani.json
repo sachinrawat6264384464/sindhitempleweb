@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-he-dayal-guru-gopal-pratipal-tu-dhani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-he-dayal-guru-gopal-pratipal-tu-dhani",
+  "categoryId": "sindhi-raag-bhairav",
+  "categoryName": "रागु भैरवु",
+  "romanCategoryName": "Raag Bhairav",
+  "title": "हे दयाल गुरू गोपाल प्रतिपाल तूं धणी",
+  "romanTitle": "He Dayal Guru Gopal Pratipal Tu Dhani",
+  "firstLine": "हे दयाल गुरू गोपाल प्रतिपाल तूं धणी",
+  "heading": "।। रागु भैरवु भजनु ।। 1 ।। 1 ।।",
+  "tek": [
+    "हे दयाल गुरू गोपाल प्रतिपाल तूं धणी ।",
+    "पलु न हिकु धार कजांइ हिन त खुद्यल खे खणी"
+  ],
+  "romanTek": [
+    "He Dayal Guru Gopal Pratipal Tu Dhani",
+    "Pal Na Hik Dhar Kajani Hin Ta Khuhyal Khe Khani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दातार तूं भवतार सत् सार दे कणी",
+        "कणे मंझां केच थियनि महिर इहा करि घणी"
+      ],
+      "romanLines": [
+        "Daataar Tu Bhavtar Sat Sar De Kani",
+        "Kane Manjhan Kech Thiyan Mahir Iha Kar Ghani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "करीमु तूं रह्दीमु तूं रानीमु तूं युणी ।",
+        "गदु गुज़ारि गोलीअ साणु दूरि न करि दोबणी"
+      ],
+      "romanLines": [
+        "Karim Tu Rahim Tu Ghanim Tu Guni",
+        "Gadh Guzar Golia Saan Door Na Kar Dobni"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सर्व भूपु तूं अनूपु अमुलु रूपु तूं मणी ।",
+        "दर्शनु देई मेटि अभिमान सँदी तूं अणी"
+      ],
+      "romanLines": [
+        "Sarv Bhup Tu Anoop Amul Roop Tu Mani",
+        "Darshan Dei Met Abhiman Sandi Tu Ani"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "विश्वपाल हे कृपाल पाप ताप करि पणी",
+        "कहे टेऊँ दया करे सदा मुंहिंजी तूं सुणी 4"
+      ],
+      "romanLines": [
+        "Vishwapal He Kripal Paap Taap Kar Pani",
+        "Kahe Teun Daya Kare Sada Muhinji Tu Suni"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हे दयाल गुरू गोपाल प्रतिपाल तूं धणी ।",
+      "पलु न हिकु धार कजांइ हिन त खुद्यल खे खणी"
+    ],
+    [
+      "दातार तूं भवतार सत् सार दे कणी",
+      "कणे मंझां केच थियनि महिर इहा करि घणी"
+    ],
+    [
+      "करीमु तूं रह्दीमु तूं रानीमु तूं युणी ।",
+      "गदु गुज़ारि गोलीअ साणु दूरि न करि दोबणी"
+    ],
+    [
+      "सर्व भूपु तूं अनूपु अमुलु रूपु तूं मणी ।",
+      "दर्शनु देई मेटि अभिमान सँदी तूं अणी"
+    ],
+    [
+      "विश्वपाल हे कृपाल पाप ताप करि पणी",
+      "कहे टेऊँ दया करे सदा मुंहिंजी तूं सुणी 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "He Dayal Guru Gopal Pratipal Tu Dhani",
+      "Pal Na Hik Dhar Kajani Hin Ta Khuhyal Khe Khani"
+    ],
+    [
+      "Daataar Tu Bhavtar Sat Sar De Kani",
+      "Kane Manjhan Kech Thiyan Mahir Iha Kar Ghani"
+    ],
+    [
+      "Karim Tu Rahim Tu Ghanim Tu Guni",
+      "Gadh Guzar Golia Saan Door Na Kar Dobni"
+    ],
+    [
+      "Sarv Bhup Tu Anoop Amul Roop Tu Mani",
+      "Darshan Dei Met Abhiman Sandi Tu Ani"
+    ],
+    [
+      "Vishwapal He Kripal Paap Taap Kar Pani",
+      "Kahe Teun Daya Kare Sada Muhinji Tu Suni"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairav",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 1,
+  "bhajanNumber": 1,
+  "pageNumber": 1,
+  "pageLabel": "1",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 1",
+  "updatedAt": "2026-12-21"
+}

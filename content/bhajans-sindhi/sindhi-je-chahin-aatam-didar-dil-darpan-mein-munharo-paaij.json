@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-je-chahin-aatam-didar-dil-darpan-mein-munharo-paaij",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-je-chahin-aatam-didar-dil-darpan-mein-munharo-paaij",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "जे चाहीं आतम दीदारू, दिलि दर्पन में मुंहड़ो पाइजि",
+  "romanTitle": "Je Chahin Aatam Didar, Dil Darpan Mein Munharo Paaij",
+  "firstLine": "जे चाहीं आतम दीदारू, दिलि दर्पन में मुंहड़ो पाइजि",
+  "heading": "।। रागु जोगु भजनु ।। 58 ।। 663 ।।",
+  "tek": [
+    "जे चाहीं आतम दीदारू, दिलि दर्पन में मुंहड़ो पाइजि"
+  ],
+  "romanTek": [
+    "Je Chahin Aatam Didar, Dil Darpan Mein Munharo Paaij"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पहिरीं दर्पनु साफु बणाइजि, पोड़ उन्हीअ में झाती पाइजि ।",
+        "ईदुड नज़र में सत्कर्तारु"
+      ],
+      "romanLines": [
+        "Pahirin Darpan Saph Banaij, Poi Unhia Mein Jhati Paaij",
+        "Idui Nazar Mein Satkartar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कन अख्यूं मुख खे बन्दि करि तूं, दिलि जो शीशो साम्हू धरि तूं।",
+        "दिसु तूं साखी सिरिजणहारुू"
+      ],
+      "romanLines": [
+        "Kan Akhyun Mukh Khe Band Kar Tu, Dil Jo Shisho Samh Dhar Tu",
+        "Dis Tu Sakhi Sirijnahar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्गुर बाझौं मिले न जुणिती, जुरिति बिना ना थ्ये थी मुकिती।",
+        "जुणिति वठी तूं करि वीचारू"
+      ],
+      "romanLines": [
+        "Satgur Bajho Mile Na Jugiti, Jugit Bina Na Thye Thi Mukiti",
+        "Jugit Vathi Tu Kar Vichar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "ईए कंदे भी मिले न तोखे, पोड़ दोरापो दिजि तूं मूंखे ।",
+        "कहे टेऊँ तूं करि इतिबारु"
+      ],
+      "romanLines": [
+        "Ie Kande Bhi Mile Na Tokhe, Poi Dorapo Dij Tu Mukhe",
+        "Kahe Teun Tu Kar Itibar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जे चाहीं आतम दीदारू, दिलि दर्पन में मुंहड़ो पाइजि"
+    ],
+    [
+      "पहिरीं दर्पनु साफु बणाइजि, पोड़ उन्हीअ में झाती पाइजि ।",
+      "ईदुड नज़र में सत्कर्तारु"
+    ],
+    [
+      "कन अख्यूं मुख खे बन्दि करि तूं, दिलि जो शीशो साम्हू धरि तूं।",
+      "दिसु तूं साखी सिरिजणहारुू"
+    ],
+    [
+      "सत्गुर बाझौं मिले न जुणिती, जुरिति बिना ना थ्ये थी मुकिती।",
+      "जुणिति वठी तूं करि वीचारू"
+    ],
+    [
+      "ईए कंदे भी मिले न तोखे, पोड़ दोरापो दिजि तूं मूंखे ।",
+      "कहे टेऊँ तूं करि इतिबारु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Je Chahin Aatam Didar, Dil Darpan Mein Munharo Paaij"
+    ],
+    [
+      "Pahirin Darpan Saph Banaij, Poi Unhia Mein Jhati Paaij",
+      "Idui Nazar Mein Satkartar"
+    ],
+    [
+      "Kan Akhyun Mukh Khe Band Kar Tu, Dil Jo Shisho Samh Dhar Tu",
+      "Dis Tu Sakhi Sirijnahar"
+    ],
+    [
+      "Satgur Bajho Mile Na Jugiti, Jugit Bina Na Thye Thi Mukiti",
+      "Jugit Vathi Tu Kar Vichar"
+    ],
+    [
+      "Ie Kande Bhi Mile Na Tokhe, Poi Dorapo Dij Tu Mukhe",
+      "Kahe Teun Tu Kar Itibar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 58,
+  "overallOrder": 663,
+  "bhajanNumber": 663,
+  "pageNumber": 367,
+  "pageLabel": "367",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 367",
+  "updatedAt": "2026-12-21"
+}

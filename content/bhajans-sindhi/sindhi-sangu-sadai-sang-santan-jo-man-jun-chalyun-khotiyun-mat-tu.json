@@ -1,0 +1,122 @@
+{
+  "id": "sindhi-sangu-sadai-sang-santan-jo-man-jun-chalyun-khotiyun-mat-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sangu-sadai-sang-santan-jo-man-jun-chalyun-khotiyun-mat-tu",
+  "categoryId": "sindhi-raag-dhanaashri",
+  "categoryName": "रागु धनाश्री",
+  "romanCategoryName": "Raag Dhanaashri",
+  "title": "संगु साधनि जो सुतड़ि मूं पायो",
+  "romanTitle": "Sangu Sadai Sang Santan Jo, Man Jun Chalyun Khotiyun Mat Tu",
+  "firstLine": "संगु साधनि जो सुतड़ि मूं पायो",
+  "heading": "।। रागु धनाश्री भजनु ।। 5 ।। 131 ।।",
+  "tek": [
+    "संगु साधनि जो सुतड़ि मूं पायो,",
+    "जणगु दिढ़मि त जंजालु जेदियूं"
+  ],
+  "romanTek": [
+    "Sangu Sadai Sang Santan Jo, Man Jun Chalyun Khotiyun Mat Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जीव जणगत जा लुढ़नि लहवारा,संत तारू तरनि ओभारा,",
+        "खाकी संदनि ख्याल जेदियूं"
+      ],
+      "romanLines": [
+        "Jiv Krodh Lobh Moh Marij, Hath Huan Jo Sabhi Harij,",
+        "Janij Paan Khe Hardam Ghat Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जग इन्हीअ खे जिनि आहे जातो, मनुष्य जन्म खे तिनीं सुव्मातो,",
+        "थिया लाइूती लाल जेदियूं"
+      ],
+      "romanLines": [
+        "Jag Trishna Mamat Mitaij, Bhog Vishay Jo Hiris Hataij,",
+        "Padun Papan Jun Nit Pat Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "आवत जावत जीव सभेई, जिनि जप्यो हरि अमरु सेई,",
+        "कोन्हे तिनि भव कालु जेदियूं"
+      ],
+      "romanLines": [
+        "Aavat Lajaun Tei Tore, Maya Muhinia Khaan Man More,",
+        "Ram Naam Khe Dam Dam Rat Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कर जोड़ि अरिदासा, से न विसिरनि स्वासऊँ स्वासा,",
+        "आइहिनि जे रख्िपाल जेदियूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Jori Aridaasaa, Se Na Visirni Svaasun Svaasaa,",
+        "Aaihini Je Rakhipaal Jediyun"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संगु साधनि जो सुतड़ि मूं पायो,",
+      "जणगु दिढ़मि त जंजालु जेदियूं"
+    ],
+    [
+      "जीव जणगत जा लुढ़नि लहवारा,संत तारू तरनि ओभारा,",
+      "खाकी संदनि ख्याल जेदियूं"
+    ],
+    [
+      "जग इन्हीअ खे जिनि आहे जातो, मनुष्य जन्म खे तिनीं सुव्मातो,",
+      "थिया लाइूती लाल जेदियूं"
+    ],
+    [
+      "आवत जावत जीव सभेई, जिनि जप्यो हरि अमरु सेई,",
+      "कोन्हे तिनि भव कालु जेदियूं"
+    ],
+    [
+      "कहे टेऊँ कर जोड़ि अरिदासा, से न विसिरनि स्वासऊँ स्वासा,",
+      "आइहिनि जे रख्िपाल जेदियूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sangu Sadai Sang Santan Jo, Man Jun Chalyun Khotiyun Mat Tu"
+    ],
+    [
+      "Jiv Krodh Lobh Moh Marij, Hath Huan Jo Sabhi Harij,",
+      "Janij Paan Khe Hardam Ghat Tu"
+    ],
+    [
+      "Jag Trishna Mamat Mitaij, Bhog Vishay Jo Hiris Hataij,",
+      "Padun Papan Jun Nit Pat Tu"
+    ],
+    [
+      "Aavat Lajaun Tei Tore, Maya Muhinia Khaan Man More,",
+      "Ram Naam Khe Dam Dam Rat Tu"
+    ],
+    [
+      "Kahe Teun Kar Jori Aridaasaa, Se Na Visirni Svaasun Svaasaa,",
+      "Aaihini Je Rakhipaal Jediyun"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-dhanaashri",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 131,
+  "bhajanNumber": 131,
+  "pageNumber": 73,
+  "pageLabel": "73",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 73",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-tho-raamu-andar-men-vase-vase",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-tho-raamu-andar-men-vase-vase",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "थो रामु अन्दर में वसे वसे",
+  "romanTitle": "Tho Raamu Andar Men Vase Vase",
+  "firstLine": "थो रामु अन्दर में वसे वसे",
+  "heading": "।। रागु तिलंगु भजनु ।। 28 ।। 309 ।।",
+  "tek": [
+    "थो रामु अन्दर में वसे वसे ।",
+    "कोई प्रेमी तंहिंखे पसे पसे"
+  ],
+  "romanTek": [
+    "Tho Raamu Andar Men Vase Vase.",
+    "Koi Premi Tanhinkhe Pase Pase"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सभजे हृदे में हरि आहे, मूंढ़ दिसे ना झाती पाए",
+        "हरिजनु दिसी थो हसे हसे"
+      ],
+      "romanLines": [
+        "Sabhje Hride Mein Hari Aahe, Mundh Dise Na Jhati Paaye",
+        "Harijan Disi Tho Hase Hase"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भोग रसनि में मूरखु फासी, कीन दिसे घट घट जो वासी।",
+        "विषय वतसि मति खसे खसे"
+      ],
+      "romanLines": [
+        "Bhog Rasan Mein Murakh Phasi, Kin Dise Ghat Ghat Jo Vasi",
+        "Vishay Vatas Mati Khase Khase"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संतनि संग में हरि गुन जाए, हरिजनु हृदे रामु रिझाए ।",
+        "मोह फास ना फसे फसे"
+      ],
+      "romanLines": [
+        "Santan Sang Mein Hari Gun Gae, Harijan Hride Ram Rijhaye",
+        "Moh Phas Na Phase Phase"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जो पाणु पछाणे, मौज अलस्ती सोई माणे ।",
+        "देश अगम सो रसे रखे"
+      ],
+      "romanLines": [
+        "Kahe Teun Jo Paan Pachhane, Mauj Alasti Soi Mane",
+        "Desh Agam So Rase Rase"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जन"
+      ],
+      "romanLines": [
+        "Jan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "थो रामु अन्दर में वसे वसे ।",
+      "कोई प्रेमी तंहिंखे पसे पसे"
+    ],
+    [
+      "सभजे हृदे में हरि आहे, मूंढ़ दिसे ना झाती पाए",
+      "हरिजनु दिसी थो हसे हसे"
+    ],
+    [
+      "भोग रसनि में मूरखु फासी, कीन दिसे घट घट जो वासी।",
+      "विषय वतसि मति खसे खसे"
+    ],
+    [
+      "संतनि संग में हरि गुन जाए, हरिजनु हृदे रामु रिझाए ।",
+      "मोह फास ना फसे फसे"
+    ],
+    [
+      "कहे टेऊँ जो पाणु पछाणे, मौज अलस्ती सोई माणे ।",
+      "देश अगम सो रसे रखे"
+    ],
+    [
+      "जन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tho Raamu Andar Men Vase Vase.",
+      "Koi Premi Tanhinkhe Pase Pase"
+    ],
+    [
+      "Sabhje Hride Mein Hari Aahe, Mundh Dise Na Jhati Paaye",
+      "Harijan Disi Tho Hase Hase"
+    ],
+    [
+      "Bhog Rasan Mein Murakh Phasi, Kin Dise Ghat Ghat Jo Vasi",
+      "Vishay Vatas Mati Khase Khase"
+    ],
+    [
+      "Santan Sang Mein Hari Gun Gae, Harijan Hride Ram Rijhaye",
+      "Moh Phas Na Phase Phase"
+    ],
+    [
+      "Kahe Teun Jo Paan Pachhane, Mauj Alasti Soi Mane",
+      "Desh Agam So Rase Rase"
+    ],
+    [
+      "Jan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 28,
+  "overallOrder": 309,
+  "bhajanNumber": 309,
+  "pageNumber": 174,
+  "pageLabel": "174",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 174",
+  "updatedAt": "2026-12-21"
+}

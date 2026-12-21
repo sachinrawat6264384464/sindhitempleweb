@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-tan-thir-kar-tu-man-thir-kar-tu-ain-thir-kar-pahinjo-khyal",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-tan-thir-kar-tu-man-thir-kar-tu-ain-thir-kar-pahinjo-khyal",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "तनु थिरि करि तूं, मनु थिरि करि तूं, एं थिरि करि पंहिंजो ख्यालु",
+  "romanTitle": "Tan Thir Kar Tu, Man Thir Kar Tu, Ain Thir Kar Pahinjo Khyal",
+  "firstLine": "तनु थिरि करि तूं, मनु थिरि करि तूं, एं थिरि करि पंहिंजो ख्यालु",
+  "heading": "।। रागु तिलंगु भजनु ।। 56 ।। 337 ।।",
+  "tek": [
+    "तनु थिरि करि तूं, मनु थिरि करि तूं, एं थिरि करि पंहिंजो ख्यालु।",
+    "तोखे मिलंदो दीन दयालु"
+  ],
+  "romanTek": [
+    "Tan Thir Kar Tu, Man Thir Kar Tu, Ain Thir Kar Pahinjo Khyal",
+    "Tokhe Milando Din Dayal"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ख्यालु जंहीं आ इस्थिरि कयड़ो तंहिंजो थियो कल्यानु ।",
+        "संतु सचो सो पूर्ण जाणिजि चवनि था वेद पुरान"
+      ],
+      "romanLines": [
+        "Khyal Janhin Aa Isthir Kayro Tanhijo Thiyo Kalyan",
+        "Sant Sacho So Purn Janij Chavan Tha Ved Puran"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अटल ख्याल सां ध्रुवु अटलु थ्यो पढ़ तंहिंजो आख्यानु।",
+        "अटल निश्चे सां पैदा कयो पहिलाज नृसिंहु भणिवानु"
+      ],
+      "romanLines": [
+        "Atal Khyal Saan Dhruv Atal Thyo Parh Tanshtijo Akhyan",
+        "Atal Nishche Saan Paida Kayo Pahilaj Nrisinh Bhajivan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "नामदेव चित एकाग्र सां सभ में रामु दिठो ।",
+        "भूत प्रेत पठाण कुते में पातो मोहनु मिठो"
+      ],
+      "romanLines": [
+        "Namdev Chit Ekagr Saan Sab Mein Ram Ditho",
+        "Bhut Pret Pathan Kute Mein Pato Mohan Mitho"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "विषय भोग खां हटी जदर्हि चितु एकाग्र थींदो ।",
+        "कहे टेऊँ सुमरन मां आनन्दु तदहीं तो ईदो"
+      ],
+      "romanLines": [
+        "Vishay Bhog Khaan Hati Jadaht Chit Ekagr Thindo",
+        "Kahe Teun Sumran Maan Anand Tadhin To Ido"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "तनु थिरि करि तूं, मनु थिरि करि तूं, एं थिरि करि पंहिंजो ख्यालु।",
+      "तोखे मिलंदो दीन दयालु"
+    ],
+    [
+      "ख्यालु जंहीं आ इस्थिरि कयड़ो तंहिंजो थियो कल्यानु ।",
+      "संतु सचो सो पूर्ण जाणिजि चवनि था वेद पुरान"
+    ],
+    [
+      "अटल ख्याल सां ध्रुवु अटलु थ्यो पढ़ तंहिंजो आख्यानु।",
+      "अटल निश्चे सां पैदा कयो पहिलाज नृसिंहु भणिवानु"
+    ],
+    [
+      "नामदेव चित एकाग्र सां सभ में रामु दिठो ।",
+      "भूत प्रेत पठाण कुते में पातो मोहनु मिठो"
+    ],
+    [
+      "विषय भोग खां हटी जदर्हि चितु एकाग्र थींदो ।",
+      "कहे टेऊँ सुमरन मां आनन्दु तदहीं तो ईदो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tan Thir Kar Tu, Man Thir Kar Tu, Ain Thir Kar Pahinjo Khyal",
+      "Tokhe Milando Din Dayal"
+    ],
+    [
+      "Khyal Janhin Aa Isthir Kayro Tanhijo Thiyo Kalyan",
+      "Sant Sacho So Purn Janij Chavan Tha Ved Puran"
+    ],
+    [
+      "Atal Khyal Saan Dhruv Atal Thyo Parh Tanshtijo Akhyan",
+      "Atal Nishche Saan Paida Kayo Pahilaj Nrisinh Bhajivan"
+    ],
+    [
+      "Namdev Chit Ekagr Saan Sab Mein Ram Ditho",
+      "Bhut Pret Pathan Kute Mein Pato Mohan Mitho"
+    ],
+    [
+      "Vishay Bhog Khaan Hati Jadaht Chit Ekagr Thindo",
+      "Kahe Teun Sumran Maan Anand Tadhin To Ido"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 56,
+  "overallOrder": 337,
+  "bhajanNumber": 337,
+  "pageNumber": 188,
+  "pageLabel": "188",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 188",
+  "updatedAt": "2026-12-21"
+}

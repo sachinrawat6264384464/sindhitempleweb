@@ -1,0 +1,122 @@
+{
+  "id": "sindhi-pal-pal-naam-jape-prabhu-jo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-pal-pal-naam-jape-prabhu-jo",
+  "categoryId": "sindhi-raag-dhanaashri",
+  "categoryName": "रागु धनाश्री",
+  "romanCategoryName": "Raag Dhanaashri",
+  "title": "पापी पुरूषनि जो संगु त्याणे",
+  "romanTitle": "Pal Pal Naam Jape Prabhu Jo",
+  "firstLine": "पापी पुरूषनि जो संगु त्याणे",
+  "heading": "।। रागु धनाश्री भजनु ।। 7 ।। 133 ।।",
+  "tek": [
+    "पापी पुरूषनि जो संगु त्याणे,",
+    "सत्पुरुषनि जो करि सतिसंगु तूं"
+  ],
+  "romanTek": [
+    "Pal Pal Naam Jape Prabhu Jo,",
+    "Manush Dehi Safli Kar Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संगु संतनि जो आ सुखदाई, तिनिजे संग में रहिजि सदाईं,",
+        "महिर मया नितु तिनिखां मंगु तूं"
+      ],
+      "romanLines": [
+        "Sik Samujh Vishvas Vadhae, Hiride Mein Vairan Basae,",
+        "Gurmukh Vanj Satgur Je Dar Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "वेद पुराणनि जी सुणु वाणी, पाइजि ज्ञान गुणनि जी रत्राणी,",
+        "धारि धर्म जो दिलि में अंगु तूं"
+      ],
+      "romanLines": [
+        "Ved Priti Jagat Ji Janij, Santan Je Sang Mein Sukh Manij,"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मन मन्दर जी करि तूं सफ़ाई, दिलि मां दुरिमति कढी दुआई,",
+        "साड़ि विकारनि जो झरु झंगु तूं"
+      ],
+      "romanLines": [
+        "Man Mandar Ji Kari Tu Safaai, Dili Maan Durimti Kadhi Duaai,",
+        "Saari Vikaarni Jo Jharu Jhangu Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सिरु गुर खे देई, शब्दु वठी सो सुमरि संझेई,",
+        "चाढ़िजि राम नाम जो रंगु तूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Siru Gur Khe Dei, Shabdu Vathi So Sumri Sanjhei,",
+        "Chaarhiji Raam Naam Jo Rangu Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पापी पुरूषनि जो संगु त्याणे,",
+      "सत्पुरुषनि जो करि सतिसंगु तूं"
+    ],
+    [
+      "संगु संतनि जो आ सुखदाई, तिनिजे संग में रहिजि सदाईं,",
+      "महिर मया नितु तिनिखां मंगु तूं"
+    ],
+    [
+      "वेद पुराणनि जी सुणु वाणी, पाइजि ज्ञान गुणनि जी रत्राणी,",
+      "धारि धर्म जो दिलि में अंगु तूं"
+    ],
+    [
+      "मन मन्दर जी करि तूं सफ़ाई, दिलि मां दुरिमति कढी दुआई,",
+      "साड़ि विकारनि जो झरु झंगु तूं"
+    ],
+    [
+      "कहे टेऊँ सिरु गुर खे देई, शब्दु वठी सो सुमरि संझेई,",
+      "चाढ़िजि राम नाम जो रंगु तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Pal Pal Naam Jape Prabhu Jo,",
+      "Manush Dehi Safli Kar Tu"
+    ],
+    [
+      "Sik Samujh Vishvas Vadhae, Hiride Mein Vairan Basae,",
+      "Gurmukh Vanj Satgur Je Dar Tu"
+    ],
+    [
+      "Ved Priti Jagat Ji Janij, Santan Je Sang Mein Sukh Manij,"
+    ],
+    [
+      "Man Mandar Ji Kari Tu Safaai, Dili Maan Durimti Kadhi Duaai,",
+      "Saari Vikaarni Jo Jharu Jhangu Tu"
+    ],
+    [
+      "Kahe Teun Siru Gur Khe Dei, Shabdu Vathi So Sumri Sanjhei,",
+      "Chaarhiji Raam Naam Jo Rangu Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-dhanaashri",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 7,
+  "overallOrder": 133,
+  "bhajanNumber": 133,
+  "pageNumber": 74,
+  "pageLabel": "74",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 74",
+  "updatedAt": "2026-12-21"
+}

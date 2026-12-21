@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-sab-sik-saan-ram-sambhariyo-hi-manush-janm-sudhariyo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sab-sik-saan-ram-sambhariyo-hi-manush-janm-sudhariyo",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "सभु सिक सां रामु संभारियो, ही मानुषु जन्मु सुधारियो",
+  "romanTitle": "Sab Sik Saan Ram Sambhariyo, Hi Manush Janm Sudhariyo",
+  "firstLine": "सभु सिक सां रामु संभारियो, ही मानुषु जन्मु सुधारियो",
+  "heading": "।। रागु पहाड़ी भजनु ।। 43 ।। 488 ।।",
+  "tek": [
+    "सभु सिक सां रामु संभारियो, ही मानुषु जन्मु सुधारियो"
+  ],
+  "romanTek": [
+    "Sab Sik Saan Ram Sambhariyo, Hi Manush Janm Sudhariyo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मिठी राम नाम जी बाणी, जा भगतनि जे मनि भाणी ।",
+        "सो पति पति रामु पुकारियो"
+      ],
+      "romanLines": [
+        "Mithi Ram Naam Ji Bani, Ja Bhagtan Je Man Bhani",
+        "So Pal Pal Ram Pukariyo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जिनि राम नाम लिंव लाती, तिनि पूरण पदवी पाती ।",
+        "तिनि पाण तरी कुलु तारियो"
+      ],
+      "romanLines": [
+        "Jin Ram Naam Liv Lati, Tin Puran Padvi Pati",
+        "Tin Paan Tari Kul Tariyo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कर जोड़े टेऊँ बोले, उपदेशु बुधो कन खोले ।",
+        "श्री रामु नामु न विसारियो"
+      ],
+      "romanLines": [
+        "Kar Jore Teun Bole, Updesh Budho Kan Khole",
+        "Shri Ram Naam Na Visariyo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सभु सिक सां रामु संभारियो, ही मानुषु जन्मु सुधारियो"
+    ],
+    [
+      "मिठी राम नाम जी बाणी, जा भगतनि जे मनि भाणी ।",
+      "सो पति पति रामु पुकारियो"
+    ],
+    [
+      "जिनि राम नाम लिंव लाती, तिनि पूरण पदवी पाती ।",
+      "तिनि पाण तरी कुलु तारियो"
+    ],
+    [
+      "कर जोड़े टेऊँ बोले, उपदेशु बुधो कन खोले ।",
+      "श्री रामु नामु न विसारियो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sab Sik Saan Ram Sambhariyo, Hi Manush Janm Sudhariyo"
+    ],
+    [
+      "Mithi Ram Naam Ji Bani, Ja Bhagtan Je Man Bhani",
+      "So Pal Pal Ram Pukariyo"
+    ],
+    [
+      "Jin Ram Naam Liv Lati, Tin Puran Padvi Pati",
+      "Tin Paan Tari Kul Tariyo"
+    ],
+    [
+      "Kar Jore Teun Bole, Updesh Budho Kan Khole",
+      "Shri Ram Naam Na Visariyo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 43,
+  "overallOrder": 488,
+  "bhajanNumber": 488,
+  "pageNumber": 270,
+  "pageLabel": "270",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 270",
+  "updatedAt": "2026-12-21"
+}

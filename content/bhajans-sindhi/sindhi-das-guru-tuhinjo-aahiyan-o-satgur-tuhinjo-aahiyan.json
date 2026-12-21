@@ -1,0 +1,92 @@
+{
+  "id": "sindhi-das-guru-tuhinjo-aahiyan-o-satgur-tuhinjo-aahiyan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-das-guru-tuhinjo-aahiyan-o-satgur-tuhinjo-aahiyan",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "दासु गुरू तुंहिंजो आहियां, ओ सत्युर तुंहिंजो आहियां ।टिक",
+  "romanTitle": "Das Guru Tuhinjo Aahiyan, O Satgur Tuhinjo Aahiyan",
+  "firstLine": "दासु गुरू तुंहिंजो आहियां, ओ सत्युर तुंहिंजो आहियां ।टिक",
+  "heading": "।। रागु आसा भजनु ।। 38 ।। 70 ।।",
+  "tek": [
+    "दासु गुरू तुंहिंजो आहियां, ओ सत्युर तुंहिंजो आहियां ।टिक॥",
+    "कर्मु न शुभु मूं कयड़ो, पापनि मे जीवनु वियड़ो।",
+    "हालु निमाणो थियड़ो, तुंहिंजे मां शरण पियड़ो।",
+    "बदियूं सभु बख़िशायां"
+  ],
+  "romanTek": [
+    "Das Guru Tuhinjo Aahiyan, O Satgur Tuhinjo Aahiyan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पहिंजो तूं नयु सुन्नाणी, सत्गुर थी मूंसां साणी।",
+        "बोले तूं आतम बाणी, पापनि जी करि त पुजाणी ।",
+        "पांदु रिचीअ में पायां"
+      ],
+      "romanLines": [
+        "Pahinjo Aahe Antaryami, Par Upkari Nit Nishkami",
+        "Dar Ayan Dokhin Ja Sabhi Dukhra Tare Tho"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "टेऊँ कर जोड़ि पुकारे, आयुसि मां तुहिंजे द्वारे।",
+        "कृपा जो हथिड़ो धारे, तारि मंझां बढ़ तूं तारे।",
+        "चरननि में सिरु नायां"
+      ],
+      "romanLines": [
+        "Teun Gyani Aatam Dhyani, Gyaan Gunan Ji Aahe Khani",
+        "Vedan Shastran Ain Anubhav Ja Vachan Uchare Tho"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दासु गुरू तुंहिंजो आहियां, ओ सत्युर तुंहिंजो आहियां ।टिक॥",
+      "कर्मु न शुभु मूं कयड़ो, पापनि मे जीवनु वियड़ो।",
+      "हालु निमाणो थियड़ो, तुंहिंजे मां शरण पियड़ो।",
+      "बदियूं सभु बख़िशायां"
+    ],
+    [
+      "पहिंजो तूं नयु सुन्नाणी, सत्गुर थी मूंसां साणी।",
+      "बोले तूं आतम बाणी, पापनि जी करि त पुजाणी ।",
+      "पांदु रिचीअ में पायां"
+    ],
+    [
+      "टेऊँ कर जोड़ि पुकारे, आयुसि मां तुहिंजे द्वारे।",
+      "कृपा जो हथिड़ो धारे, तारि मंझां बढ़ तूं तारे।",
+      "चरननि में सिरु नायां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Das Guru Tuhinjo Aahiyan, O Satgur Tuhinjo Aahiyan"
+    ],
+    [
+      "Pahinjo Aahe Antaryami, Par Upkari Nit Nishkami",
+      "Dar Ayan Dokhin Ja Sabhi Dukhra Tare Tho"
+    ],
+    [
+      "Teun Gyani Aatam Dhyani, Gyaan Gunan Ji Aahe Khani",
+      "Vedan Shastran Ain Anubhav Ja Vachan Uchare Tho"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 38,
+  "overallOrder": 70,
+  "bhajanNumber": 70,
+  "pageNumber": 37,
+  "pageLabel": "37",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 37",
+  "updatedAt": "2026-12-21"
+}

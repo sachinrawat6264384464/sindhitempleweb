@@ -1,0 +1,115 @@
+{
+  "id": "sindhi-bhali-ishq-angan-mein-ayo-sajan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-bhali-ishq-angan-mein-ayo-sajan",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "भली इश्कु अडण में आयो सजण",
+  "romanTitle": "Bhali Ishq Angan Mein Ayo Sajan",
+  "firstLine": "भली इश्कु अडण में आयो सजण",
+  "heading": "।। रागु पीलो भजनु ।। 23 ।। 583 ।।",
+  "tek": [
+    "भली इश्कु अडण में आयो सजण ।",
+    "जंहिं मुंहिंजो वेढ़ो वसायो सज़ण"
+  ],
+  "romanTek": [
+    "Bhali Ishq Angan Mein Ayo Sajan",
+    "Janhin Muhinjo Verho Vasayo Sajan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "इश्क अन्दरि आणि बारी, जानि सारी वेई जली।",
+        "जा हकीकत याल्न्हि हुयड़ी, सा इश्क मूंसां सली ।",
+        "तंहिं तनु मनु सारो भुलायो सजण"
+      ],
+      "romanLines": [
+        "Ishq Andar Ag Bari, Jan Sari Vei Jali",
+        "Ja Hakikat Galh Huyri, Saan Ishq Munsan Sali",
+        "Tahin Tan Man Saro Bhulayo Sajan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "इश्क मुंहिंजे अन्दरि आणे, खूबु रत्रीमा र्रोड़िया ।",
+        "भ्रम भोलनि जा सभेई, जंहिं त बन्धन टोड़िया ।",
+        "ऐं वेरु विरोधु विञ्ायो सजण"
+      ],
+      "romanLines": [
+        "Ishq Munhije Andar Ane, Khub Khima Khoriya",
+        "Bhram Bholan Ja Sabhei, Jahin Ta Bandhan Toriya"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "इश्क टेऊँअ खे भरे, प्याला पियारिया प्रेम जा ।",
+        "पियण सां भुलिजी विया, सभई कर्म नितु नेम जा।",
+        "इश्क मुहिबनि साणु मिलायो सजण"
+      ],
+      "romanLines": [
+        "Ishk Teun Khe Bhare, Pyaalaa Piyaariyaa Prem Jaa.",
+        "Piyan Saan Bhuliji Viyaa, Sabhi Karm Nitu Nem Jaa.",
+        "Ishk Muhibni Saanu Milaayo Sajan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "भली इश्कु अडण में आयो सजण ।",
+      "जंहिं मुंहिंजो वेढ़ो वसायो सज़ण"
+    ],
+    [
+      "इश्क अन्दरि आणि बारी, जानि सारी वेई जली।",
+      "जा हकीकत याल्न्हि हुयड़ी, सा इश्क मूंसां सली ।",
+      "तंहिं तनु मनु सारो भुलायो सजण"
+    ],
+    [
+      "इश्क मुंहिंजे अन्दरि आणे, खूबु रत्रीमा र्रोड़िया ।",
+      "भ्रम भोलनि जा सभेई, जंहिं त बन्धन टोड़िया ।",
+      "ऐं वेरु विरोधु विञ्ायो सजण"
+    ],
+    [
+      "इश्क टेऊँअ खे भरे, प्याला पियारिया प्रेम जा ।",
+      "पियण सां भुलिजी विया, सभई कर्म नितु नेम जा।",
+      "इश्क मुहिबनि साणु मिलायो सजण"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Bhali Ishq Angan Mein Ayo Sajan",
+      "Janhin Muhinjo Verho Vasayo Sajan"
+    ],
+    [
+      "Ishq Andar Ag Bari, Jan Sari Vei Jali",
+      "Ja Hakikat Galh Huyri, Saan Ishq Munsan Sali",
+      "Tahin Tan Man Saro Bhulayo Sajan"
+    ],
+    [
+      "Ishq Munhije Andar Ane, Khub Khima Khoriya",
+      "Bhram Bholan Ja Sabhei, Jahin Ta Bandhan Toriya"
+    ],
+    [
+      "Ishk Teun Khe Bhare, Pyaalaa Piyaariyaa Prem Jaa.",
+      "Piyan Saan Bhuliji Viyaa, Sabhi Karm Nitu Nem Jaa.",
+      "Ishk Muhibni Saanu Milaayo Sajan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 23,
+  "overallOrder": 583,
+  "bhajanNumber": 583,
+  "pageNumber": 321,
+  "pageLabel": "321",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 321",
+  "updatedAt": "2026-12-21"
+}

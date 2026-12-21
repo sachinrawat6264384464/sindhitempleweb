@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-jagat-mein-chal-changi-jo-chale",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jagat-mein-chal-changi-jo-chale",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "जणत में चालि चडी जो चले",
+  "romanTitle": "Jagat Mein Chal Changi Jo Chale",
+  "firstLine": "जणत में चालि चडी जो चले",
+  "heading": "।। रागु तिलंगु भजनु ।। 19 ।। 300 ।।",
+  "tek": [
+    "जणत में चालि चडी जो चले ।",
+    "पूरण सुख खे पाए सोई, दुख दर्द सभु दले"
+  ],
+  "romanTek": [
+    "Jagat Mein Chal Changi Jo Chale",
+    "Puran Sukh Khe Paaye Soi, Dukh Dard Sab Dale"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मर्म शर्म सां नितु याल्हाए, पाप कर्म में पेरू न पाए",
+        "पाणु विषय खां पतले"
+      ],
+      "romanLines": [
+        "Marm Sharm Saan Nit Gralhae, Paap Karm Mein Per Na Paaye",
+        "Paan Vishay Khaan Pale"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "शील संतोष सबुर में घारे, दया धर्म खे दिलि में धारे।",
+        "मूर्ख मन खे मले"
+      ],
+      "romanLines": [
+        "Shil Santosh Sabur Mein Ghare, Daya Dharm Khe Dil Mein Dhare",
+        "Murkh Man Khe Male"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संतनि मां गुणु ज्ञानु पिराए, सेवा सुमरन सां दिलि लाए ।",
+        "हित सां हरि दे हले 3"
+      ],
+      "romanLines": [
+        "Santan Maan Gun Gyaan Pirae, Seva Sumran Saan Dil Lae",
+        "Hit Saan Hari De Hale"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ मरे जीअरे जोई, अमरु जुगां जुरि बणिजे सोई।",
+        "चोट न जम जी झले"
+      ],
+      "romanLines": [
+        "Kahe Teun Mare Jiare Joi, Amar Jugan Jug Banije Soi",
+        "Chot Na Jam Ji Jhale"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जणत में चालि चडी जो चले ।",
+      "पूरण सुख खे पाए सोई, दुख दर्द सभु दले"
+    ],
+    [
+      "मर्म शर्म सां नितु याल्हाए, पाप कर्म में पेरू न पाए",
+      "पाणु विषय खां पतले"
+    ],
+    [
+      "शील संतोष सबुर में घारे, दया धर्म खे दिलि में धारे।",
+      "मूर्ख मन खे मले"
+    ],
+    [
+      "संतनि मां गुणु ज्ञानु पिराए, सेवा सुमरन सां दिलि लाए ।",
+      "हित सां हरि दे हले 3"
+    ],
+    [
+      "कहे टेऊँ मरे जीअरे जोई, अमरु जुगां जुरि बणिजे सोई।",
+      "चोट न जम जी झले"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jagat Mein Chal Changi Jo Chale",
+      "Puran Sukh Khe Paaye Soi, Dukh Dard Sab Dale"
+    ],
+    [
+      "Marm Sharm Saan Nit Gralhae, Paap Karm Mein Per Na Paaye",
+      "Paan Vishay Khaan Pale"
+    ],
+    [
+      "Shil Santosh Sabur Mein Ghare, Daya Dharm Khe Dil Mein Dhare",
+      "Murkh Man Khe Male"
+    ],
+    [
+      "Santan Maan Gun Gyaan Pirae, Seva Sumran Saan Dil Lae",
+      "Hit Saan Hari De Hale"
+    ],
+    [
+      "Kahe Teun Mare Jiare Joi, Amar Jugan Jug Banije Soi",
+      "Chot Na Jam Ji Jhale"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 19,
+  "overallOrder": 300,
+  "bhajanNumber": 300,
+  "pageNumber": 170,
+  "pageLabel": "170",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 170",
+  "updatedAt": "2026-12-21"
+}

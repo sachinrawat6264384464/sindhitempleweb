@@ -1,10 +1,12 @@
 export interface Category {
   id: string;
+  bookId?: string;
   slug: string;
   name: string;
   romanName: string;
   description: string;
   displayOrder: number;
+  bhajanCount?: number;
   updatedAt: string;
 }
 
@@ -16,6 +18,7 @@ export interface BhajanVerse {
 
 export interface Bhajan {
   id: string;
+  bookId?: string;
   slug: string;
   categoryId: string;
   categoryName?: string;
@@ -33,6 +36,9 @@ export interface Bhajan {
   tags: string[];
   displayOrder: number;
   overallOrder?: number;
+  bhajanNumber?: number | null;
+  pageNumber?: number | null;
+  pageLabel?: string;
   isDemo: boolean;
   source: string;
   updatedAt: string;
@@ -40,6 +46,7 @@ export interface Bhajan {
 
 export interface SearchRecord {
   id: string;
+  bookId?: string;
   slug: string;
   categoryId: string;
   categoryName: string;
@@ -55,6 +62,10 @@ export interface SearchRecord {
   hasHindi: boolean;
   hasRoman: boolean;
   displayOrder: number;
+  overallOrder?: number;
+  bhajanNumber?: number | null;
+  pageNumber?: number | null;
+  pageLabel?: string;
   isDemo: boolean;
 }
 

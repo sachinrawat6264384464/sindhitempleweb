@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-janij-jannahar-pyare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-janij-jannahar-pyare",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "जाणिजि जाणणहारूु प्यारे",
+  "romanTitle": "Janij Jannahar Pyare",
+  "firstLine": "जाणिजि जाणणहारूु प्यारे",
+  "heading": "।। रागु जोगु भजनु ।। 55 ।। 660 ।।",
+  "tek": [
+    "जाणिजि जाणणहारूु प्यारे,",
+    "तंहिं बिनु बी सभु जाण अजाई"
+  ],
+  "romanTek": [
+    "Janij Jannahar Pyare,",
+    "Tahin Bin Bi Sab Jan Ajai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जाणणहारे खे जो जाणे, मौज सचीअ खे सोई माणे ।",
+        "करे दिव्य दीदारु प्यारे"
+      ],
+      "romanLines": [
+        "Jannahare Khe Jo Jane, Moj Sachi A Khe Soi Mane",
+        "Kare Divy Didar Pyare"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जंहीं न जातो जाणणहारो, जनमु कयो तंहिं निष्फलु सारो ।",
+        "जीअणु तंहिं बेकारु प्यारे"
+      ],
+      "romanLines": [
+        "Janhin Na Jato Jannaharo, Janam Kayo Tahin Nishphal Saro",
+        "Jian Tahin Bekar Pyare"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ सिधु साधकु सोई, जाणे जाणणहारो जोई",
+        "पाए मोक्ष द्वार प्यारे"
+      ],
+      "romanLines": [
+        "Kahe Teun Sidh Sadhak Soi, Jane Jannaharo Joi",
+        "Paaye Moksh Dvar Pyare"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जाणिजि जाणणहारूु प्यारे,",
+      "तंहिं बिनु बी सभु जाण अजाई"
+    ],
+    [
+      "जाणणहारे खे जो जाणे, मौज सचीअ खे सोई माणे ।",
+      "करे दिव्य दीदारु प्यारे"
+    ],
+    [
+      "जंहीं न जातो जाणणहारो, जनमु कयो तंहिं निष्फलु सारो ।",
+      "जीअणु तंहिं बेकारु प्यारे"
+    ],
+    [
+      "कहे टेऊँ सिधु साधकु सोई, जाणे जाणणहारो जोई",
+      "पाए मोक्ष द्वार प्यारे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Janij Jannahar Pyare,",
+      "Tahin Bin Bi Sab Jan Ajai"
+    ],
+    [
+      "Jannahare Khe Jo Jane, Moj Sachi A Khe Soi Mane",
+      "Kare Divy Didar Pyare"
+    ],
+    [
+      "Janhin Na Jato Jannaharo, Janam Kayo Tahin Nishphal Saro",
+      "Jian Tahin Bekar Pyare"
+    ],
+    [
+      "Kahe Teun Sidh Sadhak Soi, Jane Jannaharo Joi",
+      "Paaye Moksh Dvar Pyare"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 55,
+  "overallOrder": 660,
+  "bhajanNumber": 660,
+  "pageNumber": 366,
+  "pageLabel": "366",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 366",
+  "updatedAt": "2026-12-21"
+}

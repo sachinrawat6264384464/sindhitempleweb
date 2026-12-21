@@ -1,0 +1,143 @@
+{
+  "id": "sindhi-na-kan-jap-na-ko-taap-jar-jiv-kahae",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-na-kan-jap-na-ko-taap-jar-jiv-kahae",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "न कनि जापु न को तापु, जड़ जीवु कहाए",
+  "romanTitle": "Na Kan Jap Na Ko Taap, Jar Jiv Kahae",
+  "firstLine": "न कनि जापु न को तापु, जड़ जीवु कहाए",
+  "heading": "।। रागु जोगु भजनु ।। 2 ।। 607 ।।",
+  "tek": [
+    "न कनि जापु न को तापु, जड़ जीवु कहाए ।",
+    "न कनि कर्मु न को धर्मु, वच्मनि जनमु रूलाए"
+  ],
+  "romanTek": [
+    "Na Kan Jap Na Ko Taap, Jar Jiv Kahae",
+    "Na Kan Karm Na Ko Dharm, Vanjjhan Janam Rulae"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मतिनि मंद मिली अंध, वेठा वाट वित्माए ।",
+        "किरियो खद करिनि सद, गामु अंधनि आहे"
+      ],
+      "romanLines": [
+        "Matin Mand Mili Andh, Vetha Vat Vinjaye",
+        "Kiriyo Khad Karin Sad, Gam Andhan Aahe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कनि बेख जणत देख, वदा तिलिक चढ़ाए ।",
+        "अन्दरि दैत बाहरि संत, धुनि बघ ज्यों लगाए"
+      ],
+      "romanLines": [
+        "Kan Bekh Jaghat Dekh, Bavda Tilik Charhae",
+        "Andar Dait Bahar Sant, Dhun Bagh Jyon Lagae"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दुनिया ढूंढ दिसी मूंढ, वदा देव मनाए",
+        "छठे साचु खणनि काचु, वब्मनि पाप कमाए"
+      ],
+      "romanLines": [
+        "Duniya Dhundh Disi Mundh, Vada Dev Manae",
+        "Chhade Sach Khanan Kach, Van Paap Kamae"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "इन्हीअ माया सवें घाया, विधा मीर मुंझाए ।",
+        "पढ़िया पण्डित केई वीर, कननि चीर टंगाए"
+      ],
+      "romanLines": [
+        "Inhia Maya Saven Ghaya, Vidha Mir Munjhae",
+        "Parhiya Pandit Kei Vir, Kanan Chir Tangae"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहे टेऊँ ट्या टोड़े, सुरिति शब्द मिलाए ।",
+        "सचा संत कलावंत, वन्ननि जनमु मिटाए"
+      ],
+      "romanLines": [
+        "Kahe Teun Tagha Tore, Surti Shabd Milae",
+        "Sacha Sant Kalavat, Vanjjhan Janam Mitaye"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "न कनि जापु न को तापु, जड़ जीवु कहाए ।",
+      "न कनि कर्मु न को धर्मु, वच्मनि जनमु रूलाए"
+    ],
+    [
+      "मतिनि मंद मिली अंध, वेठा वाट वित्माए ।",
+      "किरियो खद करिनि सद, गामु अंधनि आहे"
+    ],
+    [
+      "कनि बेख जणत देख, वदा तिलिक चढ़ाए ।",
+      "अन्दरि दैत बाहरि संत, धुनि बघ ज्यों लगाए"
+    ],
+    [
+      "दुनिया ढूंढ दिसी मूंढ, वदा देव मनाए",
+      "छठे साचु खणनि काचु, वब्मनि पाप कमाए"
+    ],
+    [
+      "इन्हीअ माया सवें घाया, विधा मीर मुंझाए ।",
+      "पढ़िया पण्डित केई वीर, कननि चीर टंगाए"
+    ],
+    [
+      "कहे टेऊँ ट्या टोड़े, सुरिति शब्द मिलाए ।",
+      "सचा संत कलावंत, वन्ननि जनमु मिटाए"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Na Kan Jap Na Ko Taap, Jar Jiv Kahae",
+      "Na Kan Karm Na Ko Dharm, Vanjjhan Janam Rulae"
+    ],
+    [
+      "Matin Mand Mili Andh, Vetha Vat Vinjaye",
+      "Kiriyo Khad Karin Sad, Gam Andhan Aahe"
+    ],
+    [
+      "Kan Bekh Jaghat Dekh, Bavda Tilik Charhae",
+      "Andar Dait Bahar Sant, Dhun Bagh Jyon Lagae"
+    ],
+    [
+      "Duniya Dhundh Disi Mundh, Vada Dev Manae",
+      "Chhade Sach Khanan Kach, Van Paap Kamae"
+    ],
+    [
+      "Inhia Maya Saven Ghaya, Vidha Mir Munjhae",
+      "Parhiya Pandit Kei Vir, Kanan Chir Tangae"
+    ],
+    [
+      "Kahe Teun Tagha Tore, Surti Shabd Milae",
+      "Sacha Sant Kalavat, Vanjjhan Janam Mitaye"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 607,
+  "bhajanNumber": 607,
+  "pageNumber": 335,
+  "pageLabel": "335",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 335",
+  "updatedAt": "2026-12-21"
+}

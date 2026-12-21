@@ -82,6 +82,9 @@ export interface RetrievedCandidate {
   alternateSpellings: string[];
   displayOrder: number;
   overallOrder: number;
+  pageNumber: number | null;
+  pageLabel: string;
+  bhajanNumber: number | null;
   hasHindi: boolean;
   hasRoman: boolean;
   snippet: string;
@@ -134,6 +137,7 @@ export interface SearchApiResponse {
   cached: boolean;
   results: Array<{
     id: string;
+    bookId: string;
     slug: string;
     title: string;
     romanTitle: string;
@@ -142,6 +146,9 @@ export interface SearchApiResponse {
     categoryRomanName: string;
     firstLine: string;
     tags: string[];
+    pageNumber: number | null;
+    pageLabel: string;
+    bhajanNumber: number | null;
     hasHindi: boolean;
     hasRoman: boolean;
     snippet: string;

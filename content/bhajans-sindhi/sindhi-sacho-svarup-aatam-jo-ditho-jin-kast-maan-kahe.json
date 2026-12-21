@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-sacho-svarup-aatam-jo-ditho-jin-kast-maan-kahe",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sacho-svarup-aatam-jo-ditho-jin-kast-maan-kahe",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "छदे तूं आश दुनियां जी, जपे बढ़ रामु सुखदाई",
+  "romanTitle": "Sacho Svarup Aatam Jo Ditho Jin Kast Maan Kahe",
+  "firstLine": "छदे तूं आश दुनियां जी, जपे बढ़ रामु सुखदाई",
+  "heading": "।। रागु भैरवी भजनु ।। 40 ।। 185 ।।",
+  "tek": [
+    "छदे तूं आश दुनियां जी, जपे बढ़ रामु सुखदाई ।",
+    "करे शुभ कर्म जगतर में, सफ़लु करि जनमु तूं भाई"
+  ],
+  "romanTek": [
+    "Sacho Svarup Aatam Jo Ditho Jin Kast Maan Kahe",
+    "Likan Tha Kin Ki Jag Mein Tininje Munhin Maniyan Aahe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "चवीं थो तूं दुनियां मुं्हिजी, अथी सा कानका तुंहिंजी।",
+        "अन्ति में थे नथी कंहिंजी, खणे ना साणु को पाई"
+      ],
+      "romanLines": [
+        "Chavin Khaan Se Rahan Nyara, Sacha Salik Sumti Vara",
+        "Sada Sach Ja Chalan Chara, Thania Ja Dol Sab Dahe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दुनिया जे वास्ते बन्दा, करीं छो थो करम गंदा ।",
+        "मंदनि कर्मनि संदो मंदा, अथी फलु नरिकु दुखदाई"
+      ],
+      "romanLines": [
+        "Duniyaa Jutho Jinin Jato, Sacho Hit Hari Saan Lato",
+        "Nibhain Ninh Jo Nato, Tininkhe As Bi Nanhe"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ करे अरिपनु, सचे गुरदेव खे तनु मनु।",
+        "वठी हरिनामु करि सुमरनु, विसारे जग़त जी वाई"
+      ],
+      "romanLines": [
+        "Kahe Saan Surti Jin Lati, Paaye Nit Paan Mein Jhati",
+        "Kayo Tin Paan Isbati, Khudia Jo Padh Mathan Laahe"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "छदे तूं आश दुनियां जी, जपे बढ़ रामु सुखदाई ।",
+      "करे शुभ कर्म जगतर में, सफ़लु करि जनमु तूं भाई"
+    ],
+    [
+      "चवीं थो तूं दुनियां मुं्हिजी, अथी सा कानका तुंहिंजी।",
+      "अन्ति में थे नथी कंहिंजी, खणे ना साणु को पाई"
+    ],
+    [
+      "दुनिया जे वास्ते बन्दा, करीं छो थो करम गंदा ।",
+      "मंदनि कर्मनि संदो मंदा, अथी फलु नरिकु दुखदाई"
+    ],
+    [
+      "कहे टेऊँ करे अरिपनु, सचे गुरदेव खे तनु मनु।",
+      "वठी हरिनामु करि सुमरनु, विसारे जग़त जी वाई"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sacho Svarup Aatam Jo Ditho Jin Kast Maan Kahe",
+      "Likan Tha Kin Ki Jag Mein Tininje Munhin Maniyan Aahe"
+    ],
+    [
+      "Chavin Khaan Se Rahan Nyara, Sacha Salik Sumti Vara",
+      "Sada Sach Ja Chalan Chara, Thania Ja Dol Sab Dahe"
+    ],
+    [
+      "Duniyaa Jutho Jinin Jato, Sacho Hit Hari Saan Lato",
+      "Nibhain Ninh Jo Nato, Tininkhe As Bi Nanhe"
+    ],
+    [
+      "Kahe Saan Surti Jin Lati, Paaye Nit Paan Mein Jhati",
+      "Kayo Tin Paan Isbati, Khudia Jo Padh Mathan Laahe"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 40,
+  "overallOrder": 185,
+  "bhajanNumber": 185,
+  "pageNumber": 101,
+  "pageLabel": "101",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 101",
+  "updatedAt": "2026-12-21"
+}

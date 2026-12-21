@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-jannahare-khe-tu-janjan-vat-vathi-pure-satgur-khaan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jannahare-khe-tu-janjan-vat-vathi-pure-satgur-khaan",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "जाणणहारे खे तूं जाणु, वाट वठी पूरे सत्गुर खां",
+  "romanTitle": "Jannahare Khe Tu Janjan, Vat Vathi Pure Satgur Khaan",
+  "firstLine": "जाणणहारे खे तूं जाणु, वाट वठी पूरे सत्गुर खां",
+  "heading": "।। रागु जोगु भजनु ।। 56 ।। 661 ।।",
+  "tek": [
+    "जाणणहारे खे तूं जाणु, वाट वठी पूरे सत्गुर खां"
+  ],
+  "romanTek": [
+    "Jannahare Khe Tu Janjan, Vat Vathi Pure Satgur Khaan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जाणणहारो परे न कंहिंखां, जाणिजि वेझो तंहिंखे सभखां ।",
+        "लखि तूं तंहिखे अथई साणु"
+      ],
+      "romanLines": [
+        "Jannaharo Pare Na Kanhikhan, Janij Vejho Tanhikhe Sabhkhan",
+        "Lakh Tu Tanhikhe Athi Saan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जाणणहारो सभखे जाणे, उनखे कोई कोन सुत्नाणे ।",
+        "तंहिं बिनु जड़ सभु जगतु पछाणु"
+      ],
+      "romanLines": [
+        "Jannaharo Sabhrakhe Jane, Unkhe Koi Kon Sunjane",
+        "Tanhtin Bin Jar Sab Jagat Pachhan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जाणणहारो ई हिकु सत् आ,तंहिं बिनु सारो जगतु असत् आ।",
+        "सो सत् जाणिजि पंहिंजो पाणु 3"
+      ],
+      "romanLines": [
+        "Jannaharo I Hik Sat Atah Bin Saro Jagat Asat Aa",
+        "So Sat Janij Panhtijo Paan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जाणणहारे खे जंहिं जातो, कहे टेऊँ तंहिं सभु कुछ पातो ।",
+        "ईएं चवे थो वेदु पुराणु"
+      ],
+      "romanLines": [
+        "Jannahare Khe Jahin Jato, Kahe Teun Tahin Sab Kuchh Pato",
+        "Ien Chave Tho Ved Puran"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जाणणहारे खे तूं जाणु, वाट वठी पूरे सत्गुर खां"
+    ],
+    [
+      "जाणणहारो परे न कंहिंखां, जाणिजि वेझो तंहिंखे सभखां ।",
+      "लखि तूं तंहिखे अथई साणु"
+    ],
+    [
+      "जाणणहारो सभखे जाणे, उनखे कोई कोन सुत्नाणे ।",
+      "तंहिं बिनु जड़ सभु जगतु पछाणु"
+    ],
+    [
+      "जाणणहारो ई हिकु सत् आ,तंहिं बिनु सारो जगतु असत् आ।",
+      "सो सत् जाणिजि पंहिंजो पाणु 3"
+    ],
+    [
+      "जाणणहारे खे जंहिं जातो, कहे टेऊँ तंहिं सभु कुछ पातो ।",
+      "ईएं चवे थो वेदु पुराणु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jannahare Khe Tu Janjan, Vat Vathi Pure Satgur Khaan"
+    ],
+    [
+      "Jannaharo Pare Na Kanhikhan, Janij Vejho Tanhikhe Sabhkhan",
+      "Lakh Tu Tanhikhe Athi Saan"
+    ],
+    [
+      "Jannaharo Sabhrakhe Jane, Unkhe Koi Kon Sunjane",
+      "Tanhtin Bin Jar Sab Jagat Pachhan"
+    ],
+    [
+      "Jannaharo I Hik Sat Atah Bin Saro Jagat Asat Aa",
+      "So Sat Janij Panhtijo Paan"
+    ],
+    [
+      "Jannahare Khe Jahin Jato, Kahe Teun Tahin Sab Kuchh Pato",
+      "Ien Chave Tho Ved Puran"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 56,
+  "overallOrder": 661,
+  "bhajanNumber": 661,
+  "pageNumber": 366,
+  "pageLabel": "366",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 366",
+  "updatedAt": "2026-12-21"
+}

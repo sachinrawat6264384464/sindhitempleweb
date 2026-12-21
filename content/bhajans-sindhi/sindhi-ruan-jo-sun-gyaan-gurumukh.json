@@ -1,0 +1,106 @@
+{
+  "id": "sindhi-ruan-jo-sun-gyaan-gurumukh",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ruan-jo-sun-gyaan-gurumukh",
+  "categoryId": "sindhi-raag-dhanaashri",
+  "categoryName": "रागु धनाश्री",
+  "romanCategoryName": "Raag Dhanaashri",
+  "title": "रुअण रीअ बी राह न काई, रोई रीझायां रामु जेदियूं",
+  "romanTitle": "Ruan Jo Sun Gyaan Gurumukh",
+  "firstLine": "रुअण रीअ बी राह न काई, रोई रीझायां रामु जेदियूं",
+  "heading": "।। रागु धनाश्री भजनु ।। 10 ।। 136 ।।",
+  "tek": [
+    "रुअण रीअ बी राह न काई, रोई रीझायां रामु जेदियूं"
+  ],
+  "romanTek": [
+    "Ruan Jo Sun Gyaan Gurumukh,",
+    "Mahil Iha Thai Gyaan Pain Ji"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "नाहे जाइ खिलण जी हितिड़े, रुअणो आहि तमामु जेदियूं"
+      ],
+      "romanLines": [
+        "Naahe Saan Ghar Aya Tuhinje, Salik Sant Sujan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "रुअण बाझूं रामु न मिलंदो, ईहो प्रियनि पैग़ामु जेदियूं"
+      ],
+      "romanLines": [
+        "Ruan Pujanan Mushkil Milandai, Gyani Se Gunivan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "इहुजत हले थी ना होतनि सां, ज़ारियूं करियां जामु जेदियूं"
+      ],
+      "romanLines": [
+        "Ihujat Dhare Puchh Tu Tinikhan, Kian Mile Bhagwan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ शल बाझ करे सो, जंहिंजो दयालू नामु जेदियूं"
+      ],
+      "romanLines": [
+        "Kahe Sunain Jeki Tokhe, Tanhijo Dhar Tu Dhyan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "रुअण रीअ बी राह न काई, रोई रीझायां रामु जेदियूं"
+    ],
+    [
+      "नाहे जाइ खिलण जी हितिड़े, रुअणो आहि तमामु जेदियूं"
+    ],
+    [
+      "रुअण बाझूं रामु न मिलंदो, ईहो प्रियनि पैग़ामु जेदियूं"
+    ],
+    [
+      "इहुजत हले थी ना होतनि सां, ज़ारियूं करियां जामु जेदियूं"
+    ],
+    [
+      "कहे टेऊँ शल बाझ करे सो, जंहिंजो दयालू नामु जेदियूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ruan Jo Sun Gyaan Gurumukh,",
+      "Mahil Iha Thai Gyaan Pain Ji"
+    ],
+    [
+      "Naahe Saan Ghar Aya Tuhinje, Salik Sant Sujan"
+    ],
+    [
+      "Ruan Pujanan Mushkil Milandai, Gyani Se Gunivan"
+    ],
+    [
+      "Ihujat Dhare Puchh Tu Tinikhan, Kian Mile Bhagwan"
+    ],
+    [
+      "Kahe Sunain Jeki Tokhe, Tanhijo Dhar Tu Dhyan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-dhanaashri",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 136,
+  "bhajanNumber": 136,
+  "pageNumber": 75,
+  "pageLabel": "75",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 75",
+  "updatedAt": "2026-12-21"
+}

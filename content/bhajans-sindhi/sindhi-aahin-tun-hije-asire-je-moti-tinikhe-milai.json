@@ -1,0 +1,104 @@
+{
+  "id": "sindhi-aahin-tun-hije-asire-je-moti-tinikhe-milai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-aahin-tun-hije-asire-je-moti-tinikhe-milai",
+  "categoryId": "sindhi-raag-kaamol",
+  "categoryName": "रागु कामोल",
+  "romanCategoryName": "Raag Kaamol",
+  "title": "आहिनि तुंहिंजे आसिरे जे, मोती तिनिखे मिलाईं",
+  "romanTitle": "Aahin Tun Hije Asire Je, Moti Tinikhe Milai",
+  "firstLine": "आहिनि तुंहिंजे आसिरे जे, मोती तिनिखे मिलाईं",
+  "heading": "।। रागु कामोल भजनु ।। 1 ।। 414 ।।",
+  "tek": [
+    "आहिनि तुंहिंजे आसिरे जे, मोती तिनिखे मिलाईं"
+  ],
+  "romanTek": [
+    "Aahin Tun Hije Asire Je, Moti Tinikhe Milai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सिक सां शरनि पिया जे तुंहिंजे , तिनिजा दर्द मिटाईं"
+      ],
+      "romanLines": [
+        "Sik Saan Sharan Piya Je Tun Hije, Tinija Dard Mitai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पंजई जिनिजे पांद में आहिनि, रण रण तिनिजी रचाई"
+      ],
+      "romanLines": [
+        "Panjai Jinije Pand Mein Aahin, Rag Rag Tiniji Rachai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संभिरी आया जे सागर ते, तिनिखे पारि पुज़ाई"
+      ],
+      "romanLines": [
+        "Sambhiri Aya Je Sagar Te, Tinikhe Paar Pujai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ टुबी दियनि जे सागर में, तिनिखे लाल लभाईं"
+      ],
+      "romanLines": [
+        "Teun Tubi Diyan Je Sagar Mein, Tinikhe Lal Labhai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आहिनि तुंहिंजे आसिरे जे, मोती तिनिखे मिलाईं"
+    ],
+    [
+      "सिक सां शरनि पिया जे तुंहिंजे , तिनिजा दर्द मिटाईं"
+    ],
+    [
+      "पंजई जिनिजे पांद में आहिनि, रण रण तिनिजी रचाई"
+    ],
+    [
+      "संभिरी आया जे सागर ते, तिनिखे पारि पुज़ाई"
+    ],
+    [
+      "टेऊँ टुबी दियनि जे सागर में, तिनिखे लाल लभाईं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aahin Tun Hije Asire Je, Moti Tinikhe Milai"
+    ],
+    [
+      "Sik Saan Sharan Piya Je Tun Hije, Tinija Dard Mitai"
+    ],
+    [
+      "Panjai Jinije Pand Mein Aahin, Rag Rag Tiniji Rachai"
+    ],
+    [
+      "Sambhiri Aya Je Sagar Te, Tinikhe Paar Pujai"
+    ],
+    [
+      "Teun Tubi Diyan Je Sagar Mein, Tinikhe Lal Labhai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kaamol",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 414,
+  "bhajanNumber": 414,
+  "pageNumber": 231,
+  "pageLabel": "231",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 231",
+  "updatedAt": "2026-12-21"
+}

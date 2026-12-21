@@ -1,0 +1,118 @@
+{
+  "id": "sindhi-kar-priti-prabhu-saan-pyara-athi-mait-matilab-vara",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kar-priti-prabhu-saan-pyara-athi-mait-matilab-vara",
+  "categoryId": "sindhi-raag-bhairav",
+  "categoryName": "रागु भैरवु",
+  "romanCategoryName": "Raag Bhairav",
+  "title": "करि प्रीति प्रभूअ सां प्यारा, अथी माइट मतिलब वारा",
+  "romanTitle": "Kar Priti Prabhu Saan Pyara, Athi Mait Matilab Vara",
+  "firstLine": "करि प्रीति प्रभूअ सां प्यारा, अथी माइट मतिलब वारा",
+  "heading": "।। रागु भैरवु भजनु ।। 4 ।। 4 ।।",
+  "tek": [
+    "करि प्रीति प्रभूअ सां प्यारा, अथी माइट मतिलब वारा"
+  ],
+  "romanTek": [
+    "Kar Priti Prabhu Saan Pyara, Athi Mait Matilab Vara"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सुख में सभिको तुंहिंजो आहे, दुख में कोई कंहिंजो नाहे।",
+        "कनि आख्िरि सभई किनारा"
+      ],
+      "romanLines": [
+        "Sukh Mein Sabhiko Tuhinjo Aahe, Dukh Mein Koi Kanhinjo Naahe",
+        "Kan Arkhir Sabhi Kinara"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "घर जी नारि लगे जा प्यारी, सा बि औरब्रीअ में थे न्यारी।",
+        "भजे भूतु जाणी भर्तारा 2"
+      ],
+      "romanLines": [
+        "Ghar Ji Nar Lage Ja Pyari, Saan Ba Aukhia Mein The Nyari"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "भाउर भाइटिया सँजी न थींदा, लम्बा पंहिंजा प्यारा दींदा।",
+        "दे अन्ति में को न आधारा"
+      ],
+      "romanLines": [
+        "Bhaaur Bhaaitiyaa Sanji Na Thindaa, Lambaa Panhinjaa Pyaaraa Dindaa.",
+        "De Anti Men Ko Na Aadhaaraa"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सच्ची प्रीति प्रभूअ जी आहे, कहे टेऊँ जा तोड़ि निभाए।",
+        "हिन लोक परलोक मंझारा"
+      ],
+      "romanLines": [
+        "Sachchi Priti Prabhu Ji Aahe, Kahe Teun Jaa Tori Nibhaae.",
+        "Hin Lok Parlok Manjhaaraa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करि प्रीति प्रभूअ सां प्यारा, अथी माइट मतिलब वारा"
+    ],
+    [
+      "सुख में सभिको तुंहिंजो आहे, दुख में कोई कंहिंजो नाहे।",
+      "कनि आख्िरि सभई किनारा"
+    ],
+    [
+      "घर जी नारि लगे जा प्यारी, सा बि औरब्रीअ में थे न्यारी।",
+      "भजे भूतु जाणी भर्तारा 2"
+    ],
+    [
+      "भाउर भाइटिया सँजी न थींदा, लम्बा पंहिंजा प्यारा दींदा।",
+      "दे अन्ति में को न आधारा"
+    ],
+    [
+      "सच्ची प्रीति प्रभूअ जी आहे, कहे टेऊँ जा तोड़ि निभाए।",
+      "हिन लोक परलोक मंझारा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kar Priti Prabhu Saan Pyara, Athi Mait Matilab Vara"
+    ],
+    [
+      "Sukh Mein Sabhiko Tuhinjo Aahe, Dukh Mein Koi Kanhinjo Naahe",
+      "Kan Arkhir Sabhi Kinara"
+    ],
+    [
+      "Ghar Ji Nar Lage Ja Pyari, Saan Ba Aukhia Mein The Nyari"
+    ],
+    [
+      "Bhaaur Bhaaitiyaa Sanji Na Thindaa, Lambaa Panhinjaa Pyaaraa Dindaa.",
+      "De Anti Men Ko Na Aadhaaraa"
+    ],
+    [
+      "Sachchi Priti Prabhu Ji Aahe, Kahe Teun Jaa Tori Nibhaae.",
+      "Hin Lok Parlok Manjhaaraa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairav",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 4,
+  "bhajanNumber": 4,
+  "pageNumber": 2,
+  "pageLabel": "2",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 2",
+  "updatedAt": "2026-12-21"
+}

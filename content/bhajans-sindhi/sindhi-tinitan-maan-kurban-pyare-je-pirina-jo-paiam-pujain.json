@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-tinitan-maan-kurban-pyare-je-pirina-jo-paiam-pujain",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-tinitan-maan-kurban-pyare-je-pirina-jo-paiam-pujain",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "तिनितां मां कुर्बानु प्यारे, जे पिरींअ जो पैग़ामु पुजाइनि",
+  "romanTitle": "Tinitan Maan Kurban Pyare, Je Pirina Jo Paiam Pujain",
+  "firstLine": "तिनितां मां कुर्बानु प्यारे, जे पिरींअ जो पैग़ामु पुजाइनि",
+  "heading": "।। रागु जोगु भजनु ।। 65 ।। 670 ।।",
+  "tek": [
+    "तिनितां मां कुर्बानु प्यारे, जे पिरींअ जो पैग़ामु पुजाइनि"
+  ],
+  "romanTek": [
+    "Tinitan Maan Kurban Pyare, Je Pirina Jo Paiam Pujain"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पैऱामु पिरीं अ जो आहि सुखदाई, तंहिंजे मटु बी वस्तु न कारई।",
+        "घोरियां पंहिंजा प्रान प्यारे"
+      ],
+      "romanLines": [
+        "Pegham Pirina Jo Aahi Sukhdai, Tanhije Mat Bi Vastu Na Kai",
+        "Ghoriyan Panhija Pran Pyare"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पैग़ामु पिरींअ जो आणिनि जेई, सजण सच मां समुझां सेई ।",
+        "सालिक से त सुजान प्यारे"
+      ],
+      "romanLines": [
+        "Paigham Pirinj Jo Anin Jei, Sajan Sach Maan Samujhan Sei",
+        "Salik Se Ta Sujan Pyare"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "उन्हनि लड़ मां अडण उजार्या, पलग पथारे तिनिरत्रे विहार्या।",
+        "सवें करियां सन्मान प्यारे"
+      ],
+      "romanLines": [
+        "Unhan Lai Maan Angan Ujarya, Palang Pathare Tinikhe Viharya",
+        "Save Kariyan Sanman Pyare"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ से कदहीं ईदा, दया करे अची दर्शनु दींदा ।",
+        "महिर भर्या महिरिवान प्यारे"
+      ],
+      "romanLines": [
+        "Kahe Teun Se Kadhhin Ida, Daya Kare Achi Darshan Dinda",
+        "Mahir Bharya Mahirivan Pyare"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "तिनितां मां कुर्बानु प्यारे, जे पिरींअ जो पैग़ामु पुजाइनि"
+    ],
+    [
+      "पैऱामु पिरीं अ जो आहि सुखदाई, तंहिंजे मटु बी वस्तु न कारई।",
+      "घोरियां पंहिंजा प्रान प्यारे"
+    ],
+    [
+      "पैग़ामु पिरींअ जो आणिनि जेई, सजण सच मां समुझां सेई ।",
+      "सालिक से त सुजान प्यारे"
+    ],
+    [
+      "उन्हनि लड़ मां अडण उजार्या, पलग पथारे तिनिरत्रे विहार्या।",
+      "सवें करियां सन्मान प्यारे"
+    ],
+    [
+      "कहे टेऊँ से कदहीं ईदा, दया करे अची दर्शनु दींदा ।",
+      "महिर भर्या महिरिवान प्यारे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tinitan Maan Kurban Pyare, Je Pirina Jo Paiam Pujain"
+    ],
+    [
+      "Pegham Pirina Jo Aahi Sukhdai, Tanhije Mat Bi Vastu Na Kai",
+      "Ghoriyan Panhija Pran Pyare"
+    ],
+    [
+      "Paigham Pirinj Jo Anin Jei, Sajan Sach Maan Samujhan Sei",
+      "Salik Se Ta Sujan Pyare"
+    ],
+    [
+      "Unhan Lai Maan Angan Ujarya, Palang Pathare Tinikhe Viharya",
+      "Save Kariyan Sanman Pyare"
+    ],
+    [
+      "Kahe Teun Se Kadhhin Ida, Daya Kare Achi Darshan Dinda",
+      "Mahir Bharya Mahirivan Pyare"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 65,
+  "overallOrder": 670,
+  "bhajanNumber": 670,
+  "pageNumber": 371,
+  "pageLabel": "371",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 371",
+  "updatedAt": "2026-12-21"
+}

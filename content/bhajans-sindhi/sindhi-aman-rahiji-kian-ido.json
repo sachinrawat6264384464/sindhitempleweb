@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-aman-rahiji-kian-ido",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-aman-rahiji-kian-ido",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "आमां रहिजी कीअं ईंदो",
+  "romanTitle": "Aman Rahiji Kian Ido",
+  "firstLine": "आमां रहिजी कीअं ईंदो",
+  "heading": "।। रागु पहाड़ी भजनु ।। 29 ।। 474 ।।",
+  "tek": [
+    "आमां रहिजी कीअं ईंदो ।",
+    "हीउ सांगु फ़कीरीअ जो, दसि सुरहो कीअं थींदो"
+  ],
+  "romanTek": [
+    "Aman Rahiji Kian Ido",
+    "Hiu Sang Fakiria Jo, Das Surho Kian Thindo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हिकु कोट अन्दरि रहिजांइ ।",
+        "नितु संतनि जे संग में,रही सरिब्रत्यूं सिरि सहिजांड"
+      ],
+      "romanLines": [
+        "Hik Kot Andar Rahijani",
+        "Nit Santan Je Sang Menrahi Sakhityun Sir Sahijani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बियो माल मिठा खाइजांड ।",
+        "जदर्हिं बुखड़ी लगाई तदहीं, हथु रोटीअ खे लाइजांड"
+      ],
+      "romanLines": [
+        "Biyo Mal Mitha Khaijani",
+        "Jad Bukhri Lagi Tadhin, Hath Rotia Khe Laijani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "टियों सेजा ते सुम्हिजांड ।",
+        "जदर्हि निंड अचई तदहीं, धड़ धरितीअ ते धरिजांड"
+      ],
+      "romanLines": [
+        "Tiyon Seja Te Sumhijani",
+        "Jadaht Nid Achi Tadhin, Dhar Dharitia Te Dharijani"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "चोथों पंहिंजा छदि मारे ।",
+        "मन जा विकार जेई, छदि टेऊँ सभु टारे"
+      ],
+      "romanLines": [
+        "Chothon Panhija Chhad Mare",
+        "Man Ja Vikar Jei, Chhad Teun Sab Tare"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जन"
+      ],
+      "romanLines": [
+        "Jan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आमां रहिजी कीअं ईंदो ।",
+      "हीउ सांगु फ़कीरीअ जो, दसि सुरहो कीअं थींदो"
+    ],
+    [
+      "हिकु कोट अन्दरि रहिजांइ ।",
+      "नितु संतनि जे संग में,रही सरिब्रत्यूं सिरि सहिजांड"
+    ],
+    [
+      "बियो माल मिठा खाइजांड ।",
+      "जदर्हिं बुखड़ी लगाई तदहीं, हथु रोटीअ खे लाइजांड"
+    ],
+    [
+      "टियों सेजा ते सुम्हिजांड ।",
+      "जदर्हि निंड अचई तदहीं, धड़ धरितीअ ते धरिजांड"
+    ],
+    [
+      "चोथों पंहिंजा छदि मारे ।",
+      "मन जा विकार जेई, छदि टेऊँ सभु टारे"
+    ],
+    [
+      "जन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aman Rahiji Kian Ido",
+      "Hiu Sang Fakiria Jo, Das Surho Kian Thindo"
+    ],
+    [
+      "Hik Kot Andar Rahijani",
+      "Nit Santan Je Sang Menrahi Sakhityun Sir Sahijani"
+    ],
+    [
+      "Biyo Mal Mitha Khaijani",
+      "Jad Bukhri Lagi Tadhin, Hath Rotia Khe Laijani"
+    ],
+    [
+      "Tiyon Seja Te Sumhijani",
+      "Jadaht Nid Achi Tadhin, Dhar Dharitia Te Dharijani"
+    ],
+    [
+      "Chothon Panhija Chhad Mare",
+      "Man Ja Vikar Jei, Chhad Teun Sab Tare"
+    ],
+    [
+      "Jan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 29,
+  "overallOrder": 474,
+  "bhajanNumber": 474,
+  "pageNumber": 262,
+  "pageLabel": "262",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 262",
+  "updatedAt": "2026-12-21"
+}

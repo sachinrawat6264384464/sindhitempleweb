@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-santan-ji-vath-sham-pyara-sant-sacha-bhavsagar-tarin",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santan-ji-vath-sham-pyara-sant-sacha-bhavsagar-tarin",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "संतनि जी वढु शाम, प्यारा, संत सचा भवसागरू तारिनि",
+  "romanTitle": "Santan Ji Vath Sham, Pyara, Sant Sacha Bhavsagar Tarin",
+  "firstLine": "संतनि जी वढु शाम, प्यारा, संत सचा भवसागरू तारिनि",
+  "heading": "।। रागु जोगु भजनु ।। 42 ।। 647 ।।",
+  "tek": [
+    "संतनि जी वढु शाम, प्यारा, संत सचा भवसागरू तारिनि"
+  ],
+  "romanTek": [
+    "Santan Ji Vath Sham, Pyara, Sant Sacha Bhavsagar Tarin"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "श्रद्धा सां संतनि दे हलु तूं, हालु समूरो दिलि जो सलि तूं ।",
+        "प्रेम सां करि प्रनामु"
+      ],
+      "romanLines": [
+        "Shraddha Saan Santan De Hal Tu, Hal Samuro Dil Jo Sal Tu",
+        "Prem Saan Kar Pranam"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संतनि बिनु बियो नाहे संगी, मेटिनि मन जी तलब ऐंँ तंगी ।",
+        "मिठिड़ी तिनिजी माम"
+      ],
+      "romanLines": [
+        "Santan Bin Biyo Naahe Sangi, Metin Man Ji Talab Ain Tangi",
+        "Mithiri Tiniji Mam"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत् शब्द सां मैल मिटाइनि, भाव भक्ति सां रामु मिलाइनि।",
+        "कटे कल्पति कामु"
+      ],
+      "romanLines": [
+        "Sat Shabd Saan Mel Mitain, Bhav Bhakti Saan Ram Milain",
+        "Kate Kalpat Kam"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ हरि निर्गुण मूरत, संत सगुण थी तंहिंजी सूरत ।",
+        "सेवा करि निष्कामु"
+      ],
+      "romanLines": [
+        "Kahe Teun Hari Nirgun Murat, Sant Sagun Thi Tanhinji Surat",
+        "Seva Kar Nishkam"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संतनि जी वढु शाम, प्यारा, संत सचा भवसागरू तारिनि"
+    ],
+    [
+      "श्रद्धा सां संतनि दे हलु तूं, हालु समूरो दिलि जो सलि तूं ।",
+      "प्रेम सां करि प्रनामु"
+    ],
+    [
+      "संतनि बिनु बियो नाहे संगी, मेटिनि मन जी तलब ऐंँ तंगी ।",
+      "मिठिड़ी तिनिजी माम"
+    ],
+    [
+      "सत् शब्द सां मैल मिटाइनि, भाव भक्ति सां रामु मिलाइनि।",
+      "कटे कल्पति कामु"
+    ],
+    [
+      "कहे टेऊँ हरि निर्गुण मूरत, संत सगुण थी तंहिंजी सूरत ।",
+      "सेवा करि निष्कामु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santan Ji Vath Sham, Pyara, Sant Sacha Bhavsagar Tarin"
+    ],
+    [
+      "Shraddha Saan Santan De Hal Tu, Hal Samuro Dil Jo Sal Tu",
+      "Prem Saan Kar Pranam"
+    ],
+    [
+      "Santan Bin Biyo Naahe Sangi, Metin Man Ji Talab Ain Tangi",
+      "Mithiri Tiniji Mam"
+    ],
+    [
+      "Sat Shabd Saan Mel Mitain, Bhav Bhakti Saan Ram Milain",
+      "Kate Kalpat Kam"
+    ],
+    [
+      "Kahe Teun Hari Nirgun Murat, Sant Sagun Thi Tanhinji Surat",
+      "Seva Kar Nishkam"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 42,
+  "overallOrder": 647,
+  "bhajanNumber": 647,
+  "pageNumber": 358,
+  "pageLabel": "358",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 358",
+  "updatedAt": "2026-12-21"
+}

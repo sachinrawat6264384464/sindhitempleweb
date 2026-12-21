@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-satgur-sorhia-mein-thi-sani-sani-sani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-sorhia-mein-thi-sani-sani-sani",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "सत्युर सोढ़ीअ में थी साणी साणी साणी",
+  "romanTitle": "Satgur Sorhia Mein Thi Sani Sani Sani",
+  "firstLine": "सत्युर सोढ़ीअ में थी साणी साणी साणी",
+  "heading": "।। रागु आसा भजनु ।। 60 ।। 92 ।।",
+  "tek": [
+    "सत्युर सोढ़ीअ में थी साणी साणी साणी"
+  ],
+  "romanTek": [
+    "Satgur Sorhia Mein Thi Sani Sani Sani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दर तुंहिंजे जो आहियां गोलो, सत्युर मेटिजि भरिमनि भोलो।",
+        "लाहिजि मुंहिंजो चिन्ता चोलो, पियारे प्रेम जो पाणी"
+      ],
+      "romanLines": [
+        "Dar Tuhinje Jo Aahiyan Golo, Satgur Metij Bhariman Bholo",
+        "Janahij Munhtijo Chinta Cholo, Piyare Prem Jo Pani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जहिड़ो आहियां तड़िड़ो तुंहिंजो, सत्युर मूरु न करि तूं अँहिंजो।",
+        "तो बिनु बियो को नाहे मुंहिंजो, धरि हथु पंहिंजो जाणी"
+      ],
+      "romanLines": [
+        "Jahiro Aahiyan Tahiro Tuhinjo, Satgur Mur Na Kar Tu Anhahijo",
+        "No Bin Biyo Ko Naahe Muhinjo, Dhar Hath Pahijo Jaani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "आयुसि तुंहिंजे शरिनी साईं, कहे टेऊँ सभु दर्द मिटाईं ।",
+        "भव सागर खां पारि पुजाईं, पंहिंजो बिरिदु सुनाणी"
+      ],
+      "romanLines": [
+        "Ayus Tunhije Sharini Sai, Kahe Teun Sab Dard Mitai",
+        "Bhav Sagar Khaan Paar Pujai, Pahijo Birid Sunjani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्युर सोढ़ीअ में थी साणी साणी साणी"
+    ],
+    [
+      "दर तुंहिंजे जो आहियां गोलो, सत्युर मेटिजि भरिमनि भोलो।",
+      "लाहिजि मुंहिंजो चिन्ता चोलो, पियारे प्रेम जो पाणी"
+    ],
+    [
+      "जहिड़ो आहियां तड़िड़ो तुंहिंजो, सत्युर मूरु न करि तूं अँहिंजो।",
+      "तो बिनु बियो को नाहे मुंहिंजो, धरि हथु पंहिंजो जाणी"
+    ],
+    [
+      "आयुसि तुंहिंजे शरिनी साईं, कहे टेऊँ सभु दर्द मिटाईं ।",
+      "भव सागर खां पारि पुजाईं, पंहिंजो बिरिदु सुनाणी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Sorhia Mein Thi Sani Sani Sani"
+    ],
+    [
+      "Dar Tuhinje Jo Aahiyan Golo, Satgur Metij Bhariman Bholo",
+      "Janahij Munhtijo Chinta Cholo, Piyare Prem Jo Pani"
+    ],
+    [
+      "Jahiro Aahiyan Tahiro Tuhinjo, Satgur Mur Na Kar Tu Anhahijo",
+      "No Bin Biyo Ko Naahe Muhinjo, Dhar Hath Pahijo Jaani"
+    ],
+    [
+      "Ayus Tunhije Sharini Sai, Kahe Teun Sab Dard Mitai",
+      "Bhav Sagar Khaan Paar Pujai, Pahijo Birid Sunjani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 60,
+  "overallOrder": 92,
+  "bhajanNumber": 92,
+  "pageNumber": 51,
+  "pageLabel": "51",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 51",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-satgur-de-charnan-jo-mu-dhyan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-de-charnan-jo-mu-dhyan",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "सत्गुर दे चरननि जो मूं ध्यानु",
+  "romanTitle": "Satgur De Charnan Jo Mu Dhyan",
+  "firstLine": "सत्गुर दे चरननि जो मूं ध्यानु",
+  "heading": "।। रागु तिलंगु भजनु ।। 22 ।। 303 ।।",
+  "tek": [
+    "सत्गुर दे चरननि जो मूं ध्यानु ।",
+    "आस रखी मां मन में आयुसि नाम संदो दे दानु"
+  ],
+  "romanTek": [
+    "Satgur De Charnan Jo Mu Dhyan",
+    "As Rakhi Maan Man Mein Ayus Naam Sando De Dan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्गुर आयुसि तो दरि स्वाली, दाता मूंखे छठि न खाली।",
+        "मालिक थी महिरिबानु"
+      ],
+      "romanLines": [
+        "Satgur Ayus To Dar Svali, Data Munkhe Chhad Na Khali",
+        "Malik Thi Mahiriban"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्यगुर तुंहिंजी सेव कमायां, मन पंहिंजे जी मैलु मिटायां ।",
+        "ग़ैरत कढी जुमानु"
+      ],
+      "romanLines": [
+        "Satgur Tunhiji Sev Kamayan, Man Pahinje Ji Mail Mitayan",
+        "Jairat Kadhi Guman"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्गुर तोखे रोज़ु दिसां मां, सूरत तुंहिंजी अन्दरि पसां मां।",
+        "ईहो करि अहिसानु"
+      ],
+      "romanLines": [
+        "Satgur Tokhe Roj Disan Maan, Surat Tuhinji Andar Pasan Maan",
+        "Iho Kar Ahisan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कर जोड़ि अर्दासा, पूरणु करि तूं मुरहिंजी आसा।",
+        "आतम जो दे ज्ञानु"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Jor Ardasa, Puran Kar Tu Munhiji Aasa",
+        "Aatam Jo De Gyaan"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्गुर दे चरननि जो मूं ध्यानु ।",
+      "आस रखी मां मन में आयुसि नाम संदो दे दानु"
+    ],
+    [
+      "सत्गुर आयुसि तो दरि स्वाली, दाता मूंखे छठि न खाली।",
+      "मालिक थी महिरिबानु"
+    ],
+    [
+      "सत्यगुर तुंहिंजी सेव कमायां, मन पंहिंजे जी मैलु मिटायां ।",
+      "ग़ैरत कढी जुमानु"
+    ],
+    [
+      "सत्गुर तोखे रोज़ु दिसां मां, सूरत तुंहिंजी अन्दरि पसां मां।",
+      "ईहो करि अहिसानु"
+    ],
+    [
+      "कहे टेऊँ कर जोड़ि अर्दासा, पूरणु करि तूं मुरहिंजी आसा।",
+      "आतम जो दे ज्ञानु"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur De Charnan Jo Mu Dhyan",
+      "As Rakhi Maan Man Mein Ayus Naam Sando De Dan"
+    ],
+    [
+      "Satgur Ayus To Dar Svali, Data Munkhe Chhad Na Khali",
+      "Malik Thi Mahiriban"
+    ],
+    [
+      "Satgur Tunhiji Sev Kamayan, Man Pahinje Ji Mail Mitayan",
+      "Jairat Kadhi Guman"
+    ],
+    [
+      "Satgur Tokhe Roj Disan Maan, Surat Tuhinji Andar Pasan Maan",
+      "Iho Kar Ahisan"
+    ],
+    [
+      "Kahe Teun Kar Jor Ardasa, Puran Kar Tu Munhiji Aasa",
+      "Aatam Jo De Gyaan"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 22,
+  "overallOrder": 303,
+  "bhajanNumber": 303,
+  "pageNumber": 171,
+  "pageLabel": "171",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 171",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-samujhi-samujhi-halij-hare-hare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-samujhi-samujhi-halij-hare-hare",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "समुझी समुझी हलिजि हरे हरे",
+  "romanTitle": "Samujhi Samujhi Halij Hare Hare",
+  "firstLine": "समुझी समुझी हलिजि हरे हरे",
+  "heading": "।। रागु कोह्यारी भजनु ।। 6 ।। 359 ।।",
+  "tek": [
+    "समुझी समुझी हलिजि हरे हरे,",
+    "जाल्हि आ औखी मतां संत लजाएं"
+  ],
+  "romanTek": [
+    "Samujhi Samujhi Halij Hare Hare,",
+    "Galh Aa Okhi Matan Sant Lajaen"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "उमिरि सजी थी कैद में रहिणो,",
+        "नींहु निभाइणु मतां चरिचो भाएं"
+      ],
+      "romanLines": [
+        "Umir Saji Thi Kaid Mein Rahino,",
+        "Ninhun Nibhain Matan Charicho Bhaen"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तेण़ोॉं तिखी थी राह प्रियनि जी,",
+        "पेरु खणी मतां पोइते हटाएं"
+      ],
+      "romanLines": [
+        "Teghnjaun Tikhi Thi Rah Priyan Ji,",
+        "Per Khani Matan Poite Hatae"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मुअनि जे संगि जीअरे मरिणो,",
+        "सांगु सजाए मतां ख़लिक खिलाएं"
+      ],
+      "romanLines": [
+        "Muan Je Sang Jiare Marino,",
+        "Sang Sajae Matan Khalik Khilaen"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सत्गुर जे अणियां,",
+        "सिर देई मतां कंधु कढाएं"
+      ],
+      "romanLines": [
+        "Kahe Teun Satgur Je Agiyan,",
+        "Sir Dei Matan Kandh Kadhaen"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जन"
+      ],
+      "romanLines": [
+        "Jan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "समुझी समुझी हलिजि हरे हरे,",
+      "जाल्हि आ औखी मतां संत लजाएं"
+    ],
+    [
+      "उमिरि सजी थी कैद में रहिणो,",
+      "नींहु निभाइणु मतां चरिचो भाएं"
+    ],
+    [
+      "तेण़ोॉं तिखी थी राह प्रियनि जी,",
+      "पेरु खणी मतां पोइते हटाएं"
+    ],
+    [
+      "मुअनि जे संगि जीअरे मरिणो,",
+      "सांगु सजाए मतां ख़लिक खिलाएं"
+    ],
+    [
+      "कहे टेऊँ सत्गुर जे अणियां,",
+      "सिर देई मतां कंधु कढाएं"
+    ],
+    [
+      "जन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Samujhi Samujhi Halij Hare Hare,",
+      "Galh Aa Okhi Matan Sant Lajaen"
+    ],
+    [
+      "Umir Saji Thi Kaid Mein Rahino,",
+      "Ninhun Nibhain Matan Charicho Bhaen"
+    ],
+    [
+      "Teghnjaun Tikhi Thi Rah Priyan Ji,",
+      "Per Khani Matan Poite Hatae"
+    ],
+    [
+      "Muan Je Sang Jiare Marino,",
+      "Sang Sajae Matan Khalik Khilaen"
+    ],
+    [
+      "Kahe Teun Satgur Je Agiyan,",
+      "Sir Dei Matan Kandh Kadhaen"
+    ],
+    [
+      "Jan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 359,
+  "bhajanNumber": 359,
+  "pageNumber": 201,
+  "pageLabel": "201",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 201",
+  "updatedAt": "2026-12-21"
+}

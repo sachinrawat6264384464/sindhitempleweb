@@ -1,0 +1,91 @@
+{
+  "id": "sindhi-dhan-dhan-prabhu-bhakti-tuhinji-kei-sudhariyi-bhaktia-saan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dhan-dhan-prabhu-bhakti-tuhinji-kei-sudhariyi-bhaktia-saan",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "धनु धनु प्रभू भक्ती तुंहिंजी, केई सुधारियड भक्तीअ सां",
+  "romanTitle": "Dhan Dhan Prabhu Bhakti Tuhinji, Kei Sudhariyi Bhaktia Saan",
+  "firstLine": "धनु धनु प्रभू भक्ती तुंहिंजी, केई सुधारियड भक्तीअ सां",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 25 ।। 557 ।।",
+  "tek": [
+    "धनु धनु प्रभू भक्ती तुंहिंजी, केई सुधारियड भक्तीअ सां"
+  ],
+  "romanTek": [
+    "Dhan Dhan Prabhu Bhakti Tuhinji, Kei Sudhariyi Bhaktia Saan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भक्ती तोखे परम पियारी, शबरी उबारियड़ भक्तीअ सां ॥",
+        "भक्तीअ ते थी प्रभू राज़ी, कुबुड़ी संवारियड भक्तीअ सां"
+      ],
+      "romanLines": [
+        "Bhakti Tokhe Param Piyari, Shabri Ubariyi Bhaktia Saan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भक्ती तुंहिंजी सभ खां ऊंची, करिमा तारियड भक्तीअ सां"
+      ],
+      "romanLines": [
+        "Bhaktia Te Thi Prabhu Razi, Kubri Sanvariyi Bhaktia Saan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ हरि भक्त वछलु तूं, अधम उधारियड भक्तीअ सां 4"
+      ],
+      "romanLines": [
+        "Kahe Tunhiji Sab Khaan Unchi, Karima Tariyi Bhaktia Saan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "धनु धनु प्रभू भक्ती तुंहिंजी, केई सुधारियड भक्तीअ सां"
+    ],
+    [
+      "भक्ती तोखे परम पियारी, शबरी उबारियड़ भक्तीअ सां ॥",
+      "भक्तीअ ते थी प्रभू राज़ी, कुबुड़ी संवारियड भक्तीअ सां"
+    ],
+    [
+      "भक्ती तुंहिंजी सभ खां ऊंची, करिमा तारियड भक्तीअ सां"
+    ],
+    [
+      "कहे टेऊँ हरि भक्त वछलु तूं, अधम उधारियड भक्तीअ सां 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dhan Dhan Prabhu Bhakti Tuhinji, Kei Sudhariyi Bhaktia Saan"
+    ],
+    [
+      "Bhakti Tokhe Param Piyari, Shabri Ubariyi Bhaktia Saan"
+    ],
+    [
+      "Bhaktia Te Thi Prabhu Razi, Kubri Sanvariyi Bhaktia Saan"
+    ],
+    [
+      "Kahe Tunhiji Sab Khaan Unchi, Karima Tariyi Bhaktia Saan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 25,
+  "overallOrder": 557,
+  "bhajanNumber": 557,
+  "pageNumber": 308,
+  "pageLabel": "308",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 308",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-satgur-khe-thi-sariyan-sada-maan-roi-kare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-khe-thi-sariyan-sada-maan-roi-kare",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "सत्गुर खे थी सारियां, सदा मां रोई करे",
+  "romanTitle": "Satgur Khe Thi Sariyan, Sada Maan Roi Kare",
+  "firstLine": "सत्गुर खे थी सारियां, सदा मां रोई करे",
+  "heading": "।। रागु भैरवी भजनु ।। 68 ।। 213 ।।",
+  "tek": [
+    "सत्गुर खे थी सारियां, सदा मां रोई करे"
+  ],
+  "romanTek": [
+    "Satgur Khe Thi Sariyan, Sada Maan Roi Kare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "प्रेम सचे जी सुरिक पियारे, जीउ मुंहिंजो जंहिं छठियो जियारे।",
+        "पति पत्ल तंहिखे पुकारियां ॥"
+      ],
+      "romanLines": [
+        "Prem Sache Ji Surik Piyare, Jiu Muhinjo Jah Chhadiyo Jiyare",
+        "Pal Pal Tanhikhe Pukariyan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्गुर बाझौं कीन सरे थी, दमि दमि दिलड़ी यादि करे थी।",
+        "जोढ़ा अख्युनि मां जारियां"
+      ],
+      "romanLines": [
+        "Satgur Bajhaun Kin Sare Thi, Dam Dam Dilri Yad Kare Thi",
+        "Gorha Akhyun Maan Gariyan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "उथंदे विहंदे साहु संभारे, सुपने में भी कीन विसारे ।",
+        "गुर बिनु ग़म में गुज़ारियां"
+      ],
+      "romanLines": [
+        "Uthande Vihride Sah Sambhare, Supne Mein Bhi Kin Visare",
+        "Gur Bin Gham Mein Guzariyan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जदहिं सत्गुरू मिलंदो ,भारु मुंहिंजो ही तदहीं खुलंदो।",
+        "नेण खणियो त निहारियां"
+      ],
+      "romanLines": [
+        "Kahe Teun Jad Satguru Milandobhag Muhinjo Hi Tadhin Khulando",
+        "Nen Khaniyo Ta Nihariyan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्गुर खे थी सारियां, सदा मां रोई करे"
+    ],
+    [
+      "प्रेम सचे जी सुरिक पियारे, जीउ मुंहिंजो जंहिं छठियो जियारे।",
+      "पति पत्ल तंहिखे पुकारियां ॥"
+    ],
+    [
+      "सत्गुर बाझौं कीन सरे थी, दमि दमि दिलड़ी यादि करे थी।",
+      "जोढ़ा अख्युनि मां जारियां"
+    ],
+    [
+      "उथंदे विहंदे साहु संभारे, सुपने में भी कीन विसारे ।",
+      "गुर बिनु ग़म में गुज़ारियां"
+    ],
+    [
+      "कहे टेऊँ जदहिं सत्गुरू मिलंदो ,भारु मुंहिंजो ही तदहीं खुलंदो।",
+      "नेण खणियो त निहारियां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Khe Thi Sariyan, Sada Maan Roi Kare"
+    ],
+    [
+      "Prem Sache Ji Surik Piyare, Jiu Muhinjo Jah Chhadiyo Jiyare",
+      "Pal Pal Tanhikhe Pukariyan"
+    ],
+    [
+      "Satgur Bajhaun Kin Sare Thi, Dam Dam Dilri Yad Kare Thi",
+      "Gorha Akhyun Maan Gariyan"
+    ],
+    [
+      "Uthande Vihride Sah Sambhare, Supne Mein Bhi Kin Visare",
+      "Gur Bin Gham Mein Guzariyan"
+    ],
+    [
+      "Kahe Teun Jad Satguru Milandobhag Muhinjo Hi Tadhin Khulando",
+      "Nen Khaniyo Ta Nihariyan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 68,
+  "overallOrder": 213,
+  "bhajanNumber": 213,
+  "pageNumber": 120,
+  "pageLabel": "120",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 120",
+  "updatedAt": "2026-12-21"
+}

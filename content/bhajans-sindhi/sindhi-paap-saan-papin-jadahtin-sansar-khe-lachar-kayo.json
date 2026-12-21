@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-paap-saan-papin-jadahtin-sansar-khe-lachar-kayo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-paap-saan-papin-jadahtin-sansar-khe-lachar-kayo",
+  "categoryId": "sindhi-raag-vihaag",
+  "categoryName": "रागु विहाग",
+  "romanCategoryName": "Raag Vihaag",
+  "title": "पाप सां पापिनि जदरहि संसार खे लाचारु कयो",
+  "romanTitle": "Paap Saan Papin Jadahtin Sansar Khe Lachar Kayo",
+  "firstLine": "पाप सां पापिनि जदरहि संसार खे लाचारु कयो",
+  "heading": "।। रागु विहाग भजनु ।। 10 ।। 116 ।।",
+  "tek": [
+    "पाप सां पापिनि जदरहि संसार खे लाचारु कयो ।",
+    "यज्ञ जप तप दान पूजा ऐं धर्म खां धार कयो"
+  ],
+  "romanTek": [
+    "Paap Saan Papin Jadahtin Sansar Khe Lachar Kayo",
+    "Yagya Jap Tap Dan Puja Ain Dharm Khaan Dhar Kayo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पाढ़ पूजा नेमु ब्रतु ऐएं शुभु कर्मु संघारू कयो ।",
+        "वेद विद्या देव मंदिर जो घणो तिरस्कारू कयो"
+      ],
+      "romanLines": [
+        "Path Puja Nem Vrat Ain Shubh Karm Sanghar Kayo",
+        "Ved Vidya Dev Mandir Jo Ghano Tiraskar Kayo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "गांड ब्राह्मण जे मथां पिणि ते सां तिनि वारू कयो।",
+        "अति कुनीती दुष्कर्म सां हरि जगह आज़ारु कयो"
+      ],
+      "romanLines": [
+        "Gaand Brahman Je Matha Pin Tegh Saan Tin Var Kayo",
+        "Ati Kuniti Dushkarm Saan Hari Jagah Azar Kayo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "तद्हिं निर्गुण रूप मां हरि सगुणु एँ साकारु थियो ।",
+        "मनुष चोले में अची तंहिं प्रेम जो परिचारु कयो"
+      ],
+      "romanLines": [
+        "Tadah Nirgun Roop Maan Hari Sagun Ain Sakar Thiyo",
+        "Manush Chole Mein Achi Tahin Prem Jo Parichar Kayo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सन्त ब्राह्मण जे रख्या लड़ हथनि में हथियार कयो ।",
+        "कहे टेऊँ दुष्ट मारे धर्म जो जयकारू कयो"
+      ],
+      "romanLines": [
+        "Sant Brahman Je Rakhya Lai Hathan Mein Hathiyar Kayo",
+        "Kahe Teun Dusht Mare Dharm Jo Jaykar Kayo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पाप सां पापिनि जदरहि संसार खे लाचारु कयो ।",
+      "यज्ञ जप तप दान पूजा ऐं धर्म खां धार कयो"
+    ],
+    [
+      "पाढ़ पूजा नेमु ब्रतु ऐएं शुभु कर्मु संघारू कयो ।",
+      "वेद विद्या देव मंदिर जो घणो तिरस्कारू कयो"
+    ],
+    [
+      "गांड ब्राह्मण जे मथां पिणि ते सां तिनि वारू कयो।",
+      "अति कुनीती दुष्कर्म सां हरि जगह आज़ारु कयो"
+    ],
+    [
+      "तद्हिं निर्गुण रूप मां हरि सगुणु एँ साकारु थियो ।",
+      "मनुष चोले में अची तंहिं प्रेम जो परिचारु कयो"
+    ],
+    [
+      "सन्त ब्राह्मण जे रख्या लड़ हथनि में हथियार कयो ।",
+      "कहे टेऊँ दुष्ट मारे धर्म जो जयकारू कयो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Paap Saan Papin Jadahtin Sansar Khe Lachar Kayo",
+      "Yagya Jap Tap Dan Puja Ain Dharm Khaan Dhar Kayo"
+    ],
+    [
+      "Path Puja Nem Vrat Ain Shubh Karm Sanghar Kayo",
+      "Ved Vidya Dev Mandir Jo Ghano Tiraskar Kayo"
+    ],
+    [
+      "Gaand Brahman Je Matha Pin Tegh Saan Tin Var Kayo",
+      "Ati Kuniti Dushkarm Saan Hari Jagah Azar Kayo"
+    ],
+    [
+      "Tadah Nirgun Roop Maan Hari Sagun Ain Sakar Thiyo",
+      "Manush Chole Mein Achi Tahin Prem Jo Parichar Kayo"
+    ],
+    [
+      "Sant Brahman Je Rakhya Lai Hathan Mein Hathiyar Kayo",
+      "Kahe Teun Dusht Mare Dharm Jo Jaykar Kayo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-vihaag",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 116,
+  "bhajanNumber": 116,
+  "pageNumber": 65,
+  "pageLabel": "65",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 65",
+  "updatedAt": "2026-12-21"
+}

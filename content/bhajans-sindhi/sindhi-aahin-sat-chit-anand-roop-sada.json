@@ -1,0 +1,107 @@
+{
+  "id": "sindhi-aahin-sat-chit-anand-roop-sada",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-aahin-sat-chit-anand-roop-sada",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "आहीं सत् चित् आनन्द रूपु सदा",
+  "romanTitle": "Aahin Sat Chit Anand Roop Sada",
+  "firstLine": "आहीं सत् चित् आनन्द रूपु सदा",
+  "heading": "।। रागु पहाड़ी भजनु ।। 19 ।। 464 ।।",
+  "tek": [
+    "आहीं सत् चित् आनन्द रूपु सदा ।",
+    "तूं आतम रूपु अनूपु सदा"
+  ],
+  "romanTek": [
+    "Aahin Sat Chit Anand Roop Sada",
+    "Tu Aatam Roop Anoop Sada"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ही फुरिननि जो संसारू अथी, ऐं जूठो जग जिनिसारू अथी।",
+        "सभु कल्पित मय वर्हिवारू अथी,तूं साखी रूपु सरूपु सदा ॥",
+        "सत् ब्रह्म मां ओम् उचारू थियो, सो कर्ता वपु करितारू थियो।",
+        "तंहिं माया जो विस्तार कयो, सो तूंहीं आदि अरूपु सदा"
+      ],
+      "romanLines": [
+        "Hi Phurinan Jo Sansar Athi, Ain Jutho Jag Jinisar Athi",
+        "Sab Kalpit May Vhivar Athi Tu Sakhi Roop Sarup Sada"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "फिरि माया मां महतत्त्व बण्या, महतत्त्वनि मां टे गुण त थिया।",
+        "थिया टिनि मां सोरह अश बिया, तूं ठेऊँतिनि में अणूपु सदा"
+      ],
+      "romanLines": [
+        "Phiri Brahm Maan Om Uchar Thiyo, So Karta Vap Karitar Thiyo",
+        "Tahin Maya Jo Vistar Kayo, So Tunhin Adi Arup Sada"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जन"
+      ],
+      "romanLines": [
+        "Jan Maya Maan Mahtattv Banya, Mahtattvan Maan Te Gun Ta Thiya",
+        "Thiya Tin Maan Sorah Ansh Biya, Tu Teun Tin Mein Anup Sada"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आहीं सत् चित् आनन्द रूपु सदा ।",
+      "तूं आतम रूपु अनूपु सदा"
+    ],
+    [
+      "ही फुरिननि जो संसारू अथी, ऐं जूठो जग जिनिसारू अथी।",
+      "सभु कल्पित मय वर्हिवारू अथी,तूं साखी रूपु सरूपु सदा ॥",
+      "सत् ब्रह्म मां ओम् उचारू थियो, सो कर्ता वपु करितारू थियो।",
+      "तंहिं माया जो विस्तार कयो, सो तूंहीं आदि अरूपु सदा"
+    ],
+    [
+      "फिरि माया मां महतत्त्व बण्या, महतत्त्वनि मां टे गुण त थिया।",
+      "थिया टिनि मां सोरह अश बिया, तूं ठेऊँतिनि में अणूपु सदा"
+    ],
+    [
+      "जन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aahin Sat Chit Anand Roop Sada",
+      "Tu Aatam Roop Anoop Sada"
+    ],
+    [
+      "Hi Phurinan Jo Sansar Athi, Ain Jutho Jag Jinisar Athi",
+      "Sab Kalpit May Vhivar Athi Tu Sakhi Roop Sarup Sada"
+    ],
+    [
+      "Phiri Brahm Maan Om Uchar Thiyo, So Karta Vap Karitar Thiyo",
+      "Tahin Maya Jo Vistar Kayo, So Tunhin Adi Arup Sada"
+    ],
+    [
+      "Jan Maya Maan Mahtattv Banya, Mahtattvan Maan Te Gun Ta Thiya",
+      "Thiya Tin Maan Sorah Ansh Biya, Tu Teun Tin Mein Anup Sada"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 19,
+  "overallOrder": 464,
+  "bhajanNumber": 464,
+  "pageNumber": 256,
+  "pageLabel": "256",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 256",
+  "updatedAt": "2026-12-21"
+}

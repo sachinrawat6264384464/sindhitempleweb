@@ -1,0 +1,104 @@
+{
+  "id": "sindhi-pahinje-paan-suaanan-khatrimaya-khaan-munhun-morij-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-pahinje-paan-suaanan-khatrimaya-khaan-munhun-morij-tu",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "पहिंजे पाण सुनाणण खातरि,माया खां मुंह मोड़िजि तूं",
+  "romanTitle": "Pahinje Paan Suaanan Khatrimaya Khaan Munhun Morij Tu",
+  "firstLine": "पहिंजे पाण सुनाणण खातरि,माया खां मुंह मोड़िजि तूं",
+  "heading": "।। रागु तिलंगु भजनु ।। 38 ।। 319 ।।",
+  "tek": [
+    "पहिंजे पाण सुनाणण खातरि,माया खां मुंह मोड़िजि तूं"
+  ],
+  "romanTek": [
+    "Pahinje Paan Suaanan Khatrimaya Khaan Munhun Morij Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "लोकनि जा लागापा लाहे, ख्यालु खशम में खोड़िजि तूं॥"
+      ],
+      "romanLines": [
+        "Lokni Ja Lagapa Laahe, Khyal Khasham Mein Khorij Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सभ में हिकिड़ो साजनु जाणी,बियाई मन जी बोड़िजि तूं"
+      ],
+      "romanLines": [
+        "Sab Mein Hikiro Sajan Janibiyai Man Ji Borij Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "वेढ़े वर्क दुनियां जा सभई, जीउ जानिब सां जोड़िजि तूं"
+      ],
+      "romanLines": [
+        "Verhe Vark Duniya Ja Sabhi, Jiu Janib Saan Jorij Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "अइनल हक जो मारे नारो, टेऊँ बंधन टोड़िजि तूं"
+      ],
+      "romanLines": [
+        "Ainal Hak Jo Mare Naro, Teun Bandhan Torij Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पहिंजे पाण सुनाणण खातरि,माया खां मुंह मोड़िजि तूं"
+    ],
+    [
+      "लोकनि जा लागापा लाहे, ख्यालु खशम में खोड़िजि तूं॥"
+    ],
+    [
+      "सभ में हिकिड़ो साजनु जाणी,बियाई मन जी बोड़िजि तूं"
+    ],
+    [
+      "वेढ़े वर्क दुनियां जा सभई, जीउ जानिब सां जोड़िजि तूं"
+    ],
+    [
+      "अइनल हक जो मारे नारो, टेऊँ बंधन टोड़िजि तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Pahinje Paan Suaanan Khatrimaya Khaan Munhun Morij Tu"
+    ],
+    [
+      "Lokni Ja Lagapa Laahe, Khyal Khasham Mein Khorij Tu"
+    ],
+    [
+      "Sab Mein Hikiro Sajan Janibiyai Man Ji Borij Tu"
+    ],
+    [
+      "Verhe Vark Duniya Ja Sabhi, Jiu Janib Saan Jorij Tu"
+    ],
+    [
+      "Ainal Hak Jo Mare Naro, Teun Bandhan Torij Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 38,
+  "overallOrder": 319,
+  "bhajanNumber": 319,
+  "pageNumber": 179,
+  "pageLabel": "179",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 179",
+  "updatedAt": "2026-12-21"
+}

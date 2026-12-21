@@ -1,0 +1,117 @@
+{
+  "id": "sindhi-sahrir-dise-ja-sariti-mu-vangur-nen-nihare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sahrir-dise-ja-sariti-mu-vangur-nen-nihare",
+  "categoryId": "sindhi-raag-maalkanso",
+  "categoryName": "रागु मालकंसो",
+  "romanCategoryName": "Raag Maalkanso",
+  "title": "साह्डड़ दिसे जा सरिती, मूं वांगुरु नेण निहारे",
+  "romanTitle": "Sahrir Dise Ja Sariti, Mu Vangur Nen Nihare",
+  "firstLine": "साह्डड़ दिसे जा सरिती, मूं वांगुरु नेण निहारे",
+  "heading": "।। रागु मालकंसो भजनु ।। 1 ।। 397 ।।",
+  "tek": [
+    "साह्डड़ दिसे जा सरिती, मूं वांगुरु नेण निहारे ।",
+    "सा कदहीं कीन विसारे, पसे दम दम में दीदारू"
+  ],
+  "romanTek": [
+    "Sahrir Dise Ja Sariti, Mu Vangur Nen Nihare",
+    "Saan Kadhdahin Kin Visare, Pase Dam Dam Mein Didar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अठई पहर अन्दरि जा, मुहबत मचु मचाए ।",
+        "सा पति पत्नि पाणु पचाए, ऐं लाग़ापा सभु लाहे ।",
+        "वठी इश्क संदो आधारु"
+      ],
+      "romanLines": [
+        "Athi Pahar Andar Ja, Muhbat Mach Machae",
+        "Saan Pal Pal Paan Pachae, Ain Lagapa Sab Laahe",
+        "Varthi Ishq Sando Aadhar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "रात्यूं करे कशालो, तंहिं घिड़दे घट न निहार्यों ।",
+        "सभु कड़िका कुननि विसार्यो, हली नींह जो हणी त नारो।",
+        "चाढ़े बेहदि बिरिह बहारू"
+      ],
+      "romanLines": [
+        "Ratyun Kare Kashalo, Tahin Ghir De Ghat Na Niharyo",
+        "Sab Kangika Kunan Visaryo, Hali Ninh Jo Hani Ta Naro",
+        "Charhe Behad Birih Bahar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "टेऊँ नींहु टूबीअ सां, मेहर सुरिति मिलाए ।",
+        "दरि दरियाह पाणु पुसाए, सिक साहड़ साणु संभाए।",
+        "थी मेहर मथां बलिहारु 3"
+      ],
+      "romanLines": [
+        "Teun Ninhun Tubia Saan, Mehar Surti Milae",
+        "Dar Dariyah Paan Pusae, Sik Sahar Saan Sambhae",
+        "Thi Mehar Mathan Balihar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साह्डड़ दिसे जा सरिती, मूं वांगुरु नेण निहारे ।",
+      "सा कदहीं कीन विसारे, पसे दम दम में दीदारू"
+    ],
+    [
+      "अठई पहर अन्दरि जा, मुहबत मचु मचाए ।",
+      "सा पति पत्नि पाणु पचाए, ऐं लाग़ापा सभु लाहे ।",
+      "वठी इश्क संदो आधारु"
+    ],
+    [
+      "रात्यूं करे कशालो, तंहिं घिड़दे घट न निहार्यों ।",
+      "सभु कड़िका कुननि विसार्यो, हली नींह जो हणी त नारो।",
+      "चाढ़े बेहदि बिरिह बहारू"
+    ],
+    [
+      "टेऊँ नींहु टूबीअ सां, मेहर सुरिति मिलाए ।",
+      "दरि दरियाह पाणु पुसाए, सिक साहड़ साणु संभाए।",
+      "थी मेहर मथां बलिहारु 3"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sahrir Dise Ja Sariti, Mu Vangur Nen Nihare",
+      "Saan Kadhdahin Kin Visare, Pase Dam Dam Mein Didar"
+    ],
+    [
+      "Athi Pahar Andar Ja, Muhbat Mach Machae",
+      "Saan Pal Pal Paan Pachae, Ain Lagapa Sab Laahe",
+      "Varthi Ishq Sando Aadhar"
+    ],
+    [
+      "Ratyun Kare Kashalo, Tahin Ghir De Ghat Na Niharyo",
+      "Sab Kangika Kunan Visaryo, Hali Ninh Jo Hani Ta Naro",
+      "Charhe Behad Birih Bahar"
+    ],
+    [
+      "Teun Ninhun Tubia Saan, Mehar Surti Milae",
+      "Dar Dariyah Paan Pusae, Sik Sahar Saan Sambhae",
+      "Thi Mehar Mathan Balihar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-maalkanso",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 397,
+  "bhajanNumber": 397,
+  "pageNumber": 220,
+  "pageLabel": "220",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 220",
+  "updatedAt": "2026-12-21"
+}

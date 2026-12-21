@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-sache-satgur-dar-hali-tahil-tu-kar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sache-satgur-dar-hali-tahil-tu-kar",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "सचे सत्गुर दरि हली टहिल तूं करि",
+  "romanTitle": "Sache Satgur Dar Hali Tahil Tu Kar",
+  "firstLine": "सचे सत्गुर दरि हली टहिल तूं करि",
+  "heading": "।। रागु आसा भजनु ।। 42 ।। 74 ।।",
+  "tek": [
+    "सचे सत्गुर दरि हली टहिल तूं करि,",
+    "जे चाहीं भलाईअ खे"
+  ],
+  "romanTek": [
+    "Sache Satgur Dar Hali Tahil Tu Kar,",
+    "Je Chahin Bhalaia Khe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्गुरू शाहनि शाह अथेई कारिज रासि करे।",
+        "दुख दुनियां जा दूरि हटाए खाली भंडार भरे"
+      ],
+      "romanLines": [
+        "Satguru Shahan Shah Athei Karij Ras Kare",
+        "Dukh Duniya Ja Door Hatae Khali Bhandar Bhare"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्गुर जहिड़ो जग सारे में दाता को नाहे।",
+        "श्रद्धा सां जो शरनि अचे थो सभु फल सो पाए"
+      ],
+      "romanLines": [
+        "Satgur Jahiro Jag Sare Mein Data Ko Naahe",
+        "Shraddha Saan Jo Sharan Ache Tho Sab Phal So Paaye"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सेवा सत्गुर जी सुखदाई करे जो मनु लाए",
+        "जनमु मरणु दुखु मिटी वे थो कालु न तंहिं खाए"
+      ],
+      "romanLines": [
+        "Seva Satgur Ji Sukhdai Kare Jo Man Lae",
+        "Janam Maran Dukh Miti Vaje Tho Kaal Na Tahin Khae"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सत्युर जी थी टहिल मिले कंहिं भागनि वारे खे ।",
+        "टेऊँ टहिल जी महिल अचे हृथि गुरूमुख प्यारे खे"
+      ],
+      "romanLines": [
+        "Satgur Ji Thi Tahil Mile Kanhtin Bhagan Vare Khe",
+        "Teun Tahil Ji Mahil Ache Hath Gurumukh Pyare Khe"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सचे सत्गुर दरि हली टहिल तूं करि,",
+      "जे चाहीं भलाईअ खे"
+    ],
+    [
+      "सत्गुरू शाहनि शाह अथेई कारिज रासि करे।",
+      "दुख दुनियां जा दूरि हटाए खाली भंडार भरे"
+    ],
+    [
+      "सत्गुर जहिड़ो जग सारे में दाता को नाहे।",
+      "श्रद्धा सां जो शरनि अचे थो सभु फल सो पाए"
+    ],
+    [
+      "सेवा सत्गुर जी सुखदाई करे जो मनु लाए",
+      "जनमु मरणु दुखु मिटी वे थो कालु न तंहिं खाए"
+    ],
+    [
+      "सत्युर जी थी टहिल मिले कंहिं भागनि वारे खे ।",
+      "टेऊँ टहिल जी महिल अचे हृथि गुरूमुख प्यारे खे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sache Satgur Dar Hali Tahil Tu Kar,",
+      "Je Chahin Bhalaia Khe"
+    ],
+    [
+      "Satguru Shahan Shah Athei Karij Ras Kare",
+      "Dukh Duniya Ja Door Hatae Khali Bhandar Bhare"
+    ],
+    [
+      "Satgur Jahiro Jag Sare Mein Data Ko Naahe",
+      "Shraddha Saan Jo Sharan Ache Tho Sab Phal So Paaye"
+    ],
+    [
+      "Seva Satgur Ji Sukhdai Kare Jo Man Lae",
+      "Janam Maran Dukh Miti Vaje Tho Kaal Na Tahin Khae"
+    ],
+    [
+      "Satgur Ji Thi Tahil Mile Kanhtin Bhagan Vare Khe",
+      "Teun Tahil Ji Mahil Ache Hath Gurumukh Pyare Khe"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 42,
+  "overallOrder": 74,
+  "bhajanNumber": 74,
+  "pageNumber": 40,
+  "pageLabel": "40",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 40",
+  "updatedAt": "2026-12-21"
+}

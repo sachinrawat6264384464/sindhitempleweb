@@ -1,0 +1,132 @@
+{
+  "id": "sindhi-birah-ditham-dar-biya-sunjan-punhal-pujan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-birah-ditham-dar-biya-sunjan-punhal-pujan",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "बिरह जो भेनरु भरींदसि पाणी",
+  "romanTitle": "Birah Ditham Dar Biya Sunjan, Punhal Pujan",
+  "firstLine": "बिरह जो भेनरु भरींदसि पाणी",
+  "heading": "।। रागु भैरवी भजनु ।। 5 ।। 150 ।।",
+  "tek": [
+    "बिरह जो भेनरु भरींदसि पाणी,",
+    "छो थियूं मूंखे झल्यो थींदसि जोरियाणी"
+  ],
+  "romanTek": [
+    "Birah Ditham Dar Biya Sunjan, Punhal Pujan,",
+    "Aun Panhije Var De Thi Vanjan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "लिख्यलु लेखु हुयो पूरब जनम खां मुंहिंजो, अखर सुव्माणी,",
+        "पढ़ंदसि बाणी, वेई सारी राति विहाणी"
+      ],
+      "romanLines": [
+        "Likhyalu Jabal Maan Gole, Thakiji Pei Aahiyan,",
+        "Vat Vendan Khaan Ta Puchhan,",
+        "Andar Luchhan, Sajan Agiyan Sir Thi Sanjan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "आयसि आश करे अडणि अबाणे आऊं, परव्रर पुराणी,",
+        "असुलु अबाणी, सा मुंहिंजे साह खे त सेबाणी"
+      ],
+      "romanLines": [
+        "Aaysi Ta Punhal Saan Muhinjo, Sij Chand Khaan Ag Huyro,",
+        "Hane Hit Kin Tikan,",
+        "Sik Mein Sikan, Pandh Karina Piya Ta Anjan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ताना लोकनि जा ताम करे थी भांयां, दियनि दिहाड़ी,",
+        "दिलि न कुमाणी, वेंदसि आउऊँ; अरिशि उदाणी"
+      ],
+      "romanLines": [
+        "Taanaa Mein Rangindas Roi, Kapira Pahija Sara,",
+        "Jesin Pir Saan Na Milan,",
+        "Jia Mein Jalan, Bah Birah Badan Bhunjan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहता टेऊँ अखें रतु थी रुआं राति दींहां, निधरि निमाणी,",
+        "ऐबनिहाणी, सत्गुर जे दर ते त विकाणी"
+      ],
+      "romanLines": [
+        "Kahtaa Taga Sab Tore, Lok Lajaun Laahe,",
+        "Kahe Kechin Ta Disan,",
+        "Punhal Pasan, Aun Unhia Khe Thi Manjan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बिरह जो भेनरु भरींदसि पाणी,",
+      "छो थियूं मूंखे झल्यो थींदसि जोरियाणी"
+    ],
+    [
+      "लिख्यलु लेखु हुयो पूरब जनम खां मुंहिंजो, अखर सुव्माणी,",
+      "पढ़ंदसि बाणी, वेई सारी राति विहाणी"
+    ],
+    [
+      "आयसि आश करे अडणि अबाणे आऊं, परव्रर पुराणी,",
+      "असुलु अबाणी, सा मुंहिंजे साह खे त सेबाणी"
+    ],
+    [
+      "ताना लोकनि जा ताम करे थी भांयां, दियनि दिहाड़ी,",
+      "दिलि न कुमाणी, वेंदसि आउऊँ; अरिशि उदाणी"
+    ],
+    [
+      "कहता टेऊँ अखें रतु थी रुआं राति दींहां, निधरि निमाणी,",
+      "ऐबनिहाणी, सत्गुर जे दर ते त विकाणी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Birah Ditham Dar Biya Sunjan, Punhal Pujan,",
+      "Aun Panhije Var De Thi Vanjan"
+    ],
+    [
+      "Likhyalu Jabal Maan Gole, Thakiji Pei Aahiyan,",
+      "Vat Vendan Khaan Ta Puchhan,",
+      "Andar Luchhan, Sajan Agiyan Sir Thi Sanjan"
+    ],
+    [
+      "Aaysi Ta Punhal Saan Muhinjo, Sij Chand Khaan Ag Huyro,",
+      "Hane Hit Kin Tikan,",
+      "Sik Mein Sikan, Pandh Karina Piya Ta Anjan"
+    ],
+    [
+      "Taanaa Mein Rangindas Roi, Kapira Pahija Sara,",
+      "Jesin Pir Saan Na Milan,",
+      "Jia Mein Jalan, Bah Birah Badan Bhunjan"
+    ],
+    [
+      "Kahtaa Taga Sab Tore, Lok Lajaun Laahe,",
+      "Kahe Kechin Ta Disan,",
+      "Punhal Pasan, Aun Unhia Khe Thi Manjan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 150,
+  "bhajanNumber": 150,
+  "pageNumber": 82,
+  "pageLabel": "82",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 82",
+  "updatedAt": "2026-12-21"
+}

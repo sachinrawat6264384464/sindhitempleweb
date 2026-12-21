@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-satgur-svami-antaryami-chhad-na-visare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-svami-antaryami-chhad-na-visare",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "सत्गुर स्वामी अन्तर्यामी, छदि न विसारे",
+  "romanTitle": "Satgur Svami Antaryami, Chhad Na Visare",
+  "firstLine": "सत्गुर स्वामी अन्तर्यामी, छदि न विसारे",
+  "heading": "।। रागु आसा भजनु ।। 59 ।। 91 ।।",
+  "tek": [
+    "सत्गुर स्वामी अन्तर्यामी, छदि न विसारे"
+  ],
+  "romanTek": [
+    "Satgur Svami Antaryami, Chhad Na Visare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "लोकु विसारे सारो कोई विचारु नाहे ।",
+        "तूं न विसारि मूंखे तुंहिंजो आधारू आहे"
+      ],
+      "romanLines": [
+        "Lok Visare Saro Koi Vichar Naahe",
+        "Tu Na Visar Munkhe Tuhinjo Aadhar Aahe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तूं हिकु राज़ी थींदें सभु जरु थींदो राज़ी ।",
+        "महिर करे तूं पंहिंजी कंहिंजी न दे मोथाजी"
+      ],
+      "romanLines": [
+        "Tu Hik Razi Thinde Sab Jag Thindo Razi",
+        "Mahir Kare Tu Panhiji Kanhiji Na De Mothaji"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जहिड़ो मां तहिड़ो आहियां शरनि तब्हों जे आयो।",
+        "कहे टेऊँ कृपा धारे मुंरहिंजी गुर लाज बचायो"
+      ],
+      "romanLines": [
+        "Jahiro Maan Tahiro Aahiyan Sharan Tavhan Je Ayo",
+        "Kahe Teun Kripa Dhare Munhiji Gur Laj Bachayo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्गुर स्वामी अन्तर्यामी, छदि न विसारे"
+    ],
+    [
+      "लोकु विसारे सारो कोई विचारु नाहे ।",
+      "तूं न विसारि मूंखे तुंहिंजो आधारू आहे"
+    ],
+    [
+      "तूं हिकु राज़ी थींदें सभु जरु थींदो राज़ी ।",
+      "महिर करे तूं पंहिंजी कंहिंजी न दे मोथाजी"
+    ],
+    [
+      "जहिड़ो मां तहिड़ो आहियां शरनि तब्हों जे आयो।",
+      "कहे टेऊँ कृपा धारे मुंरहिंजी गुर लाज बचायो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Svami Antaryami, Chhad Na Visare"
+    ],
+    [
+      "Lok Visare Saro Koi Vichar Naahe",
+      "Tu Na Visar Munkhe Tuhinjo Aadhar Aahe"
+    ],
+    [
+      "Tu Hik Razi Thinde Sab Jag Thindo Razi",
+      "Mahir Kare Tu Panhiji Kanhiji Na De Mothaji"
+    ],
+    [
+      "Jahiro Maan Tahiro Aahiyan Sharan Tavhan Je Ayo",
+      "Kahe Teun Kripa Dhare Munhiji Gur Laj Bachayo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 59,
+  "overallOrder": 91,
+  "bhajanNumber": 91,
+  "pageNumber": 50,
+  "pageLabel": "50",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 50",
+  "updatedAt": "2026-12-21"
+}

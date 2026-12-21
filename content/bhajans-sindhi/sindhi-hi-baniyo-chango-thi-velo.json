@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-hi-baniyo-chango-thi-velo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-hi-baniyo-chango-thi-velo",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "ही बणियो चडो थी वेलो",
+  "romanTitle": "Hi Baniyo Chango Thi Velo",
+  "firstLine": "ही बणियो चडो थी वेलो",
+  "heading": "।। रागु पीलो भजनु ।। 9 ।। 569 ।।",
+  "tek": [
+    "ही बणियो चडो थी वेलो ।",
+    "जपि हरि जो नामु सवेलो"
+  ],
+  "romanTek": [
+    "Hi Baniyo Chango Thi Velo",
+    "Jap Hari Jo Naam Savelo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भोग विषय खां पाणु बचाए, हरिदमु गोबिन्द जा जुण जाए,",
+        "करि तूं जन्मु सुहेलो ॥"
+      ],
+      "romanLines": [
+        "Bhog Vishay Khaan Paan Bachae, Hardam Gobind Ja Gun Garae,",
+        "Kar Tu Janm Suhelo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पूरण गुर खे सीसु निवाए, तन मन धन जी भेट चढ़ाए,",
+        "बणु श्रद्धा सां चेलो"
+      ],
+      "romanLines": [
+        "Puran Gur Khe Sis Nivae, Tan Man Dhan Ji Bhet Charhae,",
+        "Ban Shraddha Saan Chelo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ज्ञान ध्यान जी बढ़ तूं जुयिती, मन रत्रे जीते पाइजि मुक्ती,",
+        "जण खां रही अकेलो"
+      ],
+      "romanLines": [
+        "Gyaan Dhyan Ji Vadh Tu Jugiti, Man Khe Jite Paaij Mukti,",
+        "Jag Khaan Rahi Akelo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सभु बन्धन टोड़े, माया मित्रनि खां मुंहु मोड़े,",
+        "मालिक सां करि मेलो"
+      ],
+      "romanLines": [
+        "Kahe Teun Sab Bandhan Tore, Maya Mitnan Khaan Munhun More,",
+        "Malik Saan Kar Melo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "ही बणियो चडो थी वेलो ।",
+      "जपि हरि जो नामु सवेलो"
+    ],
+    [
+      "भोग विषय खां पाणु बचाए, हरिदमु गोबिन्द जा जुण जाए,",
+      "करि तूं जन्मु सुहेलो ॥"
+    ],
+    [
+      "पूरण गुर खे सीसु निवाए, तन मन धन जी भेट चढ़ाए,",
+      "बणु श्रद्धा सां चेलो"
+    ],
+    [
+      "ज्ञान ध्यान जी बढ़ तूं जुयिती, मन रत्रे जीते पाइजि मुक्ती,",
+      "जण खां रही अकेलो"
+    ],
+    [
+      "कहे टेऊँ सभु बन्धन टोड़े, माया मित्रनि खां मुंहु मोड़े,",
+      "मालिक सां करि मेलो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hi Baniyo Chango Thi Velo",
+      "Jap Hari Jo Naam Savelo"
+    ],
+    [
+      "Bhog Vishay Khaan Paan Bachae, Hardam Gobind Ja Gun Garae,",
+      "Kar Tu Janm Suhelo"
+    ],
+    [
+      "Puran Gur Khe Sis Nivae, Tan Man Dhan Ji Bhet Charhae,",
+      "Ban Shraddha Saan Chelo"
+    ],
+    [
+      "Gyaan Dhyan Ji Vadh Tu Jugiti, Man Khe Jite Paaij Mukti,",
+      "Jag Khaan Rahi Akelo"
+    ],
+    [
+      "Kahe Teun Sab Bandhan Tore, Maya Mitnan Khaan Munhun More,",
+      "Malik Saan Kar Melo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 9,
+  "overallOrder": 569,
+  "bhajanNumber": 569,
+  "pageNumber": 314,
+  "pageLabel": "314",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 314",
+  "updatedAt": "2026-12-21"
+}

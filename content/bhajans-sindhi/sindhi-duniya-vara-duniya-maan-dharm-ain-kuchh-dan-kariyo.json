@@ -1,0 +1,155 @@
+{
+  "id": "sindhi-duniya-vara-duniya-maan-dharm-ain-kuchh-dan-kariyo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-duniya-vara-duniya-maan-dharm-ain-kuchh-dan-kariyo",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "दुनियां वारा, दुनियां मां धर्मु एं कुछ दानु करियो",
+  "romanTitle": "Duniya Vara, Duniya Maan Dharm Ain Kuchh Dan Kariyo",
+  "firstLine": "दुनियां वारा, दुनियां मां धर्मु एं कुछ दानु करियो",
+  "heading": "।। रागु भैरवी भजनु ।। 96 ।। 241 ।।",
+  "tek": [
+    "दुनियां वारा, दुनियां मां धर्मु एं कुछ दानु करियो ।",
+    "दीननि गरीबनि ऐं अनाथनि जो कुछ ध्यानु करियो"
+  ],
+  "romanTek": [
+    "Duniya Vara, Duniya Maan Dharm Ain Kuchh Dan Kariyo",
+    "Dinan Gariban Ain Anathan Jo Kuchh Dhyan Kariyo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मिसिकीननि महिर धारे, धर्म जो अंगु विचारे ।",
+        "मन जे ममिता खे मारे, कयो कोई सुकृतु सारे ।",
+        "दुनियां वारा, दुनियां जो मूरि नां अभिमानु करियो"
+      ],
+      "romanLines": [
+        "Misikinan Mahir Dhare, Dharm Jo Ang Vichare",
+        "Pan Je Mamita Khe Mare, Kayo Koi Sukrit Sare",
+        "Duniya Vara, Duniya Jo Mur Naan Abhiman Kariyo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दुनियां जो माणु मिटाए, हिरिसु हवासु हटाए ।",
+        "दिलि खे उदारू बणाए, कर्म शुभु खूबु कमाए ।",
+        "दुनियां वारा, आए जो मानु ऐं सनमानु करियो"
+      ],
+      "romanLines": [
+        "Duniya Jo Man Mitaye, Hiris Havas Hatae",
+        "Dil Khe Udar Banae, Karm Shubh Khub Kamae",
+        "Duniya Vara, Ae Jo Man Ain Sanman Kariyo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दुनियां हीअ अचिणी वद्निणी, कंहिंसां नांहे संगि हलिणी।",
+        "करे का चडी करिणी, लायो प्रभूअ जे चरिणी ।",
+        "दुनियां वारा, दुनियां मां जीवनि जो कल्यानु करियो"
+      ],
+      "romanLines": [
+        "Duniya Hia Achini Vani, Kanhinsan Nanhe Sang Halini",
+        "Kare Ka Changi Karini, Layo Prabhu Je Charini",
+        "Duniya Vara, Duniya Maan Jivan Jo Kalyan Kariyo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "दुनियां सा सफ़ली आहे, लोकु परलोकु ठाहे ।",
+        "कहे टेऊँ दुखड़ा लाहे, आख््रिर जा मुक्ति मिलाए ।",
+        "दुनियां वारा, दुनियां सां राज़ी श्री भणिवानु करियो"
+      ],
+      "romanLines": [
+        "Duniya Saan Safli Aahe, Lok Parlok Thahe",
+        "Kahe Teun Dukhra Laahe, Akhir Ja Mukti Milae",
+        "Duniya Vara, Duniya Saan Razi Shri Bhagwan Kariyo"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जननी"
+      ],
+      "romanLines": [
+        "Janni"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दुनियां वारा, दुनियां मां धर्मु एं कुछ दानु करियो ।",
+      "दीननि गरीबनि ऐं अनाथनि जो कुछ ध्यानु करियो"
+    ],
+    [
+      "मिसिकीननि महिर धारे, धर्म जो अंगु विचारे ।",
+      "मन जे ममिता खे मारे, कयो कोई सुकृतु सारे ।",
+      "दुनियां वारा, दुनियां जो मूरि नां अभिमानु करियो"
+    ],
+    [
+      "दुनियां जो माणु मिटाए, हिरिसु हवासु हटाए ।",
+      "दिलि खे उदारू बणाए, कर्म शुभु खूबु कमाए ।",
+      "दुनियां वारा, आए जो मानु ऐं सनमानु करियो"
+    ],
+    [
+      "दुनियां हीअ अचिणी वद्निणी, कंहिंसां नांहे संगि हलिणी।",
+      "करे का चडी करिणी, लायो प्रभूअ जे चरिणी ।",
+      "दुनियां वारा, दुनियां मां जीवनि जो कल्यानु करियो"
+    ],
+    [
+      "दुनियां सा सफ़ली आहे, लोकु परलोकु ठाहे ।",
+      "कहे टेऊँ दुखड़ा लाहे, आख््रिर जा मुक्ति मिलाए ।",
+      "दुनियां वारा, दुनियां सां राज़ी श्री भणिवानु करियो"
+    ],
+    [
+      "जननी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Duniya Vara, Duniya Maan Dharm Ain Kuchh Dan Kariyo",
+      "Dinan Gariban Ain Anathan Jo Kuchh Dhyan Kariyo"
+    ],
+    [
+      "Misikinan Mahir Dhare, Dharm Jo Ang Vichare",
+      "Pan Je Mamita Khe Mare, Kayo Koi Sukrit Sare",
+      "Duniya Vara, Duniya Jo Mur Naan Abhiman Kariyo"
+    ],
+    [
+      "Duniya Jo Man Mitaye, Hiris Havas Hatae",
+      "Dil Khe Udar Banae, Karm Shubh Khub Kamae",
+      "Duniya Vara, Ae Jo Man Ain Sanman Kariyo"
+    ],
+    [
+      "Duniya Hia Achini Vani, Kanhinsan Nanhe Sang Halini",
+      "Kare Ka Changi Karini, Layo Prabhu Je Charini",
+      "Duniya Vara, Duniya Maan Jivan Jo Kalyan Kariyo"
+    ],
+    [
+      "Duniya Saan Safli Aahe, Lok Parlok Thahe",
+      "Kahe Teun Dukhra Laahe, Akhir Ja Mukti Milae",
+      "Duniya Vara, Duniya Saan Razi Shri Bhagwan Kariyo"
+    ],
+    [
+      "Janni"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 96,
+  "overallOrder": 241,
+  "bhajanNumber": 241,
+  "pageNumber": 135,
+  "pageLabel": "135",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 135",
+  "updatedAt": "2026-12-21"
+}

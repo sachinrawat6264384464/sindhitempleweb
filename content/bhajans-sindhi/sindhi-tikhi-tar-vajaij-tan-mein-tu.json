@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-tikhi-tar-vajaij-tan-mein-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-tikhi-tar-vajaij-tan-mein-tu",
+  "categoryId": "sindhi-raag-kalyaan",
+  "categoryName": "रागु कल्याणु",
+  "romanCategoryName": "Raag Kalyaan",
+  "title": "तिरखत्री तार वज़ाइजि तन में तूं",
+  "romanTitle": "Tikhi Tar Vajaij Tan Mein Tu",
+  "firstLine": "तिरखत्री तार वज़ाइजि तन में तूं",
+  "heading": "।। रागु कल्याणु भजनु ।। 6 ।। 424 ।।",
+  "tek": [
+    "तिरखत्री तार वज़ाइजि तन में तूं,",
+    "वेही भजनु करि त बदन में तूं"
+  ],
+  "romanTek": [
+    "Tikhi Tar Vajaij Tan Mein Tu,",
+    "Vehi Bhajan Kar Ta Badan Mein Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "साज़ु सरि करि सिर में सो5हम्, आणि आवाज़ु अन्दर में ओअम्।",
+        "धारिजि ध्यानु दमनि में तूं"
+      ],
+      "romanLines": [
+        "Saj Sar Kar Sir Mein Soham, An Avaj Andar Mein Oam",
+        "Dharij Dhyan Daman Mein Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अठई पहर रहिजि अभ्यासी, प्यालो पीउ थी प्रेम प्यासी ।",
+        "रहिजि मणनु नितु मन में तूं"
+      ],
+      "romanLines": [
+        "Athi Pahar Rahij Abhyasi, Pyalo Piu Thi Prem Pyasi",
+        "Rahij Magan Nit Man Mein Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सुरिति नृति सां करे सुजाणी, सूरत दिसु गुर जी वदभाणी ।",
+        "थी गुमु गुर दर्शन में तूं"
+      ],
+      "romanLines": [
+        "Surti Nrit Saan Kare Sujagri, Surat Dis Gur Ji Vadbhagi",
+        "Thi Gum Gur Darshan Mein Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुर शब्दु उचारे, उदी चढ़ तूं दसम द्वारे ।",
+        "गमनु करि त गगन में तूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Gur Shabd Uchare, Udi Charh Tu Dasam Dvare",
+        "Gaman Kar Ta Gagan Mein Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "तिरखत्री तार वज़ाइजि तन में तूं,",
+      "वेही भजनु करि त बदन में तूं"
+    ],
+    [
+      "साज़ु सरि करि सिर में सो5हम्, आणि आवाज़ु अन्दर में ओअम्।",
+      "धारिजि ध्यानु दमनि में तूं"
+    ],
+    [
+      "अठई पहर रहिजि अभ्यासी, प्यालो पीउ थी प्रेम प्यासी ।",
+      "रहिजि मणनु नितु मन में तूं"
+    ],
+    [
+      "सुरिति नृति सां करे सुजाणी, सूरत दिसु गुर जी वदभाणी ।",
+      "थी गुमु गुर दर्शन में तूं"
+    ],
+    [
+      "कहे टेऊँ गुर शब्दु उचारे, उदी चढ़ तूं दसम द्वारे ।",
+      "गमनु करि त गगन में तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tikhi Tar Vajaij Tan Mein Tu,",
+      "Vehi Bhajan Kar Ta Badan Mein Tu"
+    ],
+    [
+      "Saj Sar Kar Sir Mein Soham, An Avaj Andar Mein Oam",
+      "Dharij Dhyan Daman Mein Tu"
+    ],
+    [
+      "Athi Pahar Rahij Abhyasi, Pyalo Piu Thi Prem Pyasi",
+      "Rahij Magan Nit Man Mein Tu"
+    ],
+    [
+      "Surti Nrit Saan Kare Sujagri, Surat Dis Gur Ji Vadbhagi",
+      "Thi Gum Gur Darshan Mein Tu"
+    ],
+    [
+      "Kahe Teun Gur Shabd Uchare, Udi Charh Tu Dasam Dvare",
+      "Gaman Kar Ta Gagan Mein Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kalyaan",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 424,
+  "bhajanNumber": 424,
+  "pageNumber": 236,
+  "pageLabel": "236",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 236",
+  "updatedAt": "2026-12-21"
+}

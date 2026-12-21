@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-manra-ram-jo-naam-uchar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-manra-ram-jo-naam-uchar",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "मनड़ा राम जो नामु उचारि",
+  "romanTitle": "Manra Ram Jo Naam Uchar",
+  "firstLine": "मनड़ा राम जो नामु उचारि",
+  "heading": "।। रागु भैरवी भजनु ।। 99 ।। 244 ।।",
+  "tek": [
+    "मनड़ा राम जो नामु उचारि"
+  ],
+  "romanTek": [
+    "Manra Ram Jo Naam Uchar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रामु सदा सुखकारी आहे, महिमा जंहिंजी भारी आहे ।",
+        "प्रेमिनि खे जा प्यारी आहे, तंहिंखे दिलि में धारि"
+      ],
+      "romanLines": [
+        "Ram Sada Sukhkari Aahe, Mahima Janhiji Bhari Aahe",
+        "Premin Khe Ja Pyari Aahe, Tanhikhe Dil Mein Dhar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम नाम सां जिनि नींहुं लातो, टोड़ियो तिनि जम जो आ खातो।",
+        "पूरनु पदु तंहिं पल में पातो, तूं भी रामु पुकारि"
+      ],
+      "romanLines": [
+        "Ram Naam Saan Jin Ninhun Lato, Toriyo Tin Jam Jo Aa Khato",
+        "Puran Pad Tahin Pal Mein Pato, Tu Bhi Ram Pukar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "रामु जपे नर केई तरिया, नीचनि जा भी कारिज सरिया।",
+        "दोख्त्रिनि जा सभु दुखड़ा टरिया, तूं भी दुखड़ा टारि"
+      ],
+      "romanLines": [
+        "Ram Jape Nar Kei Tariya, Nichan Ja Bhi Karij Sariya",
+        "Dokhin Ja Sab Dukhra Tariya, Tu Bhi Dukhra Tar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जिनि रामु उचारियो, तिनि पंहिंजो आ जनमु सुधारियो।",
+        "धर्मराइ जो लेखो वारियो, तूं भी लेखो वारि"
+      ],
+      "romanLines": [
+        "Kahe Teun Jin Ram Uchariyo, Tin Pahijo Aa Janam Sudhariyo",
+        "Dharmarai Jo Lekho Variyo, Tu Bhi Lekho Var"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मनड़ा राम जो नामु उचारि"
+    ],
+    [
+      "रामु सदा सुखकारी आहे, महिमा जंहिंजी भारी आहे ।",
+      "प्रेमिनि खे जा प्यारी आहे, तंहिंखे दिलि में धारि"
+    ],
+    [
+      "राम नाम सां जिनि नींहुं लातो, टोड़ियो तिनि जम जो आ खातो।",
+      "पूरनु पदु तंहिं पल में पातो, तूं भी रामु पुकारि"
+    ],
+    [
+      "रामु जपे नर केई तरिया, नीचनि जा भी कारिज सरिया।",
+      "दोख्त्रिनि जा सभु दुखड़ा टरिया, तूं भी दुखड़ा टारि"
+    ],
+    [
+      "कहे टेऊँ जिनि रामु उचारियो, तिनि पंहिंजो आ जनमु सुधारियो।",
+      "धर्मराइ जो लेखो वारियो, तूं भी लेखो वारि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Manra Ram Jo Naam Uchar"
+    ],
+    [
+      "Ram Sada Sukhkari Aahe, Mahima Janhiji Bhari Aahe",
+      "Premin Khe Ja Pyari Aahe, Tanhikhe Dil Mein Dhar"
+    ],
+    [
+      "Ram Naam Saan Jin Ninhun Lato, Toriyo Tin Jam Jo Aa Khato",
+      "Puran Pad Tahin Pal Mein Pato, Tu Bhi Ram Pukar"
+    ],
+    [
+      "Ram Jape Nar Kei Tariya, Nichan Ja Bhi Karij Sariya",
+      "Dokhin Ja Sab Dukhra Tariya, Tu Bhi Dukhra Tar"
+    ],
+    [
+      "Kahe Teun Jin Ram Uchariyo, Tin Pahijo Aa Janam Sudhariyo",
+      "Dharmarai Jo Lekho Variyo, Tu Bhi Lekho Var"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 99,
+  "overallOrder": 244,
+  "bhajanNumber": 244,
+  "pageNumber": 137,
+  "pageLabel": "137",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 137",
+  "updatedAt": "2026-12-21"
+}

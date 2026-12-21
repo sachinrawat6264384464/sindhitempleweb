@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-gurua-jo-shabd-sada-dam-saan-ucharinde-amar-thinde",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-gurua-jo-shabd-sada-dam-saan-ucharinde-amar-thinde",
+  "categoryId": "sindhi-raag-khambhaat",
+  "categoryName": "रागु खंभातु",
+  "romanCategoryName": "Raag Khambhaat",
+  "title": "गुरूअ जो शब्दु सदा दम सां उचारींदें अमरु थींदें",
+  "romanTitle": "Gurua Jo Shabd Sada Dam Saan Ucharinde Amar Thinde",
+  "firstLine": "गुरूअ जो शब्दु सदा दम सां उचारींदें अमरु थींदें",
+  "heading": "।। रागु खंभातु भजनु ।। 5 ।। 386 ।।",
+  "tek": [
+    "गुरूअ जो शब्दु सदा दम सां उचारींदें अमरु थींदें ।",
+    "रखी गुर मूरत में नृती निहारींदें अमरू थींदें"
+  ],
+  "romanTek": [
+    "Gurua Jo Shabd Sada Dam Saan Ucharinde Amar Thinde",
+    "Rakhi Gur Murat Mein Nriti Niharinde Amar Thinde"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मिलाए शब्द सां सुरिती, करे अभ्यासु स्वासनि सां ।",
+        "सभई फुरिना जगत जा तूं निवारींदें अमरु थींदें॥"
+      ],
+      "romanLines": [
+        "Milae Shabd Saan Suriti, Kare Abhyas Svasan Saan",
+        "Sabhi Phurina Jagat Ja Tu Nivarinde Amar Thinde"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "शब्द जो अर्थु वीचारे, पसिजि तूं पाणखे प्यारा ।",
+        "अन्दर में ध्यानु आतम जो विहारींदें अमरु थींदें"
+      ],
+      "romanLines": [
+        "Shabd Jo Arth Vichare, Pasij Tu Pankhe Pyara",
+        "Andar Mein Dhyan Aatam Jo Viharinde Amar Thinde"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ कटे बंधन, जगत खां तूं रही न्यारो ।",
+        "ब्रह्म जे ज्ञान सां दिलि खे उजारींदें अमरु थींदें"
+      ],
+      "romanLines": [
+        "Kahe Teun Kate Bandhan, Jagat Khaan Tu Rahi Nyaro",
+        "Brahm Je Gyaan Saan Dil Khe Ujarinde Amar Thinde"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "मनन"
+      ],
+      "romanLines": [
+        "Manan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "गुरूअ जो शब्दु सदा दम सां उचारींदें अमरु थींदें ।",
+      "रखी गुर मूरत में नृती निहारींदें अमरू थींदें"
+    ],
+    [
+      "मिलाए शब्द सां सुरिती, करे अभ्यासु स्वासनि सां ।",
+      "सभई फुरिना जगत जा तूं निवारींदें अमरु थींदें॥"
+    ],
+    [
+      "शब्द जो अर्थु वीचारे, पसिजि तूं पाणखे प्यारा ।",
+      "अन्दर में ध्यानु आतम जो विहारींदें अमरु थींदें"
+    ],
+    [
+      "कहे टेऊँ कटे बंधन, जगत खां तूं रही न्यारो ।",
+      "ब्रह्म जे ज्ञान सां दिलि खे उजारींदें अमरु थींदें"
+    ],
+    [
+      "मनन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Gurua Jo Shabd Sada Dam Saan Ucharinde Amar Thinde",
+      "Rakhi Gur Murat Mein Nriti Niharinde Amar Thinde"
+    ],
+    [
+      "Milae Shabd Saan Suriti, Kare Abhyas Svasan Saan",
+      "Sabhi Phurina Jagat Ja Tu Nivarinde Amar Thinde"
+    ],
+    [
+      "Shabd Jo Arth Vichare, Pasij Tu Pankhe Pyara",
+      "Andar Mein Dhyan Aatam Jo Viharinde Amar Thinde"
+    ],
+    [
+      "Kahe Teun Kate Bandhan, Jagat Khaan Tu Rahi Nyaro",
+      "Brahm Je Gyaan Saan Dil Khe Ujarinde Amar Thinde"
+    ],
+    [
+      "Manan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-khambhaat",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 386,
+  "bhajanNumber": 386,
+  "pageNumber": 214,
+  "pageLabel": "214",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 214",
+  "updatedAt": "2026-12-21"
+}

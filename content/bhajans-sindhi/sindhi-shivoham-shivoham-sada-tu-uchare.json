@@ -1,0 +1,142 @@
+{
+  "id": "sindhi-shivoham-shivoham-sada-tu-uchare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-shivoham-shivoham-sada-tu-uchare",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "शिवो5हम् शिवो5हम् सदा तूं उचारे",
+  "romanTitle": "Shivoham Shivoham Sada Tu Uchare",
+  "firstLine": "शिवो5हम् शिवो5हम् सदा तूं उचारे",
+  "heading": "।। रागु पहाड़ी भजनु ।। 6 ।। 451 ।।",
+  "tek": [
+    "शिवो5हम् शिवो5हम् सदा तूं उचारे,",
+    "पसिजि पाणु पंहिंजो अर्थु मनि विचारे"
+  ],
+  "romanTek": [
+    "Shivoham Shivoham Sada Tu Uchare,",
+    "Pasij Paan Pahinjo Arth Man Vichare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "न तूं देहि इन्द्रियूं बुद्धी मनु प्राना ।",
+        "न तूं कर्म कर्ता न भोक्ता विज्ञाना ।",
+        "न तूं देहि कारणु न तूं कोष सारे"
+      ],
+      "romanLines": [
+        "Na Tu Deh Indriyun Buddhi Man Prana",
+        "Na Tu Karm Karta Na Bhokta Vigyana",
+        "Na Tu Deh Karan Na Tu Kosh Sare"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "डक",
+        "न तूं विश्व तेजस न तूं प्राज्ु अल्पज्जु ।",
+        "न तूं विराद् सूत्र न तूं ईशु सर्वज्जु ।",
+        "स्वयं शुद्धि चेतनु तूं असंगु निर्विकारे"
+      ],
+      "romanLines": [
+        "Dak Tu Bishv Tejas Na Tu Pragya Alpagya",
+        "Na Tu Virat Sritn Na Tu Ish Sarvagya",
+        "Svayan Shuddh Chetan Tu Asang Nirvikare"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अजरु तूं अमरु तूं अनन्तु तूं अनादी ।",
+        "अखण्डु एक रसु तूं निर्गुणु निरिउपाधी ।",
+        "सहिज लाइ समाधी ब्रह्म रूपु धारे"
+      ],
+      "romanLines": [
+        "Ajar Tu Amar Tu Anant Tu Anadi",
+        "Akhand Ek Ras Tu Nirgun Niriupadhi",
+        "Sahij Laai Samadhi Brahm Roop Dhare"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ आतमु ब्रह्मु हिकु सुञाणी ।",
+        "रखी भाउ पूरणु ब्रह्म पाणु पछाणी ।",
+        "भग्मी भेद भ्रांती अचलु थीउ उदारे 4"
+      ],
+      "romanLines": [
+        "Kahe Teun Aatam Brahm Hik Sunjjhani",
+        "Rakhi Bhau Puran Brahm Paan Pachhani",
+        "Bhaji Bhed Bhranti Achal Thiu Udare"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "शिवो5हम् शिवो5हम् सदा तूं उचारे,",
+      "पसिजि पाणु पंहिंजो अर्थु मनि विचारे"
+    ],
+    [
+      "न तूं देहि इन्द्रियूं बुद्धी मनु प्राना ।",
+      "न तूं कर्म कर्ता न भोक्ता विज्ञाना ।",
+      "न तूं देहि कारणु न तूं कोष सारे"
+    ],
+    [
+      "डक",
+      "न तूं विश्व तेजस न तूं प्राज्ु अल्पज्जु ।",
+      "न तूं विराद् सूत्र न तूं ईशु सर्वज्जु ।",
+      "स्वयं शुद्धि चेतनु तूं असंगु निर्विकारे"
+    ],
+    [
+      "अजरु तूं अमरु तूं अनन्तु तूं अनादी ।",
+      "अखण्डु एक रसु तूं निर्गुणु निरिउपाधी ।",
+      "सहिज लाइ समाधी ब्रह्म रूपु धारे"
+    ],
+    [
+      "कहे टेऊँ आतमु ब्रह्मु हिकु सुञाणी ।",
+      "रखी भाउ पूरणु ब्रह्म पाणु पछाणी ।",
+      "भग्मी भेद भ्रांती अचलु थीउ उदारे 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Shivoham Shivoham Sada Tu Uchare,",
+      "Pasij Paan Pahinjo Arth Man Vichare"
+    ],
+    [
+      "Na Tu Deh Indriyun Buddhi Man Prana",
+      "Na Tu Karm Karta Na Bhokta Vigyana",
+      "Na Tu Deh Karan Na Tu Kosh Sare"
+    ],
+    [
+      "Dak Tu Bishv Tejas Na Tu Pragya Alpagya",
+      "Na Tu Virat Sritn Na Tu Ish Sarvagya",
+      "Svayan Shuddh Chetan Tu Asang Nirvikare"
+    ],
+    [
+      "Ajar Tu Amar Tu Anant Tu Anadi",
+      "Akhand Ek Ras Tu Nirgun Niriupadhi",
+      "Sahij Laai Samadhi Brahm Roop Dhare"
+    ],
+    [
+      "Kahe Teun Aatam Brahm Hik Sunjjhani",
+      "Rakhi Bhau Puran Brahm Paan Pachhani",
+      "Bhaji Bhed Bhranti Achal Thiu Udare"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 451,
+  "bhajanNumber": 451,
+  "pageNumber": 249,
+  "pageLabel": "249",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 249",
+  "updatedAt": "2026-12-21"
+}

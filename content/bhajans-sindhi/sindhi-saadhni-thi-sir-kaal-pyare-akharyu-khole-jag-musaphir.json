@@ -1,0 +1,122 @@
+{
+  "id": "sindhi-saadhni-thi-sir-kaal-pyare-akharyu-khole-jag-musaphir",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-saadhni-thi-sir-kaal-pyare-akharyu-khole-jag-musaphir",
+  "categoryId": "sindhi-raag-vihaag",
+  "categoryName": "रागु विहाग",
+  "romanCategoryName": "Raag Vihaag",
+  "title": "साधनि जे संग में हलणु रोज़ु घुरिजे",
+  "romanTitle": "Saadhni Thi Sir Kaal Pyare, Akharyu Khole Jag Musaphir",
+  "firstLine": "साधनि जे संग में हलणु रोज़ु घुरिजे",
+  "heading": "।। रागु विहाग भजनु ।। 20 ।। 126 ।।",
+  "tek": [
+    "साधनि जे संग में हलणु रोज़ु घुरिजे।",
+    "वचनु हरि कथा जो बुधणु रोज़ु घुरिजे"
+  ],
+  "romanTek": [
+    "Saadhni Thi Sir Kaal Pyare, Akharyu Khole Jag Musaphir"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रखी प्रेमु श्रद्धा वन्ी साध संग में,",
+        "भक्ती ज्ञान गुण खे सिखणु रोज़ु घुरिजे"
+      ],
+      "romanLines": [
+        "Rakhi Gaphilat Nind Maan Jaagi, Ram Bhajan Kar Thiu Vadbhagi",
+        "Kaal Kandui Behal Pyare, Tante Thiu Sujag Musaphir"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सचा सन्त सरवर रही पासि तिनिजे,",
+        "भरे प्रेम प्यालो पियणु रोज़ु घुरिजे"
+      ],
+      "romanLines": [
+        "Sachaa Halya Vya Kai Vanjan Piya, Kai Vanjan Jun Tyariyun Kan Piya",
+        "Iho Duniya Jo Hal Pyare, Dharij Man Vairag Musaphir"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "वक्त खे सजायो करे साध संग में,",
+        "मिठो नामु हरि जो जपणु रोज़ु घुरिजे"
+      ],
+      "romanLines": [
+        "Vakt Ji Chha Tu Jagh Mein Jiande, Akhir Mot Hathan Tu Marde",
+        "Chhade Khudia Jo Khyal Pyare, Hari Saan Kar Anurag Musaphir"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ मुक्ती मिले साध संग सां,",
+        "सचो संगु अहिड़ो करणु रोजु घुरिजे"
+      ],
+      "romanLines": [
+        "Kahe Teun Tu Chhad Genvari, Samar Vathi Kar Turat Tayari",
+        "Sumre Dindayal Pyare, Manij Pahinjo Mag Musaphir"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साधनि जे संग में हलणु रोज़ु घुरिजे।",
+      "वचनु हरि कथा जो बुधणु रोज़ु घुरिजे"
+    ],
+    [
+      "रखी प्रेमु श्रद्धा वन्ी साध संग में,",
+      "भक्ती ज्ञान गुण खे सिखणु रोज़ु घुरिजे"
+    ],
+    [
+      "सचा सन्त सरवर रही पासि तिनिजे,",
+      "भरे प्रेम प्यालो पियणु रोज़ु घुरिजे"
+    ],
+    [
+      "वक्त खे सजायो करे साध संग में,",
+      "मिठो नामु हरि जो जपणु रोज़ु घुरिजे"
+    ],
+    [
+      "कहे टेऊँ मुक्ती मिले साध संग सां,",
+      "सचो संगु अहिड़ो करणु रोजु घुरिजे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saadhni Thi Sir Kaal Pyare, Akharyu Khole Jag Musaphir"
+    ],
+    [
+      "Rakhi Gaphilat Nind Maan Jaagi, Ram Bhajan Kar Thiu Vadbhagi",
+      "Kaal Kandui Behal Pyare, Tante Thiu Sujag Musaphir"
+    ],
+    [
+      "Sachaa Halya Vya Kai Vanjan Piya, Kai Vanjan Jun Tyariyun Kan Piya",
+      "Iho Duniya Jo Hal Pyare, Dharij Man Vairag Musaphir"
+    ],
+    [
+      "Vakt Ji Chha Tu Jagh Mein Jiande, Akhir Mot Hathan Tu Marde",
+      "Chhade Khudia Jo Khyal Pyare, Hari Saan Kar Anurag Musaphir"
+    ],
+    [
+      "Kahe Teun Tu Chhad Genvari, Samar Vathi Kar Turat Tayari",
+      "Sumre Dindayal Pyare, Manij Pahinjo Mag Musaphir"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-vihaag",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 20,
+  "overallOrder": 126,
+  "bhajanNumber": 126,
+  "pageNumber": 70,
+  "pageLabel": "70",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 70",
+  "updatedAt": "2026-12-21"
+}

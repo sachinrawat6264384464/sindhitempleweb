@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-jan-musaphirikhano-duniya-hitide-tuhinjo-chhahe",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jan-musaphirikhano-duniya-hitide-tuhinjo-chhahe",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "जग में अहिड़ो आहे कोई मूंसां रामु मिलाए",
+  "romanTitle": "Jan Musaphirikhano Duniya Hitide Tuhinjo Chhahe",
+  "firstLine": "जग में अहिड़ो आहे कोई मूंसां रामु मिलाए",
+  "heading": "।। रागु भैरवी भजनु ।। 18 ।। 163 ।।",
+  "tek": [
+    "जग में अहिड़ो आहे कोई मूंसां रामु मिलाए"
+  ],
+  "romanTek": [
+    "Jan Musaphirikhano Duniya Hitide Tuhinjo Chhahe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गंगा जमुना काशी जोल्यमि, जोल्यमि मथुरा ठाहे ।",
+        "रामु उते भी कीनकी मिलियो, हाणि व्मां किथि काहे"
+      ],
+      "romanLines": [
+        "Gangaa Nizaro Jo Ba Disi Tho Char Dinh So Aahe",
+        "Banvar Tanhhite Kar Naan Murikh Nebhah Kanhtisan Naahe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम बिना ही नेण निमाणा, रूअनि नीरु वहाए ।",
+        "साइत साल बराबरि गुज़िरे, प्यास लगी मूं आहे"
+      ],
+      "romanLines": [
+        "Raam Karal Kathoru Sabhin Te Vetho Karit Vahae",
+        "Kin Chhade Tho Kadhhin Kanhikhe Tore Paan Likae"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "परम प्यारे प्रभूअ जो मूं, जेको दरसु कराए ।",
+        "तनु मनु धनु दियां भेट तंहींखे, ममिता मोह मिटाए"
+      ],
+      "romanLines": [
+        "Pir Peambar Kei Vayra Varo Vir Vajae",
+        "Raja Rana Raj Chhade Vya Bhari Kot Adae"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "राम बिना मां कीनकी रहदुसि, हितिड़े मुंहिंजो छाहे ।",
+        "कहे टेऊँ भलि लोकु निन््दे मूं, परिवाह कंहिंजी नाहे"
+      ],
+      "romanLines": [
+        "Raam Teun Jag Jutho Jaani Chhad Tu Moh Mitaye",
+        "Ant Same Ko Saan Na Halandui Dis Tu Dhyan Lagae"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जग में अहिड़ो आहे कोई मूंसां रामु मिलाए"
+    ],
+    [
+      "गंगा जमुना काशी जोल्यमि, जोल्यमि मथुरा ठाहे ।",
+      "रामु उते भी कीनकी मिलियो, हाणि व्मां किथि काहे"
+    ],
+    [
+      "राम बिना ही नेण निमाणा, रूअनि नीरु वहाए ।",
+      "साइत साल बराबरि गुज़िरे, प्यास लगी मूं आहे"
+    ],
+    [
+      "परम प्यारे प्रभूअ जो मूं, जेको दरसु कराए ।",
+      "तनु मनु धनु दियां भेट तंहींखे, ममिता मोह मिटाए"
+    ],
+    [
+      "राम बिना मां कीनकी रहदुसि, हितिड़े मुंहिंजो छाहे ।",
+      "कहे टेऊँ भलि लोकु निन््दे मूं, परिवाह कंहिंजी नाहे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jan Musaphirikhano Duniya Hitide Tuhinjo Chhahe"
+    ],
+    [
+      "Gangaa Nizaro Jo Ba Disi Tho Char Dinh So Aahe",
+      "Banvar Tanhhite Kar Naan Murikh Nebhah Kanhtisan Naahe"
+    ],
+    [
+      "Raam Karal Kathoru Sabhin Te Vetho Karit Vahae",
+      "Kin Chhade Tho Kadhhin Kanhikhe Tore Paan Likae"
+    ],
+    [
+      "Pir Peambar Kei Vayra Varo Vir Vajae",
+      "Raja Rana Raj Chhade Vya Bhari Kot Adae"
+    ],
+    [
+      "Raam Teun Jag Jutho Jaani Chhad Tu Moh Mitaye",
+      "Ant Same Ko Saan Na Halandui Dis Tu Dhyan Lagae"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 18,
+  "overallOrder": 163,
+  "bhajanNumber": 163,
+  "pageNumber": 90,
+  "pageLabel": "90",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 90",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-sutho-sang-santan-jo-vadh-tu-kare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sutho-sang-santan-jo-vadh-tu-kare",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "सुठो संगु सन्तनि जो वदु तूं करे",
+  "romanTitle": "Sutho Sang Santan Jo Vadh Tu Kare",
+  "firstLine": "सुठो संगु सन्तनि जो वदु तूं करे",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 19 ।। 551 ।।",
+  "tek": [
+    "सुठो संगु सन्तनि जो वदु तूं करे।",
+    "बुरनि जे संगति खां भजिजि तूं परे"
+  ],
+  "romanTek": [
+    "Sutho Sang Santan Jo Vadh Tu Kare",
+    "Buran Je Sangat Khaan Bhajij Tu Pare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सुठो संगु सदाई करे थो सुरखत्री,",
+        "बुरो संगु हरिदमु करे थो दुखी"
+      ],
+      "romanLines": [
+        "Sutho Sang Sadai Kare Tho Sukhi,",
+        "Buro Sang Hardam Kare Tho Dukhi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सुठो संगु सभ खे सुधारे सदा,",
+        "बुरो संगु जग में थो खारे अदा"
+      ],
+      "romanLines": [
+        "Sutho Sang Sab Khe Sudhare Sada,",
+        "Buro Sang Jag Mein Tho Khare Ada"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ मुहिंजी शिक्षा जे मत्नो,",
+        "सुठनि जे संजति में सदाई वत्नो 3"
+      ],
+      "romanLines": [
+        "Kahe Teun Muhinji Shiksha Je Manjo,",
+        "Suthan Je Sangat Mein Sadai Vanjo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सुठो संगु सन्तनि जो वदु तूं करे।",
+      "बुरनि जे संगति खां भजिजि तूं परे"
+    ],
+    [
+      "सुठो संगु सदाई करे थो सुरखत्री,",
+      "बुरो संगु हरिदमु करे थो दुखी"
+    ],
+    [
+      "सुठो संगु सभ खे सुधारे सदा,",
+      "बुरो संगु जग में थो खारे अदा"
+    ],
+    [
+      "कहे टेऊँ मुहिंजी शिक्षा जे मत्नो,",
+      "सुठनि जे संजति में सदाई वत्नो 3"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sutho Sang Santan Jo Vadh Tu Kare",
+      "Buran Je Sangat Khaan Bhajij Tu Pare"
+    ],
+    [
+      "Sutho Sang Sadai Kare Tho Sukhi,",
+      "Buro Sang Hardam Kare Tho Dukhi"
+    ],
+    [
+      "Sutho Sang Sab Khe Sudhare Sada,",
+      "Buro Sang Jag Mein Tho Khare Ada"
+    ],
+    [
+      "Kahe Teun Muhinji Shiksha Je Manjo,",
+      "Suthan Je Sangat Mein Sadai Vanjo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 19,
+  "overallOrder": 551,
+  "bhajanNumber": 551,
+  "pageNumber": 306,
+  "pageLabel": "306",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 306",
+  "updatedAt": "2026-12-21"
+}

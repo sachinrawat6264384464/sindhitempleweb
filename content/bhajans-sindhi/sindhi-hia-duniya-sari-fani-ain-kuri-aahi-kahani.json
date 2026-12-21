@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-hia-duniya-sari-fani-ain-kuri-aahi-kahani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-hia-duniya-sari-fani-ain-kuri-aahi-kahani",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "हीअ दुनिया सारी फ़ानी, ऐं कूड़ी आहि कहानी",
+  "romanTitle": "Hia Duniya Sari Fani, Ain Kuri Aahi Kahani",
+  "firstLine": "हीअ दुनिया सारी फ़ानी, ऐं कूड़ी आहि कहानी",
+  "heading": "।। रागु पहाड़ी भजनु ।। 50 ।। 495 ।।",
+  "tek": [
+    "हीअ दुनिया सारी फ़ानी, ऐं कूड़ी आहि कहानी"
+  ],
+  "romanTek": [
+    "Hia Duniya Sari Fani, Ain Kuri Aahi Kahani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "विया पीर फ़कीर अमीर, ऐं कूचु करे विया वीर ।",
+        "आ कठिनु काल जी कानी"
+      ],
+      "romanLines": [
+        "Viya Pir Fakir Amir, Ain Kuch Kare Viya Vir",
+        "Aa Kathin Kaal Ji Kani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जे मुलिक सजे जा मालिक, हुआ पूर्ण पृथ्वी पाललक।",
+        "तिनि नांउ रहियो न निशानी"
+      ],
+      "romanLines": [
+        "Je Mulik Saje Ja Malik, Hua Purn Prithvi Palak",
+        "Tin Nanu Rahyo Na Nishani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ थिरि ना कोई, हिकु काइमु रामु सचोई ।",
+        "जपि तंहिंखे पति पति प्रानी"
+      ],
+      "romanLines": [
+        "Kahe Teun Thir Na Koi, Hik Kaim Ram Sachoi",
+        "Jap Tanhikhe Pal Pal Prani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हीअ दुनिया सारी फ़ानी, ऐं कूड़ी आहि कहानी"
+    ],
+    [
+      "विया पीर फ़कीर अमीर, ऐं कूचु करे विया वीर ।",
+      "आ कठिनु काल जी कानी"
+    ],
+    [
+      "जे मुलिक सजे जा मालिक, हुआ पूर्ण पृथ्वी पाललक।",
+      "तिनि नांउ रहियो न निशानी"
+    ],
+    [
+      "कहे टेऊँ थिरि ना कोई, हिकु काइमु रामु सचोई ।",
+      "जपि तंहिंखे पति पति प्रानी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hia Duniya Sari Fani, Ain Kuri Aahi Kahani"
+    ],
+    [
+      "Viya Pir Fakir Amir, Ain Kuch Kare Viya Vir",
+      "Aa Kathin Kaal Ji Kani"
+    ],
+    [
+      "Je Mulik Saje Ja Malik, Hua Purn Prithvi Palak",
+      "Tin Nanu Rahyo Na Nishani"
+    ],
+    [
+      "Kahe Teun Thir Na Koi, Hik Kaim Ram Sachoi",
+      "Jap Tanhikhe Pal Pal Prani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 50,
+  "overallOrder": 495,
+  "bhajanNumber": 495,
+  "pageNumber": 274,
+  "pageLabel": "274",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 274",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "sindhi-andar-sab-israr-dis-tu-jhati-paaye-jia-mein",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-andar-sab-israr-dis-tu-jhati-paaye-jia-mein",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "अन्दरि सभु इसरारु दिसु तूं, झाती पाए जीअ में",
+  "romanTitle": "Andar Sab Israr Dis Tu, Jhati Paaye Jia Mein",
+  "firstLine": "अन्दरि सभु इसरारु दिसु तूं, झाती पाए जीअ में",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 27 ।। 559 ।।",
+  "tek": [
+    "अन्दरि सभु इसरारु दिसु तूं, झाती पाए जीअ में"
+  ],
+  "romanTek": [
+    "Andar Sab Israr Dis Tu, Jhati Paaye Jia Mein"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अन्दरि सूर्य तारा कतियूं, चंड संदो चिमिकारू"
+      ],
+      "romanLines": [
+        "Andar Sury Tara Katiyu, Chand Sando Chimikar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अन्दरि मढ़ियूं मन्दिर शिवाला, देवनि जो दीदारु"
+      ],
+      "romanLines": [
+        "Andar Marhiyun Mandir Shivala, Devan Jo Didar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अन्दरि गोकुलु गायूं गोप्यूं, रासि मण्डलु रंगिदारू"
+      ],
+      "romanLines": [
+        "Andar Gokul Gayun Gopyun, Ras Mandal Rangidar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "अन्दरि गंगा जमुना तीर्थ, काशी एऐं केदारुू"
+      ],
+      "romanLines": [
+        "Andar Ganga Jamuna Tirth, Kashi Ain Kedaru"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहे टेऊँ आहि तुंहिंजे अन्दरि, सारो ही संसारु"
+      ],
+      "romanLines": [
+        "Kahe Teun Aahi Tuhinje Andar, Saro Hi Sansar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "अन्दरि सभु इसरारु दिसु तूं, झाती पाए जीअ में"
+    ],
+    [
+      "अन्दरि सूर्य तारा कतियूं, चंड संदो चिमिकारू"
+    ],
+    [
+      "अन्दरि मढ़ियूं मन्दिर शिवाला, देवनि जो दीदारु"
+    ],
+    [
+      "अन्दरि गोकुलु गायूं गोप्यूं, रासि मण्डलु रंगिदारू"
+    ],
+    [
+      "अन्दरि गंगा जमुना तीर्थ, काशी एऐं केदारुू"
+    ],
+    [
+      "कहे टेऊँ आहि तुंहिंजे अन्दरि, सारो ही संसारु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Andar Sab Israr Dis Tu, Jhati Paaye Jia Mein"
+    ],
+    [
+      "Andar Sury Tara Katiyu, Chand Sando Chimikar"
+    ],
+    [
+      "Andar Marhiyun Mandir Shivala, Devan Jo Didar"
+    ],
+    [
+      "Andar Gokul Gayun Gopyun, Ras Mandal Rangidar"
+    ],
+    [
+      "Andar Ganga Jamuna Tirth, Kashi Ain Kedaru"
+    ],
+    [
+      "Kahe Teun Aahi Tuhinje Andar, Saro Hi Sansar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 27,
+  "overallOrder": 559,
+  "bhajanNumber": 559,
+  "pageNumber": 309,
+  "pageLabel": "309",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 309",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-ghar-mein-golhij-aatam-ram",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ghar-mein-golhij-aatam-ram",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "घर में जोल्हिजि आतमु रामु",
+  "romanTitle": "Ghar Mein Golhij Aatam Ram",
+  "firstLine": "घर में जोल्हिजि आतमु रामु",
+  "heading": "।। रागु भैरवी भजनु ।। 109 ।। 254 ।।",
+  "tek": [
+    "घर में जोल्हिजि आतमु रामु,",
+    "बाहिरि कीन की जोल्डहिजि तूं"
+  ],
+  "romanTek": [
+    "Ghar Mein Golhij Aatam Ram,",
+    "Bahir Kin Ki Golhij Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जीअं जुलनि में सुगन्धि समाई, जीअं कमन्द में आहि मिठाई।",
+        "तीअं तोमें आहे सुखधामु, झंगझर में ना फोलिजि तूं"
+      ],
+      "romanLines": [
+        "Jian Gulan Mein Sugandh Samai, Jia Kamand Mein Aahi Mithai",
+        "Tian Tomen Aahe Sukhdham, Jhangajhar Mein Na Pholij Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जीअं खीर में मखणु समायलु, बिरिछनि में जीअं अग्नि छिपायल ।",
+        "तीअं तोमें आ हरि अभिरामु, हिति हुति कीन की दोलिजि तूं"
+      ],
+      "romanLines": [
+        "Jia Khir Mein Makhan Samayal, Birichhan Mein Jia Agn Chhipayal",
+        "Tian Tomen Aa Hari Abhiram, Hit Hut Kin Ki Dolij Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मृण जे दुन में जीअं खस्तूरी, बाहिरि जोल्हे जाण न पूरी ।",
+        "तीअं तुंहिंजे अन्दरि घनश्यामु, टकरनि में ना टोलिजि तूं"
+      ],
+      "romanLines": [
+        "Mrig Je Dun Mein Jia Khasturi, Bahir Golhe Jan Na Puri",
+        "Tian Tunhije Andar Ghanashyam, Takran Mein Na Tolij Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सत्युर जे द्वारे, पंहिंजे दिलि में दिसु वीचारे ।",
+        "पाइजि पूरणु सुखु बिसरामु, नाहकु रूह न रोलिजि तूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Satgur Je Dvare, Pahinje Dil Mein Dis Vichare",
+        "Paaij Puran Sukh Bisram, Nahak Ruh Na Rolij Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "घर में जोल्हिजि आतमु रामु,",
+      "बाहिरि कीन की जोल्डहिजि तूं"
+    ],
+    [
+      "जीअं जुलनि में सुगन्धि समाई, जीअं कमन्द में आहि मिठाई।",
+      "तीअं तोमें आहे सुखधामु, झंगझर में ना फोलिजि तूं"
+    ],
+    [
+      "जीअं खीर में मखणु समायलु, बिरिछनि में जीअं अग्नि छिपायल ।",
+      "तीअं तोमें आ हरि अभिरामु, हिति हुति कीन की दोलिजि तूं"
+    ],
+    [
+      "मृण जे दुन में जीअं खस्तूरी, बाहिरि जोल्हे जाण न पूरी ।",
+      "तीअं तुंहिंजे अन्दरि घनश्यामु, टकरनि में ना टोलिजि तूं"
+    ],
+    [
+      "कहे टेऊँ सत्युर जे द्वारे, पंहिंजे दिलि में दिसु वीचारे ।",
+      "पाइजि पूरणु सुखु बिसरामु, नाहकु रूह न रोलिजि तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ghar Mein Golhij Aatam Ram,",
+      "Bahir Kin Ki Golhij Tu"
+    ],
+    [
+      "Jian Gulan Mein Sugandh Samai, Jia Kamand Mein Aahi Mithai",
+      "Tian Tomen Aahe Sukhdham, Jhangajhar Mein Na Pholij Tu"
+    ],
+    [
+      "Jia Khir Mein Makhan Samayal, Birichhan Mein Jia Agn Chhipayal",
+      "Tian Tomen Aa Hari Abhiram, Hit Hut Kin Ki Dolij Tu"
+    ],
+    [
+      "Mrig Je Dun Mein Jia Khasturi, Bahir Golhe Jan Na Puri",
+      "Tian Tunhije Andar Ghanashyam, Takran Mein Na Tolij Tu"
+    ],
+    [
+      "Kahe Teun Satgur Je Dvare, Pahinje Dil Mein Dis Vichare",
+      "Paaij Puran Sukh Bisram, Nahak Ruh Na Rolij Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 109,
+  "overallOrder": 254,
+  "bhajanNumber": 254,
+  "pageNumber": 144,
+  "pageLabel": "144",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 144",
+  "updatedAt": "2026-12-21"
+}

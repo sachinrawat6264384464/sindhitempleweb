@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-munhiji-munhiji-he-satgur-sai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-munhiji-munhiji-he-satgur-sai",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "मुहिंजी मुंहिंजी हे सत्गुर साई",
+  "romanTitle": "Munhiji Munhiji He Satgur Sai",
+  "firstLine": "मुहिंजी मुंहिंजी हे सत्गुर साई",
+  "heading": "।। रागु भैरवी भजनु ।। 113 ।। 258 ।।",
+  "tek": [
+    "मुहिंजी मुंहिंजी हे सत्गुर साई,",
+    "सुख सां तोड़ि निभाइ"
+  ],
+  "romanTek": [
+    "Munhiji Munhiji He Satgur Sai,",
+    "Sukh Saan Tor Nibhai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "माया जो मां चकरु दिसी थो, दिलि में घबिरायां ।",
+        "सत्युर पंहिंजी कृपा धारे, तंहिंखां तूं त बचाइ"
+      ],
+      "romanLines": [
+        "Maya Jo Maan Chakar Disi Tho, Dil Mein Ghabirayan",
+        "Satgur Pahinji Kripa Dhare, Tanhinkhan Tu Ta Bachai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सभुको पंहिंजे दुख में भरियलु, मुं्हिजी सुणे न को ।",
+        "सत्युर शरणि तव्हांजी आयुसि, दिलि जा दरिद मिटाइ"
+      ],
+      "romanLines": [
+        "Sabhuko Pahinje Dukh Mein Bhariyal, Muhinji Sune Na Ko",
+        "Satgur Sharan Tavhanji Ayus, Dil Ja Darid Mitai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पापनि में मूं उमिरि विव्माई, पुञ्रु कयुमि ना को।",
+        "सत्गुर पंहिंजो बिरिदु सुन्ाणी, पंहिंजे चरनि लगाइ"
+      ],
+      "romanLines": [
+        "Papan Mein Mu Umir Vinjai, Punj Kayum Na Ko",
+        "Satgur Panhatijo Birid Sunjjhani, Panhtije Charan Lagai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ हथ जोड़े सत्गुर, अर्जु कयां थो मां ।",
+        "हरदमु तोसां नींहुं निभायां, ईहा आश पुज़ाइ"
+      ],
+      "romanLines": [
+        "Kahe Teun Hath Jore Satgur, Arj Kayan Tho Maan",
+        "Hardam Tosan Ninhun Nibhaya, Iha Ash Pujai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मुहिंजी मुंहिंजी हे सत्गुर साई,",
+      "सुख सां तोड़ि निभाइ"
+    ],
+    [
+      "माया जो मां चकरु दिसी थो, दिलि में घबिरायां ।",
+      "सत्युर पंहिंजी कृपा धारे, तंहिंखां तूं त बचाइ"
+    ],
+    [
+      "सभुको पंहिंजे दुख में भरियलु, मुं्हिजी सुणे न को ।",
+      "सत्युर शरणि तव्हांजी आयुसि, दिलि जा दरिद मिटाइ"
+    ],
+    [
+      "पापनि में मूं उमिरि विव्माई, पुञ्रु कयुमि ना को।",
+      "सत्गुर पंहिंजो बिरिदु सुन्ाणी, पंहिंजे चरनि लगाइ"
+    ],
+    [
+      "कहे टेऊँ हथ जोड़े सत्गुर, अर्जु कयां थो मां ।",
+      "हरदमु तोसां नींहुं निभायां, ईहा आश पुज़ाइ"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Munhiji Munhiji He Satgur Sai,",
+      "Sukh Saan Tor Nibhai"
+    ],
+    [
+      "Maya Jo Maan Chakar Disi Tho, Dil Mein Ghabirayan",
+      "Satgur Pahinji Kripa Dhare, Tanhinkhan Tu Ta Bachai"
+    ],
+    [
+      "Sabhuko Pahinje Dukh Mein Bhariyal, Muhinji Sune Na Ko",
+      "Satgur Sharan Tavhanji Ayus, Dil Ja Darid Mitai"
+    ],
+    [
+      "Papan Mein Mu Umir Vinjai, Punj Kayum Na Ko",
+      "Satgur Panhatijo Birid Sunjjhani, Panhtije Charan Lagai"
+    ],
+    [
+      "Kahe Teun Hath Jore Satgur, Arj Kayan Tho Maan",
+      "Hardam Tosan Ninhun Nibhaya, Iha Ash Pujai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 113,
+  "overallOrder": 258,
+  "bhajanNumber": 258,
+  "pageNumber": 146,
+  "pageLabel": "146",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 146",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-rat-dinh-tho-janhikhe-golhin-so-thi-pahinjo-paan-ada",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-rat-dinh-tho-janhikhe-golhin-so-thi-pahinjo-paan-ada",
+  "categoryId": "sindhi-raag-basant",
+  "categoryName": "रागु बसन्तु",
+  "romanCategoryName": "Raag Basant",
+  "title": "राति दींह थो जंहिंखे जोल्हीं, सो थी पंहिंजो पाणु अदा",
+  "romanTitle": "Rat Dinh Tho Janhikhe Golhin, So Thi Pahinjo Paan Ada",
+  "firstLine": "राति दींह थो जंहिंखे जोल्हीं, सो थी पंहिंजो पाणु अदा",
+  "heading": "।। रागु बसन्तु भजनु ।। 3 ।। 280 ।।",
+  "tek": [
+    "राति दींह थो जंहिंखे जोल्हीं, सो थी पंहिंजो पाणु अदा"
+  ],
+  "romanTek": [
+    "Rat Dinh Tho Janhikhe Golhin, So Thi Pahinjo Paan Ada"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "झंगलनि में छो झात्यूं पाई, जबलनि में छो जानि जलाईं।",
+        "अन्दरि पाणु सुताणु अदा"
+      ],
+      "romanLines": [
+        "Jhangalan Mein Chho Jhatyun Pai, Jablan Mein Chho Jan Jalai",
+        "Andar Paan Sunjjhan Ada"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "गंदो बणी गंगा ते मरीं छो, बन्दो बणी हरि भजनु करीं छो।",
+        "तूं खुदु वसुलु वथाणु अदा"
+      ],
+      "romanLines": [
+        "Gado Bani Ganga Te Marin Chho, Bando Bani Hari Bhajan Karin Chho",
+        "Tu Khud Vasul Vathan Ada"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जिअं रोशनु सूरज खे गोले, जिएं पताशो खंड खे फोले।",
+        "तिअं तुंहिंजो उहिनाणु अदा"
+      ],
+      "romanLines": [
+        "Jiyan Roshan Suraj Khe Gole, Jie Patasho Khand Khe Phole",
+        "Tian Tuhinjo Uhinjan Ada"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे ठेऊँ गुर खां वढ़ अखि तूं, असुली सूरत पंहिंजी लखितर तूं।",
+        "छदे देहि जो माणु अदा"
+      ],
+      "romanLines": [
+        "Kahe Theu Gur Khaan Badh Akh Tu, Asuli Surat Panhiji Lakh Tu",
+        "Chhade Deh Jo Man Ada"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जन"
+      ],
+      "romanLines": [
+        "Jan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "राति दींह थो जंहिंखे जोल्हीं, सो थी पंहिंजो पाणु अदा"
+    ],
+    [
+      "झंगलनि में छो झात्यूं पाई, जबलनि में छो जानि जलाईं।",
+      "अन्दरि पाणु सुताणु अदा"
+    ],
+    [
+      "गंदो बणी गंगा ते मरीं छो, बन्दो बणी हरि भजनु करीं छो।",
+      "तूं खुदु वसुलु वथाणु अदा"
+    ],
+    [
+      "जिअं रोशनु सूरज खे गोले, जिएं पताशो खंड खे फोले।",
+      "तिअं तुंहिंजो उहिनाणु अदा"
+    ],
+    [
+      "कहे ठेऊँ गुर खां वढ़ अखि तूं, असुली सूरत पंहिंजी लखितर तूं।",
+      "छदे देहि जो माणु अदा"
+    ],
+    [
+      "जन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Rat Dinh Tho Janhikhe Golhin, So Thi Pahinjo Paan Ada"
+    ],
+    [
+      "Jhangalan Mein Chho Jhatyun Pai, Jablan Mein Chho Jan Jalai",
+      "Andar Paan Sunjjhan Ada"
+    ],
+    [
+      "Gado Bani Ganga Te Marin Chho, Bando Bani Hari Bhajan Karin Chho",
+      "Tu Khud Vasul Vathan Ada"
+    ],
+    [
+      "Jiyan Roshan Suraj Khe Gole, Jie Patasho Khand Khe Phole",
+      "Tian Tuhinjo Uhinjan Ada"
+    ],
+    [
+      "Kahe Theu Gur Khaan Badh Akh Tu, Asuli Surat Panhiji Lakh Tu",
+      "Chhade Deh Jo Man Ada"
+    ],
+    [
+      "Jan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-basant",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 280,
+  "bhajanNumber": 280,
+  "pageNumber": 158,
+  "pageLabel": "158",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 158",
+  "updatedAt": "2026-12-21"
+}

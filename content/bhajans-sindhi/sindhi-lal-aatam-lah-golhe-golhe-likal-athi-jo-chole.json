@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-lal-aatam-lah-golhe-golhe-likal-athi-jo-chole",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-lal-aatam-lah-golhe-golhe-likal-athi-jo-chole",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "लालु आतमु लट्ठ जोल्हे गोल्हे, लिकलु अथी जो चोले",
+  "romanTitle": "Lal Aatam Lah Golhe Golhe, Likal Athi Jo Chole",
+  "firstLine": "लालु आतमु लट्ठ जोल्हे गोल्हे, लिकलु अथी जो चोले",
+  "heading": "।। रागु आसा भजनु ।। 69 ।। 101 ।।",
+  "tek": [
+    "लालु आतमु लट्ठ जोल्हे गोल्हे, लिकलु अथी जो चोले"
+  ],
+  "romanTek": [
+    "Lal Aatam Lah Golhe Golhe, Likal Athi Jo Chole"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "लाल तंहींजो तिजिलो भारी, रोशनु जंहिंसां दुनियां सारी।",
+        "दिसु तूं अनभड़ खोले"
+      ],
+      "romanLines": [
+        "Lal Tanhinjo Tijilo Bhari, Roshan Janhinsan Duniya Sari",
+        "Dis Tu Anbhai Khole"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "उथनि समुण्ड में लहिरियूं केई, लहिर लहिर में लालु अथेई।",
+        "तन में दिसु तूं तोले"
+      ],
+      "romanLines": [
+        "Uthan Samund Mein Lahiriyun Kei, Lahir Lahir Mein Lal Athei",
+        "Tan Mein Dis Tu Tole"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ज्ञान संदो तूं चश्मों पाए, अन्दरि लालु लिकलु दिसु ठाहे।",
+        "सभ घट में जो बोले"
+      ],
+      "romanLines": [
+        "Gyaan Sando Tu Chashmon Paaye, Andar Lal Likal Dis Thahe",
+        "Sab Ghat Mein Jo Bole"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जंहिं गुरू लखाए, लाल उन्हीअ खे सोई पाए।",
+        "फिर न जूणिनि में दोले"
+      ],
+      "romanLines": [
+        "Kahe Teun Janhin Guru Lakhae, Lal Unhia Khe Soi Paaye",
+        "Phir Na Junin Mein Dole"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "लालु आतमु लट्ठ जोल्हे गोल्हे, लिकलु अथी जो चोले"
+    ],
+    [
+      "लाल तंहींजो तिजिलो भारी, रोशनु जंहिंसां दुनियां सारी।",
+      "दिसु तूं अनभड़ खोले"
+    ],
+    [
+      "उथनि समुण्ड में लहिरियूं केई, लहिर लहिर में लालु अथेई।",
+      "तन में दिसु तूं तोले"
+    ],
+    [
+      "ज्ञान संदो तूं चश्मों पाए, अन्दरि लालु लिकलु दिसु ठाहे।",
+      "सभ घट में जो बोले"
+    ],
+    [
+      "कहे टेऊँ जंहिं गुरू लखाए, लाल उन्हीअ खे सोई पाए।",
+      "फिर न जूणिनि में दोले"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Lal Aatam Lah Golhe Golhe, Likal Athi Jo Chole"
+    ],
+    [
+      "Lal Tanhinjo Tijilo Bhari, Roshan Janhinsan Duniya Sari",
+      "Dis Tu Anbhai Khole"
+    ],
+    [
+      "Uthan Samund Mein Lahiriyun Kei, Lahir Lahir Mein Lal Athei",
+      "Tan Mein Dis Tu Tole"
+    ],
+    [
+      "Gyaan Sando Tu Chashmon Paaye, Andar Lal Likal Dis Thahe",
+      "Sab Ghat Mein Jo Bole"
+    ],
+    [
+      "Kahe Teun Janhin Guru Lakhae, Lal Unhia Khe Soi Paaye",
+      "Phir Na Junin Mein Dole"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 69,
+  "overallOrder": 101,
+  "bhajanNumber": 101,
+  "pageNumber": 56,
+  "pageLabel": "56",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 56",
+  "updatedAt": "2026-12-21"
+}

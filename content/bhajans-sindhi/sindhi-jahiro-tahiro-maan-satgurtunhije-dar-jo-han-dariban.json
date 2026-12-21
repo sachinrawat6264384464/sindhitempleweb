@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-jahiro-tahiro-maan-satgurtunhije-dar-jo-han-dariban",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jahiro-tahiro-maan-satgurtunhije-dar-jo-han-dariban",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "जडिड़ो तहिड़ो मां सत्गुर,तुंहिंजे दर जो हां दरिबानु",
+  "romanTitle": "Jahiro Tahiro Maan Satgurtunhije Dar Jo Han Dariban",
+  "firstLine": "जडिड़ो तहिड़ो मां सत्गुर,तुंहिंजे दर जो हां दरिबानु",
+  "heading": "।। रागु भैरवी भजनु ।। 77 ।। 222 ।।",
+  "tek": [
+    "जडिड़ो तहिड़ो मां सत्गुर,तुंहिंजे दर जो हां दरिबानु"
+  ],
+  "romanTek": [
+    "Jahiro Tahiro Maan Satgurtunhije Dar Jo Han Dariban"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ध्यानिनि में तूं परमु ध्यानी, गुणियों में गुणिवानु ।",
+        "ज्ञानिनि में तूं परमज्ञानी, पूरणु आंहिं प्रधानु"
+      ],
+      "romanLines": [
+        "Dhyanin Mein Tu Param Dhyani, Guniyon Mein Gunivan",
+        "Gyanin Mein Tu Parmagyani, Puran Anhin Pradhan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दीन दयालू गुर कृपालू, शाही तुंहिंजो शानु ।",
+        "महिमा तुंहिंजी मां छा जाणां, नाहे बलु बुद्धि ज्ञानु"
+      ],
+      "romanLines": [
+        "Din Dayalu Gur Kripalu, Shahi Tuhinjo Shan",
+        "Mahima Tunhiji Maan Chha Janan, Naahe Bal Buddhi Gyaan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्युर तो दरि स्वाली आह्नियां, भयितीअ जो दे दानु ।",
+        "दोहनि मुंहिंजनि दे ना दिसु तूं, मालिक थीउ महिरिबानु"
+      ],
+      "romanLines": [
+        "Satgur To Dar Svali Aahiyan, Bhagitia Jo De Dan",
+        "Dohan Munhijan De Na Dis Tu, Malik Thiu Mahiriban"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँँ तो शरनी आयुसि, सत्युर परम सुजान।",
+        "बाझ करे बाझारा पंहिंजी, मुंहिंजो करि कल्यानु"
+      ],
+      "romanLines": [
+        "Kahe Teun To Sharni Ayus, Satgur Param Sujan",
+        "Brajh Kare Bajhara Panhiji, Muhinjo Kar Kalyan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जडिड़ो तहिड़ो मां सत्गुर,तुंहिंजे दर जो हां दरिबानु"
+    ],
+    [
+      "ध्यानिनि में तूं परमु ध्यानी, गुणियों में गुणिवानु ।",
+      "ज्ञानिनि में तूं परमज्ञानी, पूरणु आंहिं प्रधानु"
+    ],
+    [
+      "दीन दयालू गुर कृपालू, शाही तुंहिंजो शानु ।",
+      "महिमा तुंहिंजी मां छा जाणां, नाहे बलु बुद्धि ज्ञानु"
+    ],
+    [
+      "सत्युर तो दरि स्वाली आह्नियां, भयितीअ जो दे दानु ।",
+      "दोहनि मुंहिंजनि दे ना दिसु तूं, मालिक थीउ महिरिबानु"
+    ],
+    [
+      "कहे टेऊँँ तो शरनी आयुसि, सत्युर परम सुजान।",
+      "बाझ करे बाझारा पंहिंजी, मुंहिंजो करि कल्यानु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jahiro Tahiro Maan Satgurtunhije Dar Jo Han Dariban"
+    ],
+    [
+      "Dhyanin Mein Tu Param Dhyani, Guniyon Mein Gunivan",
+      "Gyanin Mein Tu Parmagyani, Puran Anhin Pradhan"
+    ],
+    [
+      "Din Dayalu Gur Kripalu, Shahi Tuhinjo Shan",
+      "Mahima Tunhiji Maan Chha Janan, Naahe Bal Buddhi Gyaan"
+    ],
+    [
+      "Satgur To Dar Svali Aahiyan, Bhagitia Jo De Dan",
+      "Dohan Munhijan De Na Dis Tu, Malik Thiu Mahiriban"
+    ],
+    [
+      "Kahe Teun To Sharni Ayus, Satgur Param Sujan",
+      "Brajh Kare Bajhara Panhiji, Muhinjo Kar Kalyan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 77,
+  "overallOrder": 222,
+  "bhajanNumber": 222,
+  "pageNumber": 125,
+  "pageLabel": "125",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 125",
+  "updatedAt": "2026-12-21"
+}

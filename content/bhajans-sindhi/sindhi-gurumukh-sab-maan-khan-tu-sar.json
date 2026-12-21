@@ -1,0 +1,128 @@
+{
+  "id": "sindhi-gurumukh-sab-maan-khan-tu-sar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-gurumukh-sab-maan-khan-tu-sar",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "गुरुमुख सभ मां खणु तूं सारु",
+  "romanTitle": "Gurumukh Sab Maan Khan Tu Sar",
+  "firstLine": "गुरुमुख सभ मां खणु तूं सारु",
+  "heading": "।। रागु तिलंगु भजनु ।। 67 ।। 348 ।।",
+  "tek": [
+    "गुरुमुख सभ मां खणु तूं सारु ।",
+    "सारु खणणु कमु आ स्याणनि जो,",
+    "मूरिख खणनि असारू"
+  ],
+  "romanTek": [
+    "Gurumukh Sab Maan Khan Tu Sar",
+    "Sar Khanan Kam Aa Syanan Jo,",
+    "Murikh Khanan Asar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जीअं माखीअ मखि खणे मिठाई, भौंरो जुलनि जी वठे सुरहाई ।",
+        "हसो रत्रीर अहारु"
+      ],
+      "romanLines": [
+        "Jian Makhia Makh Khane Mithai, Bhaunro Gulan Ji Vathe Surhai",
+        "Haso Khir Ahar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दत्तात्रेय जीअं सारु खणे जो, उत्तमु मानुषु सोई बणे थो ।",
+        "जणगतु करे सत्कारु"
+      ],
+      "romanLines": [
+        "Dattatrey Jian Sar Khane Jo, Uttam Manush Soi Bane Tho",
+        "Jagat Kare Satkar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सारुू खणे सो शान्ती पाए, क्रोधु ईर्ष्या छदे मिटाए ।",
+        "करे उत्तमु वीचारु"
+      ],
+      "romanLines": [
+        "Sar Khane So Shanti Paaye, Krodh Irshya Chhade Mitaye",
+        "Kare Uttam Vichar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ खणु सारु सियाणा, अवगुण कंहिंमां खणु न इयाणा ।",
+        "हरहंधि दिसु कर्तारू"
+      ],
+      "romanLines": [
+        "Kahe Teun Khan Sar Siyana, Avgun Kanhiman Khan Na Iyana",
+        "Harhath Dis Kartar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "गुरुमुख सभ मां खणु तूं सारु ।",
+      "सारु खणणु कमु आ स्याणनि जो,",
+      "मूरिख खणनि असारू"
+    ],
+    [
+      "जीअं माखीअ मखि खणे मिठाई, भौंरो जुलनि जी वठे सुरहाई ।",
+      "हसो रत्रीर अहारु"
+    ],
+    [
+      "दत्तात्रेय जीअं सारु खणे जो, उत्तमु मानुषु सोई बणे थो ।",
+      "जणगतु करे सत्कारु"
+    ],
+    [
+      "सारुू खणे सो शान्ती पाए, क्रोधु ईर्ष्या छदे मिटाए ।",
+      "करे उत्तमु वीचारु"
+    ],
+    [
+      "कहे टेऊँ खणु सारु सियाणा, अवगुण कंहिंमां खणु न इयाणा ।",
+      "हरहंधि दिसु कर्तारू"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Gurumukh Sab Maan Khan Tu Sar",
+      "Sar Khanan Kam Aa Syanan Jo,",
+      "Murikh Khanan Asar"
+    ],
+    [
+      "Jian Makhia Makh Khane Mithai, Bhaunro Gulan Ji Vathe Surhai",
+      "Haso Khir Ahar"
+    ],
+    [
+      "Dattatrey Jian Sar Khane Jo, Uttam Manush Soi Bane Tho",
+      "Jagat Kare Satkar"
+    ],
+    [
+      "Sar Khane So Shanti Paaye, Krodh Irshya Chhade Mitaye",
+      "Kare Uttam Vichar"
+    ],
+    [
+      "Kahe Teun Khan Sar Siyana, Avgun Kanhiman Khan Na Iyana",
+      "Harhath Dis Kartar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 67,
+  "overallOrder": 348,
+  "bhajanNumber": 348,
+  "pageNumber": 194,
+  "pageLabel": "194",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 194",
+  "updatedAt": "2026-12-21"
+}

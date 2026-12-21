@@ -1,0 +1,117 @@
+{
+  "id": "sindhi-kar-ram-bhajan-pyara-mili-manush-dehi-thai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kar-ram-bhajan-pyara-mili-manush-dehi-thai",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "करि रामु भजनु प्यारा, मिली मानुष देही थई",
+  "romanTitle": "Kar Ram Bhajan Pyara, Mili Manush Dehi Thai",
+  "firstLine": "करि रामु भजनु प्यारा, मिली मानुष देही थई",
+  "heading": "।। रागु आसा भजनु ।। 71 ।। 103 ।।",
+  "tek": [
+    "करि रामु भजनु प्यारा, मिली मानुष देही थई।",
+    "बिनु राम नाम जण में, कोई न सनेही थई"
+  ],
+  "romanTek": [
+    "Kar Ram Bhajan Pyara, Mili Manush Dehi Thai",
+    "Bin Ram Naam Jag Mein, Koi Na Sanehi Thai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "श्री रामु दवा जाणिजि, सभु रोग मिटाए थी।",
+        "तन मन खे शान्ति देई, सभु तपति हटाए थी।",
+        "पीउ प्रेम साणु सा तूं, अब्मां वेल न वेई थई"
+      ],
+      "romanLines": [
+        "Shri Ram Dava Janij, Sab Rog Mitaye Thi",
+        "Tan Man Khe Shanti Dei, Sab Tapat Hatae Thi",
+        "Piu Prem Saan Saan Tu, Ajan Vel Na Vei Thai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सभु करम धरम फीका, बिनु राम नाम भाई ।",
+        "सभु साधन जो ही मूलु, श्री राम थी सुखदाई ।",
+        "तूं कीन भुलाइ तंहिंखे, आदि अन्ति जो नेही थई"
+      ],
+      "romanLines": [
+        "Sab Karam Dharam Phika, Bin Ram Naam Bhai",
+        "Sab Sadhan Jo Hi Mul, Shri Ram Thi Sukhdai",
+        "Tu Kin Bhulai Tanhikhe, Adi Ant Jo Nehi Thai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ करि वीचारु, ही जगु सभु फानी आ।",
+        "सत् राम जो नालो अथी, तंहिंजे कोई न शानी आ।",
+        "रखु प्रेमु सचो तंहिंमें, जंहिंगें सुख त सभेई थई"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Vichar, Hi Jag Sab Phani Aa",
+        "Sat Ram Jo Nalo Athi, Tanhhije Koi Na Shani Aa",
+        "Rakh Prem Sacho Tanhime, Janhtime Sukh Ta Sabhei Thai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करि रामु भजनु प्यारा, मिली मानुष देही थई।",
+      "बिनु राम नाम जण में, कोई न सनेही थई"
+    ],
+    [
+      "श्री रामु दवा जाणिजि, सभु रोग मिटाए थी।",
+      "तन मन खे शान्ति देई, सभु तपति हटाए थी।",
+      "पीउ प्रेम साणु सा तूं, अब्मां वेल न वेई थई"
+    ],
+    [
+      "सभु करम धरम फीका, बिनु राम नाम भाई ।",
+      "सभु साधन जो ही मूलु, श्री राम थी सुखदाई ।",
+      "तूं कीन भुलाइ तंहिंखे, आदि अन्ति जो नेही थई"
+    ],
+    [
+      "कहे टेऊँ करि वीचारु, ही जगु सभु फानी आ।",
+      "सत् राम जो नालो अथी, तंहिंजे कोई न शानी आ।",
+      "रखु प्रेमु सचो तंहिंमें, जंहिंगें सुख त सभेई थई"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kar Ram Bhajan Pyara, Mili Manush Dehi Thai",
+      "Bin Ram Naam Jag Mein, Koi Na Sanehi Thai"
+    ],
+    [
+      "Shri Ram Dava Janij, Sab Rog Mitaye Thi",
+      "Tan Man Khe Shanti Dei, Sab Tapat Hatae Thi",
+      "Piu Prem Saan Saan Tu, Ajan Vel Na Vei Thai"
+    ],
+    [
+      "Sab Karam Dharam Phika, Bin Ram Naam Bhai",
+      "Sab Sadhan Jo Hi Mul, Shri Ram Thi Sukhdai",
+      "Tu Kin Bhulai Tanhikhe, Adi Ant Jo Nehi Thai"
+    ],
+    [
+      "Kahe Teun Kar Vichar, Hi Jag Sab Phani Aa",
+      "Sat Ram Jo Nalo Athi, Tanhhije Koi Na Shani Aa",
+      "Rakh Prem Sacho Tanhime, Janhtime Sukh Ta Sabhei Thai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 71,
+  "overallOrder": 103,
+  "bhajanNumber": 103,
+  "pageNumber": 58,
+  "pageLabel": "58",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 58",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,142 @@
+{
+  "id": "sindhi-balihar-saan-nar-taryo-patia-khe",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-balihar-saan-nar-taryo-patia-khe",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "बलिहारु सा नारि तारयों पतीअ खे",
+  "romanTitle": "Balihar Saan Nar Taryo Patia Khe",
+  "firstLine": "बलिहारु सा नारि तारयों पतीअ खे",
+  "heading": "।। रागु भैरवी भजनु ।। 92 ।। 237 ।।",
+  "tek": [
+    "बलिहारु सा नारि तारयों पतीअ खे ।",
+    "चूड़ाला पुजायो शिखरध्वजु गतीअ खे"
+  ],
+  "romanTek": [
+    "Balihar Saan Nar Taryo Patia Khe",
+    "Churala Pujayo Shikhradhvaj Gatia Khe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रखी सतु सावित्री अज़ल सां लड़ी सा ।",
+        "करे जुहिद ज़बिरा वठी वरू वरी सा ।",
+        "चई संत धनु तंहिं सराहिनि सतीअ खे ॥"
+      ],
+      "romanLines": [
+        "Rakhi Sat Savitri Azal Saan Lari Saan",
+        "Kare Juhtid Zabira Vathi Var Vari Saan",
+        "Chai Sant Dhan Tahin Sarahin Satia Khe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "करे भगति तोरिल पतीदेवु तारयों ।",
+        "दई बोधु वर खे मदाल्सा उबार्यों ।",
+        "कयो नांउ रोशनु धारे ऊँच मतीअ खे"
+      ],
+      "romanLines": [
+        "Kare Bhagat Toril Patidev Taryo",
+        "Dai Bodh Var Khe Madalsa Ubaryo",
+        "Kayo Nanu Roshan Dhare Unch Matia Khe"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जननी",
+        "सत्य सां सत्यवतीअ सूरज खे छिपायो ।",
+        "कटे कोढ़ पतीअ जो सुन्दरुू तनु बणायो ।",
+        "खटियो जसु जगत में रखी प्रेम रतीअ खे"
+      ],
+      "romanLines": [
+        "Janni Saan Satyavtia Suraj Khe Chhipayo",
+        "Kate Korh Patia Jo Sundar Tan Banayo",
+        "Khatiyo Jas Jagat Mein Rakhi Prem Ratia Khe"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "धनु सा सुन्दर नारि कर्म शुभु कमाए ।",
+        "कहे ठेऊँ मुक्ती कंत जी कराए ।",
+        "रखी मरमु मन में ठारे दिलि ततीअ खे"
+      ],
+      "romanLines": [
+        "Dhan Saan Sundar Nar Karm Shubh Kamae",
+        "Kahe Teun Mukti Kant Ji Karae",
+        "Rakhi Maram Man Mein Thare Dil Tatia Khe"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बलिहारु सा नारि तारयों पतीअ खे ।",
+      "चूड़ाला पुजायो शिखरध्वजु गतीअ खे"
+    ],
+    [
+      "रखी सतु सावित्री अज़ल सां लड़ी सा ।",
+      "करे जुहिद ज़बिरा वठी वरू वरी सा ।",
+      "चई संत धनु तंहिं सराहिनि सतीअ खे ॥"
+    ],
+    [
+      "करे भगति तोरिल पतीदेवु तारयों ।",
+      "दई बोधु वर खे मदाल्सा उबार्यों ।",
+      "कयो नांउ रोशनु धारे ऊँच मतीअ खे"
+    ],
+    [
+      "जननी",
+      "सत्य सां सत्यवतीअ सूरज खे छिपायो ।",
+      "कटे कोढ़ पतीअ जो सुन्दरुू तनु बणायो ।",
+      "खटियो जसु जगत में रखी प्रेम रतीअ खे"
+    ],
+    [
+      "धनु सा सुन्दर नारि कर्म शुभु कमाए ।",
+      "कहे ठेऊँ मुक्ती कंत जी कराए ।",
+      "रखी मरमु मन में ठारे दिलि ततीअ खे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Balihar Saan Nar Taryo Patia Khe",
+      "Churala Pujayo Shikhradhvaj Gatia Khe"
+    ],
+    [
+      "Rakhi Sat Savitri Azal Saan Lari Saan",
+      "Kare Juhtid Zabira Vathi Var Vari Saan",
+      "Chai Sant Dhan Tahin Sarahin Satia Khe"
+    ],
+    [
+      "Kare Bhagat Toril Patidev Taryo",
+      "Dai Bodh Var Khe Madalsa Ubaryo",
+      "Kayo Nanu Roshan Dhare Unch Matia Khe"
+    ],
+    [
+      "Janni Saan Satyavtia Suraj Khe Chhipayo",
+      "Kate Korh Patia Jo Sundar Tan Banayo",
+      "Khatiyo Jas Jagat Mein Rakhi Prem Ratia Khe"
+    ],
+    [
+      "Dhan Saan Sundar Nar Karm Shubh Kamae",
+      "Kahe Teun Mukti Kant Ji Karae",
+      "Rakhi Maram Man Mein Thare Dil Tatia Khe"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 92,
+  "overallOrder": 237,
+  "bhajanNumber": 237,
+  "pageNumber": 132,
+  "pageLabel": "132",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 132",
+  "updatedAt": "2026-12-21"
+}

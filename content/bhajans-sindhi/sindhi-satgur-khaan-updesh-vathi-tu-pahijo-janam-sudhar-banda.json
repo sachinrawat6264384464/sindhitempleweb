@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-satgur-khaan-updesh-vathi-tu-pahijo-janam-sudhar-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-khaan-updesh-vathi-tu-pahijo-janam-sudhar-banda",
+  "categoryId": "sindhi-raag-raamkali",
+  "categoryName": "रागु रामकली",
+  "romanCategoryName": "Raag Raamkali",
+  "title": "सत्युर खां उपदेशु वठी तूं पंहिंजो जनमु सुधारि बन्दा",
+  "romanTitle": "Satgur Khaan Updesh Vathi Tu Pahijo Janam Sudhar Banda",
+  "firstLine": "सत्युर खां उपदेशु वठी तूं पंहिंजो जनमु सुधारि बन्दा",
+  "heading": "।। रागु रामकली भजनु ।। 10 ।। 14 ।।",
+  "tek": [
+    "सत्युर खां उपदेशु वठी तूं पंहिंजो जनमु सुधारि बन्दा"
+  ],
+  "romanTek": [
+    "Satgur Khaan Updesh Vathi Tu Pahijo Janam Sudhar Banda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जनमु लही जँहिं सत्युर द्वारां, कयो न शब्द विचारू बन्दा।",
+        "जीअणु तंहींजो जाणिजि जग में,",
+        "बिल्कुलु आ बेकारु बन्दा"
+      ],
+      "romanLines": [
+        "Janam Lahi Janhin Satgur Dvaran, Kayo Na Shabd Vichar Banda",
+        "Jian Tanhinjo Janij Jag Mein,",
+        "Bilkul Aa Bekar Banda"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्गुर जी जँहिं कई न सिक सां, संगति सेवा सारु बन्दा।",
+        "खाइणु पीअणु व्यर्थ तँहिंजो, धरितीअ ते सो भारु बन्दा"
+      ],
+      "romanLines": [
+        "Satgur Ji Janh Kai Na Sik Saan, Sangat Seva Sar Banda",
+        "Khrain Pian Vyarth Tanhijo, Dharitia Te So Bhar Banda"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "धनु धनु जय में जनमु उन्हीअ जो, मात पिता परिवारू बदा।",
+        "कहे टेऊँ जो शब्दु गुरनि जो, सुमरे थो हरिवारू बंदा"
+      ],
+      "romanLines": [
+        "Dhan Dhan Jag Mein Janam Unhia Jo, Mat Pita Parivar Banda",
+        "Kahe Teun Jo Shabd Guran Jo, Sumre Tho Harivar Banda"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्युर खां उपदेशु वठी तूं पंहिंजो जनमु सुधारि बन्दा"
+    ],
+    [
+      "जनमु लही जँहिं सत्युर द्वारां, कयो न शब्द विचारू बन्दा।",
+      "जीअणु तंहींजो जाणिजि जग में,",
+      "बिल्कुलु आ बेकारु बन्दा"
+    ],
+    [
+      "सत्गुर जी जँहिं कई न सिक सां, संगति सेवा सारु बन्दा।",
+      "खाइणु पीअणु व्यर्थ तँहिंजो, धरितीअ ते सो भारु बन्दा"
+    ],
+    [
+      "धनु धनु जय में जनमु उन्हीअ जो, मात पिता परिवारू बदा।",
+      "कहे टेऊँ जो शब्दु गुरनि जो, सुमरे थो हरिवारू बंदा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Khaan Updesh Vathi Tu Pahijo Janam Sudhar Banda"
+    ],
+    [
+      "Janam Lahi Janhin Satgur Dvaran, Kayo Na Shabd Vichar Banda",
+      "Jian Tanhinjo Janij Jag Mein,",
+      "Bilkul Aa Bekar Banda"
+    ],
+    [
+      "Satgur Ji Janh Kai Na Sik Saan, Sangat Seva Sar Banda",
+      "Khrain Pian Vyarth Tanhijo, Dharitia Te So Bhar Banda"
+    ],
+    [
+      "Dhan Dhan Jag Mein Janam Unhia Jo, Mat Pita Parivar Banda",
+      "Kahe Teun Jo Shabd Guran Jo, Sumre Tho Harivar Banda"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-raamkali",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 14,
+  "bhajanNumber": 14,
+  "pageNumber": 7,
+  "pageLabel": "7",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 7",
+  "updatedAt": "2026-12-21"
+}

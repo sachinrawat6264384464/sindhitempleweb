@@ -282,6 +282,7 @@ export interface FilterState {
   query: string;
   categories: string[];
   tags: string[];
+  bookId?: string;
   script: "all" | "hindi" | "roman" | "both";
   sortBy: "relevance" | "title" | "order";
 }
@@ -389,6 +390,10 @@ export function filterAndRankBhajans(
   const results: SearchResultItem[] = [];
 
   for (const record of records) {
+    if (filters.bookId && filters.bookId !== "all" && record.bookId !== filters.bookId) {
+      continue;
+    }
+
     if (filters.categories.length > 0 && !filters.categories.includes(record.categoryId)) {
       continue;
     }

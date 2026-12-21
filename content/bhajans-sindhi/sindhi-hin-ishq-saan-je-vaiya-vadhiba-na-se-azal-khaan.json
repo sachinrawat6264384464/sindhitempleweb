@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-hin-ishq-saan-je-vaiya-vadhiba-na-se-azal-khaan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-hin-ishq-saan-je-vaiya-vadhiba-na-se-azal-khaan",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "हिन इश्क सां जे वढ्या वढिबा न से अज़ल खां",
+  "romanTitle": "Hin Ishq Saan Je Vaiya Vadhiba Na Se Azal Khaan",
+  "firstLine": "हिन इश्क सां जे वढ्या वढिबा न से अज़ल खां",
+  "heading": "।। रागु तिलंगु भजनु ।। 4 ।। 285 ।।",
+  "tek": [
+    "हिन इश्क सां जे वढ्या वढिबा न से अज़ल खां ।",
+    "खालिक जो इश्कु खूनी आशिक अथी असुल खां"
+  ],
+  "romanTek": [
+    "Hin Ishq Saan Je Vaiya Vadhiba Na Se Azal Khaan",
+    "Khalik Jo Ishq Khuni Ashik Arthi Asul Khaan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जिति इश्कु पाण आयो, उति बिरिह मचु मचायो ।",
+        "कंहिं पतंग तनु पचायो, थी धार जग जंजल खां"
+      ],
+      "romanLines": [
+        "Jit Ishq Paan Ayo, Ut Birih Mach Machayo",
+        "Kanht Patang Tan Pachayo, Thi Dhar Jag Janjal Khaan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ही इश्कु आ अजाइबु, सिर साह जो त साहिबु ।",
+        "रब राह जो त राहिबु, आहे वदो अकुल खां"
+      ],
+      "romanLines": [
+        "Hi Ishq Aa Ajaib, Sir Sah Jo Ta Sahib",
+        "Rab Rah Jo Ta Rahib, Aahe Vado Akul Khaan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ही इश्कु आणि आहे, जिन्दु जानि थो जलाए ।",
+        "हढ़ हुअण जो हटाए, ऊजलु करे अमुल खां"
+      ],
+      "romanLines": [
+        "Hi Ishq An Aahe, Jind Jan Tho Jalae",
+        "Hath Huan Jo Hatae, Ujal Kare Amul Khaan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ दूबी दियनि था, आशिक मरी जियनि था ।",
+        "दमु धार ना थियनि था, वहिदत संदे वसुल खां"
+      ],
+      "romanLines": [
+        "Teun Tubi Diyan Tha, Ashik Mari Jiyan Tha",
+        "Dam Dhar Na Thiyan Tha, Vahidat Sande Vasul Khaan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हिन इश्क सां जे वढ्या वढिबा न से अज़ल खां ।",
+      "खालिक जो इश्कु खूनी आशिक अथी असुल खां"
+    ],
+    [
+      "जिति इश्कु पाण आयो, उति बिरिह मचु मचायो ।",
+      "कंहिं पतंग तनु पचायो, थी धार जग जंजल खां"
+    ],
+    [
+      "ही इश्कु आ अजाइबु, सिर साह जो त साहिबु ।",
+      "रब राह जो त राहिबु, आहे वदो अकुल खां"
+    ],
+    [
+      "ही इश्कु आणि आहे, जिन्दु जानि थो जलाए ।",
+      "हढ़ हुअण जो हटाए, ऊजलु करे अमुल खां"
+    ],
+    [
+      "टेऊँ दूबी दियनि था, आशिक मरी जियनि था ।",
+      "दमु धार ना थियनि था, वहिदत संदे वसुल खां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hin Ishq Saan Je Vaiya Vadhiba Na Se Azal Khaan",
+      "Khalik Jo Ishq Khuni Ashik Arthi Asul Khaan"
+    ],
+    [
+      "Jit Ishq Paan Ayo, Ut Birih Mach Machayo",
+      "Kanht Patang Tan Pachayo, Thi Dhar Jag Janjal Khaan"
+    ],
+    [
+      "Hi Ishq Aa Ajaib, Sir Sah Jo Ta Sahib",
+      "Rab Rah Jo Ta Rahib, Aahe Vado Akul Khaan"
+    ],
+    [
+      "Hi Ishq An Aahe, Jind Jan Tho Jalae",
+      "Hath Huan Jo Hatae, Ujal Kare Amul Khaan"
+    ],
+    [
+      "Teun Tubi Diyan Tha, Ashik Mari Jiyan Tha",
+      "Dam Dhar Na Thiyan Tha, Vahidat Sande Vasul Khaan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 285,
+  "bhajanNumber": 285,
+  "pageNumber": 161,
+  "pageLabel": "161",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 161",
+  "updatedAt": "2026-12-21"
+}

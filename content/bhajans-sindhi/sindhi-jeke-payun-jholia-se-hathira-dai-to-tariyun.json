@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-jeke-payun-jholia-se-hathira-dai-to-tariyun",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jeke-payun-jholia-se-hathira-dai-to-tariyun",
+  "categoryId": "sindhi-raag-vihaag",
+  "categoryName": "रागु विहाग",
+  "romanCategoryName": "Raag Vihaag",
+  "title": "जेके पयूं झोलीअ से हथिड़ा दई तो तारियूं",
+  "romanTitle": "Jeke Payun Jholia Se Hathira Dai To Tariyun",
+  "firstLine": "जेके पयूं झोलीअ से हथिड़ा दई तो तारियूं",
+  "heading": "।। रागु विहाग भजनु ।। 1 ।। 107 ।।",
+  "tek": [
+    "जेके पयूं झोलीअ से हथिड़ा दई तो तारियूं"
+  ],
+  "romanTek": [
+    "Jeke Payun Jholia Se Hathira Dai To Tariyun"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संगु सख्ब्युनि सां तो छिनी कुबिड़ीअ खे पंहिंजो कयो।",
+        "रीति उलिटी तो संदी हरि अबलिड़ियूं तो उबारियूं ॥"
+      ],
+      "romanLines": [
+        "Sang Sakhyun Saan To Chhini Kubiria Khe Pahinjo Kayo",
+        "Riti Uliti To Sandi Hari Ablidyun To Ubariyun"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "लाद लीलां जिअं कया जिनि से जुदा जीअरे थियूं।",
+        "कउरूअ जदह्िड़ियूं केतिरियूं सेवा दिसी सींगारियूं"
+      ],
+      "romanLines": [
+        "Lad Lilan Jiyan Kaya Jin Se Juda Jiare Thiyun",
+        "Kaurua Jahitaryu Ketiriyun Seva Disi Singariyun"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "नीच गनिका तारि मां तारी सतियुनि खे तो छठढे।",
+        "करम खां कृपा नियारी अगलिड़ियूं तो उकारियूं"
+      ],
+      "romanLines": [
+        "Nich Ganika Tar Maan Tari Satiyun Khe To Chhade",
+        "Karam Khaan Kripa Niyari Agliriyun To Ukariyun"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ तो केई ऐबनि भरियूं त अघाइयूं ।",
+        "वरनु ज़ाती नां दिसी सिक वारियूं तो संवारियूं"
+      ],
+      "romanLines": [
+        "Kahe Teun To Kei Aiban Bhariyun Ta Aghaiyun",
+        "Varan Zati Naan Disi Sik Variyun To Sanvariyun"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जेके पयूं झोलीअ से हथिड़ा दई तो तारियूं"
+    ],
+    [
+      "संगु सख्ब्युनि सां तो छिनी कुबिड़ीअ खे पंहिंजो कयो।",
+      "रीति उलिटी तो संदी हरि अबलिड़ियूं तो उबारियूं ॥"
+    ],
+    [
+      "लाद लीलां जिअं कया जिनि से जुदा जीअरे थियूं।",
+      "कउरूअ जदह्िड़ियूं केतिरियूं सेवा दिसी सींगारियूं"
+    ],
+    [
+      "नीच गनिका तारि मां तारी सतियुनि खे तो छठढे।",
+      "करम खां कृपा नियारी अगलिड़ियूं तो उकारियूं"
+    ],
+    [
+      "कहे टेऊँ तो केई ऐबनि भरियूं त अघाइयूं ।",
+      "वरनु ज़ाती नां दिसी सिक वारियूं तो संवारियूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jeke Payun Jholia Se Hathira Dai To Tariyun"
+    ],
+    [
+      "Sang Sakhyun Saan To Chhini Kubiria Khe Pahinjo Kayo",
+      "Riti Uliti To Sandi Hari Ablidyun To Ubariyun"
+    ],
+    [
+      "Lad Lilan Jiyan Kaya Jin Se Juda Jiare Thiyun",
+      "Kaurua Jahitaryu Ketiriyun Seva Disi Singariyun"
+    ],
+    [
+      "Nich Ganika Tar Maan Tari Satiyun Khe To Chhade",
+      "Karam Khaan Kripa Niyari Agliriyun To Ukariyun"
+    ],
+    [
+      "Kahe Teun To Kei Aiban Bhariyun Ta Aghaiyun",
+      "Varan Zati Naan Disi Sik Variyun To Sanvariyun"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-vihaag",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 107,
+  "bhajanNumber": 107,
+  "pageNumber": 60,
+  "pageLabel": "60",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 60",
+  "updatedAt": "2026-12-21"
+}

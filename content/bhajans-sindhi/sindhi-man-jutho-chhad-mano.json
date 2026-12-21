@@ -1,0 +1,128 @@
+{
+  "id": "sindhi-man-jutho-chhad-mano",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-jutho-chhad-mano",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "मन जूठो छदि माणो",
+  "romanTitle": "Man Jutho Chhad Mano",
+  "firstLine": "मन जूठो छदि माणो",
+  "heading": "।। रागु पहाड़ी भजनु ।। 24 ।। 469 ।।",
+  "tek": [
+    "मन जूठो छदि माणो ।",
+    "हिति कोन रहियो कोई, थियो सभ जो लादाणो"
+  ],
+  "romanTek": [
+    "Man Jutho Chhad Mano",
+    "Hit Kon Rahyo Koi, Thiyo Sab Jo Ladano"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जिनि कोट अदिया भारा । हुआ सूरिह बलवारा।",
+        "हिति कीन रहिया से भी, सड़ी अन्ति थिया छारा"
+      ],
+      "romanLines": [
+        "Jini Kot Adiyaa Bhaaraa. Huaa Surih Balvaaraa.",
+        "Hiti Kin Rahiyaa Se Bhi, Sari Anti Thiyaa Chhaaraa"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "डा",
+        "जे कलावान कामिल | हुआ आलिम ऐं आकिल। प",
+        "हिति कीन बचा से भी, थिया धरितीअ में दाख़िल"
+      ],
+      "romanLines": [
+        "Daa",
+        "Je Kalaavaan Kaamil | Huaa Aalim Ain Aakil. Pa",
+        "Hiti Kin Bachaa Se Bhi, Thiyaa Dhariti Men Daakhil"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जे सुन्दरु सूंहारा । हुआ जणग जा सींगारा ।",
+        "हिति कीन टिक्या से भी, विया कूचु करे सारा"
+      ],
+      "romanLines": [
+        "Je Sundaru Sunhaaraa. Huaa Janag Jaa Singaaraa.",
+        "Hiti Kin Tikyaa Se Bhi, Viyaa Kuchu Kare Saaraa"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जे दाता हुआ दानी । ऐं तपसी हुआ ध्यानी ।",
+        "हितां टेऊँ विया से भी, जगु जाणु सजो फ़ानी"
+      ],
+      "romanLines": [
+        "Je Daataa Huaa Daani. Ain Tapsi Huaa Dhyaani.",
+        "Hitaan Teun Viyaa Se Bhi, Jagu Jaanu Sajo Faani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मन जूठो छदि माणो ।",
+      "हिति कोन रहियो कोई, थियो सभ जो लादाणो"
+    ],
+    [
+      "जिनि कोट अदिया भारा । हुआ सूरिह बलवारा।",
+      "हिति कीन रहिया से भी, सड़ी अन्ति थिया छारा"
+    ],
+    [
+      "डा",
+      "जे कलावान कामिल | हुआ आलिम ऐं आकिल। प",
+      "हिति कीन बचा से भी, थिया धरितीअ में दाख़िल"
+    ],
+    [
+      "जे सुन्दरु सूंहारा । हुआ जणग जा सींगारा ।",
+      "हिति कीन टिक्या से भी, विया कूचु करे सारा"
+    ],
+    [
+      "जे दाता हुआ दानी । ऐं तपसी हुआ ध्यानी ।",
+      "हितां टेऊँ विया से भी, जगु जाणु सजो फ़ानी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Jutho Chhad Mano",
+      "Hit Kon Rahyo Koi, Thiyo Sab Jo Ladano"
+    ],
+    [
+      "Jini Kot Adiyaa Bhaaraa. Huaa Surih Balvaaraa.",
+      "Hiti Kin Rahiyaa Se Bhi, Sari Anti Thiyaa Chhaaraa"
+    ],
+    [
+      "Daa",
+      "Je Kalaavaan Kaamil | Huaa Aalim Ain Aakil. Pa",
+      "Hiti Kin Bachaa Se Bhi, Thiyaa Dhariti Men Daakhil"
+    ],
+    [
+      "Je Sundaru Sunhaaraa. Huaa Janag Jaa Singaaraa.",
+      "Hiti Kin Tikyaa Se Bhi, Viyaa Kuchu Kare Saaraa"
+    ],
+    [
+      "Je Daataa Huaa Daani. Ain Tapsi Huaa Dhyaani.",
+      "Hitaan Teun Viyaa Se Bhi, Jagu Jaanu Sajo Faani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 24,
+  "overallOrder": 469,
+  "bhajanNumber": 469,
+  "pageNumber": 259,
+  "pageLabel": "259",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 259",
+  "updatedAt": "2026-12-21"
+}

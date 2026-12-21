@@ -1,0 +1,140 @@
+{
+  "id": "sindhi-munhija-satgur-sai-dil-maan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-munhija-satgur-sai-dil-maan",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "मुंहिंजा सत्गुर साईं दिलि मां",
+  "romanTitle": "Munhija Satgur Sai Dil Maan",
+  "firstLine": "मुंहिंजा सत्गुर साईं दिलि मां",
+  "heading": "।। रागु जोगु भजनु ।। 8 ।। 613 ।।",
+  "tek": [
+    "मुंहिंजा सत्गुर साईं दिलि मां,",
+    "शल नांउ न तुंहिंजो विसिरे"
+  ],
+  "romanTek": [
+    "Munhija Satgur Sai Dil Maan,",
+    "Shal Nanu Na Tuhinjo Visire"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भलि तखितु मिले पातिशाही मूं, या दरि दरि मिले गदाई मूं ।",
+        "भलि मिले न हिकिड़ी पाई मूं,",
+        "तबि नांउ न तुंहिंजो विसिरे"
+      ],
+      "romanLines": [
+        "Bhal Takhit Mile Patishahi Mu, Ya Dar Dar Mile Gadai Mu",
+        "Bhal Mile Na Hikiri Pai Mu,",
+        "Tab Nanu Na Tuhinjo Visire"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भलि रहां खणी मां झंगलनि में, या मन मोहींदड़ महिलनि में।",
+        "भलि बंदि रहां जे जैलनि में,",
+        "तब नांउ न तुंहिंजो विसिरे"
+      ],
+      "romanLines": [
+        "Bhal Rahan Khani Maan Jhangalan Mein, Ya Man Mohindar Mahilan Me",
+        "Bhal Band Rahan Je Jelan Mein,",
+        "Tab Nanu Na Tuhinjo Visire"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "भलि देवनि में या दैतनि में, ऐं पशुनि परब्युनि या मनुषनि में ।",
+        "भलि वन्मां बि कठ़िड़िनि जूणिनि में,",
+        "तबि नांउ न तुंहिंजो विसिरे"
+      ],
+      "romanLines": [
+        "Bhal Devan Mein Ya Detan Mein, Ain Pashun Pakhyun Ya Manushan Mein",
+        "Bhal Vanjyan Ba Kahirin Junin Mein,",
+        "Tab Nanu Na Tuhinjo Visire"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सुणु हे सांई तूं, ही मुंहिंजो अर्जु अघाईं तूं ।",
+        "करि महिर अन्ति जे ताई तूं,",
+        "शल नांउ न तुंहिंजो विसिरे"
+      ],
+      "romanLines": [
+        "Kahe Teun Sun He Sani Tu, Hi Muhinjo Arj Aghai Tu",
+        "Kar Mahir Ant Je Tai Tu,",
+        "Shal Nanu Na Tuhinjo Visire || 4"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मुंहिंजा सत्गुर साईं दिलि मां,",
+      "शल नांउ न तुंहिंजो विसिरे"
+    ],
+    [
+      "भलि तखितु मिले पातिशाही मूं, या दरि दरि मिले गदाई मूं ।",
+      "भलि मिले न हिकिड़ी पाई मूं,",
+      "तबि नांउ न तुंहिंजो विसिरे"
+    ],
+    [
+      "भलि रहां खणी मां झंगलनि में, या मन मोहींदड़ महिलनि में।",
+      "भलि बंदि रहां जे जैलनि में,",
+      "तब नांउ न तुंहिंजो विसिरे"
+    ],
+    [
+      "भलि देवनि में या दैतनि में, ऐं पशुनि परब्युनि या मनुषनि में ।",
+      "भलि वन्मां बि कठ़िड़िनि जूणिनि में,",
+      "तबि नांउ न तुंहिंजो विसिरे"
+    ],
+    [
+      "कहे टेऊँ सुणु हे सांई तूं, ही मुंहिंजो अर्जु अघाईं तूं ।",
+      "करि महिर अन्ति जे ताई तूं,",
+      "शल नांउ न तुंहिंजो विसिरे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Munhija Satgur Sai Dil Maan,",
+      "Shal Nanu Na Tuhinjo Visire"
+    ],
+    [
+      "Bhal Takhit Mile Patishahi Mu, Ya Dar Dar Mile Gadai Mu",
+      "Bhal Mile Na Hikiri Pai Mu,",
+      "Tab Nanu Na Tuhinjo Visire"
+    ],
+    [
+      "Bhal Rahan Khani Maan Jhangalan Mein, Ya Man Mohindar Mahilan Me",
+      "Bhal Band Rahan Je Jelan Mein,",
+      "Tab Nanu Na Tuhinjo Visire"
+    ],
+    [
+      "Bhal Devan Mein Ya Detan Mein, Ain Pashun Pakhyun Ya Manushan Mein",
+      "Bhal Vanjyan Ba Kahirin Junin Mein,",
+      "Tab Nanu Na Tuhinjo Visire"
+    ],
+    [
+      "Kahe Teun Sun He Sani Tu, Hi Muhinjo Arj Aghai Tu",
+      "Kar Mahir Ant Je Tai Tu,",
+      "Shal Nanu Na Tuhinjo Visire || 4"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 8,
+  "overallOrder": 613,
+  "bhajanNumber": 613,
+  "pageNumber": 339,
+  "pageLabel": "339",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 339",
+  "updatedAt": "2026-12-21"
+}

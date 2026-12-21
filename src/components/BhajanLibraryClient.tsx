@@ -20,6 +20,12 @@ import type {
   AutocompleteSuggestion,
   SearchApiResponse,
 } from "@/lib/search-engine/types";
+import {
+  BOOK_FILTER_OPTIONS,
+  BookFilterValue,
+  HINDI_BOOK_ID,
+  isSindhiEdition,
+} from "@/lib/books";
 import BhajanCard from "./BhajanCard";
 
 interface BhajanLibraryClientProps {
@@ -54,6 +60,8 @@ export default function BhajanLibraryClient({
     const categoriesList = catParam ? catParam.split(",").filter(Boolean) : [];
     const tagParam = searchParams.get("tags");
     const tagsList = tagParam ? tagParam.split(",").filter(Boolean) : [];
+    const bookParam = (searchParams.get("book") || "all") as BookFilterValue;
+    const bookId = BOOK_FILTER_OPTIONS.some((o) => o.id === bookParam) ? bookParam : "all";
     const scriptParam = (searchParams.get("script") || "all") as FilterState["script"];
     const sortParam = (searchParams.get("sort") || "relevance") as FilterState["sortBy"];
     const pageNum = Math.max(1, Number.parseInt(searchParams.get("page") || "1", 10) || 1);
@@ -64,6 +72,7 @@ export default function BhajanLibraryClient({
       query: q,
       categories: categoriesList,
       tags: tagsList,
+      bookId,
       script: ["all", "hindi", "roman", "both"].includes(scriptParam) ? scriptParam : "all",
       sortBy: ["relevance", "title", "order"].includes(sortParam) ? sortParam : "relevance",
       page: pageNum,
@@ -115,6 +124,9 @@ export default function BhajanLibraryClient({
       if (newFilters.tags.length > 0) {
         params.set("tags", newFilters.tags.join(","));
       }
+      if (newFilters.bookId && newFilters.bookId !== "all") {
+        params.set("book", newFilters.bookId);
+      }
       if (newFilters.script !== "all") {
         params.set("script", newFilters.script);
       }
@@ -161,6 +173,9 @@ export default function BhajanLibraryClient({
         if (filters.categories.length > 0) {
           params.set("categories", filters.categories.join(","));
         }
+        if (filters.bookId && filters.bookId !== "all") {
+          params.set("book", filters.bookId);
+        }
         if (filters.tags.length > 0) {
           params.set("tags", filters.tags.join(","));
         }
@@ -195,6 +210,7 @@ export default function BhajanLibraryClient({
     filters.query,
     filters.categories,
     filters.tags,
+    filters.bookId,
     filters.script,
     filters.sortBy,
     filters.page,
@@ -216,8 +232,12 @@ export default function BhajanLibraryClient({
           filters.categories.length > 0
             ? `&categories=${encodeURIComponent(filters.categories.join(","))}`
             : "";
+        const bookParam =
+          filters.bookId && filters.bookId !== "all"
+            ? `&book=${encodeURIComponent(filters.bookId)}`
+            : "";
         const res = await fetch(
-          `/api/search/autocomplete?q=${encodeURIComponent(trimmed)}&limit=6${catParam}`,
+          `/api/search/autocomplete?q=${encodeURIComponent(trimmed)}&limit=6${catParam}${bookParam}`,
           { signal: controller.signal }
         );
         if (!res.ok) return;
@@ -234,7 +254,7 @@ export default function BhajanLibraryClient({
       clearTimeout(timer);
       controller.abort();
     };
-  }, [filters.query, filters.categories]);
+  }, [filters.query, filters.categories, filters.bookId]);
 
   const handleQueryChange = (q: string, forceNoCorrect = false) => {
     const next = { ...filters, query: q, page: 1, noCorrect: forceNoCorrect };
@@ -274,6 +294,12 @@ export default function BhajanLibraryClient({
     updateUrl(next);
   };
 
+  const handleBookChange = (bookId: BookFilterValue) => {
+    const next = { ...filters, bookId, categories: [], page: 1 };
+    setFilters(next);
+    updateUrl(next);
+  };
+
   const handleSortChange = (sortBy: FilterState["sortBy"]) => {
     const next = { ...filters, sortBy, page: 1 };
     setFilters(next);
@@ -292,6 +318,7 @@ export default function BhajanLibraryClient({
       query: "",
       categories: [],
       tags: [],
+      bookId: "all" as BookFilterValue,
       script: "all" as const,
       sortBy: "relevance" as const,
       page: 1,
@@ -322,10 +349,16 @@ export default function BhajanLibraryClient({
 
   const isFiltered =
     Boolean(filters.query) ||
+    Boolean(filters.bookId && filters.bookId !== "all") ||
     filters.categories.length > 0 ||
     filters.tags.length > 0 ||
     filters.script !== "all" ||
     filters.sortBy !== "relevance";
+
+  const sidebarCategories = useMemo(() => {
+    if (!filters.bookId || filters.bookId === "all") return categories;
+    return categories.filter((c) => (c.bookId || HINDI_BOOK_ID) === filters.bookId);
+  }, [categories, filters.bookId]);
 
   // Lookup map from initialRecords so API results render rich BhajanCard metadata seamlessly
   const recordById = useMemo(() => {
@@ -356,11 +389,15 @@ export default function BhajanLibraryClient({
         const record: SearchRecord = base || {
           id: item.id,
           slug: item.slug,
+          bookId: item.bookId,
           categoryId: item.categoryId,
           categoryName: item.categoryName,
           title: item.title,
           romanTitle: item.romanTitle,
           firstLine: item.firstLine,
+          pageNumber: item.pageNumber,
+          pageLabel: item.pageLabel,
+          bhajanNumber: item.bhajanNumber,
           alternateSpellings: [],
           tags: item.tags,
           normalizedLyricsSnippet: item.snippet,
@@ -621,14 +658,44 @@ export default function BhajanLibraryClient({
             )}
           </div>
 
+          {/* Dimension 0: Book Edition (Optional Filter — Default: All Books) */}
+          <fieldset className="space-y-2 pb-4 border-b border-stone-100">
+            <legend className="text-xs font-semibold text-stone-700 uppercase tracking-wider mb-2">
+              Book Edition
+            </legend>
+            <div className="grid grid-cols-1 gap-1.5 text-xs">
+              {BOOK_FILTER_OPTIONS.map((bookOpt) => {
+                const active = (filters.bookId || "all") === bookOpt.id;
+                return (
+                  <button
+                    key={bookOpt.id}
+                    type="button"
+                    onClick={() => handleBookChange(bookOpt.id)}
+                    className={`py-2 px-3 rounded-lg border text-left font-medium transition-colors flex items-center justify-between ${
+                      active
+                        ? "bg-amber-600 text-white border-amber-600 shadow-sm"
+                        : "bg-stone-50 text-stone-700 border-stone-200 hover:bg-stone-100"
+                    }`}
+                  >
+                    <span>{bookOpt.label}</span>
+                    <span className={`text-[10px] ${active ? "text-amber-100" : "text-stone-400"}`}>
+                      {bookOpt.hiLabel}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </fieldset>
+
           {/* Dimension 1: Categories (OR) */}
           <fieldset className="space-y-2">
             <legend className="text-xs font-semibold text-stone-700 uppercase tracking-wider mb-2">
-              Categories (OR)
+              Categories ({sidebarCategories.length})
             </legend>
-            <div className="space-y-1.5">
-              {categories.map((cat) => {
+            <div className="space-y-1.5 max-h-72 overflow-y-auto pr-1">
+              {sidebarCategories.map((cat) => {
                 const checked = filters.categories.includes(cat.id);
+                const sindhi = isSindhiEdition(cat.bookId);
                 return (
                   <label
                     key={cat.id}
@@ -638,7 +705,7 @@ export default function BhajanLibraryClient({
                         : "text-stone-700 hover:bg-stone-50 border border-transparent"
                     }`}
                   >
-                    <div className="flex items-center gap-2">
+                    <div className="flex items-center gap-2 min-w-0">
                       <input
                         type="checkbox"
                         checked={checked}
@@ -646,7 +713,7 @@ export default function BhajanLibraryClient({
                         className="sr-only"
                       />
                       <div
-                        className={`w-4 h-4 rounded flex items-center justify-center border transition-colors ${
+                        className={`w-4 h-4 shrink-0 rounded flex items-center justify-center border transition-colors ${
                           checked
                             ? "bg-amber-600 border-amber-600 text-white"
                             : "border-stone-300 bg-white"
@@ -654,10 +721,12 @@ export default function BhajanLibraryClient({
                       >
                         {checked && <Check className="w-3 h-3" />}
                       </div>
-                      <span>{cat.name}</span>
+                      <span className="truncate">{cat.name}</span>
                     </div>
-                    <span className="text-[11px] text-stone-400 font-normal">
-                      {cat.romanName}
+                    <span className="text-[10px] text-stone-400 font-normal shrink-0 ml-1">
+                      {(!filters.bookId || filters.bookId === "all") && sindhi
+                        ? "Sindhi"
+                        : cat.romanName}
                     </span>
                   </label>
                 );

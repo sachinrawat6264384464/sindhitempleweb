@@ -1,0 +1,117 @@
+{
+  "id": "sindhi-rakh-tu-munhiji-laj-o-svami",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-rakh-tu-munhiji-laj-o-svami",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "रखु तूं मुरर्हिजी लाज, ओ स्वामी",
+  "romanTitle": "Rakh Tu Munhiji Laj, O Svami",
+  "firstLine": "रखु तूं मुरर्हिजी लाज, ओ स्वामी",
+  "heading": "।। रागु जोगु भजनु ।। 10 ।। 615 ।।",
+  "tek": [
+    "रखु तूं मुरर्हिजी लाज, ओ स्वामी,",
+    "दातर दोह न दिसु तूं मुंहिंजा"
+  ],
+  "romanTek": [
+    "Rakh Tu Munhiji Laj, O Svami,",
+    "Datar Doh Na Dis Tu Munhinja"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जिनिजे बल ते माणु कयुमि थे से भी विया छदे ।",
+        "बेवसि हीणो थी मां आयुसि तुंहिंजे प्रभू तदे ।",
+        "मया कयो महराज"
+      ],
+      "romanLines": [
+        "Jinije Bal Te Man Kayum The Se Bhi Viya Chhade",
+        "Bevas Hino Thi Maan Ayus Tuhinje Prabhu Tade",
+        "Maya Kayo Mahraj"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "लालण लेखो जे कंदें तां नांहिं पुजण जी जाइ ।",
+        "दीनु दुखी ऐं ग़रीबु थी मां आयुसि तो शरिणाइ ।",
+        "आइहियो ऱरीबनिवाज"
+      ],
+      "romanLines": [
+        "Lalan Lekho Je Kanden Taan Nanhin Pujan Ji Jai",
+        "Din Dukhi Ain Gharib Thi Maan Ayus To Sharinai",
+        "Ahiyo Raribnivaj"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ कर जोड़ि पुकारे दीन दयालू राम ।",
+        "वेरिनि जे रखु विघननि खां जिअं जपियां तुंहिंजो नामु।",
+        "पूरन करि सभु काज"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Jor Pukare Din Dayalu Ram",
+        "Verin Je Rakh Vighnan Khaan Jiyan Japiyan Tuhinjo Naam",
+        "Puran Kar Sab Kaj"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "रखु तूं मुरर्हिजी लाज, ओ स्वामी,",
+      "दातर दोह न दिसु तूं मुंहिंजा"
+    ],
+    [
+      "जिनिजे बल ते माणु कयुमि थे से भी विया छदे ।",
+      "बेवसि हीणो थी मां आयुसि तुंहिंजे प्रभू तदे ।",
+      "मया कयो महराज"
+    ],
+    [
+      "लालण लेखो जे कंदें तां नांहिं पुजण जी जाइ ।",
+      "दीनु दुखी ऐं ग़रीबु थी मां आयुसि तो शरिणाइ ।",
+      "आइहियो ऱरीबनिवाज"
+    ],
+    [
+      "कहे टेऊँ कर जोड़ि पुकारे दीन दयालू राम ।",
+      "वेरिनि जे रखु विघननि खां जिअं जपियां तुंहिंजो नामु।",
+      "पूरन करि सभु काज"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Rakh Tu Munhiji Laj, O Svami,",
+      "Datar Doh Na Dis Tu Munhinja"
+    ],
+    [
+      "Jinije Bal Te Man Kayum The Se Bhi Viya Chhade",
+      "Bevas Hino Thi Maan Ayus Tuhinje Prabhu Tade",
+      "Maya Kayo Mahraj"
+    ],
+    [
+      "Lalan Lekho Je Kanden Taan Nanhin Pujan Ji Jai",
+      "Din Dukhi Ain Gharib Thi Maan Ayus To Sharinai",
+      "Ahiyo Raribnivaj"
+    ],
+    [
+      "Kahe Teun Kar Jor Pukare Din Dayalu Ram",
+      "Verin Je Rakh Vighnan Khaan Jiyan Japiyan Tuhinjo Naam",
+      "Puran Kar Sab Kaj"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 615,
+  "bhajanNumber": 615,
+  "pageNumber": 340,
+  "pageLabel": "340",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 340",
+  "updatedAt": "2026-12-21"
+}

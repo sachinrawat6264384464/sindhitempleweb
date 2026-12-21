@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-man-jo-moh-mitayo-gurua-khaan-gyaan-bathi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-jo-moh-mitayo-gurua-khaan-gyaan-bathi",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "मन जो मोह मिटायो, गुरूअ खां ज्ञानु वठी",
+  "romanTitle": "Man Jo Moh Mitayo, Gurua Khaan Gyaan Bathi",
+  "firstLine": "मन जो मोह मिटायो, गुरूअ खां ज्ञानु वठी",
+  "heading": "।। रागु भैरवी भजनु ।। 66 ।। 211 ।।",
+  "tek": [
+    "मन जो मोह मिटायो, गुरूअ खां ज्ञानु वठी"
+  ],
+  "romanTek": [
+    "Man Jo Moh Mitayo, Gurua Khaan Gyaan Bathi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मोह जहिड़ी नां बी बीमारी, दुखी कया जंहिं सभु नर नारी,",
+        "मोह जो मरिज़ु नसायो ॥"
+      ],
+      "romanLines": [
+        "Moh Jahiri Naan Bi Bimari, Dukhi Kaya Janhin Sab Nar Nari,",
+        "Moh Jo Marij Nasayo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मोह जड़िड़ो ब्यो दुश्मनु नाहे, जन्म जन्म में थो भटिकाए,",
+        "तंहिंखां पाणु बचायो"
+      ],
+      "romanLines": [
+        "Moh Jahiro Byo Dushman Naahe, Janm Janm Mein Tho Bhatikae,",
+        "Tanhikhan Paan Bachayo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सुर नर मुनिजन मोह भुलाया, सूरवीर रणधीर रूलाया,",
+        "मोह जो पटलु हटायो"
+      ],
+      "romanLines": [
+        "Sur Nar Munijan Moh Bhulaya, Survir Randhir Rulaya,",
+        "Moh Jo Patal Hatayo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "मोह जी ऊंदहि अंधो बणाए, कहे टेऊँ सुधि बुद्धि त विज्माए,",
+        "मोह जे जड़ खे जलायो"
+      ],
+      "romanLines": [
+        "Moh Ji Udah Andho Banae, Kahe Teun Sudh Buddhi Ta Vinjaye,",
+        "Moh Je Jar Khe Jalayo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मन जो मोह मिटायो, गुरूअ खां ज्ञानु वठी"
+    ],
+    [
+      "मोह जहिड़ी नां बी बीमारी, दुखी कया जंहिं सभु नर नारी,",
+      "मोह जो मरिज़ु नसायो ॥"
+    ],
+    [
+      "मोह जड़िड़ो ब्यो दुश्मनु नाहे, जन्म जन्म में थो भटिकाए,",
+      "तंहिंखां पाणु बचायो"
+    ],
+    [
+      "सुर नर मुनिजन मोह भुलाया, सूरवीर रणधीर रूलाया,",
+      "मोह जो पटलु हटायो"
+    ],
+    [
+      "मोह जी ऊंदहि अंधो बणाए, कहे टेऊँ सुधि बुद्धि त विज्माए,",
+      "मोह जे जड़ खे जलायो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Jo Moh Mitayo, Gurua Khaan Gyaan Bathi"
+    ],
+    [
+      "Moh Jahiri Naan Bi Bimari, Dukhi Kaya Janhin Sab Nar Nari,",
+      "Moh Jo Marij Nasayo"
+    ],
+    [
+      "Moh Jahiro Byo Dushman Naahe, Janm Janm Mein Tho Bhatikae,",
+      "Tanhikhan Paan Bachayo"
+    ],
+    [
+      "Sur Nar Munijan Moh Bhulaya, Survir Randhir Rulaya,",
+      "Moh Jo Patal Hatayo"
+    ],
+    [
+      "Moh Ji Udah Andho Banae, Kahe Teun Sudh Buddhi Ta Vinjaye,",
+      "Moh Je Jar Khe Jalayo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 66,
+  "overallOrder": 211,
+  "bhajanNumber": 211,
+  "pageNumber": 119,
+  "pageLabel": "119",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 119",
+  "updatedAt": "2026-12-21"
+}

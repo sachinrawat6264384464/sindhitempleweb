@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-kar-na-musaphir-edo-mano",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kar-na-musaphir-edo-mano",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "करि न मुसाफ़िर एदो माणो",
+  "romanTitle": "Kar Na Musaphir Edo Mano",
+  "firstLine": "करि न मुसाफ़िर एदो माणो",
+  "heading": "।। रागु कोह्यारी भजनु ।। 17 ।। 370 ।।",
+  "tek": [
+    "करि न मुसाफ़िर एदो माणो,",
+    "हितिड़े कंहिंजो ना थिरि थाणो"
+  ],
+  "romanTek": [
+    "Kar Na Musaphir Edo Mano,",
+    "Hitinge Kanhijo Na Thir Thano"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रावणु ज़बिरो जोधो हुयड़ो, कालु जंहीं वसि पंहिंजे कयड़ो ।",
+        "सो बि करे वियो नेठि लादाणो"
+      ],
+      "romanLines": [
+        "Ravan Zabiro Jodho Huyro, Kaal Janhin Vas Pahinje Kayro",
+        "So Ba Kare Viyo Neth Ladano"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "उम्र हुई जिनि कलप हज़ारा, माया जा पिणि भरियल भण्डारा।",
+        "से बि हल्या विया छढे ठिकाणो"
+      ],
+      "romanLines": [
+        "Ugr Hui Jin Kalap Hazara, Maya Ja Pin Bhariyal Bhandara",
+        "Se Ba Halya Viya Chhade Thikano"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "घड़ी पलक जो ही जणु मेलो, आख़िर सभुको वेंदो अकेलो।",
+        "रहे न कोई राजा राणो"
+      ],
+      "romanLines": [
+        "Ghari Palak Jo Hi Jag Melo, Akhir Sabhuko Vedo Akelo",
+        "Rahe Na Koi Raja Rano"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कालु बली कंहिंखे न छठे थो, टेऊँ सभ खे खाकि गदे थो ।",
+        "पूरो थे जदर्हि पाणी दाणो"
+      ],
+      "romanLines": [
+        "Kaal Bali Kanhinkhe Na Chhade Tho, Teun Sab Khe Khak Gade Tho",
+        "Puro The Jadahtin Pani Dano"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जद"
+      ],
+      "romanLines": [
+        "Jad"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करि न मुसाफ़िर एदो माणो,",
+      "हितिड़े कंहिंजो ना थिरि थाणो"
+    ],
+    [
+      "रावणु ज़बिरो जोधो हुयड़ो, कालु जंहीं वसि पंहिंजे कयड़ो ।",
+      "सो बि करे वियो नेठि लादाणो"
+    ],
+    [
+      "उम्र हुई जिनि कलप हज़ारा, माया जा पिणि भरियल भण्डारा।",
+      "से बि हल्या विया छढे ठिकाणो"
+    ],
+    [
+      "घड़ी पलक जो ही जणु मेलो, आख़िर सभुको वेंदो अकेलो।",
+      "रहे न कोई राजा राणो"
+    ],
+    [
+      "कालु बली कंहिंखे न छठे थो, टेऊँ सभ खे खाकि गदे थो ।",
+      "पूरो थे जदर्हि पाणी दाणो"
+    ],
+    [
+      "जद"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kar Na Musaphir Edo Mano,",
+      "Hitinge Kanhijo Na Thir Thano"
+    ],
+    [
+      "Ravan Zabiro Jodho Huyro, Kaal Janhin Vas Pahinje Kayro",
+      "So Ba Kare Viyo Neth Ladano"
+    ],
+    [
+      "Ugr Hui Jin Kalap Hazara, Maya Ja Pin Bhariyal Bhandara",
+      "Se Ba Halya Viya Chhade Thikano"
+    ],
+    [
+      "Ghari Palak Jo Hi Jag Melo, Akhir Sabhuko Vedo Akelo",
+      "Rahe Na Koi Raja Rano"
+    ],
+    [
+      "Kaal Bali Kanhinkhe Na Chhade Tho, Teun Sab Khe Khak Gade Tho",
+      "Puro The Jadahtin Pani Dano"
+    ],
+    [
+      "Jad"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 17,
+  "overallOrder": 370,
+  "bhajanNumber": 370,
+  "pageNumber": 206,
+  "pageLabel": "206",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 206",
+  "updatedAt": "2026-12-21"
+}

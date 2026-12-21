@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-satgur-de-dan-munkhe-pahinje-tu-naam-jo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-de-dan-munkhe-pahinje-tu-naam-jo",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "सत्युर दे दानु मूंखे पंहिंजे तूं नाम जो",
+  "romanTitle": "Satgur De Dan Munkhe Pahinje Tu Naam Jo",
+  "firstLine": "सत्युर दे दानु मूंखे पंहिंजे तूं नाम जो",
+  "heading": "।। रागु आसा भजनु ।। 11 ।। 43 ।।",
+  "tek": [
+    "सत्युर दे दानु मूंखे पंहिंजे तूं नाम जो"
+  ],
+  "romanTek": [
+    "Satgur De Dan Munkhe Pahinje Tu Naam Jo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "तन में ना हरिज़ु रहे को, मन में ना मरिज़ु रहे को।",
+        "सिर ते ना करिज़ु रहे को, दसु दे आराम जो"
+      ],
+      "romanLines": [
+        "Tan Mein Na Hariz Rahe Ko, Man Mein Na Marij Rahe Ko",
+        "Sir Te Na Karij Rahe Ko, Das De Aram Jo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दुरिमति खे नासु कयां मां, गुरमति में वासु कयां मां।",
+        "स्वासनि सां रोज़ु कयां मां, सुमरनु सुखधाम जो"
+      ],
+      "romanLines": [
+        "Durimti Khe Nas Kayan Maan, Gurmat Mein Vas Kayan Maan",
+        "Svasan Saan Roj Kayan Maan, Sumran Sukhdham Jo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संतनि जो संगु दे मूं, राम संदो रंगु दे मूं । त",
+        "मन में उमंगु दे मूं, दर्शनु थिए राम जो"
+      ],
+      "romanLines": [
+        "Santan Jo Sang De Mu, Ram Sando Rang De Mu",
+        "Man Mein Umang De Mu, Darshan Thiye Ram Jo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेडँ: ध्यानु दे मूं, आतम जो ज्ञानु दे मूं ।",
+        "विवेकु विज्ञानु दे मूं, निर्भय निज जाम जो"
+      ],
+      "romanLines": [
+        "Kahe Teun Dhyan De Mu, Aatam Jo Gyaan De Mu",
+        "Vivek Vigyan De Mu, Nirbhay Nij Gam Jo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्युर दे दानु मूंखे पंहिंजे तूं नाम जो"
+    ],
+    [
+      "तन में ना हरिज़ु रहे को, मन में ना मरिज़ु रहे को।",
+      "सिर ते ना करिज़ु रहे को, दसु दे आराम जो"
+    ],
+    [
+      "दुरिमति खे नासु कयां मां, गुरमति में वासु कयां मां।",
+      "स्वासनि सां रोज़ु कयां मां, सुमरनु सुखधाम जो"
+    ],
+    [
+      "संतनि जो संगु दे मूं, राम संदो रंगु दे मूं । त",
+      "मन में उमंगु दे मूं, दर्शनु थिए राम जो"
+    ],
+    [
+      "कहे टेडँ: ध्यानु दे मूं, आतम जो ज्ञानु दे मूं ।",
+      "विवेकु विज्ञानु दे मूं, निर्भय निज जाम जो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur De Dan Munkhe Pahinje Tu Naam Jo"
+    ],
+    [
+      "Tan Mein Na Hariz Rahe Ko, Man Mein Na Marij Rahe Ko",
+      "Sir Te Na Karij Rahe Ko, Das De Aram Jo"
+    ],
+    [
+      "Durimti Khe Nas Kayan Maan, Gurmat Mein Vas Kayan Maan",
+      "Svasan Saan Roj Kayan Maan, Sumran Sukhdham Jo"
+    ],
+    [
+      "Santan Jo Sang De Mu, Ram Sando Rang De Mu",
+      "Man Mein Umang De Mu, Darshan Thiye Ram Jo"
+    ],
+    [
+      "Kahe Teun Dhyan De Mu, Aatam Jo Gyaan De Mu",
+      "Vivek Vigyan De Mu, Nirbhay Nij Gam Jo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 11,
+  "overallOrder": 43,
+  "bhajanNumber": 43,
+  "pageNumber": 23,
+  "pageLabel": "23",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 23",
+  "updatedAt": "2026-12-21"
+}

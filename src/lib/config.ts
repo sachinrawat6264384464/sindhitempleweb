@@ -1,9 +1,9 @@
 export const SITE_CONFIG = {
   name: "Sindhi Bhajan Lyrics",
   shortName: "Sindhi Bhajans",
-  tagline: "Devotional lyrics collection with Hindi & Roman script reading",
+  tagline: "Devotional lyrics collection with Hindi, Sindhi & Roman script reading",
   description:
-    "Shri Amarapur Vaani — Complete sacred devotional collection of 921 bhajans composed by Shri 1008 Sadguru Swami Teunram Ji Maharaj, arranged across 25 classical Raags with Roman transliteration.",
+    "Shri Amarapur Vaani — Complete sacred devotional collection of 1,597 bhajans, saloks, and aartis across Hindi & Sindhi editions composed by Shri 1008 Sadguru Swami Teunram Ji Maharaj, with Hinglish (Roman) transliteration.",
   // Production canonical base URL configurable via environment variable:
   siteUrl: (process.env.NEXT_PUBLIC_SITE_URL || "https://sindhibhajans.example.com").replace(/\/$/, ""),
   
@@ -12,7 +12,7 @@ export const SITE_CONFIG = {
 
   demoNoticeText: "Shri Amarapur Vaani — Sadguru Swami Teunram Ji Maharaj",
   editorialNotice:
-    "Authentic sacred compositions from Shri Amarapur Vaani (Prem Prakash Mandal, Jaipur) by Shri 1008 Sadguru Swami Teunram Ji Maharaj, featuring 921 bhajans across 25 classical Raags.",
+    "Authentic sacred compositions from Shri Amarapur Vaani Hindi & Sindhi Editions (Prem Prakash Mandal, Jaipur) by Shri 1008 Sadguru Swami Teunram Ji Maharaj — 1,597 bhajans, saloks, and aartis across 52 Raag sections.",
   
   contactEmail: "admin@sindhibhajans.example.com",
   socialLinks: {

@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-banda-kanhisan-virodh-na-vair-kaje",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-banda-kanhisan-virodh-na-vair-kaje",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "बन्दा कंहिंसां विरोधु न वैरु कजे",
+  "romanTitle": "Banda Kanhisan Virodh Na Vair Kaje",
+  "firstLine": "बन्दा कंहिंसां विरोधु न वैरु कजे",
+  "heading": "।। रागु तिलंगु भजनु ।। 58 ।। 339 ।।",
+  "tek": [
+    "बन्दा कंहिंसां विरोधु न वैरु कजे ।",
+    "साहिब जी सभु सूरत जाणी, कंहिंसां फन्दु न फेस कजे"
+  ],
+  "romanTek": [
+    "Banda Kanhisan Virodh Na Vair Kaje",
+    "Sahib Ji Sab Surat Jaani, Kahisan Phand Na Pher Kaje"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जीव समूरा जुल फुल आहिनि, बारा जगत जी शोभा वधाइनि।",
+        "वठिजे सुगन्धि सभु जुलनि जी,टोड़े न तिनिये ढेर कजे"
+      ],
+      "romanLines": [
+        "Jiv Samura Gul Phul Aahin, Bara Jagat Ji Shobha Vadhain",
+        "Vathije Sugandh Sab Gulan Jitore Na Tinikhe Dher Kaje"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "लखें पदारथ जगत मंजझारा, के मिठिड़ा के आहिनि खारा।",
+        "कंहिंसां नफिरत प्यारु न धारे, साक्षी बणिजी सैरू कजे"
+      ],
+      "romanLines": [
+        "Lakhe Padarath Jagat Manjhara, Ke Mithira Ke Aahin Khara",
+        "Kahisan Naphirat Pyar Na Dhare, Sakshi Baniji Ser Kaje"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "शुद्धि चेतन में भउ ना भोलो, मन संदो कुलु आहे रोलो ।",
+        "अहिड़े मन जे मारण खातरि, फ़िकिर सचे जो फैरू कजे"
+      ],
+      "romanLines": [
+        "Shuddh Chetan Mein Bhau Na Bholo, Man Sando Kul Aahe Rolo",
+        "Ahire Man Je Maran Khatar, Fikir Sache Jo Pher Kaje"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सुख दुख दींदड़ बियो को नाहे,सभु कुछ कर्मनि जे वसि आहे।",
+        "कहे टेऊँ भुल पंहिंजी जाणी, कंहिंसां गुसो न ग़ैरु कजे"
+      ],
+      "romanLines": [
+        "Sukh Dukh Dindar Biyo Ko Nahesabh Kuchh Karman Je Vas Aahe",
+        "Kahe Teun Bhul Panhiji Jaani, Kanhinsan Guso Na Shair Kaje"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बन्दा कंहिंसां विरोधु न वैरु कजे ।",
+      "साहिब जी सभु सूरत जाणी, कंहिंसां फन्दु न फेस कजे"
+    ],
+    [
+      "जीव समूरा जुल फुल आहिनि, बारा जगत जी शोभा वधाइनि।",
+      "वठिजे सुगन्धि सभु जुलनि जी,टोड़े न तिनिये ढेर कजे"
+    ],
+    [
+      "लखें पदारथ जगत मंजझारा, के मिठिड़ा के आहिनि खारा।",
+      "कंहिंसां नफिरत प्यारु न धारे, साक्षी बणिजी सैरू कजे"
+    ],
+    [
+      "शुद्धि चेतन में भउ ना भोलो, मन संदो कुलु आहे रोलो ।",
+      "अहिड़े मन जे मारण खातरि, फ़िकिर सचे जो फैरू कजे"
+    ],
+    [
+      "सुख दुख दींदड़ बियो को नाहे,सभु कुछ कर्मनि जे वसि आहे।",
+      "कहे टेऊँ भुल पंहिंजी जाणी, कंहिंसां गुसो न ग़ैरु कजे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Banda Kanhisan Virodh Na Vair Kaje",
+      "Sahib Ji Sab Surat Jaani, Kahisan Phand Na Pher Kaje"
+    ],
+    [
+      "Jiv Samura Gul Phul Aahin, Bara Jagat Ji Shobha Vadhain",
+      "Vathije Sugandh Sab Gulan Jitore Na Tinikhe Dher Kaje"
+    ],
+    [
+      "Lakhe Padarath Jagat Manjhara, Ke Mithira Ke Aahin Khara",
+      "Kahisan Naphirat Pyar Na Dhare, Sakshi Baniji Ser Kaje"
+    ],
+    [
+      "Shuddh Chetan Mein Bhau Na Bholo, Man Sando Kul Aahe Rolo",
+      "Ahire Man Je Maran Khatar, Fikir Sache Jo Pher Kaje"
+    ],
+    [
+      "Sukh Dukh Dindar Biyo Ko Nahesabh Kuchh Karman Je Vas Aahe",
+      "Kahe Teun Bhul Panhiji Jaani, Kanhinsan Guso Na Shair Kaje"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 58,
+  "overallOrder": 339,
+  "bhajanNumber": 339,
+  "pageNumber": 189,
+  "pageLabel": "189",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 189",
+  "updatedAt": "2026-12-21"
+}

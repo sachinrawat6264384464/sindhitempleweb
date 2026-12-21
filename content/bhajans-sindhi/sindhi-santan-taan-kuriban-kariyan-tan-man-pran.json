@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-santan-taan-kuriban-kariyan-tan-man-pran",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santan-taan-kuriban-kariyan-tan-man-pran",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "संतनि तां कुरिबानु, करियां तनु मनु प्रानु",
+  "romanTitle": "Santan Taan Kuriban, Kariyan Tan Man Pran",
+  "firstLine": "संतनि तां कुरिबानु, करियां तनु मनु प्रानु",
+  "heading": "।। रागु पहाड़ी भजनु ।। 52 ।। 497 ।।",
+  "tek": [
+    "संतनि तां कुरिबानु, करियां तनु मनु प्रानु"
+  ],
+  "romanTek": [
+    "Santan Taan Kuriban, Kariyan Tan Man Pran"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संतनि पंहिंजो रूपु सुव्ञातो, पूरण आतम पद खे पातो ।",
+        "निसंगु थी निर्मानु"
+      ],
+      "romanLines": [
+        "Santan Pahinjo Roop Sunjato, Puran Aatam Pad Khe Pato",
+        "Nisang Thi Nirman"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जन्म मरण खां संत न्यारा, परहित कारणि जिनि तनु धारा।",
+        "कनि सभ जो कल्यानु"
+      ],
+      "romanLines": [
+        "Janm Maran Khaan Sant Nyara, Parhit Karan Jin Tan Dhara",
+        "Kan Sab Jo Kalyan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संत प्रभूअ में भेदु न कोई, हू निर्युणु ही सर्गुणु सोई ।",
+        "आहिनि से भगिवान"
+      ],
+      "romanLines": [
+        "Sant Prabhu Mein Bhed Na Koi, Hu Nirgun Hi Sargun Soi",
+        "Aahin Se Bhagivan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "संत सचा सति राह लगाइनि, कहे टेऊँ कुलु भ्रम मिटाइनि।",
+        "आतम जो देई ज्ञानु"
+      ],
+      "romanLines": [
+        "Sant Sacha Sat Rah Lagain, Kahe Teun Kul Bhram Mitain",
+        "Aatam Jo Dei Gyaan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संतनि तां कुरिबानु, करियां तनु मनु प्रानु"
+    ],
+    [
+      "संतनि पंहिंजो रूपु सुव्ञातो, पूरण आतम पद खे पातो ।",
+      "निसंगु थी निर्मानु"
+    ],
+    [
+      "जन्म मरण खां संत न्यारा, परहित कारणि जिनि तनु धारा।",
+      "कनि सभ जो कल्यानु"
+    ],
+    [
+      "संत प्रभूअ में भेदु न कोई, हू निर्युणु ही सर्गुणु सोई ।",
+      "आहिनि से भगिवान"
+    ],
+    [
+      "संत सचा सति राह लगाइनि, कहे टेऊँ कुलु भ्रम मिटाइनि।",
+      "आतम जो देई ज्ञानु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santan Taan Kuriban, Kariyan Tan Man Pran"
+    ],
+    [
+      "Santan Pahinjo Roop Sunjato, Puran Aatam Pad Khe Pato",
+      "Nisang Thi Nirman"
+    ],
+    [
+      "Janm Maran Khaan Sant Nyara, Parhit Karan Jin Tan Dhara",
+      "Kan Sab Jo Kalyan"
+    ],
+    [
+      "Sant Prabhu Mein Bhed Na Koi, Hu Nirgun Hi Sargun Soi",
+      "Aahin Se Bhagivan"
+    ],
+    [
+      "Sant Sacha Sat Rah Lagain, Kahe Teun Kul Bhram Mitain",
+      "Aatam Jo Dei Gyaan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 52,
+  "overallOrder": 497,
+  "bhajanNumber": 497,
+  "pageNumber": 275,
+  "pageLabel": "275",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 275",
+  "updatedAt": "2026-12-21"
+}

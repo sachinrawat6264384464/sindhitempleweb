@@ -1,0 +1,158 @@
+{
+  "id": "sindhi-uthi-uthi-ram-jap-gobind-jo-naam-jap",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-uthi-uthi-ram-jap-gobind-jo-naam-jap",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "उथी उथी रामु जपि, गोबिन्द जो नामु जपि",
+  "romanTitle": "Uthi Uthi Ram Jap, Gobind Jo Naam Jap",
+  "firstLine": "उथी उथी रामु जपि, गोबिन्द जो नामु जपि",
+  "heading": "।। रागु पहाड़ी भजनु ।। 56 ।। 501 ।।",
+  "tek": [
+    "उथी उथी रामु जपि, गोबिन्द जो नामु जपि ।",
+    "वेल न विज्माइ तूं, वेल न विज्माइ तूं"
+  ],
+  "romanTek": [
+    "Uthi Uthi Ram Jap, Gobind Jo Naam Jap",
+    "Vel Na Vinjyai Tu, Vel Na Vinjai Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "प्रातकाल जाय करि, मन खे सुजारु करि ।",
+        "आलस खे त्यागु करि, राम पद रारु करि ।",
+        "जग खां वैरागु करि, ऊँचो पंहिंजो भारु करि।",
+        "गुर खे मनाइ तूं"
+      ],
+      "romanLines": [
+        "Pratkal Jag Kar, Man Khe Sujag Kar",
+        "Alas Khe Tyag Kar, Ram Pad Raag Kar",
+        "Jag Khaan Vairag Kar, Uncho Pahinjo Bhag Kar",
+        "Gur Khe Manai Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "गंगा इस्नानु करि, दौलत मां दानु करि ।",
+        "आए सनमानु करि, दूरि अभिमानु करि ।",
+        "यादि भयिवानु करि, पहिंजो कल्यानु करि ।",
+        "कूड़ न कमाइ तूं"
+      ],
+      "romanLines": [
+        "Ganga Isnan Kar, Dolat Maan Dan Kar",
+        "Ae Sanman Kar, Door Abhiman Kar",
+        "Yad Bhagwan Kar, Pahijo Kalyan Kar",
+        "Kur Na Kamai Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जगतु जंजालु थई, जूठो धनु मालु थई ।",
+        "बीठो सिरि कालु थई, तंहिंजो न ख्यालु थई।",
+        "ईश्वरु अकालु थई, दीननि दयालु थई ।",
+        "तंहिंखे न भुलाइ तूं"
+      ],
+      "romanLines": [
+        "Jagat Janjaal Thai, Jutho Dhan Mal Thai",
+        "Bitho Sir Kaal Thai, Tanhijo Na Khyal Thai",
+        "Ishwar Akaal Thai, Dinan Dayal Thai",
+        "Tanhinkhe Na Bhulai Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "डक",
+        "संतनि जो संगु करि, प्रभूअ जो ध्यानु धरि ।",
+        "गुणनि सां हृदो भरि, मन जी तूं मैलु हरि ।",
+        "कहे टेऊँ गुर दरि, राम नाम खे सुमरि ।",
+        "परमु पदु पाइ तूं"
+      ],
+      "romanLines": [
+        "Dak Jo Sag Kar, Prabhu Jo Dhyan Dhar",
+        "Gunan Saan Hrido Bhar, Man Ji Tu Mel Hari",
+        "Kahe Teun Gur Dar, Ram Naam Khe Sumar",
+        "Param Pad Paai Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "उथी उथी रामु जपि, गोबिन्द जो नामु जपि ।",
+      "वेल न विज्माइ तूं, वेल न विज्माइ तूं"
+    ],
+    [
+      "प्रातकाल जाय करि, मन खे सुजारु करि ।",
+      "आलस खे त्यागु करि, राम पद रारु करि ।",
+      "जग खां वैरागु करि, ऊँचो पंहिंजो भारु करि।",
+      "गुर खे मनाइ तूं"
+    ],
+    [
+      "गंगा इस्नानु करि, दौलत मां दानु करि ।",
+      "आए सनमानु करि, दूरि अभिमानु करि ।",
+      "यादि भयिवानु करि, पहिंजो कल्यानु करि ।",
+      "कूड़ न कमाइ तूं"
+    ],
+    [
+      "जगतु जंजालु थई, जूठो धनु मालु थई ।",
+      "बीठो सिरि कालु थई, तंहिंजो न ख्यालु थई।",
+      "ईश्वरु अकालु थई, दीननि दयालु थई ।",
+      "तंहिंखे न भुलाइ तूं"
+    ],
+    [
+      "डक",
+      "संतनि जो संगु करि, प्रभूअ जो ध्यानु धरि ।",
+      "गुणनि सां हृदो भरि, मन जी तूं मैलु हरि ।",
+      "कहे टेऊँ गुर दरि, राम नाम खे सुमरि ।",
+      "परमु पदु पाइ तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Uthi Uthi Ram Jap, Gobind Jo Naam Jap",
+      "Vel Na Vinjyai Tu, Vel Na Vinjai Tu"
+    ],
+    [
+      "Pratkal Jag Kar, Man Khe Sujag Kar",
+      "Alas Khe Tyag Kar, Ram Pad Raag Kar",
+      "Jag Khaan Vairag Kar, Uncho Pahinjo Bhag Kar",
+      "Gur Khe Manai Tu"
+    ],
+    [
+      "Ganga Isnan Kar, Dolat Maan Dan Kar",
+      "Ae Sanman Kar, Door Abhiman Kar",
+      "Yad Bhagwan Kar, Pahijo Kalyan Kar",
+      "Kur Na Kamai Tu"
+    ],
+    [
+      "Jagat Janjaal Thai, Jutho Dhan Mal Thai",
+      "Bitho Sir Kaal Thai, Tanhijo Na Khyal Thai",
+      "Ishwar Akaal Thai, Dinan Dayal Thai",
+      "Tanhinkhe Na Bhulai Tu"
+    ],
+    [
+      "Dak Jo Sag Kar, Prabhu Jo Dhyan Dhar",
+      "Gunan Saan Hrido Bhar, Man Ji Tu Mel Hari",
+      "Kahe Teun Gur Dar, Ram Naam Khe Sumar",
+      "Param Pad Paai Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 56,
+  "overallOrder": 501,
+  "bhajanNumber": 501,
+  "pageNumber": 277,
+  "pageLabel": "277",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 277",
+  "updatedAt": "2026-12-21"
+}

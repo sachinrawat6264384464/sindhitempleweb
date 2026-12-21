@@ -1,0 +1,143 @@
+{
+  "id": "sindhi-piyo-pur-pal-pal-pachae-vairagi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-piyo-pur-pal-pal-pachae-vairagi",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "पियो पूर पति पति पचाए वैराणी",
+  "romanTitle": "Piyo Pur Pal Pal Pachae Vairagi",
+  "firstLine": "पियो पूर पति पति पचाए वैराणी",
+  "heading": "।। रागु जोगु भजनु ।। 46 ।। 651 ।।",
+  "tek": [
+    "पियो पूर पति पति पचाए वैराणी ।",
+    "लगल लिंव न बे खे लखाए वैराणी"
+  ],
+  "romanTek": [
+    "Piyo Pur Pal Pal Pachae Vairagi",
+    "Lagal Liv Na Be Khe Lakhae Vairagi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "झंगलु झरु जबलु थो वसाए वैराणी।",
+        "पुछी पार पिरजा लीलाए वैराणी"
+      ],
+      "romanLines": [
+        "Jhangal Jhar Jabal Tho Vasae Vairagi",
+        "Puchhi Par Pirja Lilae Vairagi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अंदरि दर्द दूंढों दुखाए वैराणी ।",
+        "अख्युनि आबु हर हर वहाए वैराणी"
+      ],
+      "romanLines": [
+        "Andar Dard Dunhon Dukhae Vairagi",
+        "Akhyun Ab Har Har Vahae Vairagi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दुखनि में न मन खे दुलाए वैराणी ।",
+        "ततीजअ ऐं थधीअ में थो काहे वैराजी"
+      ],
+      "romanLines": [
+        "Dukhan Mein Na Man Khe Dulae Vairagi",
+        "Tatia Ain Thadhia Mein Tho Kahe Vairagi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "णिला घांघो गल में थो पाए वैराणी।",
+        "जोटे जंगि मन खे जणाए वैराणी"
+      ],
+      "romanLines": [
+        "Nilaa Ghangho Gal Mein Tho Paaye Vairagi",
+        "Jote Jag Man Khe Jaghae Vairagi"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहे टेऊँ थोरो जाल्हाए वैराणी ।",
+        "अन्दरि हूंग हक जी हलाए वैराणी"
+      ],
+      "romanLines": [
+        "Kahe Teun Thoro Galhae Vairagi",
+        "Andar Hung Hak Ji Halae Vairagi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पियो पूर पति पति पचाए वैराणी ।",
+      "लगल लिंव न बे खे लखाए वैराणी"
+    ],
+    [
+      "झंगलु झरु जबलु थो वसाए वैराणी।",
+      "पुछी पार पिरजा लीलाए वैराणी"
+    ],
+    [
+      "अंदरि दर्द दूंढों दुखाए वैराणी ।",
+      "अख्युनि आबु हर हर वहाए वैराणी"
+    ],
+    [
+      "दुखनि में न मन खे दुलाए वैराणी ।",
+      "ततीजअ ऐं थधीअ में थो काहे वैराजी"
+    ],
+    [
+      "णिला घांघो गल में थो पाए वैराणी।",
+      "जोटे जंगि मन खे जणाए वैराणी"
+    ],
+    [
+      "कहे टेऊँ थोरो जाल्हाए वैराणी ।",
+      "अन्दरि हूंग हक जी हलाए वैराणी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Piyo Pur Pal Pal Pachae Vairagi",
+      "Lagal Liv Na Be Khe Lakhae Vairagi"
+    ],
+    [
+      "Jhangal Jhar Jabal Tho Vasae Vairagi",
+      "Puchhi Par Pirja Lilae Vairagi"
+    ],
+    [
+      "Andar Dard Dunhon Dukhae Vairagi",
+      "Akhyun Ab Har Har Vahae Vairagi"
+    ],
+    [
+      "Dukhan Mein Na Man Khe Dulae Vairagi",
+      "Tatia Ain Thadhia Mein Tho Kahe Vairagi"
+    ],
+    [
+      "Nilaa Ghangho Gal Mein Tho Paaye Vairagi",
+      "Jote Jag Man Khe Jaghae Vairagi"
+    ],
+    [
+      "Kahe Teun Thoro Galhae Vairagi",
+      "Andar Hung Hak Ji Halae Vairagi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 46,
+  "overallOrder": 651,
+  "bhajanNumber": 651,
+  "pageNumber": 361,
+  "pageLabel": "361",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 361",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "sindhi-mahibat-je-medan-andar-tu-purijhi-paaij-per-ada",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-mahibat-je-medan-andar-tu-purijhi-paaij-per-ada",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "महिबत जे मेदान अंदरि तूं, पुरिझी पाइजि पेरू अदा",
+  "romanTitle": "Mahibat Je Medan Andar Tu, Purijhi Paaij Per Ada",
+  "firstLine": "महिबत जे मेदान अंदरि तूं, पुरिझी पाइजि पेरू अदा",
+  "heading": "।। रागु तिलंगु भजनु ।। 36 ।। 317 ।।",
+  "tek": [
+    "महिबत जे मेदान अंदरि तूं, पुरिझी पाइजि पेरू अदा"
+  ],
+  "romanTek": [
+    "Mahibat Je Medan Andar Tu, Purijhi Paaij Per Ada"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हरिदमु हलु तूं वाट हेठाहीं, मतां सदाई सेरू अदा ॥"
+      ],
+      "romanLines": [
+        "Hardam Hal Tu Vat Hethahin, Matan Sadhai Ser Ada"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मुअलनि जे मजिलस में वेही, मनु मारे करि ढेरु अदा"
+      ],
+      "romanLines": [
+        "Mualan Je Majilas Mein Vehi, Man Mare Kar Dher Ada"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "इश्क अदीअ ते कामिल कुसिजी, थीउ तूं मड़िदु दिलेरा अदा"
+      ],
+      "romanLines": [
+        "Ishq Adia Te Kamil Kusiji, Thiu Tu Marid Diler Ada"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सिर गुर खे दे तूं, बणिजी सूरिद्यु शेर अदा 4"
+      ],
+      "romanLines": [
+        "Kahe Teun Sir Gur Khe De Tu, Baniji Surihy Sher Ada"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "महिबत जे मेदान अंदरि तूं, पुरिझी पाइजि पेरू अदा"
+    ],
+    [
+      "हरिदमु हलु तूं वाट हेठाहीं, मतां सदाई सेरू अदा ॥"
+    ],
+    [
+      "मुअलनि जे मजिलस में वेही, मनु मारे करि ढेरु अदा"
+    ],
+    [
+      "इश्क अदीअ ते कामिल कुसिजी, थीउ तूं मड़िदु दिलेरा अदा"
+    ],
+    [
+      "कहे टेऊँ सिर गुर खे दे तूं, बणिजी सूरिद्यु शेर अदा 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Mahibat Je Medan Andar Tu, Purijhi Paaij Per Ada"
+    ],
+    [
+      "Hardam Hal Tu Vat Hethahin, Matan Sadhai Ser Ada"
+    ],
+    [
+      "Mualan Je Majilas Mein Vehi, Man Mare Kar Dher Ada"
+    ],
+    [
+      "Ishq Adia Te Kamil Kusiji, Thiu Tu Marid Diler Ada"
+    ],
+    [
+      "Kahe Teun Sir Gur Khe De Tu, Baniji Surihy Sher Ada"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 36,
+  "overallOrder": 317,
+  "bhajanNumber": 317,
+  "pageNumber": 178,
+  "pageLabel": "178",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 178",
+  "updatedAt": "2026-12-21"
+}

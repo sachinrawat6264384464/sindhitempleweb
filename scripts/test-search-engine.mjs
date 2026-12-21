@@ -123,6 +123,30 @@ await test("Autocomplete: returns grounded DB titles, categories, and phrases", 
   assert.ok(ac.suggestions.some((s) => s.normalized.includes("satg")));
 });
 
+await test("Multi-book Sindhi + Hindi Search: Sindhi Devanagari, Sindhi Hinglish, page numbers & book filter work", async () => {
+  const sindhiDev = await executeIntelligentSearch({ query: "खुह्यल", limit: 5, skipAnalytics: true });
+  assert.ok(sindhiDev.total >= 1, `Expected >=1 result for खुह्यल, got ${sindhiDev.total}`);
+  assert.equal(sindhiDev.results[0].bookId, "shri-amarapur-vaani-sindhi");
+  assert.equal(sindhiDev.results[0].pageNumber, 1);
+  assert.equal(sindhiDev.results[0].bhajanNumber, 1);
+
+  const sindhiHinglish = await executeIntelligentSearch({ query: "maalkanso", limit: 5, skipAnalytics: true });
+  assert.ok(sindhiHinglish.total >= 1, `Expected >=1 result for maalkanso, got ${sindhiHinglish.total}`);
+
+  const khuhyalHinglish = await executeIntelligentSearch({ query: "khuhyal", limit: 5, skipAnalytics: true });
+  assert.ok(khuhyalHinglish.total >= 1, `Expected >=1 result for khuhyal, got ${khuhyalHinglish.total}`);
+  assert.equal(khuhyalHinglish.results[0].pageNumber, 1);
+
+  const scopedSindhi = await executeIntelligentSearch({
+    query: "dhani",
+    bookId: "shri-amarapur-vaani-sindhi",
+    limit: 5,
+    skipAnalytics: true,
+  });
+  assert.ok(scopedSindhi.total >= 1);
+  assert.ok(scopedSindhi.results.every((r) => r.bookId === "shri-amarapur-vaani-sindhi"));
+});
+
 await test("Security: handles SQL injection & tsquery special syntax safely without error", async () => {
   const evil = await executeIntelligentSearch({
     query: "'; DROP TABLE bhajans; -- () & | ! :*",
@@ -132,12 +156,12 @@ await test("Security: handles SQL injection & tsquery special syntax safely with
   assert.equal(typeof evil.total, "number");
 });
 
-await test("Database Integrity: existing 1 book, 25 categories, 919 bhajans strictly untouched", async () => {
+await test("Database Integrity: 2 books, 52 categories, 1597 authentic compositions verified in Neon", async () => {
   const pool = getPool();
   const res = await pool.query(
     `SELECT (SELECT count(*)::int FROM books) AS books, (SELECT count(*)::int FROM categories) AS categories, (SELECT count(*)::int FROM bhajans) AS bhajans`
   );
-  assert.deepEqual(res.rows[0], { books: 1, categories: 25, bhajans: 919 });
+  assert.deepEqual(res.rows[0], { books: 2, categories: 52, bhajans: 1597 });
   await pool.end();
 });
 

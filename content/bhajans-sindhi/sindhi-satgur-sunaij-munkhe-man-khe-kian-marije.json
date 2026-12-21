@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-satgur-sunaij-munkhe-man-khe-kian-marije",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-sunaij-munkhe-man-khe-kian-marije",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "सत्गुर सुणाइजि मूंखे, मन खे किअं मारिजे",
+  "romanTitle": "Satgur Sunaij Munkhe, Man Khe Kian Marije",
+  "firstLine": "सत्गुर सुणाइजि मूंखे, मन खे किअं मारिजे",
+  "heading": "।। रागु पीलो भजनु ।। 4 ।। 564 ।।",
+  "tek": [
+    "सत्गुर सुणाइजि मूंखे, मन खे किअं मारिजे ।",
+    "गुर जो उपदेशु धारे, मन खरे संघारिजे"
+  ],
+  "romanTek": [
+    "Satgur Sunaij Munkhe, Man Khe Kian Marije",
+    "Gur Jo Updesh Dhare, Man Khe Sangharije"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मन जो स्वरूपु कडिड़ो, फुरिणो आहि रूपु तंहिंजो।",
+        "जज़तर खां कीअं छुटिजे, विराग खे धारिजे ॥"
+      ],
+      "romanLines": [
+        "Man Jo Svarup Kahiro, Phurino Aahi Roop Tanhijo",
+        "Jagtar Khaan Kian Chhutije, Virag Khe Dharije"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "आहियां मां केरू स्वामी, साक्षी स्वरूपु तुंहिंजो ।",
+        "तंहिंखे मां कीअं जाणां, वचनु वीचारिजे"
+      ],
+      "romanLines": [
+        "Aahiyan Maan Ker Svami, Sakshi Svarup Tuhinjo",
+        "Tanhinkhe Maan Kian Janan, Vachan Vicharije"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ज्ञान जो रूपु कडिड़ो, जाणिजि मां ब्रह्मु आहियां ।",
+        "निश्चो थे कीअं अहिड़ो, सन्सनि खे टारिजे"
+      ],
+      "romanLines": [
+        "Gyaan Jo Roop Kahiro, Janij Maan Brahm Aahiyan",
+        "Nishcho The Kian Ahiro, Sansan Khe Tarije"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सन्सनि खे जिनि आ साड़ियो, महिमा सुणाइ तिनिजी ।",
+        "टेऊँ बेअन्तु महिमा, चई छा उचारिजे"
+      ],
+      "romanLines": [
+        "Sansan Khe Jin Aa Sariyo, Mahima Sunai Tiniji",
+        "Teun Beant Mahima, Chai Chha Ucharije"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्गुर सुणाइजि मूंखे, मन खे किअं मारिजे ।",
+      "गुर जो उपदेशु धारे, मन खरे संघारिजे"
+    ],
+    [
+      "मन जो स्वरूपु कडिड़ो, फुरिणो आहि रूपु तंहिंजो।",
+      "जज़तर खां कीअं छुटिजे, विराग खे धारिजे ॥"
+    ],
+    [
+      "आहियां मां केरू स्वामी, साक्षी स्वरूपु तुंहिंजो ।",
+      "तंहिंखे मां कीअं जाणां, वचनु वीचारिजे"
+    ],
+    [
+      "ज्ञान जो रूपु कडिड़ो, जाणिजि मां ब्रह्मु आहियां ।",
+      "निश्चो थे कीअं अहिड़ो, सन्सनि खे टारिजे"
+    ],
+    [
+      "सन्सनि खे जिनि आ साड़ियो, महिमा सुणाइ तिनिजी ।",
+      "टेऊँ बेअन्तु महिमा, चई छा उचारिजे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Sunaij Munkhe, Man Khe Kian Marije",
+      "Gur Jo Updesh Dhare, Man Khe Sangharije"
+    ],
+    [
+      "Man Jo Svarup Kahiro, Phurino Aahi Roop Tanhijo",
+      "Jagtar Khaan Kian Chhutije, Virag Khe Dharije"
+    ],
+    [
+      "Aahiyan Maan Ker Svami, Sakshi Svarup Tuhinjo",
+      "Tanhinkhe Maan Kian Janan, Vachan Vicharije"
+    ],
+    [
+      "Gyaan Jo Roop Kahiro, Janij Maan Brahm Aahiyan",
+      "Nishcho The Kian Ahiro, Sansan Khe Tarije"
+    ],
+    [
+      "Sansan Khe Jin Aa Sariyo, Mahima Sunai Tiniji",
+      "Teun Beant Mahima, Chai Chha Ucharije"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 564,
+  "bhajanNumber": 564,
+  "pageNumber": 311,
+  "pageLabel": "311",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 311",
+  "updatedAt": "2026-12-21"
+}

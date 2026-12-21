@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-he-man-om-jo-kar-tu-jap",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-he-man-om-jo-kar-tu-jap",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "हे मन ओम जो करि तूं जापु",
+  "romanTitle": "He Man Om Jo Kar Tu Jap",
+  "firstLine": "हे मन ओम जो करि तूं जापु",
+  "heading": "।। रागु तिलंगु भजनु ।। 66 ।। 347 ।।",
+  "tek": [
+    "हे मन ओम जो करि तूं जापु ।",
+    "ओम नाम जे जाप जपण सा, हरि सां थ्ये मेलापु"
+  ],
+  "romanTek": [
+    "He Man Om Jo Kar Tu Jap",
+    "Om Naam Je Jap Japan Saan, Hari Saan Thye Melap"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ओम नाम जी महिमा भारी, ओम अन्दरि आ शक्ती सारी।",
+        "जंहिंजी तोर न माप"
+      ],
+      "romanLines": [
+        "Om Naam Ji Mahima Bhari, Om Andar Aa Shakti Sari",
+        "Janhiji Tor Na Map"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जाग्रत स्वप्न सुषोपति तुरिया, ओम अन्दरि थी चारों पुरिया।",
+        "सभ में समायलु आपु"
+      ],
+      "romanLines": [
+        "Jagrat Svapn Sushopat Turiya, Om Andar Thi Charon Puriya",
+        "Sab Mein Samayal Ap"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "औओमु वेद जो मन्तरू आहे, तंहिंसां सुरती छठिजि मिलाए।",
+        "मिटी वब्मनि सन्ताप"
+      ],
+      "romanLines": [
+        "Auomu Ved Jo Mantar Aahe, Tanhinsan Surti Chhadij Milae",
+        "Miti Vanjan Santap"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "उथंदे विहदे ओमु उचारिजि, कहे टेऊँ हिकु दमु न विसारिजि।",
+        "लगे न कोई पापु"
+      ],
+      "romanLines": [
+        "Uthande Vihde Om Ucharij, Kahe Teun Hik Dam Na Visarij",
+        "Lage Na Koi Paap"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डा"
+      ],
+      "romanLines": [
+        "Daa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हे मन ओम जो करि तूं जापु ।",
+      "ओम नाम जे जाप जपण सा, हरि सां थ्ये मेलापु"
+    ],
+    [
+      "ओम नाम जी महिमा भारी, ओम अन्दरि आ शक्ती सारी।",
+      "जंहिंजी तोर न माप"
+    ],
+    [
+      "जाग्रत स्वप्न सुषोपति तुरिया, ओम अन्दरि थी चारों पुरिया।",
+      "सभ में समायलु आपु"
+    ],
+    [
+      "औओमु वेद जो मन्तरू आहे, तंहिंसां सुरती छठिजि मिलाए।",
+      "मिटी वब्मनि सन्ताप"
+    ],
+    [
+      "उथंदे विहदे ओमु उचारिजि, कहे टेऊँ हिकु दमु न विसारिजि।",
+      "लगे न कोई पापु"
+    ],
+    [
+      "डा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "He Man Om Jo Kar Tu Jap",
+      "Om Naam Je Jap Japan Saan, Hari Saan Thye Melap"
+    ],
+    [
+      "Om Naam Ji Mahima Bhari, Om Andar Aa Shakti Sari",
+      "Janhiji Tor Na Map"
+    ],
+    [
+      "Jagrat Svapn Sushopat Turiya, Om Andar Thi Charon Puriya",
+      "Sab Mein Samayal Ap"
+    ],
+    [
+      "Auomu Ved Jo Mantar Aahe, Tanhinsan Surti Chhadij Milae",
+      "Miti Vanjan Santap"
+    ],
+    [
+      "Uthande Vihde Om Ucharij, Kahe Teun Hik Dam Na Visarij",
+      "Lage Na Koi Paap"
+    ],
+    [
+      "Daa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 66,
+  "overallOrder": 347,
+  "bhajanNumber": 347,
+  "pageNumber": 193,
+  "pageLabel": "193",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 193",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-sakhi-thi-tu-dis-sansar-dao-kanhimmen-rakh-na-pahinjo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sakhi-thi-tu-dis-sansar-dao-kanhimmen-rakh-na-pahinjo",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "साखी थी तूं दिसु संसारु, दाओ कंहिंमें रखु ना पंहिंजो",
+  "romanTitle": "Sakhi Thi Tu Dis Sansar, Dao Kanhimmen Rakh Na Pahinjo",
+  "firstLine": "साखी थी तूं दिसु संसारु, दाओ कंहिंमें रखु ना पंहिंजो",
+  "heading": "।। रागु जोगु भजनु ।। 64 ।। 669 ।।",
+  "tek": [
+    "साखी थी तूं दिसु संसारु, दाओ कंहिंमें रखु ना पंहिंजो"
+  ],
+  "romanTek": [
+    "Sakhi Thi Tu Dis Sansar, Dao Kanhimmen Rakh Na Pahinjo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रारु रखी करि प्यारु न कंहिंसां, द्वेषु रखी करि वेरु न कंहिंसां ।",
+        "निर्दावा थी वकतु गुज़ारि, सागरु तरंदें तदहीं सहिंजो ॥",
+        "दावावारा दादु न लहंदा, साईंअ जे दरि संकट सहंदा ।",
+        "जमपुरि में से थींदा ख़ुवारु, तरणु उन्हनि जो आहे अहिंजो"
+      ],
+      "romanLines": [
+        "Raag Rakhi Kar Pyar Na Kanhisan, Dvesh Rakhi Kar Ver Na Kanhtisan",
+        "Nirdava Thi Vakt Guzar, Sagar Tarande Tadhin Sahijo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "साखी थी सभु दिसंदो हलु तूं, अटिकु न काथे हिकिड़ो पलु तूं।",
+        "जूठो जाणिजि जग जिन्सारु, जनमु सफलु थे तदहीं तुर्हिजो"
+      ],
+      "romanLines": [
+        "Saakhi Dad Na Lahda, Saia Je Dar Sankat Sahanda",
+        "Jampur Mein Se Thinda Khuvar, Taran Unhan Jo Aahe Ahijo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "आहीं साखी थीउ बि साखी, कहे ठेऊँ इहा वेदनि बाखी ।",
+        "सुख दुख में तूं रह इकसारु, दोषु लगे ना तोखे कंहिंजो"
+      ],
+      "romanLines": [
+        "Aahin Thi Sab Disando Hal Tu, Atik Na Kathe Hikiro Pal Tu",
+        "Jutho Janij Jag Jinsar, Janam Saphal The Tdahin Tuhinjo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साखी थी तूं दिसु संसारु, दाओ कंहिंमें रखु ना पंहिंजो"
+    ],
+    [
+      "रारु रखी करि प्यारु न कंहिंसां, द्वेषु रखी करि वेरु न कंहिंसां ।",
+      "निर्दावा थी वकतु गुज़ारि, सागरु तरंदें तदहीं सहिंजो ॥",
+      "दावावारा दादु न लहंदा, साईंअ जे दरि संकट सहंदा ।",
+      "जमपुरि में से थींदा ख़ुवारु, तरणु उन्हनि जो आहे अहिंजो"
+    ],
+    [
+      "साखी थी सभु दिसंदो हलु तूं, अटिकु न काथे हिकिड़ो पलु तूं।",
+      "जूठो जाणिजि जग जिन्सारु, जनमु सफलु थे तदहीं तुर्हिजो"
+    ],
+    [
+      "आहीं साखी थीउ बि साखी, कहे ठेऊँ इहा वेदनि बाखी ।",
+      "सुख दुख में तूं रह इकसारु, दोषु लगे ना तोखे कंहिंजो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sakhi Thi Tu Dis Sansar, Dao Kanhimmen Rakh Na Pahinjo"
+    ],
+    [
+      "Raag Rakhi Kar Pyar Na Kanhisan, Dvesh Rakhi Kar Ver Na Kanhtisan",
+      "Nirdava Thi Vakt Guzar, Sagar Tarande Tadhin Sahijo"
+    ],
+    [
+      "Saakhi Dad Na Lahda, Saia Je Dar Sankat Sahanda",
+      "Jampur Mein Se Thinda Khuvar, Taran Unhan Jo Aahe Ahijo"
+    ],
+    [
+      "Aahin Thi Sab Disando Hal Tu, Atik Na Kathe Hikiro Pal Tu",
+      "Jutho Janij Jag Jinsar, Janam Saphal The Tdahin Tuhinjo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 64,
+  "overallOrder": 669,
+  "bhajanNumber": 669,
+  "pageNumber": 371,
+  "pageLabel": "371",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 371",
+  "updatedAt": "2026-12-21"
+}

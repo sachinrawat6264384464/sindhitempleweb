@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-bansari-bansari-bansari-bansari",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-bansari-bansari-bansari-bansari",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "बंसरी बंसरी बंसरी बंसरी",
+  "romanTitle": "Bansari Bansari Bansari Bansari",
+  "firstLine": "बंसरी बंसरी बंसरी बंसरी",
+  "heading": "।। रागु पीलो भजनु ।। 14 ।। 574 ।।",
+  "tek": [
+    "बंसरी बंसरी बंसरी बंसरी"
+  ],
+  "romanTek": [
+    "Bansari Bansari Bansari Bansari"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "इहा अमृत रस जी खाणी आ, इहा संतनि खे सेबाणी आ,",
+        "जंहिंजी महिमा वेद वखाणी आ"
+      ],
+      "romanLines": [
+        "Iha Amrit Ras Ji Khani Aa, Iha Santan Khe Sebani Aa,",
+        "Janhhiji Mahima Ved Vakhani Aa"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जंहिंजो रस भरियलु आवाज़ु अथी, जंहिंजे सम न बियो को साज़ु अथी।",
+        "जहिंमें गुझो रख्यलु को राज़ु अथी"
+      ],
+      "romanLines": [
+        "Janhijo Ras Bhariyal Avaj Athi, Janhije Sam Na Biyo Ko Saj Athi",
+        "Janhimmen Gujho Rakhyal Ko Raj Athi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हीअ मोहे ब्रह्मज्ञानी थी, हीअ मोहे योणी ध्यानी थी,",
+        "हीअ मोहे वीर विज्ञानी थी"
+      ],
+      "romanLines": [
+        "Hia Mohe Brahmagyani Thi, Hia Mohe Yogi Dhyani Thi,",
+        "Hia Mohe Vir Vigyani Thi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जेका मोहन मुरली वज़ाई आ, सा सत्गुर मूंखे सुणाई आ,",
+        "कहे टेऊँ मन खे भाई आ"
+      ],
+      "romanLines": [
+        "Jeka Mohan Murli Vajai Aa, Saan Satgur Munkhe Sunai Aa,",
+        "Kahe Teun Man Khe Bhai Aa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बंसरी बंसरी बंसरी बंसरी"
+    ],
+    [
+      "इहा अमृत रस जी खाणी आ, इहा संतनि खे सेबाणी आ,",
+      "जंहिंजी महिमा वेद वखाणी आ"
+    ],
+    [
+      "जंहिंजो रस भरियलु आवाज़ु अथी, जंहिंजे सम न बियो को साज़ु अथी।",
+      "जहिंमें गुझो रख्यलु को राज़ु अथी"
+    ],
+    [
+      "हीअ मोहे ब्रह्मज्ञानी थी, हीअ मोहे योणी ध्यानी थी,",
+      "हीअ मोहे वीर विज्ञानी थी"
+    ],
+    [
+      "जेका मोहन मुरली वज़ाई आ, सा सत्गुर मूंखे सुणाई आ,",
+      "कहे टेऊँ मन खे भाई आ"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Bansari Bansari Bansari Bansari"
+    ],
+    [
+      "Iha Amrit Ras Ji Khani Aa, Iha Santan Khe Sebani Aa,",
+      "Janhhiji Mahima Ved Vakhani Aa"
+    ],
+    [
+      "Janhijo Ras Bhariyal Avaj Athi, Janhije Sam Na Biyo Ko Saj Athi",
+      "Janhimmen Gujho Rakhyal Ko Raj Athi"
+    ],
+    [
+      "Hia Mohe Brahmagyani Thi, Hia Mohe Yogi Dhyani Thi,",
+      "Hia Mohe Vir Vigyani Thi"
+    ],
+    [
+      "Jeka Mohan Murli Vajai Aa, Saan Satgur Munkhe Sunai Aa,",
+      "Kahe Teun Man Khe Bhai Aa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 14,
+  "overallOrder": 574,
+  "bhajanNumber": 574,
+  "pageNumber": 316,
+  "pageLabel": "316",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 316",
+  "updatedAt": "2026-12-21"
+}

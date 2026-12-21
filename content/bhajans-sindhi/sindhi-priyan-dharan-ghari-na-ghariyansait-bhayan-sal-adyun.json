@@ -1,0 +1,104 @@
+{
+  "id": "sindhi-priyan-dharan-ghari-na-ghariyansait-bhayan-sal-adyun",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-priyan-dharan-ghari-na-ghariyansait-bhayan-sal-adyun",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "प्रियनि धारां घड़ी न घारियां,साइत भायां साल अच्यूं",
+  "romanTitle": "Priyan Dharan Ghari Na Ghariyansait Bhayan Sal Adyun",
+  "firstLine": "प्रियनि धारां घड़ी न घारियां,साइत भायां साल अच्यूं",
+  "heading": "।। रागु तिलंगु भजनु ।। 62 ।। 343 ।।",
+  "tek": [
+    "प्रियनि धारां घड़ी न घारियां,साइत भायां साल अच्यूं"
+  ],
+  "romanTek": [
+    "Priyan Dharan Ghari Na Ghariyansait Bhayan Sal Adyun"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "नेण खंयो मां रोजु निहारियां, अडणि अचनि से शाल अच्यूं"
+      ],
+      "romanLines": [
+        "Nen Khayo Maan Roj Nihariyan, Angan Achan Se Shal Adyu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पति पति मूंखे प्रियनि पसण जा,अचियो खणनि ख्याल अच्यूं"
+      ],
+      "romanLines": [
+        "Pal Pal Munkhe Priyan Pasan Jaachiyo Khanan Khyal Adyu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ईंदा नींदा नालि निमाणी, क्यासु करे कृपाल अच्यूं"
+      ],
+      "romanLines": [
+        "Ida Ninda Nal Nimani, Kyas Kare Kripal Adyu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ से कदह्ीं मिलंदा, करे भलायूं भाल अद्यूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Se Kadhin Milanda, Kare Bhalayun Bhal Adyun"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रियनि धारां घड़ी न घारियां,साइत भायां साल अच्यूं"
+    ],
+    [
+      "नेण खंयो मां रोजु निहारियां, अडणि अचनि से शाल अच्यूं"
+    ],
+    [
+      "पति पति मूंखे प्रियनि पसण जा,अचियो खणनि ख्याल अच्यूं"
+    ],
+    [
+      "ईंदा नींदा नालि निमाणी, क्यासु करे कृपाल अच्यूं"
+    ],
+    [
+      "कहे टेऊँ से कदह्ीं मिलंदा, करे भलायूं भाल अद्यूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Priyan Dharan Ghari Na Ghariyansait Bhayan Sal Adyun"
+    ],
+    [
+      "Nen Khayo Maan Roj Nihariyan, Angan Achan Se Shal Adyu"
+    ],
+    [
+      "Pal Pal Munkhe Priyan Pasan Jaachiyo Khanan Khyal Adyu"
+    ],
+    [
+      "Ida Ninda Nal Nimani, Kyas Kare Kripal Adyu"
+    ],
+    [
+      "Kahe Teun Se Kadhin Milanda, Kare Bhalayun Bhal Adyun"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 62,
+  "overallOrder": 343,
+  "bhajanNumber": 343,
+  "pageNumber": 192,
+  "pageLabel": "192",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 192",
+  "updatedAt": "2026-12-21"
+}

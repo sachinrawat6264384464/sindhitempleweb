@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-rah-dharm-mein-nij-karm-mein-bero-tuhinjo-paar-tare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-rah-dharm-mein-nij-karm-mein-bero-tuhinjo-paar-tare",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "रहु धर्म में निज कर्म में, बेड़ो तुंहिंजो पारि तरे",
+  "romanTitle": "Rah Dharm Mein Nij Karm Mein, Bero Tuhinjo Paar Tare",
+  "firstLine": "रहु धर्म में निज कर्म में, बेड़ो तुंहिंजो पारि तरे",
+  "heading": "।। रागु पहाड़ी भजनु ।। 67 ।। 512 ।।",
+  "tek": [
+    "रहु धर्म में निज कर्म में, बेड़ो तुंहिंजो पारि तरे"
+  ],
+  "romanTek": [
+    "Rah Dharm Mein Nij Karm Mein, Bero Tuhinjo Paar Tare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मालिक तोखे मनुषु कयो, जीता में निजु अंशु चयो ।",
+        "नालो तोते हसु पयो, वेदु बि तुंहिंजी सिफति करे"
+      ],
+      "romanLines": [
+        "Malik Tokhe Manush Kayo, Gita Mein Nij Ansh Chayo",
+        "Nalo Tote Hans Payo, Ved Ba Tunhiji Siphat Kare"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पापु न करि इन्सान तूं, धर्म ते हलु बुद्धिवान तूं ।",
+        "नाले जो रखु शानु तूं, पउ न सुम्हीं तूं पेट भरे"
+      ],
+      "romanLines": [
+        "Paap Na Kar Insan Tu, Dharm Te Hal Buddhivan Tu",
+        "Nale Jo Rakh Shan Tu, Pad Na Sumhin Tu Pet Bhare"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जंहिं पंहिंजो आ धरमु छदियो, नरिकनि में तंहिं अढणु अदियो।",
+        "पसुनि परब्युनि सां घुमे गदियो, हर हर जग में जमे मरे"
+      ],
+      "romanLines": [
+        "Janh Pahinjo Aa Dharam Chhadiyo, Narikan Mein Tahin Angan Adiyo",
+        "Pasun Pakhyun Saan Ghume Gadiyo, Har Har Jag Mein Jame Mare"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ इन्सानु सो, वीरू वदो विद्वानु सो ।",
+        "सन्तु गुरू जुणिवानु सो, जो नरु दिलि में धरमु धरे"
+      ],
+      "romanLines": [
+        "Kahe Teun Insaan So, Vir Vadho Vidvan So",
+        "Sant Guru Gunivan So, Jo Nar Dil Mein Dharam Dhare"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "रहु धर्म में निज कर्म में, बेड़ो तुंहिंजो पारि तरे"
+    ],
+    [
+      "मालिक तोखे मनुषु कयो, जीता में निजु अंशु चयो ।",
+      "नालो तोते हसु पयो, वेदु बि तुंहिंजी सिफति करे"
+    ],
+    [
+      "पापु न करि इन्सान तूं, धर्म ते हलु बुद्धिवान तूं ।",
+      "नाले जो रखु शानु तूं, पउ न सुम्हीं तूं पेट भरे"
+    ],
+    [
+      "जंहिं पंहिंजो आ धरमु छदियो, नरिकनि में तंहिं अढणु अदियो।",
+      "पसुनि परब्युनि सां घुमे गदियो, हर हर जग में जमे मरे"
+    ],
+    [
+      "कहे टेऊँ इन्सानु सो, वीरू वदो विद्वानु सो ।",
+      "सन्तु गुरू जुणिवानु सो, जो नरु दिलि में धरमु धरे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Rah Dharm Mein Nij Karm Mein, Bero Tuhinjo Paar Tare"
+    ],
+    [
+      "Malik Tokhe Manush Kayo, Gita Mein Nij Ansh Chayo",
+      "Nalo Tote Hans Payo, Ved Ba Tunhiji Siphat Kare"
+    ],
+    [
+      "Paap Na Kar Insan Tu, Dharm Te Hal Buddhivan Tu",
+      "Nale Jo Rakh Shan Tu, Pad Na Sumhin Tu Pet Bhare"
+    ],
+    [
+      "Janh Pahinjo Aa Dharam Chhadiyo, Narikan Mein Tahin Angan Adiyo",
+      "Pasun Pakhyun Saan Ghume Gadiyo, Har Har Jag Mein Jame Mare"
+    ],
+    [
+      "Kahe Teun Insaan So, Vir Vadho Vidvan So",
+      "Sant Guru Gunivan So, Jo Nar Dil Mein Dharam Dhare"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 67,
+  "overallOrder": 512,
+  "bhajanNumber": 512,
+  "pageNumber": 285,
+  "pageLabel": "285",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 285",
+  "updatedAt": "2026-12-21"
+}

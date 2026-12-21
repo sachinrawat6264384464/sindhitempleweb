@@ -1,0 +1,122 @@
+{
+  "id": "sindhi-suni-teun-kalab-andar-sansan-ghar-kaya",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-suni-teun-kalab-andar-sansan-ghar-kaya",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "सुणी गोड़ि सिंघ जी गिदड़ जुमु थी व्या",
+  "romanTitle": "Suni Teun Kalab Andar Sansan Ghar Kaya",
+  "firstLine": "सुणी गोड़ि सिंघ जी गिदड़ जुमु थी व्या",
+  "heading": "।। रागु भैरवी भजनु ।। 8 ।। 153 ।।",
+  "tek": [
+    "सुणी गोड़ि सिंघ जी गिदड़ जुमु थी व्या,",
+    "पसूं पख्री केतिरा करी कंबी व्या"
+  ],
+  "romanTek": [
+    "Suni Teun Kalab Andar Sansan Ghar Kaya,"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "बतियूं बरनि केतिरियूं रित्रड़नि खिवणि ज्यां,",
+        "उभिरियो भानु ओचितो छिपी नखट व्या"
+      ],
+      "romanLines": [
+        "Batiyun Barni Ketiriyun Ritrarni Khivni Jyaan,",
+        "Ubhiriyo Bhaanu Ochito Chhipi Nakhat Vyaa"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मस्तु मिटीअ खाइण में सवें सप थिया,",
+        "गजी गरूड़ आइयो छिपी सरप व्या"
+      ],
+      "romanLines": [
+        "Mastu Miti Khaain Men Saven Sap Thiyaa,",
+        "Gaji Garur Aaiyo Chhipi Sarap Vyaa"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "परवत्री सभु वलर करे पधरि घुमनि पिया,",
+        "भड़िकी बाज़ु आइयो परत्री उदी व्या"
+      ],
+      "romanLines": [
+        "Parvatri Sabhu Valar Kare Padhri Ghumni Piyaa,",
+        "Bhariki Baazu Aaiyo Paratri Udi Vyaa"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कलब अन्दरि संसनि घर कया,",
+        "आयो इश्कु ओचितो भजी भरम व्या"
+      ],
+      "romanLines": [
+        "Kahe Teun Kalab Andari Sansni Ghar Kayaa,",
+        "Aayo Ishku Ochito Bhaji Bharam Vyaa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सुणी गोड़ि सिंघ जी गिदड़ जुमु थी व्या,",
+      "पसूं पख्री केतिरा करी कंबी व्या"
+    ],
+    [
+      "बतियूं बरनि केतिरियूं रित्रड़नि खिवणि ज्यां,",
+      "उभिरियो भानु ओचितो छिपी नखट व्या"
+    ],
+    [
+      "मस्तु मिटीअ खाइण में सवें सप थिया,",
+      "गजी गरूड़ आइयो छिपी सरप व्या"
+    ],
+    [
+      "परवत्री सभु वलर करे पधरि घुमनि पिया,",
+      "भड़िकी बाज़ु आइयो परत्री उदी व्या"
+    ],
+    [
+      "कहे टेऊँ कलब अन्दरि संसनि घर कया,",
+      "आयो इश्कु ओचितो भजी भरम व्या"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Suni Teun Kalab Andar Sansan Ghar Kaya,"
+    ],
+    [
+      "Batiyun Barni Ketiriyun Ritrarni Khivni Jyaan,",
+      "Ubhiriyo Bhaanu Ochito Chhipi Nakhat Vyaa"
+    ],
+    [
+      "Mastu Miti Khaain Men Saven Sap Thiyaa,",
+      "Gaji Garur Aaiyo Chhipi Sarap Vyaa"
+    ],
+    [
+      "Parvatri Sabhu Valar Kare Padhri Ghumni Piyaa,",
+      "Bhariki Baazu Aaiyo Paratri Udi Vyaa"
+    ],
+    [
+      "Kahe Teun Kalab Andari Sansni Ghar Kayaa,",
+      "Aayo Ishku Ochito Bhaji Bharam Vyaa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 8,
+  "overallOrder": 153,
+  "bhajanNumber": 153,
+  "pageNumber": 84,
+  "pageLabel": "84",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 84",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "sindhi-aahe-aahe-hit-hariko-pyara-dam-pal-jo-mahiman",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-aahe-aahe-hit-hariko-pyara-dam-pal-jo-mahiman",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "आहे आहे हिति हरिको प्यारा दम पल जो महिमानु",
+  "romanTitle": "Aahe Aahe Hit Hariko Pyara Dam Pal Jo Mahiman",
+  "firstLine": "आहे आहे हिति हरिको प्यारा दम पल जो महिमानु",
+  "heading": "।। रागु भैरवी भजनु ।। 82 ।। 227 ।।",
+  "tek": [
+    "आहे आहे हिति हरिको प्यारा दम पल जो महिमानु"
+  ],
+  "romanTek": [
+    "Aahe Aahe Hit Hariko Pyara Dam Pal Jo Mahiman"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सैलानी थी सैरु करण लड़ सभिको आयो आहि।",
+        "मंज़िल काटे असुली घर दे नेठि हले इन्सानु"
+      ],
+      "romanLines": [
+        "Selani Thi Ser Karan Lai Sabhiko Ayo Aahi",
+        "Manzil Kate Asuli Ghar De Neth Hale Insaan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कुटम्बु कबीलो भाई बन्धू साणु हले ना को ।",
+        "माल खज़ाना समुझु सभेई सुपने जो सामानु"
+      ],
+      "romanLines": [
+        "Kutamb Kabilo Bhai Bandhu Saan Hale Na Ko",
+        "Mal Khazana Samujh Sabhei Supne Jo Saman"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जगत मुसाफिरखाने में तूं मोह न रखु कंहिंसां ।",
+        "कहे टेऊँ सत्युर जे संग में करि पंहिंजो कल्यानु"
+      ],
+      "romanLines": [
+        "Jagat Musaphirkhane Mein Tu Moh Na Rakh Kahtisa",
+        "Kahe Teun Satgur Je Sang Mein Kar Pahinjo Kalyan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आहे आहे हिति हरिको प्यारा दम पल जो महिमानु"
+    ],
+    [
+      "सैलानी थी सैरु करण लड़ सभिको आयो आहि।",
+      "मंज़िल काटे असुली घर दे नेठि हले इन्सानु"
+    ],
+    [
+      "कुटम्बु कबीलो भाई बन्धू साणु हले ना को ।",
+      "माल खज़ाना समुझु सभेई सुपने जो सामानु"
+    ],
+    [
+      "जगत मुसाफिरखाने में तूं मोह न रखु कंहिंसां ।",
+      "कहे टेऊँ सत्युर जे संग में करि पंहिंजो कल्यानु"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aahe Aahe Hit Hariko Pyara Dam Pal Jo Mahiman"
+    ],
+    [
+      "Selani Thi Ser Karan Lai Sabhiko Ayo Aahi",
+      "Manzil Kate Asuli Ghar De Neth Hale Insaan"
+    ],
+    [
+      "Kutamb Kabilo Bhai Bandhu Saan Hale Na Ko",
+      "Mal Khazana Samujh Sabhei Supne Jo Saman"
+    ],
+    [
+      "Jagat Musaphirkhane Mein Tu Moh Na Rakh Kahtisa",
+      "Kahe Teun Satgur Je Sang Mein Kar Pahinjo Kalyan"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 82,
+  "overallOrder": 227,
+  "bhajanNumber": 227,
+  "pageNumber": 127,
+  "pageLabel": "127",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 127",
+  "updatedAt": "2026-12-21"
+}

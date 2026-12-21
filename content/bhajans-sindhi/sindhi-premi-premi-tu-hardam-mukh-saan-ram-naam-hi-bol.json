@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-premi-premi-tu-hardam-mukh-saan-ram-naam-hi-bol",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-premi-premi-tu-hardam-mukh-saan-ram-naam-hi-bol",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "प्रेमी प्रेमी तूं हरिदमु मुख सां रामु नामु ही बोलि",
+  "romanTitle": "Premi Premi Tu Hardam Mukh Saan Ram Naam Hi Bol",
+  "firstLine": "प्रेमी प्रेमी तूं हरिदमु मुख सां रामु नामु ही बोलि",
+  "heading": "।। रागु भैरवी भजनु ।। 83 ।। 228 ।।",
+  "tek": [
+    "प्रेमी प्रेमी तूं हरिदमु मुख सां रामु नामु ही बोलि"
+  ],
+  "romanTek": [
+    "Premi Premi Tu Hardam Mukh Saan Ram Naam Hi Bol"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "राम भजन में मनु करि इस्थिरि व्यर्थु ना तूं दोलि ।",
+        "राम नाम जो अमृतु पी पी सिर पंहिंजे खे घोलि"
+      ],
+      "romanLines": [
+        "Ram Bhajan Mein Man Kar Isthir Vyarth Na Tu Dol",
+        "Ram Naam Jo Amrit Pi Pi Sir Pahinje Khe Ghol"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संतनि में श्री रामु रहे थो बाहिरि नां तूं फोलि ।",
+        "तन मन धन जी भेटा देई रामु नामु वठु मोलि"
+      ],
+      "romanLines": [
+        "Santan Mein Shri Ram Rahe Tho Bahir Naan Tu Phol",
+        "Tan Man Dhan Ji Bheta Dei Ram Naam Vadh Mol"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ श्रीरामु सुमरि तूं रही राम जे कोलि ।",
+        "राम बिना जण माहिं अजायो मानुषु जनमु न रोलि"
+      ],
+      "romanLines": [
+        "Kahe Teun Shriram Sumar Tu Rahi Ram Je Kol",
+        "Ram Bina Jag Mah Ajayo Manush Janam Na Rol"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रेमी प्रेमी तूं हरिदमु मुख सां रामु नामु ही बोलि"
+    ],
+    [
+      "राम भजन में मनु करि इस्थिरि व्यर्थु ना तूं दोलि ।",
+      "राम नाम जो अमृतु पी पी सिर पंहिंजे खे घोलि"
+    ],
+    [
+      "संतनि में श्री रामु रहे थो बाहिरि नां तूं फोलि ।",
+      "तन मन धन जी भेटा देई रामु नामु वठु मोलि"
+    ],
+    [
+      "कहे टेऊँ श्रीरामु सुमरि तूं रही राम जे कोलि ।",
+      "राम बिना जण माहिं अजायो मानुषु जनमु न रोलि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Premi Premi Tu Hardam Mukh Saan Ram Naam Hi Bol"
+    ],
+    [
+      "Ram Bhajan Mein Man Kar Isthir Vyarth Na Tu Dol",
+      "Ram Naam Jo Amrit Pi Pi Sir Pahinje Khe Ghol"
+    ],
+    [
+      "Santan Mein Shri Ram Rahe Tho Bahir Naan Tu Phol",
+      "Tan Man Dhan Ji Bheta Dei Ram Naam Vadh Mol"
+    ],
+    [
+      "Kahe Teun Shriram Sumar Tu Rahi Ram Je Kol",
+      "Ram Bina Jag Mah Ajayo Manush Janam Na Rol"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 83,
+  "overallOrder": 228,
+  "bhajanNumber": 228,
+  "pageNumber": 128,
+  "pageLabel": "128",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 128",
+  "updatedAt": "2026-12-21"
+}

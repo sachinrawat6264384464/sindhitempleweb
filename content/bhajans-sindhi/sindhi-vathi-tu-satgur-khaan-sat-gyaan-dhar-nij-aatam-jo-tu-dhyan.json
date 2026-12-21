@@ -1,0 +1,132 @@
+{
+  "id": "sindhi-vathi-tu-satgur-khaan-sat-gyaan-dhar-nij-aatam-jo-tu-dhyan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-vathi-tu-satgur-khaan-sat-gyaan-dhar-nij-aatam-jo-tu-dhyan",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "वठी तूं सत्गुर खां सत् ज्ञानु, धारि निज आतम जो तूं ध्यानु",
+  "romanTitle": "Vathi Tu Satgur Khaan Sat Gyaan, Dhar Nij Aatam Jo Tu Dhyan;",
+  "firstLine": "वठी तूं सत्गुर खां सत् ज्ञानु, धारि निज आतम जो तूं ध्यानु",
+  "heading": "।। रागु तिलंगु भजनु ।। 44 ।। 325 ।।",
+  "tek": [
+    "वठी तूं सत्गुर खां सत् ज्ञानु, धारि निज आतम जो तूं ध्यानु,",
+    "जंहींमां मोक्षु सचो पाई"
+  ],
+  "romanTek": [
+    "Vathi Tu Satgur Khaan Sat Gyaan, Dhar Nij Aatam Jo Tu Dhyan;",
+    "Janhimman Moksh Sacho Pai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "छदे दे माया जी तूं आस । कटे छदि मोह ममत जी फास।",
+        "सुमरि तूं स्वास स्वास भगिवानु,",
+        "सदा करि गोबिन्द जा जुण जानु ॥"
+      ],
+      "romanLines": [
+        "Chhade De Maya Ji Tu As | Kate Chhad Moh Mamat Ji Phas",
+        "Sumar Tu Swas Swas Bhagwan,",
+        "Sada Kar Gobind Ja Gun Gan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कुटम्ब जो कूड़ो आ नातो । जंहींसां नींहुं अथी लातो ।",
+        "सचो हिकु परमेश्वरू पहिचानु,",
+        "बियो थी संतनि संगु प्रधानु"
+      ],
+      "romanLines": [
+        "Kutamb Jo Kuro Aa Nato | Janhinsan Ninhun Athi Lato",
+        "Sacho Hik Parmeshvar Pahichan,",
+        "Biyo Thi Santan Sang Pradhan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ जो सत् करतारु । तंहींसां हरिदमु रखु तूं प्यारू ।",
+        "छदे तन मन धन जो अभिमानु,",
+        "करे बढ़ पहिंजो तूं कल्यानु"
+      ],
+      "romanLines": [
+        "Kahe Teun Jo Sat Kartar | Tanhinsan Hardam Rakh Tu Pyar",
+        "Chhade Tan Man Dhan Jo Abhiman,",
+        "Kare Vadh Panhhijo Tu Kalyan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "वठी तूं सत्गुर खां सत् ज्ञानु, धारि निज आतम जो तूं ध्यानु,",
+      "जंहींमां मोक्षु सचो पाई"
+    ],
+    [
+      "छदे दे माया जी तूं आस । कटे छदि मोह ममत जी फास।",
+      "सुमरि तूं स्वास स्वास भगिवानु,",
+      "सदा करि गोबिन्द जा जुण जानु ॥"
+    ],
+    [
+      "कुटम्ब जो कूड़ो आ नातो । जंहींसां नींहुं अथी लातो ।",
+      "सचो हिकु परमेश्वरू पहिचानु,",
+      "बियो थी संतनि संगु प्रधानु"
+    ],
+    [
+      "कहे टेऊँ जो सत् करतारु । तंहींसां हरिदमु रखु तूं प्यारू ।",
+      "छदे तन मन धन जो अभिमानु,",
+      "करे बढ़ पहिंजो तूं कल्यानु"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Vathi Tu Satgur Khaan Sat Gyaan, Dhar Nij Aatam Jo Tu Dhyan;",
+      "Janhimman Moksh Sacho Pai"
+    ],
+    [
+      "Chhade De Maya Ji Tu As | Kate Chhad Moh Mamat Ji Phas",
+      "Sumar Tu Swas Swas Bhagwan,",
+      "Sada Kar Gobind Ja Gun Gan"
+    ],
+    [
+      "Kutamb Jo Kuro Aa Nato | Janhinsan Ninhun Athi Lato",
+      "Sacho Hik Parmeshvar Pahichan,",
+      "Biyo Thi Santan Sang Pradhan"
+    ],
+    [
+      "Kahe Teun Jo Sat Kartar | Tanhinsan Hardam Rakh Tu Pyar",
+      "Chhade Tan Man Dhan Jo Abhiman,",
+      "Kare Vadh Panhhijo Tu Kalyan"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 44,
+  "overallOrder": 325,
+  "bhajanNumber": 325,
+  "pageNumber": 181,
+  "pageLabel": "181",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 181",
+  "updatedAt": "2026-12-21"
+}

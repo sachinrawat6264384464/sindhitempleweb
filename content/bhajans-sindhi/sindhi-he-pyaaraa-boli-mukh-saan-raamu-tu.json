@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-he-pyaaraa-boli-mukh-saan-raamu-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-he-pyaaraa-boli-mukh-saan-raamu-tu",
+  "categoryId": "sindhi-raag-tori",
+  "categoryName": "रागु तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "हे प्यारा बोलि मुख सां रामु तूं",
+  "romanTitle": "He Pyaaraa Boli Mukh Saan Raamu Tu",
+  "firstLine": "हे प्यारा बोलि मुख सां रामु तूं",
+  "heading": "।। रागु तोड़ी भजनु ।। 6 ।। 142 ।।",
+  "tek": [
+    "हे प्यारा बोलि मुख सां रामु तूं ।",
+    "राम सुमरण जो सदा करि कामु तूं"
+  ],
+  "romanTek": [
+    "He Pyaaraa Boli Mukh Saan Raamu Tu.",
+    "Raam Sumran Jo Sadaa Kari Kaamu Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "राम मूरत दिसु अख्युनि सां सुख भरी ।",
+        "मन मन्दर में धारि सुन्दर श्यामु तूं"
+      ],
+      "romanLines": [
+        "Rat Sari To Guzari Nind Mein,",
+        "Chhade Ghaflat Hari Bhajan Mein Lag Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम खे रखिवारु पंहिंजो करि सदा ।",
+        "रामु सुमरे पाइ नितु आरामु तूं"
+      ],
+      "romanLines": [
+        "Raam Je Jinisar Mein Naan Rah Bhuli,",
+        "Juth Jaani Kar Tanhinjo Tyag Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "रामु औषधि दुखनि जी संसार में ।",
+        "राम अमृत जो भरे पीउ जामु तूं"
+      ],
+      "romanLines": [
+        "Raamu Vat Te Na Veh Tu,",
+        "Kam Adi Thagan Khaan Uth Bhag Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ राम सां मनु मेलि तूं ।",
+        "रामु सुमरे पाइ मुक्ती धामु तूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Hari Japan Ji Mahil Thi,",
+        "Mili Satgur Saan Man Suhag Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हे प्यारा बोलि मुख सां रामु तूं ।",
+      "राम सुमरण जो सदा करि कामु तूं"
+    ],
+    [
+      "राम मूरत दिसु अख्युनि सां सुख भरी ।",
+      "मन मन्दर में धारि सुन्दर श्यामु तूं"
+    ],
+    [
+      "राम खे रखिवारु पंहिंजो करि सदा ।",
+      "रामु सुमरे पाइ नितु आरामु तूं"
+    ],
+    [
+      "रामु औषधि दुखनि जी संसार में ।",
+      "राम अमृत जो भरे पीउ जामु तूं"
+    ],
+    [
+      "कहे टेऊँ राम सां मनु मेलि तूं ।",
+      "रामु सुमरे पाइ मुक्ती धामु तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "He Pyaaraa Boli Mukh Saan Raamu Tu.",
+      "Raam Sumran Jo Sadaa Kari Kaamu Tu"
+    ],
+    [
+      "Rat Sari To Guzari Nind Mein,",
+      "Chhade Ghaflat Hari Bhajan Mein Lag Tu"
+    ],
+    [
+      "Raam Je Jinisar Mein Naan Rah Bhuli,",
+      "Juth Jaani Kar Tanhinjo Tyag Tu"
+    ],
+    [
+      "Raamu Vat Te Na Veh Tu,",
+      "Kam Adi Thagan Khaan Uth Bhag Tu"
+    ],
+    [
+      "Kahe Teun Hari Japan Ji Mahil Thi,",
+      "Mili Satgur Saan Man Suhag Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tori",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 142,
+  "bhajanNumber": 142,
+  "pageNumber": 78,
+  "pageLabel": "78",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 78",
+  "updatedAt": "2026-12-21"
+}

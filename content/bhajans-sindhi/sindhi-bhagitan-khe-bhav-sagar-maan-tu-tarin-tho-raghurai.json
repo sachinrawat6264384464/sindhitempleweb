@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-bhagitan-khe-bhav-sagar-maan-tu-tarin-tho-raghurai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-bhagitan-khe-bhav-sagar-maan-tu-tarin-tho-raghurai",
+  "categoryId": "sindhi-raag-raamkali",
+  "categoryName": "रागु रामकली",
+  "romanCategoryName": "Raag Raamkali",
+  "title": "भयितनि खे भव सागर मां तूं तारीं थो रघुराई",
+  "romanTitle": "Bhagitan Khe Bhav Sagar Maan Tu Tarin Tho Raghurai",
+  "firstLine": "भयितनि खे भव सागर मां तूं तारीं थो रघुराई",
+  "heading": "।। रागु रामकली भजनु ।। 9 ।। 13 ।।",
+  "tek": [
+    "भयितनि खे भव सागर मां तूं तारीं थो रघुराई"
+  ],
+  "romanTek": [
+    "Bhagitan Khe Bhav Sagar Maan Tu Tarin Tho Raghurai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पीपो तारियुड छीपो तारियुड, तारियुड सधनु कसाई ।",
+        "बाहि मझां पहिलाजु बचायुड, गज सां थिए सहाई ॥"
+      ],
+      "romanLines": [
+        "Pipo Tariyui Chhipo Tariyui, Tariyui Sadhan Kasai",
+        "Trah Manjhan Pahilaj Bachayui, Gaj Saan Thiye Sahad"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "रको तारियुड बंको तारियुड, तारियुड् सैनो नाई ।",
+        "नरसीअ जी तो हुण्डी भराई, नामे गांड जिवाई"
+      ],
+      "romanLines": [
+        "Rako Tariyui Banko Tariyui, Tariyui Seno Nai",
+        "Narsia Ji To Hundi Bharai, Name Gani Jivai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "करिमां कुबुड़ी अहिल्या तारियड, तारियड़ मीरांबाई ।",
+        "शबिरी गणिका तोरिल तारियइ, द्रोपदी लाज रखाई"
+      ],
+      "romanLines": [
+        "Kriman Kubri Ahilya Tariyi, Tariyi Mirambai",
+        "Shabiri Ganika Toril Tariyi, Dropdi Laj Rakhai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ मूं वेर स्वामी, छो तो देरि लगाई ।",
+        "दीन दयालू दया छठे छा, हाणि कयड निठुराई"
+      ],
+      "romanLines": [
+        "Kahe Teun Mu Ver Svami, Chho To Der Lagai",
+        "Din Dayalu Daya Chhade Chha, Han Kayi Nithurai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "भयितनि खे भव सागर मां तूं तारीं थो रघुराई"
+    ],
+    [
+      "पीपो तारियुड छीपो तारियुड, तारियुड सधनु कसाई ।",
+      "बाहि मझां पहिलाजु बचायुड, गज सां थिए सहाई ॥"
+    ],
+    [
+      "रको तारियुड बंको तारियुड, तारियुड् सैनो नाई ।",
+      "नरसीअ जी तो हुण्डी भराई, नामे गांड जिवाई"
+    ],
+    [
+      "करिमां कुबुड़ी अहिल्या तारियड, तारियड़ मीरांबाई ।",
+      "शबिरी गणिका तोरिल तारियइ, द्रोपदी लाज रखाई"
+    ],
+    [
+      "कहे टेऊँ मूं वेर स्वामी, छो तो देरि लगाई ।",
+      "दीन दयालू दया छठे छा, हाणि कयड निठुराई"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Bhagitan Khe Bhav Sagar Maan Tu Tarin Tho Raghurai"
+    ],
+    [
+      "Pipo Tariyui Chhipo Tariyui, Tariyui Sadhan Kasai",
+      "Trah Manjhan Pahilaj Bachayui, Gaj Saan Thiye Sahad"
+    ],
+    [
+      "Rako Tariyui Banko Tariyui, Tariyui Seno Nai",
+      "Narsia Ji To Hundi Bharai, Name Gani Jivai"
+    ],
+    [
+      "Kriman Kubri Ahilya Tariyi, Tariyi Mirambai",
+      "Shabiri Ganika Toril Tariyi, Dropdi Laj Rakhai"
+    ],
+    [
+      "Kahe Teun Mu Ver Svami, Chho To Der Lagai",
+      "Din Dayalu Daya Chhade Chha, Han Kayi Nithurai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-raamkali",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 9,
+  "overallOrder": 13,
+  "bhajanNumber": 13,
+  "pageNumber": 7,
+  "pageLabel": "7",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 7",
+  "updatedAt": "2026-12-21"
+}

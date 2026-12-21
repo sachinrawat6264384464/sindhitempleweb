@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-badal-kar-abad-vasi-hin-vele",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-badal-kar-abad-vasi-hin-vele",
+  "categoryId": "sindhi-raag-saarang",
+  "categoryName": "रागु सारंगु",
+  "romanCategoryName": "Raag Saarang",
+  "title": "बादल करि आबादु, वसी हिन वेले",
+  "romanTitle": "Badal Kar Abad, Vasi Hin Vele",
+  "firstLine": "बादल करि आबादु, वसी हिन वेले",
+  "heading": "।। रागु सारंगु भजनु ।। 2 ।। 403 ।।",
+  "tek": [
+    "बादल करि आबादु, वसी हिन वेले"
+  ],
+  "romanTek": [
+    "Badal Kar Abad, Vasi Hin Vele"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "बाझ करे बाझारा वसु तूं, वसी विश्व में खट को जसु तूं,",
+        "दे तूं नीरु अगाधु"
+      ],
+      "romanLines": [
+        "Bajh Kare Bajhara Vas Tu, Vasi Vishv Mein Kha Ko Jas Tu,",
+        "De Tu Nir Agadh"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सुन्दरु महिनो सावणु आयो, सेघु वसण जो करि तूं सायो,",
+        "सभ जी दिलि करि शादु"
+      ],
+      "romanLines": [
+        "Sundar Mahino Savan Ayo, Segh Vasan Jo Kar Tu Sayo,",
+        "Sab Ji Dil Kar Shad"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "तुंहिंजे वसंदे मुलिक वसनि था, वण टिण बूटा खूबु खिड़नि था,",
+        "दाता करि इमिदादु"
+      ],
+      "romanLines": [
+        "Tuhije Basande Mulik Vasan Tha, Van Tin Buta Khub Khiran Tha,",
+        "Data Kar Imidad"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ ही अरिज़ु अघाइजि, दुकरू कटे तूं सुकरू बणाइजि,",
+        "करि मुसीबत मादु"
+      ],
+      "romanLines": [
+        "Kahe Teun Hi Arij Aghaij, Dukar Kate Tu Sukar Banaij,",
+        "Kar Musibat Mad"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जन"
+      ],
+      "romanLines": [
+        "Jan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बादल करि आबादु, वसी हिन वेले"
+    ],
+    [
+      "बाझ करे बाझारा वसु तूं, वसी विश्व में खट को जसु तूं,",
+      "दे तूं नीरु अगाधु"
+    ],
+    [
+      "सुन्दरु महिनो सावणु आयो, सेघु वसण जो करि तूं सायो,",
+      "सभ जी दिलि करि शादु"
+    ],
+    [
+      "तुंहिंजे वसंदे मुलिक वसनि था, वण टिण बूटा खूबु खिड़नि था,",
+      "दाता करि इमिदादु"
+    ],
+    [
+      "कहे टेऊँ ही अरिज़ु अघाइजि, दुकरू कटे तूं सुकरू बणाइजि,",
+      "करि मुसीबत मादु"
+    ],
+    [
+      "जन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Badal Kar Abad, Vasi Hin Vele"
+    ],
+    [
+      "Bajh Kare Bajhara Vas Tu, Vasi Vishv Mein Kha Ko Jas Tu,",
+      "De Tu Nir Agadh"
+    ],
+    [
+      "Sundar Mahino Savan Ayo, Segh Vasan Jo Kar Tu Sayo,",
+      "Sab Ji Dil Kar Shad"
+    ],
+    [
+      "Tuhije Basande Mulik Vasan Tha, Van Tin Buta Khub Khiran Tha,",
+      "Data Kar Imidad"
+    ],
+    [
+      "Kahe Teun Hi Arij Aghaij, Dukar Kate Tu Sukar Banaij,",
+      "Kar Musibat Mad"
+    ],
+    [
+      "Jan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-saarang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 403,
+  "bhajanNumber": 403,
+  "pageNumber": 224,
+  "pageLabel": "224",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 224",
+  "updatedAt": "2026-12-21"
+}

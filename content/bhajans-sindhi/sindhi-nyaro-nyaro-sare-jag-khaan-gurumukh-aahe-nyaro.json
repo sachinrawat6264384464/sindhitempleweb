@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-nyaro-nyaro-sare-jag-khaan-gurumukh-aahe-nyaro",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-nyaro-nyaro-sare-jag-khaan-gurumukh-aahe-nyaro",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "न्यारो न्यारो सारे जग खां गुरुमुखु आहे न्यारो",
+  "romanTitle": "Nyaro Nyaro Sare Jag Khaan Gurumukh Aahe Nyaro",
+  "firstLine": "न्यारो न्यारो सारे जग खां गुरुमुखु आहे न्यारो",
+  "heading": "।। रागु आसा भजनु ।। 54 ।। 86 ।।",
+  "tek": [
+    "न्यारो न्यारो सारे जग खां गुरुमुखु आहे न्यारो ।",
+    "सेव करे सत्गुर जी बणियो प्रभूअ जो सो प्यारो"
+  ],
+  "romanTek": [
+    "Nyaro Nyaro Sare Jag Khaan Gurumukh Aahe Nyaro",
+    "Sev Kare Satgur Ji Baniyo Prabhu Jo So Pyaro"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जुरुमुखु जग जी ऱरिज़ रखे ना, सेवा बिनु बियो स्वादु चखे ना।",
+        "सखित्यूं सूर सही सेवा खां कद्हि करे न किनारो ॥"
+      ],
+      "romanLines": [
+        "Jurumukh Jag Ji Rariz Rakhe Na, Seva Bin Biyo Svad Chakhe Na",
+        "Sakhityun Sur Sahi Seva Khaan Kadahin Kare Na Kinaro"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जुरुमुखु कैंहिंजे रोके रुके ना, सेवा करण खां कदर्हि चुके ना।",
+        "सत्युर जे सेवा में पंहिंजो जनमु लगाए सारो"
+      ],
+      "romanLines": [
+        "Jurumukh Kehinje Roke Ruke Na, Seva Karan Khaan Kadah Chuke Na",
+        "Satgur Je Seva Mein Pahinjo Janam Lagae Saro"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "गुरुमुखु युर में वेसाहु धारे, आज्ञा तंहिंजी कदर्हि न टारे।",
+        "कहे टेऊँ गुर चरननि में सो हरिदमु करे गुज़ारो"
+      ],
+      "romanLines": [
+        "Gurumukhu Gur Mein Vesah Dhare, Agya Tanhiji Kad Na Tare",
+        "Kahe Teun Gur Charnan Mein So Hardam Kare Guzaro"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "लि"
+      ],
+      "romanLines": [
+        "Li"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "न्यारो न्यारो सारे जग खां गुरुमुखु आहे न्यारो ।",
+      "सेव करे सत्गुर जी बणियो प्रभूअ जो सो प्यारो"
+    ],
+    [
+      "जुरुमुखु जग जी ऱरिज़ रखे ना, सेवा बिनु बियो स्वादु चखे ना।",
+      "सखित्यूं सूर सही सेवा खां कद्हि करे न किनारो ॥"
+    ],
+    [
+      "जुरुमुखु कैंहिंजे रोके रुके ना, सेवा करण खां कदर्हि चुके ना।",
+      "सत्युर जे सेवा में पंहिंजो जनमु लगाए सारो"
+    ],
+    [
+      "गुरुमुखु युर में वेसाहु धारे, आज्ञा तंहिंजी कदर्हि न टारे।",
+      "कहे टेऊँ गुर चरननि में सो हरिदमु करे गुज़ारो"
+    ],
+    [
+      "लि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Nyaro Nyaro Sare Jag Khaan Gurumukh Aahe Nyaro",
+      "Sev Kare Satgur Ji Baniyo Prabhu Jo So Pyaro"
+    ],
+    [
+      "Jurumukh Jag Ji Rariz Rakhe Na, Seva Bin Biyo Svad Chakhe Na",
+      "Sakhityun Sur Sahi Seva Khaan Kadahin Kare Na Kinaro"
+    ],
+    [
+      "Jurumukh Kehinje Roke Ruke Na, Seva Karan Khaan Kadah Chuke Na",
+      "Satgur Je Seva Mein Pahinjo Janam Lagae Saro"
+    ],
+    [
+      "Gurumukhu Gur Mein Vesah Dhare, Agya Tanhiji Kad Na Tare",
+      "Kahe Teun Gur Charnan Mein So Hardam Kare Guzaro"
+    ],
+    [
+      "Li"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 54,
+  "overallOrder": 86,
+  "bhajanNumber": 86,
+  "pageNumber": 47,
+  "pageLabel": "47",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 47",
+  "updatedAt": "2026-12-21"
+}

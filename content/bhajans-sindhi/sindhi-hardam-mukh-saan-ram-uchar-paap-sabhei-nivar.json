@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-hardam-mukh-saan-ram-uchar-paap-sabhei-nivar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-hardam-mukh-saan-ram-uchar-paap-sabhei-nivar",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "हरिदमु मुख सां रामु उचारि, पाप सभेई निवारि",
+  "romanTitle": "Hardam Mukh Saan Ram Uchar, Paap Sabhei Nivar",
+  "firstLine": "हरिदमु मुख सां रामु उचारि, पाप सभेई निवारि",
+  "heading": "।। रागु आसा भजनु ।। 58 ।। 90 ।।",
+  "tek": [
+    "हरिदमु मुख सां रामु उचारि, पाप सभेई निवारि।",
+    "रामु नामु सुख धामु अथेई, तँहिखे कदहीं कीन विसारि"
+  ],
+  "romanTek": [
+    "Hardam Mukh Saan Ram Uchar, Paap Sabhei Nivar",
+    "Ram Naam Sukh Dham Athei, Tanhikhe Kahin Kin Visar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "राम नाम सां प्रेमु रखियो जिनि, तिनिजो थियो बेड़ो पारि।",
+        "रामु विसारियो जिनि आ जग में,तिनिजो थियड़ो कीन उद्धारू॥["
+      ],
+      "romanLines": [
+        "Ram Naam Saan Prem Rakhiyo Jin, Tinijo Thiyo Bero Paar",
+        "Ram Visariyo Jin Aa Jag Mentinijo Thiyro Kin Uddhar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम नाम बिनु कमि ना ईदुड, धनु कुटम्बु परिवारु।",
+        "मोह ममत जय जाल में फ़ासी, दिसु न प्यारा नरक द्वारू"
+      ],
+      "romanLines": [
+        "Ram Naam Bin Kam Na Idui, Dhan Kutamb Parivar",
+        "Moh Mamat Jag Jal Mein Fasi, Dis Na Pyara Narak Dvar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अथियां वाट अणाई अथेई, तंहिंजो करि वीचारु ।",
+        "रामु नामु हिकु साणी थींदुड, तंहिंजो सुमिरनु करि हरिवार"
+      ],
+      "romanLines": [
+        "Agiyan Vat Anai Athei, Tanhijo Kar Vichar",
+        "Ram Naam Hik Sani Thindui, Tanhijo Sumiran Kar Harivar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ करि भजनु राम जो, जे चाहीं सुख सारु ।",
+        "राम नाम बिनु जाणिजि जूठो, दुखमय सारो ही संसार 4"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Bhajan Ram Jo, Je Chahin Sukh Sar",
+        "Ram Naam Bin Janij Jutho, Dukhmay Saro Hi Sansar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हरिदमु मुख सां रामु उचारि, पाप सभेई निवारि।",
+      "रामु नामु सुख धामु अथेई, तँहिखे कदहीं कीन विसारि"
+    ],
+    [
+      "राम नाम सां प्रेमु रखियो जिनि, तिनिजो थियो बेड़ो पारि।",
+      "रामु विसारियो जिनि आ जग में,तिनिजो थियड़ो कीन उद्धारू॥["
+    ],
+    [
+      "राम नाम बिनु कमि ना ईदुड, धनु कुटम्बु परिवारु।",
+      "मोह ममत जय जाल में फ़ासी, दिसु न प्यारा नरक द्वारू"
+    ],
+    [
+      "अथियां वाट अणाई अथेई, तंहिंजो करि वीचारु ।",
+      "रामु नामु हिकु साणी थींदुड, तंहिंजो सुमिरनु करि हरिवार"
+    ],
+    [
+      "कहे टेऊँ करि भजनु राम जो, जे चाहीं सुख सारु ।",
+      "राम नाम बिनु जाणिजि जूठो, दुखमय सारो ही संसार 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hardam Mukh Saan Ram Uchar, Paap Sabhei Nivar",
+      "Ram Naam Sukh Dham Athei, Tanhikhe Kahin Kin Visar"
+    ],
+    [
+      "Ram Naam Saan Prem Rakhiyo Jin, Tinijo Thiyo Bero Paar",
+      "Ram Visariyo Jin Aa Jag Mentinijo Thiyro Kin Uddhar"
+    ],
+    [
+      "Ram Naam Bin Kam Na Idui, Dhan Kutamb Parivar",
+      "Moh Mamat Jag Jal Mein Fasi, Dis Na Pyara Narak Dvar"
+    ],
+    [
+      "Agiyan Vat Anai Athei, Tanhijo Kar Vichar",
+      "Ram Naam Hik Sani Thindui, Tanhijo Sumiran Kar Harivar"
+    ],
+    [
+      "Kahe Teun Kar Bhajan Ram Jo, Je Chahin Sukh Sar",
+      "Ram Naam Bin Janij Jutho, Dukhmay Saro Hi Sansar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 58,
+  "overallOrder": 90,
+  "bhajanNumber": 90,
+  "pageNumber": 50,
+  "pageLabel": "50",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 50",
+  "updatedAt": "2026-12-21"
+}

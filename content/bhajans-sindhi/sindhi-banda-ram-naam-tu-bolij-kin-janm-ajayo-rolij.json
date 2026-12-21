@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-banda-ram-naam-tu-bolij-kin-janm-ajayo-rolij",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-banda-ram-naam-tu-bolij-kin-janm-ajayo-rolij",
+  "categoryId": "sindhi-raag-bhairav",
+  "categoryName": "रागु भैरवु",
+  "romanCategoryName": "Raag Bhairav",
+  "title": "बन्दा रामु नामु तूं बोलिजि। कीन जन्मु अजायो रोलिजि",
+  "romanTitle": "Banda Ram Naam Tu Bolij | Kin Janm Ajayo Rolij",
+  "firstLine": "बन्दा रामु नामु तूं बोलिजि। कीन जन्मु अजायो रोलिजि",
+  "heading": "।। रागु भैरवु भजनु ।। 3 ।। 3 ।।",
+  "tek": [
+    "बन्दा रामु नामु तूं बोलिजि। कीन जन्मु अजायो रोलिजि"
+  ],
+  "romanTek": [
+    "Banda Ram Naam Tu Bolij | Kin Janm Ajayo Rolij"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जारु सवेलो आलसु छदि तूं। गुरू मन्त्र सां मन खे गदि तूं।",
+        "निज आतम राम खे जोलिजि॥"
+      ],
+      "romanLines": [
+        "Jag Savelo Alas Chhad Tu | Guru Mantr Saan Man Khe Gad Tu",
+        "Nij Aatam Ram Khe Golij"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कुल कुटम्ब सां प्रीति लग़ाए। पंहिंजो वेठें पाणु ठग़ाए।",
+        "हाणे ममता जी जंंढि खोलिजि"
+      ],
+      "romanLines": [
+        "Kul Kutamb Saan Priti Lagae | Pahinjo Vethe Paan Thagae",
+        "Hane Mamta Ji Gandh Kholij"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "माया लड़ तो उमिरि वित्माई। साणु न हलंदड़ हिकिड़ी पाई।",
+        "झूठे धन लड़ ना मनु दोलिजि"
+      ],
+      "romanLines": [
+        "Maya Lai To Umir Vinjai | Saan Na Halandai Hikiri Pai",
+        "Jhuthe Dhan Lai Na Man Dolij"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ हिति रहिणो नाहे। आखिरि तोखे हलिणो आहे।",
+        "इहा जाल्हि हिरदे में तोलिजि"
+      ],
+      "romanLines": [
+        "Kahe Teun Hit Rahino Naahe | Akhir Tokhe Halino Aahe",
+        "Iha Galh Hirde Mein Tolij"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बन्दा रामु नामु तूं बोलिजि। कीन जन्मु अजायो रोलिजि"
+    ],
+    [
+      "जारु सवेलो आलसु छदि तूं। गुरू मन्त्र सां मन खे गदि तूं।",
+      "निज आतम राम खे जोलिजि॥"
+    ],
+    [
+      "कुल कुटम्ब सां प्रीति लग़ाए। पंहिंजो वेठें पाणु ठग़ाए।",
+      "हाणे ममता जी जंंढि खोलिजि"
+    ],
+    [
+      "माया लड़ तो उमिरि वित्माई। साणु न हलंदड़ हिकिड़ी पाई।",
+      "झूठे धन लड़ ना मनु दोलिजि"
+    ],
+    [
+      "कहे टेऊँ हिति रहिणो नाहे। आखिरि तोखे हलिणो आहे।",
+      "इहा जाल्हि हिरदे में तोलिजि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Banda Ram Naam Tu Bolij | Kin Janm Ajayo Rolij"
+    ],
+    [
+      "Jag Savelo Alas Chhad Tu | Guru Mantr Saan Man Khe Gad Tu",
+      "Nij Aatam Ram Khe Golij"
+    ],
+    [
+      "Kul Kutamb Saan Priti Lagae | Pahinjo Vethe Paan Thagae",
+      "Hane Mamta Ji Gandh Kholij"
+    ],
+    [
+      "Maya Lai To Umir Vinjai | Saan Na Halandai Hikiri Pai",
+      "Jhuthe Dhan Lai Na Man Dolij"
+    ],
+    [
+      "Kahe Teun Hit Rahino Naahe | Akhir Tokhe Halino Aahe",
+      "Iha Galh Hirde Mein Tolij"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairav",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 3,
+  "bhajanNumber": 3,
+  "pageNumber": 2,
+  "pageLabel": "2",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 2",
+  "updatedAt": "2026-12-21"
+}

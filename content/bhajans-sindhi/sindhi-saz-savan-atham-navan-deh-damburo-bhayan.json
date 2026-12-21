@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-saz-savan-atham-navan-deh-damburo-bhayan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-saz-savan-atham-navan-deh-damburo-bhayan",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "साज़ सवां अथमि नवां, देहि दंबूरो भायां",
+  "romanTitle": "Saz Savan Atham Navan, Deh Damburo Bhayan",
+  "firstLine": "साज़ सवां अथमि नवां, देहि दंबूरो भायां",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 4 ।। 536 ।।",
+  "tek": [
+    "साज़ सवां अथमि नवां, देहि दंबूरो भायां"
+  ],
+  "romanTek": [
+    "Saz Savan Atham Navan, Deh Damburo Bhayan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कुरिब किल्यूं कपाट हणी, सूरनि कया साट खणी।",
+        "विरिह जी वई वाट वणी, गुण जोबिन्द जा जायां"
+      ],
+      "romanLines": [
+        "Kurib Kilyu Kapat Hani, Suran Kaya Sat Khani",
+        "Virih Ji Vai Vat Vani, Gun Gobind Ja Gayan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तारूंरगुनि जूं तकिड़ियूं, जानि अन्दर में जकिड़ियूं।",
+        "प्रेम पके में पकिड़ियूं ,पेचु प्रियनि सां पायां"
+      ],
+      "romanLines": [
+        "Taru Ragun Jun Takidyun, Jan Andar Mein Jakiryu",
+        "Prem Pake Mein Pakiriyun Pech Priyan Saan Payan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "साज़ु वज़ो सुर वारो, सभि साज़नि खां न्यारो ।",
+        "प्राननि खां सो प्यारो, नींहु तंहींसां लायां"
+      ],
+      "romanLines": [
+        "Saz Vago Sur Varo, Sab Sazan Khaan Nyaro",
+        "Pranan Khaan So Pyaro, Ninhun Tanhinsan Layan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ बुधुमि साजु जजी, सत्युर जे वाट लगी ।",
+        "वहिदत जी तार वणी, मस्तु उन्हीअ ते आहियां"
+      ],
+      "romanLines": [
+        "Teun Budhum Saj Jagi, Satgur Je Vat Lagi",
+        "Bahidat Ji Tar Vagi, Mast Unhia Te Aahiyan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साज़ सवां अथमि नवां, देहि दंबूरो भायां"
+    ],
+    [
+      "कुरिब किल्यूं कपाट हणी, सूरनि कया साट खणी।",
+      "विरिह जी वई वाट वणी, गुण जोबिन्द जा जायां"
+    ],
+    [
+      "तारूंरगुनि जूं तकिड़ियूं, जानि अन्दर में जकिड़ियूं।",
+      "प्रेम पके में पकिड़ियूं ,पेचु प्रियनि सां पायां"
+    ],
+    [
+      "साज़ु वज़ो सुर वारो, सभि साज़नि खां न्यारो ।",
+      "प्राननि खां सो प्यारो, नींहु तंहींसां लायां"
+    ],
+    [
+      "टेऊँ बुधुमि साजु जजी, सत्युर जे वाट लगी ।",
+      "वहिदत जी तार वणी, मस्तु उन्हीअ ते आहियां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saz Savan Atham Navan, Deh Damburo Bhayan"
+    ],
+    [
+      "Kurib Kilyu Kapat Hani, Suran Kaya Sat Khani",
+      "Virih Ji Vai Vat Vani, Gun Gobind Ja Gayan"
+    ],
+    [
+      "Taru Ragun Jun Takidyun, Jan Andar Mein Jakiryu",
+      "Prem Pake Mein Pakiriyun Pech Priyan Saan Payan"
+    ],
+    [
+      "Saz Vago Sur Varo, Sab Sazan Khaan Nyaro",
+      "Pranan Khaan So Pyaro, Ninhun Tanhinsan Layan"
+    ],
+    [
+      "Teun Budhum Saj Jagi, Satgur Je Vat Lagi",
+      "Bahidat Ji Tar Vagi, Mast Unhia Te Aahiyan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 536,
+  "bhajanNumber": 536,
+  "pageNumber": 298,
+  "pageLabel": "298",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 298",
+  "updatedAt": "2026-12-21"
+}

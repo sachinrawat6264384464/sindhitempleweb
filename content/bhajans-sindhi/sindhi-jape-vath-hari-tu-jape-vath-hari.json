@@ -1,0 +1,122 @@
+{
+  "id": "sindhi-jape-vath-hari-tu-jape-vath-hari",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jape-vath-hari-tu-jape-vath-hari",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "जपे बढ़ हरी तूं जपे वढ़ हरी",
+  "romanTitle": "Jape Vath Hari Tu Jape Vath Hari",
+  "firstLine": "जपे बढ़ हरी तूं जपे वढ़ हरी",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 15 ।। 547 ।।",
+  "tek": [
+    "जपे बढ़ हरी तूं जपे वढ़ हरी ।",
+    "सदा सिक सचीअ सां जपे वढु हरी"
+  ],
+  "romanTek": [
+    "Jape Vath Hari Tu Jape Vath Hari",
+    "Sada Sik Sachi A Saan Jape Vadh Hari"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "उमिरि हीअ अजाई विव्माए न छदि।",
+        "रखी पाप जी सिर मथां तूं भरी"
+      ],
+      "romanLines": [
+        "Umir Hia Ajai Vinjaye Na Chhad"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "समो हीउ सारो सुम्हीं ना विव्याइ ।",
+        "उथी हरि जपे वब्मिजि भवसिन्धु तरी"
+      ],
+      "romanLines": [
+        "Samo Hiu Saaro Sumhin Naa Vivyaai.",
+        "Uthi Hari Jape Vabmiji Bhavsindhu Tari"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कढी मोह माया जो मन मां मिठा ।",
+        "सदा हरि जपिजि ना भुलाइजि घड़ी"
+      ],
+      "romanLines": [
+        "Kadhi Moh Maayaa Jo Man Maan Mithaa.",
+        "Sadaa Hari Japiji Naa Bhulaaiji Ghari"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "बिना हरि भजन हीउ जनमु ना जंवाइ।",
+        "टेऊँ मनुषु तनु ही न मिलंदुड वरी"
+      ],
+      "romanLines": [
+        "Binaa Hari Bhajan Hiu Janmu Naa Janvaai.",
+        "Teun Manushu Tanu Hi Na Milandud Vari"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जपे बढ़ हरी तूं जपे वढ़ हरी ।",
+      "सदा सिक सचीअ सां जपे वढु हरी"
+    ],
+    [
+      "उमिरि हीअ अजाई विव्माए न छदि।",
+      "रखी पाप जी सिर मथां तूं भरी"
+    ],
+    [
+      "समो हीउ सारो सुम्हीं ना विव्याइ ।",
+      "उथी हरि जपे वब्मिजि भवसिन्धु तरी"
+    ],
+    [
+      "कढी मोह माया जो मन मां मिठा ।",
+      "सदा हरि जपिजि ना भुलाइजि घड़ी"
+    ],
+    [
+      "बिना हरि भजन हीउ जनमु ना जंवाइ।",
+      "टेऊँ मनुषु तनु ही न मिलंदुड वरी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jape Vath Hari Tu Jape Vath Hari",
+      "Sada Sik Sachi A Saan Jape Vadh Hari"
+    ],
+    [
+      "Umir Hia Ajai Vinjaye Na Chhad"
+    ],
+    [
+      "Samo Hiu Saaro Sumhin Naa Vivyaai.",
+      "Uthi Hari Jape Vabmiji Bhavsindhu Tari"
+    ],
+    [
+      "Kadhi Moh Maayaa Jo Man Maan Mithaa.",
+      "Sadaa Hari Japiji Naa Bhulaaiji Ghari"
+    ],
+    [
+      "Binaa Hari Bhajan Hiu Janmu Naa Janvaai.",
+      "Teun Manushu Tanu Hi Na Milandud Vari"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 15,
+  "overallOrder": 547,
+  "bhajanNumber": 547,
+  "pageNumber": 304,
+  "pageLabel": "304",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 304",
+  "updatedAt": "2026-12-21"
+}

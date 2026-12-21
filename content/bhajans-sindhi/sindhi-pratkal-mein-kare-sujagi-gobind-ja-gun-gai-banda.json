@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-pratkal-mein-kare-sujagi-gobind-ja-gun-gai-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-pratkal-mein-kare-sujagi-gobind-ja-gun-gai-banda",
+  "categoryId": "sindhi-raag-raamkali",
+  "categoryName": "रागु रामकली",
+  "romanCategoryName": "Raag Raamkali",
+  "title": "प्रातकाल में करे सुजाज़ी गोबिन्द जा जुण जाइ बन्दा",
+  "romanTitle": "Pratkal Mein Kare Sujagi Gobind Ja Gun Gai Banda",
+  "firstLine": "प्रातकाल में करे सुजाज़ी गोबिन्द जा जुण जाइ बन्दा",
+  "heading": "।। रागु रामकली भजनु ।। 5 ।। 9 ।।",
+  "tek": [
+    "प्रातकाल में करे सुजाज़ी गोबिन्द जा जुण जाइ बन्दा"
+  ],
+  "romanTek": [
+    "Pratkal Mein Kare Sujagi Gobind Ja Gun Gai Banda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गफ़िलत जी छदि निंड निभायी जाजी नामु धियाइ़ बंदा।",
+        "निंड कँदे हरिनामु मिले ना हिरदे जाल्हि हंडाइ बंदा॥"
+      ],
+      "romanLines": [
+        "Ghaflat Ji Chhad Nind Nibhagi Jaagi Naam Dhiyai Banda",
+        "Nid Kade Harinam Mile Na Hirde Galh Hadai Banda"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "स्वास अमोलक वब्मनि अजाया तनिखे तूं त बचाइ बंदा।",
+        "अडिड़ो वेलो हथि ना ईदुड सत्गुर शब्दु कमाइ बंदा"
+      ],
+      "romanLines": [
+        "Swas Amolak Vanjan Ajaya Tanikhe Tu Ta Bachai Banda",
+        "Ahiro Velo Hath Na Idui Satgur Shabd Kamai Banda"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ हरि जापु जपे तूं बियनि खे जापु जपाइ बंदा।",
+        "रामु धियाए सभु सुख पाए आवागमनु मिटाइ बन्दा"
+      ],
+      "romanLines": [
+        "Kahe Teun Hari Jap Jape Tu Biyan Khe Jap Japai Banda",
+        "Ram Dhiyae Sab Sukh Paaye Avagman Mitai Banda"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रातकाल में करे सुजाज़ी गोबिन्द जा जुण जाइ बन्दा"
+    ],
+    [
+      "गफ़िलत जी छदि निंड निभायी जाजी नामु धियाइ़ बंदा।",
+      "निंड कँदे हरिनामु मिले ना हिरदे जाल्हि हंडाइ बंदा॥"
+    ],
+    [
+      "स्वास अमोलक वब्मनि अजाया तनिखे तूं त बचाइ बंदा।",
+      "अडिड़ो वेलो हथि ना ईदुड सत्गुर शब्दु कमाइ बंदा"
+    ],
+    [
+      "कहे टेऊँ हरि जापु जपे तूं बियनि खे जापु जपाइ बंदा।",
+      "रामु धियाए सभु सुख पाए आवागमनु मिटाइ बन्दा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Pratkal Mein Kare Sujagi Gobind Ja Gun Gai Banda"
+    ],
+    [
+      "Ghaflat Ji Chhad Nind Nibhagi Jaagi Naam Dhiyai Banda",
+      "Nid Kade Harinam Mile Na Hirde Galh Hadai Banda"
+    ],
+    [
+      "Swas Amolak Vanjan Ajaya Tanikhe Tu Ta Bachai Banda",
+      "Ahiro Velo Hath Na Idui Satgur Shabd Kamai Banda"
+    ],
+    [
+      "Kahe Teun Hari Jap Jape Tu Biyan Khe Jap Japai Banda",
+      "Ram Dhiyae Sab Sukh Paaye Avagman Mitai Banda"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-raamkali",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 9,
+  "bhajanNumber": 9,
+  "pageNumber": 5,
+  "pageLabel": "5",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 5",
+  "updatedAt": "2026-12-21"
+}

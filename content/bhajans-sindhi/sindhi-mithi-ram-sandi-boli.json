@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-mithi-ram-sandi-boli",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-mithi-ram-sandi-boli",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "मिठी राम संदी बोली",
+  "romanTitle": "Mithi Ram Sandi Boli",
+  "firstLine": "मिठी राम संदी बोली",
+  "heading": "।। रागु पहाड़ी भजनु ।। 27 ।। 472 ।।",
+  "tek": [
+    "मिठी राम संदी बोली ।",
+    "सुणु प्रेम सचे सां तूं, थी संतनि जी गोली"
+  ],
+  "romanTek": [
+    "Mithi Ram Sandi Boli",
+    "Sun Prem Sache Saan Tu, Thi Santan Ji Goli"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जणु जूठो थी सारो ।",
+        "रखु नींहु न तंहिंसां तूं, करि प्रभूअ खे प्यारो"
+      ],
+      "romanLines": [
+        "Jag Jutho Thi Saro",
+        "Rakh Ninhun Na Tanhinsan Tu, Kar Prabhu Khe Pyaro"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हीअ जूठी आ देही ।",
+        "करि माणु न तंहिंजो तूं, हरि सुमरनु करि वेही"
+      ],
+      "romanLines": [
+        "Hia Juthi Aa Dehi",
+        "Kar Man Na Tanhinjo Tu, Hari Sumran Kar Vehi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हली संतनि जे संग में ।",
+        "सुणु वचन रखी श्रद्धा, रची लालु थी हरिरंग में"
+      ],
+      "romanLines": [
+        "Hali Santan Je Sang Mein",
+        "Sun Vachan Rakhi Shraddha, Rachi Lal Thi Harirang Mein"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "वठी सत्गुर खां सिख्या ।",
+        "कहे टेऊँ रही तंहिंते, करि आतम जी लख्या"
+      ],
+      "romanLines": [
+        "Vathi Satgur Khaan Sikhya",
+        "Kahe Teun Rahi Tanhinte, Kar Aatam Ji Lakhya"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "हनन"
+      ],
+      "romanLines": [
+        "Hanan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मिठी राम संदी बोली ।",
+      "सुणु प्रेम सचे सां तूं, थी संतनि जी गोली"
+    ],
+    [
+      "जणु जूठो थी सारो ।",
+      "रखु नींहु न तंहिंसां तूं, करि प्रभूअ खे प्यारो"
+    ],
+    [
+      "हीअ जूठी आ देही ।",
+      "करि माणु न तंहिंजो तूं, हरि सुमरनु करि वेही"
+    ],
+    [
+      "हली संतनि जे संग में ।",
+      "सुणु वचन रखी श्रद्धा, रची लालु थी हरिरंग में"
+    ],
+    [
+      "वठी सत्गुर खां सिख्या ।",
+      "कहे टेऊँ रही तंहिंते, करि आतम जी लख्या"
+    ],
+    [
+      "हनन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Mithi Ram Sandi Boli",
+      "Sun Prem Sache Saan Tu, Thi Santan Ji Goli"
+    ],
+    [
+      "Jag Jutho Thi Saro",
+      "Rakh Ninhun Na Tanhinsan Tu, Kar Prabhu Khe Pyaro"
+    ],
+    [
+      "Hia Juthi Aa Dehi",
+      "Kar Man Na Tanhinjo Tu, Hari Sumran Kar Vehi"
+    ],
+    [
+      "Hali Santan Je Sang Mein",
+      "Sun Vachan Rakhi Shraddha, Rachi Lal Thi Harirang Mein"
+    ],
+    [
+      "Vathi Satgur Khaan Sikhya",
+      "Kahe Teun Rahi Tanhinte, Kar Aatam Ji Lakhya"
+    ],
+    [
+      "Hanan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 27,
+  "overallOrder": 472,
+  "bhajanNumber": 472,
+  "pageNumber": 261,
+  "pageLabel": "261",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 261",
+  "updatedAt": "2026-12-21"
+}

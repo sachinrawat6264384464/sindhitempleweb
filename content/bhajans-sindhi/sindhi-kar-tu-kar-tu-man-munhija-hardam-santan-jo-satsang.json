@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-kar-tu-kar-tu-man-munhija-hardam-santan-jo-satsang",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kar-tu-kar-tu-man-munhija-hardam-santan-jo-satsang",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "करि तूं करि तूं मन मुंहिंजा हरिदमु संतनि जो सत्ूसंगु",
+  "romanTitle": "Kar Tu Kar Tu Man Munhija Hardam Santan Jo Satsang",
+  "firstLine": "करि तूं करि तूं मन मुंहिंजा हरिदमु संतनि जो सत्ूसंगु",
+  "heading": "।। रागु भैरवी भजनु ।। 88 ।। 233 ।।",
+  "tek": [
+    "करि तूं करि तूं मन मुंहिंजा हरिदमु संतनि जो सत्ूसंगु"
+  ],
+  "romanTek": [
+    "Kar Tu Kar Tu Man Munhija Hardam Santan Jo Satsang"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संतनि जो संगु आ सुखदाई मन खे दिए उमंगु ।",
+        "संतनि जे सत्संग मां हरिदमु चढ़े राम जो रंगु"
+      ],
+      "romanLines": [
+        "Santan Jo Sang Aa Sukhdai Man Khe Die Umang",
+        "Santan Je Satsang Maan Hardam Charhe Ram Jo Rang"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "साध संगति जी सेवा करि तूं थी निष्कामु निसंगु ।",
+        "मनमुख जो संगु मूरि न करि जो विझे भजन में भंगु"
+      ],
+      "romanLines": [
+        "Sadh Sangat Ji Seva Kar Tu Thi Nishkam Nisang",
+        "Manmukh Jo Sang Mur Na Kar Jo Vijhe Bhajan Mein Bhag"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मोह ममत में पउ नां फासी दिसी दुनिया जो ढंगु।",
+        "माया कारी नांगिणि आहे हणे दुखनि जो दंगु"
+      ],
+      "romanLines": [
+        "Moh Mamat Mein Pau Naan Phasi Disi Duniya Jo Dhang",
+        "Maya Kari Nangin Aahe Hane Dukhan Jo Dang"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ नितु संतनि दर तां दानु नाम जो मंगु ।",
+        "भावु भगति गुणु ज्ञानु गरीबी कर्म धर्म जो अंगु"
+      ],
+      "romanLines": [
+        "Kahe Teun Nit Santan Dhar Taan Dan Naam Jo Mang",
+        "Bhav Bhaghat Gun Gyaan Garibi Karm Dharm Jo Ag"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करि तूं करि तूं मन मुंहिंजा हरिदमु संतनि जो सत्ूसंगु"
+    ],
+    [
+      "संतनि जो संगु आ सुखदाई मन खे दिए उमंगु ।",
+      "संतनि जे सत्संग मां हरिदमु चढ़े राम जो रंगु"
+    ],
+    [
+      "साध संगति जी सेवा करि तूं थी निष्कामु निसंगु ।",
+      "मनमुख जो संगु मूरि न करि जो विझे भजन में भंगु"
+    ],
+    [
+      "मोह ममत में पउ नां फासी दिसी दुनिया जो ढंगु।",
+      "माया कारी नांगिणि आहे हणे दुखनि जो दंगु"
+    ],
+    [
+      "कहे टेऊँ नितु संतनि दर तां दानु नाम जो मंगु ।",
+      "भावु भगति गुणु ज्ञानु गरीबी कर्म धर्म जो अंगु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kar Tu Kar Tu Man Munhija Hardam Santan Jo Satsang"
+    ],
+    [
+      "Santan Jo Sang Aa Sukhdai Man Khe Die Umang",
+      "Santan Je Satsang Maan Hardam Charhe Ram Jo Rang"
+    ],
+    [
+      "Sadh Sangat Ji Seva Kar Tu Thi Nishkam Nisang",
+      "Manmukh Jo Sang Mur Na Kar Jo Vijhe Bhajan Mein Bhag"
+    ],
+    [
+      "Moh Mamat Mein Pau Naan Phasi Disi Duniya Jo Dhang",
+      "Maya Kari Nangin Aahe Hane Dukhan Jo Dang"
+    ],
+    [
+      "Kahe Teun Nit Santan Dhar Taan Dan Naam Jo Mang",
+      "Bhav Bhaghat Gun Gyaan Garibi Karm Dharm Jo Ag"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 88,
+  "overallOrder": 233,
+  "bhajanNumber": 233,
+  "pageNumber": 130,
+  "pageLabel": "130",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 130",
+  "updatedAt": "2026-12-21"
+}

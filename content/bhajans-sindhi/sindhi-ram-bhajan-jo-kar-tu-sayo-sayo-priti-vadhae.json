@@ -1,0 +1,96 @@
+{
+  "id": "sindhi-ram-bhajan-jo-kar-tu-sayo-sayo-priti-vadhae",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ram-bhajan-jo-kar-tu-sayo-sayo-priti-vadhae",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "राम भजन जो करि तूं सायो, सायो प्रीति वधाए",
+  "romanTitle": "Ram Bhajan Jo Kar Tu Sayo, Sayo Priti Vadhae",
+  "firstLine": "राम भजन जो करि तूं सायो, सायो प्रीति वधाए",
+  "heading": "।। रागु पहाड़ी भजनु ।। 59 ।। 504 ।।",
+  "tek": [
+    "राम भजन जो करि तूं सायो, सायो प्रीति वधाए"
+  ],
+  "romanTek": [
+    "Ram Bhajan Jo Kar Tu Sayo, Sayo Priti Vadhae"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अहिड़ो वेलो हथि ना ईदुड,",
+        "राम भजन सां सभु सुखु थींदुड ।",
+        "स्वासनि खे नितु करि त सजायो, सजायो हरिगुन जाए ।॥॥",
+        "राम भजन में पूरणु सुखु थी,",
+        "हरिदमु जापु जपिजि जुरमुखु थी।",
+        "संत सचनि जो मझ्नु तूं रायो, रायो हिएं हंडाए"
+      ],
+      "romanLines": [
+        "Ahiro Velo Hath Na Idui,",
+        "Ram Bhajan Saan Sab Sukh Thindui",
+        "Svasan Khe Nit Kar Ta Sajayo, Sajayo Harigun Gae"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कहे टेऊँ नितु सुमरनु करि तूं ।",
+        "ध्यानु हरीअ जो दिलि में धरि तूं ।",
+        "भजन बिना छदि कीन अजायो, अजायो जनमु विव्याए 3"
+      ],
+      "romanLines": [
+        "Kahe Bhajan Mein Puran Sukh Thi,",
+        "Hardam Jap Japij Gurmukh Thi",
+        "Sant Sachan Jo Manjj Tu Rayo, Rayo Hien Handae"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "राम भजन जो करि तूं सायो, सायो प्रीति वधाए"
+    ],
+    [
+      "अहिड़ो वेलो हथि ना ईदुड,",
+      "राम भजन सां सभु सुखु थींदुड ।",
+      "स्वासनि खे नितु करि त सजायो, सजायो हरिगुन जाए ।॥॥",
+      "राम भजन में पूरणु सुखु थी,",
+      "हरिदमु जापु जपिजि जुरमुखु थी।",
+      "संत सचनि जो मझ्नु तूं रायो, रायो हिएं हंडाए"
+    ],
+    [
+      "कहे टेऊँ नितु सुमरनु करि तूं ।",
+      "ध्यानु हरीअ जो दिलि में धरि तूं ।",
+      "भजन बिना छदि कीन अजायो, अजायो जनमु विव्याए 3"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ram Bhajan Jo Kar Tu Sayo, Sayo Priti Vadhae"
+    ],
+    [
+      "Ahiro Velo Hath Na Idui,",
+      "Ram Bhajan Saan Sab Sukh Thindui",
+      "Svasan Khe Nit Kar Ta Sajayo, Sajayo Harigun Gae"
+    ],
+    [
+      "Kahe Bhajan Mein Puran Sukh Thi,",
+      "Hardam Jap Japij Gurmukh Thi",
+      "Sant Sachan Jo Manjj Tu Rayo, Rayo Hien Handae"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 59,
+  "overallOrder": 504,
+  "bhajanNumber": 504,
+  "pageNumber": 280,
+  "pageLabel": "280",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 280",
+  "updatedAt": "2026-12-21"
+}

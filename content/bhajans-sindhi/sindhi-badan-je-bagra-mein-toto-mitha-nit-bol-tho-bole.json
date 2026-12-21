@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-badan-je-bagra-mein-toto-mitha-nit-bol-tho-bole",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-badan-je-bagra-mein-toto-mitha-nit-bol-tho-bole",
+  "categoryId": "sindhi-raag-kanso",
+  "categoryName": "रागु कंसो",
+  "romanCategoryName": "Raag Kanso",
+  "title": "बदन जे बाण में तोतो, मिठा नितु बोल थो बोले",
+  "romanTitle": "Badan Je Bagra Mein Toto, Mitha Nit Bol Tho Bole",
+  "firstLine": "बदन जे बाण में तोतो, मिठा नितु बोल थो बोले",
+  "heading": "।। रागु कंसो भजनु ।। 12 ।। 439 ।।",
+  "tek": [
+    "बदन जे बाण में तोतो, मिठा नितु बोल थो बोले"
+  ],
+  "romanTek": [
+    "Badan Je Bagra Mein Toto, Mitha Nit Bol Tho Bole"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "परत्री हुन पार जो आहे, आयो कुरिबौं हिते काहे ।",
+        "दिठुइ तंहिंखे न तो ठाहे, अथी टार्युनि पननि ओले"
+      ],
+      "romanLines": [
+        "Pakhi Hun Par Jo Aahe, Ayo Kuribon Hite Kahe",
+        "Dithui Tanhinkhe Na To Thahe, Athi Taryun Panan Ole"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पखी महिमानु जाणिजि तूं, वर्मी वेझो सुञ्ञाणिजि तूं।",
+        "मिली का मौज माणिजि तूं, अथी जेसीं अन्दरि चोले"
+      ],
+      "romanLines": [
+        "Pari Mahiman Janij Tu, Vanjin Vejho Sunjjhanij Tu",
+        "Mili Ka Mauj Manij Tu, Athi Jesin Andar Chole"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "खणी आयो खबर खाती, प्रियनि जे पार जी पाती ।",
+        "लंवे दींहं राति जा लाती, बुधिजि सा कन बई खोले"
+      ],
+      "romanLines": [
+        "Khani Ayo Khabar Khati, Priyan Je Par Ji Pati",
+        "Lanve Dinhan Rat Ja Lati, Budhij Saan Kan Bai Khole"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ ढूबी देई, पसिजि सो पाण में पेही ।",
+        "दिसी हद मास जी देही, भुली ना तूं पड़जि भोले"
+      ],
+      "romanLines": [
+        "Kahe Teun Tubi Dei, Pasij So Paan Mein Pehi",
+        "Disi Had Mas Ji Dehi, Bhuli Na Tu Padaj Bhole"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बदन जे बाण में तोतो, मिठा नितु बोल थो बोले"
+    ],
+    [
+      "परत्री हुन पार जो आहे, आयो कुरिबौं हिते काहे ।",
+      "दिठुइ तंहिंखे न तो ठाहे, अथी टार्युनि पननि ओले"
+    ],
+    [
+      "पखी महिमानु जाणिजि तूं, वर्मी वेझो सुञ्ञाणिजि तूं।",
+      "मिली का मौज माणिजि तूं, अथी जेसीं अन्दरि चोले"
+    ],
+    [
+      "खणी आयो खबर खाती, प्रियनि जे पार जी पाती ।",
+      "लंवे दींहं राति जा लाती, बुधिजि सा कन बई खोले"
+    ],
+    [
+      "कहे टेऊँ ढूबी देई, पसिजि सो पाण में पेही ।",
+      "दिसी हद मास जी देही, भुली ना तूं पड़जि भोले"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Badan Je Bagra Mein Toto, Mitha Nit Bol Tho Bole"
+    ],
+    [
+      "Pakhi Hun Par Jo Aahe, Ayo Kuribon Hite Kahe",
+      "Dithui Tanhinkhe Na To Thahe, Athi Taryun Panan Ole"
+    ],
+    [
+      "Pari Mahiman Janij Tu, Vanjin Vejho Sunjjhanij Tu",
+      "Mili Ka Mauj Manij Tu, Athi Jesin Andar Chole"
+    ],
+    [
+      "Khani Ayo Khabar Khati, Priyan Je Par Ji Pati",
+      "Lanve Dinhan Rat Ja Lati, Budhij Saan Kan Bai Khole"
+    ],
+    [
+      "Kahe Teun Tubi Dei, Pasij So Paan Mein Pehi",
+      "Disi Had Mas Ji Dehi, Bhuli Na Tu Padaj Bhole"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kanso",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 12,
+  "overallOrder": 439,
+  "bhajanNumber": 439,
+  "pageNumber": 244,
+  "pageLabel": "244",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 244",
+  "updatedAt": "2026-12-21"
+}

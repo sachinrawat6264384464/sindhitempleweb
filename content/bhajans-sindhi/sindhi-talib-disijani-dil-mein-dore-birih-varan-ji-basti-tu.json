@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-talib-disijani-dil-mein-dore-birih-varan-ji-basti-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-talib-disijani-dil-mein-dore-birih-varan-ji-basti-tu",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "तालिब दिसिजांइ दील में दोरे, बिरिह वारनि जी बस्ती तूं",
+  "romanTitle": "Talib Disijani Dil Mein Dore, Birih Varan Ji Basti Tu",
+  "firstLine": "तालिब दिसिजांइ दील में दोरे, बिरिह वारनि जी बस्ती तूं",
+  "heading": "।। रागु तिलंगु भजनु ।। 35 ।। 316 ।।",
+  "tek": [
+    "तालिब दिसिजांइ दील में दोरे, बिरिह वारनि जी बस्ती तूं"
+  ],
+  "romanTek": [
+    "Talib Disijani Dil Mein Dore, Birih Varan Ji Basti Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सूरत बसिरी सही करे सारे, मलकी अ में खुदि मुलिकु निहारे।",
+        "हक जी माणिजि हस्ती तूं"
+      ],
+      "romanLines": [
+        "Surat Basiri Sahi Kare Sare, Malkia Mein Khud Mulik Nihare",
+        "Hak Ji Manij Hasti Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ज़ातीअ सां दिसु जोती बारे, रूहीअ खरफीअ सां ख्यालु उजारे।",
+        "नफ़िसु नफीअ करि नस्ती तूं"
+      ],
+      "romanLines": [
+        "Zatia Saan Dis Joti Bare, Ruhia Khphia Saan Khyal Ujare",
+        "Nafis Naphia Kar Nasti Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "वहिदत कसिरत साफु सुब्गाणी, सिर में सिरु सो नूरु पछाणी।",
+        "माणि इलाही मस्ती तूं"
+      ],
+      "romanLines": [
+        "Vahidat Kasirat Saph Sunjani, Sir Mein Sir So Nur Pachhani",
+        "Man Ilahi Masti Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ करि सुरिति सफाई, दम जी माला सोरि सदाईं।",
+        "आनन्दु पाइ अलस्ती तूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Surti Saphai, Dam Ji Mala Sor Sadai",
+        "Anand Paai Alasti Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "तालिब दिसिजांइ दील में दोरे, बिरिह वारनि जी बस्ती तूं"
+    ],
+    [
+      "सूरत बसिरी सही करे सारे, मलकी अ में खुदि मुलिकु निहारे।",
+      "हक जी माणिजि हस्ती तूं"
+    ],
+    [
+      "ज़ातीअ सां दिसु जोती बारे, रूहीअ खरफीअ सां ख्यालु उजारे।",
+      "नफ़िसु नफीअ करि नस्ती तूं"
+    ],
+    [
+      "वहिदत कसिरत साफु सुब्गाणी, सिर में सिरु सो नूरु पछाणी।",
+      "माणि इलाही मस्ती तूं"
+    ],
+    [
+      "कहे टेऊँ करि सुरिति सफाई, दम जी माला सोरि सदाईं।",
+      "आनन्दु पाइ अलस्ती तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Talib Disijani Dil Mein Dore, Birih Varan Ji Basti Tu"
+    ],
+    [
+      "Surat Basiri Sahi Kare Sare, Malkia Mein Khud Mulik Nihare",
+      "Hak Ji Manij Hasti Tu"
+    ],
+    [
+      "Zatia Saan Dis Joti Bare, Ruhia Khphia Saan Khyal Ujare",
+      "Nafis Naphia Kar Nasti Tu"
+    ],
+    [
+      "Vahidat Kasirat Saph Sunjani, Sir Mein Sir So Nur Pachhani",
+      "Man Ilahi Masti Tu"
+    ],
+    [
+      "Kahe Teun Kar Surti Saphai, Dam Ji Mala Sor Sadai",
+      "Anand Paai Alasti Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 35,
+  "overallOrder": 316,
+  "bhajanNumber": 316,
+  "pageNumber": 178,
+  "pageLabel": "178",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 178",
+  "updatedAt": "2026-12-21"
+}

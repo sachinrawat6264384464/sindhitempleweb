@@ -1,0 +1,117 @@
+{
+  "id": "sindhi-dithum-ghanoi-jache-kuro-sansar-aa",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dithum-ghanoi-jache-kuro-sansar-aa",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "दिठुमि घणोई जाचे कूड़ो संसारुू आ",
+  "romanTitle": "Dithum Ghanoi Jache Kuro Sansar Aa",
+  "firstLine": "दिठुमि घणोई जाचे कूड़ो संसारुू आ",
+  "heading": "।। रागु कोह्यारी भजनु ।। 16 ।। 369 ।।",
+  "tek": [
+    "दिठुमि घणोई जाचे कूड़ो संसारुू आ ।",
+    "मतिलब जो साथी हरिको मतिलब जो प्यारुू आ"
+  ],
+  "romanTek": [
+    "Dithum Ghanoi Jache Kuro Sansar Aa",
+    "Matilab Jo Sathi Hariko Matilab Jo Pyar Aa"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सुख वेले सभुको चाहे चवे पंहिंजो पंहिंजो थो।",
+        "औरब्रीअ में साथी कोई थिए कोन कंहिंजो थो।",
+        "स्वार्थ जो सारो जाणिजि कुटम्बु परिवारु आ"
+      ],
+      "romanLines": [
+        "Sukh Vele Sabhuko Chahe Chave Pahinjo Pahinjo Tho",
+        "Aukhia Mein Sathi Koi Thiye Kon Kanhijo Tho",
+        "Svarth Jo Saro Janij Kutamb Parivar Aa"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बिना मतिलब जे जग में मिन्नु बणे ना कोई ।",
+        "बिना मतिलब जे कदहीं कंहिंखे वणे ना कोई ।",
+        "गरिज़ संदो जाणिजि प्यारा सजो वर्हिवारू आ"
+      ],
+      "romanLines": [
+        "Bina Matilab Je Jag Mein Mitr Bane Na Koi",
+        "Bina Matilab Je Kadhhin Kanhikhe Vane Na Koi",
+        "Gariz Sando Janij Pyara Sajo Vahivar Aa"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बिना मतिलब जे हिकुई परमेश्वरू आहे संगी ।",
+        "कहे टेऊँ नंग पालींदड़ सो आहे नंगी।",
+        "वठे शरनि जोई तंहिंजी सोई समुझदारु आ"
+      ],
+      "romanLines": [
+        "Bina Matilab Je Hikui Parmeshvar Aahe Sangi",
+        "Kahe Teun Nang Palindar So Aahe Nangi",
+        "Bathe Sharan Joi Tanhiji Soi Samujhdar Aa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दिठुमि घणोई जाचे कूड़ो संसारुू आ ।",
+      "मतिलब जो साथी हरिको मतिलब जो प्यारुू आ"
+    ],
+    [
+      "सुख वेले सभुको चाहे चवे पंहिंजो पंहिंजो थो।",
+      "औरब्रीअ में साथी कोई थिए कोन कंहिंजो थो।",
+      "स्वार्थ जो सारो जाणिजि कुटम्बु परिवारु आ"
+    ],
+    [
+      "बिना मतिलब जे जग में मिन्नु बणे ना कोई ।",
+      "बिना मतिलब जे कदहीं कंहिंखे वणे ना कोई ।",
+      "गरिज़ संदो जाणिजि प्यारा सजो वर्हिवारू आ"
+    ],
+    [
+      "बिना मतिलब जे हिकुई परमेश्वरू आहे संगी ।",
+      "कहे टेऊँ नंग पालींदड़ सो आहे नंगी।",
+      "वठे शरनि जोई तंहिंजी सोई समुझदारु आ"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dithum Ghanoi Jache Kuro Sansar Aa",
+      "Matilab Jo Sathi Hariko Matilab Jo Pyar Aa"
+    ],
+    [
+      "Sukh Vele Sabhuko Chahe Chave Pahinjo Pahinjo Tho",
+      "Aukhia Mein Sathi Koi Thiye Kon Kanhijo Tho",
+      "Svarth Jo Saro Janij Kutamb Parivar Aa"
+    ],
+    [
+      "Bina Matilab Je Jag Mein Mitr Bane Na Koi",
+      "Bina Matilab Je Kadhhin Kanhikhe Vane Na Koi",
+      "Gariz Sando Janij Pyara Sajo Vahivar Aa"
+    ],
+    [
+      "Bina Matilab Je Hikui Parmeshvar Aahe Sangi",
+      "Kahe Teun Nang Palindar So Aahe Nangi",
+      "Bathe Sharan Joi Tanhiji Soi Samujhdar Aa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 16,
+  "overallOrder": 369,
+  "bhajanNumber": 369,
+  "pageNumber": 206,
+  "pageLabel": "206",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 206",
+  "updatedAt": "2026-12-21"
+}

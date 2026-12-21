@@ -1,0 +1,133 @@
+{
+  "id": "sindhi-jo-vachan-kayo-thi-so-bhulae-na-chhadijani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jo-vachan-kayo-thi-so-bhulae-na-chhadijani",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "जो वचनु कयो थी सो, भुलाए न छठिजांइ",
+  "romanTitle": "Jo Vachan Kayo Thi So, Bhulae Na Chhadijani",
+  "firstLine": "जो वचनु कयो थी सो, भुलाए न छठिजांइ",
+  "heading": "।। रागु पहाड़ी भजनु ।। 85 ।। 530 ।।",
+  "tek": [
+    "जो वचनु कयो थी सो, भुलाए न छठिजांइ ।",
+    "मात गरभ में जेको,",
+    "वचनु कयो थी सो तूं भुलाए न छदिजांइ"
+  ],
+  "romanTek": [
+    "Jo Vachan Kayo Thi So, Bhulae Na Chhadijani",
+    "Mat Garabh Mein Jeko,",
+    "Vachan Kayo Thi So Tu Bhulae Na Chhadijani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दुर्लभु मिलयो थी मानुषु चोलो,",
+        "वठी ज्ञानु पूरनु कटिजि शभ्रमु भोलो ।",
+        "फसी मोह माया में,",
+        "विषय भोग भोगे सो, तूं रूलाए न छदिजांडइ"
+      ],
+      "romanLines": [
+        "Durlabh Milyo Thi Manush Cholo,",
+        "Bathi Gyaan Puran Katij Bhram Bholo",
+        "Phasi Moh Maya Mein,",
+        "Vishay Bhog Bhoge So, Tu Rulae Na Chhadijani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हर हर अडिड़ो मिलंदुड न मोको,",
+        "संत शास्त्र ही दियनि था होको ।",
+        "भुली भरिवान खां मन,",
+        "पाप कर्म में सो तूं विद्याए न छदिजांइ"
+      ],
+      "romanLines": [
+        "Har Har Ahiro Milandui Na Moko,",
+        "Sant Shastr Hi Diyan Tha Hoko",
+        "Bhuli Bhagivan Khaan Man,",
+        "Paap Karm Mein So Tu Vinjaye Na Chhadijani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हिकु हिकु स्वासु ही आहे अमोलकु,",
+        "कहे टेऊँ मटु जंहिंजे न माणिकु ।",
+        "बिना हरी नाम जे तूं,",
+        "ग़फ़िलत गेंवारीअ में सो जंवाए न छदिजांइ 3"
+      ],
+      "romanLines": [
+        "Hik Hik Swas Hi Aahe Amolak,",
+        "Kahe Teun Madh Janhathije Na Manik",
+        "Bina Hari Naam Je Tu,",
+        "Filat Genvaria Mein So Ganvae Na Chhadhijani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जो वचनु कयो थी सो, भुलाए न छठिजांइ ।",
+      "मात गरभ में जेको,",
+      "वचनु कयो थी सो तूं भुलाए न छदिजांइ"
+    ],
+    [
+      "दुर्लभु मिलयो थी मानुषु चोलो,",
+      "वठी ज्ञानु पूरनु कटिजि शभ्रमु भोलो ।",
+      "फसी मोह माया में,",
+      "विषय भोग भोगे सो, तूं रूलाए न छदिजांडइ"
+    ],
+    [
+      "हर हर अडिड़ो मिलंदुड न मोको,",
+      "संत शास्त्र ही दियनि था होको ।",
+      "भुली भरिवान खां मन,",
+      "पाप कर्म में सो तूं विद्याए न छदिजांइ"
+    ],
+    [
+      "हिकु हिकु स्वासु ही आहे अमोलकु,",
+      "कहे टेऊँ मटु जंहिंजे न माणिकु ।",
+      "बिना हरी नाम जे तूं,",
+      "ग़फ़िलत गेंवारीअ में सो जंवाए न छदिजांइ 3"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jo Vachan Kayo Thi So, Bhulae Na Chhadijani",
+      "Mat Garabh Mein Jeko,",
+      "Vachan Kayo Thi So Tu Bhulae Na Chhadijani"
+    ],
+    [
+      "Durlabh Milyo Thi Manush Cholo,",
+      "Bathi Gyaan Puran Katij Bhram Bholo",
+      "Phasi Moh Maya Mein,",
+      "Vishay Bhog Bhoge So, Tu Rulae Na Chhadijani"
+    ],
+    [
+      "Har Har Ahiro Milandui Na Moko,",
+      "Sant Shastr Hi Diyan Tha Hoko",
+      "Bhuli Bhagivan Khaan Man,",
+      "Paap Karm Mein So Tu Vinjaye Na Chhadijani"
+    ],
+    [
+      "Hik Hik Swas Hi Aahe Amolak,",
+      "Kahe Teun Madh Janhathije Na Manik",
+      "Bina Hari Naam Je Tu,",
+      "Filat Genvaria Mein So Ganvae Na Chhadhijani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 85,
+  "overallOrder": 530,
+  "bhajanNumber": 530,
+  "pageNumber": 295,
+  "pageLabel": "295",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 295",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-banjjan-tin-santan-taan-balihar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-banjjan-tin-santan-taan-balihar",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "वन्मां तिनि संतनि तां बलिहारु",
+  "romanTitle": "Banjjan Tin Santan Taan Balihar",
+  "firstLine": "वन्मां तिनि संतनि तां बलिहारु",
+  "heading": "।। रागु तिलंगु भजनु ।। 65 ।। 346 ।।",
+  "tek": [
+    "वन्मां तिनि संतनि तां बलिहारु ।",
+    "काम क्रोधु ऐं लोभु न जिनि में, मोह ममतु अहंकार"
+  ],
+  "romanTek": [
+    "Banjjan Tin Santan Taan Balihar",
+    "Kam Krodh Ain Lobh Na Jin Mein, Moh Mamat Ahankar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "नामु हरीअ जो जपिनि जपाइनि, पाप कर्म खां बचनि बचाइनि ।",
+        "पाण तरी था बियनि खे तराइनि, भव सागर खां पारि ॥"
+      ],
+      "romanLines": [
+        "Naam Hari Jo Japin Japain, Paap Karm Khaan Bachan Bachain",
+        "Paan Tari Tha Biyan Khe Tarain, Bhav Sagar Khaan Paar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "खुदि जागी था बियनि खे जगाइनि, प्रेम पियालो पियनि पियाइनि।",
+        "पाण छुटी था बियनि खे छदाइनि, देई सत् वीचारु"
+      ],
+      "romanLines": [
+        "Khud Jaagi Tha Biyan Khe Jagain, Prem Piyalo Piyan Piyain",
+        "Paan Chhuti Tha Biyan Khe Chhadain, Dei Sat Vichar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हरदमु सभ सां करनि भलाई, भुलिजी कदहीं कनि न बुराई।",
+        "स्वारथु पंहिंजो त्यागे कनि जे, सभिनी जो उपकारु"
+      ],
+      "romanLines": [
+        "Hardam Sab Saan Karan Bhalai, Bhuliji Kadhin Kan Na Burai",
+        "Svarath Pahinjo Tyage Kan Je, Sabhini Jo Upkar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सभ घटि आतमु रामु दिसनि था, घटि वधि कहिंखे कीन चवनि था ।",
+        "कहे टेऊँ कनि विरोधु न कहिंसां, सभसां कनि जे प्यारु"
+      ],
+      "romanLines": [
+        "Sab Ghat Aatam Ram Disan Tha, Ghat Vadh Kahikhe Kin Chavan Tha",
+        "Kahe Teun Kan Virodh Na Kanhinsan, Sabhsan Kan Je Pyar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "वन्मां तिनि संतनि तां बलिहारु ।",
+      "काम क्रोधु ऐं लोभु न जिनि में, मोह ममतु अहंकार"
+    ],
+    [
+      "नामु हरीअ जो जपिनि जपाइनि, पाप कर्म खां बचनि बचाइनि ।",
+      "पाण तरी था बियनि खे तराइनि, भव सागर खां पारि ॥"
+    ],
+    [
+      "खुदि जागी था बियनि खे जगाइनि, प्रेम पियालो पियनि पियाइनि।",
+      "पाण छुटी था बियनि खे छदाइनि, देई सत् वीचारु"
+    ],
+    [
+      "हरदमु सभ सां करनि भलाई, भुलिजी कदहीं कनि न बुराई।",
+      "स्वारथु पंहिंजो त्यागे कनि जे, सभिनी जो उपकारु"
+    ],
+    [
+      "सभ घटि आतमु रामु दिसनि था, घटि वधि कहिंखे कीन चवनि था ।",
+      "कहे टेऊँ कनि विरोधु न कहिंसां, सभसां कनि जे प्यारु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Banjjan Tin Santan Taan Balihar",
+      "Kam Krodh Ain Lobh Na Jin Mein, Moh Mamat Ahankar"
+    ],
+    [
+      "Naam Hari Jo Japin Japain, Paap Karm Khaan Bachan Bachain",
+      "Paan Tari Tha Biyan Khe Tarain, Bhav Sagar Khaan Paar"
+    ],
+    [
+      "Khud Jaagi Tha Biyan Khe Jagain, Prem Piyalo Piyan Piyain",
+      "Paan Chhuti Tha Biyan Khe Chhadain, Dei Sat Vichar"
+    ],
+    [
+      "Hardam Sab Saan Karan Bhalai, Bhuliji Kadhin Kan Na Burai",
+      "Svarath Pahinjo Tyage Kan Je, Sabhini Jo Upkar"
+    ],
+    [
+      "Sab Ghat Aatam Ram Disan Tha, Ghat Vadh Kahikhe Kin Chavan Tha",
+      "Kahe Teun Kan Virodh Na Kanhinsan, Sabhsan Kan Je Pyar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 65,
+  "overallOrder": 346,
+  "bhajanNumber": 346,
+  "pageNumber": 193,
+  "pageLabel": "193",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 193",
+  "updatedAt": "2026-12-21"
+}

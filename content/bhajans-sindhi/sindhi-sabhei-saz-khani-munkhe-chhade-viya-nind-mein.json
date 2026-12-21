@@ -1,0 +1,104 @@
+{
+  "id": "sindhi-sabhei-saz-khani-munkhe-chhade-viya-nind-mein",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sabhei-saz-khani-munkhe-chhade-viya-nind-mein",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "सभेई साज़ खणी, मूंखे छदे विया निण्ड में",
+  "romanTitle": "Sabhei Saz Khani, Munkhe Chhade Viya Nind Mein",
+  "firstLine": "सभेई साज़ खणी, मूंखे छदे विया निण्ड में",
+  "heading": "।। रागु जोगु भजनु ।। 53 ।। 658 ।।",
+  "tek": [
+    "सभेई साज़ खणी, मूंखे छदे विया निण्ड में"
+  ],
+  "romanTek": [
+    "Sabhei Saz Khani, Munkhe Chhade Viya Nind Mein"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भेनरु हिन भम्भोर सां, तिनिजी कीन बणी"
+      ],
+      "romanLines": [
+        "Bhenar Hin Bhambhor Saan, Tiniji Kin Bani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बुधी जाल्हि लोकनि जी, तिनिखे कीन वणी"
+      ],
+      "romanLines": [
+        "Budhi Galh Lokan Ji, Tinikhe Kin Vani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जीजां तिनि त जतनि लाइ, कंदियसि पाणु पणी"
+      ],
+      "romanLines": [
+        "Jija Tin Ta Jatan Laai, Kadiyas Paan Pani"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ संझे वियड़ा, कामिल केच धणी"
+      ],
+      "romanLines": [
+        "Kahe Teun Sanjhe Viyra, Kamil Kech Dhani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सभेई साज़ खणी, मूंखे छदे विया निण्ड में"
+    ],
+    [
+      "भेनरु हिन भम्भोर सां, तिनिजी कीन बणी"
+    ],
+    [
+      "बुधी जाल्हि लोकनि जी, तिनिखे कीन वणी"
+    ],
+    [
+      "जीजां तिनि त जतनि लाइ, कंदियसि पाणु पणी"
+    ],
+    [
+      "कहे टेऊँ संझे वियड़ा, कामिल केच धणी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sabhei Saz Khani, Munkhe Chhade Viya Nind Mein"
+    ],
+    [
+      "Bhenar Hin Bhambhor Saan, Tiniji Kin Bani"
+    ],
+    [
+      "Budhi Galh Lokan Ji, Tinikhe Kin Vani"
+    ],
+    [
+      "Jija Tin Ta Jatan Laai, Kadiyas Paan Pani"
+    ],
+    [
+      "Kahe Teun Sanjhe Viyra, Kamil Kech Dhani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 53,
+  "overallOrder": 658,
+  "bhajanNumber": 658,
+  "pageNumber": 365,
+  "pageLabel": "365",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 365",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-man-tu-hiro-janam-na-har",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-tu-hiro-janam-na-har",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "मन तूं हीरो जनमु न हारि",
+  "romanTitle": "Man Tu Hiro Janam Na Har",
+  "firstLine": "मन तूं हीरो जनमु न हारि",
+  "heading": "।। रागु आसा भजनु ।। 22 ।। 54 ।।",
+  "tek": [
+    "मन तूं हीरो जनमु न हारि,",
+    "समुझी समुझी हलु तूं जग में मानुषु जनमु सुधारि"
+  ],
+  "romanTek": [
+    "Man Tu Hiro Janam Na Har,",
+    "Samujhi Samujhi Hal Tu Jag Mein Manush Janam Sudhar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कूड़ कपट जो करि ना धन्धो सच जी करि तूं कारि।",
+        "दीन दुख्यनि जी करि तूं सेवा दया धर्म खे धारि"
+      ],
+      "romanLines": [
+        "Kur Kapat Jo Kar Na Dhandho Sach Ji Kar Tu Kar",
+        "Din Dukhyan Ji Kar Tu Seva Daya Dharm Khe Dhar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पाप कर्म खां करि तूं पासो कामु क्रोधु निवारि।",
+        "आशा तृष्णा चिन्ता त्याग शान्तीअ साणु गुज़ारि"
+      ],
+      "romanLines": [
+        "Paap Karm Khaan Kar Tu Paso Kam Krodh Nivar",
+        "Asha Trishna Chinta Tyage Shantia Saan Guzar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सील सन्तोष सबुर खे धारे मोह ममत खे मारि।",
+        "हरिद्मु अवगुण दिसु तूं पंहिंजा बियनि जा कीन निहारि"
+      ],
+      "romanLines": [
+        "Sil Santosh Sabur Khe Dhare Moh Mamat Khe Mar",
+        "Hardam Avgun Dis Tu Pahija Biyan Ja Kin Nihar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "संतनि जो सत्संगु सुणी तूं तिनि जा वचन विचारि।",
+        "कहे टेऊँ गुरू नामु ध्याए जनम मरण भय टारि"
+      ],
+      "romanLines": [
+        "Santan Jo Satsang Suni Tu Tin Ja Vachan Vichar",
+        "Kahe Teun Guru Naam Dhyae Janam Maran Bhay Tar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मन तूं हीरो जनमु न हारि,",
+      "समुझी समुझी हलु तूं जग में मानुषु जनमु सुधारि"
+    ],
+    [
+      "कूड़ कपट जो करि ना धन्धो सच जी करि तूं कारि।",
+      "दीन दुख्यनि जी करि तूं सेवा दया धर्म खे धारि"
+    ],
+    [
+      "पाप कर्म खां करि तूं पासो कामु क्रोधु निवारि।",
+      "आशा तृष्णा चिन्ता त्याग शान्तीअ साणु गुज़ारि"
+    ],
+    [
+      "सील सन्तोष सबुर खे धारे मोह ममत खे मारि।",
+      "हरिद्मु अवगुण दिसु तूं पंहिंजा बियनि जा कीन निहारि"
+    ],
+    [
+      "संतनि जो सत्संगु सुणी तूं तिनि जा वचन विचारि।",
+      "कहे टेऊँ गुरू नामु ध्याए जनम मरण भय टारि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Tu Hiro Janam Na Har,",
+      "Samujhi Samujhi Hal Tu Jag Mein Manush Janam Sudhar"
+    ],
+    [
+      "Kur Kapat Jo Kar Na Dhandho Sach Ji Kar Tu Kar",
+      "Din Dukhyan Ji Kar Tu Seva Daya Dharm Khe Dhar"
+    ],
+    [
+      "Paap Karm Khaan Kar Tu Paso Kam Krodh Nivar",
+      "Asha Trishna Chinta Tyage Shantia Saan Guzar"
+    ],
+    [
+      "Sil Santosh Sabur Khe Dhare Moh Mamat Khe Mar",
+      "Hardam Avgun Dis Tu Pahija Biyan Ja Kin Nihar"
+    ],
+    [
+      "Santan Jo Satsang Suni Tu Tin Ja Vachan Vichar",
+      "Kahe Teun Guru Naam Dhyae Janam Maran Bhay Tar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 22,
+  "overallOrder": 54,
+  "bhajanNumber": 54,
+  "pageNumber": 29,
+  "pageLabel": "29",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 29",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,128 @@
+{
+  "id": "sindhi-ram-saan-pyar-kare-koi-jag-mein",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ram-saan-pyar-kare-koi-jag-mein",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "राम सां प्यारु करे कोई जग में",
+  "romanTitle": "Ram Saan Pyar Kare Koi Jag Mein",
+  "firstLine": "राम सां प्यारु करे कोई जग में",
+  "heading": "।। रागु आसा भजनु ।। 7 ।। 39 ।।",
+  "tek": [
+    "राम सां प्यारु करे कोई जग में"
+  ],
+  "romanTek": [
+    "Ram Saan Pyar Kare Koi Jag Mein"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "लोकनि सां प्यारु कनि के प्यारु धन सां,",
+        "कुटम्ब सां प्यारु कनि के प्यारु तन सां,",
+        "पापी हलनि प्यारु करे पाप मय में"
+      ],
+      "romanLines": [
+        "Lokan Saan Pyar Kan Ke Pyar Dhan Saan,",
+        "Kutamb Saan Pyar Kan Ke Pyar Tan Saan,",
+        "Papi Halan Pyar Kare Paap Mag Mein"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पूजा सां प्यारू कनि के प्यारू पाठ सां,",
+        "भेख सां प्यारु कनि के प्यारु ठाठ सां,",
+        "प्यारु करे स्वर्ग सां के लगनि यण में"
+      ],
+      "romanLines": [
+        "Puja Saan Pyar Kan Ke Pyar Path Saan,",
+        "Bhekh Saan Pyar Kan Ke Pyar Thath Saan,",
+        "Pyar Kare Svarn Saan Ke Lagan Yag Mein"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "वाम सां प्यारु कनि के प्यारू धाम सां,",
+        "कहे टेऊँ के के कनि प्यारू राम सा,",
+        "राम रंगु लगो जंहिंजे रण रण में"
+      ],
+      "romanLines": [
+        "Vam Saan Pyar Kan Ke Pyar Dham Saan,",
+        "Kahe Teun Ke Ke Kan Pyar Ram Saan,",
+        "Ram Rang Lago Janhije Rag Rag Mein"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "क्रम"
+      ],
+      "romanLines": [
+        "Kram"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "राम सां प्यारु करे कोई जग में"
+    ],
+    [
+      "लोकनि सां प्यारु कनि के प्यारु धन सां,",
+      "कुटम्ब सां प्यारु कनि के प्यारु तन सां,",
+      "पापी हलनि प्यारु करे पाप मय में"
+    ],
+    [
+      "पूजा सां प्यारू कनि के प्यारू पाठ सां,",
+      "भेख सां प्यारु कनि के प्यारु ठाठ सां,",
+      "प्यारु करे स्वर्ग सां के लगनि यण में"
+    ],
+    [
+      "वाम सां प्यारु कनि के प्यारू धाम सां,",
+      "कहे टेऊँ के के कनि प्यारू राम सा,",
+      "राम रंगु लगो जंहिंजे रण रण में"
+    ],
+    [
+      "क्रम"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ram Saan Pyar Kare Koi Jag Mein"
+    ],
+    [
+      "Lokan Saan Pyar Kan Ke Pyar Dhan Saan,",
+      "Kutamb Saan Pyar Kan Ke Pyar Tan Saan,",
+      "Papi Halan Pyar Kare Paap Mag Mein"
+    ],
+    [
+      "Puja Saan Pyar Kan Ke Pyar Path Saan,",
+      "Bhekh Saan Pyar Kan Ke Pyar Thath Saan,",
+      "Pyar Kare Svarn Saan Ke Lagan Yag Mein"
+    ],
+    [
+      "Vam Saan Pyar Kan Ke Pyar Dham Saan,",
+      "Kahe Teun Ke Ke Kan Pyar Ram Saan,",
+      "Ram Rang Lago Janhije Rag Rag Mein"
+    ],
+    [
+      "Kram"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 7,
+  "overallOrder": 39,
+  "bhajanNumber": 39,
+  "pageNumber": 21,
+  "pageLabel": "21",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 21",
+  "updatedAt": "2026-12-21"
+}

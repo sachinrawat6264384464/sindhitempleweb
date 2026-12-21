@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-prabhu-kayo-hi-paida-sab-paan-maan-pasaro",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-prabhu-kayo-hi-paida-sab-paan-maan-pasaro",
+  "categoryId": "sindhi-raag-maanjh",
+  "categoryName": "रागु मांझु",
+  "romanCategoryName": "Raag Maanjh",
+  "title": "प्रभू कयो ही पैदा, सभु पाण मां पसारो",
+  "romanTitle": "Prabhu Kayo Hi Paida, Sab Paan Maan Pasaro",
+  "firstLine": "प्रभू कयो ही पैदा, सभु पाण मां पसारो",
+  "heading": "।। रागु मांझु भजनु ।। 4 ।। 602 ।।",
+  "tek": [
+    "प्रभू कयो ही पैदा, सभु पाण मां पसारो ।",
+    "पाणहीं बणी पदारथु, थ्यो पाण दिसण वारो"
+  ],
+  "romanTek": [
+    "Prabhu Kayo Hi Paida, Sab Paan Maan Pasaro",
+    "Panhin Bani Padarath, Thyo Paan Disan Varo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "थ्यो पाण पवनु पाणी, अग्नी अकासु धरिती ।",
+        "हरि रंग रूपु थी सो, निरिखे अजबु निज़ारो"
+      ],
+      "romanLines": [
+        "Thyo Paan Pavan Pani, Agni Akas Dhariti",
+        "Hari Rang Roop Thi So, Nirikhe Ajab Nizaro"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मकिड़ीअ जियां बणाए, सभु तार पंहिंजे तन मां ।",
+        "मंझि पाण खे फ़साए, थे लय करे नियारो"
+      ],
+      "romanLines": [
+        "Makiria Jiyan Banae, Sab Tar Pahtinje Tan Maan",
+        "Manjh Paan Khe Fasae, The Lay Kare Niyaro"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "किथि पुरुषु थियो नारी, किथि अकुलमंद अनाड़ी ।",
+        "किथि भोग सर्व भोगे, किथि थो करे किनारो"
+      ],
+      "romanLines": [
+        "Kith Purush Thiyo Nari, Kith Akulmand Anari",
+        "Kith Bhogh Sarv Bhoge, Kith Tho Kare Kinaro"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ पाण प्रभू, निर्गुणु सगुणु थियो आ",
+        "समुझे सचो को सालिकु, अहिड़ो अजबु इशारों 4"
+      ],
+      "romanLines": [
+        "Kahe Teun Paan Prabhu, Nirgun Sagun Thiyo Aa",
+        "Samujhe Sacho Ko Salik, Ahiro Ajab Isharo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रभू कयो ही पैदा, सभु पाण मां पसारो ।",
+      "पाणहीं बणी पदारथु, थ्यो पाण दिसण वारो"
+    ],
+    [
+      "थ्यो पाण पवनु पाणी, अग्नी अकासु धरिती ।",
+      "हरि रंग रूपु थी सो, निरिखे अजबु निज़ारो"
+    ],
+    [
+      "मकिड़ीअ जियां बणाए, सभु तार पंहिंजे तन मां ।",
+      "मंझि पाण खे फ़साए, थे लय करे नियारो"
+    ],
+    [
+      "किथि पुरुषु थियो नारी, किथि अकुलमंद अनाड़ी ।",
+      "किथि भोग सर्व भोगे, किथि थो करे किनारो"
+    ],
+    [
+      "कहे टेऊँ पाण प्रभू, निर्गुणु सगुणु थियो आ",
+      "समुझे सचो को सालिकु, अहिड़ो अजबु इशारों 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Prabhu Kayo Hi Paida, Sab Paan Maan Pasaro",
+      "Panhin Bani Padarath, Thyo Paan Disan Varo"
+    ],
+    [
+      "Thyo Paan Pavan Pani, Agni Akas Dhariti",
+      "Hari Rang Roop Thi So, Nirikhe Ajab Nizaro"
+    ],
+    [
+      "Makiria Jiyan Banae, Sab Tar Pahtinje Tan Maan",
+      "Manjh Paan Khe Fasae, The Lay Kare Niyaro"
+    ],
+    [
+      "Kith Purush Thiyo Nari, Kith Akulmand Anari",
+      "Kith Bhogh Sarv Bhoge, Kith Tho Kare Kinaro"
+    ],
+    [
+      "Kahe Teun Paan Prabhu, Nirgun Sagun Thiyo Aa",
+      "Samujhe Sacho Ko Salik, Ahiro Ajab Isharo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-maanjh",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 602,
+  "bhajanNumber": 602,
+  "pageNumber": 332,
+  "pageLabel": "332",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 332",
+  "updatedAt": "2026-12-21"
+}

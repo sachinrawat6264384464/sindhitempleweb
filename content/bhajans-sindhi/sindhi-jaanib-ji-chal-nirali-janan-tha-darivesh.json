@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-jaanib-ji-chal-nirali-janan-tha-darivesh",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jaanib-ji-chal-nirali-janan-tha-darivesh",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "जानिब लाइ जिगर में जेदियूं विरिह जी आणि जलाईंदसि",
+  "romanTitle": "Jaanib Ji Chal Nirali Janan Tha Darivesh",
+  "firstLine": "जानिब लाइ जिगर में जेदियूं विरिह जी आणि जलाईंदसि",
+  "heading": "।। रागु भैरवी भजनु ।। 15 ।। 160 ।।",
+  "tek": [
+    "जानिब लाइ जिगर में जेदियूं विरिह जी आणि जलाईंदसि"
+  ],
+  "romanTek": [
+    "Jaanib Ji Chal Nirali Janan Tha Darivesh"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "बाहि भम्भोर खे दींदसि भेनरू दूहां दरिद दुखाईदसि।",
+        "साजन जे मां सिक में सरत्यूं रोई राति विहाईदसि"
+      ],
+      "romanLines": [
+        "Baahi Ghuman Se Khafini Paaye Kadh Shahane Ves",
+        "Kadhin Kara Kapira Pain Kadhin Lal Libes"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जबल जलाए दूंगर दारे अयिते कदमु वधाईदसि।",
+        "रन्द वठी मां थींदसि राही पंधड़ा पुन्हल पुछाईदसि"
+      ],
+      "romanLines": [
+        "Jabal Sir Te Chhatann Jhulain Kadhahtin Bhabhuti Bhesh",
+        "Kadhin Mundain Sir Khe Sajan Kah Rakhain Kesh"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत जो संदिरो बधंदसि साहे आस उमेंद न लाहींदसि।",
+        "काहे रसन्दसि केच मुलिक में पेरु न पोइते पाईदसि"
+      ],
+      "romanLines": [
+        "Sat Rahan Tha Andar Gufa Je Kadhin Ghuman Pradesh",
+        "Kad Math Ji Mauj Vathan Tha Kad Karin Updesh"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ मां मिलंदसि वर सां नातो नींहुं निभाईदसि।",
+        "पांदु शिचीअ में पलि पति पाए प्रियनि खे परिचाईदसि"
+      ],
+      "romanLines": [
+        "Kahe Teun Har Hal Rahan Tha Maston Mast Hamesh",
+        "Lok Lajaun Laahe Kan Tha Prabhu Mein Pravesh"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जानिब लाइ जिगर में जेदियूं विरिह जी आणि जलाईंदसि"
+    ],
+    [
+      "बाहि भम्भोर खे दींदसि भेनरू दूहां दरिद दुखाईदसि।",
+      "साजन जे मां सिक में सरत्यूं रोई राति विहाईदसि"
+    ],
+    [
+      "जबल जलाए दूंगर दारे अयिते कदमु वधाईदसि।",
+      "रन्द वठी मां थींदसि राही पंधड़ा पुन्हल पुछाईदसि"
+    ],
+    [
+      "सत जो संदिरो बधंदसि साहे आस उमेंद न लाहींदसि।",
+      "काहे रसन्दसि केच मुलिक में पेरु न पोइते पाईदसि"
+    ],
+    [
+      "कहे टेऊँ मां मिलंदसि वर सां नातो नींहुं निभाईदसि।",
+      "पांदु शिचीअ में पलि पति पाए प्रियनि खे परिचाईदसि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jaanib Ji Chal Nirali Janan Tha Darivesh"
+    ],
+    [
+      "Baahi Ghuman Se Khafini Paaye Kadh Shahane Ves",
+      "Kadhin Kara Kapira Pain Kadhin Lal Libes"
+    ],
+    [
+      "Jabal Sir Te Chhatann Jhulain Kadhahtin Bhabhuti Bhesh",
+      "Kadhin Mundain Sir Khe Sajan Kah Rakhain Kesh"
+    ],
+    [
+      "Sat Rahan Tha Andar Gufa Je Kadhin Ghuman Pradesh",
+      "Kad Math Ji Mauj Vathan Tha Kad Karin Updesh"
+    ],
+    [
+      "Kahe Teun Har Hal Rahan Tha Maston Mast Hamesh",
+      "Lok Lajaun Laahe Kan Tha Prabhu Mein Pravesh"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 15,
+  "overallOrder": 160,
+  "bhajanNumber": 160,
+  "pageNumber": 89,
+  "pageLabel": "89",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 89",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-suno-hi-prem-panth-jo-hal",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-suno-hi-prem-panth-jo-hal",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "सुणो ही प्रेम पंथ जो हालु",
+  "romanTitle": "Suno Hi Prem Panth Jo Hal",
+  "firstLine": "सुणो ही प्रेम पंथ जो हालु",
+  "heading": "।। रागु तिलंगु भजनु ।। 34 ।। 315 ।।",
+  "tek": [
+    "सुणो ही प्रेम पंथ जो हालु"
+  ],
+  "romanTek": [
+    "Suno Hi Prem Panth Jo Hal"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "शानु विद्माए मानु गंवाए, झंगल जबल घर घिटियूं घुमाए।",
+        "करे बिखारी बीख पिनाए, बेहदि करे बेहालु"
+      ],
+      "romanLines": [
+        "Shan Vinjaye Man Ganvae, Jhangal Jabal Ghar Ghitiyun Ghumae",
+        "Kare Bikhari Bikh Pinae, Behad Kare Behal"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भेदु भुलाए मोह मिटाए, निसंयगु निरभै थो त बणाए ।",
+        "बारू बदियुनि जो खूबु खणाए। कोन करे को ख्यालु"
+      ],
+      "romanLines": [
+        "Bhed Bhulae Moh Mitaye, Nisang Nirbhe Tho Ta Banae",
+        "Bar Badiyun Jo Khub Khanae | Kon Kare Ko Khyal"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "राजु छदाए ताजु छदाए, होश अकुल खे तुरितु उदाए।",
+        "लाज लुटाए नाचु नचाए, अन्दरि दे त उछाल"
+      ],
+      "romanLines": [
+        "Raj Chhadae Taj Chhadae, Hosh Akul Khe Turit Udae",
+        "Laj Lutae Nach Nachae, Andar De Ta Uchhal"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जीअ जोशु जणाए, दर्दनि जो दिलि दूंहुं दुखाए।",
+        "नेणनि जी थो निंड फिटाए, इहो संदसि अहिवालु"
+      ],
+      "romanLines": [
+        "Kahe Teun Jia Josh Jagae, Dardan Jo Dil Drinhun Dukhae",
+        "Nenan Ji Tho Nid Phitae, Iho Sandas Ahival"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जन मन"
+      ],
+      "romanLines": [
+        "Jan Man"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सुणो ही प्रेम पंथ जो हालु"
+    ],
+    [
+      "शानु विद्माए मानु गंवाए, झंगल जबल घर घिटियूं घुमाए।",
+      "करे बिखारी बीख पिनाए, बेहदि करे बेहालु"
+    ],
+    [
+      "भेदु भुलाए मोह मिटाए, निसंयगु निरभै थो त बणाए ।",
+      "बारू बदियुनि जो खूबु खणाए। कोन करे को ख्यालु"
+    ],
+    [
+      "राजु छदाए ताजु छदाए, होश अकुल खे तुरितु उदाए।",
+      "लाज लुटाए नाचु नचाए, अन्दरि दे त उछाल"
+    ],
+    [
+      "कहे टेऊँ जीअ जोशु जणाए, दर्दनि जो दिलि दूंहुं दुखाए।",
+      "नेणनि जी थो निंड फिटाए, इहो संदसि अहिवालु"
+    ],
+    [
+      "जन मन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Suno Hi Prem Panth Jo Hal"
+    ],
+    [
+      "Shan Vinjaye Man Ganvae, Jhangal Jabal Ghar Ghitiyun Ghumae",
+      "Kare Bikhari Bikh Pinae, Behad Kare Behal"
+    ],
+    [
+      "Bhed Bhulae Moh Mitaye, Nisang Nirbhe Tho Ta Banae",
+      "Bar Badiyun Jo Khub Khanae | Kon Kare Ko Khyal"
+    ],
+    [
+      "Raj Chhadae Taj Chhadae, Hosh Akul Khe Turit Udae",
+      "Laj Lutae Nach Nachae, Andar De Ta Uchhal"
+    ],
+    [
+      "Kahe Teun Jia Josh Jagae, Dardan Jo Dil Drinhun Dukhae",
+      "Nenan Ji Tho Nid Phitae, Iho Sandas Ahival"
+    ],
+    [
+      "Jan Man"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 34,
+  "overallOrder": 315,
+  "bhajanNumber": 315,
+  "pageNumber": 177,
+  "pageLabel": "177",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 177",
+  "updatedAt": "2026-12-21"
+}

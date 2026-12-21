@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-maan-svali-to-dar-aahiyan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-maan-svali-to-dar-aahiyan",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "मां स्वाली तो दरि आह्ियां",
+  "romanTitle": "Maan Svali To Dar Aahiyan",
+  "firstLine": "मां स्वाली तो दरि आह्ियां",
+  "heading": "।। रागु पहाड़ी भजनु ।। 41 ।। 486 ।।",
+  "tek": [
+    "मां स्वाली तो दरि आह्ियां ।",
+    "हे सत्युर स्वामी तूं, दे नाम जो दानु दयालू"
+  ],
+  "romanTek": [
+    "Maan Svali To Dar Aahiyan",
+    "He Satgur Svami Tu, De Naam Jo Dan Dayalu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "तूं सारे जग जो वाली, छदीं कंहिंखे कीनकी खाली ।",
+        "कटि कर्मनि जी तूं जाली, मां दोह बदियूं बरिशायां"
+      ],
+      "romanLines": [
+        "Tu Sare Jag Jo Vali, Chhadin Kanhinkhe Kinki Khali",
+        "Kat Karman Ji Tu Jali, Maan Doh Badiyun Basvarishayan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ही झूठो जगतु पसारो, करे तंहिंखां मां त किनारो ।",
+        "अची तुंहिंजो वतुमि सहारो,बियो भरिवसो नां को भायां"
+      ],
+      "romanLines": [
+        "Hi Jhutho Jagat Pasaro, Kare Tanhikhan Maan Ta Kinaro",
+        "Achi Tuhinjo Vatum Saharobiyo Bharivso Naan Ko Bhayan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दे प्रेम सन्दो गुर प्यालो, आहे जंहिंमें नशो निरालो ।",
+        "करि मुंहिंजो अन्दरु उजालो, मां गीत हरीअ जा जायां"
+      ],
+      "romanLines": [
+        "De Prem Sando Gur Pyalo, Aahe Janhime Nasho Niralo",
+        "Kar Muhinjo Andar Ujalo, Maan Git Hari Ja Gayan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कृपा धारे, छठदि लेखो जम जो वारे ।",
+        "वढ़ भवसागर खां तारे, थो चरिने सीसु निवायां"
+      ],
+      "romanLines": [
+        "Kahe Teun Kripa Dhare, Chhad Lekho Jam Jo Vare",
+        "Vath Bhavsagar Khaan Tare, Tho Charine Sis Nivayan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मां स्वाली तो दरि आह्ियां ।",
+      "हे सत्युर स्वामी तूं, दे नाम जो दानु दयालू"
+    ],
+    [
+      "तूं सारे जग जो वाली, छदीं कंहिंखे कीनकी खाली ।",
+      "कटि कर्मनि जी तूं जाली, मां दोह बदियूं बरिशायां"
+    ],
+    [
+      "ही झूठो जगतु पसारो, करे तंहिंखां मां त किनारो ।",
+      "अची तुंहिंजो वतुमि सहारो,बियो भरिवसो नां को भायां"
+    ],
+    [
+      "दे प्रेम सन्दो गुर प्यालो, आहे जंहिंमें नशो निरालो ।",
+      "करि मुंहिंजो अन्दरु उजालो, मां गीत हरीअ जा जायां"
+    ],
+    [
+      "कहे टेऊँ कृपा धारे, छठदि लेखो जम जो वारे ।",
+      "वढ़ भवसागर खां तारे, थो चरिने सीसु निवायां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Maan Svali To Dar Aahiyan",
+      "He Satgur Svami Tu, De Naam Jo Dan Dayalu"
+    ],
+    [
+      "Tu Sare Jag Jo Vali, Chhadin Kanhinkhe Kinki Khali",
+      "Kat Karman Ji Tu Jali, Maan Doh Badiyun Basvarishayan"
+    ],
+    [
+      "Hi Jhutho Jagat Pasaro, Kare Tanhikhan Maan Ta Kinaro",
+      "Achi Tuhinjo Vatum Saharobiyo Bharivso Naan Ko Bhayan"
+    ],
+    [
+      "De Prem Sando Gur Pyalo, Aahe Janhime Nasho Niralo",
+      "Kar Muhinjo Andar Ujalo, Maan Git Hari Ja Gayan"
+    ],
+    [
+      "Kahe Teun Kripa Dhare, Chhad Lekho Jam Jo Vare",
+      "Vath Bhavsagar Khaan Tare, Tho Charine Sis Nivayan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 41,
+  "overallOrder": 486,
+  "bhajanNumber": 486,
+  "pageNumber": 268,
+  "pageLabel": "268",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 268",
+  "updatedAt": "2026-12-21"
+}

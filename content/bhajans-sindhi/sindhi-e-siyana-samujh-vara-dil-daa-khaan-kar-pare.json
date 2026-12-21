@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-e-siyana-samujh-vara-dil-daa-khaan-kar-pare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-e-siyana-samujh-vara-dil-daa-khaan-kar-pare",
+  "categoryId": "sindhi-raag-vihaag",
+  "categoryName": "रागु विहाग",
+  "romanCategoryName": "Raag Vihaag",
+  "title": "ए सियाणा समुझ वारा दिलि दग़ा खां करि परे",
+  "romanTitle": "E Siyana Samujh Vara Dil Daa Khaan Kar Pare",
+  "firstLine": "ए सियाणा समुझ वारा दिलि दग़ा खां करि परे",
+  "heading": "।। रागु विहाग भजनु ।। 11 ।। 117 ।।",
+  "tek": [
+    "ए सियाणा समुझ वारा दिलि दग़ा खां करि परे ।",
+    "दे दशा दुखु थी सदा दिसु ध्यानु तूं दिलि में धरे"
+  ],
+  "romanTek": [
+    "E Siyana Samujh Vara Dil Daa Khaan Kar Pare",
+    "De Daa Dukh Thi Sada Dis Dhyan Tu Dil Mein Dhare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "थी दण़ा कंहिंसां न कदहीं आहि हामी जाणु तूं ।",
+        "जो करे तंहिं मनुष्य जूं पाड़े पटे पुरिज़ा करे"
+      ],
+      "romanLines": [
+        "Thi Dara Kanhinsan Na Kadhin Aahi Hami Jan Tu",
+        "Jo Kare Tahin Manushy Jun Padu Pate Purigya Kare"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जो बियनि लड़ थो खणे खद सो अवसि उन में किरे।",
+        "जो जलाए थो बियनि खे बाहि में सोई सड़े"
+      ],
+      "romanLines": [
+        "Jo Biyan Lai Tho Khane Khad So Avas Un Mein Kire",
+        "Jo Jalae Tho Biyan Khe Bah Mein Soi Sare"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ करि मंदाई कीनकी कंहिं जीव सां ।",
+        "रखु सचाई ऐं सफ़ाई भावु हिरिदे में भरे"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Mandai Kinki Kanhtin Jiv Saan",
+        "Rakh Sachai Ain Safai Bhav Hiride Mein Bhare"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "ए सियाणा समुझ वारा दिलि दग़ा खां करि परे ।",
+      "दे दशा दुखु थी सदा दिसु ध्यानु तूं दिलि में धरे"
+    ],
+    [
+      "थी दण़ा कंहिंसां न कदहीं आहि हामी जाणु तूं ।",
+      "जो करे तंहिं मनुष्य जूं पाड़े पटे पुरिज़ा करे"
+    ],
+    [
+      "जो बियनि लड़ थो खणे खद सो अवसि उन में किरे।",
+      "जो जलाए थो बियनि खे बाहि में सोई सड़े"
+    ],
+    [
+      "कहे टेऊँ करि मंदाई कीनकी कंहिं जीव सां ।",
+      "रखु सचाई ऐं सफ़ाई भावु हिरिदे में भरे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "E Siyana Samujh Vara Dil Daa Khaan Kar Pare",
+      "De Daa Dukh Thi Sada Dis Dhyan Tu Dil Mein Dhare"
+    ],
+    [
+      "Thi Dara Kanhinsan Na Kadhin Aahi Hami Jan Tu",
+      "Jo Kare Tahin Manushy Jun Padu Pate Purigya Kare"
+    ],
+    [
+      "Jo Biyan Lai Tho Khane Khad So Avas Un Mein Kire",
+      "Jo Jalae Tho Biyan Khe Bah Mein Soi Sare"
+    ],
+    [
+      "Kahe Teun Kar Mandai Kinki Kanhtin Jiv Saan",
+      "Rakh Sachai Ain Safai Bhav Hiride Mein Bhare"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-vihaag",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 11,
+  "overallOrder": 117,
+  "bhajanNumber": 117,
+  "pageNumber": 65,
+  "pageLabel": "65",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 65",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-kar-sang-santan-jo-sadai-the-ant-same-jo-sahai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kar-sang-santan-jo-sadai-the-ant-same-jo-sahai",
+  "categoryId": "sindhi-raag-kanso",
+  "categoryName": "रागु कंसो",
+  "romanCategoryName": "Raag Kanso",
+  "title": "करि संगु संतनि जो सदाईं। थे अंति समे जो सहाई",
+  "romanTitle": "Kar Sang Santan Jo Sadai | The Ant Same Jo Sahai",
+  "firstLine": "करि संगु संतनि जो सदाईं। थे अंति समे जो सहाई",
+  "heading": "।। रागु कंसो भजनु ।। 14 ।। 441 ।।",
+  "tek": [
+    "करि संगु संतनि जो सदाईं। थे अंति समे जो सहाई"
+  ],
+  "romanTek": [
+    "Kar Sang Santan Jo Sadai | The Ant Same Jo Sahai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संगु संतनि जो थी मूडी, बी दुनिया सारी कूड़ी ।",
+        "हले साणु न हिकिड़ी पाई"
+      ],
+      "romanLines": [
+        "Sang Santan Jo Thi Mudi, Bi Duniya Sari Kuri",
+        "Hale Saan Na Hikiri Pai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संगु संतनि जो त सुधारे, सभु मन जा दोष निवारे।",
+        "कटे जन्मु मरणु दुखदाई"
+      ],
+      "romanLines": [
+        "Sang Santan Jo Ta Sudhare, Sab Man Ja Dosh Nivare",
+        "Kate Janm Maran Dukhdai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संगु संतनि जो गुण खाणी, बुधु तिनिजी अमृत बाणी।",
+        "चढ़े मस्ती मौज सवाई"
+      ],
+      "romanLines": [
+        "Sang Santan Jo Gun Khani, Budh Tiniji Amrit Bani",
+        "Chadhe Masti Moj Savai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सत्संग जो रंगु निरालो, कहे टेऊँ करे उज्यालो ।",
+        "कढी दिलि मां दुर्मति दुआई"
+      ],
+      "romanLines": [
+        "Satsang Jo Rang Niralo, Kahe Teun Kare Ujyalo",
+        "Kadhi Dil Maan Durmat Duai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करि संगु संतनि जो सदाईं। थे अंति समे जो सहाई"
+    ],
+    [
+      "संगु संतनि जो थी मूडी, बी दुनिया सारी कूड़ी ।",
+      "हले साणु न हिकिड़ी पाई"
+    ],
+    [
+      "संगु संतनि जो त सुधारे, सभु मन जा दोष निवारे।",
+      "कटे जन्मु मरणु दुखदाई"
+    ],
+    [
+      "संगु संतनि जो गुण खाणी, बुधु तिनिजी अमृत बाणी।",
+      "चढ़े मस्ती मौज सवाई"
+    ],
+    [
+      "सत्संग जो रंगु निरालो, कहे टेऊँ करे उज्यालो ।",
+      "कढी दिलि मां दुर्मति दुआई"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kar Sang Santan Jo Sadai | The Ant Same Jo Sahai"
+    ],
+    [
+      "Sang Santan Jo Thi Mudi, Bi Duniya Sari Kuri",
+      "Hale Saan Na Hikiri Pai"
+    ],
+    [
+      "Sang Santan Jo Ta Sudhare, Sab Man Ja Dosh Nivare",
+      "Kate Janm Maran Dukhdai"
+    ],
+    [
+      "Sang Santan Jo Gun Khani, Budh Tiniji Amrit Bani",
+      "Chadhe Masti Moj Savai"
+    ],
+    [
+      "Satsang Jo Rang Niralo, Kahe Teun Kare Ujyalo",
+      "Kadhi Dil Maan Durmat Duai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kanso",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 14,
+  "overallOrder": 441,
+  "bhajanNumber": 441,
+  "pageNumber": 245,
+  "pageLabel": "245",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 245",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "sindhi-sajan-dam-mare-veh-dam-mein",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sajan-dam-mare-veh-dam-mein",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "साजन दमु मारे वेहु दम में",
+  "romanTitle": "Sajan Dam Mare Veh Dam Mein",
+  "firstLine": "साजन दमु मारे वेहु दम में",
+  "heading": "।। रागु तिलंगु भजनु ।। 45 ।। 326 ।।",
+  "tek": [
+    "साजन दमु मारे वेहु दम में ।",
+    "दम अन्दरि जो दमु थो बोले, राज़ु छिपियलु थी उनजे ओले।",
+    "सुणिजि सजण तूं कन बई खोले, ख्यालु न दे बे कम में"
+  ],
+  "romanTek": [
+    "Sajan Dam Mare Veh Dam Mein",
+    "Dam Andar Jo Dam Tho Bole, Raj Chhipiyal Thi Unje Ole",
+    "Sunij Sajan Tu Kan Bai Khole, Khyal Na De Be Kam Mein"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दम दम में दम जो ही दमु थी, दम बिना बियो खाली बमु थी।",
+        "दम में थिए सभु सृष्टि खतमु थी, खोड़िजि ख्यालु खशम में॥ ॥",
+        "दम दीपक में दमु थी जोती, दम सिप अन्दरि दमु थी मोती।",
+        "दम बिना सभु आहे फोती, चितु न लगाइजि चम में"
+      ],
+      "romanLines": [
+        "Dam Dam Mein Dam Jo Hi Dam Thi, Dam Bina Biyo Khali Bam Thi",
+        "Dam Mein Thiye Sab Srishti Khatam Thi, Khorij Khyal Khasham Mein"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दम में थी इसरारू समूरो, टेऊँ दम खे समुझे सूरो ।",
+        "जंहिंखे मिलियो सत्युरू पूरो, दम बिनु घारि न राम में"
+      ],
+      "romanLines": [
+        "Dam Dipak Mein Dam Thi Joti, Dam Sip Andar Dam Thi Moti",
+        "Dam Bina Sab Aahe Photi, Chit Na Lagaij Cham Mein"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साजन दमु मारे वेहु दम में ।",
+      "दम अन्दरि जो दमु थो बोले, राज़ु छिपियलु थी उनजे ओले।",
+      "सुणिजि सजण तूं कन बई खोले, ख्यालु न दे बे कम में"
+    ],
+    [
+      "दम दम में दम जो ही दमु थी, दम बिना बियो खाली बमु थी।",
+      "दम में थिए सभु सृष्टि खतमु थी, खोड़िजि ख्यालु खशम में॥ ॥",
+      "दम दीपक में दमु थी जोती, दम सिप अन्दरि दमु थी मोती।",
+      "दम बिना सभु आहे फोती, चितु न लगाइजि चम में"
+    ],
+    [
+      "दम में थी इसरारू समूरो, टेऊँ दम खे समुझे सूरो ।",
+      "जंहिंखे मिलियो सत्युरू पूरो, दम बिनु घारि न राम में"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sajan Dam Mare Veh Dam Mein",
+      "Dam Andar Jo Dam Tho Bole, Raj Chhipiyal Thi Unje Ole",
+      "Sunij Sajan Tu Kan Bai Khole, Khyal Na De Be Kam Mein"
+    ],
+    [
+      "Dam Dam Mein Dam Jo Hi Dam Thi, Dam Bina Biyo Khali Bam Thi",
+      "Dam Mein Thiye Sab Srishti Khatam Thi, Khorij Khyal Khasham Mein"
+    ],
+    [
+      "Dam Dipak Mein Dam Thi Joti, Dam Sip Andar Dam Thi Moti",
+      "Dam Bina Sab Aahe Photi, Chit Na Lagaij Cham Mein"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 45,
+  "overallOrder": 326,
+  "bhajanNumber": 326,
+  "pageNumber": 182,
+  "pageLabel": "182",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 182",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-aahe-tosan-gad-bhagwan-nirmal-nenan-saan-dis-thahe",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-aahe-tosan-gad-bhagwan-nirmal-nenan-saan-dis-thahe",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "आहे तोसां गदु भगिवानु, निर्मल नेणनि सां दिसु ठाहे",
+  "romanTitle": "Aahe Tosan Gad Bhagwan, Nirmal Nenan Saan Dis Thahe",
+  "firstLine": "आहे तोसां गदु भगिवानु, निर्मल नेणनि सां दिसु ठाहे",
+  "heading": "।। रागु जोगु भजनु ।। 20 ।। 625 ।।",
+  "tek": [
+    "आहे तोसां गदु भगिवानु, निर्मल नेणनि सां दिसु ठाहे"
+  ],
+  "romanTek": [
+    "Aahe Tosan Gad Bhagwan, Nirmal Nenan Saan Dis Thahe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "विहण महिल विहे गदु तोसां, बीहण महिल बिहे गदु तोसां ।",
+        "हलण महिल हले त सुजानु"
+      ],
+      "romanLines": [
+        "Vihan Mahil Vihe Gad Tosan, Bihan Mahil Bihe Gad Tosan",
+        "Halan Mahil Hale Ta Sujan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "खाइण महिल खाए गदु तोसां ,जाइण महिल जाए जदु तोसां ।",
+        "बुधण महिल बुधे गुणगानु"
+      ],
+      "romanLines": [
+        "Khain Mahil Khae Gadh Tosangain Mahil Garae Gadh Tosan",
+        "Budhan Mahil Budhe Gungan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मिलण महिल मिले गदु तोसां, खिलण महिल खिले गदु तोसां।",
+        "सुम्हण महिल सुम्हें सुलितानु"
+      ],
+      "romanLines": [
+        "Milan Mahil Mile Gad Tosan, Khilan Mahil Khile Gad Tosan",
+        "Sumhan Mahil Sumhe Sulitan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सभ गजाल्डहियुनि खे जाणे सोई, सभ कर्मनि खे दिसे उछ्ोई ।",
+        "टेऊँ सभ में सो प्रधानु"
+      ],
+      "romanLines": [
+        "Sab Galhiyun Khe Jane Soi, Sab Karman Khe Dise Uhoi",
+        "Teun Sab Mein So Pradhan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आहे तोसां गदु भगिवानु, निर्मल नेणनि सां दिसु ठाहे"
+    ],
+    [
+      "विहण महिल विहे गदु तोसां, बीहण महिल बिहे गदु तोसां ।",
+      "हलण महिल हले त सुजानु"
+    ],
+    [
+      "खाइण महिल खाए गदु तोसां ,जाइण महिल जाए जदु तोसां ।",
+      "बुधण महिल बुधे गुणगानु"
+    ],
+    [
+      "मिलण महिल मिले गदु तोसां, खिलण महिल खिले गदु तोसां।",
+      "सुम्हण महिल सुम्हें सुलितानु"
+    ],
+    [
+      "सभ गजाल्डहियुनि खे जाणे सोई, सभ कर्मनि खे दिसे उछ्ोई ।",
+      "टेऊँ सभ में सो प्रधानु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aahe Tosan Gad Bhagwan, Nirmal Nenan Saan Dis Thahe"
+    ],
+    [
+      "Vihan Mahil Vihe Gad Tosan, Bihan Mahil Bihe Gad Tosan",
+      "Halan Mahil Hale Ta Sujan"
+    ],
+    [
+      "Khain Mahil Khae Gadh Tosangain Mahil Garae Gadh Tosan",
+      "Budhan Mahil Budhe Gungan"
+    ],
+    [
+      "Milan Mahil Mile Gad Tosan, Khilan Mahil Khile Gad Tosan",
+      "Sumhan Mahil Sumhe Sulitan"
+    ],
+    [
+      "Sab Galhiyun Khe Jane Soi, Sab Karman Khe Dise Uhoi",
+      "Teun Sab Mein So Pradhan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 20,
+  "overallOrder": 625,
+  "bhajanNumber": 625,
+  "pageNumber": 347,
+  "pageLabel": "347",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 347",
+  "updatedAt": "2026-12-21"
+}

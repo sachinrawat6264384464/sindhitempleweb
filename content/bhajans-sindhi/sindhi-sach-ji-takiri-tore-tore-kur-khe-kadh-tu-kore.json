@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-sach-ji-takiri-tore-tore-kur-khe-kadh-tu-kore",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sach-ji-takiri-tore-tore-kur-khe-kadh-tu-kore",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "सच जी तकिड़ी तोरे तोरे, कूड़ खे कढ़ तूं कोरे",
+  "romanTitle": "Sach Ji Takiri Tore Tore, Kur Khe Kadh Tu Kore",
+  "firstLine": "सच जी तकिड़ी तोरे तोरे, कूड़ खे कढ़ तूं कोरे",
+  "heading": "।। रागु आसा भजनु ।। 13 ।। 45 ।।",
+  "tek": [
+    "सच जी तकिड़ी तोरे तोरे, कूड़ खे कढ़ तूं कोरे"
+  ],
+  "romanTek": [
+    "Sach Ji Takiri Tore Tore, Kur Khe Kadh Tu Kore"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सच खे सभ हँघि मानु मिले थो, साहिब दरि भी शानु मिले थो,",
+        "तंहिंसां छदि जीउ जोड़े ॥"
+      ],
+      "romanLines": [
+        "Sach Khe Sab Handh Man Mile Tho, Sahib Dar Bhi Shan Mile Tho,",
+        "Tanhinsan Chhad Jiu Jore"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कूड़ कागज़ जी बेड़ी जाणिजि, सचु काठ जी नाव पछाणिजि,",
+        "लहिर न तंहिंखे लोढ़े"
+      ],
+      "romanLines": [
+        "Kur Kagaz Ji Beri Janij, Sach Kath Ji Nav Pachhanij,",
+        "Lahir Na Tanhikhe Lorhe"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ करि प्रीती सच सां, दिलि न लाइजि कूड़े कच सा,",
+        "सच जी माला सोरे 3"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Priti Sach Saan, Dil Na Laij Kure Kach Saan,",
+        "Sach Ji Mala Sore"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सच जी तकिड़ी तोरे तोरे, कूड़ खे कढ़ तूं कोरे"
+    ],
+    [
+      "सच खे सभ हँघि मानु मिले थो, साहिब दरि भी शानु मिले थो,",
+      "तंहिंसां छदि जीउ जोड़े ॥"
+    ],
+    [
+      "कूड़ कागज़ जी बेड़ी जाणिजि, सचु काठ जी नाव पछाणिजि,",
+      "लहिर न तंहिंखे लोढ़े"
+    ],
+    [
+      "कहे टेऊँ करि प्रीती सच सां, दिलि न लाइजि कूड़े कच सा,",
+      "सच जी माला सोरे 3"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sach Ji Takiri Tore Tore, Kur Khe Kadh Tu Kore"
+    ],
+    [
+      "Sach Khe Sab Handh Man Mile Tho, Sahib Dar Bhi Shan Mile Tho,",
+      "Tanhinsan Chhad Jiu Jore"
+    ],
+    [
+      "Kur Kagaz Ji Beri Janij, Sach Kath Ji Nav Pachhanij,",
+      "Lahir Na Tanhikhe Lorhe"
+    ],
+    [
+      "Kahe Teun Kar Priti Sach Saan, Dil Na Laij Kure Kach Saan,",
+      "Sach Ji Mala Sore"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 13,
+  "overallOrder": 45,
+  "bhajanNumber": 45,
+  "pageNumber": 24,
+  "pageLabel": "24",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 24",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-aahe-aahe-hi-vaikunth-je-sam-satsag-jo-diban",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-aahe-aahe-hi-vaikunth-je-sam-satsag-jo-diban",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "आहे आहे ही वैकुण्ठ जे सम सतूंसग जो दीबानु",
+  "romanTitle": "Aahe Aahe Hi Vaikunth Je Sam Satsag Jo Diban",
+  "firstLine": "आहे आहे ही वैकुण्ठ जे सम सतूंसग जो दीबानु",
+  "heading": "।। रागु भैरवी भजनु ।। 81 ।। 226 ।।",
+  "tek": [
+    "आहे आहे ही वैकुण्ठ जे सम सतूंसग जो दीबानु"
+  ],
+  "romanTek": [
+    "Aahe Aahe Hi Vaikunth Je Sam Satsag Jo Diban"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "विष्णू वैकुण्ठ मार्हि बिराजे सत्युरू सत्संग जानु ।",
+        "भयितीअ रूपी लछिमी आहे सेवक हनि दरिबान"
+      ],
+      "romanLines": [
+        "Vishnu Vaikunth Mah Biraje Satguru Satsang Jan",
+        "Bhagitia Rupi Lachhimi Aahe Sevak Han Dariban"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "शुभ गुण माणिक मोती आहिनि अमृतु आतमज्ञानु ।",
+        "साधू प्रेमी हरि गण समुझो वेद मन्त्र युण गानु"
+      ],
+      "romanLines": [
+        "Shubh Gun Manik Moti Aahin Amrit Atmagyan",
+        "Sadhu Premi Hari Gan Samujho Ved Mantr Gun Gan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पापी वैकुण्ठ वन्गी सघे ना पुञ्नी वजे प्रधानु ।",
+        "निंदकु सत्संग में ना सूंहें प्रेमी पावे मानु"
+      ],
+      "romanLines": [
+        "Papi Vaikunth Vanji Saghe Na Punjii Vaje Pradhan",
+        "Nidak Satsang Mein Na Sunhe Premi Pave Man"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "माया जा सुख वैकुण्ठ में हिति भजनानन्दु महानु ।",
+        "कहे टेऊँ सत्संग जी महिमा गाइनि वेद पुरान"
+      ],
+      "romanLines": [
+        "Maya Ja Sukh Vaikunth Mein Hit Bhajnanand Mahan",
+        "Kahe Teun Satsang Ji Mahima Ghain Ved Puran"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आहे आहे ही वैकुण्ठ जे सम सतूंसग जो दीबानु"
+    ],
+    [
+      "विष्णू वैकुण्ठ मार्हि बिराजे सत्युरू सत्संग जानु ।",
+      "भयितीअ रूपी लछिमी आहे सेवक हनि दरिबान"
+    ],
+    [
+      "शुभ गुण माणिक मोती आहिनि अमृतु आतमज्ञानु ।",
+      "साधू प्रेमी हरि गण समुझो वेद मन्त्र युण गानु"
+    ],
+    [
+      "पापी वैकुण्ठ वन्गी सघे ना पुञ्नी वजे प्रधानु ।",
+      "निंदकु सत्संग में ना सूंहें प्रेमी पावे मानु"
+    ],
+    [
+      "माया जा सुख वैकुण्ठ में हिति भजनानन्दु महानु ।",
+      "कहे टेऊँ सत्संग जी महिमा गाइनि वेद पुरान"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aahe Aahe Hi Vaikunth Je Sam Satsag Jo Diban"
+    ],
+    [
+      "Vishnu Vaikunth Mah Biraje Satguru Satsang Jan",
+      "Bhagitia Rupi Lachhimi Aahe Sevak Han Dariban"
+    ],
+    [
+      "Shubh Gun Manik Moti Aahin Amrit Atmagyan",
+      "Sadhu Premi Hari Gan Samujho Ved Mantr Gun Gan"
+    ],
+    [
+      "Papi Vaikunth Vanji Saghe Na Punjii Vaje Pradhan",
+      "Nidak Satsang Mein Na Sunhe Premi Pave Man"
+    ],
+    [
+      "Maya Ja Sukh Vaikunth Mein Hit Bhajnanand Mahan",
+      "Kahe Teun Satsang Ji Mahima Ghain Ved Puran"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 81,
+  "overallOrder": 226,
+  "bhajanNumber": 226,
+  "pageNumber": 127,
+  "pageLabel": "127",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 127",
+  "updatedAt": "2026-12-21"
+}

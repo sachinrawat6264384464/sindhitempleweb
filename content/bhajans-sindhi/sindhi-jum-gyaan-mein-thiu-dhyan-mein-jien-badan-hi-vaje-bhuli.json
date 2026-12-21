@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-jum-gyaan-mein-thiu-dhyan-mein-jien-badan-hi-vaje-bhuli",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jum-gyaan-mein-thiu-dhyan-mein-jien-badan-hi-vaje-bhuli",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "जुमु ज्ञान में, थीउ ध्यान में, जिएँ बदनु ही वजन भुली",
+  "romanTitle": "Jum Gyaan Mein, Thiu Dhyan Mein, Jien Badan Hi Vaje Bhuli",
+  "firstLine": "जुमु ज्ञान में, थीउ ध्यान में, जिएँ बदनु ही वजन भुली",
+  "heading": "।। रागु पहाड़ी भजनु ।। 68 ।। 513 ।।",
+  "tek": [
+    "जुमु ज्ञान में, थीउ ध्यान में, जिएँ बदनु ही वजन भुली"
+  ],
+  "romanTek": [
+    "Jum Gyaan Mein, Thiu Dhyan Mein, Jien Badan Hi Vaje Bhuli"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "माया जे छदि मौज खे, फुरिणनि जे छदि फौज खे ।",
+        "ऐशनि जे छठदि औज खे, आतम रस पी अंचुली ॥"
+      ],
+      "romanLines": [
+        "Maya Je Chhad Mauj Khe, Phurinan Je Chhad Phauj Khe",
+        "Aishan Je Chhad Auj Khe, Aatam Ras Pi Anchuli"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तन जो छदि अहंकारु तूं, मनु करि ब्रह्माकारू तूं ।",
+        "माणिजि मौज अपारू तूं, प्रेम हिन्दोरे मांहिं झुली"
+      ],
+      "romanLines": [
+        "Tan Jo Chhad Ahankar Tu, Man Kar Brahmakar Tu",
+        "Manij Mauj Apar Tu, Prem Hindore Manh Jhuli"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जग जा रूप विसारि तूं, निजु स्वरूपु निहारि तूं ।",
+        "सत्णुर शब्दु उच्चारि तूं, अनुभव जो दरू पवे खुली"
+      ],
+      "romanLines": [
+        "Jag Ja Roop Visar Tu, Nij Svarup Nihar Tu",
+        "Satgur Shabd Uchchar Tu, Anubhav Jo Daru Pave Khuli"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "दींहँ न जाते राति आहि, तूं मां जी ना ताति आडहि ।",
+        "ब्रह्म संदी हिक बाति आहि, कहे टेऊँ हलु उते जुली"
+      ],
+      "romanLines": [
+        "Dinhun Na Jate Rat Aahi, Tu Maan Ji Na Tat Aahi",
+        "Brahm Sandi Hik Bat Aahi, Kahe Teun Hal Ute Juli"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "लि"
+      ],
+      "romanLines": [
+        "Li"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जुमु ज्ञान में, थीउ ध्यान में, जिएँ बदनु ही वजन भुली"
+    ],
+    [
+      "माया जे छदि मौज खे, फुरिणनि जे छदि फौज खे ।",
+      "ऐशनि जे छठदि औज खे, आतम रस पी अंचुली ॥"
+    ],
+    [
+      "तन जो छदि अहंकारु तूं, मनु करि ब्रह्माकारू तूं ।",
+      "माणिजि मौज अपारू तूं, प्रेम हिन्दोरे मांहिं झुली"
+    ],
+    [
+      "जग जा रूप विसारि तूं, निजु स्वरूपु निहारि तूं ।",
+      "सत्णुर शब्दु उच्चारि तूं, अनुभव जो दरू पवे खुली"
+    ],
+    [
+      "दींहँ न जाते राति आहि, तूं मां जी ना ताति आडहि ।",
+      "ब्रह्म संदी हिक बाति आहि, कहे टेऊँ हलु उते जुली"
+    ],
+    [
+      "लि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jum Gyaan Mein, Thiu Dhyan Mein, Jien Badan Hi Vaje Bhuli"
+    ],
+    [
+      "Maya Je Chhad Mauj Khe, Phurinan Je Chhad Phauj Khe",
+      "Aishan Je Chhad Auj Khe, Aatam Ras Pi Anchuli"
+    ],
+    [
+      "Tan Jo Chhad Ahankar Tu, Man Kar Brahmakar Tu",
+      "Manij Mauj Apar Tu, Prem Hindore Manh Jhuli"
+    ],
+    [
+      "Jag Ja Roop Visar Tu, Nij Svarup Nihar Tu",
+      "Satgur Shabd Uchchar Tu, Anubhav Jo Daru Pave Khuli"
+    ],
+    [
+      "Dinhun Na Jate Rat Aahi, Tu Maan Ji Na Tat Aahi",
+      "Brahm Sandi Hik Bat Aahi, Kahe Teun Hal Ute Juli"
+    ],
+    [
+      "Li"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 68,
+  "overallOrder": 513,
+  "bhajanNumber": 513,
+  "pageNumber": 285,
+  "pageLabel": "285",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 285",
+  "updatedAt": "2026-12-21"
+}

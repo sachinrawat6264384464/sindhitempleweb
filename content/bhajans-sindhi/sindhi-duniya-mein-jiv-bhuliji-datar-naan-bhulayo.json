@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-duniya-mein-jiv-bhuliji-datar-naan-bhulayo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-duniya-mein-jiv-bhuliji-datar-naan-bhulayo",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "दुनिया में जीव भुलिजी दातारू नां भुलायो",
+  "romanTitle": "Duniya Mein Jiv Bhuliji Datar Naan Bhulayo",
+  "firstLine": "दुनिया में जीव भुलिजी दातारू नां भुलायो",
+  "heading": "।। रागु भैरवी भजनु ।। 73 ।। 218 ।।",
+  "tek": [
+    "दुनिया में जीव भुलिजी दातारू नां भुलायो"
+  ],
+  "romanTek": [
+    "Duniya Mein Jiv Bhuliji Datar Naan Bhulayo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दुनियां दुरंगी आहे, भणिवान खां भुलाए ।",
+        "फसी मोह ऐं ममत में करितारु ना भुलायो"
+      ],
+      "romanLines": [
+        "Duniya Durangi Aahe, Bhagivan Khaan Bhulae",
+        "Phasi Moh Ain Mamat Mein Karitar Na Bhulayo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दुनियां जो दौरू दाइमु, नांहे सदाई काइमु ।",
+        "रस भोग में भुली नर सुख सार ना भुलायो"
+      ],
+      "romanLines": [
+        "Duniya Jo Daur Daim, Nanhe Sadai Kaim",
+        "Ras Bhog Mein Bhuli Nar Sukh Sar Na Bhulayo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दुनियां दरियाहु सारो, कहे टेऊँ करि किनारो ।",
+        "लुढ़ी लोभ जे लहिर में भरितारु ना भुलायो"
+      ],
+      "romanLines": [
+        "Duniya Dariyah Saro, Kahe Teun Kar Kinaro",
+        "Lurhi Lobh Je Lahir Mein Bharitar Na Bhulayo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दुनिया में जीव भुलिजी दातारू नां भुलायो"
+    ],
+    [
+      "दुनियां दुरंगी आहे, भणिवान खां भुलाए ।",
+      "फसी मोह ऐं ममत में करितारु ना भुलायो"
+    ],
+    [
+      "दुनियां जो दौरू दाइमु, नांहे सदाई काइमु ।",
+      "रस भोग में भुली नर सुख सार ना भुलायो"
+    ],
+    [
+      "दुनियां दरियाहु सारो, कहे टेऊँ करि किनारो ।",
+      "लुढ़ी लोभ जे लहिर में भरितारु ना भुलायो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Duniya Mein Jiv Bhuliji Datar Naan Bhulayo"
+    ],
+    [
+      "Duniya Durangi Aahe, Bhagivan Khaan Bhulae",
+      "Phasi Moh Ain Mamat Mein Karitar Na Bhulayo"
+    ],
+    [
+      "Duniya Jo Daur Daim, Nanhe Sadai Kaim",
+      "Ras Bhog Mein Bhuli Nar Sukh Sar Na Bhulayo"
+    ],
+    [
+      "Duniya Dariyah Saro, Kahe Teun Kar Kinaro",
+      "Lurhi Lobh Je Lahir Mein Bharitar Na Bhulayo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 73,
+  "overallOrder": 218,
+  "bhajanNumber": 218,
+  "pageNumber": 123,
+  "pageLabel": "123",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 123",
+  "updatedAt": "2026-12-21"
+}

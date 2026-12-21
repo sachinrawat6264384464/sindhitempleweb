@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-man-mar-tu-hath-har-tu-kamin-tosan-kant-mile",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-mar-tu-hath-har-tu-kamin-tosan-kant-mile",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "मनु मारि तूं हढ़ हारि तूं, कामिणि तोसां कंतु मिले",
+  "romanTitle": "Man Mar Tu Hath Har Tu, Kamin Tosan Kant Mile",
+  "firstLine": "मनु मारि तूं हढ़ हारि तूं, कामिणि तोसां कंतु मिले",
+  "heading": "।। रागु पहाड़ी भजनु ।। 66 ।। 511 ।।",
+  "tek": [
+    "मनु मारि तूं हढ़ हारि तूं, कामिणि तोसां कंतु मिले"
+  ],
+  "romanTek": [
+    "Man Mar Tu Hath Har Tu, Kamin Tosan Kant Mile"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मुख सां मिठिड़ो बोलि तूं, कपट संदो पट खोलि तूं ।",
+        "बाहरि ना मनु दोलि तूं, धरम शरम जे रहिजि किले ॥"
+      ],
+      "romanLines": [
+        "Mukh Saan Mithiro Bol Tu, Kapat Sando Padh Khol Tu",
+        "Bahar Na Man Dol Tu, Dharam Sharam Je Rahij Kile"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "वारिस में विश्वासु करि, पेकनि जी ना आस करि ।",
+        "नीयत पंहिंजी रासि करि, तनु मनु तंहिंजे करि बिले"
+      ],
+      "romanLines": [
+        "Varis Mein Vishvas Kar, Pekan Ji Na As Kar",
+        "Niyat Panhiji Ras Kar, Tan Man Tanhinje Kar Bile"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सेवा में चितु लाइ तूं, चरन पतीअ जा ध्याइ तूं ।",
+        "कहे टेऊँ गुण जाइ तूं, रांवलु तोसां अची रिले"
+      ],
+      "romanLines": [
+        "Seva Mein Chit Laai Tu, Charan Patia Ja Dhyai Tu",
+        "Kahe Teun Gun Gai Tu, Rambal Tosan Achi Rile"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मनु मारि तूं हढ़ हारि तूं, कामिणि तोसां कंतु मिले"
+    ],
+    [
+      "मुख सां मिठिड़ो बोलि तूं, कपट संदो पट खोलि तूं ।",
+      "बाहरि ना मनु दोलि तूं, धरम शरम जे रहिजि किले ॥"
+    ],
+    [
+      "वारिस में विश्वासु करि, पेकनि जी ना आस करि ।",
+      "नीयत पंहिंजी रासि करि, तनु मनु तंहिंजे करि बिले"
+    ],
+    [
+      "सेवा में चितु लाइ तूं, चरन पतीअ जा ध्याइ तूं ।",
+      "कहे टेऊँ गुण जाइ तूं, रांवलु तोसां अची रिले"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Mar Tu Hath Har Tu, Kamin Tosan Kant Mile"
+    ],
+    [
+      "Mukh Saan Mithiro Bol Tu, Kapat Sando Padh Khol Tu",
+      "Bahar Na Man Dol Tu, Dharam Sharam Je Rahij Kile"
+    ],
+    [
+      "Varis Mein Vishvas Kar, Pekan Ji Na As Kar",
+      "Niyat Panhiji Ras Kar, Tan Man Tanhinje Kar Bile"
+    ],
+    [
+      "Seva Mein Chit Laai Tu, Charan Patia Ja Dhyai Tu",
+      "Kahe Teun Gun Gai Tu, Rambal Tosan Achi Rile"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 66,
+  "overallOrder": 511,
+  "bhajanNumber": 511,
+  "pageNumber": 284,
+  "pageLabel": "284",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 284",
+  "updatedAt": "2026-12-21"
+}

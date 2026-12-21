@@ -1,0 +1,156 @@
+{
+  "id": "sindhi-suni-ardas-guru-puri-kar-as-guru",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-suni-ardas-guru-puri-kar-as-guru",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "सुणी अर्दास गुरू, पूरी करि आस गुरू",
+  "romanTitle": "Suni Ardas Guru, Puri Kar As Guru",
+  "firstLine": "सुणी अर्दास गुरू, पूरी करि आस गुरू",
+  "heading": "।। रागु पहाड़ी भजनु ।। 57 ।। 502 ।।",
+  "tek": [
+    "सुणी अर्दास गुरू, पूरी करि आस गुरू ।",
+    "सुरहो अन्ति कालु थे, सुरहो अन्तिकालु थे"
+  ],
+  "romanTek": [
+    "Suni Ardas Guru, Puri Kar As Guru",
+    "Surho Ant Kaal The, Surho Antikal The"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "तीर्थ अस्थानु हुजे, साधू दीबानु हुजे ।",
+        "वेदनि वख्यानु हुजे, जीता संदो ज्ञानु हुजे।",
+        "यादि भगिवानु हुजे, मनु सावधानु हुजे ।",
+        "खामु न ख्यालु थे"
+      ],
+      "romanLines": [
+        "Tirth Asthan Huje, Sadhu Diban Huje",
+        "Vedan Vakhyan Huje, Gita Sando Gyaan Huje",
+        "Yad Bhagwan Huje, Man Savdhan Huje",
+        "Kham Na Khyal The"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पावन प्रभाति हुजे, गंगाजल दाति हुजे ।",
+        "तुलसी दलु वाति हुजे, लालण जी लाति हुजे ।",
+        "धर्म संदी बाति हुजे, तमां जी न ताति हुजे ।",
+        "हृदो उजालु थे"
+      ],
+      "romanLines": [
+        "Pavan Prabhat Huje, Gangajal Dat Huje",
+        "Tulsi Dal Vat Huje, Lalan Ji Lat Huje",
+        "Dharm Sandi Bat Huje, Taman Ji Na Tat Huje",
+        "Hrido Ujal The"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "माया जी न आस हुजे, भोग जो न भासु हुजे।",
+        "मोह जी न फास हुजे, पापी न को पासि हुजे।",
+        "आतम अभ्यासु हुजे, देह न अध्यासु हुजे ।",
+        "अहिड़ो भलो भालु थे"
+      ],
+      "romanLines": [
+        "Maya Ji Na As Huje, Bhog Jo Na Bhas Huje",
+        "Moh Ji Na Phas Huje, Papi Na Ko Pas Huje",
+        "Aatam Abhyas Huje, Deh Na Adhyas Huje",
+        "Ahiro Bhalo Bhal The"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ ध्यानु हुजे, अहम् ब्रह्म ज्ञानु हुजे।",
+        "आतम विज्ञानु हुजे, भेद जो न भानु हुजे ।",
+        "मनु निर्बानु हुजे, आनन्दु महानु हुजे ।",
+        "पूरो ही सुवालु थे"
+      ],
+      "romanLines": [
+        "Kahe Teun Dhyan Huje, Aham Brahm Gyaan Huje",
+        "Aatam Vigyan Huje, Bhed Jo Na Bhan Huje",
+        "Man Nirban Huje, Anand Mahan Huje",
+        "Puro Hi Suval The"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सुणी अर्दास गुरू, पूरी करि आस गुरू ।",
+      "सुरहो अन्ति कालु थे, सुरहो अन्तिकालु थे"
+    ],
+    [
+      "तीर्थ अस्थानु हुजे, साधू दीबानु हुजे ।",
+      "वेदनि वख्यानु हुजे, जीता संदो ज्ञानु हुजे।",
+      "यादि भगिवानु हुजे, मनु सावधानु हुजे ।",
+      "खामु न ख्यालु थे"
+    ],
+    [
+      "पावन प्रभाति हुजे, गंगाजल दाति हुजे ।",
+      "तुलसी दलु वाति हुजे, लालण जी लाति हुजे ।",
+      "धर्म संदी बाति हुजे, तमां जी न ताति हुजे ।",
+      "हृदो उजालु थे"
+    ],
+    [
+      "माया जी न आस हुजे, भोग जो न भासु हुजे।",
+      "मोह जी न फास हुजे, पापी न को पासि हुजे।",
+      "आतम अभ्यासु हुजे, देह न अध्यासु हुजे ।",
+      "अहिड़ो भलो भालु थे"
+    ],
+    [
+      "कहे टेऊँ ध्यानु हुजे, अहम् ब्रह्म ज्ञानु हुजे।",
+      "आतम विज्ञानु हुजे, भेद जो न भानु हुजे ।",
+      "मनु निर्बानु हुजे, आनन्दु महानु हुजे ।",
+      "पूरो ही सुवालु थे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Suni Ardas Guru, Puri Kar As Guru",
+      "Surho Ant Kaal The, Surho Antikal The"
+    ],
+    [
+      "Tirth Asthan Huje, Sadhu Diban Huje",
+      "Vedan Vakhyan Huje, Gita Sando Gyaan Huje",
+      "Yad Bhagwan Huje, Man Savdhan Huje",
+      "Kham Na Khyal The"
+    ],
+    [
+      "Pavan Prabhat Huje, Gangajal Dat Huje",
+      "Tulsi Dal Vat Huje, Lalan Ji Lat Huje",
+      "Dharm Sandi Bat Huje, Taman Ji Na Tat Huje",
+      "Hrido Ujal The"
+    ],
+    [
+      "Maya Ji Na As Huje, Bhog Jo Na Bhas Huje",
+      "Moh Ji Na Phas Huje, Papi Na Ko Pas Huje",
+      "Aatam Abhyas Huje, Deh Na Adhyas Huje",
+      "Ahiro Bhalo Bhal The"
+    ],
+    [
+      "Kahe Teun Dhyan Huje, Aham Brahm Gyaan Huje",
+      "Aatam Vigyan Huje, Bhed Jo Na Bhan Huje",
+      "Man Nirban Huje, Anand Mahan Huje",
+      "Puro Hi Suval The"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 57,
+  "overallOrder": 502,
+  "bhajanNumber": 502,
+  "pageNumber": 278,
+  "pageLabel": "278",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 278",
+  "updatedAt": "2026-12-21"
+}

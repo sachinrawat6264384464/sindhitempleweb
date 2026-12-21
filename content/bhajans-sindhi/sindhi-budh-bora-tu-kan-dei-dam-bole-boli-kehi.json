@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-budh-bora-tu-kan-dei-dam-bole-boli-kehi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-budh-bora-tu-kan-dei-dam-bole-boli-kehi",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "बुधु बोड़ा तूं कनु देई । दमु बोले बोली केही",
+  "romanTitle": "Budh Bora Tu Kan Dei | Dam Bole Boli Kehi",
+  "firstLine": "बुधु बोड़ा तूं कनु देई । दमु बोले बोली केही",
+  "heading": "।। रागु तिलंगु भजनु ।। 50 ।। 331 ।।",
+  "tek": [
+    "बुधु बोड़ा तूं कनु देई । दमु बोले बोली केही"
+  ],
+  "romanTek": [
+    "Budh Bora Tu Kan Dei | Dam Bole Boli Kehi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मिठिड़ी बोली आहे दम जी, बी बोली नाहे कंहिं कम जी।",
+        "खबर जंहींखे आ गुर गम जी, सो जाणे स्वादु सनेही"
+      ],
+      "romanLines": [
+        "Mithiri Boli Aahe Dam Ji, Bi Boli Naahe Kahin Kam Ji",
+        "Khabar Janhinkhe Aa Gur Gam Ji, So Jane Svad Sanehi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "आदी आहे दम जी बोली, कंहिं कंहिं गुरमुख माना खोली।",
+        "वेद कितेबनि खां बि अमोली, हीअ जाणु न जेही तेही"
+      ],
+      "romanLines": [
+        "Adi Aahe Dam Ji Boli, Kahin Kahin Gurmukh Mana Kholi",
+        "Ved Kiteban Khaan Ba Amoli, Hia Jan Na Jehi Tehi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मुरलीअ जे सुर नांग नचाया,नादनि जे सुर मृग भुलाया ।",
+        "मनुष कई हिन मस्तु बणाया, जिनि यादि रही ना देही"
+      ],
+      "romanLines": [
+        "Murlia Je Sur Nang Nachayanadan Je Sur Mrig Bhulaya",
+        "Manush Kai Hin Mast Banaya, Jin Yad Rahi Na Dehi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "अमृत वेले आसणु लाए, वेहु अकेलो ख्याल मिटाए ।",
+        "कहे टेऊँ: सुणु ध्यानु लगाए, अथी हिन में साज़ सभेई"
+      ],
+      "romanLines": [
+        "Amrit Vele Asan Lae, Veh Akelo Khyal Mitaye",
+        "Kahe Teun Sun Dhyan Lagae, Athi Hin Mein Saz Sabhei"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जन"
+      ],
+      "romanLines": [
+        "Jan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बुधु बोड़ा तूं कनु देई । दमु बोले बोली केही"
+    ],
+    [
+      "मिठिड़ी बोली आहे दम जी, बी बोली नाहे कंहिं कम जी।",
+      "खबर जंहींखे आ गुर गम जी, सो जाणे स्वादु सनेही"
+    ],
+    [
+      "आदी आहे दम जी बोली, कंहिं कंहिं गुरमुख माना खोली।",
+      "वेद कितेबनि खां बि अमोली, हीअ जाणु न जेही तेही"
+    ],
+    [
+      "मुरलीअ जे सुर नांग नचाया,नादनि जे सुर मृग भुलाया ।",
+      "मनुष कई हिन मस्तु बणाया, जिनि यादि रही ना देही"
+    ],
+    [
+      "अमृत वेले आसणु लाए, वेहु अकेलो ख्याल मिटाए ।",
+      "कहे टेऊँ: सुणु ध्यानु लगाए, अथी हिन में साज़ सभेई"
+    ],
+    [
+      "जन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Budh Bora Tu Kan Dei | Dam Bole Boli Kehi"
+    ],
+    [
+      "Mithiri Boli Aahe Dam Ji, Bi Boli Naahe Kahin Kam Ji",
+      "Khabar Janhinkhe Aa Gur Gam Ji, So Jane Svad Sanehi"
+    ],
+    [
+      "Adi Aahe Dam Ji Boli, Kahin Kahin Gurmukh Mana Kholi",
+      "Ved Kiteban Khaan Ba Amoli, Hia Jan Na Jehi Tehi"
+    ],
+    [
+      "Murlia Je Sur Nang Nachayanadan Je Sur Mrig Bhulaya",
+      "Manush Kai Hin Mast Banaya, Jin Yad Rahi Na Dehi"
+    ],
+    [
+      "Amrit Vele Asan Lae, Veh Akelo Khyal Mitaye",
+      "Kahe Teun Sun Dhyan Lagae, Athi Hin Mein Saz Sabhei"
+    ],
+    [
+      "Jan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 50,
+  "overallOrder": 331,
+  "bhajanNumber": 331,
+  "pageNumber": 184,
+  "pageLabel": "184",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 184",
+  "updatedAt": "2026-12-21"
+}

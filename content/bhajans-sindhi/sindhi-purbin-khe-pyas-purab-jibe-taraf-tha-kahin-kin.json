@@ -1,0 +1,106 @@
+{
+  "id": "sindhi-purbin-khe-pyas-purab-jibe-taraf-tha-kahin-kin",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-purbin-khe-pyas-purab-jibe-taraf-tha-kahin-kin",
+  "categoryId": "sindhi-raag-kaamol",
+  "categoryName": "रागु कामोल",
+  "romanCategoryName": "Raag Kaamol",
+  "title": "पूरबिनि खे प्यास पूरब जी,बे तरफ़ि था काहिनि कीन",
+  "romanTitle": "Purbin Khe Pyas Purab Jibe Taraf Tha Kahin Kin",
+  "firstLine": "पूरबिनि खे प्यास पूरब जी,बे तरफ़ि था काहिनि कीन",
+  "heading": "।। रागु कामोल भजनु ।। 2 ।। 415 ।।",
+  "tek": [
+    "पूरबिनि खे प्यास पूरब जी,बे तरफ़ि था काहिनि कीन"
+  ],
+  "romanTek": [
+    "Purbin Khe Pyas Purab Jibe Taraf Tha Kahin Kin"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पूरब जा से पंध पुछाइनि,आस पूरब जी लाहिनि कीन ॥",
+        "पूरब तरफ़ि वञ्ननि से पुरदा,पुठिते कदमु हटाइनि कीन"
+      ],
+      "romanLines": [
+        "Purab Ja Se Pandh Puchhainias Purab Ji Lahin Kin"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पूरब जी कनि वीर वदाई, वाई बी वरिनाइनि कीन"
+      ],
+      "romanLines": [
+        "Purab Taraf Vanjan Se Purdaputhite Kadam Hatain Kin"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ कनि यादि पूरब खे,पूरबु देसु भुलाइनि कीन"
+      ],
+      "romanLines": [
+        "Kahe Ji Kan Vir Vadai, Vai Bi Varinain Kin"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "डा"
+      ],
+      "romanLines": [
+        "Daa Teun Kan Yad Purab Khepurab Des Bhulain Kin"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पूरबिनि खे प्यास पूरब जी,बे तरफ़ि था काहिनि कीन"
+    ],
+    [
+      "पूरब जा से पंध पुछाइनि,आस पूरब जी लाहिनि कीन ॥",
+      "पूरब तरफ़ि वञ्ननि से पुरदा,पुठिते कदमु हटाइनि कीन"
+    ],
+    [
+      "पूरब जी कनि वीर वदाई, वाई बी वरिनाइनि कीन"
+    ],
+    [
+      "कहे टेऊँ कनि यादि पूरब खे,पूरबु देसु भुलाइनि कीन"
+    ],
+    [
+      "डा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Purbin Khe Pyas Purab Jibe Taraf Tha Kahin Kin"
+    ],
+    [
+      "Purab Ja Se Pandh Puchhainias Purab Ji Lahin Kin"
+    ],
+    [
+      "Purab Taraf Vanjan Se Purdaputhite Kadam Hatain Kin"
+    ],
+    [
+      "Kahe Ji Kan Vir Vadai, Vai Bi Varinain Kin"
+    ],
+    [
+      "Daa Teun Kan Yad Purab Khepurab Des Bhulain Kin"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kaamol",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 415,
+  "bhajanNumber": 415,
+  "pageNumber": 231,
+  "pageLabel": "231",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 231",
+  "updatedAt": "2026-12-21"
+}

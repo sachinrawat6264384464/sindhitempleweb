@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-sache-data-je-daribar-sadhu-saph-sadain-tha",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sache-data-je-daribar-sadhu-saph-sadain-tha",
+  "categoryId": "sindhi-raag-khambhaat",
+  "categoryName": "रागु खंभातु",
+  "romanCategoryName": "Raag Khambhaat",
+  "title": "सचे दाता जे दरिबारि, साधू साफु सदाइनि था",
+  "romanTitle": "Sache Data Je Daribar, Sadhu Saph Sadain Tha",
+  "firstLine": "सचे दाता जे दरिबारि, साधू साफु सदाइनि था",
+  "heading": "।। रागु खंभातु भजनु ।। 1 ।। 382 ।।",
+  "tek": [
+    "सचे दाता जे दरिबारि, साधू साफु सदाइनि था"
+  ],
+  "romanTek": [
+    "Sache Data Je Daribar, Sadhu Saph Sadain Tha"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "साधु सदावणु सूली पावणु, जीअरे पंहिंजो जिसिमु जलावणु।",
+        "पढ़ियो वदा वीचार, बाज़ी जग खे भाइनि था"
+      ],
+      "romanLines": [
+        "Sadhu Sadavan Suli Pavan, Jiare Pahijo Jisim Jalavan",
+        "Parhiyo Vada Vichar, Bazi Jag Khe Bhanin Tha"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "खना खंजर सिर परि वाहिनि, रगुनि जो था रतु सुकाइनि।",
+        "सूर खंयो सरिदार, जोभनु पाणु जलाइनि था"
+      ],
+      "romanLines": [
+        "Khana Khanjar Sir Par Vahin, Ragun Jo Tha Rat Sukain",
+        "Sur Khayo Saridar, Jobhan Paan Jalain Tha"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पाण तरी था बियनि खे तारिनि, पंहिंजो जाणी कीन विसारिनि।",
+        "सदिजनि से दातार, बेरंगु ब्रह्म बताइनि था"
+      ],
+      "romanLines": [
+        "Paan Tari Tha Biyan Khe Tarin, Pahijo Jaani Kin Visarin",
+        "Sadijan Se Datar, Berang Brahm Batain Tha"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ से कापड़ी काहिनि, पति पत्लि पंहिंजो पाणु पचाइनि।",
+        "तन में लाए तार, अनभै जोति जणाइनि था"
+      ],
+      "romanLines": [
+        "Kahe Teun Se Kapri Kahin, Pal Pal Pahijo Paan Pachain",
+        "Tan Mein Lae Tar, Anbhai Jot Jagain Tha"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सचे दाता जे दरिबारि, साधू साफु सदाइनि था"
+    ],
+    [
+      "साधु सदावणु सूली पावणु, जीअरे पंहिंजो जिसिमु जलावणु।",
+      "पढ़ियो वदा वीचार, बाज़ी जग खे भाइनि था"
+    ],
+    [
+      "खना खंजर सिर परि वाहिनि, रगुनि जो था रतु सुकाइनि।",
+      "सूर खंयो सरिदार, जोभनु पाणु जलाइनि था"
+    ],
+    [
+      "पाण तरी था बियनि खे तारिनि, पंहिंजो जाणी कीन विसारिनि।",
+      "सदिजनि से दातार, बेरंगु ब्रह्म बताइनि था"
+    ],
+    [
+      "कहे टेऊँ से कापड़ी काहिनि, पति पत्लि पंहिंजो पाणु पचाइनि।",
+      "तन में लाए तार, अनभै जोति जणाइनि था"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sache Data Je Daribar, Sadhu Saph Sadain Tha"
+    ],
+    [
+      "Sadhu Sadavan Suli Pavan, Jiare Pahijo Jisim Jalavan",
+      "Parhiyo Vada Vichar, Bazi Jag Khe Bhanin Tha"
+    ],
+    [
+      "Khana Khanjar Sir Par Vahin, Ragun Jo Tha Rat Sukain",
+      "Sur Khayo Saridar, Jobhan Paan Jalain Tha"
+    ],
+    [
+      "Paan Tari Tha Biyan Khe Tarin, Pahijo Jaani Kin Visarin",
+      "Sadijan Se Datar, Berang Brahm Batain Tha"
+    ],
+    [
+      "Kahe Teun Se Kapri Kahin, Pal Pal Pahijo Paan Pachain",
+      "Tan Mein Lae Tar, Anbhai Jot Jagain Tha"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-khambhaat",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 382,
+  "bhajanNumber": 382,
+  "pageNumber": 212,
+  "pageLabel": "212",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 212",
+  "updatedAt": "2026-12-21"
+}

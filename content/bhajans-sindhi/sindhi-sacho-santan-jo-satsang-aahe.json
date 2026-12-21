@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-sacho-santan-jo-satsang-aahe",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sacho-santan-jo-satsang-aahe",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "सचो संतनि जो सत्संगु आहे",
+  "romanTitle": "Sacho Santan Jo Satsang Aahe",
+  "firstLine": "सचो संतनि जो सत्संगु आहे",
+  "heading": "।। रागु तिलंगु भजनु ।। 32 ।। 313 ।।",
+  "tek": [
+    "सचो संतनि जो सत्संगु आहे"
+  ],
+  "romanTek": [
+    "Sacho Santan Jo Satsang Aahe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संतनि में नितु अमृतु वरिषे। गुरमुखु चात्रक पी पी हरिषे।",
+        "उति आनन्द जो उमंगु आहे"
+      ],
+      "romanLines": [
+        "Santan Mein Nit Amrit Varishe | Gurmukh Chatrak Pi Pi Harishe",
+        "Ut Anand Jo Umang Aahe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संतनि जो आहि बोलु अमोलो। बोलु बुधी करि सफलो चोलो।",
+        "तिनिजो वचनु अभंगु आहे"
+      ],
+      "romanLines": [
+        "Santan Jo Aahi Bol Amolo | Bol Budhi Kar Saphlo Cholo",
+        "Tinijo Vachan Abhang Aahe"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संतनि जी रज जो सिरि लाए। तीर्थ जो फलु सोई पाए ।",
+        "उति पापनि जो भंगु आहे"
+      ],
+      "romanLines": [
+        "Santan Ji Raj Jo Sir Lae | Tirth Jo Phal Soi Paaye",
+        "Ut Papan Jo Bhang Aahe"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे ठेऊँ जे सुख खे चाहियो । संतनि सां गदु हरि गुन णायो।",
+        "राम संदो जिति रंगु आहे"
+      ],
+      "romanLines": [
+        "Kahe Teun Je Sukh Khe Chahiyo | Santan Saan Ga Hari Gun Gayo",
+        "Ram Sando Jit Rag Aahe"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जननी"
+      ],
+      "romanLines": [
+        "Janni"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सचो संतनि जो सत्संगु आहे"
+    ],
+    [
+      "संतनि में नितु अमृतु वरिषे। गुरमुखु चात्रक पी पी हरिषे।",
+      "उति आनन्द जो उमंगु आहे"
+    ],
+    [
+      "संतनि जो आहि बोलु अमोलो। बोलु बुधी करि सफलो चोलो।",
+      "तिनिजो वचनु अभंगु आहे"
+    ],
+    [
+      "संतनि जी रज जो सिरि लाए। तीर्थ जो फलु सोई पाए ।",
+      "उति पापनि जो भंगु आहे"
+    ],
+    [
+      "कहे ठेऊँ जे सुख खे चाहियो । संतनि सां गदु हरि गुन णायो।",
+      "राम संदो जिति रंगु आहे"
+    ],
+    [
+      "जननी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sacho Santan Jo Satsang Aahe"
+    ],
+    [
+      "Santan Mein Nit Amrit Varishe | Gurmukh Chatrak Pi Pi Harishe",
+      "Ut Anand Jo Umang Aahe"
+    ],
+    [
+      "Santan Jo Aahi Bol Amolo | Bol Budhi Kar Saphlo Cholo",
+      "Tinijo Vachan Abhang Aahe"
+    ],
+    [
+      "Santan Ji Raj Jo Sir Lae | Tirth Jo Phal Soi Paaye",
+      "Ut Papan Jo Bhang Aahe"
+    ],
+    [
+      "Kahe Teun Je Sukh Khe Chahiyo | Santan Saan Ga Hari Gun Gayo",
+      "Ram Sando Jit Rag Aahe"
+    ],
+    [
+      "Janni"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 32,
+  "overallOrder": 313,
+  "bhajanNumber": 313,
+  "pageNumber": 176,
+  "pageLabel": "176",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 176",
+  "updatedAt": "2026-12-21"
+}

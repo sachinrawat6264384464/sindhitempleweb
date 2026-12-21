@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-tu-sakhi-chetan-aahin",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-tu-sakhi-chetan-aahin",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "तूं साखी चेतनु आहीं",
+  "romanTitle": "Tu Sakhi Chetan Aahin",
+  "firstLine": "तूं साखी चेतनु आहीं",
+  "heading": "।। रागु पहाड़ी भजनु ।। 42 ।। 487 ।।",
+  "tek": [
+    "तूं साखी चेतनु आहीं ।",
+    "तूं सभिनी खां न्यारो, कुछ कंहिंसां शामिलु नाहीं"
+  ],
+  "romanTek": [
+    "Tu Sakhi Chetan Aahin",
+    "Tu Sabhini Khaan Nyaro, Kuchh Kahhisan Shamil Nahi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हिन तन सां तुंहिंजो छाहे, तनु मास हदनि जो आहे ।",
+        "भलि कहिड़ा रूप मटाए, तूं कोन थो रूप मटाई ॥"
+      ],
+      "romanLines": [
+        "Hin Tan Saan Tuhinjo Chhahe, Tan Mas Hadan Jo Aahe",
+        "Bhal Kahira Roop Matae, Tu Kon Tho Roop Matai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हिन मन सां तुंहिंजो छाहे, मनु माया जी वथु आहे ।",
+        "भलि केदाहुं भी पियो काहे, तूं कोन थो केदाहु काहीं"
+      ],
+      "romanLines": [
+        "Hin Man Saan Tuhinjo Chhahe, Man Maya Ji Vath Aahe",
+        "Bhal Kedah Bhi Piyo Kahe, Tu Kon Tho Kedahun Kahin"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हिन बुद्धि सां तुंहिंजो छाहे, बुद्धि भूतनि मां थी आहे।",
+        "भलि कहिड़ा रंग रचाए, तूं कोन थो रंग रचाई"
+      ],
+      "romanLines": [
+        "Hin Buddhi Saan Tuhinjo Chhahe, Buddhi Bhutan Maan Thi Aahe",
+        "Bhal Kahira Rang Rachae, Tu Kon Tho Rang Rachai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "तूं प्राणनि खे थो जाणीं, ऐं इन्द्रियुनि कारि सुव्नाणीं ।",
+        "कहे टेऊँ पाणु पछाणीं, छो न सोइहम् नादु वजाईं"
+      ],
+      "romanLines": [
+        "Tu Pranan Khe Tho Jaani, Ain Indriyun Kar Sunjmanin",
+        "Kahe Teun Paan Pachhanin, Chho Na Soham Nad Vajai"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "तूं साखी चेतनु आहीं ।",
+      "तूं सभिनी खां न्यारो, कुछ कंहिंसां शामिलु नाहीं"
+    ],
+    [
+      "हिन तन सां तुंहिंजो छाहे, तनु मास हदनि जो आहे ।",
+      "भलि कहिड़ा रूप मटाए, तूं कोन थो रूप मटाई ॥"
+    ],
+    [
+      "हिन मन सां तुंहिंजो छाहे, मनु माया जी वथु आहे ।",
+      "भलि केदाहुं भी पियो काहे, तूं कोन थो केदाहु काहीं"
+    ],
+    [
+      "हिन बुद्धि सां तुंहिंजो छाहे, बुद्धि भूतनि मां थी आहे।",
+      "भलि कहिड़ा रंग रचाए, तूं कोन थो रंग रचाई"
+    ],
+    [
+      "तूं प्राणनि खे थो जाणीं, ऐं इन्द्रियुनि कारि सुव्नाणीं ।",
+      "कहे टेऊँ पाणु पछाणीं, छो न सोइहम् नादु वजाईं"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tu Sakhi Chetan Aahin",
+      "Tu Sabhini Khaan Nyaro, Kuchh Kahhisan Shamil Nahi"
+    ],
+    [
+      "Hin Tan Saan Tuhinjo Chhahe, Tan Mas Hadan Jo Aahe",
+      "Bhal Kahira Roop Matae, Tu Kon Tho Roop Matai"
+    ],
+    [
+      "Hin Man Saan Tuhinjo Chhahe, Man Maya Ji Vath Aahe",
+      "Bhal Kedah Bhi Piyo Kahe, Tu Kon Tho Kedahun Kahin"
+    ],
+    [
+      "Hin Buddhi Saan Tuhinjo Chhahe, Buddhi Bhutan Maan Thi Aahe",
+      "Bhal Kahira Rang Rachae, Tu Kon Tho Rang Rachai"
+    ],
+    [
+      "Tu Pranan Khe Tho Jaani, Ain Indriyun Kar Sunjmanin",
+      "Kahe Teun Paan Pachhanin, Chho Na Soham Nad Vajai"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 42,
+  "overallOrder": 487,
+  "bhajanNumber": 487,
+  "pageNumber": 269,
+  "pageLabel": "269",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 269",
+  "updatedAt": "2026-12-21"
+}

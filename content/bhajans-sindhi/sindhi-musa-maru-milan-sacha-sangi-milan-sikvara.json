@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-musa-maru-milan-sacha-sangi-milan-sikvara",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-musa-maru-milan-sacha-sangi-milan-sikvara",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "मूंसा मारू मिलनि, सचा सांगी मिलनि, सिकवारा",
+  "romanTitle": "Musa Maru Milan, Sacha Sangi Milan, Sikvara",
+  "firstLine": "मूंसा मारू मिलनि, सचा सांगी मिलनि, सिकवारा",
+  "heading": "।। रागु पीलो भजनु ।। 31 ।। 591 ।।",
+  "tek": [
+    "मूंसा मारू मिलनि, सचा सांगी मिलनि, सिकवारा ।",
+    "आहिनि प्राननि जा जे पियारा"
+  ],
+  "romanTek": [
+    "Musa Maru Milan, Sacha Sangi Milan, Sikvara",
+    "Aahin Pranan Ja Je Piyara"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "आहि मारुनि जी मुहिबत मन में, वजे तार थी तिनिजी तन में।",
+        "मुरिकी मन खे मोहिनि,दिलि जा दारा धोइ़नि, दिलिदारा"
+      ],
+      "romanLines": [
+        "Aahi Marun Ji Muhibat Man Mein, Vaje Tar Thi Tiniji Tan Me",
+        "Muriki Man Khe Mohinidil Ja Dag Dhoin, Dilidara"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जिनि सांगिनि सां गदु त गुज़ारियुमि, खणी नेण थे जिनिखे निहारियुमि।",
+        "सेई सजण अचनि, रयूं रंग में रचनि, करि दीदारा"
+      ],
+      "romanLines": [
+        "Jin Sangin Saan Gad Ta Guzariyum, Khani Nen The Jinikhe Nihariyum",
+        "Sei Sajan Achan, Ragun Rang Mein Rachan, Kar Didara"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बिना सांगिनि जे न सुहां थो, सदा राह दिसी मां रुआं थो ।",
+        "कदहिं बाझ करे, ईंदा पेर भरे, बाझारा"
+      ],
+      "romanLines": [
+        "Bina Sangin Je Na Sunhan Tho, Sada Rah Disi Maan Ruan Tho",
+        "Kad Bajh Kare, Ida Per Bhare, Bajhara"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "रोई टेऊँ थो रोजु पुकारे, मुं्हिजो साहु सांगिनि खे थो सारे ।",
+        "शल दर्शन थियनि, अची दातियूं दियनि, दातारा"
+      ],
+      "romanLines": [
+        "Roi Teun Tho Roj Pukare, Muhinjo Sah Sangin Khe Tho Sare",
+        "Shal Darshan Thiyan, Achi Datiyun Diyan, Datara"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मूंसा मारू मिलनि, सचा सांगी मिलनि, सिकवारा ।",
+      "आहिनि प्राननि जा जे पियारा"
+    ],
+    [
+      "आहि मारुनि जी मुहिबत मन में, वजे तार थी तिनिजी तन में।",
+      "मुरिकी मन खे मोहिनि,दिलि जा दारा धोइ़नि, दिलिदारा"
+    ],
+    [
+      "जिनि सांगिनि सां गदु त गुज़ारियुमि, खणी नेण थे जिनिखे निहारियुमि।",
+      "सेई सजण अचनि, रयूं रंग में रचनि, करि दीदारा"
+    ],
+    [
+      "बिना सांगिनि जे न सुहां थो, सदा राह दिसी मां रुआं थो ।",
+      "कदहिं बाझ करे, ईंदा पेर भरे, बाझारा"
+    ],
+    [
+      "रोई टेऊँ थो रोजु पुकारे, मुं्हिजो साहु सांगिनि खे थो सारे ।",
+      "शल दर्शन थियनि, अची दातियूं दियनि, दातारा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Musa Maru Milan, Sacha Sangi Milan, Sikvara",
+      "Aahin Pranan Ja Je Piyara"
+    ],
+    [
+      "Aahi Marun Ji Muhibat Man Mein, Vaje Tar Thi Tiniji Tan Me",
+      "Muriki Man Khe Mohinidil Ja Dag Dhoin, Dilidara"
+    ],
+    [
+      "Jin Sangin Saan Gad Ta Guzariyum, Khani Nen The Jinikhe Nihariyum",
+      "Sei Sajan Achan, Ragun Rang Mein Rachan, Kar Didara"
+    ],
+    [
+      "Bina Sangin Je Na Sunhan Tho, Sada Rah Disi Maan Ruan Tho",
+      "Kad Bajh Kare, Ida Per Bhare, Bajhara"
+    ],
+    [
+      "Roi Teun Tho Roj Pukare, Muhinjo Sah Sangin Khe Tho Sare",
+      "Shal Darshan Thiyan, Achi Datiyun Diyan, Datara"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 31,
+  "overallOrder": 591,
+  "bhajanNumber": 591,
+  "pageNumber": 326,
+  "pageLabel": "326",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 326",
+  "updatedAt": "2026-12-21"
+}

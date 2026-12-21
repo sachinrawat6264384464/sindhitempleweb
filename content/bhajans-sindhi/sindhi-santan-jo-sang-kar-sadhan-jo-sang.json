@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-santan-jo-sang-kar-sadhan-jo-sang",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santan-jo-sang-kar-sadhan-jo-sang",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "संतनि जो संगु, करि साधनि जो संगु",
+  "romanTitle": "Santan Jo Sang, Kar Sadhan Jo Sang",
+  "firstLine": "संतनि जो संगु, करि साधनि जो संगु",
+  "heading": "।। रागु आसा भजनु ।। 41 ।। 73 ।।",
+  "tek": [
+    "संतनि जो संगु, करि साधनि जो संगु,",
+    "जे चाहीं पंहिंजो कल्यानु, सिखी बढ़ संतनि खां तूं ज्ञानु"
+  ],
+  "romanTek": [
+    "Santan Jo Sang, Kar Sadhan Jo Sang,",
+    "Je Chahin Pahijo Kalyan, Sikhi Vadh Santan Khaan Tu Gyaan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संतनि संग बिनु सुमति अचे ना सुमति बिना ना ज्ञानु।",
+        "ज्ञान बिना ना मुक्ति मिले ही वेदनि जो वख्त्रियानु"
+      ],
+      "romanLines": [
+        "Santan Sang Bin Sumti Ache Na Sumti Bina Na Gyaan",
+        "Gyaan Bina Na Mukti Mile Hi Vedan Jo Vakhiyan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संतनि बिनु ना कंहिंजो थियो आ जण में निसितारो ।",
+        "महिल अज्ां भी कीन वई करि संतनि दे लारो"
+      ],
+      "romanLines": [
+        "Santan Bin Na Kanhijo Thiyo Aa Jag Mein Nisitaro",
+        "Mahil Anjjan Bhi Kin Vai Kar Santan De Laro"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "औरब्रीअ वेल करे नां रख्रिया संतनि बिनु कोई ।",
+        "कहे टेऊँ करि सत्संग तांते सुखड़ा दे जोई"
+      ],
+      "romanLines": [
+        "Auokhia Vel Kare Naan Rakhiya Santan Bin Koi",
+        "Kahe Teun Kar Satsang Tante Sukhra De Joi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संतनि जो संगु, करि साधनि जो संगु,",
+      "जे चाहीं पंहिंजो कल्यानु, सिखी बढ़ संतनि खां तूं ज्ञानु"
+    ],
+    [
+      "संतनि संग बिनु सुमति अचे ना सुमति बिना ना ज्ञानु।",
+      "ज्ञान बिना ना मुक्ति मिले ही वेदनि जो वख्त्रियानु"
+    ],
+    [
+      "संतनि बिनु ना कंहिंजो थियो आ जण में निसितारो ।",
+      "महिल अज्ां भी कीन वई करि संतनि दे लारो"
+    ],
+    [
+      "औरब्रीअ वेल करे नां रख्रिया संतनि बिनु कोई ।",
+      "कहे टेऊँ करि सत्संग तांते सुखड़ा दे जोई"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santan Jo Sang, Kar Sadhan Jo Sang,",
+      "Je Chahin Pahijo Kalyan, Sikhi Vadh Santan Khaan Tu Gyaan"
+    ],
+    [
+      "Santan Sang Bin Sumti Ache Na Sumti Bina Na Gyaan",
+      "Gyaan Bina Na Mukti Mile Hi Vedan Jo Vakhiyan"
+    ],
+    [
+      "Santan Bin Na Kanhijo Thiyo Aa Jag Mein Nisitaro",
+      "Mahil Anjjan Bhi Kin Vai Kar Santan De Laro"
+    ],
+    [
+      "Auokhia Vel Kare Naan Rakhiya Santan Bin Koi",
+      "Kahe Teun Kar Satsang Tante Sukhra De Joi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 41,
+  "overallOrder": 73,
+  "bhajanNumber": 73,
+  "pageNumber": 39,
+  "pageLabel": "39",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 39",
+  "updatedAt": "2026-12-21"
+}

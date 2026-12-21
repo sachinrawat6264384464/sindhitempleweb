@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-samujhi-galh-priyan-ji-sari",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-samujhi-galh-priyan-ji-sari",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "समुझी गाल्नहि प्रियनि जी सारी",
+  "romanTitle": "Samujhi Galh Priyan Ji Sari",
+  "firstLine": "समुझी गाल्नहि प्रियनि जी सारी",
+  "heading": "।। रागु कोह्यारी भजनु ।। 7 ।। 360 ।।",
+  "tek": [
+    "समुझी गाल्नहि प्रियनि जी सारी,",
+    "आशिक जण में रहनि निमाणा"
+  ],
+  "romanTek": [
+    "Samujhi Galh Priyan Ji Sari,",
+    "Ashik Jag Mein Rahan Nimana"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "डौल दुनियां जा सभई डाहे, लोकनि जा लायापा लाहे।",
+        "वेठा विरिह जा करे विछाणा ॥"
+      ],
+      "romanLines": [
+        "Dol Duniya Ja Sabhi Dahe, Lokan Ja Lagapa Laahe",
+        "Vetha Virih Ja Kare Vichhana"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "महिबत जो से वखरु विहाइनि, परमार्थ दे कामिल काहिनि।",
+        "नांव अलख जे वतनि विकाणा"
+      ],
+      "romanLines": [
+        "Mahibat Jo Se Vakhar Vihain, Parmarth De Kamil Kahin",
+        "Nanv Alakh Je Vatan Vikana"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हु हुअण जो सभई हारे, क्षमा गरीबी धीरजु धारे ।",
+        "राज़ी रहनि हरि रंग में राणा"
+      ],
+      "romanLines": [
+        "Hath Huan Jo Sabhi Hare, Kshama Gharibi Dhiraj Dhare",
+        "Razi Rahan Hari Rag Mein Rana"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ से पूर पचाइनि, लिक्यो लालण लड़ लिअड़ा पाइनि।",
+        "वहिदत में से करनि वथाणा"
+      ],
+      "romanLines": [
+        "Kahe Teun Se Pur Pachain, Likyo Lalan Lai Liara Pain",
+        "Vahidat Mein Se Karan Vathana"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "समुझी गाल्नहि प्रियनि जी सारी,",
+      "आशिक जण में रहनि निमाणा"
+    ],
+    [
+      "डौल दुनियां जा सभई डाहे, लोकनि जा लायापा लाहे।",
+      "वेठा विरिह जा करे विछाणा ॥"
+    ],
+    [
+      "महिबत जो से वखरु विहाइनि, परमार्थ दे कामिल काहिनि।",
+      "नांव अलख जे वतनि विकाणा"
+    ],
+    [
+      "हु हुअण जो सभई हारे, क्षमा गरीबी धीरजु धारे ।",
+      "राज़ी रहनि हरि रंग में राणा"
+    ],
+    [
+      "कहे टेऊँ से पूर पचाइनि, लिक्यो लालण लड़ लिअड़ा पाइनि।",
+      "वहिदत में से करनि वथाणा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Samujhi Galh Priyan Ji Sari,",
+      "Ashik Jag Mein Rahan Nimana"
+    ],
+    [
+      "Dol Duniya Ja Sabhi Dahe, Lokan Ja Lagapa Laahe",
+      "Vetha Virih Ja Kare Vichhana"
+    ],
+    [
+      "Mahibat Jo Se Vakhar Vihain, Parmarth De Kamil Kahin",
+      "Nanv Alakh Je Vatan Vikana"
+    ],
+    [
+      "Hath Huan Jo Sabhi Hare, Kshama Gharibi Dhiraj Dhare",
+      "Razi Rahan Hari Rag Mein Rana"
+    ],
+    [
+      "Kahe Teun Se Pur Pachain, Likyo Lalan Lai Liara Pain",
+      "Vahidat Mein Se Karan Vathana"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 7,
+  "overallOrder": 360,
+  "bhajanNumber": 360,
+  "pageNumber": 202,
+  "pageLabel": "202",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 202",
+  "updatedAt": "2026-12-21"
+}

@@ -15,6 +15,10 @@ import {
   ZoomOut,
   RotateCcw,
 } from "lucide-react";
+import {
+  formatBookPageMeta,
+  getDevanagariScriptLabel,
+} from "@/lib/books";
 import { Bhajan, Category } from "@/lib/types";
 import BhajanCard from "./BhajanCard";
 
@@ -141,9 +145,14 @@ export default function LyricsReaderClient({
             </span>
           </Link>
 
-          <span className="text-xs text-stone-500 font-medium">
-            Order #{bhajan.displayOrder} in category
-          </span>
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="text-xs px-2.5 py-1 rounded-full bg-stone-100 text-stone-700 font-semibold border border-stone-200">
+              {formatBookPageMeta(bhajan)}
+            </span>
+            <span className="text-xs text-stone-500 font-medium">
+              Order #{bhajan.displayOrder} in category
+            </span>
+          </div>
         </div>
 
         <div>
@@ -200,7 +209,7 @@ export default function LyricsReaderClient({
             }`}
             aria-pressed={activeScript === "hindi"}
           >
-            हिंदी (Devanagari)
+            {getDevanagariScriptLabel(bhajan.bookId)}
           </button>
           <button
             type="button"

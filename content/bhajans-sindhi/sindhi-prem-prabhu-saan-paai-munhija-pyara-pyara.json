@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-prem-prabhu-saan-paai-munhija-pyara-pyara",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-prem-prabhu-saan-paai-munhija-pyara-pyara",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "प्रेमु प्रभूअ सां पाइ, मुंहिंजा प्यारा प्यारा",
+  "romanTitle": "Prem Prabhu Saan Paai, Munhija Pyara Pyara",
+  "firstLine": "प्रेमु प्रभूअ सां पाइ, मुंहिंजा प्यारा प्यारा",
+  "heading": "।। रागु पहाड़ी भजनु ।। 32 ।। 477 ।।",
+  "tek": [
+    "प्रेमु प्रभूअ सां पाइ, मुंहिंजा प्यारा प्यारा"
+  ],
+  "romanTek": [
+    "Prem Prabhu Saan Paai, Munhija Pyara Pyara"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ज़ाति पाति ते न प्रसननु थे थो, प्रेमु दिसी हरि दर्शनु दे थो,",
+        "प्रेम सां रामु रिझाइ"
+      ],
+      "romanLines": [
+        "Zat Pat Te Na Prasann The Tho, Prem Disi Hari Darshan De Tho,",
+        "Prem Saan Ram Rijhai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "प्रेमु प्रभूअ सां जंहिं आ पातो, वारे छदियो तंहिं जम जो खातो ,",
+        "प्रेम जी जोति जगाइ"
+      ],
+      "romanLines": [
+        "Prem Prabhunja Saan Jah Aa Pato, Vare Chhadiyo Tahin Jam Jo Khato,",
+        "Prem Ji Jot Jagai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "प्रेम जे रंग में जोई रचे थो, प्रभू तंहिं वटि पाण अचे थो,",
+        "मन में प्रेम वधाइ"
+      ],
+      "romanLines": [
+        "Prem Je Rang Mein Joi Rache Tho, Prabhu Tahin Vat Paan Ache Tho,",
+        "Man Mein Prem Badhai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ हरि प्रेम जो प्यासी, प्रेम मन्दिर में आहि निवासी,",
+        "प्रेम सां हरिगुन जाइ"
+      ],
+      "romanLines": [
+        "Kahe Teun Hari Prem Jo Pyasi, Prem Mandir Mein Aahi Nivasi,",
+        "Prem Saan Harigun Garai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रेमु प्रभूअ सां पाइ, मुंहिंजा प्यारा प्यारा"
+    ],
+    [
+      "ज़ाति पाति ते न प्रसननु थे थो, प्रेमु दिसी हरि दर्शनु दे थो,",
+      "प्रेम सां रामु रिझाइ"
+    ],
+    [
+      "प्रेमु प्रभूअ सां जंहिं आ पातो, वारे छदियो तंहिं जम जो खातो ,",
+      "प्रेम जी जोति जगाइ"
+    ],
+    [
+      "प्रेम जे रंग में जोई रचे थो, प्रभू तंहिं वटि पाण अचे थो,",
+      "मन में प्रेम वधाइ"
+    ],
+    [
+      "कहे टेऊँ हरि प्रेम जो प्यासी, प्रेम मन्दिर में आहि निवासी,",
+      "प्रेम सां हरिगुन जाइ"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Prem Prabhu Saan Paai, Munhija Pyara Pyara"
+    ],
+    [
+      "Zat Pat Te Na Prasann The Tho, Prem Disi Hari Darshan De Tho,",
+      "Prem Saan Ram Rijhai"
+    ],
+    [
+      "Prem Prabhunja Saan Jah Aa Pato, Vare Chhadiyo Tahin Jam Jo Khato,",
+      "Prem Ji Jot Jagai"
+    ],
+    [
+      "Prem Je Rang Mein Joi Rache Tho, Prabhu Tahin Vat Paan Ache Tho,",
+      "Man Mein Prem Badhai"
+    ],
+    [
+      "Kahe Teun Hari Prem Jo Pyasi, Prem Mandir Mein Aahi Nivasi,",
+      "Prem Saan Harigun Garai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 32,
+  "overallOrder": 477,
+  "bhajanNumber": 477,
+  "pageNumber": 264,
+  "pageLabel": "264",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 264",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,119 @@
+{
+  "id": "sindhi-veh-na-musaphir-vat-tekhuli-bandar-ji-ta-bazar-thai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-veh-na-musaphir-vat-tekhuli-bandar-ji-ta-bazar-thai",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "वेहु न मुसाफिर वाट ते,खुली बन्दर जी त बज़ारि थई",
+  "romanTitle": "Veh Na Musaphir Vat Tekhuli Bandar Ji Ta Bazar Thai",
+  "firstLine": "वेहु न मुसाफिर वाट ते,खुली बन्दर जी त बज़ारि थई",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 28 ।। 560 ।।",
+  "tek": [
+    "वेहु न मुसाफिर वाट ते,खुली बन्दर जी त बज़ारि थई"
+  ],
+  "romanTek": [
+    "Veh Na Musaphir Vat Tekhuli Bandar Ji Ta Bazar Thai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जल्दी पहुचिजि राति पवे ना, जहरी विच में रारि थई"
+      ],
+      "romanLines": [
+        "Jaldi Pahuchij Rat Pave Na, Gahri Vich Mein Ghar Thai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दींह तते भी काहिजि अगयिते, वेझी उति वणिकारि थई"
+      ],
+      "romanLines": [
+        "Dinh Tate Bhi Kahij Agte, Vejhi Ut Vanikar Thai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "समुझी समुझी वणिजु कजांइ तूं,जूंगनि जी जुफ्तार थई"
+      ],
+      "romanLines": [
+        "Samujhi Samujhi Vanij Kajani Tu,Gungan Ji Guphtar Thai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "समरु सम्भारे साणु खणिजि जो,आरिव्रर हलिणो पारि थई"
+      ],
+      "romanLines": [
+        "Samar Sambhare Saan Khanij Joarkhir Halino Paar Thai"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहे टेऊँ हलु हिमथ रखी तूं, दिलि में जे दरिकारि थई"
+      ],
+      "romanLines": [
+        "Kahe Teun Hal Himath Rakhi Tu, Dil Mein Je Darikar Thai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "वेहु न मुसाफिर वाट ते,खुली बन्दर जी त बज़ारि थई"
+    ],
+    [
+      "जल्दी पहुचिजि राति पवे ना, जहरी विच में रारि थई"
+    ],
+    [
+      "दींह तते भी काहिजि अगयिते, वेझी उति वणिकारि थई"
+    ],
+    [
+      "समुझी समुझी वणिजु कजांइ तूं,जूंगनि जी जुफ्तार थई"
+    ],
+    [
+      "समरु सम्भारे साणु खणिजि जो,आरिव्रर हलिणो पारि थई"
+    ],
+    [
+      "कहे टेऊँ हलु हिमथ रखी तूं, दिलि में जे दरिकारि थई"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Veh Na Musaphir Vat Tekhuli Bandar Ji Ta Bazar Thai"
+    ],
+    [
+      "Jaldi Pahuchij Rat Pave Na, Gahri Vich Mein Ghar Thai"
+    ],
+    [
+      "Dinh Tate Bhi Kahij Agte, Vejhi Ut Vanikar Thai"
+    ],
+    [
+      "Samujhi Samujhi Vanij Kajani Tu,Gungan Ji Guphtar Thai"
+    ],
+    [
+      "Samar Sambhare Saan Khanij Joarkhir Halino Paar Thai"
+    ],
+    [
+      "Kahe Teun Hal Himath Rakhi Tu, Dil Mein Je Darikar Thai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 28,
+  "overallOrder": 560,
+  "bhajanNumber": 560,
+  "pageNumber": 309,
+  "pageLabel": "309",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 309",
+  "updatedAt": "2026-12-21"
+}

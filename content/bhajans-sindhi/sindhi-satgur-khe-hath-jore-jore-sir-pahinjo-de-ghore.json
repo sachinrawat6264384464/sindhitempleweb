@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-satgur-khe-hath-jore-jore-sir-pahinjo-de-ghore",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-khe-hath-jore-jore-sir-pahinjo-de-ghore",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "सत्युर खे हथ जोड़े जोड़े, सिरु पंहिंजो दे घोरे",
+  "romanTitle": "Satgur Khe Hath Jore Jore, Sir Pahinjo De Ghore",
+  "firstLine": "सत्युर खे हथ जोड़े जोड़े, सिरु पंहिंजो दे घोरे",
+  "heading": "।। रागु आसा भजनु ।। 15 ।। 47 ।।",
+  "tek": [
+    "सत्युर खे हथ जोड़े जोड़े, सिरु पंहिंजो दे घोरे"
+  ],
+  "romanTek": [
+    "Satgur Khe Hath Jore Jore, Sir Pahinjo De Ghore"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गुर चरननि जी करि तूं सेवा, पाइजि पूरणु आतमु देवा,",
+        "बंधन जग जा छोड़े"
+      ],
+      "romanLines": [
+        "Gur Charnan Ji Kar Tu Seva, Paaij Puran Aatam Deva,",
+        "Bandhan Jag Ja Chhore"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "गुर मन्त्र में सुरिति समाइजि, गुर मूरत में नृति मिलाइजि,",
+        "माया खां मुह मोड़े"
+      ],
+      "romanLines": [
+        "Gur Mantr Mein Surti Samaij, Gur Murat Mein Nrit Milaij,",
+        "Maya Khaan Munhun More"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "समिता जी वठु समुझ गुरनि खां, बोध संदी वढु बूझ युरनि खा,",
+        "बियाई छदि तूं बोड़े"
+      ],
+      "romanLines": [
+        "Samita Ji Vadh Samujh Guran Khaan, Bodh Sandi Vath Bujh Guran Khaan,",
+        "Biyai Chhad Tu Bore"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुरु गोबिंदु जाणी, श्रद्धा सां पढ़ तंहिंजी बाणी,",
+        "ट्णा दुनियां जा टोड़े 4"
+      ],
+      "romanLines": [
+        "Kahe Teun Guru Gobind Jaani, Shraddha Saan Parh Tanhiji Bani,",
+        "Tagha Duniya Ja Tore"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्युर खे हथ जोड़े जोड़े, सिरु पंहिंजो दे घोरे"
+    ],
+    [
+      "गुर चरननि जी करि तूं सेवा, पाइजि पूरणु आतमु देवा,",
+      "बंधन जग जा छोड़े"
+    ],
+    [
+      "गुर मन्त्र में सुरिति समाइजि, गुर मूरत में नृति मिलाइजि,",
+      "माया खां मुह मोड़े"
+    ],
+    [
+      "समिता जी वठु समुझ गुरनि खां, बोध संदी वढु बूझ युरनि खा,",
+      "बियाई छदि तूं बोड़े"
+    ],
+    [
+      "कहे टेऊँ गुरु गोबिंदु जाणी, श्रद्धा सां पढ़ तंहिंजी बाणी,",
+      "ट्णा दुनियां जा टोड़े 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Khe Hath Jore Jore, Sir Pahinjo De Ghore"
+    ],
+    [
+      "Gur Charnan Ji Kar Tu Seva, Paaij Puran Aatam Deva,",
+      "Bandhan Jag Ja Chhore"
+    ],
+    [
+      "Gur Mantr Mein Surti Samaij, Gur Murat Mein Nrit Milaij,",
+      "Maya Khaan Munhun More"
+    ],
+    [
+      "Samita Ji Vadh Samujh Guran Khaan, Bodh Sandi Vath Bujh Guran Khaan,",
+      "Biyai Chhad Tu Bore"
+    ],
+    [
+      "Kahe Teun Guru Gobind Jaani, Shraddha Saan Parh Tanhiji Bani,",
+      "Tagha Duniya Ja Tore"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 15,
+  "overallOrder": 47,
+  "bhajanNumber": 47,
+  "pageNumber": 25,
+  "pageLabel": "25",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 25",
+  "updatedAt": "2026-12-21"
+}

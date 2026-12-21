@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-vakt-vinjai-na-vehi-vehi-paan-andar-pas-pehi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-vakt-vinjai-na-vehi-vehi-paan-andar-pas-pehi",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "वकतु वित्माइ न वेही वेही, पाणु अन्दरि पसु पेही",
+  "romanTitle": "Vakt Vinjai Na Vehi Vehi, Paan Andar Pas Pehi",
+  "firstLine": "वकतु वित्माइ न वेही वेही, पाणु अन्दरि पसु पेही",
+  "heading": "।। रागु आसा भजनु ।। 14 ।। 46 ।।",
+  "tek": [
+    "वकतु वित्माइ न वेही वेही, पाणु अन्दरि पसु पेही"
+  ],
+  "romanTek": [
+    "Vakt Vinjai Na Vehi Vehi, Paan Andar Pas Pehi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मनुष चोले जो कदुरू सुजाणी, स्वास अमोलक माणिक जाणी,",
+        "सफ़ली करि तूं देही ॥"
+      ],
+      "romanLines": [
+        "Manush Chole Jo Kadur Sunjani, Swas Amolak Manik Jaani,",
+        "Safli Kar Tu Dehi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जूठे जग खां करि तूं गोशो, राम भजन जो खणु तूं तोशो,",
+        "छदे ख्याल सभेई"
+      ],
+      "romanLines": [
+        "Juthe Jag Khaan Kar Tu Gosho, Ram Bhajan Jo Khan Tu Tosho,",
+        "Chhade Khyal Sabhei"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "श्रद्धा सां करि सेवा गुर जी, सुधि लह्ठ पंहिंजे आतम घर जी,",
+        "पाइ स्वरूपु स्नेही"
+      ],
+      "romanLines": [
+        "Shraddha Saan Kar Seva Gur Ji, Sudh Lah Pahinje Aatam Ghar Ji,",
+        "Paai Svarup Snehi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कटि जूणि चोरासी, अमरापुरि जो थीउ तूं वासी,",
+        "जनमु मरणु कटि बेई"
+      ],
+      "romanLines": [
+        "Kahe Teun Kat Jun Chorasi, Amrapur Jo Thiu Tu Vasi,",
+        "Janam Maran Kat Bei"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "वकतु वित्माइ न वेही वेही, पाणु अन्दरि पसु पेही"
+    ],
+    [
+      "मनुष चोले जो कदुरू सुजाणी, स्वास अमोलक माणिक जाणी,",
+      "सफ़ली करि तूं देही ॥"
+    ],
+    [
+      "जूठे जग खां करि तूं गोशो, राम भजन जो खणु तूं तोशो,",
+      "छदे ख्याल सभेई"
+    ],
+    [
+      "श्रद्धा सां करि सेवा गुर जी, सुधि लह्ठ पंहिंजे आतम घर जी,",
+      "पाइ स्वरूपु स्नेही"
+    ],
+    [
+      "कहे टेऊँ कटि जूणि चोरासी, अमरापुरि जो थीउ तूं वासी,",
+      "जनमु मरणु कटि बेई"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Vakt Vinjai Na Vehi Vehi, Paan Andar Pas Pehi"
+    ],
+    [
+      "Manush Chole Jo Kadur Sunjani, Swas Amolak Manik Jaani,",
+      "Safli Kar Tu Dehi"
+    ],
+    [
+      "Juthe Jag Khaan Kar Tu Gosho, Ram Bhajan Jo Khan Tu Tosho,",
+      "Chhade Khyal Sabhei"
+    ],
+    [
+      "Shraddha Saan Kar Seva Gur Ji, Sudh Lah Pahinje Aatam Ghar Ji,",
+      "Paai Svarup Snehi"
+    ],
+    [
+      "Kahe Teun Kat Jun Chorasi, Amrapur Jo Thiu Tu Vasi,",
+      "Janam Maran Kat Bei"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 14,
+  "overallOrder": 46,
+  "bhajanNumber": 46,
+  "pageNumber": 25,
+  "pageLabel": "25",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 25",
+  "updatedAt": "2026-12-21"
+}

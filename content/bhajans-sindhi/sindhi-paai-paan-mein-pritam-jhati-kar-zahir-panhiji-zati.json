@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-paai-paan-mein-pritam-jhati-kar-zahir-panhiji-zati",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-paai-paan-mein-pritam-jhati-kar-zahir-panhiji-zati",
+  "categoryId": "sindhi-raag-khambhaat",
+  "categoryName": "रागु खंभातु",
+  "romanCategoryName": "Raag Khambhaat",
+  "title": "पाइ पाण में प्रीतम झाती। करि ज़ाहिर पंहिंजी ज़ाती",
+  "romanTitle": "Paai Paan Mein Pritam Jhati | Kar Zahir Panhiji Zati",
+  "firstLine": "पाइ पाण में प्रीतम झाती। करि ज़ाहिर पंहिंजी ज़ाती",
+  "heading": "।। रागु खंभातु भजनु ।। 15 ।। 396 ।।",
+  "tek": [
+    "पाइ पाण में प्रीतम झाती। करि ज़ाहिर पंहिंजी ज़ाती ।",
+    "माणि मौज सची दींह राती"
+  ],
+  "romanTek": [
+    "Paai Paan Mein Pritam Jhati | Kar Zahir Panhiji Zati",
+    "Man Moj Sachi Dinhan Rati"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अंतर्मुखु अभ्यासु करे तूं, पाइजि मन में शान्ती ।",
+        "बाहरमुखिता में सभु दुख थी, मिटे न भेद भ्रान्ती"
+      ],
+      "romanLines": [
+        "Antarmukh Abhyas Kare Tu, Paaij Man Mein Shanti",
+        "Bahramukhita Mein Sab Dukh Thi, Mite Na Bhed Bhranti"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पाण में पाणु विञ्माए पति पति, प्रीतम जी पढ़पाती ।",
+        "ज़ाति सिफाति जो भेदु मिटाए, अंतरि रहु एकान्ती"
+      ],
+      "romanLines": [
+        "Paan Mein Paan Vinjnjae Pal Pal, Pritam Ji Parhpati",
+        "Zat Siphat Jo Bhed Mitaye, Antar Rah Ekanti"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ हीअ संतनि शिक्षा, सर्व सुखनि जी दाती ।",
+        "असुली पंहिंजो रूपु सुव्माणी, पाइजि काइमु क्रान्ती"
+      ],
+      "romanLines": [
+        "Kahe Teun Hia Santan Shiksha, Sarv Sukhan Ji Dati",
+        "Asuli Pahinjo Roop Sunjjhani, Paaij Kaim Kranti"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पाइ पाण में प्रीतम झाती। करि ज़ाहिर पंहिंजी ज़ाती ।",
+      "माणि मौज सची दींह राती"
+    ],
+    [
+      "अंतर्मुखु अभ्यासु करे तूं, पाइजि मन में शान्ती ।",
+      "बाहरमुखिता में सभु दुख थी, मिटे न भेद भ्रान्ती"
+    ],
+    [
+      "पाण में पाणु विञ्माए पति पति, प्रीतम जी पढ़पाती ।",
+      "ज़ाति सिफाति जो भेदु मिटाए, अंतरि रहु एकान्ती"
+    ],
+    [
+      "कहे टेऊँ हीअ संतनि शिक्षा, सर्व सुखनि जी दाती ।",
+      "असुली पंहिंजो रूपु सुव्माणी, पाइजि काइमु क्रान्ती"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Paai Paan Mein Pritam Jhati | Kar Zahir Panhiji Zati",
+      "Man Moj Sachi Dinhan Rati"
+    ],
+    [
+      "Antarmukh Abhyas Kare Tu, Paaij Man Mein Shanti",
+      "Bahramukhita Mein Sab Dukh Thi, Mite Na Bhed Bhranti"
+    ],
+    [
+      "Paan Mein Paan Vinjnjae Pal Pal, Pritam Ji Parhpati",
+      "Zat Siphat Jo Bhed Mitaye, Antar Rah Ekanti"
+    ],
+    [
+      "Kahe Teun Hia Santan Shiksha, Sarv Sukhan Ji Dati",
+      "Asuli Pahinjo Roop Sunjjhani, Paaij Kaim Kranti"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-khambhaat",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 15,
+  "overallOrder": 396,
+  "bhajanNumber": 396,
+  "pageNumber": 219,
+  "pageLabel": "219",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 219",
+  "updatedAt": "2026-12-21"
+}

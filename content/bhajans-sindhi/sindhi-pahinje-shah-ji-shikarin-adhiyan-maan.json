@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-pahinje-shah-ji-shikarin-adhiyan-maan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-pahinje-shah-ji-shikarin-adhiyan-maan",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "पंहिंजे शाह जी शिकारिणि आह्ियां मां",
+  "romanTitle": "Pahinje Shah Ji Shikarin Adhiyan Maan",
+  "firstLine": "पंहिंजे शाह जी शिकारिणि आह्ियां मां",
+  "heading": "।। रागु कोह्यारी भजनु ।। 4 ।। 357 ।।",
+  "tek": [
+    "पंहिंजे शाह जी शिकारिणि आह्ियां मां,",
+    "बियो संसो शोकु न भांयां मां"
+  ],
+  "romanTek": [
+    "Pahinje Shah Ji Shikarin Adhiyan Maan,",
+    "Biyo Sanso Shok Na Bhanyan Maan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "बेहदि बुछिड़ी आऊ भंगियाणी,दरि त धणीअ जे आहियां विकाणी।",
+        "झाड़ रोजु लगायां मां"
+      ],
+      "romanLines": [
+        "Behad Buchhiri Au Bhangiyanidar Ta Dhania Je Aahiyan Vikani",
+        "Jhar Roj Laghayan Maan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "लोकु सजो भलि करे खुवारी,नामु हरीअ जो समुझियुमि भारी।",
+        "नाम सां नींहु निभायां मां"
+      ],
+      "romanLines": [
+        "Lok Sajo Bhal Kare Khuvarinam Hari Jo Samujhiyum Bhari",
+        "Naam Saan Ninhun Nibhayan Maan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "नीच निमाणी असुलु अयाणी, आहियां हरिदमु ऐबनि हाणी।",
+        "प्रियनि खे परिचायां मां"
+      ],
+      "romanLines": [
+        "Nich Nimani Asul Ayani, Aahiyan Hardam Aiban Hani",
+        "Priyan Khe Parichayan Maan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सत्युर समुझायो, हरि रंग में हिकु लालु लखायो।",
+        "सभजी सेव कमायां मां"
+      ],
+      "romanLines": [
+        "Kahe Teun Satgur Samujhayo, Hari Rang Mein Hik Lal Lakhayo",
+        "Sabhji Sev Kamayan Maan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पंहिंजे शाह जी शिकारिणि आह्ियां मां,",
+      "बियो संसो शोकु न भांयां मां"
+    ],
+    [
+      "बेहदि बुछिड़ी आऊ भंगियाणी,दरि त धणीअ जे आहियां विकाणी।",
+      "झाड़ रोजु लगायां मां"
+    ],
+    [
+      "लोकु सजो भलि करे खुवारी,नामु हरीअ जो समुझियुमि भारी।",
+      "नाम सां नींहु निभायां मां"
+    ],
+    [
+      "नीच निमाणी असुलु अयाणी, आहियां हरिदमु ऐबनि हाणी।",
+      "प्रियनि खे परिचायां मां"
+    ],
+    [
+      "कहे टेऊँ सत्युर समुझायो, हरि रंग में हिकु लालु लखायो।",
+      "सभजी सेव कमायां मां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Pahinje Shah Ji Shikarin Adhiyan Maan,",
+      "Biyo Sanso Shok Na Bhanyan Maan"
+    ],
+    [
+      "Behad Buchhiri Au Bhangiyanidar Ta Dhania Je Aahiyan Vikani",
+      "Jhar Roj Laghayan Maan"
+    ],
+    [
+      "Lok Sajo Bhal Kare Khuvarinam Hari Jo Samujhiyum Bhari",
+      "Naam Saan Ninhun Nibhayan Maan"
+    ],
+    [
+      "Nich Nimani Asul Ayani, Aahiyan Hardam Aiban Hani",
+      "Priyan Khe Parichayan Maan"
+    ],
+    [
+      "Kahe Teun Satgur Samujhayo, Hari Rang Mein Hik Lal Lakhayo",
+      "Sabhji Sev Kamayan Maan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 357,
+  "bhajanNumber": 357,
+  "pageNumber": 200,
+  "pageLabel": "200",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 200",
+  "updatedAt": "2026-12-21"
+}

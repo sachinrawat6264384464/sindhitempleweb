@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-banda-banvara-ram-khe-vadh-rijhae",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-banda-banvara-ram-khe-vadh-rijhae",
+  "categoryId": "sindhi-raag-kaamol",
+  "categoryName": "रागु कामोल",
+  "romanCategoryName": "Raag Kaamol",
+  "title": "बन्दा बांवरा, राम खे बढ़ रीझाए",
+  "romanTitle": "Banda Banvara, Ram Khe Vadh Rijhae",
+  "firstLine": "बन्दा बांवरा, राम खे बढ़ रीझाए",
+  "heading": "।। रागु कामोल भजनु ।। 5 ।। 418 ।।",
+  "tek": [
+    "बन्दा बांवरा, राम खे बढ़ रीझाए"
+  ],
+  "romanTek": [
+    "Banda Banvara, Ram Khe Vadh Rijhae"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मोहु माया सां करि ना मूर्ख, माया जूठी आहे ।",
+        "पीर फ़कीर ऐं जोणी झंगम, माया छदिया मुंझाए"
+      ],
+      "romanLines": [
+        "Moh Maya Saan Kar Na Murkh, Maya Juthi Aahe",
+        "Pir Fakir Ain Jogi Jhangam, Maya Chhadiya Munjhae"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "आशा तृष्णा चिन्ता खे तूं , दिलि तां छठिजि हटाए।",
+        "मानुषु चोलो सफलो करि तूं,जोबिन्द जा गुण जाए"
+      ],
+      "romanLines": [
+        "Asha Trishna Chinta Khe Tu, Dil Taan Chhadij Hatae",
+        "Manush Cholo Saphlo Kar Tu,Gobind Ja Gun Gae"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ सुखु शान्ती चाहीं, छठि बिया ख्याल भुलाए।",
+        "राति दींह जपि राम नाम खे,प्रीति गुरूअ सां पाए"
+      ],
+      "romanLines": [
+        "Kahe Teun Sukh Shanti Chahin, Chhad Biya Khyal Bhulae",
+        "Rat Dinh Jap Ram Naam Khe, Priti Gurua Saan Paaye"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बन्दा बांवरा, राम खे बढ़ रीझाए"
+    ],
+    [
+      "मोहु माया सां करि ना मूर्ख, माया जूठी आहे ।",
+      "पीर फ़कीर ऐं जोणी झंगम, माया छदिया मुंझाए"
+    ],
+    [
+      "आशा तृष्णा चिन्ता खे तूं , दिलि तां छठिजि हटाए।",
+      "मानुषु चोलो सफलो करि तूं,जोबिन्द जा गुण जाए"
+    ],
+    [
+      "कहे टेऊँ सुखु शान्ती चाहीं, छठि बिया ख्याल भुलाए।",
+      "राति दींह जपि राम नाम खे,प्रीति गुरूअ सां पाए"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Banda Banvara, Ram Khe Vadh Rijhae"
+    ],
+    [
+      "Moh Maya Saan Kar Na Murkh, Maya Juthi Aahe",
+      "Pir Fakir Ain Jogi Jhangam, Maya Chhadiya Munjhae"
+    ],
+    [
+      "Asha Trishna Chinta Khe Tu, Dil Taan Chhadij Hatae",
+      "Manush Cholo Saphlo Kar Tu,Gobind Ja Gun Gae"
+    ],
+    [
+      "Kahe Teun Sukh Shanti Chahin, Chhad Biya Khyal Bhulae",
+      "Rat Dinh Jap Ram Naam Khe, Priti Gurua Saan Paaye"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kaamol",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 418,
+  "bhajanNumber": 418,
+  "pageNumber": 233,
+  "pageLabel": "233",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 233",
+  "updatedAt": "2026-12-21"
+}

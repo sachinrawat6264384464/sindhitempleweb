@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-kar-prem-saan-pyara-bhaghivan-jo-bhajan-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kar-prem-saan-pyara-bhaghivan-jo-bhajan-tu",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "करि प्रेम सां प्यारा भगिवान जो भजनु तूं",
+  "romanTitle": "Kar Prem Saan Pyara Bhaghivan Jo Bhajan Tu",
+  "firstLine": "करि प्रेम सां प्यारा भगिवान जो भजनु तूं",
+  "heading": "।। रागु भैरवी भजनु ।। 72 ।। 217 ।।",
+  "tek": [
+    "करि प्रेम सां प्यारा भगिवान जो भजनु तूं"
+  ],
+  "romanTek": [
+    "Kar Prem Saan Pyara Bhaghivan Jo Bhajan Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कयो मात गर्भ में जो, आ बोलु राम सां तो ।",
+        "करि यादि नां विसारिज पाड़िजि उह्ो वचनु तूं"
+      ],
+      "romanLines": [
+        "Kayo Mat Garbh Mein Jo, Aa Bol Ram Saan To",
+        "Kar Yad Naan Visarij Parij Uho Vachan Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जंहिं लाइ मनुषु चोलो, मालिक दिनों अमोलो ।",
+        "करि सोई सफ़लु पंहिंजो हीरो जनमु रतनु तूं"
+      ],
+      "romanLines": [
+        "Janhin Laai Manush Cholo, Malik Dinon Amolo",
+        "Kar Soi Safal Pahinjo Hiro Janam Ratan Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "करि स्वास सभु सजाया, खोहिजि न तूं अजाया।",
+        "जणिदीश जे जपण जो करि जुहिद सां जतनु तूं"
+      ],
+      "romanLines": [
+        "Kar Swas Sab Sajaya, Khohij Na Tu Ajaya",
+        "Jagidish Je Japan Jo Kar Juhid Saan Jatan Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कर जोड़ि टेऊँ बोले, लहट लालु अमुलु जोले।",
+        "गुरदेव जे दया सां पाइजि असुलु वतनु तूं"
+      ],
+      "romanLines": [
+        "Kar Jor Teun Bole, Lah Lal Amul Gole",
+        "Gurdev Je Daya Saan Paaij Asul Vatan Tu"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जननी"
+      ],
+      "romanLines": [
+        "Janni"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करि प्रेम सां प्यारा भगिवान जो भजनु तूं"
+    ],
+    [
+      "कयो मात गर्भ में जो, आ बोलु राम सां तो ।",
+      "करि यादि नां विसारिज पाड़िजि उह्ो वचनु तूं"
+    ],
+    [
+      "जंहिं लाइ मनुषु चोलो, मालिक दिनों अमोलो ।",
+      "करि सोई सफ़लु पंहिंजो हीरो जनमु रतनु तूं"
+    ],
+    [
+      "करि स्वास सभु सजाया, खोहिजि न तूं अजाया।",
+      "जणिदीश जे जपण जो करि जुहिद सां जतनु तूं"
+    ],
+    [
+      "कर जोड़ि टेऊँ बोले, लहट लालु अमुलु जोले।",
+      "गुरदेव जे दया सां पाइजि असुलु वतनु तूं"
+    ],
+    [
+      "जननी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kar Prem Saan Pyara Bhaghivan Jo Bhajan Tu"
+    ],
+    [
+      "Kayo Mat Garbh Mein Jo, Aa Bol Ram Saan To",
+      "Kar Yad Naan Visarij Parij Uho Vachan Tu"
+    ],
+    [
+      "Janhin Laai Manush Cholo, Malik Dinon Amolo",
+      "Kar Soi Safal Pahinjo Hiro Janam Ratan Tu"
+    ],
+    [
+      "Kar Swas Sab Sajaya, Khohij Na Tu Ajaya",
+      "Jagidish Je Japan Jo Kar Juhid Saan Jatan Tu"
+    ],
+    [
+      "Kar Jor Teun Bole, Lah Lal Amul Gole",
+      "Gurdev Je Daya Saan Paaij Asul Vatan Tu"
+    ],
+    [
+      "Janni"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 72,
+  "overallOrder": 217,
+  "bhajanNumber": 217,
+  "pageNumber": 122,
+  "pageLabel": "122",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 122",
+  "updatedAt": "2026-12-21"
+}

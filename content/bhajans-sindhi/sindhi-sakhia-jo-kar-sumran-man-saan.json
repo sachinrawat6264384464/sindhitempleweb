@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-sakhia-jo-kar-sumran-man-saan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sakhia-jo-kar-sumran-man-saan",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "सारब्रीअ जो करि सुमरणु मन सां",
+  "romanTitle": "Sakhia Jo Kar Sumran Man Saan",
+  "firstLine": "सारब्रीअ जो करि सुमरणु मन सां",
+  "heading": "।। रागु भैरवी भजनु ।। 111 ।। 256 ।।",
+  "tek": [
+    "सारब्रीअ जो करि सुमरणु मन सां,",
+    "साखी तुंहिंजो रूपु अथी"
+  ],
+  "romanTek": [
+    "Sakhia Jo Kar Sumran Man Saan,",
+    "Sakhi Tuhinjo Roop Athi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "तोमें मूंमें जोई साखी, सभिनी में सो साखी आ",
+        "सारब्रीअ बाझौं जाइ न खाली, साखी ब्रह्म स्वरूपु अथी ॥"
+      ],
+      "romanLines": [
+        "Tomen Mumme Joi Sakhi, Sabhini Mein So Sakhi Aa",
+        "Sakhia Bajhaun Jai Na Khali, Sakhi Brahm Svarup Athi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तन मन बुधि इन्द्रियुनि जो प्रेरकु, हिकु ई आहे साखी सो।",
+        "कर्ता कर्म क्रिया खे जाणे, साखी ज्ञान सरूपु अथी"
+      ],
+      "romanLines": [
+        "Tan Man Budh Indriyun Jo Prerak, Hik Hi Aahe Sakhi So",
+        "Karta Karm Kriya Khe Jane, Sakhi Gyaan Sarup Athi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "आकाश जिअं सो अन्दरि बाहिरि, स्थिति आ ना दोले थो।",
+        "साखीअ जो ना बियो को साखी, साखी अचलु अनूपु अथी"
+      ],
+      "romanLines": [
+        "Akash Jiyan So Andar Bahir, Sthit Aa Na Dole Tho",
+        "Sakhia Jo Na Biyo Ko Sakhi, Sakhi Achal Anoop Athi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सभ खां वेझो सभ खां नियारो, सभिनी खे जो जाणे थो।",
+        "कहे टेऊँ तूं सुमरि तंहींखे, साखी अलखु अरूपु अथी"
+      ],
+      "romanLines": [
+        "Sab Khaan Vejho Sab Khaan Niyaro, Sabhini Khe Jo Jane Tho",
+        "Kahe Teun Tu Sumar Tanhinkhe, Sakhi Alakh Arup Athi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सारब्रीअ जो करि सुमरणु मन सां,",
+      "साखी तुंहिंजो रूपु अथी"
+    ],
+    [
+      "तोमें मूंमें जोई साखी, सभिनी में सो साखी आ",
+      "सारब्रीअ बाझौं जाइ न खाली, साखी ब्रह्म स्वरूपु अथी ॥"
+    ],
+    [
+      "तन मन बुधि इन्द्रियुनि जो प्रेरकु, हिकु ई आहे साखी सो।",
+      "कर्ता कर्म क्रिया खे जाणे, साखी ज्ञान सरूपु अथी"
+    ],
+    [
+      "आकाश जिअं सो अन्दरि बाहिरि, स्थिति आ ना दोले थो।",
+      "साखीअ जो ना बियो को साखी, साखी अचलु अनूपु अथी"
+    ],
+    [
+      "सभ खां वेझो सभ खां नियारो, सभिनी खे जो जाणे थो।",
+      "कहे टेऊँ तूं सुमरि तंहींखे, साखी अलखु अरूपु अथी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sakhia Jo Kar Sumran Man Saan,",
+      "Sakhi Tuhinjo Roop Athi"
+    ],
+    [
+      "Tomen Mumme Joi Sakhi, Sabhini Mein So Sakhi Aa",
+      "Sakhia Bajhaun Jai Na Khali, Sakhi Brahm Svarup Athi"
+    ],
+    [
+      "Tan Man Budh Indriyun Jo Prerak, Hik Hi Aahe Sakhi So",
+      "Karta Karm Kriya Khe Jane, Sakhi Gyaan Sarup Athi"
+    ],
+    [
+      "Akash Jiyan So Andar Bahir, Sthit Aa Na Dole Tho",
+      "Sakhia Jo Na Biyo Ko Sakhi, Sakhi Achal Anoop Athi"
+    ],
+    [
+      "Sab Khaan Vejho Sab Khaan Niyaro, Sabhini Khe Jo Jane Tho",
+      "Kahe Teun Tu Sumar Tanhinkhe, Sakhi Alakh Arup Athi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 111,
+  "overallOrder": 256,
+  "bhajanNumber": 256,
+  "pageNumber": 145,
+  "pageLabel": "145",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 145",
+  "updatedAt": "2026-12-21"
+}

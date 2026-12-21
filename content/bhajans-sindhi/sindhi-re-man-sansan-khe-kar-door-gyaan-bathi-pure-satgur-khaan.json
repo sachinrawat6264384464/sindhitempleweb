@@ -1,0 +1,118 @@
+{
+  "id": "sindhi-re-man-sansan-khe-kar-door-gyaan-bathi-pure-satgur-khaan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-re-man-sansan-khe-kar-door-gyaan-bathi-pure-satgur-khaan",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "रे मन संसनि खे करि दूरि, ज्ञानु वठी पूरे सत्गुर खां",
+  "romanTitle": "Re Man Sansan Khe Kar Door, Gyaan Bathi Pure Satgur Khaan",
+  "firstLine": "रे मन संसनि खे करि दूरि, ज्ञानु वठी पूरे सत्गुर खां",
+  "heading": "।। रागु जोगु भजनु ।। 60 ।। 665 ।।",
+  "tek": [
+    "रे मन संसनि खे करि दूरि, ज्ञानु वठी पूरे सत्गुर खां"
+  ],
+  "romanTek": [
+    "Re Man Sansan Khe Kar Door, Gyaan Bathi Pure Satgur Khaan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ज्ञान बिना ना संसो वेंदो, गुर बिनु ज्ञानु न कदहीं थींदो।",
+        "भाव सां हदो करि भरपूरि"
+      ],
+      "romanLines": [
+        "Gyaan Bina Na Sanso Vedo, Gur Bin Gyaan Na Kadhin Thindo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संसो हूदो मन में जेसीं, शान्ति अचे ना चित्त में तेसीं ।",
+        "तंहिं लड़ संसनि खे करि चूरि"
+      ],
+      "romanLines": [
+        "Sanso Hudo Man Men Jesin, Shaanti Ache Naa Chitt Men Tesin.",
+        "Tanhin Lar Sansni Khe Kari Churi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संसे वारो सुखु ना पाए, भवसागर में गोता रखराए।",
+        "तंहिं लड़ संसो कढणु ज़रूरि"
+      ],
+      "romanLines": [
+        "Sanse Vaaro Sukhu Naa Paae, Bhavsaagar Men Gotaa Rakhraae.",
+        "Tanhin Lar Sanso Kadhnu Zaruri"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "संसो जीअ मां वेंदो तदहीं, पाणु पछाणींदें तूं जदहीं।",
+        "कहे टेडेँ: तूं पाणु पूरूड़ि"
+      ],
+      "romanLines": [
+        "Sanso Ji Maan Vendo Tadhin, Paanu Pachhaaninden Tu Jadhin.",
+        "Kahe Teden: Tu Paanu Pururi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "रे मन संसनि खे करि दूरि, ज्ञानु वठी पूरे सत्गुर खां"
+    ],
+    [
+      "ज्ञान बिना ना संसो वेंदो, गुर बिनु ज्ञानु न कदहीं थींदो।",
+      "भाव सां हदो करि भरपूरि"
+    ],
+    [
+      "संसो हूदो मन में जेसीं, शान्ति अचे ना चित्त में तेसीं ।",
+      "तंहिं लड़ संसनि खे करि चूरि"
+    ],
+    [
+      "संसे वारो सुखु ना पाए, भवसागर में गोता रखराए।",
+      "तंहिं लड़ संसो कढणु ज़रूरि"
+    ],
+    [
+      "संसो जीअ मां वेंदो तदहीं, पाणु पछाणींदें तूं जदहीं।",
+      "कहे टेडेँ: तूं पाणु पूरूड़ि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Re Man Sansan Khe Kar Door, Gyaan Bathi Pure Satgur Khaan"
+    ],
+    [
+      "Gyaan Bina Na Sanso Vedo, Gur Bin Gyaan Na Kadhin Thindo"
+    ],
+    [
+      "Sanso Hudo Man Men Jesin, Shaanti Ache Naa Chitt Men Tesin.",
+      "Tanhin Lar Sansni Khe Kari Churi"
+    ],
+    [
+      "Sanse Vaaro Sukhu Naa Paae, Bhavsaagar Men Gotaa Rakhraae.",
+      "Tanhin Lar Sanso Kadhnu Zaruri"
+    ],
+    [
+      "Sanso Ji Maan Vendo Tadhin, Paanu Pachhaaninden Tu Jadhin.",
+      "Kahe Teden: Tu Paanu Pururi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 60,
+  "overallOrder": 665,
+  "bhajanNumber": 665,
+  "pageNumber": 368,
+  "pageLabel": "368",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 368",
+  "updatedAt": "2026-12-21"
+}

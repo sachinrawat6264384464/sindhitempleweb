@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-jit-sant-rahan-sachiyara-se-sada-vasan-chobara",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jit-sant-rahan-sachiyara-se-sada-vasan-chobara",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "जिति संत रहनि सचियारा। से सदा वसनि चौबारा",
+  "romanTitle": "Jit Sant Rahan Sachiyara | Se Sada Vasan Chobara",
+  "firstLine": "जिति संत रहनि सचियारा। से सदा वसनि चौबारा",
+  "heading": "।। रागु पीलो भजनु ।। 10 ।। 570 ।।",
+  "tek": [
+    "जिति संत रहनि सचियारा। से सदा वसनि चौबारा"
+  ],
+  "romanTek": [
+    "Jit Sant Rahan Sachiyara | Se Sada Vasan Chobara"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जग जी शोभा संत वधाइनि, श्रेष्ठि गुणनि जी सुगंधी लाइनि,",
+        "हरहंधि कनि हुबिकारा"
+      ],
+      "romanLines": [
+        "Jag Ji Shobha Sant Vadhain, Shreshth Gunan Ji Sugandhi Lain,",
+        "Harhrith Kan Hubikara"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संत गंगा जिओ निर्मलु आहिनि, सभ जीवनि जी मैलु मिटाइनि,",
+        "ज्ञान जी कनि गजिकारा"
+      ],
+      "romanLines": [
+        "Sant Ganga Jia Nirmal Aahin, Sab Jivan Ji Mel Mitain,",
+        "Gyaan Ji Kan Gajikara"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ नितु नामु जपाइनि, सभखे सच जी राह बताइनि,",
+        "नभ जिअं रहनि नियारा"
+      ],
+      "romanLines": [
+        "Kahe Teun Nit Naam Japain, Sabhkhe Sach Ji Rah Batain,",
+        "Nabh Jiyan Rahan Niyara"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जिति संत रहनि सचियारा। से सदा वसनि चौबारा"
+    ],
+    [
+      "जग जी शोभा संत वधाइनि, श्रेष्ठि गुणनि जी सुगंधी लाइनि,",
+      "हरहंधि कनि हुबिकारा"
+    ],
+    [
+      "संत गंगा जिओ निर्मलु आहिनि, सभ जीवनि जी मैलु मिटाइनि,",
+      "ज्ञान जी कनि गजिकारा"
+    ],
+    [
+      "कहे टेऊँ नितु नामु जपाइनि, सभखे सच जी राह बताइनि,",
+      "नभ जिअं रहनि नियारा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jit Sant Rahan Sachiyara | Se Sada Vasan Chobara"
+    ],
+    [
+      "Jag Ji Shobha Sant Vadhain, Shreshth Gunan Ji Sugandhi Lain,",
+      "Harhrith Kan Hubikara"
+    ],
+    [
+      "Sant Ganga Jia Nirmal Aahin, Sab Jivan Ji Mel Mitain,",
+      "Gyaan Ji Kan Gajikara"
+    ],
+    [
+      "Kahe Teun Nit Naam Japain, Sabhkhe Sach Ji Rah Batain,",
+      "Nabh Jiyan Rahan Niyara"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 570,
+  "bhajanNumber": 570,
+  "pageNumber": 314,
+  "pageLabel": "314",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 314",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-vairagi-viruh-ja-vichhana-vichhain",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-vairagi-viruh-ja-vichhana-vichhain",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "वैरायी विरूह जा, विछाणा विछाइनि",
+  "romanTitle": "Vairagi Viruh Ja, Vichhana Vichhain",
+  "firstLine": "वैरायी विरूह जा, विछाणा विछाइनि",
+  "heading": "।। रागु जोगु भजनु ।। 45 ।। 650 ।।",
+  "tek": [
+    "वैरायी विरूह जा, विछाणा विछाइनि ।",
+    "करे जुहिदु जीअ खे, जुगति सां जग़ाइनि"
+  ],
+  "romanTek": [
+    "Vairagi Viruh Ja, Vichhana Vichhain",
+    "Kare Juhid Jia Khe, Jugat Saan Jagrain"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "प्रियनि जे पसण जा, पका पह पचाए ।",
+        "सुपेर्यनि जे सिक में, सजो तनु सुकाइनि"
+      ],
+      "romanLines": [
+        "Priyan Je Pasan Ja, Paka Pah Pachae",
+        "Superyan Je Sik Mein, Sajo Tan Sukain"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "छदे खेल खुशियूं, दुनियां जूं सभेई ।",
+        "रोई राम खे था, रमिज़ सां रिझाइनि"
+      ],
+      "romanLines": [
+        "Chhade Khel Khushiyun, Duniya Jun Sabhei",
+        "Roi Ram Khe Tha, Ramiz Saan Rijhain"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "खलिक जे खलल खां, करे ख्याल खाली।",
+        "रखी शौंकु दिलि में, धणीअ खे थधियाइनि"
+      ],
+      "romanLines": [
+        "Khalik Je Khalal Khaan, Kare Khyal Khali",
+        "Rakhi Shaunk Dil Mein, Dhania Khe Thiyain"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "मुहिब जे मिलण लड़, छदे हठ हुअण खे ।",
+        "कहे टेऊँ कंधड़ा, कुरिब सां कपाइनि"
+      ],
+      "romanLines": [
+        "Muhib Je Milan Lai, Chhade Hath Huan Khe",
+        "Kahe Teun Kadhra, Kurib Saan Kapain"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "वैरायी विरूह जा, विछाणा विछाइनि ।",
+      "करे जुहिदु जीअ खे, जुगति सां जग़ाइनि"
+    ],
+    [
+      "प्रियनि जे पसण जा, पका पह पचाए ।",
+      "सुपेर्यनि जे सिक में, सजो तनु सुकाइनि"
+    ],
+    [
+      "छदे खेल खुशियूं, दुनियां जूं सभेई ।",
+      "रोई राम खे था, रमिज़ सां रिझाइनि"
+    ],
+    [
+      "खलिक जे खलल खां, करे ख्याल खाली।",
+      "रखी शौंकु दिलि में, धणीअ खे थधियाइनि"
+    ],
+    [
+      "मुहिब जे मिलण लड़, छदे हठ हुअण खे ।",
+      "कहे टेऊँ कंधड़ा, कुरिब सां कपाइनि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Vairagi Viruh Ja, Vichhana Vichhain",
+      "Kare Juhid Jia Khe, Jugat Saan Jagrain"
+    ],
+    [
+      "Priyan Je Pasan Ja, Paka Pah Pachae",
+      "Superyan Je Sik Mein, Sajo Tan Sukain"
+    ],
+    [
+      "Chhade Khel Khushiyun, Duniya Jun Sabhei",
+      "Roi Ram Khe Tha, Ramiz Saan Rijhain"
+    ],
+    [
+      "Khalik Je Khalal Khaan, Kare Khyal Khali",
+      "Rakhi Shaunk Dil Mein, Dhania Khe Thiyain"
+    ],
+    [
+      "Muhib Je Milan Lai, Chhade Hath Huan Khe",
+      "Kahe Teun Kadhra, Kurib Saan Kapain"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 45,
+  "overallOrder": 650,
+  "bhajanNumber": 650,
+  "pageNumber": 360,
+  "pageLabel": "360",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 360",
+  "updatedAt": "2026-12-21"
+}

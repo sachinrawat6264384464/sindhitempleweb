@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-aahe-aahe-he-gurmukh-sab-mein-aatam-jo-didar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-aahe-aahe-he-gurmukh-sab-mein-aatam-jo-didar",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "आहे आहे हे जुरमुख सभ में आतम जो दीदारु",
+  "romanTitle": "Aahe Aahe He Gurmukh Sab Mein Aatam Jo Didar",
+  "firstLine": "आहे आहे हे जुरमुख सभ में आतम जो दीदारु",
+  "heading": "।। रागु भैरवी भजनु ।। 85 ।। 230 ।।",
+  "tek": [
+    "आहे आहे हे जुरमुख सभ में आतम जो दीदारु"
+  ],
+  "romanTek": [
+    "Aahe Aahe He Gurmukh Sab Mein Aatam Jo Didar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "बार बग़ीचा दरिख़तत बूटा थुड़ लामा पन दार।",
+        "रण रंग जे हर फूलनि में आ आतम जो हुबिकारु"
+      ],
+      "romanLines": [
+        "Baar Bazicha Darikhat Buta Thur Lama Pan Dar",
+        "Rag Rang Je Har Phulan Mein Aa Aatam Jo Hubikar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "माखी मिसिरी शकर मिठाई खट रस भोजन चारि",
+        "तरहिं तरहिं जे स्वादनि में आ आतम जो रसु सारु"
+      ],
+      "romanLines": [
+        "Maakhi Misiri Shakar Mithai Khat Ras Bhojan Char",
+        "Tarhin Tarah Je Svadan Mein Aa Aatam Jo Ras Sar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बत्यूं बिजिल्यूं सिजु चंड तारा दीपक अग्नि अपारू ।",
+        "भांति भांति जे जोत्युनि में आ आतम जो चिमिकारु"
+      ],
+      "romanLines": [
+        "Bratyun Bijilyun Sij Chand Tara Dipak Agn Apar",
+        "Bhant Bhant Je Jotyun Me Aa Aatam Jo Chimikar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ रंग कुदरत जा जे बेहदि बेशूमार ।",
+        "किसिम किसिम जे खेलनि में आ आतम जो इसरारू 4"
+      ],
+      "romanLines": [
+        "Kahe Teun Rang Kudrat Ja Je Behad Beshumar",
+        "Kisim Kisim Je Khelan Mein Aa Aatam Jo Israr"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आहे आहे हे जुरमुख सभ में आतम जो दीदारु"
+    ],
+    [
+      "बार बग़ीचा दरिख़तत बूटा थुड़ लामा पन दार।",
+      "रण रंग जे हर फूलनि में आ आतम जो हुबिकारु"
+    ],
+    [
+      "माखी मिसिरी शकर मिठाई खट रस भोजन चारि",
+      "तरहिं तरहिं जे स्वादनि में आ आतम जो रसु सारु"
+    ],
+    [
+      "बत्यूं बिजिल्यूं सिजु चंड तारा दीपक अग्नि अपारू ।",
+      "भांति भांति जे जोत्युनि में आ आतम जो चिमिकारु"
+    ],
+    [
+      "कहे टेऊँ रंग कुदरत जा जे बेहदि बेशूमार ।",
+      "किसिम किसिम जे खेलनि में आ आतम जो इसरारू 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aahe Aahe He Gurmukh Sab Mein Aatam Jo Didar"
+    ],
+    [
+      "Baar Bazicha Darikhat Buta Thur Lama Pan Dar",
+      "Rag Rang Je Har Phulan Mein Aa Aatam Jo Hubikar"
+    ],
+    [
+      "Maakhi Misiri Shakar Mithai Khat Ras Bhojan Char",
+      "Tarhin Tarah Je Svadan Mein Aa Aatam Jo Ras Sar"
+    ],
+    [
+      "Bratyun Bijilyun Sij Chand Tara Dipak Agn Apar",
+      "Bhant Bhant Je Jotyun Me Aa Aatam Jo Chimikar"
+    ],
+    [
+      "Kahe Teun Rang Kudrat Ja Je Behad Beshumar",
+      "Kisim Kisim Je Khelan Mein Aa Aatam Jo Israr"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 85,
+  "overallOrder": 230,
+  "bhajanNumber": 230,
+  "pageNumber": 129,
+  "pageLabel": "129",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 129",
+  "updatedAt": "2026-12-21"
+}

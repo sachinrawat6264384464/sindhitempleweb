@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-hal-satgur-je-tu-dvare-shraddha-dhare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-hal-satgur-je-tu-dvare-shraddha-dhare",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "हलु सत्गुर जे तूं द्वारे, श्रद्धा धारे",
+  "romanTitle": "Hal Satgur Je Tu Dvare, Shraddha Dhare",
+  "firstLine": "हलु सत्गुर जे तूं द्वारे, श्रद्धा धारे",
+  "heading": "।। रागु पहाड़ी भजनु ।। 34 ।। 479 ।।",
+  "tek": [
+    "हलु सत्गुर जे तूं द्वारे, श्रद्धा धारे"
+  ],
+  "romanTek": [
+    "Hal Satgur Je Tu Dvare, Shraddha Dhare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्गुरू दीन दयालू आहे, शरनि पियनि रखिपालू आहे,",
+        "पउ तंहिंजे तूं त पनारे ॥"
+      ],
+      "romanLines": [
+        "Satguru Din Dayalu Aahe, Sharan Piyan Rakhipalu Aahe,",
+        "Pau Tanhinje Tu Ta Panare"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्युरू नाम जे नाव चढ़ाए, भवसिन्धु खां थो पारि पुजाए,",
+        "वढ़ ओट तंहींजी प्यारे"
+      ],
+      "romanLines": [
+        "Satguru Naam Je Nav Charhae, Bhavsindh Khaan Tho Paar Pujae,",
+        "Vadh Ot Tanhinji Pyare"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्गुर सम बियो दाता नाहे, ज्ञानु दई जो सभु दुख लाहे,",
+        "मन लगु तूं तंहिंजे लारे"
+      ],
+      "romanLines": [
+        "Satgur Sam Biyo Data Naahe, Gyaan Dui Jo Sab Dukh Laahe,",
+        "Man Lag Tu Tanhije Lare"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सत्युर जे संग में, मनु पंहिंजो रंगि नाम जे रंग में,",
+        "वढ़ मानुषु जनमु सुधारे"
+      ],
+      "romanLines": [
+        "Kahe Teun Satgur Je Sang Mein, Man Pahinjo Rang Naam Je Rang Mein,",
+        "Vadh Manush Janm Sudhare"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हलु सत्गुर जे तूं द्वारे, श्रद्धा धारे"
+    ],
+    [
+      "सत्गुरू दीन दयालू आहे, शरनि पियनि रखिपालू आहे,",
+      "पउ तंहिंजे तूं त पनारे ॥"
+    ],
+    [
+      "सत्युरू नाम जे नाव चढ़ाए, भवसिन्धु खां थो पारि पुजाए,",
+      "वढ़ ओट तंहींजी प्यारे"
+    ],
+    [
+      "सत्गुर सम बियो दाता नाहे, ज्ञानु दई जो सभु दुख लाहे,",
+      "मन लगु तूं तंहिंजे लारे"
+    ],
+    [
+      "कहे टेऊँ सत्युर जे संग में, मनु पंहिंजो रंगि नाम जे रंग में,",
+      "वढ़ मानुषु जनमु सुधारे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hal Satgur Je Tu Dvare, Shraddha Dhare"
+    ],
+    [
+      "Satguru Din Dayalu Aahe, Sharan Piyan Rakhipalu Aahe,",
+      "Pau Tanhinje Tu Ta Panare"
+    ],
+    [
+      "Satguru Naam Je Nav Charhae, Bhavsindh Khaan Tho Paar Pujae,",
+      "Vadh Ot Tanhinji Pyare"
+    ],
+    [
+      "Satgur Sam Biyo Data Naahe, Gyaan Dui Jo Sab Dukh Laahe,",
+      "Man Lag Tu Tanhije Lare"
+    ],
+    [
+      "Kahe Teun Satgur Je Sang Mein, Man Pahinjo Rang Naam Je Rang Mein,",
+      "Vadh Manush Janm Sudhare"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 34,
+  "overallOrder": 479,
+  "bhajanNumber": 479,
+  "pageNumber": 265,
+  "pageLabel": "265",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 265",
+  "updatedAt": "2026-12-21"
+}

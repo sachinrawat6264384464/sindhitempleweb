@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-maan-ta-budhi-prem-ji-bani-bi-kan-vane-ta-kahani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-maan-ta-budhi-prem-ji-bani-bi-kan-vane-ta-kahani",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "मां त बुधी प्रेम जी बाणी, बी कान वणे त कहाणी",
+  "romanTitle": "Maan Ta Budhi Prem Ji Bani, Bi Kan Vane Ta Kahani",
+  "firstLine": "मां त बुधी प्रेम जी बाणी, बी कान वणे त कहाणी",
+  "heading": "।। रागु आसा भजनु ।। 55 ।। 87 ।।",
+  "tek": [
+    "मां त बुधी प्रेम जी बाणी, बी कान वणे त कहाणी"
+  ],
+  "romanTek": [
+    "Maan Ta Budhi Prem Ji Bani, Bi Kan Vane Ta Kahani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "प्रेमु प्रभूअ जो दिलि में आयो , होशु अकुलु जँहिं शानु जँवायो,",
+        "सजी रुअँदे राति विहाणी"
+      ],
+      "romanLines": [
+        "Prem Prabhu Jo Dil Mein Ayo, Hosh Akul Janhin Shan Ganvayo,",
+        "Saji Ruande Rat Vihani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "प्रेम बाणीअ जो स्वादु निरालो, सुणदे थियड़ो मनु मतिवालो,",
+        "लथी लोकनि जी कुलु काणी"
+      ],
+      "romanLines": [
+        "Prem Bania Jo Svad Niralo, Sunande Thiyro Man Mativalo,",
+        "Lathi Lokan Ji Kul Kani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "प्रेम बाणीअ में खासु खुमारी, बुधण सां थे बिरिह बहारी,",
+        "सा त सरित्यूं साह सेबाणी"
+      ],
+      "romanLines": [
+        "Prem Bania Mein Khas Khumari, Budhan Saan The Birih Bahari,",
+        "Saan Ta Sarityun Sah Sebani"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "प्रेम भरी गुर बाणी बुधाई, कहे टेऊँ दिलि मुअल जियाई,",
+        "वन्मी सुरिति स्वरूप समाणी"
+      ],
+      "romanLines": [
+        "Prem Bhari Gur Bani Budhai, Kahe Teun Dil Mual Jiyai,",
+        "Vanjji Surti Svarup Samani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मां त बुधी प्रेम जी बाणी, बी कान वणे त कहाणी"
+    ],
+    [
+      "प्रेमु प्रभूअ जो दिलि में आयो , होशु अकुलु जँहिं शानु जँवायो,",
+      "सजी रुअँदे राति विहाणी"
+    ],
+    [
+      "प्रेम बाणीअ जो स्वादु निरालो, सुणदे थियड़ो मनु मतिवालो,",
+      "लथी लोकनि जी कुलु काणी"
+    ],
+    [
+      "प्रेम बाणीअ में खासु खुमारी, बुधण सां थे बिरिह बहारी,",
+      "सा त सरित्यूं साह सेबाणी"
+    ],
+    [
+      "प्रेम भरी गुर बाणी बुधाई, कहे टेऊँ दिलि मुअल जियाई,",
+      "वन्मी सुरिति स्वरूप समाणी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Maan Ta Budhi Prem Ji Bani, Bi Kan Vane Ta Kahani"
+    ],
+    [
+      "Prem Prabhu Jo Dil Mein Ayo, Hosh Akul Janhin Shan Ganvayo,",
+      "Saji Ruande Rat Vihani"
+    ],
+    [
+      "Prem Bania Jo Svad Niralo, Sunande Thiyro Man Mativalo,",
+      "Lathi Lokan Ji Kul Kani"
+    ],
+    [
+      "Prem Bania Mein Khas Khumari, Budhan Saan The Birih Bahari,",
+      "Saan Ta Sarityun Sah Sebani"
+    ],
+    [
+      "Prem Bhari Gur Bani Budhai, Kahe Teun Dil Mual Jiyai,",
+      "Vanjji Surti Svarup Samani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 55,
+  "overallOrder": 87,
+  "bhajanNumber": 87,
+  "pageNumber": 48,
+  "pageLabel": "48",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 48",
+  "updatedAt": "2026-12-21"
+}

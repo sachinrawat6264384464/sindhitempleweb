@@ -1,0 +1,103 @@
+{
+  "id": "sindhi-dhyaanu-hari-jo-dhare-sacho-sukh-man-sada",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dhyaanu-hari-jo-dhare-sacho-sukh-man-sada",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "ध्यानु हरीअ जो धारे, सचो सुखु माणि सदा",
+  "romanTitle": "Dhyaanu Hari Jo Dhare, Sacho Sukh Man Sada",
+  "firstLine": "ध्यानु हरीअ जो धारे, सचो सुखु माणि सदा",
+  "heading": "।। रागु भैरवी भजनु ।। 67 ।। 212 ।।",
+  "tek": [
+    "ध्यानु हरीअ जो धारे, सचो सुखु माणि सदा"
+  ],
+  "romanTek": [
+    "Dhyaanu Hari Jo Dhare, Sacho Sukh Man Sada"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ध्यान बिना सुखु कीन मिले थो, ताकु अन्दर जो कीन खुले थो।",
+        "वचनु इहो वीचारे, सचो सुखु माणि सदा"
+      ],
+      "romanLines": [
+        "Dhyaan Bina Sukh Kin Mile Tho, Tak Andar Jo Kin Khule Tho",
+        "Vachan Iho Vichare, Sacho Sukh Man Sada"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "डा",
+        "ध्यान बिना ना शान्ति अचे थी, हरिरंग में दिल कीन रचे थी। प",
+        "ध्यान सां मन खे मारे, सचो सुखु माणि सदा"
+      ],
+      "romanLines": [
+        "Dhyan Bina Na Shanti Ache Thi, Harirag Me Dil Kin Rache Thi",
+        "Dhyan Saan Man Khe Mare, Sacho Sukh Man Sada"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ हरि ध्यानु धरे तूं, ध्यान सां प्रापति ज्ञानु करे तूं।",
+        "लेखो जम जो वारे, सचो सुखु माणि सदा"
+      ],
+      "romanLines": [
+        "Kahe Teun Hari Dhyan Dhare Tu, Dhyan Saan Prapat Gyaan Kare Tu",
+        "Lekho Jam Jo Vare, Sacho Sukh Man Sada"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "ध्यानु हरीअ जो धारे, सचो सुखु माणि सदा"
+    ],
+    [
+      "ध्यान बिना सुखु कीन मिले थो, ताकु अन्दर जो कीन खुले थो।",
+      "वचनु इहो वीचारे, सचो सुखु माणि सदा"
+    ],
+    [
+      "डा",
+      "ध्यान बिना ना शान्ति अचे थी, हरिरंग में दिल कीन रचे थी। प",
+      "ध्यान सां मन खे मारे, सचो सुखु माणि सदा"
+    ],
+    [
+      "कहे टेऊँ हरि ध्यानु धरे तूं, ध्यान सां प्रापति ज्ञानु करे तूं।",
+      "लेखो जम जो वारे, सचो सुखु माणि सदा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dhyaanu Hari Jo Dhare, Sacho Sukh Man Sada"
+    ],
+    [
+      "Dhyaan Bina Sukh Kin Mile Tho, Tak Andar Jo Kin Khule Tho",
+      "Vachan Iho Vichare, Sacho Sukh Man Sada"
+    ],
+    [
+      "Dhyan Bina Na Shanti Ache Thi, Harirag Me Dil Kin Rache Thi",
+      "Dhyan Saan Man Khe Mare, Sacho Sukh Man Sada"
+    ],
+    [
+      "Kahe Teun Hari Dhyan Dhare Tu, Dhyan Saan Prapat Gyaan Kare Tu",
+      "Lekho Jam Jo Vare, Sacho Sukh Man Sada"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 67,
+  "overallOrder": 212,
+  "bhajanNumber": 212,
+  "pageNumber": 119,
+  "pageLabel": "119",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 119",
+  "updatedAt": "2026-12-21"
+}

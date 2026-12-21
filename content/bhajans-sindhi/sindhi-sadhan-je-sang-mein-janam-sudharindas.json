@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-sadhan-je-sang-mein-janam-sudharindas",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sadhan-je-sang-mein-janam-sudharindas",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "सत्णुर प्रेम जो प्यालो पियारियो",
+  "romanTitle": "Sadhan Je Sang Mein Janam Sudharindas",
+  "firstLine": "सत्णुर प्रेम जो प्यालो पियारियो",
+  "heading": "।। रागु भैरवी भजनु ।। 3 ।। 148 ।।",
+  "tek": [
+    "सत्णुर प्रेम जो प्यालो पियारियो,",
+    "प्यालो पियारे तनु मनु ठारियो"
+  ],
+  "romanTek": [
+    "Sadhan Je Sang Mein Janam Sudharindas",
+    "Tinija Vachan Suni Bharam Nivarindas"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्युर सेवा टहिल कराए, धन जोभन जो मानु मिटाए,",
+        "मैलु उतारे मन खे उजारियो"
+      ],
+      "romanLines": [
+        "Satyur Lobharbhath Vikshep Visarindas",
+        "Parmarath Yatharath Vachan Ucharindas"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्गुर आतम ध्यानु धराए, स्वासनि सां सत् शब्दु जपाए,",
+        "विक्षेपु निवारे चित खरे संवारियो"
+      ],
+      "romanLines": [
+        "Satgur Dveshita Mamita Khe Marindas",
+        "Shilta Visheshta Man Mein Viharindas"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्गुर आतम ज्ञानु सुणाए, भेद भरम सभु वहम विव्माए,",
+        "अविद्या टारे बुधि खे सुधारियो"
+      ],
+      "romanLines": [
+        "Satgur Durimti Jadmat Jarindas",
+        "Gurmat Harimat Gyata Mein Guzarindas"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ गुर सम बियो उपकारी, कोन दिठो मूं जग़त मंजझारी,",
+        "जंहिं भवु तारे जनमु निवारियो"
+      ],
+      "romanLines": [
+        "Teun Gharibita Kahe Teun Dharindas",
+        "Dhare Dhyan Vathi Gyaan Lekho Jam Varindas"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्णुर प्रेम जो प्यालो पियारियो,",
+      "प्यालो पियारे तनु मनु ठारियो"
+    ],
+    [
+      "सत्युर सेवा टहिल कराए, धन जोभन जो मानु मिटाए,",
+      "मैलु उतारे मन खे उजारियो"
+    ],
+    [
+      "सत्गुर आतम ध्यानु धराए, स्वासनि सां सत् शब्दु जपाए,",
+      "विक्षेपु निवारे चित खरे संवारियो"
+    ],
+    [
+      "सत्गुर आतम ज्ञानु सुणाए, भेद भरम सभु वहम विव्माए,",
+      "अविद्या टारे बुधि खे सुधारियो"
+    ],
+    [
+      "टेऊँ गुर सम बियो उपकारी, कोन दिठो मूं जग़त मंजझारी,",
+      "जंहिं भवु तारे जनमु निवारियो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sadhan Je Sang Mein Janam Sudharindas",
+      "Tinija Vachan Suni Bharam Nivarindas"
+    ],
+    [
+      "Satyur Lobharbhath Vikshep Visarindas",
+      "Parmarath Yatharath Vachan Ucharindas"
+    ],
+    [
+      "Satgur Dveshita Mamita Khe Marindas",
+      "Shilta Visheshta Man Mein Viharindas"
+    ],
+    [
+      "Satgur Durimti Jadmat Jarindas",
+      "Gurmat Harimat Gyata Mein Guzarindas"
+    ],
+    [
+      "Teun Gharibita Kahe Teun Dharindas",
+      "Dhare Dhyan Vathi Gyaan Lekho Jam Varindas"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 148,
+  "bhajanNumber": 148,
+  "pageNumber": 81,
+  "pageLabel": "81",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 81",
+  "updatedAt": "2026-12-21"
+}

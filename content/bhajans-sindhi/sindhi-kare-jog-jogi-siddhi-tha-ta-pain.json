@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-kare-jog-jogi-siddhi-tha-ta-pain",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kare-jog-jogi-siddhi-tha-ta-pain",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "करे जोगु जोगी सिद्धी था त पाइनि",
+  "romanTitle": "Kare Jog Jogi Siddhi Tha Ta Pain",
+  "firstLine": "करे जोगु जोगी सिद्धी था त पाइनि",
+  "heading": "।। रागु जोगु भजनु ।। 48 ।। 653 ।।",
+  "tek": [
+    "करे जोगु जोगी सिद्धी था त पाइनि ।",
+    "रखी वृति इन्द्रियूं, विषय खां हटाइनि"
+  ],
+  "romanTek": [
+    "Kare Jog Jogi Siddhi Tha Ta Pain",
+    "Rakhi Vrit Indriyun, Vishay Khaan Hatain"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "धरे ध्यानु दिलि में, इष्ट जे मूरत जो ।",
+        "छदढे फ़िकिर फुरिना, समाधी लगाइनि"
+      ],
+      "romanLines": [
+        "Dhare Dhyan Dil Mein, Isht Je Murat Jo",
+        "Chhade Phikir Phurina, Samadhi Laghain"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बधी पदमु आसनु, सिधा थी विहनि था ।",
+        "द्वारे दसम में, सुरिति खे समाइनि"
+      ],
+      "romanLines": [
+        "Badhi Padam Asan, Sidha Thi Vihan Tha",
+        "Dvare Dasam Mein, Surti Khe Samain"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सुणनि साज़ु सुहिणो, अनाहतु अनादी ।",
+        "तंहीं नाद में था, वृति खे मिलाइनि"
+      ],
+      "romanLines": [
+        "Sunan Saj Suhino, Anahat Anadi",
+        "Tanhin Nad Mein Tha, Vrit Khe Milain"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँँ जोगी, जुणयिति साणु जाणी ।",
+        "अखण्डु जोति अनुभव, अन्दर में जग़ाइनि"
+      ],
+      "romanLines": [
+        "Kahe Teun Jogi, Jugit Saan Jaagi",
+        "Akhand Jot Anubhav, Andar Mein Jagain"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करे जोगु जोगी सिद्धी था त पाइनि ।",
+      "रखी वृति इन्द्रियूं, विषय खां हटाइनि"
+    ],
+    [
+      "धरे ध्यानु दिलि में, इष्ट जे मूरत जो ।",
+      "छदढे फ़िकिर फुरिना, समाधी लगाइनि"
+    ],
+    [
+      "बधी पदमु आसनु, सिधा थी विहनि था ।",
+      "द्वारे दसम में, सुरिति खे समाइनि"
+    ],
+    [
+      "सुणनि साज़ु सुहिणो, अनाहतु अनादी ।",
+      "तंहीं नाद में था, वृति खे मिलाइनि"
+    ],
+    [
+      "कहे टेऊँँ जोगी, जुणयिति साणु जाणी ।",
+      "अखण्डु जोति अनुभव, अन्दर में जग़ाइनि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kare Jog Jogi Siddhi Tha Ta Pain",
+      "Rakhi Vrit Indriyun, Vishay Khaan Hatain"
+    ],
+    [
+      "Dhare Dhyan Dil Mein, Isht Je Murat Jo",
+      "Chhade Phikir Phurina, Samadhi Laghain"
+    ],
+    [
+      "Badhi Padam Asan, Sidha Thi Vihan Tha",
+      "Dvare Dasam Mein, Surti Khe Samain"
+    ],
+    [
+      "Sunan Saj Suhino, Anahat Anadi",
+      "Tanhin Nad Mein Tha, Vrit Khe Milain"
+    ],
+    [
+      "Kahe Teun Jogi, Jugit Saan Jaagi",
+      "Akhand Jot Anubhav, Andar Mein Jagain"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 48,
+  "overallOrder": 653,
+  "bhajanNumber": 653,
+  "pageNumber": 362,
+  "pageLabel": "362",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 362",
+  "updatedAt": "2026-12-21"
+}

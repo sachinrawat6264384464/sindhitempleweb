@@ -1,0 +1,90 @@
+{
+  "id": "sindhi-je-moksh-sache-ji-chah-athi-taan-satgur-shabd-kamae-vath",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-je-moksh-sache-ji-chah-athi-taan-satgur-shabd-kamae-vath",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "जे मोक्ष सचे जी चाह अथी, तां सत्गुर शब्दु कमाए वढु",
+  "romanTitle": "Je Moksh Sache Ji Chah Athi, Taan Satgur Shabd Kamae Vath",
+  "firstLine": "जे मोक्ष सचे जी चाह अथी, तां सत्गुर शब्दु कमाए वढु",
+  "heading": "।। रागु पहाड़ी भजनु ।। 38 ।। 483 ।।",
+  "tek": [
+    "जे मोक्ष सचे जी चाह अथी, तां सत्गुर शब्दु कमाए वढु।",
+    "अविद्या जे ऊंदहि मेटण लड़, तूं ज्ञान जी जोति जगाए वढठु"
+  ],
+  "romanTek": [
+    "Je Moksh Sache Ji Chah Athi, Taan Satgur Shabd Kamae Vath",
+    "Avidya Je Udah Metan Lai, Tu Gyaan Ji Jot Jagae Vadh"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ही दुर्लभु चोलो मानुष जो, भागनि सां तोखे आहि मिल्यो ।",
+        "छडदे दुनिया जा सभु ख्याल कचा, हिक राम नाम खे ध्याए वढ़ ॥॥",
+        "ही स्वास अमोलक हीरा थई, छो विषयुनि मांहिं वित्याईं थो ।",
+        "धरे ध्यानु हरीअ जो हडदे में, ही सफला स्वास बणाए वढु"
+      ],
+      "romanLines": [
+        "Hi Durlabh Cholo Manush Jo, Bhagan Saan Tokhe Aahi Milyo",
+        "Chhade Duniya Ja Sab Khyal Kacha, Hik Ram Naam Khe Dhyae Vadh"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मनु मोह ममत में लाइजि ना, कुछ चेति बन्दा हीअ महिल अथी।",
+        "कहे टेऊँ जपे जगदीशु सचो, तूं शान्ती पद खे पाए वढ़"
+      ],
+      "romanLines": [
+        "Manu Swas Amolak Hira Thai, Chho Vishyun Manhin Vinjai Tho",
+        "Dhare Dhyan Hari Jo Hride Mein, Hi Saphla Swas Banae Vadh"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जे मोक्ष सचे जी चाह अथी, तां सत्गुर शब्दु कमाए वढु।",
+      "अविद्या जे ऊंदहि मेटण लड़, तूं ज्ञान जी जोति जगाए वढठु"
+    ],
+    [
+      "ही दुर्लभु चोलो मानुष जो, भागनि सां तोखे आहि मिल्यो ।",
+      "छडदे दुनिया जा सभु ख्याल कचा, हिक राम नाम खे ध्याए वढ़ ॥॥",
+      "ही स्वास अमोलक हीरा थई, छो विषयुनि मांहिं वित्याईं थो ।",
+      "धरे ध्यानु हरीअ जो हडदे में, ही सफला स्वास बणाए वढु"
+    ],
+    [
+      "मनु मोह ममत में लाइजि ना, कुछ चेति बन्दा हीअ महिल अथी।",
+      "कहे टेऊँ जपे जगदीशु सचो, तूं शान्ती पद खे पाए वढ़"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Je Moksh Sache Ji Chah Athi, Taan Satgur Shabd Kamae Vath",
+      "Avidya Je Udah Metan Lai, Tu Gyaan Ji Jot Jagae Vadh"
+    ],
+    [
+      "Hi Durlabh Cholo Manush Jo, Bhagan Saan Tokhe Aahi Milyo",
+      "Chhade Duniya Ja Sab Khyal Kacha, Hik Ram Naam Khe Dhyae Vadh"
+    ],
+    [
+      "Manu Swas Amolak Hira Thai, Chho Vishyun Manhin Vinjai Tho",
+      "Dhare Dhyan Hari Jo Hride Mein, Hi Saphla Swas Banae Vadh"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 38,
+  "overallOrder": 483,
+  "bhajanNumber": 483,
+  "pageNumber": 267,
+  "pageLabel": "267",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 267",
+  "updatedAt": "2026-12-21"
+}

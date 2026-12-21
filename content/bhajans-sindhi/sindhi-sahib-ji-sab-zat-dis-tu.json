@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-sahib-ji-sab-zat-dis-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sahib-ji-sab-zat-dis-tu",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "साहिबु जी सभु ज़ाति, दिसु तूं",
+  "romanTitle": "Sahib Ji Sab Zat, Dis Tu",
+  "firstLine": "साहिबु जी सभु ज़ाति, दिसु तूं",
+  "heading": "।। रागु जोगु भजनु ।। 39 ।। 644 ।।",
+  "tek": [
+    "साहिबु जी सभु ज़ाति, दिसु तूं,",
+    "तंहिं बिनु बियो जग में कुछ नाहे"
+  ],
+  "romanTek": [
+    "Sahib Ji Sab Zat, Dis Tu,",
+    "Tahin Bin Biyo Jag Mein Kuchh Naahe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "साजनु केई सांग बणाए, किस्म किस्म जा खेल खिलाए",
+        "अची थियो इसिबाति"
+      ],
+      "romanLines": [
+        "Sajan Kei Sang Banae, Kism Kism Ja Khel Khilae",
+        "Achi Thiyo Isibat"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सोना ज़ेवर सोनु ही आहिनि, भुले भुलाए बियो कुछ नाहिनि।",
+        "कंचन जी कुलु क्रान्ति"
+      ],
+      "romanLines": [
+        "Sona Zevar Son Hi Aahin, Bhule Bhulae Biyo Kuchh Nahin",
+        "Kanchan Ji Kul Krant"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "धरितीअ जा जे थांव घणाई, ज़ाति उन्हनि जी धरिती भाई ।",
+        "भोरा भव्मी आन्ति"
+      ],
+      "romanLines": [
+        "Dharitia Ja Je Thanv Ghanai, Zat Unhan Ji Dhariti Bhai",
+        "Bhora Bhi Bhrant"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जण जगदीश में फरकु न कोई, जणु बण्यो जगदीश्वरू सोई।",
+        "टेऊँ वठी गुर दाति"
+      ],
+      "romanLines": [
+        "Jag Jagdish Mein Pharak Na Koi, Jag Banyo Jagdishvar Soi",
+        "Teun Vathi Gur Dat"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साहिबु जी सभु ज़ाति, दिसु तूं,",
+      "तंहिं बिनु बियो जग में कुछ नाहे"
+    ],
+    [
+      "साजनु केई सांग बणाए, किस्म किस्म जा खेल खिलाए",
+      "अची थियो इसिबाति"
+    ],
+    [
+      "सोना ज़ेवर सोनु ही आहिनि, भुले भुलाए बियो कुछ नाहिनि।",
+      "कंचन जी कुलु क्रान्ति"
+    ],
+    [
+      "धरितीअ जा जे थांव घणाई, ज़ाति उन्हनि जी धरिती भाई ।",
+      "भोरा भव्मी आन्ति"
+    ],
+    [
+      "जण जगदीश में फरकु न कोई, जणु बण्यो जगदीश्वरू सोई।",
+      "टेऊँ वठी गुर दाति"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sahib Ji Sab Zat, Dis Tu,",
+      "Tahin Bin Biyo Jag Mein Kuchh Naahe"
+    ],
+    [
+      "Sajan Kei Sang Banae, Kism Kism Ja Khel Khilae",
+      "Achi Thiyo Isibat"
+    ],
+    [
+      "Sona Zevar Son Hi Aahin, Bhule Bhulae Biyo Kuchh Nahin",
+      "Kanchan Ji Kul Krant"
+    ],
+    [
+      "Dharitia Ja Je Thanv Ghanai, Zat Unhan Ji Dhariti Bhai",
+      "Bhora Bhi Bhrant"
+    ],
+    [
+      "Jag Jagdish Mein Pharak Na Koi, Jag Banyo Jagdishvar Soi",
+      "Teun Vathi Gur Dat"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 39,
+  "overallOrder": 644,
+  "bhajanNumber": 644,
+  "pageNumber": 357,
+  "pageLabel": "357",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 357",
+  "updatedAt": "2026-12-21"
+}

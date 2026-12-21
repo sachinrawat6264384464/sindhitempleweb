@@ -1,0 +1,143 @@
+{
+  "id": "sindhi-kayo-sang-santan-jo-sik-saan-sada",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kayo-sang-santan-jo-sik-saan-sada",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "कयो संगु संतनि जो सिक सां सदा",
+  "romanTitle": "Kayo Sang Santan Jo Sik Saan Sada",
+  "firstLine": "कयो संगु संतनि जो सिक सां सदा",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 17 ।। 549 ।।",
+  "tek": [
+    "कयो संगु संतनि जो सिक सां सदा ।",
+    "मिले ज्ञानु जंहिंमां ब्रह्म जो अदा"
+  ],
+  "romanTek": [
+    "Kayo Sang Santan Jo Sik Saan Sada",
+    "Mile Gyaan Janhiman Brahm Jo Ada"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रखी प्रेमु श्रद्धा संतनि में व्मो,",
+        "सुणी वचन संसा श्रम सभु भव्नो"
+      ],
+      "romanLines": [
+        "Rakhi Prem Shraddha Santan Mein Vanjo,",
+        "Suni Vachan Sansa Bhram Sab Bhanjo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कयो मननु तिनिजो अकेलो रही,",
+        "मनन सां थिए थो अमनु मनु सही"
+      ],
+      "romanLines": [
+        "Kayo Manan Tinijo Akelo Rahi,",
+        "Manan Saan Thiye Tho Aman Man Sahi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "करे चितु एकाग्र धर्यों ध्यान खे,",
+        "धरे ध्यानु पायो सचे ज्ञान खे"
+      ],
+      "romanLines": [
+        "Kare Chit Ekagr Dharyo Dhyan Khe,",
+        "Dhare Dhyan Payo Sache Gyaan Khe"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सचे ज्ञान सां थो मिले आतमा,",
+        "लखे आतमा खे थियो लातमा"
+      ],
+      "romanLines": [
+        "Sache Gyaan Saan Tho Mile Atma;",
+        "Lakhe Atma Khe Thiyo Latma"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "बणी लातमा ब्रह्म आनन्दु लहो,",
+        "कहे टेऊँ जीवन मुक्ति थी रहो"
+      ],
+      "romanLines": [
+        "Bani Latma Brahm Anand Laho,",
+        "Kahe Teun Jivan Mukti Thi Raho"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "कयो संगु संतनि जो सिक सां सदा ।",
+      "मिले ज्ञानु जंहिंमां ब्रह्म जो अदा"
+    ],
+    [
+      "रखी प्रेमु श्रद्धा संतनि में व्मो,",
+      "सुणी वचन संसा श्रम सभु भव्नो"
+    ],
+    [
+      "कयो मननु तिनिजो अकेलो रही,",
+      "मनन सां थिए थो अमनु मनु सही"
+    ],
+    [
+      "करे चितु एकाग्र धर्यों ध्यान खे,",
+      "धरे ध्यानु पायो सचे ज्ञान खे"
+    ],
+    [
+      "सचे ज्ञान सां थो मिले आतमा,",
+      "लखे आतमा खे थियो लातमा"
+    ],
+    [
+      "बणी लातमा ब्रह्म आनन्दु लहो,",
+      "कहे टेऊँ जीवन मुक्ति थी रहो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kayo Sang Santan Jo Sik Saan Sada",
+      "Mile Gyaan Janhiman Brahm Jo Ada"
+    ],
+    [
+      "Rakhi Prem Shraddha Santan Mein Vanjo,",
+      "Suni Vachan Sansa Bhram Sab Bhanjo"
+    ],
+    [
+      "Kayo Manan Tinijo Akelo Rahi,",
+      "Manan Saan Thiye Tho Aman Man Sahi"
+    ],
+    [
+      "Kare Chit Ekagr Dharyo Dhyan Khe,",
+      "Dhare Dhyan Payo Sache Gyaan Khe"
+    ],
+    [
+      "Sache Gyaan Saan Tho Mile Atma;",
+      "Lakhe Atma Khe Thiyo Latma"
+    ],
+    [
+      "Bani Latma Brahm Anand Laho,",
+      "Kahe Teun Jivan Mukti Thi Raho"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 17,
+  "overallOrder": 549,
+  "bhajanNumber": 549,
+  "pageNumber": 305,
+  "pageLabel": "305",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 305",
+  "updatedAt": "2026-12-21"
+}

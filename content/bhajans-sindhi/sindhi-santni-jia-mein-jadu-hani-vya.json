@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-santni-jia-mein-jadu-hani-vya",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santni-jia-mein-jadu-hani-vya",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "संतनि खे दिलि यादि करे थी",
+  "romanTitle": "Santni Jia Mein Jadu Hani Vya",
+  "firstLine": "संतनि खे दिलि यादि करे थी",
+  "heading": "।। रागु भैरवी भजनु ।। 51 ।। 196 ।।",
+  "tek": [
+    "संतनि खे दिलि यादि करे थी ।",
+    "तिनि रीअ मुंहिंजी कान सरे थी"
+  ],
+  "romanTek": [
+    "Santni Jia Mein Jadu Hani Vya,",
+    "Murliyun Vajae Khyal Khani Vya"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संतनि लड़ मां पूर पचायां, दमि दमि दूंहां दर्द दुखायां ।",
+        "बाहि बिरह जी अन्दरि बरे थी"
+      ],
+      "romanLines": [
+        "Santni Dharan Kin Sare Thi, Lunv Lunv Tinikhe Yad Kare Thi",
+        "Sik Ji Munkhe Dei Kani Vya"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संतनि खे मां हर हर सारियां, रुअंदे रुअंदे राति जुज़ारियां।",
+        "नेणनि मां वई निंड परे थी"
+      ],
+      "romanLines": [
+        "Santni Lad Maan Thi Jogyani, Budhandas Tiniji Anbhe Bani",
+        "Vachan Tininja Mukhe Vani Vya"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संतनि बिनु मूं नांहिं करारी, सुञ्न थी भायां दुनियां सारी।",
+        "जणित्युनि में जिन्दु रोजु गरे थी"
+      ],
+      "romanLines": [
+        "Santni Viyra Jiu Jiare, Prem Pyalo Paan Piyare",
+        "Ninh Ja Nata Tinisan Bani Vya"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ से कदहीं ईदा, दया करे शल दर्शनु दींदा।",
+        "तिनि लड़ दिलड़ी रोज़ु रड़े थी"
+      ],
+      "romanLines": [
+        "Kahe Teun Se Jar Vya Lae, Vatan Tininjo Disandas Kahe",
+        "Muhibat Vari Dei Mani Vya"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संतनि खे दिलि यादि करे थी ।",
+      "तिनि रीअ मुंहिंजी कान सरे थी"
+    ],
+    [
+      "संतनि लड़ मां पूर पचायां, दमि दमि दूंहां दर्द दुखायां ।",
+      "बाहि बिरह जी अन्दरि बरे थी"
+    ],
+    [
+      "संतनि खे मां हर हर सारियां, रुअंदे रुअंदे राति जुज़ारियां।",
+      "नेणनि मां वई निंड परे थी"
+    ],
+    [
+      "संतनि बिनु मूं नांहिं करारी, सुञ्न थी भायां दुनियां सारी।",
+      "जणित्युनि में जिन्दु रोजु गरे थी"
+    ],
+    [
+      "कहे टेऊँ से कदहीं ईदा, दया करे शल दर्शनु दींदा।",
+      "तिनि लड़ दिलड़ी रोज़ु रड़े थी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santni Jia Mein Jadu Hani Vya,",
+      "Murliyun Vajae Khyal Khani Vya"
+    ],
+    [
+      "Santni Dharan Kin Sare Thi, Lunv Lunv Tinikhe Yad Kare Thi",
+      "Sik Ji Munkhe Dei Kani Vya"
+    ],
+    [
+      "Santni Lad Maan Thi Jogyani, Budhandas Tiniji Anbhe Bani",
+      "Vachan Tininja Mukhe Vani Vya"
+    ],
+    [
+      "Santni Viyra Jiu Jiare, Prem Pyalo Paan Piyare",
+      "Ninh Ja Nata Tinisan Bani Vya"
+    ],
+    [
+      "Kahe Teun Se Jar Vya Lae, Vatan Tininjo Disandas Kahe",
+      "Muhibat Vari Dei Mani Vya"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 51,
+  "overallOrder": 196,
+  "bhajanNumber": 196,
+  "pageNumber": 109,
+  "pageLabel": "109",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 109",
+  "updatedAt": "2026-12-21"
+}

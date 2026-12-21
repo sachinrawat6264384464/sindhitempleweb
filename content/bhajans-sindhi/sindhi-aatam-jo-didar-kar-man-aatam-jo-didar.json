@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-aatam-jo-didar-kar-man-aatam-jo-didar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-aatam-jo-didar-kar-man-aatam-jo-didar",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "आतम जो दीदारु करि मन आतम जो दीदार",
+  "romanTitle": "Aatam Jo Didar Kar Man Aatam Jo Didar",
+  "firstLine": "आतम जो दीदारु करि मन आतम जो दीदार",
+  "heading": "।। रागु आसा भजनु ।। 23 ।। 55 ।।",
+  "tek": [
+    "आतम जो दीदारु करि मन आतम जो दीदार"
+  ],
+  "romanTek": [
+    "Aatam Jo Didar Kar Man Aatam Jo Didar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "नितु अबिनासी आतमु आहे, पूरणु ब्रह्म परमातमु आहे।",
+        "जूठो जगतु अनातमु आहे, ईहो करि वीचारुू"
+      ],
+      "romanLines": [
+        "Nit Abinasi Aatam Aahe, Puran Brahm Parmatam Aahe",
+        "Jutho Jagat Anatam Aahe, Iho Kar Vichar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जूठे जग खां करे किनारो, सत्युर संतनि जो वढु लारो।",
+        "ज्ञानु सुणी करि आतमु न्यारो, त्यायो तन अहकारू"
+      ],
+      "romanLines": [
+        "Juthe Jag Khaan Kare Kinaro, Satgur Santan Jo Vadh Laro",
+        "Gyaan Suni Kar Aatam Nyaro, Tyaje Tan Ahrikar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पंजनि कोषनि जो पड़िदो लाहे, अन्दरि दिसु तूं ध्यानु लगाए। त",
+        "अनुभवु कर्ता आतमु आहे, सत् चित आनन्द सारू 3"
+      ],
+      "romanLines": [
+        "Panjan Koshan Jo Parido Laahe, Andar Dis Tu Dhyan Lagae",
+        "Anubhav Karta Aatam Aahe, Sat Chit Anand Saru"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुर शब्दु विचारे, लक्षणा सां निजु रूपु निहारे।",
+        "भेद भरम खे तुरतु निवारे, पाइजि मोक्ष द्वारू"
+      ],
+      "romanLines": [
+        "Kahe Teun Gur Shabd Vichare, Lakshna Saan Nij Roop Nihare",
+        "Bhed Bharam Khe Turat Nivare, Paaij Moksh Dvar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आतम जो दीदारु करि मन आतम जो दीदार"
+    ],
+    [
+      "नितु अबिनासी आतमु आहे, पूरणु ब्रह्म परमातमु आहे।",
+      "जूठो जगतु अनातमु आहे, ईहो करि वीचारुू"
+    ],
+    [
+      "जूठे जग खां करे किनारो, सत्युर संतनि जो वढु लारो।",
+      "ज्ञानु सुणी करि आतमु न्यारो, त्यायो तन अहकारू"
+    ],
+    [
+      "पंजनि कोषनि जो पड़िदो लाहे, अन्दरि दिसु तूं ध्यानु लगाए। त",
+      "अनुभवु कर्ता आतमु आहे, सत् चित आनन्द सारू 3"
+    ],
+    [
+      "कहे टेऊँ गुर शब्दु विचारे, लक्षणा सां निजु रूपु निहारे।",
+      "भेद भरम खे तुरतु निवारे, पाइजि मोक्ष द्वारू"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aatam Jo Didar Kar Man Aatam Jo Didar"
+    ],
+    [
+      "Nit Abinasi Aatam Aahe, Puran Brahm Parmatam Aahe",
+      "Jutho Jagat Anatam Aahe, Iho Kar Vichar"
+    ],
+    [
+      "Juthe Jag Khaan Kare Kinaro, Satgur Santan Jo Vadh Laro",
+      "Gyaan Suni Kar Aatam Nyaro, Tyaje Tan Ahrikar"
+    ],
+    [
+      "Panjan Koshan Jo Parido Laahe, Andar Dis Tu Dhyan Lagae",
+      "Anubhav Karta Aatam Aahe, Sat Chit Anand Saru"
+    ],
+    [
+      "Kahe Teun Gur Shabd Vichare, Lakshna Saan Nij Roop Nihare",
+      "Bhed Bharam Khe Turat Nivare, Paaij Moksh Dvar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 23,
+  "overallOrder": 55,
+  "bhajanNumber": 55,
+  "pageNumber": 29,
+  "pageLabel": "29",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 29",
+  "updatedAt": "2026-12-21"
+}

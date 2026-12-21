@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-jit-bah-bare-saan-jai-jare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jit-bah-bare-saan-jai-jare",
+  "categoryId": "sindhi-raag-vihaag",
+  "categoryName": "रागु विहाग",
+  "romanCategoryName": "Raag Vihaag",
+  "title": "जिति बाहि बरे सा जाइ जरे",
+  "romanTitle": "Jit Bah Bare Saan Jai Jare",
+  "firstLine": "जिति बाहि बरे सा जाइ जरे",
+  "heading": "।। रागु विहाग भजनु ।। 4 ।। 110 ।।",
+  "tek": [
+    "जिति बाहि बरे सा जाइ जरे।",
+    "दुख दर्द बिना दांहँ केरु करे"
+  ],
+  "romanTek": [
+    "Jit Bah Bare Saan Jai Jare",
+    "Dukh Dard Bina Danhan Ker Kare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दर्द दुखनि जिति कयड़ा देरा, जोश जलाया तिनिजा जेरा।",
+        "जानि जँडीअ जिअँ देई फेरा, दूर मन खे रोजु दरे ॥"
+      ],
+      "romanLines": [
+        "Dard Dukhan Jit Kayra Dera, Josh Jalaya Tinija Jera",
+        "Jan Jandia Jian Dei Phera, Dringar Man Khe Roj Dare"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दर्द दुखनि जा उभिरिया दूंढहां, सत्युर वचने थियड़ा सूंहां।",
+        "इश्क अग्नि जू साड़िनि लूंहां, मुहिबत जे मच में त मरे"
+      ],
+      "romanLines": [
+        "Dard Dukhan Ja Ubhiriya Dunhan, Satgur Vachne Thiyra Sunhan",
+        "Ishq Agn Jun Sarin Luhan, Muhibat Je Mach Mein Ta Mare"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जँहिं घरु जारियो तँहिं घरु तारियो, सूरत में सो साजु निहारियो।",
+        "देहि पहिंजीअ में दीपकु बारियो, ध्यानु तँहींजो रोजु धरे"
+      ],
+      "romanLines": [
+        "Janhin Ghar Jariyo Tanh Ghar Tariyo, Surat Mein So Saj Nihariyo",
+        "Deh Pahijia Mein Dipak Bariyo, Dhyan Tanhinjo Roz Dhare"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "दर्द दुखनि जूं बुधिजनि दांहूं, सिरु देई से सुणिजि सदाऊँ:।",
+        "कर जोड़े करि कहता टेऊँ, प्रेम सन्दो आहि पंधु परे"
+      ],
+      "romanLines": [
+        "Dard Dukhan Jun Budhijan Danhu, Sir Dei Se Sunij Sadaun",
+        "Kar Jore Kar Kahta Teun, Prem Sando Aahi Padh Pare"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जिति बाहि बरे सा जाइ जरे।",
+      "दुख दर्द बिना दांहँ केरु करे"
+    ],
+    [
+      "दर्द दुखनि जिति कयड़ा देरा, जोश जलाया तिनिजा जेरा।",
+      "जानि जँडीअ जिअँ देई फेरा, दूर मन खे रोजु दरे ॥"
+    ],
+    [
+      "दर्द दुखनि जा उभिरिया दूंढहां, सत्युर वचने थियड़ा सूंहां।",
+      "इश्क अग्नि जू साड़िनि लूंहां, मुहिबत जे मच में त मरे"
+    ],
+    [
+      "जँहिं घरु जारियो तँहिं घरु तारियो, सूरत में सो साजु निहारियो।",
+      "देहि पहिंजीअ में दीपकु बारियो, ध्यानु तँहींजो रोजु धरे"
+    ],
+    [
+      "दर्द दुखनि जूं बुधिजनि दांहूं, सिरु देई से सुणिजि सदाऊँ:।",
+      "कर जोड़े करि कहता टेऊँ, प्रेम सन्दो आहि पंधु परे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jit Bah Bare Saan Jai Jare",
+      "Dukh Dard Bina Danhan Ker Kare"
+    ],
+    [
+      "Dard Dukhan Jit Kayra Dera, Josh Jalaya Tinija Jera",
+      "Jan Jandia Jian Dei Phera, Dringar Man Khe Roj Dare"
+    ],
+    [
+      "Dard Dukhan Ja Ubhiriya Dunhan, Satgur Vachne Thiyra Sunhan",
+      "Ishq Agn Jun Sarin Luhan, Muhibat Je Mach Mein Ta Mare"
+    ],
+    [
+      "Janhin Ghar Jariyo Tanh Ghar Tariyo, Surat Mein So Saj Nihariyo",
+      "Deh Pahijia Mein Dipak Bariyo, Dhyan Tanhinjo Roz Dhare"
+    ],
+    [
+      "Dard Dukhan Jun Budhijan Danhu, Sir Dei Se Sunij Sadaun",
+      "Kar Jore Kar Kahta Teun, Prem Sando Aahi Padh Pare"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-vihaag",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 110,
+  "bhajanNumber": 110,
+  "pageNumber": 62,
+  "pageLabel": "62",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 62",
+  "updatedAt": "2026-12-21"
+}

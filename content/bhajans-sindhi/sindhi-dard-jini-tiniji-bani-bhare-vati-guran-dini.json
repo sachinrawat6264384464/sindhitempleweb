@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-dard-jini-tiniji-bani-bhare-vati-guran-dini",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dard-jini-tiniji-bani-bhare-vati-guran-dini",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "दर्द जिनी तिनिजी बनी । भरे वटी गुरनि दिनी",
+  "romanTitle": "Dard Jini Tiniji Bani | Bhare Vati Guran Dini",
+  "firstLine": "दर्द जिनी तिनिजी बनी । भरे वटी गुरनि दिनी",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 2 ।। 534 ।।",
+  "tek": [
+    "दर्द जिनी तिनिजी बनी । भरे वटी गुरनि दिनी"
+  ],
+  "romanTek": [
+    "Dard Jini Tiniji Bani | Bhare Vati Guran Dini"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "चवनि पयूं भरि वारियूं, कयो को दर्द जो दारूं ।",
+        "सवें विधियूं तिनि फारूं, नाम बिना नांहिं दनी"
+      ],
+      "romanLines": [
+        "Chavan Payun Bhar Variyun, Kayo Ko Dard Jo Daru",
+        "Saven Vidhiyun Tin Pharu, Naam Bina Nanhin Dani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "वचनु खणी विश्वासी, आतम घरि थिया वासी ।",
+        "वेठा कटे जम फासी, काल संदी भय न तनी"
+      ],
+      "romanLines": [
+        "Vachan Khani Vishvasi, Aatam Ghar Thiya Vasi",
+        "Vetha Kate Jam Phasi, Kaal Sandi Bhay Na Tani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "इश्कु कसाई आहे, कूंधर केई कुहाए ।",
+        "सांगो सिर जो लाहे, कुसण अचनि के त रानी 3"
+      ],
+      "romanLines": [
+        "Ishq Kasai Aahe, Kudhar Kei Kuhae",
+        "Sango Sir Jo Laahe, Kusan Achan Ke Ta Rani"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ वैराणी, आहिनि से वदभाणी ।",
+        "चोट विरिह जिनि लायी, धनु धनु सेई भजनी"
+      ],
+      "romanLines": [
+        "Kahe Teun Vairagi, Aahin Se Badbhagi",
+        "Chot Virih Jin Lagi, Dhan Dhan Sei Bhajni"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दर्द जिनी तिनिजी बनी । भरे वटी गुरनि दिनी"
+    ],
+    [
+      "चवनि पयूं भरि वारियूं, कयो को दर्द जो दारूं ।",
+      "सवें विधियूं तिनि फारूं, नाम बिना नांहिं दनी"
+    ],
+    [
+      "वचनु खणी विश्वासी, आतम घरि थिया वासी ।",
+      "वेठा कटे जम फासी, काल संदी भय न तनी"
+    ],
+    [
+      "इश्कु कसाई आहे, कूंधर केई कुहाए ।",
+      "सांगो सिर जो लाहे, कुसण अचनि के त रानी 3"
+    ],
+    [
+      "कहे टेऊँ वैराणी, आहिनि से वदभाणी ।",
+      "चोट विरिह जिनि लायी, धनु धनु सेई भजनी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dard Jini Tiniji Bani | Bhare Vati Guran Dini"
+    ],
+    [
+      "Chavan Payun Bhar Variyun, Kayo Ko Dard Jo Daru",
+      "Saven Vidhiyun Tin Pharu, Naam Bina Nanhin Dani"
+    ],
+    [
+      "Vachan Khani Vishvasi, Aatam Ghar Thiya Vasi",
+      "Vetha Kate Jam Phasi, Kaal Sandi Bhay Na Tani"
+    ],
+    [
+      "Ishq Kasai Aahe, Kudhar Kei Kuhae",
+      "Sango Sir Jo Laahe, Kusan Achan Ke Ta Rani"
+    ],
+    [
+      "Kahe Teun Vairagi, Aahin Se Badbhagi",
+      "Chot Virih Jin Lagi, Dhan Dhan Sei Bhajni"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 534,
+  "bhajanNumber": 534,
+  "pageNumber": 297,
+  "pageLabel": "297",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 297",
+  "updatedAt": "2026-12-21"
+}

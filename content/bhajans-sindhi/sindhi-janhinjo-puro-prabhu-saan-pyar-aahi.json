@@ -1,0 +1,154 @@
+{
+  "id": "sindhi-janhinjo-puro-prabhu-saan-pyar-aahi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-janhinjo-puro-prabhu-saan-pyar-aahi",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "जहिंजो पूरो प्रभूअ सां प्यारू आहि",
+  "romanTitle": "Janhinjo Puro Prabhu Saan Pyar Aahi",
+  "firstLine": "जहिंजो पूरो प्रभूअ सां प्यारू आहि",
+  "heading": "।। रागु भैरवी भजनु ।। 104 ।। 249 ।।",
+  "tek": [
+    "जहिंजो पूरो प्रभूअ सां प्यारू आहि ।",
+    "तंहिंजो बेड़ो दुनिया मां पारि आहि ।",
+    "सही सखित्यूं एँ सूर, पका पचाए जो पूर ।",
+    "थिए मड़िदु मंसूरू, मुड़े मरंदे न मूरि ।",
+    "कयो सिरु जंहिं धड़ खां धार आहि"
+  ],
+  "romanTek": [
+    "Janhinjo Puro Prabhu Saan Pyar Aahi",
+    "Tanhinjo Bero Duniya Maan Paar Aahi",
+    "Sahi Sakhityun Ain Sur, Paka Pachae Jo Pur",
+    "Thiye Marad Mansur, Mure Marande Na Mur",
+    "Kayo Sir Janhtin Dhar Khaan Dhar Aahi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गिला गीबत सिर ते धरे जो, दुख दाखिड़नि खां कीन दरे जो।",
+        "सिर जो सांगो कीन करे जो,",
+        "थियो नेही निसंगु निरिवारुू आहि"
+      ],
+      "romanLines": [
+        "Gila Gibat Sir Te Dhare Jo, Dukh Dakhiran Khaan Kin Dare Jo",
+        "Sir Jo Sango Kin Kare Jo,",
+        "Thiyo Nehi Nisang Nirivaru Aahi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पति पति प्रियनि लाइ पुकारे, दम दम जो दिलिदारू संभारे ।",
+        "स्वास स्वास में साजनु सारे,",
+        "जंहिं यादि सदा दातारु आहि"
+      ],
+      "romanLines": [
+        "Pal Pal Priyan Laai Pukare, Dam Dam Jo Dilidar Sambhare",
+        "Swas Swas Mein Sajan Sare,",
+        "Janhin Yad Sada Datar Aahi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जन",
+        "पेरु खणी जो पोइते हटे नां, घायलु थी भी मुंहड़ो मटे नां।",
+        "मरण महिल भी नींहुं घटे नां,",
+        "कयो बिरिह जहीं बेकरारु आहि"
+      ],
+      "romanLines": [
+        "Jan Khani Jo Poite Hate Na, Ghayal Thi Bhi Muhrao Mate Na",
+        "Maran Mahil Bhi Ninhun Ghate Naan,",
+        "Kayo Birih Janhin Bekrar Aahi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जो तोड़ि निभाए, जीअरे पंहिंजो पाणु जलाए ।",
+        "ततीअ थधीअ प्रीतम दे काहे,",
+        "तन मन में जंहिंखे तार आहि"
+      ],
+      "romanLines": [
+        "Kahe Teun Jo Tor Nibhae, Jiare Pahinjo Paan Jalae",
+        "Tatia Thadhia Pritam De Kahe,",
+        "Tan Man Mein Janhikhe Tar Aahi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जहिंजो पूरो प्रभूअ सां प्यारू आहि ।",
+      "तंहिंजो बेड़ो दुनिया मां पारि आहि ।",
+      "सही सखित्यूं एँ सूर, पका पचाए जो पूर ।",
+      "थिए मड़िदु मंसूरू, मुड़े मरंदे न मूरि ।",
+      "कयो सिरु जंहिं धड़ खां धार आहि"
+    ],
+    [
+      "गिला गीबत सिर ते धरे जो, दुख दाखिड़नि खां कीन दरे जो।",
+      "सिर जो सांगो कीन करे जो,",
+      "थियो नेही निसंगु निरिवारुू आहि"
+    ],
+    [
+      "पति पति प्रियनि लाइ पुकारे, दम दम जो दिलिदारू संभारे ।",
+      "स्वास स्वास में साजनु सारे,",
+      "जंहिं यादि सदा दातारु आहि"
+    ],
+    [
+      "जन",
+      "पेरु खणी जो पोइते हटे नां, घायलु थी भी मुंहड़ो मटे नां।",
+      "मरण महिल भी नींहुं घटे नां,",
+      "कयो बिरिह जहीं बेकरारु आहि"
+    ],
+    [
+      "कहे टेऊँ जो तोड़ि निभाए, जीअरे पंहिंजो पाणु जलाए ।",
+      "ततीअ थधीअ प्रीतम दे काहे,",
+      "तन मन में जंहिंखे तार आहि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Janhinjo Puro Prabhu Saan Pyar Aahi",
+      "Tanhinjo Bero Duniya Maan Paar Aahi",
+      "Sahi Sakhityun Ain Sur, Paka Pachae Jo Pur",
+      "Thiye Marad Mansur, Mure Marande Na Mur",
+      "Kayo Sir Janhtin Dhar Khaan Dhar Aahi"
+    ],
+    [
+      "Gila Gibat Sir Te Dhare Jo, Dukh Dakhiran Khaan Kin Dare Jo",
+      "Sir Jo Sango Kin Kare Jo,",
+      "Thiyo Nehi Nisang Nirivaru Aahi"
+    ],
+    [
+      "Pal Pal Priyan Laai Pukare, Dam Dam Jo Dilidar Sambhare",
+      "Swas Swas Mein Sajan Sare,",
+      "Janhin Yad Sada Datar Aahi"
+    ],
+    [
+      "Jan Khani Jo Poite Hate Na, Ghayal Thi Bhi Muhrao Mate Na",
+      "Maran Mahil Bhi Ninhun Ghate Naan,",
+      "Kayo Birih Janhin Bekrar Aahi"
+    ],
+    [
+      "Kahe Teun Jo Tor Nibhae, Jiare Pahinjo Paan Jalae",
+      "Tatia Thadhia Pritam De Kahe,",
+      "Tan Man Mein Janhikhe Tar Aahi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 104,
+  "overallOrder": 249,
+  "bhajanNumber": 249,
+  "pageNumber": 140,
+  "pageLabel": "140",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 140",
+  "updatedAt": "2026-12-21"
+}

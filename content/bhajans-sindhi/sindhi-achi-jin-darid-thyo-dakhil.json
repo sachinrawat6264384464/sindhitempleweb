@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-achi-jin-darid-thyo-dakhil",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-achi-jin-darid-thyo-dakhil",
+  "categoryId": "sindhi-raag-kanso",
+  "categoryName": "रागु कंसो",
+  "romanCategoryName": "Raag Kanso",
+  "title": "अची जिनि दरिदु थ्यो दाखिलु",
+  "romanTitle": "Achi Jin Darid Thyo Dakhil",
+  "firstLine": "अची जिनि दरिदु थ्यो दाखिलु",
+  "heading": "।। रागु कंसो भजनु ।। 1 ।। 428 ।।",
+  "tek": [
+    "अची जिनि दरिदु थ्यो दाखिलु,",
+    "वजाए साज़ के सुरंदा"
+  ],
+  "romanTek": [
+    "Achi Jin Darid Thyo Dakhil,",
+    "Vajae Saz Ke Suranda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दिठा हिन जूइ में जानिब, आहिनि सेई सचा साहिब।",
+        "न कंहिं धन माल जा तालिब, वद्जनि पूरब दे पुरदा"
+      ],
+      "romanLines": [
+        "Ditha Hin Jui Mein Janib, Aahin Sei Sacha Sahib",
+        "Na Kahin Dhan Mal Ja Talib, Vanjan Purab De Purda"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सुती पूरब जिनी पेई, अथी सालिक सचा सेई",
+        "सुता सुखि कीन से वेही, वठी वाटूं विया रड़दा"
+      ],
+      "romanLines": [
+        "Suti Purab Jini Pei, Athi Salik Sacha Sei",
+        "Suta Sukh Kin Se Vehi, Vathi Vatun Viya Rarda"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कटे संसार जी जारी, रखी तिनि इश्क सां यारी ।",
+        "जपे सो नामु निर्धारी, मरी जिअरा थी से जुड़ेदा"
+      ],
+      "romanLines": [
+        "Kate Sansar Ji Jari, Rakhi Tin Ishq Saan Yari",
+        "Jape So Naam Nirdhari, Mari Jiara Thi Se Jurrida"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ टोपी सा पाताऊँ, तरकु दुनिया सुरिरु क्याऊँ:।",
+        "करे जंगि नफिसु जीत्याऊँ.,वबननि तारूअ जिअं तरंदा 4"
+      ],
+      "romanLines": [
+        "Teun Topi Saan Pataun, Tarak Duniya Surig Kyaun",
+        "Kare Jag Naphis Jityaunvanjan Tarunja Jia Taranda"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "अची जिनि दरिदु थ्यो दाखिलु,",
+      "वजाए साज़ के सुरंदा"
+    ],
+    [
+      "दिठा हिन जूइ में जानिब, आहिनि सेई सचा साहिब।",
+      "न कंहिं धन माल जा तालिब, वद्जनि पूरब दे पुरदा"
+    ],
+    [
+      "सुती पूरब जिनी पेई, अथी सालिक सचा सेई",
+      "सुता सुखि कीन से वेही, वठी वाटूं विया रड़दा"
+    ],
+    [
+      "कटे संसार जी जारी, रखी तिनि इश्क सां यारी ।",
+      "जपे सो नामु निर्धारी, मरी जिअरा थी से जुड़ेदा"
+    ],
+    [
+      "टेऊँ टोपी सा पाताऊँ, तरकु दुनिया सुरिरु क्याऊँ:।",
+      "करे जंगि नफिसु जीत्याऊँ.,वबननि तारूअ जिअं तरंदा 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Achi Jin Darid Thyo Dakhil,",
+      "Vajae Saz Ke Suranda"
+    ],
+    [
+      "Ditha Hin Jui Mein Janib, Aahin Sei Sacha Sahib",
+      "Na Kahin Dhan Mal Ja Talib, Vanjan Purab De Purda"
+    ],
+    [
+      "Suti Purab Jini Pei, Athi Salik Sacha Sei",
+      "Suta Sukh Kin Se Vehi, Vathi Vatun Viya Rarda"
+    ],
+    [
+      "Kate Sansar Ji Jari, Rakhi Tin Ishq Saan Yari",
+      "Jape So Naam Nirdhari, Mari Jiara Thi Se Jurrida"
+    ],
+    [
+      "Teun Topi Saan Pataun, Tarak Duniya Surig Kyaun",
+      "Kare Jag Naphis Jityaunvanjan Tarunja Jia Taranda"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kanso",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 428,
+  "bhajanNumber": 428,
+  "pageNumber": 238,
+  "pageLabel": "238",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 238",
+  "updatedAt": "2026-12-21"
+}

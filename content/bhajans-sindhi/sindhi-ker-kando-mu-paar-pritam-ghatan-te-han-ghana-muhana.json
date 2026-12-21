@@ -1,0 +1,104 @@
+{
+  "id": "sindhi-ker-kando-mu-paar-pritam-ghatan-te-han-ghana-muhana",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ker-kando-mu-paar-pritam-ghatan-te-han-ghana-muhana",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "केरु कन्दो मूं पारि प्रीतम, घाटनि ते हनि घणा मुहाणा",
+  "romanTitle": "Ker Kando Mu Paar Pritam, Ghatan Te Han Ghana Muhana",
+  "firstLine": "केरु कन्दो मूं पारि प्रीतम, घाटनि ते हनि घणा मुहाणा",
+  "heading": "।। रागु जोगु भजनु ।। 37 ।। 642 ।।",
+  "tek": [
+    "केरु कन्दो मूं पारि प्रीतम, घाटनि ते हनि घणा मुहाणा"
+  ],
+  "romanTek": [
+    "Ker Kando Mu Paar Pritam, Ghatan Te Han Ghana Muhana"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हरिको पंहिंजो घाटु सराहे, कंहिंते कयां इतिबारु"
+      ],
+      "romanLines": [
+        "Hariko Pahijo Ghat Sarahe, Kanhite Kayan Itibar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कीअं वज्मां मां तरी न जाणां, पाणी आहे तारि"
+      ],
+      "romanLines": [
+        "Kian Vanjan Maan Tari Na Janan, Pani Aahe Tar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हुन भरि आहे देसु असांजो, कीअं कयां दीदारू"
+      ],
+      "romanLines": [
+        "Hun Bhar Aahe Des Asanjo, Kian Kayan Didar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ दसु दे तूं मूंखे, कंहिंजो वठां आधारु"
+      ],
+      "romanLines": [
+        "Kahe Teun Das De Tu Munkhe, Kanhijo Vathan Aadhar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "केरु कन्दो मूं पारि प्रीतम, घाटनि ते हनि घणा मुहाणा"
+    ],
+    [
+      "हरिको पंहिंजो घाटु सराहे, कंहिंते कयां इतिबारु"
+    ],
+    [
+      "कीअं वज्मां मां तरी न जाणां, पाणी आहे तारि"
+    ],
+    [
+      "हुन भरि आहे देसु असांजो, कीअं कयां दीदारू"
+    ],
+    [
+      "कहे टेऊँ दसु दे तूं मूंखे, कंहिंजो वठां आधारु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ker Kando Mu Paar Pritam, Ghatan Te Han Ghana Muhana"
+    ],
+    [
+      "Hariko Pahijo Ghat Sarahe, Kanhite Kayan Itibar"
+    ],
+    [
+      "Kian Vanjan Maan Tari Na Janan, Pani Aahe Tar"
+    ],
+    [
+      "Hun Bhar Aahe Des Asanjo, Kian Kayan Didar"
+    ],
+    [
+      "Kahe Teun Das De Tu Munkhe, Kanhijo Vathan Aadhar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 37,
+  "overallOrder": 642,
+  "bhajanNumber": 642,
+  "pageNumber": 356,
+  "pageLabel": "356",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 356",
+  "updatedAt": "2026-12-21"
+}

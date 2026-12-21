@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-lik-likotia-rand-kar-tu-pahijo-paan-vinjaye",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-lik-likotia-rand-kar-tu-pahijo-paan-vinjaye",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "लिक लिकोटीअ रांदि, करि तूं पंहिंजो पाणु वित्ञाए",
+  "romanTitle": "Lik Likotia Rand, Kar Tu Pahijo Paan Vinjaye",
+  "firstLine": "लिक लिकोटीअ रांदि, करि तूं पंहिंजो पाणु वित्ञाए",
+  "heading": "।। रागु तिलंगु भजनु ।। 14 ।। 295 ।।",
+  "tek": [
+    "लिक लिकोटीअ रांदि, करि तूं पंहिंजो पाणु वित्ञाए"
+  ],
+  "romanTek": [
+    "Lik Likotia Rand, Kar Tu Pahijo Paan Vinjaye"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "लिकु दुनियां खां जानि छदाए, अंतर्मुखु थी मनु उल्टाए ।",
+        "उते वठिजि एकान्ति, जाते लोकनि जो लुड़ नांहे"
+      ],
+      "romanLines": [
+        "Lik Duniya Khaan Jan Chhadae, Antarmukh Thi Man Ultae",
+        "Ute Vathij Ekant, Jate Lokan Jo Lur Nanhe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्युर जो तूं शब्दु कमाइजि, हर दम में सा हूंग हलाइजि ।",
+        "विझु नां विचि वेसांदि, छठिजि शब्द में सुरिति समाए"
+      ],
+      "romanLines": [
+        "Satgur Jo Tu Shabd Kamaij, Har Dam Mein Saan Hung Halaij",
+        "Vijh Naan Vich Vesand, Chhadij Shabd Mein Surti Samae"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अनहद वारी बीन वजाइजि, अनभै वारी जोति जग़ाइजि।",
+        "सुनि में लाइ समाधि, मन जा फुरिना सभई मिटाए"
+      ],
+      "romanLines": [
+        "Anhad Vari Bin Vajaij, Anbhe Vari Jot Jagaij",
+        "Sun Mein Laai Samadh, Man Ja Phurina Sabhi Mitaye"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ युमु थीउ अगम में, छदिजि मिलाए ख्यालु खशम में ।",
+        "मेटे सकल उपाधि, पाण में छदि तूं पाणु छिपाए"
+      ],
+      "romanLines": [
+        "Kahe Teun Gum Thiu Agam Mein, Chhadij Milae Khyal Khasham Mein",
+        "Mete Sakal Upadh, Paan Mein Chhad Tu Paan Chhipae"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "लिक लिकोटीअ रांदि, करि तूं पंहिंजो पाणु वित्ञाए"
+    ],
+    [
+      "लिकु दुनियां खां जानि छदाए, अंतर्मुखु थी मनु उल्टाए ।",
+      "उते वठिजि एकान्ति, जाते लोकनि जो लुड़ नांहे"
+    ],
+    [
+      "सत्युर जो तूं शब्दु कमाइजि, हर दम में सा हूंग हलाइजि ।",
+      "विझु नां विचि वेसांदि, छठिजि शब्द में सुरिति समाए"
+    ],
+    [
+      "अनहद वारी बीन वजाइजि, अनभै वारी जोति जग़ाइजि।",
+      "सुनि में लाइ समाधि, मन जा फुरिना सभई मिटाए"
+    ],
+    [
+      "कहे टेऊँ युमु थीउ अगम में, छदिजि मिलाए ख्यालु खशम में ।",
+      "मेटे सकल उपाधि, पाण में छदि तूं पाणु छिपाए"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Lik Likotia Rand, Kar Tu Pahijo Paan Vinjaye"
+    ],
+    [
+      "Lik Duniya Khaan Jan Chhadae, Antarmukh Thi Man Ultae",
+      "Ute Vathij Ekant, Jate Lokan Jo Lur Nanhe"
+    ],
+    [
+      "Satgur Jo Tu Shabd Kamaij, Har Dam Mein Saan Hung Halaij",
+      "Vijh Naan Vich Vesand, Chhadij Shabd Mein Surti Samae"
+    ],
+    [
+      "Anhad Vari Bin Vajaij, Anbhe Vari Jot Jagaij",
+      "Sun Mein Laai Samadh, Man Ja Phurina Sabhi Mitaye"
+    ],
+    [
+      "Kahe Teun Gum Thiu Agam Mein, Chhadij Milae Khyal Khasham Mein",
+      "Mete Sakal Upadh, Paan Mein Chhad Tu Paan Chhipae"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 14,
+  "overallOrder": 295,
+  "bhajanNumber": 295,
+  "pageNumber": 167,
+  "pageLabel": "167",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 167",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "sindhi-dhan-satguru-dhan-vachan-tanhinja-bhram-nivare-vachnan-maan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dhan-satguru-dhan-vachan-tanhinja-bhram-nivare-vachnan-maan",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "धनु सत्गुरु धनु वचन तंहींजा, भ्रम निवारे वचननि मां",
+  "romanTitle": "Dhan Satguru Dhan Vachan Tanhinja, Bhram Nivare Vachnan Maan",
+  "firstLine": "धनु सत्गुरु धनु वचन तंहींजा, भ्रम निवारे वचननि मां",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 24 ।। 556 ।।",
+  "tek": [
+    "धनु सत्गुरु धनु वचन तंहींजा, भ्रम निवारे वचननि मां"
+  ],
+  "romanTek": [
+    "Dhan Satguru Dhan Vachan Tanhinja, Bhram Nivare Vachnan Maan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मनुष संदो अवतारु धरे थो, जीव उबारे वचननि सां"
+      ],
+      "romanLines": [
+        "Manush Sando Avtar Dhare Tho, Jiv Ubare Vachnan Saan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्संग जो दीबाणु लगाए, प्रेमु पियारे वचननि सां"
+      ],
+      "romanLines": [
+        "Satsang Jo Diban Lagae, Prem Piyare Vachnan Saan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "तापनि जी सभु तपति निवारे, हृदो ठारे वचननि सां"
+      ],
+      "romanLines": [
+        "Tapan Ji Sab Tapat Nivare, Hrido Thare Vachnan Saan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कुलु कटे उपाधी, ब्रह्म देखारे वचननि सां"
+      ],
+      "romanLines": [
+        "Kahe Teun Kul Kate Upadhi, Brahm Dekhare Vachnan Saan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "धनु सत्गुरु धनु वचन तंहींजा, भ्रम निवारे वचननि मां"
+    ],
+    [
+      "मनुष संदो अवतारु धरे थो, जीव उबारे वचननि सां"
+    ],
+    [
+      "सत्संग जो दीबाणु लगाए, प्रेमु पियारे वचननि सां"
+    ],
+    [
+      "तापनि जी सभु तपति निवारे, हृदो ठारे वचननि सां"
+    ],
+    [
+      "कहे टेऊँ कुलु कटे उपाधी, ब्रह्म देखारे वचननि सां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dhan Satguru Dhan Vachan Tanhinja, Bhram Nivare Vachnan Maan"
+    ],
+    [
+      "Manush Sando Avtar Dhare Tho, Jiv Ubare Vachnan Saan"
+    ],
+    [
+      "Satsang Jo Diban Lagae, Prem Piyare Vachnan Saan"
+    ],
+    [
+      "Tapan Ji Sab Tapat Nivare, Hrido Thare Vachnan Saan"
+    ],
+    [
+      "Kahe Teun Kul Kate Upadhi, Brahm Dekhare Vachnan Saan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 24,
+  "overallOrder": 556,
+  "bhajanNumber": 556,
+  "pageNumber": 308,
+  "pageLabel": "308",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 308",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-jag-mein-paap-kamae-pahinjo-hiro-janam-na-har-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jag-mein-paap-kamae-pahinjo-hiro-janam-na-har-banda",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "जण में पापु कमाए पंहिंजो, हीरो जनमु न हारि बन्दा",
+  "romanTitle": "Jag Mein Paap Kamae Pahinjo, Hiro Janam Na Har Banda",
+  "firstLine": "जण में पापु कमाए पंहिंजो, हीरो जनमु न हारि बन्दा",
+  "heading": "।। रागु आसा भजनु ।। 28 ।। 60 ।।",
+  "tek": [
+    "जण में पापु कमाए पंहिंजो, हीरो जनमु न हारि बन्दा"
+  ],
+  "romanTek": [
+    "Jag Mein Paap Kamae Pahinjo, Hiro Janam Na Har Banda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मानुषु जनमु अमोलकु पातुड, मूर्ख तंहिंजो कदुरू न जातुइ।",
+        "पापनि सां छो नींहड़ो लातुइ, रुअंदे ज़ारों ज़ारि बन्दा॥"
+      ],
+      "romanLines": [
+        "Manush Janam Amolak Patui, Murkh Tanhijo Kadur Na Jatui",
+        "Papan Saan Chho Ninharo Latui, Ruande Zaro Zar Banda"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पाप करे छो पेट भरीं थो, दीननि ते ना दया धरीं थो।",
+        "एदो छो अभिमानु करीं थो, भगिवत जो भउ धारि बन्दा"
+      ],
+      "romanLines": [
+        "Paap Kare Chho Pet Bharin Tho, Dinan Te Na Daya Dharin Tho",
+        "Edo Chho Abhiman Karin Tho, Bhagivat Jo Bhau Dhar Banda"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "काल चंबे में जदहीं चढ़ंदें, है है जा हथ तदहीं हणंदें।",
+        "मूर्ख नर्क अग्नि में सड़दें, साझुरि पाणु संभारि बन्दा"
+      ],
+      "romanLines": [
+        "Kaal Chambe Mein Jadhin Charhden, He Hai Ja Hath Tadhin Hananden",
+        "Murkh Nark Agn Mein Sarde, Sajhur Paan Sambhar Banda"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ करि कारि उहाई, जंहिंमें तुंहिंजी थिये भलाई।",
+        "भुलिजी कंहिंसां करि न बुराई, दाढी थी सरिकारि बन्दा"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Kar Uhai, Janhimmen Tunhiji Thiye Bhalai",
+        "Bhuliji Kahinsan Kar Na Burai, Dadhi Thi Sarikar Banda"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जण में पापु कमाए पंहिंजो, हीरो जनमु न हारि बन्दा"
+    ],
+    [
+      "मानुषु जनमु अमोलकु पातुड, मूर्ख तंहिंजो कदुरू न जातुइ।",
+      "पापनि सां छो नींहड़ो लातुइ, रुअंदे ज़ारों ज़ारि बन्दा॥"
+    ],
+    [
+      "पाप करे छो पेट भरीं थो, दीननि ते ना दया धरीं थो।",
+      "एदो छो अभिमानु करीं थो, भगिवत जो भउ धारि बन्दा"
+    ],
+    [
+      "काल चंबे में जदहीं चढ़ंदें, है है जा हथ तदहीं हणंदें।",
+      "मूर्ख नर्क अग्नि में सड़दें, साझुरि पाणु संभारि बन्दा"
+    ],
+    [
+      "कहे टेऊँ करि कारि उहाई, जंहिंमें तुंहिंजी थिये भलाई।",
+      "भुलिजी कंहिंसां करि न बुराई, दाढी थी सरिकारि बन्दा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jag Mein Paap Kamae Pahinjo, Hiro Janam Na Har Banda"
+    ],
+    [
+      "Manush Janam Amolak Patui, Murkh Tanhijo Kadur Na Jatui",
+      "Papan Saan Chho Ninharo Latui, Ruande Zaro Zar Banda"
+    ],
+    [
+      "Paap Kare Chho Pet Bharin Tho, Dinan Te Na Daya Dharin Tho",
+      "Edo Chho Abhiman Karin Tho, Bhagivat Jo Bhau Dhar Banda"
+    ],
+    [
+      "Kaal Chambe Mein Jadhin Charhden, He Hai Ja Hath Tadhin Hananden",
+      "Murkh Nark Agn Mein Sarde, Sajhur Paan Sambhar Banda"
+    ],
+    [
+      "Kahe Teun Kar Kar Uhai, Janhimmen Tunhiji Thiye Bhalai",
+      "Bhuliji Kahinsan Kar Na Burai, Dadhi Thi Sarikar Banda"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 28,
+  "overallOrder": 60,
+  "bhajanNumber": 60,
+  "pageNumber": 32,
+  "pageLabel": "32",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 32",
+  "updatedAt": "2026-12-21"
+}

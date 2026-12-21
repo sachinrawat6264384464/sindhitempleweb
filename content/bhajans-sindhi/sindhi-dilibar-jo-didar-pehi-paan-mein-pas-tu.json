@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-dilibar-jo-didar-pehi-paan-mein-pas-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dilibar-jo-didar-pehi-paan-mein-pas-tu",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "दिलिबर जो दीदारू, पेही पाण में पसु तूं",
+  "romanTitle": "Dilibar Jo Didar, Pehi Paan Mein Pas Tu",
+  "firstLine": "दिलिबर जो दीदारू, पेही पाण में पसु तूं",
+  "heading": "।। रागु भैरवी भजनु ।। 55 ।। 200 ।।",
+  "tek": [
+    "दिलिबर जो दीदारू, पेही पाण में पसु तूं"
+  ],
+  "romanTek": [
+    "Dilibar Jo Didar, Pehi Paan Mein Pas Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "छो थो दूंगर दोरिएं, देह धणी दातारू ।",
+        "दोरे दील में दिसु तूं"
+      ],
+      "romanLines": [
+        "Chho Tho Dugar Dorien, Deh Dhani Datar",
+        "Dore Dil Mein Dis Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बिरह संदी बाज़ारि में, बेखुदि जो खणु बारु ।",
+        "विरह वैराय में वसु तूं"
+      ],
+      "romanLines": [
+        "Birah Sandi Bazar Mein, Bekhud Jo Khan Bar",
+        "Virah Vairag Mein Vas Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मालिक सां मनु मेलि तूं, माणिजि मौज बहार ।",
+        "हरि रंग में प्यो हसु तूं"
+      ],
+      "romanLines": [
+        "Malik Saan Man Mel Tu, Manij Moj Bahar",
+        "Hari Rang Mein Pyo Has Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ अखिड़ियुनि सां दिसी, अलख संदो इसरारू ।",
+        "गाल्दि न कंहिखे दसि तूं"
+      ],
+      "romanLines": [
+        "Theu Akhiriyun Saan Disi, Alakh Sando Israr",
+        "Galh Na Kanhikhe Das Tu"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दिलिबर जो दीदारू, पेही पाण में पसु तूं"
+    ],
+    [
+      "छो थो दूंगर दोरिएं, देह धणी दातारू ।",
+      "दोरे दील में दिसु तूं"
+    ],
+    [
+      "बिरह संदी बाज़ारि में, बेखुदि जो खणु बारु ।",
+      "विरह वैराय में वसु तूं"
+    ],
+    [
+      "मालिक सां मनु मेलि तूं, माणिजि मौज बहार ।",
+      "हरि रंग में प्यो हसु तूं"
+    ],
+    [
+      "टेऊँ अखिड़ियुनि सां दिसी, अलख संदो इसरारू ।",
+      "गाल्दि न कंहिखे दसि तूं"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dilibar Jo Didar, Pehi Paan Mein Pas Tu"
+    ],
+    [
+      "Chho Tho Dugar Dorien, Deh Dhani Datar",
+      "Dore Dil Mein Dis Tu"
+    ],
+    [
+      "Birah Sandi Bazar Mein, Bekhud Jo Khan Bar",
+      "Virah Vairag Mein Vas Tu"
+    ],
+    [
+      "Malik Saan Man Mel Tu, Manij Moj Bahar",
+      "Hari Rang Mein Pyo Has Tu"
+    ],
+    [
+      "Theu Akhiriyun Saan Disi, Alakh Sando Israr",
+      "Galh Na Kanhikhe Das Tu"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 55,
+  "overallOrder": 200,
+  "bhajanNumber": 200,
+  "pageNumber": 111,
+  "pageLabel": "111",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 111",
+  "updatedAt": "2026-12-21"
+}

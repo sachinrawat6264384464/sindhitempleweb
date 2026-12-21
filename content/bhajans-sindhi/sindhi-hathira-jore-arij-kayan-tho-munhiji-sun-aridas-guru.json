@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-hathira-jore-arij-kayan-tho-munhiji-sun-aridas-guru",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-hathira-jore-arij-kayan-tho-munhiji-sun-aridas-guru",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "हथिड़ा जोड़े अरिजु कयां थो, मुंहिजी सुणु अरिदास गुरू",
+  "romanTitle": "Hathira Jore Arij Kayan Tho, Munhiji Sun Aridas Guru",
+  "firstLine": "हथिड़ा जोड़े अरिजु कयां थो, मुंहिजी सुणु अरिदास गुरू",
+  "heading": "।। रागु आसा भजनु ।। 25 ।। 57 ।।",
+  "tek": [
+    "हथिड़ा जोड़े अरिजु कयां थो, मुंहिजी सुणु अरिदास गुरू"
+  ],
+  "romanTek": [
+    "Hathira Jore Arij Kayan Tho, Munhiji Sun Aridas Guru"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हरिदमु सुमति सची दे मूंखे, सभिनि सुखनि जी रासि गुरू।",
+        "कुमति किनीअ खे कढ़ तूं कोरे,जनमु कयो जहिं नासु गुरू॥"
+      ],
+      "romanLines": [
+        "Hardam Sumti Sachi De Munkhe, Sabhin Sukhan Ji Ras Guru",
+        "Kumti Kinia Khe Kadh Tu Kore, Janam Kayo Jahin Nas Guru"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मुहिंजो सांगु कजांइ तूं सुरहो, पातुमि जोई लिबासु गुरू।",
+        "माया जे छल में ना छलिजां, पूरी करि हीअ आस गुरू"
+      ],
+      "romanLines": [
+        "Muhinjo Sang Kajani Tu Surho, Patum Joi Libas Guru",
+        "Maya Je Chhal Mein Na Chhalijan, Puri Kar Hia As Guru"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "लाए नींहुं निभायां तोसां, तन में जेसीं स्वासु गुरू।",
+        "मुशिकिल में भी मुंहुँ ना मोड़ियां,अटलु रहे विश्वासु गुरू"
+      ],
+      "romanLines": [
+        "Lalae Ninhun Nibhayan Tosan, Tan Mein Jesin Swas Guru",
+        "Mushikil Mein Bhi Munhun Na Moriyanatal Rahe Vishvas Guru"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "पति पत्नि नामु जपियां मां तुंहिंजो, चरिननि में दे वासु गुरू।",
+        "कहे ठेडँ दर तुंहिंजे तां हीउ, दानु मंगे थो दासु गुरू"
+      ],
+      "romanLines": [
+        "Pal Pal Naam Japiyan Maan Tuhinjo, Charinan Mein De Vas Guru",
+        "Kahe Teun Dar Tuhinje Taan Hiu, Dan Mange Tho Das Guru"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हथिड़ा जोड़े अरिजु कयां थो, मुंहिजी सुणु अरिदास गुरू"
+    ],
+    [
+      "हरिदमु सुमति सची दे मूंखे, सभिनि सुखनि जी रासि गुरू।",
+      "कुमति किनीअ खे कढ़ तूं कोरे,जनमु कयो जहिं नासु गुरू॥"
+    ],
+    [
+      "मुहिंजो सांगु कजांइ तूं सुरहो, पातुमि जोई लिबासु गुरू।",
+      "माया जे छल में ना छलिजां, पूरी करि हीअ आस गुरू"
+    ],
+    [
+      "लाए नींहुं निभायां तोसां, तन में जेसीं स्वासु गुरू।",
+      "मुशिकिल में भी मुंहुँ ना मोड़ियां,अटलु रहे विश्वासु गुरू"
+    ],
+    [
+      "पति पत्नि नामु जपियां मां तुंहिंजो, चरिननि में दे वासु गुरू।",
+      "कहे ठेडँ दर तुंहिंजे तां हीउ, दानु मंगे थो दासु गुरू"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hathira Jore Arij Kayan Tho, Munhiji Sun Aridas Guru"
+    ],
+    [
+      "Hardam Sumti Sachi De Munkhe, Sabhin Sukhan Ji Ras Guru",
+      "Kumti Kinia Khe Kadh Tu Kore, Janam Kayo Jahin Nas Guru"
+    ],
+    [
+      "Muhinjo Sang Kajani Tu Surho, Patum Joi Libas Guru",
+      "Maya Je Chhal Mein Na Chhalijan, Puri Kar Hia As Guru"
+    ],
+    [
+      "Lalae Ninhun Nibhayan Tosan, Tan Mein Jesin Swas Guru",
+      "Mushikil Mein Bhi Munhun Na Moriyanatal Rahe Vishvas Guru"
+    ],
+    [
+      "Pal Pal Naam Japiyan Maan Tuhinjo, Charinan Mein De Vas Guru",
+      "Kahe Teun Dar Tuhinje Taan Hiu, Dan Mange Tho Das Guru"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 25,
+  "overallOrder": 57,
+  "bhajanNumber": 57,
+  "pageNumber": 30,
+  "pageLabel": "30",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 30",
+  "updatedAt": "2026-12-21"
+}

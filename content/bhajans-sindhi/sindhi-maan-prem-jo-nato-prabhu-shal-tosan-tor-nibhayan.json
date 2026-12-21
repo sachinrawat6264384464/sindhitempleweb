@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-maan-prem-jo-nato-prabhu-shal-tosan-tor-nibhayan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-maan-prem-jo-nato-prabhu-shal-tosan-tor-nibhayan",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "मां प्रेम जो नातो प्रभू, शल तोसां तोड़ि निभायां",
+  "romanTitle": "Maan Prem Jo Nato Prabhu, Shal Tosan Tor Nibhayan",
+  "firstLine": "मां प्रेम जो नातो प्रभू, शल तोसां तोड़ि निभायां",
+  "heading": "।। रागु जोगु भजनु ।। 9 ।। 614 ।।",
+  "tek": [
+    "मां प्रेम जो नातो प्रभू, शल तोसां तोड़ि निभायां"
+  ],
+  "romanTek": [
+    "Maan Prem Jo Nato Prabhu, Shal Tosan Tor Nibhayan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भलि सखित्यूं अचनि कशाला, सिरि तिख्यूं तरारियूं भाला ।",
+        "सभु सहंदे सूर कराला, मां प्रेमु न कदर्हि हटायां"
+      ],
+      "romanLines": [
+        "Bhal Sakhityu Achan Kashala, Sir Tikhyun Tarariyu Bhala",
+        "Sab Sahde Sur Karala, Maan Prem Na Kadahtin Hatayan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भलि लोक धिकारनि जग में, ऐएं कष्ट दियनि रण रग में ।",
+        "भलि रोकिनि मुहिबत मण में, तबि पुठिते पेरु न पायां"
+      ],
+      "romanLines": [
+        "Bhal Lok Dhikaran Jag Mein, Ain Kasht Diyan Rag Rag Mein",
+        "Bhal Rokin Muhibat Mag Mein, Tab Puthite Per Na Payan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "चवे टेऊँ मंजल भारी, आ औखी प्रेम जी चाढ़ी ।",
+        "दे दिलि खे हरि दिलिदारी, जिएँ तोमें प्रेम वधायां"
+      ],
+      "romanLines": [
+        "Chave Teun Manjal Bhari, Aa Aokhi Prem Ji Charhi",
+        "De Dil Khe Hari Dilidari, Jien Tomen Prem Vadhayan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मां प्रेम जो नातो प्रभू, शल तोसां तोड़ि निभायां"
+    ],
+    [
+      "भलि सखित्यूं अचनि कशाला, सिरि तिख्यूं तरारियूं भाला ।",
+      "सभु सहंदे सूर कराला, मां प्रेमु न कदर्हि हटायां"
+    ],
+    [
+      "भलि लोक धिकारनि जग में, ऐएं कष्ट दियनि रण रग में ।",
+      "भलि रोकिनि मुहिबत मण में, तबि पुठिते पेरु न पायां"
+    ],
+    [
+      "चवे टेऊँ मंजल भारी, आ औखी प्रेम जी चाढ़ी ।",
+      "दे दिलि खे हरि दिलिदारी, जिएँ तोमें प्रेम वधायां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Maan Prem Jo Nato Prabhu, Shal Tosan Tor Nibhayan"
+    ],
+    [
+      "Bhal Sakhityu Achan Kashala, Sir Tikhyun Tarariyu Bhala",
+      "Sab Sahde Sur Karala, Maan Prem Na Kadahtin Hatayan"
+    ],
+    [
+      "Bhal Lok Dhikaran Jag Mein, Ain Kasht Diyan Rag Rag Mein",
+      "Bhal Rokin Muhibat Mag Mein, Tab Puthite Per Na Payan"
+    ],
+    [
+      "Chave Teun Manjal Bhari, Aa Aokhi Prem Ji Charhi",
+      "De Dil Khe Hari Dilidari, Jien Tomen Prem Vadhayan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 9,
+  "overallOrder": 614,
+  "bhajanNumber": 614,
+  "pageNumber": 340,
+  "pageLabel": "340",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 340",
+  "updatedAt": "2026-12-21"
+}

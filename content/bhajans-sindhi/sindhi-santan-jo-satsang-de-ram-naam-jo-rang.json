@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-santan-jo-satsang-de-ram-naam-jo-rang",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santan-jo-satsang-de-ram-naam-jo-rang",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "संतनि जो सत्संगु, दे राम नाम जो रंगु",
+  "romanTitle": "Santan Jo Satsang, De Ram Naam Jo Rang",
+  "firstLine": "संतनि जो सत्संगु, दे राम नाम जो रंगु",
+  "heading": "।। रागु पीलो भजनु ।। 18 ।। 578 ।।",
+  "tek": [
+    "संतनि जो सत्संगु, दे राम नाम जो रंगु"
+  ],
+  "romanTek": [
+    "Santan Jo Satsang, De Ram Naam Jo Rang"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत्संगु निर्मलु तीर्थ आहे, श्रद्धा सां जो तंहिंमें नाए ।",
+        "करे पाप तंहींजा भंगु"
+      ],
+      "romanLines": [
+        "Satsang Nirmal Tirth Aahe, Shraddha Saan Jo Tanhimmen Nae",
+        "Kare Paap Tanhinja Bhang"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्संग सर में मोती आहिनि, हरिदमु हस चुणी से खाइनि।",
+        "ना जाणे तंहिखे कंगु"
+      ],
+      "romanLines": [
+        "Satsang Sar Mein Moti Aahin, Hardam Has Chuni Se Khain",
+        "Na Jane Tanhinkhe Kang"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्संग बारा में सुगंध अपारी, भंवरनि खे थी लगे पियारी ।",
+        "भूंड सुगंध ना अंगु"
+      ],
+      "romanLines": [
+        "Satsang Bagh Mein Sugandh Apari, Bhanvaran Khe Thi Lage Piyari",
+        "Bhund Sugandh Na Ang"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जग में जाणिजि गुरमुख सेई, कहे टेऊँ सत्संगु कनि जेई ।",
+        "मन में रखी उमंगु"
+      ],
+      "romanLines": [
+        "Jag Mein Janij Gurmukh Sei, Kahe Teun Satsang Kan Jei",
+        "Man Mein Rakhi Umang"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संतनि जो सत्संगु, दे राम नाम जो रंगु"
+    ],
+    [
+      "सत्संगु निर्मलु तीर्थ आहे, श्रद्धा सां जो तंहिंमें नाए ।",
+      "करे पाप तंहींजा भंगु"
+    ],
+    [
+      "सत्संग सर में मोती आहिनि, हरिदमु हस चुणी से खाइनि।",
+      "ना जाणे तंहिखे कंगु"
+    ],
+    [
+      "सत्संग बारा में सुगंध अपारी, भंवरनि खे थी लगे पियारी ।",
+      "भूंड सुगंध ना अंगु"
+    ],
+    [
+      "जग में जाणिजि गुरमुख सेई, कहे टेऊँ सत्संगु कनि जेई ।",
+      "मन में रखी उमंगु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santan Jo Satsang, De Ram Naam Jo Rang"
+    ],
+    [
+      "Satsang Nirmal Tirth Aahe, Shraddha Saan Jo Tanhimmen Nae",
+      "Kare Paap Tanhinja Bhang"
+    ],
+    [
+      "Satsang Sar Mein Moti Aahin, Hardam Has Chuni Se Khain",
+      "Na Jane Tanhinkhe Kang"
+    ],
+    [
+      "Satsang Bagh Mein Sugandh Apari, Bhanvaran Khe Thi Lage Piyari",
+      "Bhund Sugandh Na Ang"
+    ],
+    [
+      "Jag Mein Janij Gurmukh Sei, Kahe Teun Satsang Kan Jei",
+      "Man Mein Rakhi Umang"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 18,
+  "overallOrder": 578,
+  "bhajanNumber": 578,
+  "pageNumber": 318,
+  "pageLabel": "318",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 318",
+  "updatedAt": "2026-12-21"
+}

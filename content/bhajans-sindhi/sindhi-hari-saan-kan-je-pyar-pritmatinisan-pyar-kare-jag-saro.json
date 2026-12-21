@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-hari-saan-kan-je-pyar-pritmatinisan-pyar-kare-jag-saro",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-hari-saan-kan-je-pyar-pritmatinisan-pyar-kare-jag-saro",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "हरि सां कनि जे प्यारु प्रीतम,तिनिसां प्यारू करे जगु सारो ॥टेका",
+  "romanTitle": "Hari Saan Kan Je Pyar Pritmatinisan Pyar Kare Jag Saro",
+  "firstLine": "हरि सां कनि जे प्यारु प्रीतम,तिनिसां प्यारू करे जगु सारो ॥टेका",
+  "heading": "।। रागु जोगु भजनु ।। 34 ।। 639 ।।",
+  "tek": [
+    "हरि सां कनि जे प्यारु प्रीतम,तिनिसां प्यारू करे जगु सारो ॥टेका।",
+    "भरगिवत खे जे जीवन भुलाइनि, तिनिखे रासियूं ग्रह रुलाइनि।",
+    "सुखु दे तिनि दींडुवारु प्रीतम, यादि जिनीखे प्रभू प्यारो"
+  ],
+  "romanTek": [
+    "Hari Saan Kan Je Pyar Pritmatinisan Pyar Kare Jag Saro"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मालिक खां जिनि मति आ फेरी, तिनिजा वण टिण भी थियनि वेरी ।",
+        "सुखु दे तिनि वणिकार प्रीतम,यादि जिनीखे जग आधारो"
+      ],
+      "romanLines": [
+        "Maalik Khe Je Jivan Bhulain, Tinikhe Rasiyun Grah Rulain",
+        "Sukh De Tin Dinhuvar Pritam, Yad Jinikhe Prabhu Pyaro"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भूत प्रेत भय दियनि तिनीखे, रामु यादि ना आहि जिनीखे ।",
+        "भूतु थे तिनि सुखकारु प्रीतम,यादि जिनीखे अलखु अपारो"
+      ],
+      "romanLines": [
+        "Bhut Khaan Jin Mati Aa Pheri, Tinija Van Tin Bhi Thiyan Veri",
+        "Sukh De Tin Vanikar Pritmayad Jinikhe Jag Adharo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ जे प्रभू ध्याइनि, तिनिखे सभु जग जीव मनाइनि ।",
+        "देव वञझनि बलिहारु प्रीतम,तिनिजो जिति किथि थे जयकारो 4"
+      ],
+      "romanLines": [
+        "Kahe Pret Bhay Diyan Tinikhe, Ram Yad Na Aahi Jinikhe",
+        "Bhut The Tin Sukhkar Pritmayad Jinikhe Alakh Aparo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हरि सां कनि जे प्यारु प्रीतम,तिनिसां प्यारू करे जगु सारो ॥टेका।",
+      "भरगिवत खे जे जीवन भुलाइनि, तिनिखे रासियूं ग्रह रुलाइनि।",
+      "सुखु दे तिनि दींडुवारु प्रीतम, यादि जिनीखे प्रभू प्यारो"
+    ],
+    [
+      "मालिक खां जिनि मति आ फेरी, तिनिजा वण टिण भी थियनि वेरी ।",
+      "सुखु दे तिनि वणिकार प्रीतम,यादि जिनीखे जग आधारो"
+    ],
+    [
+      "भूत प्रेत भय दियनि तिनीखे, रामु यादि ना आहि जिनीखे ।",
+      "भूतु थे तिनि सुखकारु प्रीतम,यादि जिनीखे अलखु अपारो"
+    ],
+    [
+      "कहे टेऊँ जे प्रभू ध्याइनि, तिनिखे सभु जग जीव मनाइनि ।",
+      "देव वञझनि बलिहारु प्रीतम,तिनिजो जिति किथि थे जयकारो 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hari Saan Kan Je Pyar Pritmatinisan Pyar Kare Jag Saro"
+    ],
+    [
+      "Maalik Khe Je Jivan Bhulain, Tinikhe Rasiyun Grah Rulain",
+      "Sukh De Tin Dinhuvar Pritam, Yad Jinikhe Prabhu Pyaro"
+    ],
+    [
+      "Bhut Khaan Jin Mati Aa Pheri, Tinija Van Tin Bhi Thiyan Veri",
+      "Sukh De Tin Vanikar Pritmayad Jinikhe Jag Adharo"
+    ],
+    [
+      "Kahe Pret Bhay Diyan Tinikhe, Ram Yad Na Aahi Jinikhe",
+      "Bhut The Tin Sukhkar Pritmayad Jinikhe Alakh Aparo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 34,
+  "overallOrder": 639,
+  "bhajanNumber": 639,
+  "pageNumber": 354,
+  "pageLabel": "354",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 354",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-santan-ji-ai-toli-toli-mithiri-jiniji-boli",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santan-ji-ai-toli-toli-mithiri-jiniji-boli",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "संतनि जी आई टोली टोली, मिठिड़ी जिनिजी बोली",
+  "romanTitle": "Santan Ji Ai Toli Toli, Mithiri Jiniji Boli",
+  "firstLine": "संतनि जी आई टोली टोली, मिठिड़ी जिनिजी बोली",
+  "heading": "।। रागु आसा भजनु ।। 17 ।। 49 ।।",
+  "tek": [
+    "संतनि जी आई टोली टोली, मिठिड़ी जिनिजी बोली"
+  ],
+  "romanTek": [
+    "Santan Ji Ai Toli Toli, Mithiri Jiniji Boli"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सन्तनि जो चितु निर्मलु आहे, भार भरियो को दर्शनु पाए,",
+        "जाइनि हरिदमु होली ॥"
+      ],
+      "romanLines": [
+        "Santan Jo Chit Nirmal Aahe, Bhag Bhariyo Ko Darshan Paaye,",
+        "Gain Hardam Holi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संतनि जे आ मुंह में मणियां, गुण उन्हनि जा कड़िड़ा जणियां,",
+        "दर्शन तां वन्मां घोली"
+      ],
+      "romanLines": [
+        "Santan Je Aa Munh Mein Maniyan, Gun Unhan Ja Kahira Ganiyan,",
+        "Darshan Taan Vanjan Gholi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संत सचा उपदेश सुणाइनि, मूढ़नि खे था राह लगाइनि,",
+        "कोठी जुणनि जी खोली"
+      ],
+      "romanLines": [
+        "Sant Sacha Updesh Sunain, Murhan Khe Tha Rah Lagain,",
+        "Kothi Gunan Ji Kholi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "संत सचनि जी सुन्दरु मंडली, कहे टेऊँ आ पापनि रखंडली,",
+        "लाल रतल थनि चोली"
+      ],
+      "romanLines": [
+        "Sant Sachan Ji Sundar Mandali, Kahe Teun Aa Papan Khadli,",
+        "Lal Ratal Than Choli"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डा"
+      ],
+      "romanLines": [
+        "Daa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संतनि जी आई टोली टोली, मिठिड़ी जिनिजी बोली"
+    ],
+    [
+      "सन्तनि जो चितु निर्मलु आहे, भार भरियो को दर्शनु पाए,",
+      "जाइनि हरिदमु होली ॥"
+    ],
+    [
+      "संतनि जे आ मुंह में मणियां, गुण उन्हनि जा कड़िड़ा जणियां,",
+      "दर्शन तां वन्मां घोली"
+    ],
+    [
+      "संत सचा उपदेश सुणाइनि, मूढ़नि खे था राह लगाइनि,",
+      "कोठी जुणनि जी खोली"
+    ],
+    [
+      "संत सचनि जी सुन्दरु मंडली, कहे टेऊँ आ पापनि रखंडली,",
+      "लाल रतल थनि चोली"
+    ],
+    [
+      "डा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santan Ji Ai Toli Toli, Mithiri Jiniji Boli"
+    ],
+    [
+      "Santan Jo Chit Nirmal Aahe, Bhag Bhariyo Ko Darshan Paaye,",
+      "Gain Hardam Holi"
+    ],
+    [
+      "Santan Je Aa Munh Mein Maniyan, Gun Unhan Ja Kahira Ganiyan,",
+      "Darshan Taan Vanjan Gholi"
+    ],
+    [
+      "Sant Sacha Updesh Sunain, Murhan Khe Tha Rah Lagain,",
+      "Kothi Gunan Ji Kholi"
+    ],
+    [
+      "Sant Sachan Ji Sundar Mandali, Kahe Teun Aa Papan Khadli,",
+      "Lal Ratal Than Choli"
+    ],
+    [
+      "Daa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 17,
+  "overallOrder": 49,
+  "bhajanNumber": 49,
+  "pageNumber": 26,
+  "pageLabel": "26",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 26",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-saudo-kar-sach-jo-siyana-samujhi-sansar-mein",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-saudo-kar-sach-jo-siyana-samujhi-sansar-mein",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "सौदो करि सच जो सियाणा समुझी संसार में",
+  "romanTitle": "Saudo Kar Sach Jo Siyana Samujhi Sansar Mein",
+  "firstLine": "सौदो करि सच जो सियाणा समुझी संसार में",
+  "heading": "।। रागु आसा भजनु ।। 10 ।। 42 ।।",
+  "tek": [
+    "सौदो करि सच जो सियाणा समुझी संसार में"
+  ],
+  "romanTek": [
+    "Saudo Kar Sach Jo Siyana Samujhi Sansar Mein"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सच जो तूं वणिजु विहाइजि, सच जी तूं कारि कमाइजि।",
+        "हरिदमु तूं प्रीती लाइजि, सच जे विवार में ॥"
+      ],
+      "romanLines": [
+        "Sach Jo Tu Vanij Vihaij, Sach Ji Tu Kar Kamaij",
+        "Haridsam Tu Priti Laij, Sach Je Vivar Mein"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सच जहिड़ो जापु न कोई, सच जडहिड़ो तापु न कोई।",
+        "साहिबु भी थे थो राज़ी, सच जे जुफ़ितार में"
+      ],
+      "romanLines": [
+        "Sach Jahiro Jap Na Koi, Sach Jahiro Taap Na Koi",
+        "Sahib Bhi The Tho Razi, Sach Je Guphitar Mein"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सच जडहिड़ो कर्मु न कोई, सच जहिड़ो धर्मु न कोई।",
+        "सचु सभ जो बेड़ो तारे, सागर जे धार में"
+      ],
+      "romanLines": [
+        "Sach Jahiro Karm Na Koi, Sach Jahiro Dharm Na Koi",
+        "Sach Sab Jo Bera Tare, Sagar Je Dhar Mein"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सच खां तूं मुह ना मोड़िजि, तनु मनु धनु सच तां घोरिजि।",
+        "कहे टेऊँ सच सां सुहददे, हरि जे दरिबारि में"
+      ],
+      "romanLines": [
+        "Sach Khaan Tu Munh Na Morij, Tan Man Dhan Sach Taan Ghorij",
+        "Kahe Teun Sach Saan Suhride, Hari Je Daribar Mein"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सौदो करि सच जो सियाणा समुझी संसार में"
+    ],
+    [
+      "सच जो तूं वणिजु विहाइजि, सच जी तूं कारि कमाइजि।",
+      "हरिदमु तूं प्रीती लाइजि, सच जे विवार में ॥"
+    ],
+    [
+      "सच जहिड़ो जापु न कोई, सच जडहिड़ो तापु न कोई।",
+      "साहिबु भी थे थो राज़ी, सच जे जुफ़ितार में"
+    ],
+    [
+      "सच जडहिड़ो कर्मु न कोई, सच जहिड़ो धर्मु न कोई।",
+      "सचु सभ जो बेड़ो तारे, सागर जे धार में"
+    ],
+    [
+      "सच खां तूं मुह ना मोड़िजि, तनु मनु धनु सच तां घोरिजि।",
+      "कहे टेऊँ सच सां सुहददे, हरि जे दरिबारि में"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saudo Kar Sach Jo Siyana Samujhi Sansar Mein"
+    ],
+    [
+      "Sach Jo Tu Vanij Vihaij, Sach Ji Tu Kar Kamaij",
+      "Haridsam Tu Priti Laij, Sach Je Vivar Mein"
+    ],
+    [
+      "Sach Jahiro Jap Na Koi, Sach Jahiro Taap Na Koi",
+      "Sahib Bhi The Tho Razi, Sach Je Guphitar Mein"
+    ],
+    [
+      "Sach Jahiro Karm Na Koi, Sach Jahiro Dharm Na Koi",
+      "Sach Sab Jo Bera Tare, Sagar Je Dhar Mein"
+    ],
+    [
+      "Sach Khaan Tu Munh Na Morij, Tan Man Dhan Sach Taan Ghorij",
+      "Kahe Teun Sach Saan Suhride, Hari Je Daribar Mein"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 42,
+  "bhajanNumber": 42,
+  "pageNumber": 23,
+  "pageLabel": "23",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 23",
+  "updatedAt": "2026-12-21"
+}

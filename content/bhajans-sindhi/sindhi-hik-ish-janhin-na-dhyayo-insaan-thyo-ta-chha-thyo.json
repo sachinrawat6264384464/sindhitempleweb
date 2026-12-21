@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-hik-ish-janhin-na-dhyayo-insaan-thyo-ta-chha-thyo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-hik-ish-janhin-na-dhyayo-insaan-thyo-ta-chha-thyo",
+  "categoryId": "sindhi-raag-maanjh",
+  "categoryName": "रागु मांझु",
+  "romanCategoryName": "Raag Maanjh",
+  "title": "हिकु ईशु जहिं न ध्यायो, इन्सानु थ्यो त छा थ्यो",
+  "romanTitle": "Hik Ish Janhin Na Dhyayo, Insaan Thyo Ta Chha Thyo",
+  "firstLine": "हिकु ईशु जहिं न ध्यायो, इन्सानु थ्यो त छा थ्यो",
+  "heading": "।। रागु मांझु भजनु ।। 7 ।। 605 ।।",
+  "tek": [
+    "हिकु ईशु जहिं न ध्यायो, इन्सानु थ्यो त छा थ्यो ।",
+    "आरामु जंहिं न आयो, धनिवानु थ्यो त छा थ्यो"
+  ],
+  "romanTek": [
+    "Hik Ish Janhin Na Dhyayo, Insaan Thyo Ta Chha Thyo",
+    "Aram Jah Na Ayo, Dhanivan Thyo Ta Chha Thyo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सभु तख्तु बख्तु खुलियो, सुखु साज़ु राजु मिलियो ।",
+        "हरि प्रेम में न झुलियो, सुलितानु थ्यो त छा थ्यो"
+      ],
+      "romanLines": [
+        "Sab Takht Bakht Khuliyo, Sukh Saj Raj Miliyo",
+        "Hari Prem Mein Na Jhuliyo, Sulitan Thyo Ta Chha Thyo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तन धन जो ज़ोरु लाए, दुश्मन सभी दबाए ।",
+        "पंहिंजो न मनु मनाए, बलिवानु थ्यो त छा थ्यो"
+      ],
+      "romanLines": [
+        "Tan Dhan Jo Zor Lae, Dushman Sabhi Dabae",
+        "Pahinjo Na Man Manae, Balivan Thyo Ta Chha Thyo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पुस्तक पढ़ी पढ़ाए, कविता करे सुणाए ।",
+        "गुरचरन जो न ध्याए, गुणिवानु थ्यो त छा थ्यो 3"
+      ],
+      "romanLines": [
+        "Pustak Parhi Parhae, Kavita Kare Sunae",
+        "Gurcharan Jo Na Dhyae, Gunivan Thyo Ta Chha Thyo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ थी नियारो, जग खां करे किनारो ।",
+        "पातो न प्रभू प्यारो, निर्बानु थ्यो त छा थ्यो"
+      ],
+      "romanLines": [
+        "Kahe Teun Thi Niyaro, Jag Khaan Kare Kinaro",
+        "Pato Na Prabhu Pyaro, Nirban Thyo Ta Chha Thyo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हिकु ईशु जहिं न ध्यायो, इन्सानु थ्यो त छा थ्यो ।",
+      "आरामु जंहिं न आयो, धनिवानु थ्यो त छा थ्यो"
+    ],
+    [
+      "सभु तख्तु बख्तु खुलियो, सुखु साज़ु राजु मिलियो ।",
+      "हरि प्रेम में न झुलियो, सुलितानु थ्यो त छा थ्यो"
+    ],
+    [
+      "तन धन जो ज़ोरु लाए, दुश्मन सभी दबाए ।",
+      "पंहिंजो न मनु मनाए, बलिवानु थ्यो त छा थ्यो"
+    ],
+    [
+      "पुस्तक पढ़ी पढ़ाए, कविता करे सुणाए ।",
+      "गुरचरन जो न ध्याए, गुणिवानु थ्यो त छा थ्यो 3"
+    ],
+    [
+      "कहे टेऊँ थी नियारो, जग खां करे किनारो ।",
+      "पातो न प्रभू प्यारो, निर्बानु थ्यो त छा थ्यो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Hik Ish Janhin Na Dhyayo, Insaan Thyo Ta Chha Thyo",
+      "Aram Jah Na Ayo, Dhanivan Thyo Ta Chha Thyo"
+    ],
+    [
+      "Sab Takht Bakht Khuliyo, Sukh Saj Raj Miliyo",
+      "Hari Prem Mein Na Jhuliyo, Sulitan Thyo Ta Chha Thyo"
+    ],
+    [
+      "Tan Dhan Jo Zor Lae, Dushman Sabhi Dabae",
+      "Pahinjo Na Man Manae, Balivan Thyo Ta Chha Thyo"
+    ],
+    [
+      "Pustak Parhi Parhae, Kavita Kare Sunae",
+      "Gurcharan Jo Na Dhyae, Gunivan Thyo Ta Chha Thyo"
+    ],
+    [
+      "Kahe Teun Thi Niyaro, Jag Khaan Kare Kinaro",
+      "Pato Na Prabhu Pyaro, Nirban Thyo Ta Chha Thyo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-maanjh",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 7,
+  "overallOrder": 605,
+  "bhajanNumber": 605,
+  "pageNumber": 334,
+  "pageLabel": "334",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 334",
+  "updatedAt": "2026-12-21"
+}

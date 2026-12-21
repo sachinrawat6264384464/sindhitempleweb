@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-daya-kar-din-bandhu-tu-dinan-te-datar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-daya-kar-din-bandhu-tu-dinan-te-datar",
+  "categoryId": "sindhi-raag-zilo",
+  "categoryName": "रागु ज़िलो",
+  "romanCategoryName": "Raag Zilo",
+  "title": "दया करि दीन बन्धू तूं दीननि ते दातार",
+  "romanTitle": "Daya Kar Din Bandhu Tu Dinan Te Datar",
+  "firstLine": "दया करि दीन बन्धू तूं दीननि ते दातार",
+  "heading": "।। रागु ज़िलो भजनु ।। 10 ।। 274 ।।",
+  "tek": [
+    "दया करि दीन बन्धू तूं दीननि ते दातार"
+  ],
+  "romanTek": [
+    "Daya Kar Din Bandhu Tu Dinan Te Datar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जड़िड़ा तड़िड़ा तुंहिंजा आहियूं दोह न दिसु दातार ।",
+        "परमु पिता तूं प्रभू आहीं सभ जो पालनहारू"
+      ],
+      "romanLines": [
+        "Jahira Tahira Tunhija Ahiyun Doh Na Dis Datar",
+        "Param Pita Tu Prabhu Aahin Sab Jo Palnahar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ओट अझो बियो नांहे कोई तो बिनु जग आधार ।",
+        "कीन विसारिजि दिलि मां कदहीं करि कृपा करितार"
+      ],
+      "romanLines": [
+        "Ot Ajho Biyo Nanhe Koi To Bin Jag Aadhar",
+        "Kin Visarij Dil Maan Kadhin Kar Kripa Karitar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कठिनु समो ही आहे भारी ढकिजि तूं ढकणहार ।",
+        "बाझ पंहिंजीअ जा हथड़ा देई भवासागर मां तारि"
+      ],
+      "romanLines": [
+        "Kathin Samo Hi Aahe Bhari Dhakij Tu Dhaknahar",
+        "Bajh Panhijia Ja Hathra Dei Bhavasagar Maan Tar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ दे सुमति सदाई भणिती ज्ञान भण्डारु ।",
+        "हरिदमु नामु जपे हरि तुंहिंजो पायूं मोक्ष द्वारू"
+      ],
+      "romanLines": [
+        "Kahe Teun De Sumti Sadai Bhagiti Gyaan Bhandar",
+        "Hardam Naam Jape Hari Tuhinjo Payun Moksh Dvar"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जननी"
+      ],
+      "romanLines": [
+        "Janni"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दया करि दीन बन्धू तूं दीननि ते दातार"
+    ],
+    [
+      "जड़िड़ा तड़िड़ा तुंहिंजा आहियूं दोह न दिसु दातार ।",
+      "परमु पिता तूं प्रभू आहीं सभ जो पालनहारू"
+    ],
+    [
+      "ओट अझो बियो नांहे कोई तो बिनु जग आधार ।",
+      "कीन विसारिजि दिलि मां कदहीं करि कृपा करितार"
+    ],
+    [
+      "कठिनु समो ही आहे भारी ढकिजि तूं ढकणहार ।",
+      "बाझ पंहिंजीअ जा हथड़ा देई भवासागर मां तारि"
+    ],
+    [
+      "कहे टेऊँ दे सुमति सदाई भणिती ज्ञान भण्डारु ।",
+      "हरिदमु नामु जपे हरि तुंहिंजो पायूं मोक्ष द्वारू"
+    ],
+    [
+      "जननी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Daya Kar Din Bandhu Tu Dinan Te Datar"
+    ],
+    [
+      "Jahira Tahira Tunhija Ahiyun Doh Na Dis Datar",
+      "Param Pita Tu Prabhu Aahin Sab Jo Palnahar"
+    ],
+    [
+      "Ot Ajho Biyo Nanhe Koi To Bin Jag Aadhar",
+      "Kin Visarij Dil Maan Kadhin Kar Kripa Karitar"
+    ],
+    [
+      "Kathin Samo Hi Aahe Bhari Dhakij Tu Dhaknahar",
+      "Bajh Panhijia Ja Hathra Dei Bhavasagar Maan Tar"
+    ],
+    [
+      "Kahe Teun De Sumti Sadai Bhagiti Gyaan Bhandar",
+      "Hardam Naam Jape Hari Tuhinjo Payun Moksh Dvar"
+    ],
+    [
+      "Janni"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-zilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 274,
+  "bhajanNumber": 274,
+  "pageNumber": 154,
+  "pageLabel": "154",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 154",
+  "updatedAt": "2026-12-21"
+}

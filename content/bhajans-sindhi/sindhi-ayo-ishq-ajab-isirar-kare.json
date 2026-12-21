@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-ayo-ishq-ajab-isirar-kare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ayo-ishq-ajab-isirar-kare",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "आयो इश्कु अजबु इसिरारू करे",
+  "romanTitle": "Ayo Ishq Ajab Isirar Kare",
+  "firstLine": "आयो इश्कु अजबु इसिरारू करे",
+  "heading": "।। रागु कोह्यारी भजनु ।। 1 ।। 354 ।।",
+  "tek": [
+    "आयो इश्कु अजबु इसिरारू करे,",
+    "सिरू सब भेरा कुरिबानु करियां"
+  ],
+  "romanTek": [
+    "Ayo Ishq Ajab Isirar Kare,",
+    "Sir Sav Bhera Kuriban Kariyan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अवलि इश्क मां आदमु थियड़ो, आदम अहद खे प्रघट् कयड़ो।",
+        "आंउ उन में पाणु अयानु करियां ॥"
+      ],
+      "romanLines": [
+        "Aval Ishq Maan Adam Thiyro, Adam Ahad Khe Praghat Kayro",
+        "Anu Un Mein Paan Ayan Kariyan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "खाजु इश्क जो रतु ऐं रूमी, नज़र उनजी आहि नज़ूमी ।",
+        "छा बिरिह संदो त बयानु करियां"
+      ],
+      "romanLines": [
+        "Khaj Ishq Jo Rat Ain Rumi, Nazar Unji Aahi Najumi",
+        "Chha Birih Sando Ta Bayan Kariyan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "इश्क कया केई मतिवाला, लोकनि खां से रहनि निराला।",
+        "तिनि सजणनि जो सन्मानु करियां"
+      ],
+      "romanLines": [
+        "Ishq Kaya Kei Mativala, Lokan Khaan Se Rahan Nirala",
+        "Tin Sajnan Jo Sanman Kariyan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ अची इश्क जगायो, राह हकीकत जे त लगायो।",
+        "मां दमि दमि तंहिंजो ध्यानु करियां"
+      ],
+      "romanLines": [
+        "Kahe Teun Achi Ishq Jagayo, Rah Hakikat Je Ta Lagayo",
+        "Maan Dam Dam Tanhthijo Dhyan Kariyan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आयो इश्कु अजबु इसिरारू करे,",
+      "सिरू सब भेरा कुरिबानु करियां"
+    ],
+    [
+      "अवलि इश्क मां आदमु थियड़ो, आदम अहद खे प्रघट् कयड़ो।",
+      "आंउ उन में पाणु अयानु करियां ॥"
+    ],
+    [
+      "खाजु इश्क जो रतु ऐं रूमी, नज़र उनजी आहि नज़ूमी ।",
+      "छा बिरिह संदो त बयानु करियां"
+    ],
+    [
+      "इश्क कया केई मतिवाला, लोकनि खां से रहनि निराला।",
+      "तिनि सजणनि जो सन्मानु करियां"
+    ],
+    [
+      "कहे टेऊँ अची इश्क जगायो, राह हकीकत जे त लगायो।",
+      "मां दमि दमि तंहिंजो ध्यानु करियां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ayo Ishq Ajab Isirar Kare,",
+      "Sir Sav Bhera Kuriban Kariyan"
+    ],
+    [
+      "Aval Ishq Maan Adam Thiyro, Adam Ahad Khe Praghat Kayro",
+      "Anu Un Mein Paan Ayan Kariyan"
+    ],
+    [
+      "Khaj Ishq Jo Rat Ain Rumi, Nazar Unji Aahi Najumi",
+      "Chha Birih Sando Ta Bayan Kariyan"
+    ],
+    [
+      "Ishq Kaya Kei Mativala, Lokan Khaan Se Rahan Nirala",
+      "Tin Sajnan Jo Sanman Kariyan"
+    ],
+    [
+      "Kahe Teun Achi Ishq Jagayo, Rah Hakikat Je Ta Lagayo",
+      "Maan Dam Dam Tanhthijo Dhyan Kariyan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 354,
+  "bhajanNumber": 354,
+  "pageNumber": 198,
+  "pageLabel": "198",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 198",
+  "updatedAt": "2026-12-21"
+}

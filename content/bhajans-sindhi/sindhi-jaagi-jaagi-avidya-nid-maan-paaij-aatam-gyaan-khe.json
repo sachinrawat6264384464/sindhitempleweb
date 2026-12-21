@@ -1,0 +1,117 @@
+{
+  "id": "sindhi-jaagi-jaagi-avidya-nid-maan-paaij-aatam-gyaan-khe",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jaagi-jaagi-avidya-nid-maan-paaij-aatam-gyaan-khe",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "जाणी जाय़ी अविद्या निंड मां, पाइजि आतम ज्ञान खे",
+  "romanTitle": "Jaagi Jaagi Avidya Nid Maan, Paaij Aatam Gyaan Khe",
+  "firstLine": "जाणी जाय़ी अविद्या निंड मां, पाइजि आतम ज्ञान खे",
+  "heading": "।। रागु आसा भजनु ।। 45 ।। 77 ।।",
+  "tek": [
+    "जाणी जाय़ी अविद्या निंड मां, पाइजि आतम ज्ञान खे।",
+    "लायी लायी गुर मन्त्र में, धारिजि आतम ध्यान खे"
+  ],
+  "romanTek": [
+    "Jaagi Jaagi Avidya Nid Maan, Paaij Aatam Gyaan Khe",
+    "Lagi Lagi Gur Mantr Mein, Dharij Aatam Dhyan Khe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जागण बिनु ना कंहिं भी पातो, सुखु सचो संसार में ।",
+        "जागण सां सभु चोर हटनि था, भय न रहे घरबार में ।",
+        "खोले खोले अखिड़ियूं अन्दर जूं, जपिजि श्री भणिवान खे"
+      ],
+      "romanLines": [
+        "Jagan Bin Na Kanhin Bhi Pato, Sukh Sacho Sansar Mein",
+        "Jagan Saan Sab Chor Hatan Tha, Bhay Na Rahe Gharbar Mein",
+        "Khole Khole Akhiriyu Andar Jun, Japij Shri Bhagivan Khe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अविद्या निंड में सुम्हीं सुम्हीं तो, केई जनम विद्ञाया थई।",
+        "जाणी राम जे नाम जपण लड़, मिली मनुष जी काया थई।",
+        "अडिड़ो वक्तु वित्माइ न व्यर्थ, छदि तूं जूठे जहान खे"
+      ],
+      "romanLines": [
+        "Avidya Nind Mein Sumhin Sumhin To, Kei Janam Vinjaaya Thai",
+        "Jaagi Ram Je Naam Japan Lai, Mili Manush Ji Kaya Thai",
+        "Ahiro Vakt Vinjai Na Vyarth, Chhad Tu Juthe Jahan Khe"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सुम्हण वारनि खे साईं मिले ना, ही संतनि जो बोलु आ।",
+        "जागण वारनि खे सचे साईअ जो, दर्शनु थियो अमोलु आ।",
+        "कहे टेऊँ ही वचन हडाए, पाइजि पद निरिबान खे"
+      ],
+      "romanLines": [
+        "Sumhan Varan Khe Sai Mile Na, Hi Santan Jo Bol Aa",
+        "Jagan Varan Khe Sache Saia Jo, Darshan Thiyo Amol Aa",
+        "Kahe Teun Hi Vachan Hadae, Paaij Pad Niriban Khe"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जाणी जाय़ी अविद्या निंड मां, पाइजि आतम ज्ञान खे।",
+      "लायी लायी गुर मन्त्र में, धारिजि आतम ध्यान खे"
+    ],
+    [
+      "जागण बिनु ना कंहिं भी पातो, सुखु सचो संसार में ।",
+      "जागण सां सभु चोर हटनि था, भय न रहे घरबार में ।",
+      "खोले खोले अखिड़ियूं अन्दर जूं, जपिजि श्री भणिवान खे"
+    ],
+    [
+      "अविद्या निंड में सुम्हीं सुम्हीं तो, केई जनम विद्ञाया थई।",
+      "जाणी राम जे नाम जपण लड़, मिली मनुष जी काया थई।",
+      "अडिड़ो वक्तु वित्माइ न व्यर्थ, छदि तूं जूठे जहान खे"
+    ],
+    [
+      "सुम्हण वारनि खे साईं मिले ना, ही संतनि जो बोलु आ।",
+      "जागण वारनि खे सचे साईअ जो, दर्शनु थियो अमोलु आ।",
+      "कहे टेऊँ ही वचन हडाए, पाइजि पद निरिबान खे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jaagi Jaagi Avidya Nid Maan, Paaij Aatam Gyaan Khe",
+      "Lagi Lagi Gur Mantr Mein, Dharij Aatam Dhyan Khe"
+    ],
+    [
+      "Jagan Bin Na Kanhin Bhi Pato, Sukh Sacho Sansar Mein",
+      "Jagan Saan Sab Chor Hatan Tha, Bhay Na Rahe Gharbar Mein",
+      "Khole Khole Akhiriyu Andar Jun, Japij Shri Bhagivan Khe"
+    ],
+    [
+      "Avidya Nind Mein Sumhin Sumhin To, Kei Janam Vinjaaya Thai",
+      "Jaagi Ram Je Naam Japan Lai, Mili Manush Ji Kaya Thai",
+      "Ahiro Vakt Vinjai Na Vyarth, Chhad Tu Juthe Jahan Khe"
+    ],
+    [
+      "Sumhan Varan Khe Sai Mile Na, Hi Santan Jo Bol Aa",
+      "Jagan Varan Khe Sache Saia Jo, Darshan Thiyo Amol Aa",
+      "Kahe Teun Hi Vachan Hadae, Paaij Pad Niriban Khe"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 45,
+  "overallOrder": 77,
+  "bhajanNumber": 77,
+  "pageNumber": 42,
+  "pageLabel": "42",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 42",
+  "updatedAt": "2026-12-21"
+}

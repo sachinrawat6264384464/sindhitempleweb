@@ -1,0 +1,94 @@
+{
+  "id": "sindhi-jad-manjo-moh-mitaide-tadah-aatam-sukh-khe-paide",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jad-manjo-moh-mitaide-tadah-aatam-sukh-khe-paide",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "जद्हिं मनजो मोह मिटाईदें, तदहिं आतम सुख खे पाईदें",
+  "romanTitle": "Jad Manjo Moh Mitaide, Tadah Aatam Sukh Khe Paide",
+  "firstLine": "जद्हिं मनजो मोह मिटाईदें, तदहिं आतम सुख खे पाईदें",
+  "heading": "।। रागु पहाड़ी भजनु ।। 82 ।। 527 ।।",
+  "tek": [
+    "जद्हिं मनजो मोह मिटाईदें, तदहिं आतम सुख खे पाईदें ।",
+    "जदर्हि सुरिती शब्द मिलाईदें,",
+    "त्दहिं अनुभव जोति जगाईदें"
+  ],
+  "romanTek": [
+    "Jad Manjo Moh Mitaide, Tadah Aatam Sukh Khe Paide",
+    "Jadaht Suriti Shabd Milaide,",
+    "Tadah Anubhav Jot Jagaide"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जेसीं ममता तुंहिंजी माया में, तेसीं सुखु ना लहर्दें काया में ।",
+        "जदहिं विरिष्ठ वैरागु वसाईदें, तदहिं अमृत जा फल खाईदें ॥",
+        "जेसीं हौंमां तुरहिंजी आ तन में, तेसीं रुअंदो रहन्दें तूं मन में ।",
+        "जदर्हि नादु निसंगु वजाईदें,तदहिं निर्भय थी गुण जाईदें"
+      ],
+      "romanLines": [
+        "Jesin Mamta Tunhiji Maya Mein, Tesin Sukh Na Lahde Kaya Mein",
+        "Jadhin Virih Vairag Vasaide, Tadahtin Amrit Ja Phal Khaide"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जेसीं सत्युर जो संयु तूं न कन्दें, कहे टेऊँ शान्ती ना लहन्दें।",
+        "जदहिं गुर खां ज्ञानु पिराईदें, तदहिं मन खे शान्ति बणाईदें"
+      ],
+      "romanLines": [
+        "Jesin Homman Tunhiji Aa Tan Mein, Tesin Ruando Rahande Tu Man Mein",
+        "Jadhin Nad Nisang Vajaidetdahin Nirbhay Thi Gun Gaide"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जद्हिं मनजो मोह मिटाईदें, तदहिं आतम सुख खे पाईदें ।",
+      "जदर्हि सुरिती शब्द मिलाईदें,",
+      "त्दहिं अनुभव जोति जगाईदें"
+    ],
+    [
+      "जेसीं ममता तुंहिंजी माया में, तेसीं सुखु ना लहर्दें काया में ।",
+      "जदहिं विरिष्ठ वैरागु वसाईदें, तदहिं अमृत जा फल खाईदें ॥",
+      "जेसीं हौंमां तुरहिंजी आ तन में, तेसीं रुअंदो रहन्दें तूं मन में ।",
+      "जदर्हि नादु निसंगु वजाईदें,तदहिं निर्भय थी गुण जाईदें"
+    ],
+    [
+      "जेसीं सत्युर जो संयु तूं न कन्दें, कहे टेऊँ शान्ती ना लहन्दें।",
+      "जदहिं गुर खां ज्ञानु पिराईदें, तदहिं मन खे शान्ति बणाईदें"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jad Manjo Moh Mitaide, Tadah Aatam Sukh Khe Paide",
+      "Jadaht Suriti Shabd Milaide,",
+      "Tadah Anubhav Jot Jagaide"
+    ],
+    [
+      "Jesin Mamta Tunhiji Maya Mein, Tesin Sukh Na Lahde Kaya Mein",
+      "Jadhin Virih Vairag Vasaide, Tadahtin Amrit Ja Phal Khaide"
+    ],
+    [
+      "Jesin Homman Tunhiji Aa Tan Mein, Tesin Ruando Rahande Tu Man Mein",
+      "Jadhin Nad Nisang Vajaidetdahin Nirbhay Thi Gun Gaide"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 82,
+  "overallOrder": 527,
+  "bhajanNumber": 527,
+  "pageNumber": 293,
+  "pageLabel": "293",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 293",
+  "updatedAt": "2026-12-21"
+}

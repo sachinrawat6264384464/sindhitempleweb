@@ -1,0 +1,116 @@
+{
+  "id": "sindhi-jam-je-phasia-khaan-ta-chhadae-gyaan-gyaan-gyaan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jam-je-phasia-khaan-ta-chhadae-gyaan-gyaan-gyaan",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "जम जे फासीअ खां त छदाए, ज्ञानु ज्ञानु ज्ञानु",
+  "romanTitle": "Jam Je Phasia Khaan Ta Chhadae, Gyaan Gyaan Gyaan",
+  "firstLine": "जम जे फासीअ खां त छदाए, ज्ञानु ज्ञानु ज्ञानु",
+  "heading": "।। रागु तिलंगु भजनु ।। 52 ।। 333 ।।",
+  "tek": [
+    "जम जे फासीअ खां त छदाए, ज्ञानु ज्ञानु ज्ञानु"
+  ],
+  "romanTek": [
+    "Jam Je Phasia Khaan Ta Chhadae, Gyaan Gyaan Gyaan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "बिना ज्ञान जे मोह न मिटंदो, नकी जग जो बंधनु टु्टँदो ।",
+        "मोह ममतु अज्ञानु मिटाए, ज्ञानु ज्ञानु ज्ञानु"
+      ],
+      "romanLines": [
+        "Bina Gyaan Je Moh Na Mitando, Naki Jag Jo Bandhan Tutando",
+        "Moh Mamat Agyan Mitaye, Gyaan Gyaan Gyaan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बिना ज्ञान जे शान्ति न ईदी, नकी तपति अन्दर जी वेंदी।",
+        "हृदो शीतलु शान्ति बणाए, ज्ञानु ज्ञानु ज्ञानु"
+      ],
+      "romanLines": [
+        "Bina Gyaan Je Shanti Na Idi, Naki Tapat Andar Ji Vendi",
+        "Hrido Shital Shanti Banae, Gyaan Gyaan Gyaan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बिना ज्ञान जे मुक्ति न मिलैंदी, नकी अविद्या जी जंढि खुलैँदी।",
+        "कहे टेऊँ थो मुक्ति मिलाए, ज्ञानु ज्ञानु ज्ञानु"
+      ],
+      "romanLines": [
+        "Bina Gyaan Je Mukti Na Milandi, Naki Avidya Ji Gandh Khulandi",
+        "Kahe Teun Tho Mukti Milae, Gyaan Gyaan Gyaan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "डा"
+      ],
+      "romanLines": [
+        "Daa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जम जे फासीअ खां त छदाए, ज्ञानु ज्ञानु ज्ञानु"
+    ],
+    [
+      "बिना ज्ञान जे मोह न मिटंदो, नकी जग जो बंधनु टु्टँदो ।",
+      "मोह ममतु अज्ञानु मिटाए, ज्ञानु ज्ञानु ज्ञानु"
+    ],
+    [
+      "बिना ज्ञान जे शान्ति न ईदी, नकी तपति अन्दर जी वेंदी।",
+      "हृदो शीतलु शान्ति बणाए, ज्ञानु ज्ञानु ज्ञानु"
+    ],
+    [
+      "बिना ज्ञान जे मुक्ति न मिलैंदी, नकी अविद्या जी जंढि खुलैँदी।",
+      "कहे टेऊँ थो मुक्ति मिलाए, ज्ञानु ज्ञानु ज्ञानु"
+    ],
+    [
+      "डा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jam Je Phasia Khaan Ta Chhadae, Gyaan Gyaan Gyaan"
+    ],
+    [
+      "Bina Gyaan Je Moh Na Mitando, Naki Jag Jo Bandhan Tutando",
+      "Moh Mamat Agyan Mitaye, Gyaan Gyaan Gyaan"
+    ],
+    [
+      "Bina Gyaan Je Shanti Na Idi, Naki Tapat Andar Ji Vendi",
+      "Hrido Shital Shanti Banae, Gyaan Gyaan Gyaan"
+    ],
+    [
+      "Bina Gyaan Je Mukti Na Milandi, Naki Avidya Ji Gandh Khulandi",
+      "Kahe Teun Tho Mukti Milae, Gyaan Gyaan Gyaan"
+    ],
+    [
+      "Daa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 52,
+  "overallOrder": 333,
+  "bhajanNumber": 333,
+  "pageNumber": 185,
+  "pageLabel": "185",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 185",
+  "updatedAt": "2026-12-21"
+}

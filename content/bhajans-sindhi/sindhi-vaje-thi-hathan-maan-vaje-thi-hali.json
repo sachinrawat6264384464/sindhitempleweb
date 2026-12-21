@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-vaje-thi-hathan-maan-vaje-thi-hali",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-vaje-thi-hathan-maan-vaje-thi-hali",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "वज्ने थी हथनि मां वजे थी हली",
+  "romanTitle": "Vaje Thi Hathan Maan Vaje Thi Hali",
+  "firstLine": "वज्ने थी हथनि मां वजे थी हली",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 14 ।। 546 ।।",
+  "tek": [
+    "वज्ने थी हथनि मां वजे थी हली ।",
+    "हयाती हथनि मां वजे थी हली"
+  ],
+  "romanTek": [
+    "Vaje Thi Hathan Maan Vaje Thi Hali",
+    "Hayati Hathan Maan Vanje Thi Hali"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हुआ साणु तोसां हली से विया ।",
+        "अजां तो न दिलि आ दुनिया खां पली"
+      ],
+      "romanLines": [
+        "Hua Saan Tosan Hali Se Viya",
+        "Ajja To Na Dil Aa Duniya Khaan Pali"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कुठा काल जोधा सवें सूरिमा ।",
+        "अहिड़ो कालु तोखे सुझे ना बली"
+      ],
+      "romanLines": [
+        "Kutha Kaal Jodha Saven Surima",
+        "Ahiro Kaal Tokhe Sujhe Na Bali"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "परे कुटम्बु तोखां भजी प्यो भजे।",
+        "ऊन्मां तूं न तिनिजी छदीं थो गली"
+      ],
+      "romanLines": [
+        "Pare Kutamb Tokhan Bhaji Pyo Bhaje",
+        "Anjjan Tu Na Tiniji Chhadin Tho Gali"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुर जी वठी ओट तूं ।",
+        "भजन सां हयाती करे वढ़ भली"
+      ],
+      "romanLines": [
+        "Kahe Teun Gur Ji Bathi Ot Tu",
+        "Bhajan Saan Hayati Kare Vath Bhali"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "वज्ने थी हथनि मां वजे थी हली ।",
+      "हयाती हथनि मां वजे थी हली"
+    ],
+    [
+      "हुआ साणु तोसां हली से विया ।",
+      "अजां तो न दिलि आ दुनिया खां पली"
+    ],
+    [
+      "कुठा काल जोधा सवें सूरिमा ।",
+      "अहिड़ो कालु तोखे सुझे ना बली"
+    ],
+    [
+      "परे कुटम्बु तोखां भजी प्यो भजे।",
+      "ऊन्मां तूं न तिनिजी छदीं थो गली"
+    ],
+    [
+      "कहे टेऊँ गुर जी वठी ओट तूं ।",
+      "भजन सां हयाती करे वढ़ भली"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Vaje Thi Hathan Maan Vaje Thi Hali",
+      "Hayati Hathan Maan Vanje Thi Hali"
+    ],
+    [
+      "Hua Saan Tosan Hali Se Viya",
+      "Ajja To Na Dil Aa Duniya Khaan Pali"
+    ],
+    [
+      "Kutha Kaal Jodha Saven Surima",
+      "Ahiro Kaal Tokhe Sujhe Na Bali"
+    ],
+    [
+      "Pare Kutamb Tokhan Bhaji Pyo Bhaje",
+      "Anjjan Tu Na Tiniji Chhadin Tho Gali"
+    ],
+    [
+      "Kahe Teun Gur Ji Bathi Ot Tu",
+      "Bhajan Saan Hayati Kare Vath Bhali"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 14,
+  "overallOrder": 546,
+  "bhajanNumber": 546,
+  "pageNumber": 303,
+  "pageLabel": "303",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 303",
+  "updatedAt": "2026-12-21"
+}

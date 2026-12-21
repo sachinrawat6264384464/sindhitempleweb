@@ -1,0 +1,116 @@
+{
+  "id": "sindhi-pare-niharin-chho-tho-pir-khe-pahinjo-paan-sunjjhan-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-pare-niharin-chho-tho-pir-khe-pahinjo-paan-sunjjhan-banda",
+  "categoryId": "sindhi-raag-zilo",
+  "categoryName": "रागु ज़िलो",
+  "romanCategoryName": "Raag Zilo",
+  "title": "परे निहारीं छो थो पिर खे पंहिंजो पाणु सुन्ाणु बन्दा",
+  "romanTitle": "Pare Niharin Chho Tho Pir Khe Pahinjo Paan Sunjjhan Banda",
+  "firstLine": "परे निहारीं छो थो पिर खे पंहिंजो पाणु सुन्ाणु बन्दा",
+  "heading": "।। रागु ज़िलो भजनु ।। 6 ।। 270 ।।",
+  "tek": [
+    "परे निहारीं छो थो पिर खे पंहिंजो पाणु सुन्ाणु बन्दा"
+  ],
+  "romanTek": [
+    "Pare Niharin Chho Tho Pir Khe Pahinjo Paan Sunjjhan Banda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ही जो दम सां दमु हले थो तंहिंमें थी उहिव्माणु बन्दा ।",
+        "सोझे तंहिंखे साफु सही करि मेटे मन जो माणु बन्दा"
+      ],
+      "romanLines": [
+        "Hi Jo Dam Saan Dam Hale Tho Tanhimen Thi Uhtinjan Banda",
+        "Sojhe Tanhikhe Saph Sahi Kar Mete Man Jo Man Banda"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "साहिबु तो में इएं समायलु जिएं जुलनि सुरहाण बनदा ।",
+        "पूरण युर खां राह वठी तूं तंहिंजी करि त पछाण बन्दा"
+      ],
+      "romanLines": [
+        "Sahib To Mein Ien Samayal Jie Gulan Surhan Banda",
+        "Puran Gur Khaan Rah Vathi Tu Tanhiji Kar Ta Pachhan Banda"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मन मन्दरु जो आहि मनोहरु तंहिं में मोहनु जाणु बन्दा ।",
+        "कहे टेऊँ तूं मिली तंहींसां मौज सची का माणि बन्दा"
+      ],
+      "romanLines": [
+        "Man Mandar Jo Aahi Manohar Tahin Mein Mohan Jan Banda",
+        "Kahe Teun Tu Mili Tanhinsan Mauj Sachi Ka Man Banda"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जन"
+      ],
+      "romanLines": [
+        "Jan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "परे निहारीं छो थो पिर खे पंहिंजो पाणु सुन्ाणु बन्दा"
+    ],
+    [
+      "ही जो दम सां दमु हले थो तंहिंमें थी उहिव्माणु बन्दा ।",
+      "सोझे तंहिंखे साफु सही करि मेटे मन जो माणु बन्दा"
+    ],
+    [
+      "साहिबु तो में इएं समायलु जिएं जुलनि सुरहाण बनदा ।",
+      "पूरण युर खां राह वठी तूं तंहिंजी करि त पछाण बन्दा"
+    ],
+    [
+      "मन मन्दरु जो आहि मनोहरु तंहिं में मोहनु जाणु बन्दा ।",
+      "कहे टेऊँ तूं मिली तंहींसां मौज सची का माणि बन्दा"
+    ],
+    [
+      "जन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Pare Niharin Chho Tho Pir Khe Pahinjo Paan Sunjjhan Banda"
+    ],
+    [
+      "Hi Jo Dam Saan Dam Hale Tho Tanhimen Thi Uhtinjan Banda",
+      "Sojhe Tanhikhe Saph Sahi Kar Mete Man Jo Man Banda"
+    ],
+    [
+      "Sahib To Mein Ien Samayal Jie Gulan Surhan Banda",
+      "Puran Gur Khaan Rah Vathi Tu Tanhiji Kar Ta Pachhan Banda"
+    ],
+    [
+      "Man Mandar Jo Aahi Manohar Tahin Mein Mohan Jan Banda",
+      "Kahe Teun Tu Mili Tanhinsan Mauj Sachi Ka Man Banda"
+    ],
+    [
+      "Jan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-zilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 270,
+  "bhajanNumber": 270,
+  "pageNumber": 152,
+  "pageLabel": "152",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 152",
+  "updatedAt": "2026-12-21"
+}

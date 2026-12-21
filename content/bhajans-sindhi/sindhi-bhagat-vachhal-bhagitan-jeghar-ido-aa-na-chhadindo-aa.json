@@ -1,0 +1,91 @@
+{
+  "id": "sindhi-bhagat-vachhal-bhagitan-jeghar-ido-aa-na-chhadindo-aa",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-bhagat-vachhal-bhagitan-jeghar-ido-aa-na-chhadindo-aa",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "भगत वछलु भयितनि जे,घरि ईदो आ, न छदींदो आ",
+  "romanTitle": "Bhagat Vachhal Bhagitan Jeghar Ido Aa, Na Chhadindo Aa",
+  "firstLine": "भगत वछलु भयितनि जे,घरि ईदो आ, न छदींदो आ",
+  "heading": "।। रागु कोह्यारी भजनु ।। 14 ।। 367 ।।",
+  "tek": [
+    "भगत वछलु भयितनि जे,घरि ईदो आ, न छदींदो आ"
+  ],
+  "romanTek": [
+    "Bhagat Vachhal Bhagitan Jeghar Ido Aa, Na Chhadindo Aa"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "प्रेमु दिसी प्रेमियुनि जो , प्यालो पीअंदो आ, न छदींदो आ॥",
+        "हरहंधि हरि हरिदास खे, सदु दींदो आ, न छदींदो आ"
+      ],
+      "romanLines": [
+        "Prem Disi Premiyun Jo, Pyalo Piando Aa, Na Chhadindo Aa"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दुख सुख में दासनि सां, संगि थींदो आ,न छदींदो आ"
+      ],
+      "romanLines": [
+        "Dukh Hari Haridas Khe, Sad Dindo Aa, Na Chhadindo Aa"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ नेहिनि खे, नालि नींदो आ, न छदींदो आ"
+      ],
+      "romanLines": [
+        "Kahe Sukh Mein Dasan Saan, Sang Thindo An Chhadindo Aa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "भगत वछलु भयितनि जे,घरि ईदो आ, न छदींदो आ"
+    ],
+    [
+      "प्रेमु दिसी प्रेमियुनि जो , प्यालो पीअंदो आ, न छदींदो आ॥",
+      "हरहंधि हरि हरिदास खे, सदु दींदो आ, न छदींदो आ"
+    ],
+    [
+      "दुख सुख में दासनि सां, संगि थींदो आ,न छदींदो आ"
+    ],
+    [
+      "कहे टेऊँ नेहिनि खे, नालि नींदो आ, न छदींदो आ"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Bhagat Vachhal Bhagitan Jeghar Ido Aa, Na Chhadindo Aa"
+    ],
+    [
+      "Prem Disi Premiyun Jo, Pyalo Piando Aa, Na Chhadindo Aa"
+    ],
+    [
+      "Dukh Hari Haridas Khe, Sad Dindo Aa, Na Chhadindo Aa"
+    ],
+    [
+      "Kahe Sukh Mein Dasan Saan, Sang Thindo An Chhadindo Aa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 14,
+  "overallOrder": 367,
+  "bhajanNumber": 367,
+  "pageNumber": 205,
+  "pageLabel": "205",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 205",
+  "updatedAt": "2026-12-21"
+}

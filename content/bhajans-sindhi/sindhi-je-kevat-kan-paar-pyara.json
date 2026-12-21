@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-je-kevat-kan-paar-pyara",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-je-kevat-kan-paar-pyara",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "जे केवट कनि पारि प्यारा",
+  "romanTitle": "Je Kevat Kan Paar Pyara",
+  "firstLine": "जे केवट कनि पारि प्यारा",
+  "heading": "।। रागु जोगु भजनु ।। 38 ।। 643 ।।",
+  "tek": [
+    "जे केवट कनि पारि प्यारा,",
+    "तिनिजा बुधु पूरा उहिजाणा"
+  ],
+  "romanTek": [
+    "Je Kevat Kan Paar Pyara,",
+    "Tinija Budh Pura Uhinjnjana"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "नाव पकी नई जिनि वटि आहे, पवनु परूड़े जाणनि हलाए ।",
+        "पाणी तांघो तारि प्यारा, समुझनि कुन चक्रनि खे सियाणा"
+      ],
+      "romanLines": [
+        "Nav Paki Nai Jin Vat Aahe, Pavan Parure Janan Halae",
+        "Pani Tangho Tar Pyara, Samujhan Kun Chakran Khe Siyana"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अरख्यूं हुजनि जिनि अंग समूरा, पूर पुजाइनि हुन भरि पूरा ।",
+        "श्रद्धा तिनिमें धारि प्यारा, पारि कंदड़ उहे मीर मुहाणा"
+      ],
+      "romanLines": [
+        "Akhyun Hujan Jin Ang Samura, Pur Pujain Hun Bhar Pura",
+        "Shraddha Tinimen Dhar Pyara, Paar Kandai Uhe Mir Muhana"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ जे तोड़ि रसाइनि, मड़िद मलाह से पूरण आहिनि ।",
+        "तिनिजे संग में घारि प्यारा, से पसाईदड अडण अबाणा"
+      ],
+      "romanLines": [
+        "Kahe Teun Je Tor Rasain, Marid Malah Se Puran Aahin",
+        "Tinije Sang Mein Ghar Pyara, Se Pasaidi Angan Abana"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जे केवट कनि पारि प्यारा,",
+      "तिनिजा बुधु पूरा उहिजाणा"
+    ],
+    [
+      "नाव पकी नई जिनि वटि आहे, पवनु परूड़े जाणनि हलाए ।",
+      "पाणी तांघो तारि प्यारा, समुझनि कुन चक्रनि खे सियाणा"
+    ],
+    [
+      "अरख्यूं हुजनि जिनि अंग समूरा, पूर पुजाइनि हुन भरि पूरा ।",
+      "श्रद्धा तिनिमें धारि प्यारा, पारि कंदड़ उहे मीर मुहाणा"
+    ],
+    [
+      "कहे टेऊँ जे तोड़ि रसाइनि, मड़िद मलाह से पूरण आहिनि ।",
+      "तिनिजे संग में घारि प्यारा, से पसाईदड अडण अबाणा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Je Kevat Kan Paar Pyara,",
+      "Tinija Budh Pura Uhinjnjana"
+    ],
+    [
+      "Nav Paki Nai Jin Vat Aahe, Pavan Parure Janan Halae",
+      "Pani Tangho Tar Pyara, Samujhan Kun Chakran Khe Siyana"
+    ],
+    [
+      "Akhyun Hujan Jin Ang Samura, Pur Pujain Hun Bhar Pura",
+      "Shraddha Tinimen Dhar Pyara, Paar Kandai Uhe Mir Muhana"
+    ],
+    [
+      "Kahe Teun Je Tor Rasain, Marid Malah Se Puran Aahin",
+      "Tinije Sang Mein Ghar Pyara, Se Pasaidi Angan Abana"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 38,
+  "overallOrder": 643,
+  "bhajanNumber": 643,
+  "pageNumber": 356,
+  "pageLabel": "356",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 356",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-je-pyalo-prem-pi-viya-se-jag-mein-amar-thi-viya",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-je-pyalo-prem-pi-viya-se-jag-mein-amar-thi-viya",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "जे प्यालो प्रेम पी विया, से जग में अमरुू थी विया",
+  "romanTitle": "Je Pyalo Prem Pi Viya, Se Jag Mein Amar Thi Viya",
+  "firstLine": "जे प्यालो प्रेम पी विया, से जग में अमरुू थी विया",
+  "heading": "।। रागु आसा भजनु ।। 18 ।। 50 ।।",
+  "tek": [
+    "जे प्यालो प्रेम पी विया, से जग में अमरुू थी विया"
+  ],
+  "romanTek": [
+    "Je Pyalo Prem Pi Viya, Se Jag Mein Amar Thi Viya"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पीतो श्रुव पहिलाजा, सरिया तिनिजा त काजा,",
+        "हरि रंग में से रची विया"
+      ],
+      "romanLines": [
+        "Pito Bhruv Pahilaja, Sariya Tinija Ta Kaja,",
+        "Hari Rang Mein Se Rachi Viya"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पीतो धने जाट मीरां, रविदासे भग़त कबीरां,",
+        "ईश्वर जे दर अघी विया"
+      ],
+      "romanLines": [
+        "Pito Dhane Jat Meera, Ravidas Bhaghat Kabira,",
+        "Ishwar Je Dar Aghi Viya"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पीतो पीपे सुधामे, नाभे जयदेव नामे,",
+        "मालिक सां से मिली विया"
+      ],
+      "romanLines": [
+        "Pito Pipe Sudhame, Nabhe Jaidev Name,",
+        "Malik Saan Se Mili Viya"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "पीतो जिनि प्रेम प्यालो, कहे टेऊँ अमरू तिनि नालो,",
+        "जम लेखे खां बची विया"
+      ],
+      "romanLines": [
+        "Pito Jin Prem Pyalo, Kahe Teun Amar Tin Nalo,",
+        "Jam Lekhe Khaan Bachi Viya"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जे प्यालो प्रेम पी विया, से जग में अमरुू थी विया"
+    ],
+    [
+      "पीतो श्रुव पहिलाजा, सरिया तिनिजा त काजा,",
+      "हरि रंग में से रची विया"
+    ],
+    [
+      "पीतो धने जाट मीरां, रविदासे भग़त कबीरां,",
+      "ईश्वर जे दर अघी विया"
+    ],
+    [
+      "पीतो पीपे सुधामे, नाभे जयदेव नामे,",
+      "मालिक सां से मिली विया"
+    ],
+    [
+      "पीतो जिनि प्रेम प्यालो, कहे टेऊँ अमरू तिनि नालो,",
+      "जम लेखे खां बची विया"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Je Pyalo Prem Pi Viya, Se Jag Mein Amar Thi Viya"
+    ],
+    [
+      "Pito Bhruv Pahilaja, Sariya Tinija Ta Kaja,",
+      "Hari Rang Mein Se Rachi Viya"
+    ],
+    [
+      "Pito Dhane Jat Meera, Ravidas Bhaghat Kabira,",
+      "Ishwar Je Dar Aghi Viya"
+    ],
+    [
+      "Pito Pipe Sudhame, Nabhe Jaidev Name,",
+      "Malik Saan Se Mili Viya"
+    ],
+    [
+      "Pito Jin Prem Pyalo, Kahe Teun Amar Tin Nalo,",
+      "Jam Lekhe Khaan Bachi Viya"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 18,
+  "overallOrder": 50,
+  "bhajanNumber": 50,
+  "pageNumber": 27,
+  "pageLabel": "27",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 27",
+  "updatedAt": "2026-12-21"
+}

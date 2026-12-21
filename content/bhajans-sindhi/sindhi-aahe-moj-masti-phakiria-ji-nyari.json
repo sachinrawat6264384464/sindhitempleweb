@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-aahe-moj-masti-phakiria-ji-nyari",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-aahe-moj-masti-phakiria-ji-nyari",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "आहे मौज मस्ती, फकीरीअ जी न्यारी",
+  "romanTitle": "Aahe Moj Masti, Phakiria Ji Nyari",
+  "firstLine": "आहे मौज मस्ती, फकीरीअ जी न्यारी",
+  "heading": "।। रागु जोगु भजनु ।। 47 ।। 652 ।।",
+  "tek": [
+    "आहे मौज मस्ती, फकीरीअ जी न्यारी।",
+    "जंहीं में अलस्ती, अजाइबु ख़ुमारी"
+  ],
+  "romanTek": [
+    "Aahe Moj Masti, Phakiria Ji Nyari",
+    "Janhin Mein Alasti, Ajaib Khumari"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "नशनि में नशो आ, फ़कीरीअ जो आला।",
+        "जंहींजे चढ़ण सां, पवे समुझ सारी"
+      ],
+      "romanLines": [
+        "Nashan Mein Nasho Aa, Fakiria Jo Ala",
+        "Janhinje Charhan Saan, Pave Samujh Sari"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "रखे कीन परिवाह, फ़कीरी कहींजी ।",
+        "सदा शेर वांगे, गजे थी त भारी"
+      ],
+      "romanLines": [
+        "Rakhe Kin Parivah, Fakiri Kanhinji",
+        "Sada Sher Vange, Gaje Thi Ta Bhari"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "फ़कीरी हुकुमु थी, सभिनि ते हलाए ।",
+        "वदो शहनिशाहु भी, करे तंहिं नीज़ारी"
+      ],
+      "romanLines": [
+        "Fakiri Hukum Thi, Sabhin Te Halae",
+        "Vado Shahnishah Bhi, Kare Tahin Nizari"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "फ़कीरी फ़िकिर खां थी, फ़ारकु बणाए।",
+        "कहे टेऊँ दिलिखे, सदा दे बहारी"
+      ],
+      "romanLines": [
+        "Fakiri Phikir Khaan Thi, Farak Banae",
+        "Kahe Teun Dilikhe, Sada De Bahari"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आहे मौज मस्ती, फकीरीअ जी न्यारी।",
+      "जंहीं में अलस्ती, अजाइबु ख़ुमारी"
+    ],
+    [
+      "नशनि में नशो आ, फ़कीरीअ जो आला।",
+      "जंहींजे चढ़ण सां, पवे समुझ सारी"
+    ],
+    [
+      "रखे कीन परिवाह, फ़कीरी कहींजी ।",
+      "सदा शेर वांगे, गजे थी त भारी"
+    ],
+    [
+      "फ़कीरी हुकुमु थी, सभिनि ते हलाए ।",
+      "वदो शहनिशाहु भी, करे तंहिं नीज़ारी"
+    ],
+    [
+      "फ़कीरी फ़िकिर खां थी, फ़ारकु बणाए।",
+      "कहे टेऊँ दिलिखे, सदा दे बहारी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aahe Moj Masti, Phakiria Ji Nyari",
+      "Janhin Mein Alasti, Ajaib Khumari"
+    ],
+    [
+      "Nashan Mein Nasho Aa, Fakiria Jo Ala",
+      "Janhinje Charhan Saan, Pave Samujh Sari"
+    ],
+    [
+      "Rakhe Kin Parivah, Fakiri Kanhinji",
+      "Sada Sher Vange, Gaje Thi Ta Bhari"
+    ],
+    [
+      "Fakiri Hukum Thi, Sabhin Te Halae",
+      "Vado Shahnishah Bhi, Kare Tahin Nizari"
+    ],
+    [
+      "Fakiri Phikir Khaan Thi, Farak Banae",
+      "Kahe Teun Dilikhe, Sada De Bahari"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 47,
+  "overallOrder": 652,
+  "bhajanNumber": 652,
+  "pageNumber": 361,
+  "pageLabel": "361",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 361",
+  "updatedAt": "2026-12-21"
+}

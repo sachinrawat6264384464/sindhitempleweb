@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-kar-satsang-shanti-pain-lai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kar-satsang-shanti-pain-lai",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "करि सत्संगु शान्ती पाइण लड़",
+  "romanTitle": "Kar Satsang Shanti Pain Lai",
+  "firstLine": "करि सत्संगु शान्ती पाइण लड़",
+  "heading": "।। रागु पहाड़ी भजनु ।। 14 ।। 459 ।।",
+  "tek": [
+    "करि सत्संगु शान्ती पाइण लड़ ।",
+    "ऐं मन जी मैल मिटाइण लड़"
+  ],
+  "romanTek": [
+    "Kar Satsang Shanti Pain Lai",
+    "Ain Man Ji Mel Mitain Lai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "थो सत्संग में सतूज्ञानु मिले, निज आतम जो विज्ञानु मिले ।",
+        "ऐं हरि जो प्रेमु प्रधानु मिले, करि सत्संगु राम रिझाइण लड़"
+      ],
+      "romanLines": [
+        "Tho Satsang Mein Satgyan Mile, Nij Aatam Jo Vigyan Mile",
+        "Ain Hari Jo Prem Pradhan Mile, Kar Satsang Ram Rijhain Lai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्संयु समुंडु त अथाहु अथी, जिति मोत्युनि जो परिवाह अथी।",
+        "जे ज्ञान गुणनि जो चाह अथी, करि सत्संगु गुणनि पिराइण लड़"
+      ],
+      "romanLines": [
+        "Satsang Samund Ta Athah Athi, Jit Motyun Jo Parivah Athi",
+        "Je Gyaan Gunan Jo Chah Athi, Kar Satsang Gunan Pirain Lai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "थो सत्संग मां रामु गरिजु मिटे, एं कोटि जन्म जो करिज़ु मिटे ।",
+        "सभु तन मन जो थो मरिज़ु मिटे, करि सत्संगु दर्द हटाइण लड़"
+      ],
+      "romanLines": [
+        "Tho Satsang Maan Gam Garij Mite, Ain Kot Janm Jo Karij Mite",
+        "Sab Tan Man Jo Tho Marij Mite, Kar Satsang Dard Hatain Lai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जो सत्संग सां चितु लाए थो, सो सुख में पाणु समाए थो ।",
+        "कहे टेउँ कष्ट जलाए थो, करि सत्संगु सहज समाइण लड़"
+      ],
+      "romanLines": [
+        "Jo Satsang Saan Chit Lae Tho, So Sukh Mein Paan Samae Tho",
+        "Kahe Teun Kasht Jalae Tho, Kar Satsang Sahaj Samain Lai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करि सत्संगु शान्ती पाइण लड़ ।",
+      "ऐं मन जी मैल मिटाइण लड़"
+    ],
+    [
+      "थो सत्संग में सतूज्ञानु मिले, निज आतम जो विज्ञानु मिले ।",
+      "ऐं हरि जो प्रेमु प्रधानु मिले, करि सत्संगु राम रिझाइण लड़"
+    ],
+    [
+      "सत्संयु समुंडु त अथाहु अथी, जिति मोत्युनि जो परिवाह अथी।",
+      "जे ज्ञान गुणनि जो चाह अथी, करि सत्संगु गुणनि पिराइण लड़"
+    ],
+    [
+      "थो सत्संग मां रामु गरिजु मिटे, एं कोटि जन्म जो करिज़ु मिटे ।",
+      "सभु तन मन जो थो मरिज़ु मिटे, करि सत्संगु दर्द हटाइण लड़"
+    ],
+    [
+      "जो सत्संग सां चितु लाए थो, सो सुख में पाणु समाए थो ।",
+      "कहे टेउँ कष्ट जलाए थो, करि सत्संगु सहज समाइण लड़"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kar Satsang Shanti Pain Lai",
+      "Ain Man Ji Mel Mitain Lai"
+    ],
+    [
+      "Tho Satsang Mein Satgyan Mile, Nij Aatam Jo Vigyan Mile",
+      "Ain Hari Jo Prem Pradhan Mile, Kar Satsang Ram Rijhain Lai"
+    ],
+    [
+      "Satsang Samund Ta Athah Athi, Jit Motyun Jo Parivah Athi",
+      "Je Gyaan Gunan Jo Chah Athi, Kar Satsang Gunan Pirain Lai"
+    ],
+    [
+      "Tho Satsang Maan Gam Garij Mite, Ain Kot Janm Jo Karij Mite",
+      "Sab Tan Man Jo Tho Marij Mite, Kar Satsang Dard Hatain Lai"
+    ],
+    [
+      "Jo Satsang Saan Chit Lae Tho, So Sukh Mein Paan Samae Tho",
+      "Kahe Teun Kasht Jalae Tho, Kar Satsang Sahaj Samain Lai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 14,
+  "overallOrder": 459,
+  "bhajanNumber": 459,
+  "pageNumber": 254,
+  "pageLabel": "254",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 254",
+  "updatedAt": "2026-12-21"
+}

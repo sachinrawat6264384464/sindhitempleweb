@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-sajhur-jaagi-kare-sujagi-chhad-tu-nid-nibhagi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sajhur-jaagi-kare-sujagi-chhad-tu-nid-nibhagi",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "साझुरि जाणी करे सुजाणी छदि तूं निंड निभाणी",
+  "romanTitle": "Sajhur Jaagi Kare Sujagi Chhad Tu Nid Nibhagi",
+  "firstLine": "साझुरि जाणी करे सुजाणी छदि तूं निंड निभाणी",
+  "heading": "।। रागु आसा भजनु ।। 51 ।। 83 ।।",
+  "tek": [
+    "साझुरि जाणी करे सुजाणी छदि तूं निंड निभाणी।",
+    "मानुषु जनमु सफ़लु करि पैहिंजो रामु जपे वदभायी"
+  ],
+  "romanTek": [
+    "Sajhur Jaagi Kare Sujagi Chhad Tu Nid Nibhagi",
+    "Manush Janam Safal Kar Panhijo Ram Jape Vadbhagi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ससुईअ निंड में पुन्हलु विञ्मायो, विरिह विछोड़े जीउ जलायो।",
+        "करे हुश्यारी तुरितु तियारी, तालिब थीउ त्याजी ॥"
+      ],
+      "romanLines": [
+        "Sasuia Nid Mein Punhal Vinjaayo, Virih Vichhore Jiu Jalayo",
+        "Kare Hushyari Turit Tiyari, Talib Thiu Tyagi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ऱफ़िलत केई राफ़्ति कयड़ा, दुनियां दरियाह में वही से वयड़ा।",
+        "जोता खाई उमिरि अजाई, करि ना जीव अभाजी"
+      ],
+      "romanLines": [
+        "Filat Kei Gaphil Kayra, Duniya Dariyah Mein Vahi Se Vayra",
+        "Gota Khai Umir Ajai, Kar Na Jiv Abhagi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अविद्या निंड कई छदिया निहोड़े, कहे टेऊँ जग बूँधन जोड़े।",
+        "निंड फिटाए मोह मिटाए, वीरू बणिजि वैराणी"
+      ],
+      "romanLines": [
+        "Avidya Nid Kai Chhadiya Nihore, Kahe Teun Jag Bandhan Jore",
+        "Nind Phitae Moh Mitaye, Vir Banij Vairagi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साझुरि जाणी करे सुजाणी छदि तूं निंड निभाणी।",
+      "मानुषु जनमु सफ़लु करि पैहिंजो रामु जपे वदभायी"
+    ],
+    [
+      "ससुईअ निंड में पुन्हलु विञ्मायो, विरिह विछोड़े जीउ जलायो।",
+      "करे हुश्यारी तुरितु तियारी, तालिब थीउ त्याजी ॥"
+    ],
+    [
+      "ऱफ़िलत केई राफ़्ति कयड़ा, दुनियां दरियाह में वही से वयड़ा।",
+      "जोता खाई उमिरि अजाई, करि ना जीव अभाजी"
+    ],
+    [
+      "अविद्या निंड कई छदिया निहोड़े, कहे टेऊँ जग बूँधन जोड़े।",
+      "निंड फिटाए मोह मिटाए, वीरू बणिजि वैराणी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sajhur Jaagi Kare Sujagi Chhad Tu Nid Nibhagi",
+      "Manush Janam Safal Kar Panhijo Ram Jape Vadbhagi"
+    ],
+    [
+      "Sasuia Nid Mein Punhal Vinjaayo, Virih Vichhore Jiu Jalayo",
+      "Kare Hushyari Turit Tiyari, Talib Thiu Tyagi"
+    ],
+    [
+      "Filat Kei Gaphil Kayra, Duniya Dariyah Mein Vahi Se Vayra",
+      "Gota Khai Umir Ajai, Kar Na Jiv Abhagi"
+    ],
+    [
+      "Avidya Nid Kai Chhadiya Nihore, Kahe Teun Jag Bandhan Jore",
+      "Nind Phitae Moh Mitaye, Vir Banij Vairagi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 51,
+  "overallOrder": 83,
+  "bhajanNumber": 83,
+  "pageNumber": 46,
+  "pageLabel": "46",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 46",
+  "updatedAt": "2026-12-21"
+}

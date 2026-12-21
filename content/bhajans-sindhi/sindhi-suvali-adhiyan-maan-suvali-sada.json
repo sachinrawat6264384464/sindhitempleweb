@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-suvali-adhiyan-maan-suvali-sada",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-suvali-adhiyan-maan-suvali-sada",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "सुवाली आड्डियां मां सुवाली सदा",
+  "romanTitle": "Suvali Adhiyan Maan Suvali Sada",
+  "firstLine": "सुवाली आड्डियां मां सुवाली सदा",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 12 ।। 544 ।।",
+  "tek": [
+    "सुवाली आड्डियां मां सुवाली सदा ।",
+    "प्रभू तुंहिंजे दर ते सुवाली सदा"
+  ],
+  "romanTek": [
+    "Suvali Adhiyan Maan Suvali Sada",
+    "Prabhu Tunhije Dar Te Suvali Sada"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भजन भाव भक्तीअ जी बख़िशीश करि ।",
+        "रहां मां निमाणो थी आसीस करि"
+      ],
+      "romanLines": [
+        "Bhajan Bhav Bhaktia Ji Bakhishish Kar",
+        "Rahan Maan Nimano Thi Asis Kar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सदा संगु संतनि गुरनि जो मिले ।",
+        "बुधी बोल तिनिजा कमलु मनु खिले"
+      ],
+      "romanLines": [
+        "Sada Sang Santan Guran Jo Mile",
+        "Budhi Bol Tinija Kamal Man Khile"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सचाई सफ़ाई सदा दे हरी ।",
+        "कपटु कूड़ मन में रहे ना ज़री 3"
+      ],
+      "romanLines": [
+        "Sachai Safai Sada De Hari",
+        "Kapadh Kur Man Mein Rahe Na Zari"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ शान्ती सुमति दे सची ।",
+        "जप्यां नामु तुंहिंजो जगत खां बची"
+      ],
+      "romanLines": [
+        "Kahe Teun Shanti Sumti De Sachi",
+        "Japyan Naam Tuhinjo Jagat Khaan Bachi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सुवाली आड्डियां मां सुवाली सदा ।",
+      "प्रभू तुंहिंजे दर ते सुवाली सदा"
+    ],
+    [
+      "भजन भाव भक्तीअ जी बख़िशीश करि ।",
+      "रहां मां निमाणो थी आसीस करि"
+    ],
+    [
+      "सदा संगु संतनि गुरनि जो मिले ।",
+      "बुधी बोल तिनिजा कमलु मनु खिले"
+    ],
+    [
+      "सचाई सफ़ाई सदा दे हरी ।",
+      "कपटु कूड़ मन में रहे ना ज़री 3"
+    ],
+    [
+      "कहे टेऊँ शान्ती सुमति दे सची ।",
+      "जप्यां नामु तुंहिंजो जगत खां बची"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Suvali Adhiyan Maan Suvali Sada",
+      "Prabhu Tunhije Dar Te Suvali Sada"
+    ],
+    [
+      "Bhajan Bhav Bhaktia Ji Bakhishish Kar",
+      "Rahan Maan Nimano Thi Asis Kar"
+    ],
+    [
+      "Sada Sang Santan Guran Jo Mile",
+      "Budhi Bol Tinija Kamal Man Khile"
+    ],
+    [
+      "Sachai Safai Sada De Hari",
+      "Kapadh Kur Man Mein Rahe Na Zari"
+    ],
+    [
+      "Kahe Teun Shanti Sumti De Sachi",
+      "Japyan Naam Tuhinjo Jagat Khaan Bachi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 12,
+  "overallOrder": 544,
+  "bhajanNumber": 544,
+  "pageNumber": 302,
+  "pageLabel": "302",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 302",
+  "updatedAt": "2026-12-21"
+}

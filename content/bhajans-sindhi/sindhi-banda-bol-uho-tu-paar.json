@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-banda-bol-uho-tu-paar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-banda-bol-uho-tu-paar",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "बन्दा बोलु उहो तूं पारि",
+  "romanTitle": "Banda Bol Uho Tu Paar",
+  "firstLine": "बन्दा बोलु उहो तूं पारि",
+  "heading": "।। रागु पहाड़ी भजनु ।। 26 ।। 471 ।।",
+  "tek": [
+    "बन्दा बोलु उहो तूं पारि ।",
+    "कयुड़ मात गर्भ में जो, तूं तंर्हिखे कीन विसारि"
+  ],
+  "romanTek": [
+    "Banda Bol Uho Tu Paar",
+    "Kayui Mat Garbh Mein Jo, Tu Tanhikhe Kin Visar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "छो बोलु भुलाई थो ।",
+        "रस भोगनि में भुलिजी, छो जनमु रुलाई थो"
+      ],
+      "romanLines": [
+        "Chho Bol Bhulai Tho",
+        "Ras Bhoghan Mein Bhuliji, Chho Janam Rulai Tho"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जण बंधन में फासी ।",
+        "कुभ कर्म करे तूं नां, थीउ नरिकनि जो वासी"
+      ],
+      "romanLines": [
+        "Jag Bandhan Mein Phasi",
+        "Kubh Karm Kare Tu Naan, Thiu Narikan Jo Vasi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जंहिं तोखे पैदा कयो ।",
+        "तंहिं मालिक जो थोरो, कीअं विसिरी तोखे व्यो"
+      ],
+      "romanLines": [
+        "Janhin Tokhe Paida Kayo",
+        "Tahin Malik Jo Thoro, Kian Visiri Tokhe Vyo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जणु जाणी दुखरासी",
+        "कहे टेऊँ हरि सुमरे, पाइ आतमु अविनासी"
+      ],
+      "romanLines": [
+        "Jag Jaani Dukhrasi",
+        "Kahe Teun Hari Sumre, Paai Aatam Avinasi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बन्दा बोलु उहो तूं पारि ।",
+      "कयुड़ मात गर्भ में जो, तूं तंर्हिखे कीन विसारि"
+    ],
+    [
+      "छो बोलु भुलाई थो ।",
+      "रस भोगनि में भुलिजी, छो जनमु रुलाई थो"
+    ],
+    [
+      "जण बंधन में फासी ।",
+      "कुभ कर्म करे तूं नां, थीउ नरिकनि जो वासी"
+    ],
+    [
+      "जंहिं तोखे पैदा कयो ।",
+      "तंहिं मालिक जो थोरो, कीअं विसिरी तोखे व्यो"
+    ],
+    [
+      "जणु जाणी दुखरासी",
+      "कहे टेऊँ हरि सुमरे, पाइ आतमु अविनासी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Banda Bol Uho Tu Paar",
+      "Kayui Mat Garbh Mein Jo, Tu Tanhikhe Kin Visar"
+    ],
+    [
+      "Chho Bol Bhulai Tho",
+      "Ras Bhoghan Mein Bhuliji, Chho Janam Rulai Tho"
+    ],
+    [
+      "Jag Bandhan Mein Phasi",
+      "Kubh Karm Kare Tu Naan, Thiu Narikan Jo Vasi"
+    ],
+    [
+      "Janhin Tokhe Paida Kayo",
+      "Tahin Malik Jo Thoro, Kian Visiri Tokhe Vyo"
+    ],
+    [
+      "Jag Jaani Dukhrasi",
+      "Kahe Teun Hari Sumre, Paai Aatam Avinasi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 26,
+  "overallOrder": 471,
+  "bhajanNumber": 471,
+  "pageNumber": 261,
+  "pageLabel": "261",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 261",
+  "updatedAt": "2026-12-21"
+}

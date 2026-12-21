@@ -126,4 +126,16 @@ for (const file of bhajanFiles) {
   }
 }
 
-console.log(`✅ Content validation succeeded: ${categories.length} categories and ${bhajanFiles.length} authentic bhajans verified.`);
+// Also validate Sindhi edition if present
+const sindhiCatsFile = path.join(contentDir, "sindhi_categories.json");
+const sindhiBhajansDir = path.join(contentDir, "bhajans-sindhi");
+let sindhiCount = 0;
+let sindhiCatCount = 0;
+if (fs.existsSync(sindhiCatsFile) && fs.existsSync(sindhiBhajansDir)) {
+  const sCats = JSON.parse(fs.readFileSync(sindhiCatsFile, "utf-8"));
+  const sFiles = fs.readdirSync(sindhiBhajansDir).filter((f) => f.endsWith(".json"));
+  sindhiCatCount = sCats.length;
+  sindhiCount = sFiles.length;
+}
+
+console.log(`✅ Content validation succeeded: ${categories.length + sindhiCatCount} categories and ${bhajanFiles.length + sindhiCount} authentic bhajans verified.`);

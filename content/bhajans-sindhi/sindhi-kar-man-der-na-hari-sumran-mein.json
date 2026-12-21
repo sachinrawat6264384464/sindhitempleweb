@@ -1,0 +1,118 @@
+{
+  "id": "sindhi-kar-man-der-na-hari-sumran-mein",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kar-man-der-na-hari-sumran-mein",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "करि मन देरि न हरि सुमरन में",
+  "romanTitle": "Kar Man Der Na Hari Sumran Mein",
+  "firstLine": "करि मन देरि न हरि सुमरन में",
+  "heading": "।। रागु तिलंगु भजनु ।। 20 ।। 301 ।।",
+  "tek": [
+    "करि मन देरि न हरि सुमरन में ।",
+    "मौतु मथे ते बीठो आहे वक्तु विञ्याइ न कमनि में"
+  ],
+  "romanTek": [
+    "Kar Man Der Na Hari Sumran Mein",
+    "Maut Mathe Te Bitho Aahe Vakt Vinjnjai Na Kaman Mein"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भोग दुनियां जा जूठा आहिनि, नेभटठु कंहिंसा हरिरिजि नांहिनि।",
+        "अचनि वज्जनि छिन छिन में"
+      ],
+      "romanLines": [
+        "Bhog Duniya Ja Jutha Aahin, Nebhah Kanhinsa Harishij Nanhin",
+        "Achan Vanjan Chhin Chhin Mein"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अनभै अखिड़ियूं दिसु तूं खोले, आतम लाल खे लट्ठ तूं योले।",
+        "दीद लगाइ दमनि में"
+      ],
+      "romanLines": [
+        "Anbheai Akhiriyun Dis Tu Khole, Aatam Lal Khe Lah Tu Gole",
+        "Did Lagai Daman Mein"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ गुर शब्दु कमाए, अन्तर्मुखु थी झाती पाए",
+        "भिनलु रहिजि भजन में"
+      ],
+      "romanLines": [
+        "Kahe Teuom Gur Shabd Kamae, Antarmukh Thi Jhati Paaye"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जननी"
+      ],
+      "romanLines": [
+        "Janni"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करि मन देरि न हरि सुमरन में ।",
+      "मौतु मथे ते बीठो आहे वक्तु विञ्याइ न कमनि में"
+    ],
+    [
+      "भोग दुनियां जा जूठा आहिनि, नेभटठु कंहिंसा हरिरिजि नांहिनि।",
+      "अचनि वज्जनि छिन छिन में"
+    ],
+    [
+      "अनभै अखिड़ियूं दिसु तूं खोले, आतम लाल खे लट्ठ तूं योले।",
+      "दीद लगाइ दमनि में"
+    ],
+    [
+      "कहे टेऊँ गुर शब्दु कमाए, अन्तर्मुखु थी झाती पाए",
+      "भिनलु रहिजि भजन में"
+    ],
+    [
+      "जननी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kar Man Der Na Hari Sumran Mein",
+      "Maut Mathe Te Bitho Aahe Vakt Vinjnjai Na Kaman Mein"
+    ],
+    [
+      "Bhog Duniya Ja Jutha Aahin, Nebhah Kanhinsa Harishij Nanhin",
+      "Achan Vanjan Chhin Chhin Mein"
+    ],
+    [
+      "Anbheai Akhiriyun Dis Tu Khole, Aatam Lal Khe Lah Tu Gole",
+      "Did Lagai Daman Mein"
+    ],
+    [
+      "Kahe Teuom Gur Shabd Kamae, Antarmukh Thi Jhati Paaye"
+    ],
+    [
+      "Janni"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 20,
+  "overallOrder": 301,
+  "bhajanNumber": 301,
+  "pageNumber": 170,
+  "pageLabel": "170",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 170",
+  "updatedAt": "2026-12-21"
+}

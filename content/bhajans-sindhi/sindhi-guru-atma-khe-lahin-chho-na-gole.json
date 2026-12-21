@@ -1,0 +1,171 @@
+{
+  "id": "sindhi-guru-atma-khe-lahin-chho-na-gole",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-guru-atma-khe-lahin-chho-na-gole",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "गुरू तारि बेड़ो गुरू तारि बेड़ो",
+  "romanTitle": "Guru Atma Khe Lahin Chho Na Gole",
+  "firstLine": "गुरू तारि बेड़ो गुरू तारि बेड़ो",
+  "heading": "।। रागु भैरवी भजनु ।। 44 ।। 189 ।।",
+  "tek": [
+    "गुरू तारि बेड़ो गुरू तारि बेड़ो ।",
+    "दुनिया जे लहिर मां गुरू तारि बेड़ो"
+  ],
+  "romanTek": [
+    "Guru Atma Khe Lahin Chho Na Gole",
+    "Likal Jo Andar Aahi Anhunde Ole"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "उमिरि मूं अजाई विज्माई गुरू,",
+        "कयमि ना सची का कमाई गुरू ।",
+        "वतमि हाणि तुंहिंजी शरनाई गुरू,",
+        "नरिक जे नहिर मां गुरू तारि बेड़ो"
+      ],
+      "romanLines": [
+        "Umiri Jagat Paida Janhin Maan Thiye,",
+        "Sada Sij Ba Roshan Tanhinsan Thiye",
+        "Juda Hu Kad Kin Kanhikhan Thiye,",
+        "Rahi Manjh Chole Budhe Bol Bole"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सजी उमिरि मूं शुभु करमु ना कयो,",
+        "जुनाहनि करण में शरमु ना थियो ।",
+        "गुरू सन्त जो मनि मरमु ना पियो,",
+        "गरिभ जे गहिर मां गुरू तारि बेड़ो"
+      ],
+      "romanLines": [
+        "Saji Jo Na Rang Aa Na Ko Roop Aa,",
+        "Indriyun Khaan Pare Brahm Svarup Aa",
+        "Amar So Anadi Mahabhup Aa,",
+        "Lahij Tu Tanhinkhe Phikir Saan Phole"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "निमाणनि संदो माणु तूंहीं गुरू,",
+        "निताणनि संदो ताणु तूंहीं गुरू ।",
+        "निधाणनि संदो थाणु तूंहीं गुरू,",
+        "कठिन हिन पहिर मां जुरू तारि बेड़ो"
+      ],
+      "romanLines": [
+        "Nimaanni Je Patal Mein Liki So Piyo,",
+        "Kathin Kot Kaya Mein Kabu Thiyo",
+        "Mili Saan Chhaya Thi Chhaya Viyo,",
+        "Pasij Tu Tanhinkhe Tei Parida Khole"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सत्गुर न मूंखे छदियो ,",
+        "सचे संगि पंहिंजे सदा मूं गदियो ।",
+        "अची मन मन्दिर में त देरो अदियो,",
+        "कलूअ जे कहिर मां गुरू तारि बेड़ो"
+      ],
+      "romanLines": [
+        "Kahe Satgurua Khaan Vathi Gyaan Tu,",
+        "Chhade Panj Koshan Jo Abhiman Tu",
+        "Brahm Atma Jo Dharij Dhyan Tu,",
+        "Kahe Teun Mete Chhadij Bharam Bhole"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "गुरू तारि बेड़ो गुरू तारि बेड़ो ।",
+      "दुनिया जे लहिर मां गुरू तारि बेड़ो"
+    ],
+    [
+      "उमिरि मूं अजाई विज्माई गुरू,",
+      "कयमि ना सची का कमाई गुरू ।",
+      "वतमि हाणि तुंहिंजी शरनाई गुरू,",
+      "नरिक जे नहिर मां गुरू तारि बेड़ो"
+    ],
+    [
+      "सजी उमिरि मूं शुभु करमु ना कयो,",
+      "जुनाहनि करण में शरमु ना थियो ।",
+      "गुरू सन्त जो मनि मरमु ना पियो,",
+      "गरिभ जे गहिर मां गुरू तारि बेड़ो"
+    ],
+    [
+      "निमाणनि संदो माणु तूंहीं गुरू,",
+      "निताणनि संदो ताणु तूंहीं गुरू ।",
+      "निधाणनि संदो थाणु तूंहीं गुरू,",
+      "कठिन हिन पहिर मां जुरू तारि बेड़ो"
+    ],
+    [
+      "कहे टेऊँ सत्गुर न मूंखे छदियो ,",
+      "सचे संगि पंहिंजे सदा मूं गदियो ।",
+      "अची मन मन्दिर में त देरो अदियो,",
+      "कलूअ जे कहिर मां गुरू तारि बेड़ो"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Guru Atma Khe Lahin Chho Na Gole",
+      "Likal Jo Andar Aahi Anhunde Ole"
+    ],
+    [
+      "Umiri Jagat Paida Janhin Maan Thiye,",
+      "Sada Sij Ba Roshan Tanhinsan Thiye",
+      "Juda Hu Kad Kin Kanhikhan Thiye,",
+      "Rahi Manjh Chole Budhe Bol Bole"
+    ],
+    [
+      "Saji Jo Na Rang Aa Na Ko Roop Aa,",
+      "Indriyun Khaan Pare Brahm Svarup Aa",
+      "Amar So Anadi Mahabhup Aa,",
+      "Lahij Tu Tanhinkhe Phikir Saan Phole"
+    ],
+    [
+      "Nimaanni Je Patal Mein Liki So Piyo,",
+      "Kathin Kot Kaya Mein Kabu Thiyo",
+      "Mili Saan Chhaya Thi Chhaya Viyo,",
+      "Pasij Tu Tanhinkhe Tei Parida Khole"
+    ],
+    [
+      "Kahe Satgurua Khaan Vathi Gyaan Tu,",
+      "Chhade Panj Koshan Jo Abhiman Tu",
+      "Brahm Atma Jo Dharij Dhyan Tu,",
+      "Kahe Teun Mete Chhadij Bharam Bhole"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 44,
+  "overallOrder": 189,
+  "bhajanNumber": 189,
+  "pageNumber": 104,
+  "pageLabel": "104",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 104",
+  "updatedAt": "2026-12-21"
+}

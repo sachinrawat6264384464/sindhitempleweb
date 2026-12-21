@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-bhali-bhali-aya-aj-sant-sachara",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-bhali-bhali-aya-aj-sant-sachara",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "भली भली आया अजु संत सचारा",
+  "romanTitle": "Bhali Bhali Aya Aj Sant Sachara",
+  "firstLine": "भली भली आया अजु संत सचारा",
+  "heading": "।। रागु पीलो भजनु ।। 28 ।। 588 ।।",
+  "tek": [
+    "भली भली आया अजु संत सचारा ।",
+    "संत सचारा आया प्राण प्यारा रे, जीअ जा जियारा"
+  ],
+  "romanTek": [
+    "Bhali Bhali Aya Aj Sant Sachara",
+    "Sant Sachara Aya Pran Pyara Re, Jia Ja Jiyara"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संत सुणाइनि ज्ञान जूं बोल्यूं, बो धु दियनि था अनभै खोल्न्यूं।",
+        "भेद भ्रम भोला मेटिनि मूंझारा रे"
+      ],
+      "romanLines": [
+        "Sant Sunain Gyaan Jun Bolyun, Bodh Diyan Tha Anbhe Kholyun",
+        "Bhed Bhram Bhola Metin Munjhara Re"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "प्रेम सां जिति जिति पेर घुमाइनि,फिटल अडण आबादु बणाइनि।",
+        "हरे अज्ञानु कनि अन्दरि उजारा रे"
+      ],
+      "romanLines": [
+        "Prem Saan Jit Jit Per Ghumainiphital Angan Abadh Banain",
+        "Hare Agyan Kan Andar Ujara Re"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "धर्म कर्म खे पाण बि धारिनि,बियनि रत्रे भी सा शिक्षा सेखारिनि।",
+        "अदडडिड़नि संतनि सां बलि बलिहारा रे"
+      ],
+      "romanLines": [
+        "Dharm Karm Khe Paan Ba Dharinibiyan Khe Bhi Saan Shiksha Sekharin",
+        "Ahiran Santan Saan Bal Balihara Re"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ सेवा सफली तिनिजी, कटठटिनि फास जे जन्म मरन जी ।",
+        "जियनि सदाई संत उदारा रे"
+      ],
+      "romanLines": [
+        "Teun Seva Saphli Tiniji, Katin Phas Je Janm Maran Ji",
+        "Jiyan Sadai Sant Udara Re"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "भली भली आया अजु संत सचारा ।",
+      "संत सचारा आया प्राण प्यारा रे, जीअ जा जियारा"
+    ],
+    [
+      "संत सुणाइनि ज्ञान जूं बोल्यूं, बो धु दियनि था अनभै खोल्न्यूं।",
+      "भेद भ्रम भोला मेटिनि मूंझारा रे"
+    ],
+    [
+      "प्रेम सां जिति जिति पेर घुमाइनि,फिटल अडण आबादु बणाइनि।",
+      "हरे अज्ञानु कनि अन्दरि उजारा रे"
+    ],
+    [
+      "धर्म कर्म खे पाण बि धारिनि,बियनि रत्रे भी सा शिक्षा सेखारिनि।",
+      "अदडडिड़नि संतनि सां बलि बलिहारा रे"
+    ],
+    [
+      "टेऊँ सेवा सफली तिनिजी, कटठटिनि फास जे जन्म मरन जी ।",
+      "जियनि सदाई संत उदारा रे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Bhali Bhali Aya Aj Sant Sachara",
+      "Sant Sachara Aya Pran Pyara Re, Jia Ja Jiyara"
+    ],
+    [
+      "Sant Sunain Gyaan Jun Bolyun, Bodh Diyan Tha Anbhe Kholyun",
+      "Bhed Bhram Bhola Metin Munjhara Re"
+    ],
+    [
+      "Prem Saan Jit Jit Per Ghumainiphital Angan Abadh Banain",
+      "Hare Agyan Kan Andar Ujara Re"
+    ],
+    [
+      "Dharm Karm Khe Paan Ba Dharinibiyan Khe Bhi Saan Shiksha Sekharin",
+      "Ahiran Santan Saan Bal Balihara Re"
+    ],
+    [
+      "Teun Seva Saphli Tiniji, Katin Phas Je Janm Maran Ji",
+      "Jiyan Sadai Sant Udara Re"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 28,
+  "overallOrder": 588,
+  "bhajanNumber": 588,
+  "pageNumber": 324,
+  "pageLabel": "324",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 324",
+  "updatedAt": "2026-12-21"
+}

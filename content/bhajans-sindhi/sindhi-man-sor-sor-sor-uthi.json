@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-man-sor-sor-sor-uthi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-sor-sor-sor-uthi",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "मन सोरि सोरि सोरि उथी",
+  "romanTitle": "Man Sor Sor Sor Uthi",
+  "firstLine": "मन सोरि सोरि सोरि उथी",
+  "heading": "।। रागु आसा भजनु ।। 33 ।। 65 ।।",
+  "tek": [
+    "मन सोरि सोरि सोरि उथी।",
+    "अमृत वेले स्वास जी माला चेतनु थी सा चोरि उथी"
+  ],
+  "romanTek": [
+    "Man Sor Sor Sor Uthi",
+    "Amrit Vele Swas Ji Mala Chetan Thi Saan Chor Uthi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "स्वास जी माला सोरे जोई, भागनि वारो आहे सोई।",
+        "पूरण पद खे पाए वोही, तूँ भी तँहिंखे ओरि उथी"
+      ],
+      "romanLines": [
+        "Swas Ji Mala Sore Joi, Bhagan Varo Aahe Soi",
+        "Puran Pad Khe Paaye Vohi, Tun Bhi Tanhinkhe Or Uthi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "स्वास जी माला आ सुखदाई, अन्तकाल में थिए सहाई।",
+        "धरमराय ना करे लड़ाई, तँहिं में जीअ खे जोड़ि उथी"
+      ],
+      "romanLines": [
+        "Swas Ji Mala Aa Sukhdai, Antakal Mein Thiye Sahai",
+        "Dharmaray Na Kare Larai, Tanh Mein Jia Khe Jor Uthi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "काठ जी माला फिरे हथनि में, कण्ठ जी माला कण्ठ जलनि में।",
+        "स्वास जी माला फिरे दमनि में, ख्यालु तँहींगें खोड़ि उथी"
+      ],
+      "romanLines": [
+        "Krath Ji Mala Phire Hathan Mein, Kanth Ji Mala Kanth Galan Me",
+        "Swas Ji Mala Phire Daman Mein, Khyal Tanhimme Khor Uthi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "स्वास जी माला सोरणु औली, सत्गुर द्वारा थिए थी सौली।",
+        "तांते टेऊँ थी गुर गोली, शब्द स्वास सां टोरि उथी"
+      ],
+      "romanLines": [
+        "Swas Ji Mala Soran Auli, Satgur Dvara Thiye Thi Sauli",
+        "Nate Teun Thi Gur Goli, Shabd Swas Saan Tor Uthi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मन सोरि सोरि सोरि उथी।",
+      "अमृत वेले स्वास जी माला चेतनु थी सा चोरि उथी"
+    ],
+    [
+      "स्वास जी माला सोरे जोई, भागनि वारो आहे सोई।",
+      "पूरण पद खे पाए वोही, तूँ भी तँहिंखे ओरि उथी"
+    ],
+    [
+      "स्वास जी माला आ सुखदाई, अन्तकाल में थिए सहाई।",
+      "धरमराय ना करे लड़ाई, तँहिं में जीअ खे जोड़ि उथी"
+    ],
+    [
+      "काठ जी माला फिरे हथनि में, कण्ठ जी माला कण्ठ जलनि में।",
+      "स्वास जी माला फिरे दमनि में, ख्यालु तँहींगें खोड़ि उथी"
+    ],
+    [
+      "स्वास जी माला सोरणु औली, सत्गुर द्वारा थिए थी सौली।",
+      "तांते टेऊँ थी गुर गोली, शब्द स्वास सां टोरि उथी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Sor Sor Sor Uthi",
+      "Amrit Vele Swas Ji Mala Chetan Thi Saan Chor Uthi"
+    ],
+    [
+      "Swas Ji Mala Sore Joi, Bhagan Varo Aahe Soi",
+      "Puran Pad Khe Paaye Vohi, Tun Bhi Tanhinkhe Or Uthi"
+    ],
+    [
+      "Swas Ji Mala Aa Sukhdai, Antakal Mein Thiye Sahai",
+      "Dharmaray Na Kare Larai, Tanh Mein Jia Khe Jor Uthi"
+    ],
+    [
+      "Krath Ji Mala Phire Hathan Mein, Kanth Ji Mala Kanth Galan Me",
+      "Swas Ji Mala Phire Daman Mein, Khyal Tanhimme Khor Uthi"
+    ],
+    [
+      "Swas Ji Mala Soran Auli, Satgur Dvara Thiye Thi Sauli",
+      "Nate Teun Thi Gur Goli, Shabd Swas Saan Tor Uthi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 33,
+  "overallOrder": 65,
+  "bhajanNumber": 65,
+  "pageNumber": 35,
+  "pageLabel": "35",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 35",
+  "updatedAt": "2026-12-21"
+}

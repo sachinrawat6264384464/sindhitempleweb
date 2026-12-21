@@ -1,0 +1,126 @@
+{
+  "id": "sindhi-dard-pyalo-guru-de-pyalo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dard-pyalo-guru-de-pyalo",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "दर्द वारनि संदियूं अखिड़ियूं, रहनि थ्यूं आब में आल्यूं",
+  "romanTitle": "Dard Pyalo Guru De Pyalo",
+  "firstLine": "दर्द वारनि संदियूं अखिड़ियूं, रहनि थ्यूं आब में आल्यूं",
+  "heading": "।। रागु भैरवी भजनु ।। 42 ।। 187 ।।",
+  "tek": [
+    "दर्द वारनि संदियूं अखिड़ियूं, रहनि थ्यूं आब में आल्यूं ।",
+    "तिनींजे अख्युनि मां हरिदमु, वहनि थ्यूं नीर जूं नाल्यूं"
+  ],
+  "romanTek": [
+    "Dard Pyalo Guru De Pyalo",
+    "Bhare Prem Varo Guru De Pyalo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कुछनि था कीनकी कदहीं, रहनि था से सबूरीअ में ।",
+        "वठी नितु मौज मस्तीअ जी, पियनि था प्रेम जूं प्याल्यूं"
+      ],
+      "romanLines": [
+        "Kuchhni Mein Ghana Mu Pyala Ditha, Gulabi Sharabi Suthan Khaan Sutha",
+        "Par Na Prem Jahira Biya Ke Mitha,",
+        "Piyan Saan Janhije Andar The Ujalo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "रही जग जाल खां न्यारा, करिनि आरामु दींहं सारो।",
+        "गुज़ारिनि रातिड़ी जाणी, चलनि उलिटियूं सदा चाल्यूं"
+      ],
+      "romanLines": [
+        "Rahi Janhin Laai Piri Chhadi, Valiram Panhiji Vaziri Chhadi",
+        "Gopichand Pipe Amiri Chhadi,"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हमेशां राम जो नालो, जपिनि से था स्वासनि सां ।",
+        "मिलाए शब्द में सुरिती, दिसनि था लाल जूं लाल्यूं"
+      ],
+      "romanLines": [
+        "Hameshaan Raam Jo Naalo, Japini Se Thaa Svaasni Saan.",
+        "Milaae Shabd Men Suriti, Disni Thaa Laal Jun Laalyun"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ दरिद वारो, तिनींजी रमिज़ को समुझे ।",
+        "खबर ना आम लोकनि खे, गुझूं तिनि जूं अथी जाल्नहियूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Darid Vaaro, Tininji Ramiz Ko Samujhe.",
+        "Khabar Naa Aam Lokni Khe, Gujhun Tini Jun Athi Jaalnahiyun"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दर्द वारनि संदियूं अखिड़ियूं, रहनि थ्यूं आब में आल्यूं ।",
+      "तिनींजे अख्युनि मां हरिदमु, वहनि थ्यूं नीर जूं नाल्यूं"
+    ],
+    [
+      "कुछनि था कीनकी कदहीं, रहनि था से सबूरीअ में ।",
+      "वठी नितु मौज मस्तीअ जी, पियनि था प्रेम जूं प्याल्यूं"
+    ],
+    [
+      "रही जग जाल खां न्यारा, करिनि आरामु दींहं सारो।",
+      "गुज़ारिनि रातिड़ी जाणी, चलनि उलिटियूं सदा चाल्यूं"
+    ],
+    [
+      "हमेशां राम जो नालो, जपिनि से था स्वासनि सां ।",
+      "मिलाए शब्द में सुरिती, दिसनि था लाल जूं लाल्यूं"
+    ],
+    [
+      "कहे टेऊँ दरिद वारो, तिनींजी रमिज़ को समुझे ।",
+      "खबर ना आम लोकनि खे, गुझूं तिनि जूं अथी जाल्नहियूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dard Pyalo Guru De Pyalo",
+      "Bhare Prem Varo Guru De Pyalo"
+    ],
+    [
+      "Kuchhni Mein Ghana Mu Pyala Ditha, Gulabi Sharabi Suthan Khaan Sutha",
+      "Par Na Prem Jahira Biya Ke Mitha,",
+      "Piyan Saan Janhije Andar The Ujalo"
+    ],
+    [
+      "Rahi Janhin Laai Piri Chhadi, Valiram Panhiji Vaziri Chhadi",
+      "Gopichand Pipe Amiri Chhadi,"
+    ],
+    [
+      "Hameshaan Raam Jo Naalo, Japini Se Thaa Svaasni Saan.",
+      "Milaae Shabd Men Suriti, Disni Thaa Laal Jun Laalyun"
+    ],
+    [
+      "Kahe Teun Darid Vaaro, Tininji Ramiz Ko Samujhe.",
+      "Khabar Naa Aam Lokni Khe, Gujhun Tini Jun Athi Jaalnahiyun"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 42,
+  "overallOrder": 187,
+  "bhajanNumber": 187,
+  "pageNumber": 102,
+  "pageLabel": "102",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 102",
+  "updatedAt": "2026-12-21"
+}

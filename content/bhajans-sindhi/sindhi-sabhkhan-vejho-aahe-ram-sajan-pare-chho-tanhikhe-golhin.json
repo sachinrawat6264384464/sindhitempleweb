@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-sabhkhan-vejho-aahe-ram-sajan-pare-chho-tanhikhe-golhin",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sabhkhan-vejho-aahe-ram-sajan-pare-chho-tanhikhe-golhin",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "सभखां वेझो आहे रामु, सजण परे छो तंहिंखे जोल्हीं",
+  "romanTitle": "Sabhkhan Vejho Aahe Ram, Sajan Pare Chho Tanhikhe Golhin",
+  "firstLine": "सभखां वेझो आहे रामु, सजण परे छो तंहिंखे जोल्हीं",
+  "heading": "।। रागु जोगु भजनु ।। 21 ।। 626 ।।",
+  "tek": [
+    "सभखां वेझो आहे रामु, सजण परे छो तंहिंखे जोल्हीं"
+  ],
+  "romanTek": [
+    "Sabhkhan Vejho Aahe Ram, Sajan Pare Chho Tanhikhe Golhin"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जहिड़ो वेझो प्रभू आहे, तहिड़ो वेझो ब्यो को नाहे ।",
+        "तिरु न परे सो पूरणु कामु"
+      ],
+      "romanLines": [
+        "Jahiro Vejho Prabhu Aahe, Tahiro Vejho Byo Ko Naahe",
+        "Tir Na Pare So Puran Kam"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पाणी पवन धरनि खां वेझो, सूरिज चंड अणिनि खां वेझो ।",
+        "तारनि खां वेझो हरिनामु"
+      ],
+      "romanLines": [
+        "Pani Pavan Dharan Khaan Vejho, Surij Chand Agin Khaan Vejho",
+        "Taran Khaan Vejho Harinam"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "माइट मिट घर धन खां वेझो, बाणी बुद्धि तन मन खां वेझो ।",
+        "स्वासनि खां वेझो घनिशामु"
+      ],
+      "romanLines": [
+        "Mait Mit Ghar Dhan Khaan Vejho, Bani Buddhi Tan Man Khaan Vejho",
+        "Svasan Khaan Vejho Ghanisham"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "वेझे खां वेझो हरि जोई, ज्ञानु वठी गुर खां दिसु सोई ।",
+        "कहे टेऊँ सो तूं सुखधामु"
+      ],
+      "romanLines": [
+        "Vejhe Khaan Vejho Hari Joi, Gyaan Vathi Gur Khaan Dis Soi",
+        "Kahe Teun So Tu Sukhdham"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सभखां वेझो आहे रामु, सजण परे छो तंहिंखे जोल्हीं"
+    ],
+    [
+      "जहिड़ो वेझो प्रभू आहे, तहिड़ो वेझो ब्यो को नाहे ।",
+      "तिरु न परे सो पूरणु कामु"
+    ],
+    [
+      "पाणी पवन धरनि खां वेझो, सूरिज चंड अणिनि खां वेझो ।",
+      "तारनि खां वेझो हरिनामु"
+    ],
+    [
+      "माइट मिट घर धन खां वेझो, बाणी बुद्धि तन मन खां वेझो ।",
+      "स्वासनि खां वेझो घनिशामु"
+    ],
+    [
+      "वेझे खां वेझो हरि जोई, ज्ञानु वठी गुर खां दिसु सोई ।",
+      "कहे टेऊँ सो तूं सुखधामु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sabhkhan Vejho Aahe Ram, Sajan Pare Chho Tanhikhe Golhin"
+    ],
+    [
+      "Jahiro Vejho Prabhu Aahe, Tahiro Vejho Byo Ko Naahe",
+      "Tir Na Pare So Puran Kam"
+    ],
+    [
+      "Pani Pavan Dharan Khaan Vejho, Surij Chand Agin Khaan Vejho",
+      "Taran Khaan Vejho Harinam"
+    ],
+    [
+      "Mait Mit Ghar Dhan Khaan Vejho, Bani Buddhi Tan Man Khaan Vejho",
+      "Svasan Khaan Vejho Ghanisham"
+    ],
+    [
+      "Vejhe Khaan Vejho Hari Joi, Gyaan Vathi Gur Khaan Dis Soi",
+      "Kahe Teun So Tu Sukhdham"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 21,
+  "overallOrder": 626,
+  "bhajanNumber": 626,
+  "pageNumber": 347,
+  "pageLabel": "347",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 347",
+  "updatedAt": "2026-12-21"
+}

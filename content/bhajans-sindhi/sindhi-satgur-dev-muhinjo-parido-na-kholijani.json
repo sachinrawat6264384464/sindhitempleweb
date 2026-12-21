@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-satgur-dev-muhinjo-parido-na-kholijani",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-dev-muhinjo-parido-na-kholijani",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "सत्युर देव मुंहिंजो, पड़िदो न खोलिजांइ",
+  "romanTitle": "Satgur Dev Muhinjo, Parido Na Kholijani",
+  "firstLine": "सत्युर देव मुंहिंजो, पड़िदो न खोलिजांइ",
+  "heading": "।। रागु पीलो भजनु ।। 7 ।। 567 ।।",
+  "tek": [
+    "सत्युर देव मुंहिंजो, पड़िदो न खोलिजांइ"
+  ],
+  "romanTek": [
+    "Satgur Dev Muhinjo, Parido Na Kholijani"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ऐब अपार कया मूं, दीलु दके थो दाढो ।",
+        "दिसी से दोह दातर, पड़िदो न खोलिजांइ"
+      ],
+      "romanLines": [
+        "Aib Apar Kaya Mu, Dil Dake Tho Dadho",
+        "Disi Se Doh Datar, Parido Na Kholijani"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हथड़ा मां जोड़े तो दरि, दाता थो दांहूँ करियां।",
+        "मुंहिंजो ही अर्जु उनाए, पड़िदो न खोलिजांडइ"
+      ],
+      "romanLines": [
+        "Hathra Maan Jore To Dar, Data Tho Danhun Kariyan",
+        "Muhinjo Hi Arj Unae, Parido Na Kholijani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "तो बिनु जग में कोई, आहे न आसिरो बियो ।",
+        "पंहिंजो तूं बिरिदु सुनाणी,पड़िदो न खोलिजांड"
+      ],
+      "romanLines": [
+        "To Bin Jag Mein Koi, Aahe Na Asiro Biyo",
+        "Pahinjo Tu Birid Sunjaaniprido Na Kholijani"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ हालु मुंहिंजो, सारो मैलूमु तोखे ।",
+        "प्रभू तूं पंहिंजो जाणी, पड़िदो न खोलिजांड"
+      ],
+      "romanLines": [
+        "Kahe Teun Hal Muhinjo, Saro Mailum Tokhe",
+        "Prabhu Tu Pahinjo Jaani, Parido Na Kholijani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्युर देव मुंहिंजो, पड़िदो न खोलिजांइ"
+    ],
+    [
+      "ऐब अपार कया मूं, दीलु दके थो दाढो ।",
+      "दिसी से दोह दातर, पड़िदो न खोलिजांइ"
+    ],
+    [
+      "हथड़ा मां जोड़े तो दरि, दाता थो दांहूँ करियां।",
+      "मुंहिंजो ही अर्जु उनाए, पड़िदो न खोलिजांडइ"
+    ],
+    [
+      "तो बिनु जग में कोई, आहे न आसिरो बियो ।",
+      "पंहिंजो तूं बिरिदु सुनाणी,पड़िदो न खोलिजांड"
+    ],
+    [
+      "कहे टेऊँ हालु मुंहिंजो, सारो मैलूमु तोखे ।",
+      "प्रभू तूं पंहिंजो जाणी, पड़िदो न खोलिजांड"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Dev Muhinjo, Parido Na Kholijani"
+    ],
+    [
+      "Aib Apar Kaya Mu, Dil Dake Tho Dadho",
+      "Disi Se Doh Datar, Parido Na Kholijani"
+    ],
+    [
+      "Hathra Maan Jore To Dar, Data Tho Danhun Kariyan",
+      "Muhinjo Hi Arj Unae, Parido Na Kholijani"
+    ],
+    [
+      "To Bin Jag Mein Koi, Aahe Na Asiro Biyo",
+      "Pahinjo Tu Birid Sunjaaniprido Na Kholijani"
+    ],
+    [
+      "Kahe Teun Hal Muhinjo, Saro Mailum Tokhe",
+      "Prabhu Tu Pahinjo Jaani, Parido Na Kholijani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 7,
+  "overallOrder": 567,
+  "bhajanNumber": 567,
+  "pageNumber": 313,
+  "pageLabel": "313",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 313",
+  "updatedAt": "2026-12-21"
+}

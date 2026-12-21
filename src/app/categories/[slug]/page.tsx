@@ -8,6 +8,7 @@ import {
   getCategoryWithBhajans,
 } from "@/lib/content";
 import { SITE_CONFIG, getCanonicalUrl } from "@/lib/config";
+import { getBookEditionLabel, isSindhiEdition } from "@/lib/books";
 import BhajanCard from "@/components/BhajanCard";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
@@ -100,12 +101,21 @@ export default async function CategoryDetailPage({ params }: CategoryPageProps) 
       {/* Category Header Card */}
       <header className="bg-white p-6 sm:p-10 rounded-3xl border border-stone-200/90 shadow-sm space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <div className="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center border border-amber-200">
               <BookOpen className="w-5 h-5" aria-hidden="true" />
             </div>
             <span className="text-xs font-semibold uppercase tracking-wider text-amber-800">
               Devotional Category
+            </span>
+            <span
+              className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold border ${
+                isSindhiEdition(categoryData.bookId)
+                  ? "bg-amber-100 text-amber-950 border-amber-300"
+                  : "bg-stone-100 text-stone-700 border-stone-200"
+              }`}
+            >
+              {getBookEditionLabel(categoryData.bookId)}
             </span>
           </div>
 
@@ -172,9 +182,14 @@ export default async function CategoryDetailPage({ params }: CategoryPageProps) 
                 href={`/categories/${cat.slug}`}
                 className="p-4 rounded-xl bg-white border border-stone-200 hover:border-amber-400 hover:shadow-sm transition-all"
               >
-                <span className="font-serif font-bold text-stone-900 text-sm block">
-                  {cat.name}
-                </span>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-serif font-bold text-stone-900 text-sm block truncate">
+                    {cat.name}
+                  </span>
+                  <span className="text-[10px] px-1.5 py-0.5 rounded bg-stone-100 text-stone-600 shrink-0 font-medium">
+                    {getBookEditionLabel(cat.bookId)}
+                  </span>
+                </div>
                 <span className="text-xs text-amber-800 font-medium">
                   {cat.romanName}
                 </span>

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-satgur-mein-tu-rakh-vishvas-satgur-tunhinja-karij-sanvare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-mein-tu-rakh-vishvas-satgur-tunhinja-karij-sanvare",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "सत्गुर में तूं रखु विश्वासु, सत्गुर तुंहिंजा कारिज संवारे",
+  "romanTitle": "Satgur Mein Tu Rakh Vishvas, Satgur Tunhinja Karij Sanvare",
+  "firstLine": "सत्गुर में तूं रखु विश्वासु, सत्गुर तुंहिंजा कारिज संवारे",
+  "heading": "।। रागु जोगु भजनु ।। 62 ।। 667 ।।",
+  "tek": [
+    "सत्गुर में तूं रखु विश्वासु, सत्गुर तुंहिंजा कारिज संवारे"
+  ],
+  "romanTek": [
+    "Satgur Mein Tu Rakh Vishvas, Satgur Tunhinja Karij Sanvare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "धीरजु धरि दिलिगीरु न थीउ तूं, स्थिरि मन सां हरि रसु पीउ तूं ।",
+        "थोड़ो भी तूं थी न निरासु"
+      ],
+      "romanLines": [
+        "Dhiraj Dhar Diligir Na Thiu Tu, Sthir Man Saan Hari Ras Piu Tu",
+        "Thoro Bhi Tu Thi Na Niras"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत्गुरुू दाता समरथु आहे, शरणि पियनि जी आस पुजाए ।",
+        "चित्त जूं चिन्ताऊं करि नासु"
+      ],
+      "romanLines": [
+        "Satguru Data Samrath Aahe, Sharan Piyan Ji As Pujae",
+        "Chitt Jun Chintau Kar Nas"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जंहिं जंहिं हंधि भी दासु पुकारे, पहुची उति गुरू कष्ट निवारे।",
+        "श्रद्धा सां तूं करि अर्दास"
+      ],
+      "romanLines": [
+        "Janhin Jah Hath Bhi Das Pukare, Pahuchi Ut Guru Kasht Nivare",
+        "Shraddha Saan Tu Kar Ardas"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ चवां सचु थो भाई,सत्गुर वटि आहि कमी न काई ।",
+        "सिर्फ नियत करि पंहिंजी रासि"
+      ],
+      "romanLines": [
+        "Kahe Teun Chavan Sach Tho Bhaisatgur Vat Aahi Kami Na Kai",
+        "Sirph Niyat Kar Panhiji Ras"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्गुर में तूं रखु विश्वासु, सत्गुर तुंहिंजा कारिज संवारे"
+    ],
+    [
+      "धीरजु धरि दिलिगीरु न थीउ तूं, स्थिरि मन सां हरि रसु पीउ तूं ।",
+      "थोड़ो भी तूं थी न निरासु"
+    ],
+    [
+      "सत्गुरुू दाता समरथु आहे, शरणि पियनि जी आस पुजाए ।",
+      "चित्त जूं चिन्ताऊं करि नासु"
+    ],
+    [
+      "जंहिं जंहिं हंधि भी दासु पुकारे, पहुची उति गुरू कष्ट निवारे।",
+      "श्रद्धा सां तूं करि अर्दास"
+    ],
+    [
+      "कहे टेऊँ चवां सचु थो भाई,सत्गुर वटि आहि कमी न काई ।",
+      "सिर्फ नियत करि पंहिंजी रासि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur Mein Tu Rakh Vishvas, Satgur Tunhinja Karij Sanvare"
+    ],
+    [
+      "Dhiraj Dhar Diligir Na Thiu Tu, Sthir Man Saan Hari Ras Piu Tu",
+      "Thoro Bhi Tu Thi Na Niras"
+    ],
+    [
+      "Satguru Data Samrath Aahe, Sharan Piyan Ji As Pujae",
+      "Chitt Jun Chintau Kar Nas"
+    ],
+    [
+      "Janhin Jah Hath Bhi Das Pukare, Pahuchi Ut Guru Kasht Nivare",
+      "Shraddha Saan Tu Kar Ardas"
+    ],
+    [
+      "Kahe Teun Chavan Sach Tho Bhaisatgur Vat Aahi Kami Na Kai",
+      "Sirph Niyat Kar Panhiji Ras"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 62,
+  "overallOrder": 667,
+  "bhajanNumber": 667,
+  "pageNumber": 370,
+  "pageLabel": "370",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 370",
+  "updatedAt": "2026-12-21"
+}

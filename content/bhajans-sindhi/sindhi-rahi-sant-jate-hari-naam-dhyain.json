@@ -1,0 +1,122 @@
+{
+  "id": "sindhi-rahi-sant-jate-hari-naam-dhyain",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-rahi-sant-jate-hari-naam-dhyain",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "रही संत जाते, हरी नामु ध्याइनि",
+  "romanTitle": "Rahi Sant Jate, Hari Naam Dhyain",
+  "firstLine": "रही संत जाते, हरी नामु ध्याइनि",
+  "heading": "।। रागु जोगु भजनु ।। 49 ।। 654 ।।",
+  "tek": [
+    "रही संत जाते, हरी नामु ध्याइनि ।",
+    "सदा सेई जायूं, सभिनि खे सेबाइनि"
+  ],
+  "romanTek": [
+    "Rahi Sant Jate, Hari Naam Dhyain",
+    "Sada Sei Jayun, Sabhin Khe Sebain"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सुकल बृछ सावा, थियनि था उडेई ।",
+        "जिनी वणनि हेठां, धुनी संत लाइनि"
+      ],
+      "romanLines": [
+        "Sukal Brichh Sava, Thiyan Tha Uhei",
+        "Jini Vanan Hethan, Dhuni Sant Lain"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मढ़ियूं एँ मन्दिर से, वसनि था सदाईं।",
+        "जिते संत वेही, हरी जीत जाइनि"
+      ],
+      "romanLines": [
+        "Madiyu Eai Mandir Se, Vasan Tha Sadai",
+        "Jite Sant Vehi, Hari Git Jain"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जिते शब्दु वाणी, कथा संत कनि था ।",
+        "खणी रज उतां सभु, लिडनि खे लगाइनि"
+      ],
+      "romanLines": [
+        "Jite Shabd Vani, Katha Sant Kan Tha",
+        "Khani Raj Utan Sab, Lingan Khe Lagain"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जाते, करिनि जोरु जोणी ।",
+        "उते लगनि मेला, सभी जय मनाइनि"
+      ],
+      "romanLines": [
+        "Kahe Teun Jate, Karin Jog Jogi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "रही संत जाते, हरी नामु ध्याइनि ।",
+      "सदा सेई जायूं, सभिनि खे सेबाइनि"
+    ],
+    [
+      "सुकल बृछ सावा, थियनि था उडेई ।",
+      "जिनी वणनि हेठां, धुनी संत लाइनि"
+    ],
+    [
+      "मढ़ियूं एँ मन्दिर से, वसनि था सदाईं।",
+      "जिते संत वेही, हरी जीत जाइनि"
+    ],
+    [
+      "जिते शब्दु वाणी, कथा संत कनि था ।",
+      "खणी रज उतां सभु, लिडनि खे लगाइनि"
+    ],
+    [
+      "कहे टेऊँ जाते, करिनि जोरु जोणी ।",
+      "उते लगनि मेला, सभी जय मनाइनि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Rahi Sant Jate, Hari Naam Dhyain",
+      "Sada Sei Jayun, Sabhin Khe Sebain"
+    ],
+    [
+      "Sukal Brichh Sava, Thiyan Tha Uhei",
+      "Jini Vanan Hethan, Dhuni Sant Lain"
+    ],
+    [
+      "Madiyu Eai Mandir Se, Vasan Tha Sadai",
+      "Jite Sant Vehi, Hari Git Jain"
+    ],
+    [
+      "Jite Shabd Vani, Katha Sant Kan Tha",
+      "Khani Raj Utan Sab, Lingan Khe Lagain"
+    ],
+    [
+      "Kahe Teun Jate, Karin Jog Jogi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 49,
+  "overallOrder": 654,
+  "bhajanNumber": 654,
+  "pageNumber": 362,
+  "pageLabel": "362",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 362",
+  "updatedAt": "2026-12-21"
+}

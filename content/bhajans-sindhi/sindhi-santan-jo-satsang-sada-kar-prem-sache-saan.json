@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-santan-jo-satsang-sada-kar-prem-sache-saan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santan-jo-satsang-sada-kar-prem-sache-saan",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "संतनि जो सत्संगु, सदा करि प्रेम सचे सां",
+  "romanTitle": "Santan Jo Satsang, Sada Kar Prem Sache Saan",
+  "firstLine": "संतनि जो सत्संगु, सदा करि प्रेम सचे सां",
+  "heading": "।। रागु पहाड़ी भजनु ।। 4 ।। 449 ।।",
+  "tek": [
+    "संतनि जो सत्संगु, सदा करि प्रेम सचे सां"
+  ],
+  "romanTek": [
+    "Santan Jo Satsang, Sada Kar Prem Sache Saan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संतनि जो संगु नितु सुखदाई, सभु दर्दनि जी आहि दवाई,",
+        "मेटे मस्तक अंगु"
+      ],
+      "romanLines": [
+        "Santan Jo Sang Nit Sukhdai, Sab Dardan Ji Aahi Davai,",
+        "Mete Mastak Ang"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संतनि जो संगु हृदो ठारे, तन मन जी थो तपति निवारे,",
+        "आनन्दु दिए अभंगु"
+      ],
+      "romanLines": [
+        "Santan Jo Sang Hrido Thare, Tan Man Ji Tho Tapat Nivare,",
+        "Anand Die Abhag"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जननी",
+        "संतनि जो संगु अविद्या टारे, हृदे अनभै जोती बारे,",
+        "भरम करे सभु भंगु"
+      ],
+      "romanLines": [
+        "Janni Jo Sag Avidya Tare, Hride Anbhe Joti Bare,"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ तारे संगु संतनि जो, प्यालो पियारे राम भजन जो,",
+        "चाढ़े आतम रंगु 4"
+      ],
+      "romanLines": [
+        "Teun Taare Sangu Santni Jo, Pyaalo Piyaare Raam Bhajan Jo,",
+        "Chaarhe Aatam Rangu 4"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संतनि जो सत्संगु, सदा करि प्रेम सचे सां"
+    ],
+    [
+      "संतनि जो संगु नितु सुखदाई, सभु दर्दनि जी आहि दवाई,",
+      "मेटे मस्तक अंगु"
+    ],
+    [
+      "संतनि जो संगु हृदो ठारे, तन मन जी थो तपति निवारे,",
+      "आनन्दु दिए अभंगु"
+    ],
+    [
+      "जननी",
+      "संतनि जो संगु अविद्या टारे, हृदे अनभै जोती बारे,",
+      "भरम करे सभु भंगु"
+    ],
+    [
+      "टेऊँ तारे संगु संतनि जो, प्यालो पियारे राम भजन जो,",
+      "चाढ़े आतम रंगु 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santan Jo Satsang, Sada Kar Prem Sache Saan"
+    ],
+    [
+      "Santan Jo Sang Nit Sukhdai, Sab Dardan Ji Aahi Davai,",
+      "Mete Mastak Ang"
+    ],
+    [
+      "Santan Jo Sang Hrido Thare, Tan Man Ji Tho Tapat Nivare,",
+      "Anand Die Abhag"
+    ],
+    [
+      "Janni Jo Sag Avidya Tare, Hride Anbhe Joti Bare,"
+    ],
+    [
+      "Teun Taare Sangu Santni Jo, Pyaalo Piyaare Raam Bhajan Jo,",
+      "Chaarhe Aatam Rangu 4"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 449,
+  "bhajanNumber": 449,
+  "pageNumber": 248,
+  "pageLabel": "248",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 248",
+  "updatedAt": "2026-12-21"
+}

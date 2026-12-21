@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-desi-surat-ji-ta-sahai-ute-jogin-jang-machai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-desi-surat-ji-ta-sahai-ute-jogin-jang-machai",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "दिसी सूरत जी त सहाई, उते जोगिनि जँगि मचाई",
+  "romanTitle": "Desi Surat Ji Ta Sahai, Ute Jogin Jang Machai",
+  "firstLine": "दिसी सूरत जी त सहाई, उते जोगिनि जँगि मचाई",
+  "heading": "।। रागु आसा भजनु ।। 2 ।। 34 ।।",
+  "tek": [
+    "दिसी सूरत जी त सहाई, उते जोगिनि जँगि मचाई"
+  ],
+  "romanTek": [
+    "Desi Surat Ji Ta Sahai, Ute Jogin Jang Machai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पहिरें पहर में वाढे वीचारे, काठी घड़ी तँहिं सूरत सारे,",
+        "दाढ़ी बणति बणाई ॥"
+      ],
+      "romanLines": [
+        "Pahiren Pahar Mein Vadhe Vichare, Kathi Ghari Tanhin Surat Sare,",
+        "Dadhi Banat Banai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बिए पहर में दरिज़ी आयो, पट जो तंहिंखे वेसु पहिरायो,",
+        "नारी नंगनु ढकाई"
+      ],
+      "romanLines": [
+        "Bie Pahar Mein Darizi Ayo, Pat Jo Tanhikhe Ves Pahirayo,",
+        "Nari Nangan Dhakai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "टिएं पहर में आयो सोनारो, गहिणनि सां तनु भरियो सारो,",
+        "नक में नथिड़ी पाई"
+      ],
+      "romanLines": [
+        "Tien Pahar Mein Ayo Sonaro, Gahinan Saan Tan Bhariyo Saro,",
+        "Nak Mein Nathiri Pai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "चोथें पहर में जोगी आयो, जोग कला सां तँहिखे जणायो,",
+        "साहु विझी त जियाई"
+      ],
+      "romanLines": [
+        "Chothe Pahar Mein Jogi Ayo, Jog Kala Saan Tanhikhe Jagayo,",
+        "Sah Vijhi Ta Jiyai"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहे टेऊँ जो ही गुझु जाणे, मौज सचीअ खे सोई माणे,",
+        "सुखी रहे त सदाईं"
+      ],
+      "romanLines": [
+        "Kahe Teun Jo Hi Gujh Jane, Mauj Sachia Khe Soi Mane,",
+        "Sukhi Rahe Ta Sadai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दिसी सूरत जी त सहाई, उते जोगिनि जँगि मचाई"
+    ],
+    [
+      "पहिरें पहर में वाढे वीचारे, काठी घड़ी तँहिं सूरत सारे,",
+      "दाढ़ी बणति बणाई ॥"
+    ],
+    [
+      "बिए पहर में दरिज़ी आयो, पट जो तंहिंखे वेसु पहिरायो,",
+      "नारी नंगनु ढकाई"
+    ],
+    [
+      "टिएं पहर में आयो सोनारो, गहिणनि सां तनु भरियो सारो,",
+      "नक में नथिड़ी पाई"
+    ],
+    [
+      "चोथें पहर में जोगी आयो, जोग कला सां तँहिखे जणायो,",
+      "साहु विझी त जियाई"
+    ],
+    [
+      "कहे टेऊँ जो ही गुझु जाणे, मौज सचीअ खे सोई माणे,",
+      "सुखी रहे त सदाईं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Desi Surat Ji Ta Sahai, Ute Jogin Jang Machai"
+    ],
+    [
+      "Pahiren Pahar Mein Vadhe Vichare, Kathi Ghari Tanhin Surat Sare,",
+      "Dadhi Banat Banai"
+    ],
+    [
+      "Bie Pahar Mein Darizi Ayo, Pat Jo Tanhikhe Ves Pahirayo,",
+      "Nari Nangan Dhakai"
+    ],
+    [
+      "Tien Pahar Mein Ayo Sonaro, Gahinan Saan Tan Bhariyo Saro,",
+      "Nak Mein Nathiri Pai"
+    ],
+    [
+      "Chothe Pahar Mein Jogi Ayo, Jog Kala Saan Tanhikhe Jagayo,",
+      "Sah Vijhi Ta Jiyai"
+    ],
+    [
+      "Kahe Teun Jo Hi Gujh Jane, Mauj Sachia Khe Soi Mane,",
+      "Sukhi Rahe Ta Sadai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 34,
+  "bhajanNumber": 34,
+  "pageNumber": 19,
+  "pageLabel": "19",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 19",
+  "updatedAt": "2026-12-21"
+}

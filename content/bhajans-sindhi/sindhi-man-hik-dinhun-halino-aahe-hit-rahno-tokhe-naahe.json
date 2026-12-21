@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-man-hik-dinhun-halino-aahe-hit-rahno-tokhe-naahe",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-hik-dinhun-halino-aahe-hit-rahno-tokhe-naahe",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "मन हिक दींडहुं हलिणो आहे, हिति रहणो तोखे नाहे",
+  "romanTitle": "Man Hik Dinhun Halino Aahe, Hit Rahno Tokhe Naahe",
+  "firstLine": "मन हिक दींडहुं हलिणो आहे, हिति रहणो तोखे नाहे",
+  "heading": "।। रागु पहाड़ी भजनु ।। 48 ।। 493 ।।",
+  "tek": [
+    "मन हिक दींडहुं हलिणो आहे, हिति रहणो तोखे नाहे"
+  ],
+  "romanTek": [
+    "Man Hik Dinhun Halino Aahe, Hit Rahno Tokhe Naahe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ही जजतु मुसाफ़िरखानो, नेठि थींदें हितां रवानो ।",
+        "छदि ममिता मोह मिटाए"
+      ],
+      "romanLines": [
+        "Hi Jaghat Musafirkhano, Neth Thinde Hitan Ravano",
+        "Chhad Mamita Moh Mitaye"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जननी",
+        "मिल्यो मनुषु जन्मु थी सुहिणो, सभ देवनि जे मन मुहिणो।",
+        "सो व्यर्थ छठदि न विव्माए"
+      ],
+      "romanLines": [
+        "Janni Manush Janm Thi Suhino, Sab Devan Je Man Muhino"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हथि ईदुड़ ना हीउ वेलो, करि मालिक सां तूं मेलो ।",
+        "छदि ख्याल ख़ुदीअ जा लाहे"
+      ],
+      "romanLines": [
+        "Hathi Idur Naa Hiu Velo, Kari Maalik Saan Tu Melo.",
+        "Chhadi Khyaal Khudi Jaa Laahe"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "दिलि साध संगति सां लाइजि, कहे टेऊँ हरिगुन जाइजि।",
+        "सभु डोल दुनिया जा डाहे"
+      ],
+      "romanLines": [
+        "Dili Saadh Sangti Saan Laaiji, Kahe Teun Harigun Jaaiji.",
+        "Sabhu Dol Duniyaa Jaa Daahe"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मन हिक दींडहुं हलिणो आहे, हिति रहणो तोखे नाहे"
+    ],
+    [
+      "ही जजतु मुसाफ़िरखानो, नेठि थींदें हितां रवानो ।",
+      "छदि ममिता मोह मिटाए"
+    ],
+    [
+      "जननी",
+      "मिल्यो मनुषु जन्मु थी सुहिणो, सभ देवनि जे मन मुहिणो।",
+      "सो व्यर्थ छठदि न विव्माए"
+    ],
+    [
+      "हथि ईदुड़ ना हीउ वेलो, करि मालिक सां तूं मेलो ।",
+      "छदि ख्याल ख़ुदीअ जा लाहे"
+    ],
+    [
+      "दिलि साध संगति सां लाइजि, कहे टेऊँ हरिगुन जाइजि।",
+      "सभु डोल दुनिया जा डाहे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Hik Dinhun Halino Aahe, Hit Rahno Tokhe Naahe"
+    ],
+    [
+      "Hi Jaghat Musafirkhano, Neth Thinde Hitan Ravano",
+      "Chhad Mamita Moh Mitaye"
+    ],
+    [
+      "Janni Manush Janm Thi Suhino, Sab Devan Je Man Muhino"
+    ],
+    [
+      "Hathi Idur Naa Hiu Velo, Kari Maalik Saan Tu Melo.",
+      "Chhadi Khyaal Khudi Jaa Laahe"
+    ],
+    [
+      "Dili Saadh Sangti Saan Laaiji, Kahe Teun Harigun Jaaiji.",
+      "Sabhu Dol Duniyaa Jaa Daahe"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 48,
+  "overallOrder": 493,
+  "bhajanNumber": 493,
+  "pageNumber": 272,
+  "pageLabel": "272",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 272",
+  "updatedAt": "2026-12-21"
+}

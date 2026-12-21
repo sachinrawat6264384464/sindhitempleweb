@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-darid-vara-sunij-pyara-birah-varan-jo-bayan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-darid-vara-sunij-pyara-birah-varan-jo-bayan",
+  "categoryId": "sindhi-raag-vihaag",
+  "categoryName": "रागु विहाग",
+  "romanCategoryName": "Raag Vihaag",
+  "title": "दरिद वारा सुणिजि प्यारा, बिरह वारनि जो बयानु",
+  "romanTitle": "Darid Vara Sunij Pyara, Birah Varan Jo Bayan",
+  "firstLine": "दरिद वारा सुणिजि प्यारा, बिरह वारनि जो बयानु",
+  "heading": "।। रागु विहाग भजनु ।। 6 ।। 112 ।।",
+  "tek": [
+    "दरिद वारा सुणिजि प्यारा, बिरह वारनि जो बयानु ।",
+    "इश्क में इज़िहारु थिया जे, थो कयां तिनिजो वख्यानु"
+  ],
+  "romanTek": [
+    "Darid Vara Sunij Pyara, Birah Varan Jo Bayan",
+    "Ishq Mein Izihar Thiya Je, Tho Kayan Tinijo Vakhyan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "बिरह में बैबानु मजिनूं, बुण्ड थी बन में रहियो ।",
+        "लब अन्दरि लैली उचारे, जंहिं भुली वियो ही जहानु"
+      ],
+      "romanLines": [
+        "Birah Mein Beban Majinun, Bund Thi Ban Mein Rahyo",
+        "Tnab Andar Laili Uchare, Janhin Bhuli Viyo Hi Jahan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हीर लड़ थियो चाकु रांझू, त्यायि तख्तहज़ार खे ।",
+        "साहड़ खे सुहिणी संभारे, सिर बहर में कयो अयानु"
+      ],
+      "romanLines": [
+        "Hir Lai Thiyo Chak Ranjhu, Tyag Takhtahzar Khe",
+        "Sahar Khe Suhini Sambhare, Sir Bahar Mein Kayo Ayan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पुन्हलु ससुईअ प्रीति पाई, मूमल राणो मस्तु थियो।",
+        "ऐं ज़ुलेखां साणु यूसिफ़, इश्कु लातो धरि ध्यानु"
+      ],
+      "romanLines": [
+        "Punhal Sasuia Priti Pai, Mumal Rano Mast Thiyo",
+        "E Julekhan Saan Yusif, Ishq Lato Dhar Dhyan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहत टेऊँ टोड़ि बंधन, से निसंगु निरिवारु थिया ।",
+        "अनलडहकु मंसूर चयड़ो, हीउ हकीकत जो ज्ञानु"
+      ],
+      "romanLines": [
+        "Kahat Teun Tor Bandhan, Se Nisang Nirivar Thiya",
+        "Anlahak Mansur Chayro, Hiu Hakikat Jo Gyaan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दरिद वारा सुणिजि प्यारा, बिरह वारनि जो बयानु ।",
+      "इश्क में इज़िहारु थिया जे, थो कयां तिनिजो वख्यानु"
+    ],
+    [
+      "बिरह में बैबानु मजिनूं, बुण्ड थी बन में रहियो ।",
+      "लब अन्दरि लैली उचारे, जंहिं भुली वियो ही जहानु"
+    ],
+    [
+      "हीर लड़ थियो चाकु रांझू, त्यायि तख्तहज़ार खे ।",
+      "साहड़ खे सुहिणी संभारे, सिर बहर में कयो अयानु"
+    ],
+    [
+      "पुन्हलु ससुईअ प्रीति पाई, मूमल राणो मस्तु थियो।",
+      "ऐं ज़ुलेखां साणु यूसिफ़, इश्कु लातो धरि ध्यानु"
+    ],
+    [
+      "कहत टेऊँ टोड़ि बंधन, से निसंगु निरिवारु थिया ।",
+      "अनलडहकु मंसूर चयड़ो, हीउ हकीकत जो ज्ञानु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Darid Vara Sunij Pyara, Birah Varan Jo Bayan",
+      "Ishq Mein Izihar Thiya Je, Tho Kayan Tinijo Vakhyan"
+    ],
+    [
+      "Birah Mein Beban Majinun, Bund Thi Ban Mein Rahyo",
+      "Tnab Andar Laili Uchare, Janhin Bhuli Viyo Hi Jahan"
+    ],
+    [
+      "Hir Lai Thiyo Chak Ranjhu, Tyag Takhtahzar Khe",
+      "Sahar Khe Suhini Sambhare, Sir Bahar Mein Kayo Ayan"
+    ],
+    [
+      "Punhal Sasuia Priti Pai, Mumal Rano Mast Thiyo",
+      "E Julekhan Saan Yusif, Ishq Lato Dhar Dhyan"
+    ],
+    [
+      "Kahat Teun Tor Bandhan, Se Nisang Nirivar Thiya",
+      "Anlahak Mansur Chayro, Hiu Hakikat Jo Gyaan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-vihaag",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 112,
+  "bhajanNumber": 112,
+  "pageNumber": 63,
+  "pageLabel": "63",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 63",
+  "updatedAt": "2026-12-21"
+}

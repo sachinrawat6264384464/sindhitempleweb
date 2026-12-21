@@ -28,7 +28,7 @@ type TitleSlugRow = {
  */
 export async function getAutocompleteSuggestions(
   rawQuery: string,
-  options: { limit?: number; categories?: string[] } = {}
+  options: { limit?: number; categories?: string[]; bookId?: string } = {}
 ): Promise<{
   query: string;
   normalizedQuery: string;
@@ -38,13 +38,14 @@ export async function getAutocompleteSuggestions(
   const limit = Math.min(12, Math.max(1, options.limit ?? 8));
   const norm = normalizeLexicalText(rawQuery);
   const cats = (options.categories ?? []).filter(Boolean);
+  const bookId = options.bookId && options.bookId !== "all" ? options.bookId.trim() : null;
 
   if (norm.length < 2) {
     // Return top popular/core categories & titles if requested on focus? Respect configurable min length (2 chars)
     return { query: rawQuery, normalizedQuery: norm, cached: false, suggestions: [] };
   }
 
-  const cacheKey = `ac:${norm}:${limit}:${cats.join(",")}`;
+  const cacheKey = `ac:${norm}:${limit}:${cats.join(",")}:${bookId ?? "all"}`;
   const cached = getCachedValue<AutocompleteSuggestion[]>(cacheKey);
   if (cached) {
     return { query: rawQuery, normalizedQuery: norm, cached: true, suggestions: cached };
@@ -59,6 +60,7 @@ export async function getAutocompleteSuggestions(
        FROM bhajans b
        LEFT JOIN categories c ON c.id = b.category_id
        WHERE ($1::text[] IS NULL OR cardinality($1::text[]) = 0 OR b.category_id = ANY($1::text[]))
+         AND ($4::text IS NULL OR b.book_id = $4)
          AND (
            lower(b.title) LIKE $2 || '%'
            OR lower(b.roman_title) LIKE $2 || '%'
@@ -72,7 +74,7 @@ export async function getAutocompleteSuggestions(
          END,
          b.overall_order ASC
        LIMIT $3`,
-      [cats, norm, Math.min(5, limit)]
+      [cats, norm, Math.min(5, limit), bookId]
     ),
     query<VocabAcRow>(
       `SELECT term, normalized_term, term_type, language, doc_freq, total_freq,

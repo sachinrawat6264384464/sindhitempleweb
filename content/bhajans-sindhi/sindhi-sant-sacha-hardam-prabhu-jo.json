@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-sant-sacha-hardam-prabhu-jo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sant-sacha-hardam-prabhu-jo",
+  "categoryId": "sindhi-raag-basant",
+  "categoryName": "रागु बसन्तु",
+  "romanCategoryName": "Raag Basant",
+  "title": "सन्त सचा हरिदमु प्रभूअ जो",
+  "romanTitle": "Sant Sacha Hardam Prabhu Jo",
+  "firstLine": "सन्त सचा हरिदमु प्रभूअ जो",
+  "heading": "।। रागु बसन्तु भजनु ।। 2 ।। 279 ।।",
+  "tek": [
+    "सन्त सचा हरिदमु प्रभूअ जो,",
+    "सभ खे नामु जपाइनि था"
+  ],
+  "romanTek": [
+    "Sant Sacha Hardam Prabhu Jo,",
+    "Sab Khe Naam Japain Tha"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सच जो से उपदेशु सुणाए, हरिदमु नीतीअ साणु हलाए ।",
+        "धर्म जे राह लगाइनि था ॥"
+      ],
+      "romanLines": [
+        "Sach Jo Se Updesh Sunae, Hardam Nitia Saan Halae",
+        "Dharm Je Rah Lagain Tha"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जज में से उपकारी आहिनि, जीवनि जो निस्तारो चाहिनि।",
+        "भवजलु पारि तराइनि था"
+      ],
+      "romanLines": [
+        "Jag Mein Se Upkari Aahin, Jivan Jo Nistaro Chahin",
+        "Bhavjal Paar Tarain Tha"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ज्ञान सचे जी जोति जणाए, भेद श्रांत्यूं भरम भुलाए ।",
+        "आतम साणु मिलाइनि था"
+      ],
+      "romanLines": [
+        "Gyaan Sache Ji Jot Jaghae, Bhed Bhrantyun Bharam Bhulae",
+        "Aatam Saan Milain Tha"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ तिनितां बलिहारी, घोरियां तनु मनु सिरू सद्वारी।",
+        "जम खां जे त छदाइनि था"
+      ],
+      "romanLines": [
+        "Kahe Teun Tinitan Balihari, Ghoriyan Tan Man Sir Sadvari",
+        "Jam Khaan Je Ta Chhadain Tha"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सन्त सचा हरिदमु प्रभूअ जो,",
+      "सभ खे नामु जपाइनि था"
+    ],
+    [
+      "सच जो से उपदेशु सुणाए, हरिदमु नीतीअ साणु हलाए ।",
+      "धर्म जे राह लगाइनि था ॥"
+    ],
+    [
+      "जज में से उपकारी आहिनि, जीवनि जो निस्तारो चाहिनि।",
+      "भवजलु पारि तराइनि था"
+    ],
+    [
+      "ज्ञान सचे जी जोति जणाए, भेद श्रांत्यूं भरम भुलाए ।",
+      "आतम साणु मिलाइनि था"
+    ],
+    [
+      "कहे टेऊँ तिनितां बलिहारी, घोरियां तनु मनु सिरू सद्वारी।",
+      "जम खां जे त छदाइनि था"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sant Sacha Hardam Prabhu Jo,",
+      "Sab Khe Naam Japain Tha"
+    ],
+    [
+      "Sach Jo Se Updesh Sunae, Hardam Nitia Saan Halae",
+      "Dharm Je Rah Lagain Tha"
+    ],
+    [
+      "Jag Mein Se Upkari Aahin, Jivan Jo Nistaro Chahin",
+      "Bhavjal Paar Tarain Tha"
+    ],
+    [
+      "Gyaan Sache Ji Jot Jaghae, Bhed Bhrantyun Bharam Bhulae",
+      "Aatam Saan Milain Tha"
+    ],
+    [
+      "Kahe Teun Tinitan Balihari, Ghoriyan Tan Man Sir Sadvari",
+      "Jam Khaan Je Ta Chhadain Tha"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-basant",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 279,
+  "bhajanNumber": 279,
+  "pageNumber": 158,
+  "pageLabel": "158",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 158",
+  "updatedAt": "2026-12-21"
+}

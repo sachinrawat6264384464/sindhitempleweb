@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-sant-jagat-mein-sar-kar-tinisan-hardam-pyar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sant-jagat-mein-sar-kar-tinisan-hardam-pyar",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "संत जणत में सारु । करि तिनिसां हरिदमु प्यारू",
+  "romanTitle": "Sant Jagat Mein Sar | Kar Tinisan Hardam Pyar",
+  "firstLine": "संत जणत में सारु । करि तिनिसां हरिदमु प्यारू",
+  "heading": "।। रागु पीलो भजनु ।। 19 ।। 579 ।।",
+  "tek": [
+    "संत जणत में सारु । करि तिनिसां हरिदमु प्यारू"
+  ],
+  "romanTek": [
+    "Sant Jagat Mein Sar | Kar Tinisan Hardam Pyar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संत चंदन सम सीतलु आहिनि, सभ जीवनि जी जलनि बुझाइनि,",
+        "सत् वचननि सां कनि ठारू"
+      ],
+      "romanLines": [
+        "Sant Chandan Sam Sital Aahin, Sab Jivan Ji Jalan Bujhain,",
+        "Sat Vachnan Saan Kan Tharu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संत सरोवर आहिनि निर्मलु, प्रेम भक्ति जो तिनि में आ जलु,",
+        "तूं नाए मैलु निवारि"
+      ],
+      "romanLines": [
+        "Sant Sarovar Adhin Nirmal, Prem Bhakti Jo Tin Mein Aa Jal,",
+        "Tu Nae Mel Nivar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "संत सचा निजु तीर्थ आहिनि, दरस परस सां पाप मिटाइनि,",
+        "तूं तनि में श्रद्धा धारि"
+      ],
+      "romanLines": [
+        "Sant Sacha Nij Tirth Aahin, Daras Paras Saan Paap Mitain,",
+        "Tu Tan Mein Shraddha Dhar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ रही तूं नितु संतनि में, मनु चितु लाए हरि चिन्तन में,",
+        "वढ़ पाए मोक्ष द्वारू"
+      ],
+      "romanLines": [
+        "Teun Rahi Tu Nit Santan Mein, Man Chit Lae Hari Chintan Mein,",
+        "Vadh Paaye Moksh Dvar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संत जणत में सारु । करि तिनिसां हरिदमु प्यारू"
+    ],
+    [
+      "संत चंदन सम सीतलु आहिनि, सभ जीवनि जी जलनि बुझाइनि,",
+      "सत् वचननि सां कनि ठारू"
+    ],
+    [
+      "संत सरोवर आहिनि निर्मलु, प्रेम भक्ति जो तिनि में आ जलु,",
+      "तूं नाए मैलु निवारि"
+    ],
+    [
+      "संत सचा निजु तीर्थ आहिनि, दरस परस सां पाप मिटाइनि,",
+      "तूं तनि में श्रद्धा धारि"
+    ],
+    [
+      "टेऊँ रही तूं नितु संतनि में, मनु चितु लाए हरि चिन्तन में,",
+      "वढ़ पाए मोक्ष द्वारू"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sant Jagat Mein Sar | Kar Tinisan Hardam Pyar"
+    ],
+    [
+      "Sant Chandan Sam Sital Aahin, Sab Jivan Ji Jalan Bujhain,",
+      "Sat Vachnan Saan Kan Tharu"
+    ],
+    [
+      "Sant Sarovar Adhin Nirmal, Prem Bhakti Jo Tin Mein Aa Jal,",
+      "Tu Nae Mel Nivar"
+    ],
+    [
+      "Sant Sacha Nij Tirth Aahin, Daras Paras Saan Paap Mitain,",
+      "Tu Tan Mein Shraddha Dhar"
+    ],
+    [
+      "Teun Rahi Tu Nit Santan Mein, Man Chit Lae Hari Chintan Mein,",
+      "Vadh Paaye Moksh Dvar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 19,
+  "overallOrder": 579,
+  "bhajanNumber": 579,
+  "pageNumber": 319,
+  "pageLabel": "319",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 319",
+  "updatedAt": "2026-12-21"
+}

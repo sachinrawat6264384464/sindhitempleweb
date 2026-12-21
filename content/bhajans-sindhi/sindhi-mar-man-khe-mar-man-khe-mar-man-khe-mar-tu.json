@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-mar-man-khe-mar-man-khe-mar-man-khe-mar-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-mar-man-khe-mar-man-khe-mar-man-khe-mar-tu",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "मारि मन खे मारि मन खे मारि मन खे मारि तूं",
+  "romanTitle": "Mar Man Khe Mar Man Khe Mar Man Khe Mar Tu",
+  "firstLine": "मारि मन खे मारि मन खे मारि मन खे मारि तूं",
+  "heading": "।। रागु पीलो भजनु ।। 13 ।। 573 ।।",
+  "tek": [
+    "मारि मन खे मारि मन खे मारि मन खे मारि तूं"
+  ],
+  "romanTek": [
+    "Mar Man Khe Mar Man Khe Mar Man Khe Mar Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मनु ई तुंहिंजो दुश्मनु आहे, जन्मनि खां त रूलाए ।",
+        "इन्द्रियुनि द्वारा भोग रसनि ऐं, भरिमनि में त भुलाए ॥"
+      ],
+      "romanLines": [
+        "Man Hi Tuhinjo Dushman Aahe, Janman Khaan Ta Rulae",
+        "Indriyun Dvara Bhog Rasan Ain, Bhariman Mein Ta Bhulae"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मन हठयोजी पण्डित तपसी, भोगनि में भरिमाया ।",
+        "कोई गुरमुखु ज्ञानी बचियो, जंहिंते हरि गुर छाया"
+      ],
+      "romanLines": [
+        "Man Hathyogi Pandit Tapsi, Bhogan Mein Bharimaya",
+        "Koi Gurmukh Gyani Bachiyo, Janhinte Hari Gur Chhaya"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मन जो रोकणु आहे और्रो, संतनि साफु सुणायो ।",
+        "मनु हाथीअ खे शब्द कुंढे सां, कंहिं कंहिं आ ठहिरायो"
+      ],
+      "romanLines": [
+        "Man Jo Rokan Aahe Auokho, Santan Saph Sunayo",
+        "Man Hathia Khe Shabd Kundhe Saan, Kahin Kahin Aa Thahirayo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "तांते तूं भी गुर मन्तर जो, हरिदमु थीउ अभ्यासी ।",
+        "कहे टेऊँ मनु दुश्मनु जीते, पाइजि पदु अविनासी"
+      ],
+      "romanLines": [
+        "Tante Tu Bhi Gur Mantar Jo, Hardam Thiu Abhyasi",
+        "Kahe Teun Man Dushman Jite, Paaij Pad Avinasi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मारि मन खे मारि मन खे मारि मन खे मारि तूं"
+    ],
+    [
+      "मनु ई तुंहिंजो दुश्मनु आहे, जन्मनि खां त रूलाए ।",
+      "इन्द्रियुनि द्वारा भोग रसनि ऐं, भरिमनि में त भुलाए ॥"
+    ],
+    [
+      "मन हठयोजी पण्डित तपसी, भोगनि में भरिमाया ।",
+      "कोई गुरमुखु ज्ञानी बचियो, जंहिंते हरि गुर छाया"
+    ],
+    [
+      "मन जो रोकणु आहे और्रो, संतनि साफु सुणायो ।",
+      "मनु हाथीअ खे शब्द कुंढे सां, कंहिं कंहिं आ ठहिरायो"
+    ],
+    [
+      "तांते तूं भी गुर मन्तर जो, हरिदमु थीउ अभ्यासी ।",
+      "कहे टेऊँ मनु दुश्मनु जीते, पाइजि पदु अविनासी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Mar Man Khe Mar Man Khe Mar Man Khe Mar Tu"
+    ],
+    [
+      "Man Hi Tuhinjo Dushman Aahe, Janman Khaan Ta Rulae",
+      "Indriyun Dvara Bhog Rasan Ain, Bhariman Mein Ta Bhulae"
+    ],
+    [
+      "Man Hathyogi Pandit Tapsi, Bhogan Mein Bharimaya",
+      "Koi Gurmukh Gyani Bachiyo, Janhinte Hari Gur Chhaya"
+    ],
+    [
+      "Man Jo Rokan Aahe Auokho, Santan Saph Sunayo",
+      "Man Hathia Khe Shabd Kundhe Saan, Kahin Kahin Aa Thahirayo"
+    ],
+    [
+      "Tante Tu Bhi Gur Mantar Jo, Hardam Thiu Abhyasi",
+      "Kahe Teun Man Dushman Jite, Paaij Pad Avinasi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 13,
+  "overallOrder": 573,
+  "bhajanNumber": 573,
+  "pageNumber": 316,
+  "pageLabel": "316",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 316",
+  "updatedAt": "2026-12-21"
+}

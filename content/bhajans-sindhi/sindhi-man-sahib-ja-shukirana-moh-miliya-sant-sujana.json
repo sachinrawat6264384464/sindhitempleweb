@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-man-sahib-ja-shukirana-moh-miliya-sant-sujana",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-sahib-ja-shukirana-moh-miliya-sant-sujana",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "मन करि का हाणि हुश्यारी",
+  "romanTitle": "Man Sahib Ja Shukirana | Moh Miliya Sant Sujana",
+  "firstLine": "मन करि का हाणि हुश्यारी",
+  "heading": "।। रागु भैरवी भजनु ।। 49 ।। 194 ।।",
+  "tek": [
+    "मन करि का हाणि हुश्यारी।",
+    "हीअ महिल अथी मोचारी"
+  ],
+  "romanTek": [
+    "Man Sahib Ja Shukirana | Moh Miliya Sant Sujana"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मानुषु जन्मु अमोलकु पातुइ, कदुरू तंहींजो कीनकी जातुइ।",
+        "असुलु स्वरूप खे कीन सुन्मातुड, तो व्यर्थ उमिरि जुज़ारी ॥"
+      ],
+      "romanLines": [
+        "Maanushu Sacha Svarup Hari Jo Tahin Mein Bhed Na Koi",
+        "Sant Hari Mein Bhed Rakhan Je Aahin Se Ta Ajana"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सिर ते बीठो कालु पुकारे, हिक दींहु नेठि छदींदुड़ मारे ।",
+        "जमपुर दींदें लेखो सारे, पोड पवन्दड सुधि सारी"
+      ],
+      "romanLines": [
+        "Sahib Mein Thi Sant Samayal Santan Mein Aa Sani",
+        "Hari Santan Jo Sant Hari Ja Samujh Rakhi Dis Siyana"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ लगी सत्युर लारे, नामु जपे वढ़ जनमु सुधारे ।",
+        "लेखो धर्मराय जो वारे, पाइजि पदु सुखकारी"
+      ],
+      "romanLines": [
+        "Kahe Jo Upkar Jagrat Mein Sab Jivan Te Aahe",
+        "Sant Sacha Avtar Vathi Kan Kiroran Jo Kalyana"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "डा"
+      ],
+      "romanLines": [
+        "Daa Ji Kai Sant Mitain Sant Ji Hari Na Mete",
+        "Kahe Teun Santan Ji Mahiman Gain Ved Purana"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मन करि का हाणि हुश्यारी।",
+      "हीअ महिल अथी मोचारी"
+    ],
+    [
+      "मानुषु जन्मु अमोलकु पातुइ, कदुरू तंहींजो कीनकी जातुइ।",
+      "असुलु स्वरूप खे कीन सुन्मातुड, तो व्यर्थ उमिरि जुज़ारी ॥"
+    ],
+    [
+      "सिर ते बीठो कालु पुकारे, हिक दींहु नेठि छदींदुड़ मारे ।",
+      "जमपुर दींदें लेखो सारे, पोड पवन्दड सुधि सारी"
+    ],
+    [
+      "कहे टेऊँ लगी सत्युर लारे, नामु जपे वढ़ जनमु सुधारे ।",
+      "लेखो धर्मराय जो वारे, पाइजि पदु सुखकारी"
+    ],
+    [
+      "डा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Sahib Ja Shukirana | Moh Miliya Sant Sujana"
+    ],
+    [
+      "Maanushu Sacha Svarup Hari Jo Tahin Mein Bhed Na Koi",
+      "Sant Hari Mein Bhed Rakhan Je Aahin Se Ta Ajana"
+    ],
+    [
+      "Sahib Mein Thi Sant Samayal Santan Mein Aa Sani",
+      "Hari Santan Jo Sant Hari Ja Samujh Rakhi Dis Siyana"
+    ],
+    [
+      "Kahe Jo Upkar Jagrat Mein Sab Jivan Te Aahe",
+      "Sant Sacha Avtar Vathi Kan Kiroran Jo Kalyana"
+    ],
+    [
+      "Daa Ji Kai Sant Mitain Sant Ji Hari Na Mete",
+      "Kahe Teun Santan Ji Mahiman Gain Ved Purana"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 49,
+  "overallOrder": 194,
+  "bhajanNumber": 194,
+  "pageNumber": 108,
+  "pageLabel": "108",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 108",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-jo-priti-guran-saan-lae-tho",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jo-priti-guran-saan-lae-tho",
+  "categoryId": "sindhi-raag-zilo",
+  "categoryName": "रागु ज़िलो",
+  "romanCategoryName": "Raag Zilo",
+  "title": "जो प्रीति जुरनि सां लाए थो",
+  "romanTitle": "Jo Priti Guran Saan Lae Tho",
+  "firstLine": "जो प्रीति जुरनि सां लाए थो",
+  "heading": "।। रागु ज़िलो भजनु ।। 2 ।। 266 ।।",
+  "tek": [
+    "जो प्रीति जुरनि सां लाए थो,",
+    "सो सर्व सुखनि खे पाए थो"
+  ],
+  "romanTek": [
+    "Jo Priti Guran Saan Lae Tho,",
+    "So Sarv Sukhan Khe Paaye Tho"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जो गुरूअ अणियां अर्दास करे, गुरू कारिज तंहिंजा रासि करे।",
+        "जो गुर चरननि में वासु करे, सो जम जी चोट न खाए थो"
+      ],
+      "romanLines": [
+        "Jo Guruknj Agriyan Ardas Kare, Guru Karij Tanhtija Ras Kare",
+        "Jo Gur Charnan Mein Vas Kare, So Jam Ji Chot Na Khae Tho"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "गुरू गोबिन्द जे सम जाणे जो, निज आतमु रूपु पछाणे सो।",
+        "मिली मौज तंहींसां माणे सो, ऐं सहिज स्वरूप समाए थो"
+      ],
+      "romanLines": [
+        "Guru Gobind Je Sam Jane Jo, Nij Aatam Roop Pachhane So",
+        "Mili Mauj Tanhinsan Mane So, Ain Sahij Svarup Samae Tho"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जो गुर वचननि वीचारु करे, सो सभई संसा भरम हरे ।",
+        "कहे टेऊँ भवरसिंधु पारि तरे, एं आवागमनु मिटाए थो"
+      ],
+      "romanLines": [
+        "Jo Gur Vachnan Vichar Kare, So Sabhi Sansa Bharam Hare",
+        "Kahe Teun Bhavsindh Paar Tare, Ain Avagman Mitaye Tho"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जन"
+      ],
+      "romanLines": [
+        "Jan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जो प्रीति जुरनि सां लाए थो,",
+      "सो सर्व सुखनि खे पाए थो"
+    ],
+    [
+      "जो गुरूअ अणियां अर्दास करे, गुरू कारिज तंहिंजा रासि करे।",
+      "जो गुर चरननि में वासु करे, सो जम जी चोट न खाए थो"
+    ],
+    [
+      "गुरू गोबिन्द जे सम जाणे जो, निज आतमु रूपु पछाणे सो।",
+      "मिली मौज तंहींसां माणे सो, ऐं सहिज स्वरूप समाए थो"
+    ],
+    [
+      "जो गुर वचननि वीचारु करे, सो सभई संसा भरम हरे ।",
+      "कहे टेऊँ भवरसिंधु पारि तरे, एं आवागमनु मिटाए थो"
+    ],
+    [
+      "जन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jo Priti Guran Saan Lae Tho,",
+      "So Sarv Sukhan Khe Paaye Tho"
+    ],
+    [
+      "Jo Guruknj Agriyan Ardas Kare, Guru Karij Tanhtija Ras Kare",
+      "Jo Gur Charnan Mein Vas Kare, So Jam Ji Chot Na Khae Tho"
+    ],
+    [
+      "Guru Gobind Je Sam Jane Jo, Nij Aatam Roop Pachhane So",
+      "Mili Mauj Tanhinsan Mane So, Ain Sahij Svarup Samae Tho"
+    ],
+    [
+      "Jo Gur Vachnan Vichar Kare, So Sabhi Sansa Bharam Hare",
+      "Kahe Teun Bhavsindh Paar Tare, Ain Avagman Mitaye Tho"
+    ],
+    [
+      "Jan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-zilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 266,
+  "bhajanNumber": 266,
+  "pageNumber": 150,
+  "pageLabel": "150",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 150",
+  "updatedAt": "2026-12-21"
+}

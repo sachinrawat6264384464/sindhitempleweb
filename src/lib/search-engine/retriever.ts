@@ -37,6 +37,9 @@ type SqlRetrievedRow = {
   alternate_spellings: string[] | null;
   display_order: number;
   overall_order: number;
+  page_number: number | null;
+  page_label: string;
+  bhajan_number: number | null;
   full_lyrics_text: string;
   full_roman_lyrics_text: string;
   phonetic_text: string;
@@ -123,6 +126,7 @@ export async function retrieveAndRankBhajans(
          COALESCE((SELECT string_agg(elem, E'\n') FROM jsonb_array_elements_text(b.tek) AS elem), '') AS tek_text,
          COALESCE((SELECT string_agg(elem, E'\n') FROM jsonb_array_elements_text(b.roman_tek) AS elem), '') AS roman_tek_text,
          b.tags, b.alternate_spellings, b.display_order, b.overall_order,
+         b.page_number, COALESCE(b.page_label, '') AS page_label, b.bhajan_number,
          b.full_lyrics_text, b.full_roman_lyrics_text, b.phonetic_text,
          COALESCE(sd.doc_length, 60) AS doc_length,
          0::double precision AS exact_score,
@@ -167,6 +171,9 @@ export async function retrieveAndRankBhajans(
       alternateSpellings: r.alternate_spellings || [],
       displayOrder: r.display_order,
       overallOrder: r.overall_order,
+      pageNumber: r.page_number ?? null,
+      pageLabel: r.page_label || "",
+      bhajanNumber: r.bhajan_number ?? null,
       hasHindi: Boolean(r.full_lyrics_text),
       hasRoman: Boolean(r.full_roman_lyrics_text),
       snippet: r.first_line || r.roman_title || r.title,
@@ -213,25 +220,38 @@ export async function retrieveAndRankBhajans(
     understanding.exactPhrases[0] || (importantTokens.length >= 2 ? effectiveQueryNorm : "");
   const phoneticString = expansion.phoneticVariants.join(" ");
 
-  const CANDIDATE_CAP = 60;
+  const CANDIDATE_CAP = 80;
 
   const rows = await query<SqlRetrievedRow>(
-    `WITH candidate_ids AS (
+    `WITH filtered_bhajans AS (
+       SELECT id, title, roman_title, first_line, search_vector, phonetic_text
+       FROM bhajans
+       WHERE ($8::text[] IS NULL OR cardinality($8::text[]) = 0 OR category_id = ANY($8::text[]))
+         AND ($9::text IS NULL OR book_id = $9)
+         AND ($10::text[] IS NULL OR cardinality($10::text[]) = 0 OR tags && $10::text[])
+         AND (
+           $11::text = 'all'
+           OR ($11::text = 'hindi' AND full_lyrics_text <> '')
+           OR ($11::text = 'roman' AND full_roman_lyrics_text <> '')
+           OR ($11::text = 'both' AND full_lyrics_text <> '' AND full_roman_lyrics_text <> '')
+         )
+     ),
+     candidate_ids AS (
        -- Stage A/C: GIN Full-Text OR / Phrase / Prefix / Synonym matches
-       SELECT id FROM bhajans
+       SELECT id FROM filtered_bhajans
        WHERE ($4::text <> '' AND search_vector @@ to_tsquery('simple', $4))
           OR ($5::text <> '' AND search_vector @@ to_tsquery('simple', $5))
           OR ($6::text <> '' AND search_vector @@ to_tsquery('simple', $6))
           OR ($2::text <> '' AND search_vector @@ phraseto_tsquery('simple', $2))
        UNION
        -- Stage E1: Fast GIN trigram title / roman_title / first_line matches
-       SELECT id FROM bhajans
+       SELECT id FROM filtered_bhajans
        WHERE title % $1 OR roman_title % $1 OR first_line % $1
        UNION
        -- Stage E2: Fast phonetic trigram fallback on bounded phonetic key
-       SELECT id FROM bhajans
+       SELECT id FROM filtered_bhajans
        WHERE ($7::text <> '' AND char_length($7) >= 4 AND phonetic_text %> $7)
-       LIMIT 75
+       LIMIT 140
      ),
      scored AS (
        SELECT
@@ -242,6 +262,7 @@ export async function retrieveAndRankBhajans(
          ''::text AS tek_text,
          ''::text AS roman_tek_text,
          b.tags, b.alternate_spellings, b.display_order, b.overall_order,
+         b.page_number, COALESCE(b.page_label, '') AS page_label, b.bhajan_number,
          left(b.full_lyrics_text, 600) AS full_lyrics_text,
          left(b.full_roman_lyrics_text, 600) AS full_roman_lyrics_text,
          ''::text AS phonetic_text,
@@ -476,6 +497,9 @@ export async function retrieveAndRankBhajans(
       alternateSpellings: r.alternate_spellings || [],
       displayOrder: r.display_order,
       overallOrder: r.overall_order,
+      pageNumber: r.page_number ?? null,
+      pageLabel: r.page_label || "",
+      bhajanNumber: r.bhajan_number ?? null,
       hasHindi: Boolean(r.full_lyrics_text),
       hasRoman: Boolean(r.full_roman_lyrics_text),
       snippet: snippetText || r.first_line || r.roman_title || r.title,

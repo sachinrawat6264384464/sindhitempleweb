@@ -1,0 +1,145 @@
+{
+  "id": "sindhi-premi-santan-khaan-sikh-gyaan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-premi-santan-khaan-sikh-gyaan",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "प्रेमी संतनि खां सिखु ज्ञानु",
+  "romanTitle": "Premi Santan Khaan Sikh Gyaan",
+  "firstLine": "प्रेमी संतनि खां सिखु ज्ञानु",
+  "heading": "।। रागु तिलंगु भजनु ।। 68 ।। 349 ।।",
+  "tek": [
+    "प्रेमी संतनि खां सिखु ज्ञानु ।",
+    "ज्ञानु सिखी सभु सन्तनि खां तूं, पाइजि सुखु कल्यानु"
+  ],
+  "romanTek": [
+    "Premi Santan Khaan Sikh Gyaan",
+    "Gyaan Sikhi Sab Santan Khaan Tu, Paaij Sukh Kalyan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ज्ञान बिना सभु जोग अजाया, ज्ञान बिना सभु भोग अजाया।",
+        "जोग़ भोग जे सफलु करण लड़, ज्ञान खे करि अगिवानु"
+      ],
+      "romanLines": [
+        "Gyaan Bina Sab Jog Ajaya, Gyaan Bina Sab Bhog Ajaya",
+        "Jog Bhog Je Saphal Karan Lai, Gyaan Khe Kar Agivan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ज्ञान बिना आ त्यागु न सफलो, ज्ञान बिना आ रारु न सफलो,",
+        "त्याय राय जे सफल करण लड़, ज्ञानु अथी प्रधानु"
+      ],
+      "romanLines": [
+        "Gyaan Bina Aa Tyag Na Saphlo, Gyaan Bina Aa Raag Na Saphlo,",
+        "Tyag Raag Je Saphal Karan Lai, Gyaan Athi Pradhan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जननी",
+        "ज्ञान बिना को करमु न पूरो, ज्ञान बिना को धरमु न पूरो ।",
+        "करम धरम जे सफल करण लड़, ज्ञानु अथी बलिवानु"
+      ],
+      "romanLines": [
+        "Janni Bina Ko Karam Na Puro, Gyaan Bina Ko Dharam Na Puro",
+        "Kram Dharam Je Saphal Karan Lai, Gyaan Athi Balivan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "ज्ञान बिना आ जमणु अक्यारथु, ज्ञान बिना आ मरणु अक्यारथु।",
+        "जमण मरण जे सफल करण लड़, ज्ञान जो करि सन्मानु"
+      ],
+      "romanLines": [
+        "Gyaan Bina Aa Jaman Akyarath, Gyaan Bina Aa Maran Akyarath",
+        "Juman Maran Je Saphal Karan Lai, Gyaan Jo Kar Sanman"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जंहिं वस्तूअ जो ज्ञानु न जंहिंखे, कहे टेऊँ सुखु मिले न तंहिंखे।",
+        "सभ वस्तुनि मां सुखु त वठण लड़, ज्ञानु उत्तमु पहिचानु"
+      ],
+      "romanLines": [
+        "Janhin Vastua Jo Gyaan Na Jahikhe, Kahe Teun Sukh Mile Na Tanhinkhe",
+        "Sab Vastun Maan Sukh Ta Vathan Lai, Gyaan Uttam Pahichan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रेमी संतनि खां सिखु ज्ञानु ।",
+      "ज्ञानु सिखी सभु सन्तनि खां तूं, पाइजि सुखु कल्यानु"
+    ],
+    [
+      "ज्ञान बिना सभु जोग अजाया, ज्ञान बिना सभु भोग अजाया।",
+      "जोग़ भोग जे सफलु करण लड़, ज्ञान खे करि अगिवानु"
+    ],
+    [
+      "ज्ञान बिना आ त्यागु न सफलो, ज्ञान बिना आ रारु न सफलो,",
+      "त्याय राय जे सफल करण लड़, ज्ञानु अथी प्रधानु"
+    ],
+    [
+      "जननी",
+      "ज्ञान बिना को करमु न पूरो, ज्ञान बिना को धरमु न पूरो ।",
+      "करम धरम जे सफल करण लड़, ज्ञानु अथी बलिवानु"
+    ],
+    [
+      "ज्ञान बिना आ जमणु अक्यारथु, ज्ञान बिना आ मरणु अक्यारथु।",
+      "जमण मरण जे सफल करण लड़, ज्ञान जो करि सन्मानु"
+    ],
+    [
+      "जंहिं वस्तूअ जो ज्ञानु न जंहिंखे, कहे टेऊँ सुखु मिले न तंहिंखे।",
+      "सभ वस्तुनि मां सुखु त वठण लड़, ज्ञानु उत्तमु पहिचानु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Premi Santan Khaan Sikh Gyaan",
+      "Gyaan Sikhi Sab Santan Khaan Tu, Paaij Sukh Kalyan"
+    ],
+    [
+      "Gyaan Bina Sab Jog Ajaya, Gyaan Bina Sab Bhog Ajaya",
+      "Jog Bhog Je Saphal Karan Lai, Gyaan Khe Kar Agivan"
+    ],
+    [
+      "Gyaan Bina Aa Tyag Na Saphlo, Gyaan Bina Aa Raag Na Saphlo,",
+      "Tyag Raag Je Saphal Karan Lai, Gyaan Athi Pradhan"
+    ],
+    [
+      "Janni Bina Ko Karam Na Puro, Gyaan Bina Ko Dharam Na Puro",
+      "Kram Dharam Je Saphal Karan Lai, Gyaan Athi Balivan"
+    ],
+    [
+      "Gyaan Bina Aa Jaman Akyarath, Gyaan Bina Aa Maran Akyarath",
+      "Juman Maran Je Saphal Karan Lai, Gyaan Jo Kar Sanman"
+    ],
+    [
+      "Janhin Vastua Jo Gyaan Na Jahikhe, Kahe Teun Sukh Mile Na Tanhinkhe",
+      "Sab Vastun Maan Sukh Ta Vathan Lai, Gyaan Uttam Pahichan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 68,
+  "overallOrder": 349,
+  "bhajanNumber": 349,
+  "pageNumber": 194,
+  "pageLabel": "194",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 194",
+  "updatedAt": "2026-12-21"
+}

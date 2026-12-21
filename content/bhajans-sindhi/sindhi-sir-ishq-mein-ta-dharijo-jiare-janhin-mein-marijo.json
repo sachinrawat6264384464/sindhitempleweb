@@ -1,0 +1,126 @@
+{
+  "id": "sindhi-sir-ishq-mein-ta-dharijo-jiare-janhin-mein-marijo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sir-ishq-mein-ta-dharijo-jiare-janhin-mein-marijo",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "सिरु इश्क में त धरिजो, जीअरे जंहीं में मरिजो",
+  "romanTitle": "Sir Ishq Mein Ta Dharijo, Jiare Janhin Mein Marijo",
+  "firstLine": "सिरु इश्क में त धरिजो, जीअरे जंहीं में मरिजो",
+  "heading": "।। रागु तिलंगु भजनु ।। 5 ।। 286 ।।",
+  "tek": [
+    "सिरु इश्क में त धरिजो, जीअरे जंहीं में मरिजो ।",
+    "लाए प्रीति पुर्बिती, पुठिते न पेरु वरिजो"
+  ],
+  "romanTek": [
+    "Sir Ishq Mein Ta Dharijo, Jiare Janhin Mein Marijo",
+    "Lae Priti Pukhiti, Puthite Na Per Varijo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ही इश्कु निपटू नांगो, सिर जो छदाए सांगो ।",
+        "पाए गिला जो घांघो, तंहिं इश्क खां न दरिजो"
+      ],
+      "romanLines": [
+        "Hi Ishq Nipat Nango, Sir Jo Chhadae Sango",
+        "Paaye Gila Jo Ghangho, Tahin Ishq Khaan Na Darijo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "डक",
+        "हिन इश्क जूं जे पटियूं, प्रेमिनि पढ़ी से दिठियूं ।",
+        "फाड़े त कर्म चिठियूं, दे वासु अमर घर जो"
+      ],
+      "romanLines": [
+        "Dak Ishq Ju Je Patiyu, Premin Parhi Se Dithiyu",
+        "Phare Ta Karm Chithiyun, De Vas Amar Ghar Jo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ही इश्कु अजबु वस्ती, जिति नांहिं हुअणु हस्ती ।",
+        "चाढ़े सु मौज मस्ती, महिमा तंहींजी करिजो"
+      ],
+      "romanLines": [
+        "Hi Ishq Ajab Vasti, Jit Nanhin Huan Hasti",
+        "Charhe Sa Mauj Masti, Mahima Tanhinji Karijo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "ही इश्कु आहि अन्दर में, टेऊँ न रुलु टकर में ।",
+        "करि जल््दु मन मन्दर में, दर्शनु तंहींजे दर जो"
+      ],
+      "romanLines": [
+        "Hi Ishq Aahi Andar Mein, Teun Na Rul Takar Mein",
+        "Kar Jald Man Mandar Mein, Darshan Tanhinje Dar Jo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सिरु इश्क में त धरिजो, जीअरे जंहीं में मरिजो ।",
+      "लाए प्रीति पुर्बिती, पुठिते न पेरु वरिजो"
+    ],
+    [
+      "ही इश्कु निपटू नांगो, सिर जो छदाए सांगो ।",
+      "पाए गिला जो घांघो, तंहिं इश्क खां न दरिजो"
+    ],
+    [
+      "डक",
+      "हिन इश्क जूं जे पटियूं, प्रेमिनि पढ़ी से दिठियूं ।",
+      "फाड़े त कर्म चिठियूं, दे वासु अमर घर जो"
+    ],
+    [
+      "ही इश्कु अजबु वस्ती, जिति नांहिं हुअणु हस्ती ।",
+      "चाढ़े सु मौज मस्ती, महिमा तंहींजी करिजो"
+    ],
+    [
+      "ही इश्कु आहि अन्दर में, टेऊँ न रुलु टकर में ।",
+      "करि जल््दु मन मन्दर में, दर्शनु तंहींजे दर जो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sir Ishq Mein Ta Dharijo, Jiare Janhin Mein Marijo",
+      "Lae Priti Pukhiti, Puthite Na Per Varijo"
+    ],
+    [
+      "Hi Ishq Nipat Nango, Sir Jo Chhadae Sango",
+      "Paaye Gila Jo Ghangho, Tahin Ishq Khaan Na Darijo"
+    ],
+    [
+      "Dak Ishq Ju Je Patiyu, Premin Parhi Se Dithiyu",
+      "Phare Ta Karm Chithiyun, De Vas Amar Ghar Jo"
+    ],
+    [
+      "Hi Ishq Ajab Vasti, Jit Nanhin Huan Hasti",
+      "Charhe Sa Mauj Masti, Mahima Tanhinji Karijo"
+    ],
+    [
+      "Hi Ishq Aahi Andar Mein, Teun Na Rul Takar Mein",
+      "Kar Jald Man Mandar Mein, Darshan Tanhinje Dar Jo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 286,
+  "bhajanNumber": 286,
+  "pageNumber": 161,
+  "pageLabel": "161",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 161",
+  "updatedAt": "2026-12-21"
+}

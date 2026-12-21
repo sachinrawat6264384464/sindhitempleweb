@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-dadha-kaya-tham-doh-prabhu-mahir-kare-de-maphi-munkhe",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dadha-kaya-tham-doh-prabhu-mahir-kare-de-maphi-munkhe",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "दाढा कया थमि दोह प्रभू, महिर करे दे माफी मूंखे",
+  "romanTitle": "Dadha Kaya Tham Doh Prabhu, Mahir Kare De Maphi Munkhe",
+  "firstLine": "दाढा कया थमि दोह प्रभू, महिर करे दे माफी मूंखे",
+  "heading": "।। रागु जोगु भजनु ।। 54 ।। 659 ।।",
+  "tek": [
+    "दाढा कया थमि दोह प्रभू, महिर करे दे माफी मूंखे"
+  ],
+  "romanTek": [
+    "Dadha Kaya Tham Doh Prabhu, Mahir Kare De Maphi Munkhe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दोह कंदे मां दींह गुज़ारियमि, रीझी रसनि में रातियू घारियमि।",
+        "मन खे मोहियो मोह प्रभू"
+      ],
+      "romanLines": [
+        "Doh Kande Maan Dinhan Guzariyam, Rijhi Rasan Mein Ratiyu Ghariyam",
+        "Man Khe Mohiyo Moh Prabhu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कूड़ कपट छल कयमि हज़ारें, पाप पेट लाइ कयमि अपारें ।",
+        "जनमु वियो मंझि डोह प्रभू"
+      ],
+      "romanLines": [
+        "Kur Kapat Chhal Kayam Hazar, Paap Pet Laai Kayam Apar",
+        "Janam Viyo Manjh Doh Prabhu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जहिड़ो तहिड़ो आहियां तुंहिंजो, कहे टेऊँ बियो नाहे मुंहिंजो।",
+        "तथां तुंहींजे तोह प्रभू"
+      ],
+      "romanLines": [
+        "Jahiro Tahiro Aahiyan Tuhinjo, Kahe Teun Biyo Naahe Muhinjo",
+        "Tagan Tunhinje Toh Prabhu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दाढा कया थमि दोह प्रभू, महिर करे दे माफी मूंखे"
+    ],
+    [
+      "दोह कंदे मां दींह गुज़ारियमि, रीझी रसनि में रातियू घारियमि।",
+      "मन खे मोहियो मोह प्रभू"
+    ],
+    [
+      "कूड़ कपट छल कयमि हज़ारें, पाप पेट लाइ कयमि अपारें ।",
+      "जनमु वियो मंझि डोह प्रभू"
+    ],
+    [
+      "जहिड़ो तहिड़ो आहियां तुंहिंजो, कहे टेऊँ बियो नाहे मुंहिंजो।",
+      "तथां तुंहींजे तोह प्रभू"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dadha Kaya Tham Doh Prabhu, Mahir Kare De Maphi Munkhe"
+    ],
+    [
+      "Doh Kande Maan Dinhan Guzariyam, Rijhi Rasan Mein Ratiyu Ghariyam",
+      "Man Khe Mohiyo Moh Prabhu"
+    ],
+    [
+      "Kur Kapat Chhal Kayam Hazar, Paap Pet Laai Kayam Apar",
+      "Janam Viyo Manjh Doh Prabhu"
+    ],
+    [
+      "Jahiro Tahiro Aahiyan Tuhinjo, Kahe Teun Biyo Naahe Muhinjo",
+      "Tagan Tunhinje Toh Prabhu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 54,
+  "overallOrder": 659,
+  "bhajanNumber": 659,
+  "pageNumber": 365,
+  "pageLabel": "365",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 365",
+  "updatedAt": "2026-12-21"
+}

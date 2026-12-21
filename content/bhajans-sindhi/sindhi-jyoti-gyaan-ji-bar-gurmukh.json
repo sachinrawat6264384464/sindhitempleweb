@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-jyoti-gyaan-ji-bar-gurmukh",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jyoti-gyaan-ji-bar-gurmukh",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "ज्योति ज्ञान जी बारि, गुरमुख",
+  "romanTitle": "Jyoti Gyaan Ji Bar, Gurmukh",
+  "firstLine": "ज्योति ज्ञान जी बारि, गुरमुख",
+  "heading": "।। रागु जोगु भजनु ।। 41 ।। 646 ।।",
+  "tek": [
+    "ज्योति ज्ञान जी बारि, गुरमुख,",
+    "हरिदमु पंहिंजे मन मन्दिर में"
+  ],
+  "romanTek": [
+    "Jyoti Gyaan Ji Bar, Gurmukh,",
+    "Hardam Pahinje Man Mandir Mein"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दीओ प्रेम सचे जो करि तूं, तंहिंमें तेलु तलब जो भरि तूं।",
+        "वटि विवेक जी धारि"
+      ],
+      "romanLines": [
+        "Dio Prem Sache Jo Kar Tu, Tanhimmen Tel Talab Jo Bhar Tu",
+        "Vat Vivek Ji Dhar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "गुर शिक्षा जी तीली लाए, अनभै जी तूं ज्योति जाए ।",
+        "भ्रम अंधेरो टारि"
+      ],
+      "romanLines": [
+        "Gur Shiksha Ji Tili Lae, Anbhe Ji Tu Jyoti Jagae",
+        "Bhram Andhero Tar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "वस्तु अमोलक हासुलु थींदइ, चोर विकार न वेझो ईदइ।",
+        "निरंभे थी त गुज़ारि"
+      ],
+      "romanLines": [
+        "Vastu Amolak Hasul Thindai, Chor Vikar Na Vejho Idi",
+        "Nirbhai Thi Ta Guzar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ लगी तूं गुर जे लारे, ज्योति ज्ञान जी बढ़ तूं बारे ।",
+        "पाइजि पदु निर्धारू"
+      ],
+      "romanLines": [
+        "Teun Lagi Tu Gur Je Lare, Jyoti Gyaan Ji Vadh Tu Bare",
+        "Paaij Pad Nirdhar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "ज्योति ज्ञान जी बारि, गुरमुख,",
+      "हरिदमु पंहिंजे मन मन्दिर में"
+    ],
+    [
+      "दीओ प्रेम सचे जो करि तूं, तंहिंमें तेलु तलब जो भरि तूं।",
+      "वटि विवेक जी धारि"
+    ],
+    [
+      "गुर शिक्षा जी तीली लाए, अनभै जी तूं ज्योति जाए ।",
+      "भ्रम अंधेरो टारि"
+    ],
+    [
+      "वस्तु अमोलक हासुलु थींदइ, चोर विकार न वेझो ईदइ।",
+      "निरंभे थी त गुज़ारि"
+    ],
+    [
+      "टेऊँ लगी तूं गुर जे लारे, ज्योति ज्ञान जी बढ़ तूं बारे ।",
+      "पाइजि पदु निर्धारू"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jyoti Gyaan Ji Bar, Gurmukh,",
+      "Hardam Pahinje Man Mandir Mein"
+    ],
+    [
+      "Dio Prem Sache Jo Kar Tu, Tanhimmen Tel Talab Jo Bhar Tu",
+      "Vat Vivek Ji Dhar"
+    ],
+    [
+      "Gur Shiksha Ji Tili Lae, Anbhe Ji Tu Jyoti Jagae",
+      "Bhram Andhero Tar"
+    ],
+    [
+      "Vastu Amolak Hasul Thindai, Chor Vikar Na Vejho Idi",
+      "Nirbhai Thi Ta Guzar"
+    ],
+    [
+      "Teun Lagi Tu Gur Je Lare, Jyoti Gyaan Ji Vadh Tu Bare",
+      "Paaij Pad Nirdhar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 41,
+  "overallOrder": 646,
+  "bhajanNumber": 646,
+  "pageNumber": 358,
+  "pageLabel": "358",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 358",
+  "updatedAt": "2026-12-21"
+}

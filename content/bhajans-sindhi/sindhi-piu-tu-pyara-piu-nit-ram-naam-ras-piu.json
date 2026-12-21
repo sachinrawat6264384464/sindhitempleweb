@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-piu-tu-pyara-piu-nit-ram-naam-ras-piu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-piu-tu-pyara-piu-nit-ram-naam-ras-piu",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "पीउ तूं प्यारा पीउ, नितु राम नाम रसु पीउ",
+  "romanTitle": "Piu Tu Pyara Piu, Nit Ram Naam Ras Piu",
+  "firstLine": "पीउ तूं प्यारा पीउ, नितु राम नाम रसु पीउ",
+  "heading": "।। रागु पीलो भजनु ।। 16 ।। 576 ।।",
+  "tek": [
+    "पीउ तूं प्यारा पीउ, नितु राम नाम रसु पीउ"
+  ],
+  "romanTek": [
+    "Piu Tu Pyara Piu, Nit Ram Naam Ras Piu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दुनिया चारि दिहाड़ा चुटिको, आहि ख्याल जो खाली खुटिको।",
+        "तूं तंहिंते मस्तु न थीउ"
+      ],
+      "romanLines": [
+        "Duniya Char Dihara Chutiko, Aahi Khyal Jo Khali Khutiko",
+        "Tu Tanhatite Mast Na Thiu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कूड़ कपटु तूं करि ना कदहीं, मोह ममत में मरू ना कहीं ।",
+        "सभु त्याग सुखियो थीउ"
+      ],
+      "romanLines": [
+        "Kur Kapat Tu Kar Na Kadhin, Moh Mamat Mein Mar Na Kahin",
+        "Sab Tyage Sukhiyo Thiu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "काया माया तुंहिंजी नाहे, जोभन जो छदि बांवरू लाहे ।",
+        "तूं कीन जलाइजि जीउ"
+      ],
+      "romanLines": [
+        "Kaya Maya Tunhiji Naahe, Jobhan Jo Chhad Banvar Laahe",
+        "Tu Kin Jalaij Jiu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जे चांहीं मुक्ती, वठी गुरूअ खां पूरी युक्ती ।",
+        "कढ़ संसे जो तूं सीउ"
+      ],
+      "romanLines": [
+        "Kahe Teun Je Chanhin Mukti, Vathi Gurua Khaan Puri Yukti",
+        "Kadh Sanse Jo Tu Siu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पीउ तूं प्यारा पीउ, नितु राम नाम रसु पीउ"
+    ],
+    [
+      "दुनिया चारि दिहाड़ा चुटिको, आहि ख्याल जो खाली खुटिको।",
+      "तूं तंहिंते मस्तु न थीउ"
+    ],
+    [
+      "कूड़ कपटु तूं करि ना कदहीं, मोह ममत में मरू ना कहीं ।",
+      "सभु त्याग सुखियो थीउ"
+    ],
+    [
+      "काया माया तुंहिंजी नाहे, जोभन जो छदि बांवरू लाहे ।",
+      "तूं कीन जलाइजि जीउ"
+    ],
+    [
+      "कहे टेऊँ जे चांहीं मुक्ती, वठी गुरूअ खां पूरी युक्ती ।",
+      "कढ़ संसे जो तूं सीउ"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Piu Tu Pyara Piu, Nit Ram Naam Ras Piu"
+    ],
+    [
+      "Duniya Char Dihara Chutiko, Aahi Khyal Jo Khali Khutiko",
+      "Tu Tanhatite Mast Na Thiu"
+    ],
+    [
+      "Kur Kapat Tu Kar Na Kadhin, Moh Mamat Mein Mar Na Kahin",
+      "Sab Tyage Sukhiyo Thiu"
+    ],
+    [
+      "Kaya Maya Tunhiji Naahe, Jobhan Jo Chhad Banvar Laahe",
+      "Tu Kin Jalaij Jiu"
+    ],
+    [
+      "Kahe Teun Je Chanhin Mukti, Vathi Gurua Khaan Puri Yukti",
+      "Kadh Sanse Jo Tu Siu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 16,
+  "overallOrder": 576,
+  "bhajanNumber": 576,
+  "pageNumber": 317,
+  "pageLabel": "317",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 317",
+  "updatedAt": "2026-12-21"
+}

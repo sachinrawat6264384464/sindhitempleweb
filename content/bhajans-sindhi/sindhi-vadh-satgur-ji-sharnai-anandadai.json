@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-vadh-satgur-ji-sharnai-anandadai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-vadh-satgur-ji-sharnai-anandadai",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "वढ़ सत्गुर जी शरणाई, आनन्ददाई",
+  "romanTitle": "Vadh Satgur Ji Sharnai, Anandadai",
+  "firstLine": "वढ़ सत्गुर जी शरणाई, आनन्ददाई",
+  "heading": "।। रागु पहाड़ी भजनु ।। 33 ।। 478 ।।",
+  "tek": [
+    "वढ़ सत्गुर जी शरणाई, आनन्ददाई"
+  ],
+  "romanTek": [
+    "Vadh Satgur Ji Sharnai, Anandadai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गुर शरणीअ में आनन्दु आहे, चितु गुर चरने रखु तूं ठाहे,",
+        "थे लोक परलोक सहाई"
+      ],
+      "romanLines": [
+        "Gur Sharni A Mein Anand Aahe, Chit Gur Charne Rakh Tu Thahe,",
+        "The Lok Parlok Sahai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "गुर शरणीअ में जेके आया, मोहि सघे ना तिनिखे माया,",
+        "तूं रहु गुर शरनि सदाई"
+      ],
+      "romanLines": [
+        "Gur Sharnia Mein Jeke Aya, Moh Saghe Na Tinikhe Maya,",
+        "Tu Rah Gur Sharan Sadai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "परम पवीत्र सत्गुर दावन, करे पतित खे जा थी पावन,",
+        "कटे जन्म मरण दुखु भाई"
+      ],
+      "romanLines": [
+        "Param Pavitr Satgur Davan, Kare Patit Khe Ja Thi Pavan,",
+        "Kate Janm Maran Dukh Bhai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ तूं करि ना पासो, गुर शरिणीअ में करि नितु वासो,",
+        "करि मानुष देहि सजाई"
+      ],
+      "romanLines": [
+        "Kahe Teun Tu Kar Na Paso, Gur Sharinia Mein Kar Nit Vaso,",
+        "Kar Manush Deh Sajai"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "जन"
+      ],
+      "romanLines": [
+        "Jan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "वढ़ सत्गुर जी शरणाई, आनन्ददाई"
+    ],
+    [
+      "गुर शरणीअ में आनन्दु आहे, चितु गुर चरने रखु तूं ठाहे,",
+      "थे लोक परलोक सहाई"
+    ],
+    [
+      "गुर शरणीअ में जेके आया, मोहि सघे ना तिनिखे माया,",
+      "तूं रहु गुर शरनि सदाई"
+    ],
+    [
+      "परम पवीत्र सत्गुर दावन, करे पतित खे जा थी पावन,",
+      "कटे जन्म मरण दुखु भाई"
+    ],
+    [
+      "कहे टेऊँ तूं करि ना पासो, गुर शरिणीअ में करि नितु वासो,",
+      "करि मानुष देहि सजाई"
+    ],
+    [
+      "जन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Vadh Satgur Ji Sharnai, Anandadai"
+    ],
+    [
+      "Gur Sharni A Mein Anand Aahe, Chit Gur Charne Rakh Tu Thahe,",
+      "The Lok Parlok Sahai"
+    ],
+    [
+      "Gur Sharnia Mein Jeke Aya, Moh Saghe Na Tinikhe Maya,",
+      "Tu Rah Gur Sharan Sadai"
+    ],
+    [
+      "Param Pavitr Satgur Davan, Kare Patit Khe Ja Thi Pavan,",
+      "Kate Janm Maran Dukh Bhai"
+    ],
+    [
+      "Kahe Teun Tu Kar Na Paso, Gur Sharinia Mein Kar Nit Vaso,",
+      "Kar Manush Deh Sajai"
+    ],
+    [
+      "Jan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 33,
+  "overallOrder": 478,
+  "bhajanNumber": 478,
+  "pageNumber": 264,
+  "pageLabel": "264",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 264",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-satgur-de-mahir-kare-tu-bhaktia-jo-dan-munkhe",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satgur-de-mahir-kare-tu-bhaktia-jo-dan-munkhe",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "सत्गुर दे महिर करे तूं, भक्तीअ जो दानु मूंखे",
+  "romanTitle": "Satgur De Mahir Kare Tu, Bhaktia Jo Dan Munkhe",
+  "firstLine": "सत्गुर दे महिर करे तूं, भक्तीअ जो दानु मूंखे",
+  "heading": "।। रागु पीलो भजनु ।। 5 ।। 565 ।।",
+  "tek": [
+    "सत्गुर दे महिर करे तूं, भक्तीअ जो दानु मूंखे"
+  ],
+  "romanTek": [
+    "Satgur De Mahir Kare Tu, Bhaktia Jo Dan Munkhe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अन्दर में जापु जपायो, तन मन जी मैल मिटायो।",
+        "सरस्वतीअ में करायो, हरदमु इस्नानु मूंखे"
+      ],
+      "romanLines": [
+        "Andar Mein Jap Japayo, Tan Man Ji Mail Mitayo",
+        "Sarasvatia Mein Karayo, Hardam Isnan Munkhe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "चित्त संदी चंचलिताई, रोज़ु सताए साई ।",
+        "मन जे मारण लड़ दे, चरिननि जो ध्यानु मूंखे"
+      ],
+      "romanLines": [
+        "Chitt Sandi Chachlitai, Roj Satae Sanin",
+        "Man Je Maran Lai De, Charinan Jo Dhyan Munkhe"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "भरिमनि जा भूत भारी, दुख था दियनि दिहाड़ी।",
+        "भरिमनि जे भनण लड़ दे, आतम विज्ञानु मूंखे"
+      ],
+      "romanLines": [
+        "Bhariman Ja Bhut Bhari, Dukh Tha Diyan Dihari",
+        "Bhariman Je Bhanjnan Lai De, Aatam Vigyan Mukhe"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ मां आहियां स्वाली, छदियो न मूंखे खाली ।",
+        "सची गुर शक्ती देई, कयो बलिवानु मूंखे"
+      ],
+      "romanLines": [
+        "Teun Maan Ahiyan Svali, Chhadiyo Na Munkhe Khali",
+        "Sachi Gur Shakti Dei, Kayo Balivan Munkhe"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्गुर दे महिर करे तूं, भक्तीअ जो दानु मूंखे"
+    ],
+    [
+      "अन्दर में जापु जपायो, तन मन जी मैल मिटायो।",
+      "सरस्वतीअ में करायो, हरदमु इस्नानु मूंखे"
+    ],
+    [
+      "चित्त संदी चंचलिताई, रोज़ु सताए साई ।",
+      "मन जे मारण लड़ दे, चरिननि जो ध्यानु मूंखे"
+    ],
+    [
+      "भरिमनि जा भूत भारी, दुख था दियनि दिहाड़ी।",
+      "भरिमनि जे भनण लड़ दे, आतम विज्ञानु मूंखे"
+    ],
+    [
+      "टेऊँ मां आहियां स्वाली, छदियो न मूंखे खाली ।",
+      "सची गुर शक्ती देई, कयो बलिवानु मूंखे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satgur De Mahir Kare Tu, Bhaktia Jo Dan Munkhe"
+    ],
+    [
+      "Andar Mein Jap Japayo, Tan Man Ji Mail Mitayo",
+      "Sarasvatia Mein Karayo, Hardam Isnan Munkhe"
+    ],
+    [
+      "Chitt Sandi Chachlitai, Roj Satae Sanin",
+      "Man Je Maran Lai De, Charinan Jo Dhyan Munkhe"
+    ],
+    [
+      "Bhariman Ja Bhut Bhari, Dukh Tha Diyan Dihari",
+      "Bhariman Je Bhanjnan Lai De, Aatam Vigyan Mukhe"
+    ],
+    [
+      "Teun Maan Ahiyan Svali, Chhadiyo Na Munkhe Khali",
+      "Sachi Gur Shakti Dei, Kayo Balivan Munkhe"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 565,
+  "bhajanNumber": 565,
+  "pageNumber": 312,
+  "pageLabel": "312",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 312",
+  "updatedAt": "2026-12-21"
+}

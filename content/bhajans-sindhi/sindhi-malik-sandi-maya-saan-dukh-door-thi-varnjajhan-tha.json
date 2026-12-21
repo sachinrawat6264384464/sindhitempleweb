@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-malik-sandi-maya-saan-dukh-door-thi-varnjajhan-tha",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-malik-sandi-maya-saan-dukh-door-thi-varnjajhan-tha",
+  "categoryId": "sindhi-raag-maanjh",
+  "categoryName": "रागु मांझु",
+  "romanCategoryName": "Raag Maanjh",
+  "title": "मालिक संदी मया सां, दुख दूर थी वञ्ननि था",
+  "romanTitle": "Malik Sandi Maya Saan, Dukh Door Thi Varnjajhan Tha",
+  "firstLine": "मालिक संदी मया सां, दुख दूर थी वञ्ननि था",
+  "heading": "।। रागु मांझु भजनु ।। 6 ।। 604 ।।",
+  "tek": [
+    "मालिक संदी मया सां, दुख दूर थी वञ्ननि था ।",
+    "दातार जे दया सां, दुख दूर थी वब्ननि था"
+  ],
+  "romanTek": [
+    "Malik Sandi Maya Saan, Dukh Door Thi Varnjajhan Tha",
+    "Datar Je Daya Saan, Dukh Door Thi Van Tha"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "आदो अचनि कदर्हि जे, परिबत पहाड़ भारी ।",
+        "रेते समानु रोड़ा, चकचूरू थी वब्ननि था"
+      ],
+      "romanLines": [
+        "Adho Achan Kadah Je, Paribat Pahar Bhari",
+        "Rete Saman Rora, Chakchur Thi Vanjan Tha"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बरंदड़ अचे जे अणिनी, इन्सान जे बि आदो ।",
+        "चंदन समानु सीतलु, से खूर थी वव्मनि था"
+      ],
+      "romanLines": [
+        "Brandar Ache Je Agini, Insan Je Ba Ado",
+        "Chandan Saman Sital, Se Khur Thi Vanjan Tha"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जेकदर्हि भर्यल विखु सां, प्याला मिलनि पियण लड़ ।",
+        "अमृत जियां से रस में, भरिपूरू थी वन्ननि था"
+      ],
+      "romanLines": [
+        "Jekdah Bharyal Vikh Saan, Pyala Milan Piyan Lai",
+        "Amrit Jiyan Se Ras Mein, Bharipur Thi Vanjjhan Tha"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ अगरि हासिद, दुख कष्ट दियनि केई ।",
+        "से पलक में सभेई, काफूरु थी वन्ननि था"
+      ],
+      "romanLines": [
+        "Kahe Teun Agar Hasid, Dukh Kasht Diyan Kei",
+        "Se Palak Mein Sabhei, Kaphur Thi Vanjan Tha"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मालिक संदी मया सां, दुख दूर थी वञ्ननि था ।",
+      "दातार जे दया सां, दुख दूर थी वब्ननि था"
+    ],
+    [
+      "आदो अचनि कदर्हि जे, परिबत पहाड़ भारी ।",
+      "रेते समानु रोड़ा, चकचूरू थी वब्ननि था"
+    ],
+    [
+      "बरंदड़ अचे जे अणिनी, इन्सान जे बि आदो ।",
+      "चंदन समानु सीतलु, से खूर थी वव्मनि था"
+    ],
+    [
+      "जेकदर्हि भर्यल विखु सां, प्याला मिलनि पियण लड़ ।",
+      "अमृत जियां से रस में, भरिपूरू थी वन्ननि था"
+    ],
+    [
+      "कहे टेऊँ अगरि हासिद, दुख कष्ट दियनि केई ।",
+      "से पलक में सभेई, काफूरु थी वन्ननि था"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Malik Sandi Maya Saan, Dukh Door Thi Varnjajhan Tha",
+      "Datar Je Daya Saan, Dukh Door Thi Van Tha"
+    ],
+    [
+      "Adho Achan Kadah Je, Paribat Pahar Bhari",
+      "Rete Saman Rora, Chakchur Thi Vanjan Tha"
+    ],
+    [
+      "Brandar Ache Je Agini, Insan Je Ba Ado",
+      "Chandan Saman Sital, Se Khur Thi Vanjan Tha"
+    ],
+    [
+      "Jekdah Bharyal Vikh Saan, Pyala Milan Piyan Lai",
+      "Amrit Jiyan Se Ras Mein, Bharipur Thi Vanjjhan Tha"
+    ],
+    [
+      "Kahe Teun Agar Hasid, Dukh Kasht Diyan Kei",
+      "Se Palak Mein Sabhei, Kaphur Thi Vanjan Tha"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-maanjh",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 604,
+  "bhajanNumber": 604,
+  "pageNumber": 333,
+  "pageLabel": "333",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 333",
+  "updatedAt": "2026-12-21"
+}

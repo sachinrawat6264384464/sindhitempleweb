@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-man-sumar-sacho-kartar-tu-jan-kuro-hi-sansar-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-sumar-sacho-kartar-tu-jan-kuro-hi-sansar-tu",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "मनु सुमरि सचो कर्तारु तूं, जाणु कूड़ो ही संसारु तूं",
+  "romanTitle": "Man Sumar Sacho Kartar Tu, Jan Kuro Hi Sansar Tu",
+  "firstLine": "मनु सुमरि सचो कर्तारु तूं, जाणु कूड़ो ही संसारु तूं",
+  "heading": "।। रागु भैरवी भजनु ।। 115 ।। 260 ।।",
+  "tek": [
+    "मनु सुमरि सचो कर्तारु तूं, जाणु कूड़ो ही संसारु तूं"
+  ],
+  "romanTek": [
+    "Man Sumar Sacho Kartar Tu, Jan Kuro Hi Sansar Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कूड़ी माया कूड़ी काया, बादल जी जिअं आहे छाया।",
+        "करि उनते ना अहकारू तूं"
+      ],
+      "romanLines": [
+        "Kudi Maya Kuri Kaya, Badal Ji Jiyan Aahe Chhaya",
+        "Kar Unte Na Ahankar Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भाउर भाइटिया कुठम्बु कबीलो,जीअं परित्रनि जो वण ते मेलो ।",
+        "करि तिनि ते ना इतिबारु तूं"
+      ],
+      "romanLines": [
+        "Bhaur Bhaitiya Kutamb Kabilojian Paririn Jo Van Te Melo",
+        "Kar Tin Te Na Itibar Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ जणु सुपनो जाणी, राम नाम खे जपे प्राणी।",
+        "करि पंहिंजो पाण उद्धारु तूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Jag Supno Jaani, Ram Naam Khe Jape Prani",
+        "Kar Pahinjo Paan Uddhar Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मनु सुमरि सचो कर्तारु तूं, जाणु कूड़ो ही संसारु तूं"
+    ],
+    [
+      "कूड़ी माया कूड़ी काया, बादल जी जिअं आहे छाया।",
+      "करि उनते ना अहकारू तूं"
+    ],
+    [
+      "भाउर भाइटिया कुठम्बु कबीलो,जीअं परित्रनि जो वण ते मेलो ।",
+      "करि तिनि ते ना इतिबारु तूं"
+    ],
+    [
+      "कहे टेऊँ जणु सुपनो जाणी, राम नाम खे जपे प्राणी।",
+      "करि पंहिंजो पाण उद्धारु तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Sumar Sacho Kartar Tu, Jan Kuro Hi Sansar Tu"
+    ],
+    [
+      "Kudi Maya Kuri Kaya, Badal Ji Jiyan Aahe Chhaya",
+      "Kar Unte Na Ahankar Tu"
+    ],
+    [
+      "Bhaur Bhaitiya Kutamb Kabilojian Paririn Jo Van Te Melo",
+      "Kar Tin Te Na Itibar Tu"
+    ],
+    [
+      "Kahe Teun Jag Supno Jaani, Ram Naam Khe Jape Prani",
+      "Kar Pahinjo Paan Uddhar Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 115,
+  "overallOrder": 260,
+  "bhajanNumber": 260,
+  "pageNumber": 147,
+  "pageLabel": "147",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 147",
+  "updatedAt": "2026-12-21"
+}

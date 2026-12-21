@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-tu-sat-chit-anand-sar-aahi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-tu-sat-chit-anand-sar-aahi",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "तूं सत् चित् आनन्दु सारू आहिं",
+  "romanTitle": "Tu Sat Chit Anand Sar Aahi",
+  "firstLine": "तूं सत् चित् आनन्दु सारू आहिं",
+  "heading": "।। रागु भैरवी भजनु ।। 117 ।। 262 ।।",
+  "tek": [
+    "तूं सत् चित् आनन्दु सारू आहिं,",
+    "नकी तन सन्दो आकारु आरहहिं"
+  ],
+  "romanTek": [
+    "Tu Sat Chit Anand Sar Aahi,",
+    "Naki Tan Sando Akar Aahi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "टिन्हीं कालनि में तूं सत् आहीं, कंहिंजे भी तूं आसिरे नाहीं।",
+        "तूं सृष्टीअ जो आधार आहिं"
+      ],
+      "romanLines": [
+        "Tinhin Kalan Mein Tu Sat Aahin, Kanhije Bhi Tu Asire Nahi",
+        "Tu Srishtia Jo Aadhar Aahi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तन मन वाणीअ खे तूं जाणें, तोखे कोई कोन पछाणें ।",
+        "तूं साखी सिरजणहारू आरहिं"
+      ],
+      "romanLines": [
+        "Tan Man Vania Khe Tu Janen, Tokhe Koi Kon Pachhanen",
+        "Tu Sakhi Sirjanhar Aahi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सभ में तुहिंजो आनन्दु आहे, आनन्द जो खपु तोखे नाहे।",
+        "तूं आनन्द जो भण्डारु आहिं"
+      ],
+      "romanLines": [
+        "Sab Mein Tuhinjo Anand Aahe, Anand Jo Khap Tokhe Naahe",
+        "Tu Anand Jo Bhandar Aahi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुर खां गमि पाए, भरमु बदन जो छदिजि भुलाए।",
+        "तूं अनभड़ रूपु अपारू आहिं 4"
+      ],
+      "romanLines": [
+        "Kahe Teun Gur Khaan Gam Paaye, Bharam Badan Jo Chhadij Bhulae",
+        "Tu Anbhai Roop Apar Aahi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "तूं सत् चित् आनन्दु सारू आहिं,",
+      "नकी तन सन्दो आकारु आरहहिं"
+    ],
+    [
+      "टिन्हीं कालनि में तूं सत् आहीं, कंहिंजे भी तूं आसिरे नाहीं।",
+      "तूं सृष्टीअ जो आधार आहिं"
+    ],
+    [
+      "तन मन वाणीअ खे तूं जाणें, तोखे कोई कोन पछाणें ।",
+      "तूं साखी सिरजणहारू आरहिं"
+    ],
+    [
+      "सभ में तुहिंजो आनन्दु आहे, आनन्द जो खपु तोखे नाहे।",
+      "तूं आनन्द जो भण्डारु आहिं"
+    ],
+    [
+      "कहे टेऊँ गुर खां गमि पाए, भरमु बदन जो छदिजि भुलाए।",
+      "तूं अनभड़ रूपु अपारू आहिं 4"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Tu Sat Chit Anand Sar Aahi,",
+      "Naki Tan Sando Akar Aahi"
+    ],
+    [
+      "Tinhin Kalan Mein Tu Sat Aahin, Kanhije Bhi Tu Asire Nahi",
+      "Tu Srishtia Jo Aadhar Aahi"
+    ],
+    [
+      "Tan Man Vania Khe Tu Janen, Tokhe Koi Kon Pachhanen",
+      "Tu Sakhi Sirjanhar Aahi"
+    ],
+    [
+      "Sab Mein Tuhinjo Anand Aahe, Anand Jo Khap Tokhe Naahe",
+      "Tu Anand Jo Bhandar Aahi"
+    ],
+    [
+      "Kahe Teun Gur Khaan Gam Paaye, Bharam Badan Jo Chhadij Bhulae",
+      "Tu Anbhai Roop Apar Aahi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 117,
+  "overallOrder": 262,
+  "bhajanNumber": 262,
+  "pageNumber": 148,
+  "pageLabel": "148",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 148",
+  "updatedAt": "2026-12-21"
+}

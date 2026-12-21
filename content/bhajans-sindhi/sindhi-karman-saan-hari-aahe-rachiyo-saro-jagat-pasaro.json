@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-karman-saan-hari-aahe-rachiyo-saro-jagat-pasaro",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-karman-saan-hari-aahe-rachiyo-saro-jagat-pasaro",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "कर्मनि सां हरि आहे रचियो, सारो जगत पसारो",
+  "romanTitle": "Karman Saan Hari Aahe Rachiyo, Saro Jagat Pasaro",
+  "firstLine": "कर्मनि सां हरि आहे रचियो, सारो जगत पसारो",
+  "heading": "।। रागु पीलो भजनु ।। 21 ।। 581 ।।",
+  "tek": [
+    "कर्मनि सां हरि आहे रचियो, सारो जगत पसारो"
+  ],
+  "romanTek": [
+    "Karman Saan Hari Aahe Rachiyo, Saro Jagat Pasaro"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कर्मनि सां कंगालु बणे को, कर्मनि सां धन वारो ।",
+        "कर्मु रूलाए थो दर दर ते, कर्मु भोरगु दे भारो"
+      ],
+      "romanLines": [
+        "Karman Saan Kangal Bane Ko, Karman Saan Dhan Varo",
+        "Karm Rulae Tho Dar Dar Te, Karm Bhog De Bharo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कर्म मिलाए थो सभिनी खे, कर्मु विछो डणहारो ।",
+        "कर्मु हसाए कर्मु रुआए, कर्म करे सोभारो"
+      ],
+      "romanLines": [
+        "Karm Milae Tho Sabhini Khe, Karm Vichhornaharo",
+        "Karm Hasae Karm Ruae, Karm Kare Sobharo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कर्मनि सां के सुखु माणिनि था, किनिजो दुर्यो गुज़ारो।",
+        "कर्मनि जो सभु लहिणो दियणो, कर्मनि जो वहिंवारो"
+      ],
+      "romanLines": [
+        "Karman Saan Ke Sukh Manin Tha, Kinijo Dukhyo Guzaro",
+        "Karman Jo Sab Lahino Diyno, Karman Jo Vahtimbaro"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कर्मनि जे अथियां, चले न कंहिंजो चारो ।",
+        "कर्मु कंहींतां कीन टरे थो, भोग थो जणु सारो"
+      ],
+      "romanLines": [
+        "Kahe Teun Karman Je Agiyan, Chale Na Kanhinjo Charo",
+        "Karm Kanhintan Kin Tare Tho, Bhoge Tho Jag Saro"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "कर्मनि सां हरि आहे रचियो, सारो जगत पसारो"
+    ],
+    [
+      "कर्मनि सां कंगालु बणे को, कर्मनि सां धन वारो ।",
+      "कर्मु रूलाए थो दर दर ते, कर्मु भोरगु दे भारो"
+    ],
+    [
+      "कर्म मिलाए थो सभिनी खे, कर्मु विछो डणहारो ।",
+      "कर्मु हसाए कर्मु रुआए, कर्म करे सोभारो"
+    ],
+    [
+      "कर्मनि सां के सुखु माणिनि था, किनिजो दुर्यो गुज़ारो।",
+      "कर्मनि जो सभु लहिणो दियणो, कर्मनि जो वहिंवारो"
+    ],
+    [
+      "कहे टेऊँ कर्मनि जे अथियां, चले न कंहिंजो चारो ।",
+      "कर्मु कंहींतां कीन टरे थो, भोग थो जणु सारो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Karman Saan Hari Aahe Rachiyo, Saro Jagat Pasaro"
+    ],
+    [
+      "Karman Saan Kangal Bane Ko, Karman Saan Dhan Varo",
+      "Karm Rulae Tho Dar Dar Te, Karm Bhog De Bharo"
+    ],
+    [
+      "Karm Milae Tho Sabhini Khe, Karm Vichhornaharo",
+      "Karm Hasae Karm Ruae, Karm Kare Sobharo"
+    ],
+    [
+      "Karman Saan Ke Sukh Manin Tha, Kinijo Dukhyo Guzaro",
+      "Karman Jo Sab Lahino Diyno, Karman Jo Vahtimbaro"
+    ],
+    [
+      "Kahe Teun Karman Je Agiyan, Chale Na Kanhinjo Charo",
+      "Karm Kanhintan Kin Tare Tho, Bhoge Tho Jag Saro"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 21,
+  "overallOrder": 581,
+  "bhajanNumber": 581,
+  "pageNumber": 320,
+  "pageLabel": "320",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 320",
+  "updatedAt": "2026-12-21"
+}

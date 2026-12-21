@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-man-munhinja-tu-dhiraj-dhar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-munhinja-tu-dhiraj-dhar",
+  "categoryId": "sindhi-raag-jog",
+  "categoryName": "रागु जोगु",
+  "romanCategoryName": "Raag Jog",
+  "title": "मन मुंहिंजा तूं धीरजु धारि",
+  "romanTitle": "Man Munhinja Tu Dhiraj Dhar",
+  "firstLine": "मन मुंहिंजा तूं धीरजु धारि",
+  "heading": "।। रागु जोगु भजनु ।। 57 ।। 662 ।।",
+  "tek": [
+    "मन मुंहिंजा तूं धीरजु धारि,",
+    "थीउ न अन्दर में व्याकुलु एदो"
+  ],
+  "romanTek": [
+    "Man Munhinja Tu Dhiraj Dhar,",
+    "Thiu Na Andar Mein Vyakul Edo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कुटम्बु कबीलो सबन्धी जग जा, जाणिजि सभई साथी दग जा।",
+        "दिसी उन्हनि खे थींदो धार"
+      ],
+      "romanLines": [
+        "Kutamb Kabilo Sabandhi Jag Ja, Janij Sabhi Sathi Dag Ja",
+        "Disi Unhan Khe Thindo Dhar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अध में आया अध मां वेंदा, आखिर ताईं गदु ना रहंदा ।",
+        "संगी सचो थी सत्कर्तारु"
+      ],
+      "romanLines": [
+        "Adh Mein Aya Adh Maan Veda, Akhir Tai Gad Na Rahda",
+        "Sangi Sacho Thi Satkartar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "मात गर्भ खां अजु दींहं ताई, सार कंदो जो आयो साईं ।",
+        "अयिते भी सो लहंदुड सार"
+      ],
+      "romanLines": [
+        "Mat Garbh Khaan Aj Dinhan Tai, Sar Kando Jo Ayo Sai",
+        "Agite Bhi So Lahdui Sar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "छदे आसिरा जग जा कूड़ा, ओट प्रभूअ जी वढ़ तूं मूढ़ा ।",
+        "कहे टेऊँ सो आ रखिवारू"
+      ],
+      "romanLines": [
+        "Chhade Asira Jag Ja Kura, Ot Prabhu Ji Vadh Tu Murha",
+        "Kahe Teun So Aa Rakhivar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मन मुंहिंजा तूं धीरजु धारि,",
+      "थीउ न अन्दर में व्याकुलु एदो"
+    ],
+    [
+      "कुटम्बु कबीलो सबन्धी जग जा, जाणिजि सभई साथी दग जा।",
+      "दिसी उन्हनि खे थींदो धार"
+    ],
+    [
+      "अध में आया अध मां वेंदा, आखिर ताईं गदु ना रहंदा ।",
+      "संगी सचो थी सत्कर्तारु"
+    ],
+    [
+      "मात गर्भ खां अजु दींहं ताई, सार कंदो जो आयो साईं ।",
+      "अयिते भी सो लहंदुड सार"
+    ],
+    [
+      "छदे आसिरा जग जा कूड़ा, ओट प्रभूअ जी वढ़ तूं मूढ़ा ।",
+      "कहे टेऊँ सो आ रखिवारू"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Munhinja Tu Dhiraj Dhar,",
+      "Thiu Na Andar Mein Vyakul Edo"
+    ],
+    [
+      "Kutamb Kabilo Sabandhi Jag Ja, Janij Sabhi Sathi Dag Ja",
+      "Disi Unhan Khe Thindo Dhar"
+    ],
+    [
+      "Adh Mein Aya Adh Maan Veda, Akhir Tai Gad Na Rahda",
+      "Sangi Sacho Thi Satkartar"
+    ],
+    [
+      "Mat Garbh Khaan Aj Dinhan Tai, Sar Kando Jo Ayo Sai",
+      "Agite Bhi So Lahdui Sar"
+    ],
+    [
+      "Chhade Asira Jag Ja Kura, Ot Prabhu Ji Vadh Tu Murha",
+      "Kahe Teun So Aa Rakhivar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-jog",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 57,
+  "overallOrder": 662,
+  "bhajanNumber": 662,
+  "pageNumber": 367,
+  "pageLabel": "367",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 367",
+  "updatedAt": "2026-12-21"
+}

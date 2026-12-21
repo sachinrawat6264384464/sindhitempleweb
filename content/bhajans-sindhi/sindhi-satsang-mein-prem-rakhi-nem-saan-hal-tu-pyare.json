@@ -1,0 +1,115 @@
+{
+  "id": "sindhi-satsang-mein-prem-rakhi-nem-saan-hal-tu-pyare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satsang-mein-prem-rakhi-nem-saan-hal-tu-pyare",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "सत्संग में, प्रेमु रखी नेम साणु हलु तूं प्यारे",
+  "romanTitle": "Satsang Mein, Prem Rakhi Nem Saan Hal Tu Pyare",
+  "firstLine": "सत्संग में, प्रेमु रखी नेम साणु हलु तूं प्यारे",
+  "heading": "।। रागु भैरवी भजनु ।। 98 ।। 243 ।।",
+  "tek": [
+    "सत्संग में, प्रेमु रखी नेम साणु हलु तूं प्यारे"
+  ],
+  "romanTek": [
+    "Satsang Mein, Prem Rakhi Nem Saan Hal Tu Pyare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गंगा गया जोदावरी जोमती हरिद्वार,",
+        "सिंधू सरियू सरस्वती काशी ऐँं केदार ।",
+        "तीर्थ सभई रहनि जिते संत उदारे"
+      ],
+      "romanLines": [
+        "Ganga Gaya Godavri Gomti Haridvar,",
+        "Sindhu Sariyu Sarasvati Kashi Ain Kedar",
+        "Tirth Sabhi Rahan Jite Sant Udare"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मोक्ष द्वार चारि समु संतोषु ऐं वीचारू,",
+        "चोथों सत्संगु आहि सभिनि जो आधारु ।",
+        "सत्संगु करे पाइ परम मोक्ष द्वारे"
+      ],
+      "romanLines": [
+        "Moksh Dvar Char Sam Santosh Ain Vichar,",
+        "Chothon Satsang Aahi Sabhin Jo Aadhar",
+        "Satsang Kare Paai Param Moksh Dvare"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "करन",
+        "बेपरिवाही कीरिती हरि दर्शनु शान्ति,",
+        "ढूंढि ढूंढि मिली सत्संग में कटि श्रान्ति ।",
+        "कहे टेऊँ सत्संगु सभु कष्ट निवारे"
+      ],
+      "romanLines": [
+        "Karan Viriti Hari Darshan Shanti,",
+        "Dhundh Dhundh Mili Satsang Mein Kat Bhrant",
+        "Kahe Teun Satsang Sab Kasht Nivare"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्संग में, प्रेमु रखी नेम साणु हलु तूं प्यारे"
+    ],
+    [
+      "गंगा गया जोदावरी जोमती हरिद्वार,",
+      "सिंधू सरियू सरस्वती काशी ऐँं केदार ।",
+      "तीर्थ सभई रहनि जिते संत उदारे"
+    ],
+    [
+      "मोक्ष द्वार चारि समु संतोषु ऐं वीचारू,",
+      "चोथों सत्संगु आहि सभिनि जो आधारु ।",
+      "सत्संगु करे पाइ परम मोक्ष द्वारे"
+    ],
+    [
+      "करन",
+      "बेपरिवाही कीरिती हरि दर्शनु शान्ति,",
+      "ढूंढि ढूंढि मिली सत्संग में कटि श्रान्ति ।",
+      "कहे टेऊँ सत्संगु सभु कष्ट निवारे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satsang Mein, Prem Rakhi Nem Saan Hal Tu Pyare"
+    ],
+    [
+      "Ganga Gaya Godavri Gomti Haridvar,",
+      "Sindhu Sariyu Sarasvati Kashi Ain Kedar",
+      "Tirth Sabhi Rahan Jite Sant Udare"
+    ],
+    [
+      "Moksh Dvar Char Sam Santosh Ain Vichar,",
+      "Chothon Satsang Aahi Sabhin Jo Aadhar",
+      "Satsang Kare Paai Param Moksh Dvare"
+    ],
+    [
+      "Karan Viriti Hari Darshan Shanti,",
+      "Dhundh Dhundh Mili Satsang Mein Kat Bhrant",
+      "Kahe Teun Satsang Sab Kasht Nivare"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 98,
+  "overallOrder": 243,
+  "bhajanNumber": 243,
+  "pageNumber": 136,
+  "pageLabel": "136",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 136",
+  "updatedAt": "2026-12-21"
+}

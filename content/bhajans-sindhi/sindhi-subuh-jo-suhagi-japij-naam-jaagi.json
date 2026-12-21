@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-subuh-jo-suhagi-japij-naam-jaagi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-subuh-jo-suhagi-japij-naam-jaagi",
+  "categoryId": "sindhi-raag-prabhaati",
+  "categoryName": "रागु प्रभाती",
+  "romanCategoryName": "Raag Prabhaati",
+  "title": "सुबुह जो सुहाणी जपिजि नाम जाणी",
+  "romanTitle": "Subuh Jo Suhagi Japij Naam Jaagi",
+  "firstLine": "सुबुह जो सुहाणी जपिजि नाम जाणी",
+  "heading": "।। रागु प्रभाती भजनु ।। 7 ।। 23 ।।",
+  "tek": [
+    "सुबुह जो सुहाणी जपिजि नाम जाणी।",
+    "जपण नाम धारां आहीं तूं अभाजी"
+  ],
+  "romanTek": [
+    "Subuh Jo Suhagi Japij Naam Jaagi",
+    "Japan Naam Dharan Aahin Tu Abhagi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जुगति जोगु धारे कामु क्रो धु मारे।",
+        "विषय रसु विसारे तुरितु थीउ त्यायी ॥"
+      ],
+      "romanLines": [
+        "Jugat Jog Dhare Kam Krodh Mare",
+        "Vishay Ras Visare Turit Thiu Tyagi"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जुगति जोरु पाए सुरिति शब्द लाए।",
+        "अमनु मनु बणाए सुखी थी सभाणी"
+      ],
+      "romanLines": [
+        "Jugat Jog Paaye Surti Shabd Lae",
+        "Aman Man Banae Sukhi Thi Sabhagi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "वठी ज्ञान गमिता छदे मोह ममिता।",
+        "समुझ धारि समिता सुरिति करि सुजायी"
+      ],
+      "romanLines": [
+        "Vathi Gyaan Gamita Chhade Moh Mamita",
+        "Samujh Dhar Samita Surti Kar Sujagi"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जाणी करि जियारा टेऊँ कटि विकारा।",
+        "पाइ दिव्य दीदारा सदाई विराजी"
+      ],
+      "romanLines": [
+        "Jaagi Kar Jiyara Teun Kat Vikara",
+        "Paai Divy Didara Sadai Viragi"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सुबुह जो सुहाणी जपिजि नाम जाणी।",
+      "जपण नाम धारां आहीं तूं अभाजी"
+    ],
+    [
+      "जुगति जोगु धारे कामु क्रो धु मारे।",
+      "विषय रसु विसारे तुरितु थीउ त्यायी ॥"
+    ],
+    [
+      "जुगति जोरु पाए सुरिति शब्द लाए।",
+      "अमनु मनु बणाए सुखी थी सभाणी"
+    ],
+    [
+      "वठी ज्ञान गमिता छदे मोह ममिता।",
+      "समुझ धारि समिता सुरिति करि सुजायी"
+    ],
+    [
+      "जाणी करि जियारा टेऊँ कटि विकारा।",
+      "पाइ दिव्य दीदारा सदाई विराजी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Subuh Jo Suhagi Japij Naam Jaagi",
+      "Japan Naam Dharan Aahin Tu Abhagi"
+    ],
+    [
+      "Jugat Jog Dhare Kam Krodh Mare",
+      "Vishay Ras Visare Turit Thiu Tyagi"
+    ],
+    [
+      "Jugat Jog Paaye Surti Shabd Lae",
+      "Aman Man Banae Sukhi Thi Sabhagi"
+    ],
+    [
+      "Vathi Gyaan Gamita Chhade Moh Mamita",
+      "Samujh Dhar Samita Surti Kar Sujagi"
+    ],
+    [
+      "Jaagi Kar Jiyara Teun Kat Vikara",
+      "Paai Divy Didara Sadai Viragi"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-prabhaati",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 7,
+  "overallOrder": 23,
+  "bhajanNumber": 23,
+  "pageNumber": 13,
+  "pageLabel": "13",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 13",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-matan-mata-jhalin-munkhe-prabhu-lai-maan-pukariyan-tho",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-matan-mata-jhalin-munkhe-prabhu-lai-maan-pukariyan-tho",
+  "categoryId": "sindhi-raag-kanso",
+  "categoryName": "रागु कंसो",
+  "romanCategoryName": "Raag Kanso",
+  "title": "मतां माता झलीं मूंखे, प्रभूअ लड़ मां पुकारियां थो",
+  "romanTitle": "Matan Mata Jhalin Munkhe, Prabhu Lai Maan Pukariyan Tho",
+  "firstLine": "मतां माता झलीं मूंखे, प्रभूअ लड़ मां पुकारियां थो",
+  "heading": "।। रागु कंसो भजनु ।। 2 ।। 429 ।।",
+  "tek": [
+    "मतां माता झलीं मूंखे, प्रभूअ लड़ मां पुकारियां थो"
+  ],
+  "romanTek": [
+    "Matan Mata Jhalin Munkhe, Prabhu Lai Maan Pukariyan Tho"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "मिलण लड़ मूं गुरू ढूंढियो, मिलयो सत्युरु चडो चूंडियो।",
+        "जहीं मस्तानु मनु मूण्डियो, बिरिह जी बाहि बारियां थो ॥"
+      ],
+      "romanLines": [
+        "Milan Lai Mu Guru Dhundhiyo, Milyo Satguru Chango Chundiyo",
+        "Janhin Mastan Man Mundiyo, Birih Ji Bah Bariya Tho"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अची सद थी करे सूरी, बरे दिलि में दर्द खूरी ।",
+        "रखी दिलि प्रियनि सां पूरी, लिखे जो लेखु पारियां थो"
+      ],
+      "romanLines": [
+        "Achi Sad Thi Kare Suri, Bare Dil Mein Dard Khuri",
+        "Rakhi Dil Priyan Saan Puri, Likhe Jo Lekh Pariyan Tho"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बिरिह जी बाहि गुर बारी, गिला तदहीं सहां सारी ।",
+        "अथमि तन में तलिब तारी, अरब्युनि मां आबु हारियां थो 3",
+        "कहे टेऊँ व्या टदोड़े, बंधन संसार जा छोड़े ।",
+        "विषय खां पाण खे मोड़े, गुरूअ सां गदु गुज़ारियां थो"
+      ],
+      "romanLines": [
+        "Birih Ji Bah Gur Bari, Gila Tadhin Sahan Sari",
+        "Atham Tan Mein Talib Tari, Akhyun Maan Ab Hariyan Tho"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मतां माता झलीं मूंखे, प्रभूअ लड़ मां पुकारियां थो"
+    ],
+    [
+      "मिलण लड़ मूं गुरू ढूंढियो, मिलयो सत्युरु चडो चूंडियो।",
+      "जहीं मस्तानु मनु मूण्डियो, बिरिह जी बाहि बारियां थो ॥"
+    ],
+    [
+      "अची सद थी करे सूरी, बरे दिलि में दर्द खूरी ।",
+      "रखी दिलि प्रियनि सां पूरी, लिखे जो लेखु पारियां थो"
+    ],
+    [
+      "बिरिह जी बाहि गुर बारी, गिला तदहीं सहां सारी ।",
+      "अथमि तन में तलिब तारी, अरब्युनि मां आबु हारियां थो 3",
+      "कहे टेऊँ व्या टदोड़े, बंधन संसार जा छोड़े ।",
+      "विषय खां पाण खे मोड़े, गुरूअ सां गदु गुज़ारियां थो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Matan Mata Jhalin Munkhe, Prabhu Lai Maan Pukariyan Tho"
+    ],
+    [
+      "Milan Lai Mu Guru Dhundhiyo, Milyo Satguru Chango Chundiyo",
+      "Janhin Mastan Man Mundiyo, Birih Ji Bah Bariya Tho"
+    ],
+    [
+      "Achi Sad Thi Kare Suri, Bare Dil Mein Dard Khuri",
+      "Rakhi Dil Priyan Saan Puri, Likhe Jo Lekh Pariyan Tho"
+    ],
+    [
+      "Birih Ji Bah Gur Bari, Gila Tadhin Sahan Sari",
+      "Atham Tan Mein Talib Tari, Akhyun Maan Ab Hariyan Tho"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kanso",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 429,
+  "bhajanNumber": 429,
+  "pageNumber": 239,
+  "pageLabel": "239",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 239",
+  "updatedAt": "2026-12-21"
+}

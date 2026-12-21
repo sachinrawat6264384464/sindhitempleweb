@@ -1,0 +1,98 @@
+{
+  "id": "sindhi-sev-sabhaghan-ta-mile-sev-sabhagan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sev-sabhaghan-ta-mile-sev-sabhagan",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "सेव सभागनि त मिले सेव सभागनि",
+  "romanTitle": "Sev Sabhaghan Ta Mile Sev Sabhagan",
+  "firstLine": "सेव सभागनि त मिले सेव सभागनि",
+  "heading": "।। रागु भैरवी भजनु ।। 91 ।। 236 ।।",
+  "tek": [
+    "सेव सभागनि त मिले सेव सभागनि"
+  ],
+  "romanTek": [
+    "Sev Sabhaghan Ta Mile Sev Sabhagan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जिनि जे अडण अन्दरि गुरू सन्त अचनि था ।",
+        "प्रेमु भावु भग़ति दिसी प्रसनु थियनि था ।",
+        "तिनिजा जन्म जन्म सन्दा भाग खुलनि था ।",
+        "मुख सां महिमा कड़िड़ी कयां सन्दी वैरारिनि"
+      ],
+      "romanLines": [
+        "Jin Je Angan Andar Guru Sant Achan Tha",
+        "Prem Bhav Bhagat Disi Prasan Thiyan Tha",
+        "Tinija Janm Janm Sanda Bhag Khulan Tha",
+        "Mukh Saan Mahima Kahiri Kayan Sandi Vairagin"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जिनिजो मनु सन्त जुरनि अणियां नमे थो ।",
+        "छदे तर्क दृष्टि सदा चरन चुमे थो ।",
+        "करे तिनिजी सेव सदा संगि घुमे थो ।",
+        "कहे टेऊँ तिनि आ पातो मुहिबती मारनि"
+      ],
+      "romanLines": [
+        "Jinijo Man Sant Guran Agriyan Name Tho",
+        "Chhade Tark Drishti Sada Charan Chume Tho",
+        "Kare Tiniji Sev Sada Sang Ghume Tho",
+        "Kahe Teun Tin Aa Pato Muhibti Magan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सेव सभागनि त मिले सेव सभागनि"
+    ],
+    [
+      "जिनि जे अडण अन्दरि गुरू सन्त अचनि था ।",
+      "प्रेमु भावु भग़ति दिसी प्रसनु थियनि था ।",
+      "तिनिजा जन्म जन्म सन्दा भाग खुलनि था ।",
+      "मुख सां महिमा कड़िड़ी कयां सन्दी वैरारिनि"
+    ],
+    [
+      "जिनिजो मनु सन्त जुरनि अणियां नमे थो ।",
+      "छदे तर्क दृष्टि सदा चरन चुमे थो ।",
+      "करे तिनिजी सेव सदा संगि घुमे थो ।",
+      "कहे टेऊँ तिनि आ पातो मुहिबती मारनि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sev Sabhaghan Ta Mile Sev Sabhagan"
+    ],
+    [
+      "Jin Je Angan Andar Guru Sant Achan Tha",
+      "Prem Bhav Bhagat Disi Prasan Thiyan Tha",
+      "Tinija Janm Janm Sanda Bhag Khulan Tha",
+      "Mukh Saan Mahima Kahiri Kayan Sandi Vairagin"
+    ],
+    [
+      "Jinijo Man Sant Guran Agriyan Name Tho",
+      "Chhade Tark Drishti Sada Charan Chume Tho",
+      "Kare Tiniji Sev Sada Sang Ghume Tho",
+      "Kahe Teun Tin Aa Pato Muhibti Magan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 91,
+  "overallOrder": 236,
+  "bhajanNumber": 236,
+  "pageNumber": 132,
+  "pageLabel": "132",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 132",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "sindhi-jeka-pech-priyan-saan-paaye-jediyun",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jeka-pech-priyan-saan-paaye-jediyun",
+  "categoryId": "sindhi-raag-kalyaan",
+  "categoryName": "रागु कल्याणु",
+  "romanCategoryName": "Raag Kalyaan",
+  "title": "जेका पेचु प्रियनि सां पाए जेदियूं",
+  "romanTitle": "Jeka Pech Priyan Saan Paaye Jediyun",
+  "firstLine": "जेका पेचु प्रियनि सां पाए जेदियूं",
+  "heading": "।। रागु कल्याणु भजनु ।। 8 ।। 426 ।।",
+  "tek": [
+    "जेका पेचु प्रियनि सां पाए जेदियूं,",
+    "सा सिरते सूर सहाए जेदियूं"
+  ],
+  "romanTek": [
+    "Jeka Pech Priyan Saan Paaye Jediyun,",
+    "Saan Sirte Sur Sahae Jediyun"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हिकु मानु मिटाए ज़ाती, बियो अन्दरि पाए झाती",
+        "टियों पाणु करे इसिबाती ,चोथों दम ते कदमु उठाए जेदियूं ॥",
+        "हिकु ऐब न कंहिंजा खोले, बियो बिल्कुलु थोड़ो बोले।",
+        "टियों रस में रूह न रोले,चोथों विरिष्ठ वैरागु वसाए जेदियूं"
+      ],
+      "romanLines": [
+        "Hik Man Mitaye Zati, Biyo Andar Paaye Jhati",
+        "Tiyon Paan Kare Isibatichothon Dam Te Kadam Uthae Jediyun"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हिकु बाहि बिरिह जी बारे, बियो रोई राति गुज़ारे ।",
+        "टियों पलि पत्लि पिरीं पुकारे, चोथों नेणें निंड फिटाए जेदियूं"
+      ],
+      "romanLines": [
+        "Hik Aib Na Kanhinja Khole, Biyo Bilkul Thoro Bole",
+        "Tiyon Ras Mein Ruh Na Rolechortho Virih Vairag Vasae Jediyun"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "डिकु लोक लायापा लाहे, बियो मन मां द्वेतु मिटाए ।",
+        "टियों टेऊँ विकार हटाए, चोथों लाए नींहूँ निभाए जेदियूं"
+      ],
+      "romanLines": [
+        "Diku Bah Birih Ji Bare, Biyo Roi Rat Guzare",
+        "Tiyon Pal Pal Pirin Pukare, Chothon Nene Nid Phitae Jediyu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जेका पेचु प्रियनि सां पाए जेदियूं,",
+      "सा सिरते सूर सहाए जेदियूं"
+    ],
+    [
+      "हिकु मानु मिटाए ज़ाती, बियो अन्दरि पाए झाती",
+      "टियों पाणु करे इसिबाती ,चोथों दम ते कदमु उठाए जेदियूं ॥",
+      "हिकु ऐब न कंहिंजा खोले, बियो बिल्कुलु थोड़ो बोले।",
+      "टियों रस में रूह न रोले,चोथों विरिष्ठ वैरागु वसाए जेदियूं"
+    ],
+    [
+      "हिकु बाहि बिरिह जी बारे, बियो रोई राति गुज़ारे ।",
+      "टियों पलि पत्लि पिरीं पुकारे, चोथों नेणें निंड फिटाए जेदियूं"
+    ],
+    [
+      "डिकु लोक लायापा लाहे, बियो मन मां द्वेतु मिटाए ।",
+      "टियों टेऊँ विकार हटाए, चोथों लाए नींहूँ निभाए जेदियूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jeka Pech Priyan Saan Paaye Jediyun,",
+      "Saan Sirte Sur Sahae Jediyun"
+    ],
+    [
+      "Hik Man Mitaye Zati, Biyo Andar Paaye Jhati",
+      "Tiyon Paan Kare Isibatichothon Dam Te Kadam Uthae Jediyun"
+    ],
+    [
+      "Hik Aib Na Kanhinja Khole, Biyo Bilkul Thoro Bole",
+      "Tiyon Ras Mein Ruh Na Rolechortho Virih Vairag Vasae Jediyun"
+    ],
+    [
+      "Diku Bah Birih Ji Bare, Biyo Roi Rat Guzare",
+      "Tiyon Pal Pal Pirin Pukare, Chothon Nene Nid Phitae Jediyu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kalyaan",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 8,
+  "overallOrder": 426,
+  "bhajanNumber": 426,
+  "pageNumber": 237,
+  "pageLabel": "237",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 237",
+  "updatedAt": "2026-12-21"
+}

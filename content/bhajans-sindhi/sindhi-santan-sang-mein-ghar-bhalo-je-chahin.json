@@ -1,0 +1,135 @@
+{
+  "id": "sindhi-santan-sang-mein-ghar-bhalo-je-chahin",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santan-sang-mein-ghar-bhalo-je-chahin",
+  "categoryId": "sindhi-raag-saarang",
+  "categoryName": "रागु सारंगु",
+  "romanCategoryName": "Raag Saarang",
+  "title": "संतनि संग में घारि, भलो जे चाहीं",
+  "romanTitle": "Santan Sang Mein Ghar, Bhalo Je Chahin",
+  "firstLine": "संतनि संग में घारि, भलो जे चाहीं",
+  "heading": "।। रागु सारंगु भजनु ।। 8 ।। 409 ।।",
+  "tek": [
+    "संतनि संग में घारि, भलो जे चाहीं"
+  ],
+  "romanTek": [
+    "Santan Sang Mein Ghar, Bhalo Je Chahin"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संत सचनि वचन खे सराफु जाणी, वचन अमोलक लाल पछाणी,",
+        "दिलि दबुलीअ में धारि"
+      ],
+      "romanLines": [
+        "Sant Sachan Vachan Khe Saraph Jaani, Vachan Amolak Lal Pachhani,",
+        "Dil Dabulia Mein Dhar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "फूल बराबरि संत सुजाना, वचन तिनिजा सुगन्धि समाना,",
+        "भवरू बणी खणु सारु"
+      ],
+      "romanLines": [
+        "Phul Barabar Sant Sujana, Vachan Tinija Sugandh Samana,",
+        "Bhanvar Bani Khan Sar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सन्त सिपीअ सम जग में आहिनि,मोतिनि जहिड़ा वचन सुणाइनि,",
+        "तनु मनु तिनितां वारि"
+      ],
+      "romanLines": [
+        "Sant Sipia Sam Jag Mein Ahinimotin Jahira Vachan Sunain,",
+        "Tan Man Tinitan Var"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "संत वचन बड़ बीज बराबरि, बीज चन्द्रमा जे हनि समसरि,",
+        "टेऊँ से न विसारि"
+      ],
+      "romanLines": [
+        "Sant Vachan Bar Bij Barabar, Bij Chandrama Je Han Samsar,",
+        "= Teun Se Na Visar"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डा"
+      ],
+      "romanLines": [
+        "Daa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संतनि संग में घारि, भलो जे चाहीं"
+    ],
+    [
+      "संत सचनि वचन खे सराफु जाणी, वचन अमोलक लाल पछाणी,",
+      "दिलि दबुलीअ में धारि"
+    ],
+    [
+      "फूल बराबरि संत सुजाना, वचन तिनिजा सुगन्धि समाना,",
+      "भवरू बणी खणु सारु"
+    ],
+    [
+      "सन्त सिपीअ सम जग में आहिनि,मोतिनि जहिड़ा वचन सुणाइनि,",
+      "तनु मनु तिनितां वारि"
+    ],
+    [
+      "संत वचन बड़ बीज बराबरि, बीज चन्द्रमा जे हनि समसरि,",
+      "टेऊँ से न विसारि"
+    ],
+    [
+      "डा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santan Sang Mein Ghar, Bhalo Je Chahin"
+    ],
+    [
+      "Sant Sachan Vachan Khe Saraph Jaani, Vachan Amolak Lal Pachhani,",
+      "Dil Dabulia Mein Dhar"
+    ],
+    [
+      "Phul Barabar Sant Sujana, Vachan Tinija Sugandh Samana,",
+      "Bhanvar Bani Khan Sar"
+    ],
+    [
+      "Sant Sipia Sam Jag Mein Ahinimotin Jahira Vachan Sunain,",
+      "Tan Man Tinitan Var"
+    ],
+    [
+      "Sant Vachan Bar Bij Barabar, Bij Chandrama Je Han Samsar,",
+      "= Teun Se Na Visar"
+    ],
+    [
+      "Daa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-saarang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 8,
+  "overallOrder": 409,
+  "bhajanNumber": 409,
+  "pageNumber": 227,
+  "pageLabel": "227",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 227",
+  "updatedAt": "2026-12-21"
+}

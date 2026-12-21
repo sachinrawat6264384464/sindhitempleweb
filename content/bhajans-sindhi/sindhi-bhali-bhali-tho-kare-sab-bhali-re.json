@@ -1,0 +1,121 @@
+{
+  "id": "sindhi-bhali-bhali-tho-kare-sab-bhali-re",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-bhali-bhali-tho-kare-sab-bhali-re",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "भली भली थो करे सभु भली रे",
+  "romanTitle": "Bhali Bhali Tho Kare Sab Bhali Re",
+  "firstLine": "भली भली थो करे सभु भली रे",
+  "heading": "।। रागु भैरवी भजनु ।। 97 ।। 242 ।।",
+  "tek": [
+    "भली भली थो करे सभु भली रे ।",
+    "तूं दिलि घबिराइ नां, मन खे मुझाड़ नां,",
+    "भगिवानु करे थो भली रे"
+  ],
+  "romanTek": [
+    "Bhali Bhali Tho Kare Sab Bhali Re",
+    "Tu Dil Ghabirai Naan, Man Khe Munjhai Naan,",
+    "Bhagwan Kare Tho Bhali Re"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सदा दिलि में धीरजु धारे, रखु मनि संतोषु विचारे ।",
+        "वहिलूरु न वन्नु तूं, भाणो मिठो मज्जु तूं;",
+        "चित जी कूमाइ न कली रे"
+      ],
+      "romanLines": [
+        "Sada Dil Mein Dhiraj Dhare, Rakh Man Santosh Vichare",
+        "Vahilur Na Vanj Tu, Bhano Mitho Manj Tu,",
+        "Chit Ji Kumai Na Kali Re"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जेको सबुर सां जीवति घारे, तंहिंजा प्रभू सभु दुख टारे।",
+        "सदा हरि खे ध्याइ, दुख सुख में मनाइ,",
+        "जो साहिबु समर्थु बली रे"
+      ],
+      "romanLines": [
+        "Jeko Sabur Saan Jivat Ghare, Tanhija Prabhu Sab Dukh Tare",
+        "Sada Hari Khe Dhyai, Dukh Sukh Mein Manai,",
+        "Jo Sahib Samarth Bali Re"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जेका प्रभू बणति बणाए, तंहिं में टेऊँ दिलि खे लगाए।",
+        "रहु शान्ति में सदा, दुखु करि न कदा,",
+        "वढ़ ज्ञान गुणनि जी गली रे"
+      ],
+      "romanLines": [
+        "Jeka Prabhu Banat Banae, Tahin Mein Teun Dil Khe Lagae",
+        "Rah Shanti Mein Sada, Dukh Kar Na Kada,",
+        "Barh Gyaan Gunan Ji Gali Re"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "भली भली थो करे सभु भली रे ।",
+      "तूं दिलि घबिराइ नां, मन खे मुझाड़ नां,",
+      "भगिवानु करे थो भली रे"
+    ],
+    [
+      "सदा दिलि में धीरजु धारे, रखु मनि संतोषु विचारे ।",
+      "वहिलूरु न वन्नु तूं, भाणो मिठो मज्जु तूं;",
+      "चित जी कूमाइ न कली रे"
+    ],
+    [
+      "जेको सबुर सां जीवति घारे, तंहिंजा प्रभू सभु दुख टारे।",
+      "सदा हरि खे ध्याइ, दुख सुख में मनाइ,",
+      "जो साहिबु समर्थु बली रे"
+    ],
+    [
+      "जेका प्रभू बणति बणाए, तंहिं में टेऊँ दिलि खे लगाए।",
+      "रहु शान्ति में सदा, दुखु करि न कदा,",
+      "वढ़ ज्ञान गुणनि जी गली रे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Bhali Bhali Tho Kare Sab Bhali Re",
+      "Tu Dil Ghabirai Naan, Man Khe Munjhai Naan,",
+      "Bhagwan Kare Tho Bhali Re"
+    ],
+    [
+      "Sada Dil Mein Dhiraj Dhare, Rakh Man Santosh Vichare",
+      "Vahilur Na Vanj Tu, Bhano Mitho Manj Tu,",
+      "Chit Ji Kumai Na Kali Re"
+    ],
+    [
+      "Jeko Sabur Saan Jivat Ghare, Tanhija Prabhu Sab Dukh Tare",
+      "Sada Hari Khe Dhyai, Dukh Sukh Mein Manai,",
+      "Jo Sahib Samarth Bali Re"
+    ],
+    [
+      "Jeka Prabhu Banat Banae, Tahin Mein Teun Dil Khe Lagae",
+      "Rah Shanti Mein Sada, Dukh Kar Na Kada,",
+      "Barh Gyaan Gunan Ji Gali Re"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 97,
+  "overallOrder": 242,
+  "bhajanNumber": 242,
+  "pageNumber": 136,
+  "pageLabel": "136",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 136",
+  "updatedAt": "2026-12-21"
+}

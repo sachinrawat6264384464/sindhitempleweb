@@ -1,0 +1,133 @@
+{
+  "id": "sindhi-sadhan-jo-satsang-sajan-kar-sik-saan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sadhan-jo-satsang-sajan-kar-sik-saan",
+  "categoryId": "sindhi-raag-saarang",
+  "categoryName": "रागु सारंगु",
+  "romanCategoryName": "Raag Saarang",
+  "title": "साधनि जो सत्संगु सजण करि सिक सां",
+  "romanTitle": "Sadhan Jo Satsang Sajan Kar Sik Saan",
+  "firstLine": "साधनि जो सत्संगु सजण करि सिक सां",
+  "heading": "।। रागु सारंगु भजनु ।। 4 ।। 405 ।।",
+  "tek": [
+    "साधनि जो सत्संगु सजण करि सिक सां"
+  ],
+  "romanTek": [
+    "Sadhan Jo Satsang Sajan Kar Sik Saan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "करम जगत में आहिनि जेई, सत्संग जे सम नांहिनि सेई,",
+        "भरम करे सभु भंगु ॥"
+      ],
+      "romanLines": [
+        "Kram Jaghat Mein Aahin Jei, Satsang Je Sam Nanhin Sei,"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "करम दियनि फलु वक्त पुजाणा, सत्संगु दे फलु तुरितु सियाणा,",
+        "करे कीट मां भूंगु"
+      ],
+      "romanLines": [
+        "Karam Diyni Phalu Vakt Pujaanaa, Satsangu De Phalu Turitu Siyaanaa,",
+        "Kare Kit Maan Bhungu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "करम करण में आ कठिनाई, सत््संगु सौलो आ सुखदाई,",
+        "चाढ़े आतम रंगु"
+      ],
+      "romanLines": [
+        "Karam Karan Men Aa Kathinaai, Satsangu Saulo Aa Sukhdaai,",
+        "Chaarhe Aatam Rangu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सत्संग जी हिक घड़ी अमुलु आ,कहे टेऊँ ना तंहिंजो मुलु आ,",
+        "मेटे मस्तक अंगु 4"
+      ],
+      "romanLines": [
+        "Satsang Ji Hik Ghari Amulu Aa,Kahe Teun Naa Tanhinjo Mulu Aa,",
+        "Mete Mastak Angu 4"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "साधनि जो सत्संगु सजण करि सिक सां"
+    ],
+    [
+      "करम जगत में आहिनि जेई, सत्संग जे सम नांहिनि सेई,",
+      "भरम करे सभु भंगु ॥"
+    ],
+    [
+      "करम दियनि फलु वक्त पुजाणा, सत्संगु दे फलु तुरितु सियाणा,",
+      "करे कीट मां भूंगु"
+    ],
+    [
+      "करम करण में आ कठिनाई, सत््संगु सौलो आ सुखदाई,",
+      "चाढ़े आतम रंगु"
+    ],
+    [
+      "सत्संग जी हिक घड़ी अमुलु आ,कहे टेऊँ ना तंहिंजो मुलु आ,",
+      "मेटे मस्तक अंगु 4"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sadhan Jo Satsang Sajan Kar Sik Saan"
+    ],
+    [
+      "Kram Jaghat Mein Aahin Jei, Satsang Je Sam Nanhin Sei,"
+    ],
+    [
+      "Karam Diyni Phalu Vakt Pujaanaa, Satsangu De Phalu Turitu Siyaanaa,",
+      "Kare Kit Maan Bhungu"
+    ],
+    [
+      "Karam Karan Men Aa Kathinaai, Satsangu Saulo Aa Sukhdaai,",
+      "Chaarhe Aatam Rangu"
+    ],
+    [
+      "Satsang Ji Hik Ghari Amulu Aa,Kahe Teun Naa Tanhinjo Mulu Aa,",
+      "Mete Mastak Angu 4"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-saarang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 405,
+  "bhajanNumber": 405,
+  "pageNumber": 225,
+  "pageLabel": "225",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 225",
+  "updatedAt": "2026-12-21"
+}

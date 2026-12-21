@@ -1,0 +1,142 @@
+{
+  "id": "sindhi-parh-so-pyara-akhar-adi-sare",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-parh-so-pyara-akhar-adi-sare",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "पढ़ सो प्यारा अखरू आदि सारे",
+  "romanTitle": "Parh So Pyara Akhar Adi Sare",
+  "firstLine": "पढ़ सो प्यारा अखरू आदि सारे",
+  "heading": "।। रागु तिलंगु भजनु ।। 9 ।। 290 ।।",
+  "tek": [
+    "पढ़ सो प्यारा अखरू आदि सारे ।",
+    "थिया वेद जंहिंमां पुरान अठारे"
+  ],
+  "romanTek": [
+    "Parh So Pyara Akhar Adi Sare",
+    "Thiya Ved Janhtiman Puran Athare"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अथी सो अजाइबु अखरू आदि सोइहम् ।",
+        "जंहींमें समायलु अथी एकु ओडम् ।",
+        "जपिजि जापु तंहिंजो जुरनि जे सहारे"
+      ],
+      "romanLines": [
+        "Athi So Ajaib Akhru Adi Soham",
+        "Janhimme Samayal Arthi Ek Aom",
+        "Japij Jap Tanhijo Guran Je Sahare"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जन",
+        "जुणनि ऐं ततनि मां बदन खे बणाए ।",
+        "रख्री कल कुदिरती पवन सां हलाए ।",
+        "रही पाण तंहिं में सभिनि खे संभारे"
+      ],
+      "romanLines": [
+        "Junan E Tatan Ma Badan Khe Banae",
+        "Rakhi Kal Kudirti Pavan Saan Halae",
+        "Rahi Paan Tahin Mein Sabhin Khe Sambhare"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अथी आत्मा सत् समुझु तूं सुजाना ।",
+        "जूठे हिन जण़त में भुली प्या देवाना ।",
+        "छदे आश जग जी दिसिज तनु विचारे 3"
+      ],
+      "romanLines": [
+        "Athi Atma Sat Samujh Tu Sujana",
+        "Juthe Hin Jaghat Mein Bhuli Pya Devana",
+        "Chhade Ash Jag Ji Disij Tan Vichare"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ टूबीअ सां लहिजि लालु ज़ाती।",
+        "हर हर हृदे में पिरीं पाइ झाती ।",
+        "पसिजि पाणु पंहिंजो सची जोति बारे"
+      ],
+      "romanLines": [
+        "Teun Tubbia Saan Lahij Lal Zati",
+        "Har Har Hride Mein Pirin Paai Jhati",
+        "Pasij Paan Pahinjo Sachi Jot Bare"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पढ़ सो प्यारा अखरू आदि सारे ।",
+      "थिया वेद जंहिंमां पुरान अठारे"
+    ],
+    [
+      "अथी सो अजाइबु अखरू आदि सोइहम् ।",
+      "जंहींमें समायलु अथी एकु ओडम् ।",
+      "जपिजि जापु तंहिंजो जुरनि जे सहारे"
+    ],
+    [
+      "जन",
+      "जुणनि ऐं ततनि मां बदन खे बणाए ।",
+      "रख्री कल कुदिरती पवन सां हलाए ।",
+      "रही पाण तंहिं में सभिनि खे संभारे"
+    ],
+    [
+      "अथी आत्मा सत् समुझु तूं सुजाना ।",
+      "जूठे हिन जण़त में भुली प्या देवाना ।",
+      "छदे आश जग जी दिसिज तनु विचारे 3"
+    ],
+    [
+      "टेऊँ टूबीअ सां लहिजि लालु ज़ाती।",
+      "हर हर हृदे में पिरीं पाइ झाती ।",
+      "पसिजि पाणु पंहिंजो सची जोति बारे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Parh So Pyara Akhar Adi Sare",
+      "Thiya Ved Janhtiman Puran Athare"
+    ],
+    [
+      "Athi So Ajaib Akhru Adi Soham",
+      "Janhimme Samayal Arthi Ek Aom",
+      "Japij Jap Tanhijo Guran Je Sahare"
+    ],
+    [
+      "Junan E Tatan Ma Badan Khe Banae",
+      "Rakhi Kal Kudirti Pavan Saan Halae",
+      "Rahi Paan Tahin Mein Sabhin Khe Sambhare"
+    ],
+    [
+      "Athi Atma Sat Samujh Tu Sujana",
+      "Juthe Hin Jaghat Mein Bhuli Pya Devana",
+      "Chhade Ash Jag Ji Disij Tan Vichare"
+    ],
+    [
+      "Teun Tubbia Saan Lahij Lal Zati",
+      "Har Har Hride Mein Pirin Paai Jhati",
+      "Pasij Paan Pahinjo Sachi Jot Bare"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 9,
+  "overallOrder": 290,
+  "bhajanNumber": 290,
+  "pageNumber": 164,
+  "pageLabel": "164",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 164",
+  "updatedAt": "2026-12-21"
+}

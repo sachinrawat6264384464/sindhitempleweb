@@ -1,0 +1,129 @@
+{
+  "id": "sindhi-uth-bol-bol-bol-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-uth-bol-bol-bol-banda",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "उथु बोलि बोलि बोलि बन्दा",
+  "romanTitle": "Uth Bol Bol Bol Banda",
+  "firstLine": "उथु बोलि बोलि बोलि बन्दा",
+  "heading": "।। रागु आसा भजनु ।। 32 ।। 64 ।।",
+  "tek": [
+    "उथु बोलि बोलि बोलि बन्दा,",
+    "अमृत वेले निंड मां जाणी रामु नामु तूं बोलि बन्दा"
+  ],
+  "romanTek": [
+    "Uth Bol Bol Bol Banda,",
+    "Amrit Vele Nid Maan Jaagi Ram Naam Tu Bol Banda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सिजु उभिरी सिरि आयो हाणे,",
+        "अन्मां सुम्हीं थो चादर ताणे ।",
+        "मौज सची ना जाणी माणें,",
+        "रही गुरनि जे कोलि बन्दा ॥"
+      ],
+      "romanLines": [
+        "Sij Ubhiri Sir Ayo Hane,",
+        "Ajnan Sumhin Tho Chadar Tane",
+        "Mauj Sachi Na Jaagi Mane,",
+        "Rahi Guran Je Kol Banda"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम नाम जी बोले बोली,",
+        "मन बालक खे दे तूं लोली ।",
+        "चाह सचे जी पाए चोली,",
+        "प्रीतमु पंहिंजो जोलि बन्दा"
+      ],
+      "romanLines": [
+        "Ram Naam Ji Bole Boli,",
+        "Man Balak Khe De Tu Loli",
+        "Chah Sache Ji Paaye Choli,",
+        "Pritam Pahinjo Gol Banda"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ करि बाति प्रियनि जी,",
+        "तन अन्दरि करि ताति प्रियनि जी।",
+        "लूंव लूंव में करि लाति प्रियनि जी,",
+        "तनु मनु तिनि तां घोलि बनदा"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Bat Priyan Ji,",
+        "Tan Andar Kar Tat Priyan Ji",
+        "Lumb Lunv Mein Kar Lat Priyan Ji,",
+        "Tan Man Tin Taan Ghol Banda"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "उथु बोलि बोलि बोलि बन्दा,",
+      "अमृत वेले निंड मां जाणी रामु नामु तूं बोलि बन्दा"
+    ],
+    [
+      "सिजु उभिरी सिरि आयो हाणे,",
+      "अन्मां सुम्हीं थो चादर ताणे ।",
+      "मौज सची ना जाणी माणें,",
+      "रही गुरनि जे कोलि बन्दा ॥"
+    ],
+    [
+      "राम नाम जी बोले बोली,",
+      "मन बालक खे दे तूं लोली ।",
+      "चाह सचे जी पाए चोली,",
+      "प्रीतमु पंहिंजो जोलि बन्दा"
+    ],
+    [
+      "कहे टेऊँ करि बाति प्रियनि जी,",
+      "तन अन्दरि करि ताति प्रियनि जी।",
+      "लूंव लूंव में करि लाति प्रियनि जी,",
+      "तनु मनु तिनि तां घोलि बनदा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Uth Bol Bol Bol Banda,",
+      "Amrit Vele Nid Maan Jaagi Ram Naam Tu Bol Banda"
+    ],
+    [
+      "Sij Ubhiri Sir Ayo Hane,",
+      "Ajnan Sumhin Tho Chadar Tane",
+      "Mauj Sachi Na Jaagi Mane,",
+      "Rahi Guran Je Kol Banda"
+    ],
+    [
+      "Ram Naam Ji Bole Boli,",
+      "Man Balak Khe De Tu Loli",
+      "Chah Sache Ji Paaye Choli,",
+      "Pritam Pahinjo Gol Banda"
+    ],
+    [
+      "Kahe Teun Kar Bat Priyan Ji,",
+      "Tan Andar Kar Tat Priyan Ji",
+      "Lumb Lunv Mein Kar Lat Priyan Ji,",
+      "Tan Man Tin Taan Ghol Banda"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 32,
+  "overallOrder": 64,
+  "bhajanNumber": 64,
+  "pageNumber": 34,
+  "pageLabel": "34",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 34",
+  "updatedAt": "2026-12-21"
+}

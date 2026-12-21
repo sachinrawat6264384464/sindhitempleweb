@@ -1,0 +1,110 @@
+{
+  "id": "sindhi-kin-chhade-vya-kin-mein-kapri",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kin-chhade-vya-kin-mein-kapri",
+  "categoryId": "sindhi-raag-kaamol",
+  "categoryName": "रागु कामोल",
+  "romanCategoryName": "Raag Kaamol",
+  "title": "कीन छठे व्या कीन में कापड़ी",
+  "romanTitle": "Kin Chhade Vya Kin Mein Kapri",
+  "firstLine": "कीन छठे व्या कीन में कापड़ी",
+  "heading": "।। रागु कामोल भजनु ।। 3 ।। 416 ।।",
+  "tek": [
+    "कीन छठे व्या कीन में कापड़ी,",
+    "कीन अन्दरि था घारिनि कीन"
+  ],
+  "romanTek": [
+    "Kin Chhade Vya Kin Mein Kapri,",
+    "Kin Andar Tha Gharin Kin"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हिकिड़ी कीन कबूलु कयाऊँ, बीअ कीन खे धारिनि कीन ॥!॥",
+        "कीन जी बाणी हरिदमु बोलिनि, कीन जो वचनु उचारिनि कीन"
+      ],
+      "romanLines": [
+        "Hikiri Kin Kabul Kayaun, Bia Kin Khe Dharin Kin"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कीन जो आनन्दु रोजु वठनि था, कीन जे सुख खे सारिनि कीन"
+      ],
+      "romanLines": [
+        "Kin Ji Bani Hardam Bolin, Kin Jo Vachan Ucharin Kin"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कीन वारनि खे यादि करिनि से, कीन वारनि संभारिनि कीन"
+      ],
+      "romanLines": [
+        "Kin Jo Anand Roj Vathan Tha, Kin Je Sukh Khe Sarin Kin"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे ठेऊँ थ्या कीन में गुमु से, कीन जो ख्यालु उथारिनि कीन"
+      ],
+      "romanLines": [
+        "Kin Varan Khe Yad Karin Se, Kin Varan Sambharin Kin"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "कीन छठे व्या कीन में कापड़ी,",
+      "कीन अन्दरि था घारिनि कीन"
+    ],
+    [
+      "हिकिड़ी कीन कबूलु कयाऊँ, बीअ कीन खे धारिनि कीन ॥!॥",
+      "कीन जी बाणी हरिदमु बोलिनि, कीन जो वचनु उचारिनि कीन"
+    ],
+    [
+      "कीन जो आनन्दु रोजु वठनि था, कीन जे सुख खे सारिनि कीन"
+    ],
+    [
+      "कीन वारनि खे यादि करिनि से, कीन वारनि संभारिनि कीन"
+    ],
+    [
+      "कहे ठेऊँ थ्या कीन में गुमु से, कीन जो ख्यालु उथारिनि कीन"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kin Chhade Vya Kin Mein Kapri,",
+      "Kin Andar Tha Gharin Kin"
+    ],
+    [
+      "Hikiri Kin Kabul Kayaun, Bia Kin Khe Dharin Kin"
+    ],
+    [
+      "Kin Ji Bani Hardam Bolin, Kin Jo Vachan Ucharin Kin"
+    ],
+    [
+      "Kin Jo Anand Roj Vathan Tha, Kin Je Sukh Khe Sarin Kin"
+    ],
+    [
+      "Kin Varan Khe Yad Karin Se, Kin Varan Sambharin Kin"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kaamol",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 416,
+  "bhajanNumber": 416,
+  "pageNumber": 232,
+  "pageLabel": "232",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 232",
+  "updatedAt": "2026-12-21"
+}

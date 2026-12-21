@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-kar-mahir-asan-te-malik",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-kar-mahir-asan-te-malik",
+  "categoryId": "sindhi-raag-kanso",
+  "categoryName": "रागु कंसो",
+  "romanCategoryName": "Raag Kanso",
+  "title": "करि महिर असां ते मालिक",
+  "romanTitle": "Kar Mahir Asan Te Malik",
+  "firstLine": "करि महिर असां ते मालिक",
+  "heading": "।। रागु कंसो भजनु ।। 16 ।। 443 ।।",
+  "tek": [
+    "करि महिर असां ते मालिक ।",
+    "ऊसीं आहियूं तुहिंजा बालिक"
+  ],
+  "romanTek": [
+    "Kar Mahir Asan Te Malik",
+    "Asin Ahiyun Tunhija Balik"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "निमी तो दरि कयूं था न्याज़ी, दे कंहिंजी तूं न मोथाजी ।",
+        "हे जगदीश जण जा पालिक"
+      ],
+      "romanLines": [
+        "Nimi To Dar Kayun Tha Nyazi, De Kanhiji Tu Na Mothaji",
+        "He Jagdish Jag Ja Palik"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "तूं सभखे रोजु रसाईं, तूं भाणा फिटल वसाईं ।",
+        "हे खलिक सजीअ जा खालिक"
+      ],
+      "romanLines": [
+        "Tu Sabhkhe Roj Rasai, Tu Bhana Phital Vasai",
+        "He Khalik Saji A Ja Khalik"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दे ज्ञान ध्यान जी शक्ती, कहे टेऊँ दे प्रेमा भक्ती ।",
+        "हे दीनबन्धू दुख घालिक"
+      ],
+      "romanLines": [
+        "De Gyaan Dhyan Ji Shakti, Kahe Teun De Prema Bhakti",
+        "He Dinbandhu Dukh Ghalik"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "करि महिर असां ते मालिक ।",
+      "ऊसीं आहियूं तुहिंजा बालिक"
+    ],
+    [
+      "निमी तो दरि कयूं था न्याज़ी, दे कंहिंजी तूं न मोथाजी ।",
+      "हे जगदीश जण जा पालिक"
+    ],
+    [
+      "तूं सभखे रोजु रसाईं, तूं भाणा फिटल वसाईं ।",
+      "हे खलिक सजीअ जा खालिक"
+    ],
+    [
+      "दे ज्ञान ध्यान जी शक्ती, कहे टेऊँ दे प्रेमा भक्ती ।",
+      "हे दीनबन्धू दुख घालिक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Kar Mahir Asan Te Malik",
+      "Asin Ahiyun Tunhija Balik"
+    ],
+    [
+      "Nimi To Dar Kayun Tha Nyazi, De Kanhiji Tu Na Mothaji",
+      "He Jagdish Jag Ja Palik"
+    ],
+    [
+      "Tu Sabhkhe Roj Rasai, Tu Bhana Phital Vasai",
+      "He Khalik Saji A Ja Khalik"
+    ],
+    [
+      "De Gyaan Dhyan Ji Shakti, Kahe Teun De Prema Bhakti",
+      "He Dinbandhu Dukh Ghalik"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kanso",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 16,
+  "overallOrder": 443,
+  "bhajanNumber": 443,
+  "pageNumber": 246,
+  "pageLabel": "246",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 246",
+  "updatedAt": "2026-12-21"
+}

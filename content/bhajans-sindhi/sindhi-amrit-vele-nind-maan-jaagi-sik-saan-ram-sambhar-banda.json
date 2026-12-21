@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-amrit-vele-nind-maan-jaagi-sik-saan-ram-sambhar-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-amrit-vele-nind-maan-jaagi-sik-saan-ram-sambhar-banda",
+  "categoryId": "sindhi-raag-raamkali",
+  "categoryName": "रागु रामकली",
+  "romanCategoryName": "Raag Raamkali",
+  "title": "अमृत वेले निंड मां जायी सिक सां रामु संभारि बन्दा",
+  "romanTitle": "Amrit Vele Nind Maan Jaagi Sik Saan Ram Sambhar Banda",
+  "firstLine": "अमृत वेले निंड मां जायी सिक सां रामु संभारि बन्दा",
+  "heading": "।। रागु रामकली भजनु ।। 4 ।। 8 ।।",
+  "tek": [
+    "अमृत वेले निंड मां जायी सिक सां रामु संभारि बन्दा"
+  ],
+  "romanTek": [
+    "Amrit Vele Nind Maan Jaagi Sik Saan Ram Sambhar Banda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "राम भजन लड़ आएं हितिड़े करि भगितीअ जी कारि बन्दा।",
+        "मात गर्भ में वचनु कयुइ जो पाड़िजि सो इकरारू बन्दा"
+      ],
+      "romanLines": [
+        "Ram Bhajan Lai Aaen Hitire Kar Bhagitia Ji Kar Banda",
+        "Mat Garbh Mein Bachan Kayui Jo Parij So Ikrar Banda"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भोग विषय जे रस में रीझी जाफ़िलु थी न जुज़ारि बन्दा।",
+        "राम नाम जो सुमरणु करि तूं हरिदमु थी हुशियारू बन्दा"
+      ],
+      "romanLines": [
+        "Bhog Vishay Je Ras Mein Rijhi Gaphil Thi Na Guzar Banda",
+        "Ram Naam Jo Sumran Kar Tu Hardam Thi Hushiyar Banda"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "भरिवत जो भउ धारिजि दिलि में दाढी थई सरकारि बनदा।",
+        "पाप पुण्य जो लेखो थींदुड साहिब जे दरिबारि बन्दा"
+      ],
+      "romanLines": [
+        "Bhagvat Jo Bhau Dharij Dil Mein Dadhi Thai Sarkar Banda",
+        "Paap Puny Jo Lekho Thindui Sahib Je Daribar Banda"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ थी महिल अब्मां भी ध्यानु धणीअ जो धारि बन्दा।",
+        "दया धर्मु सत् कर्मु करे तूं मानुषु जनमु सुधारि बन्दा"
+      ],
+      "romanLines": [
+        "Kahe Teun Thi Mahil Anjan Bhi Dhyan Dhania Jo Dhar Banda",
+        "Daya Dharm Sat Karm Kare Tu Manush Janam Sudhar Banda"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "अमृत वेले निंड मां जायी सिक सां रामु संभारि बन्दा"
+    ],
+    [
+      "राम भजन लड़ आएं हितिड़े करि भगितीअ जी कारि बन्दा।",
+      "मात गर्भ में वचनु कयुइ जो पाड़िजि सो इकरारू बन्दा"
+    ],
+    [
+      "भोग विषय जे रस में रीझी जाफ़िलु थी न जुज़ारि बन्दा।",
+      "राम नाम जो सुमरणु करि तूं हरिदमु थी हुशियारू बन्दा"
+    ],
+    [
+      "भरिवत जो भउ धारिजि दिलि में दाढी थई सरकारि बनदा।",
+      "पाप पुण्य जो लेखो थींदुड साहिब जे दरिबारि बन्दा"
+    ],
+    [
+      "कहे टेऊँ थी महिल अब्मां भी ध्यानु धणीअ जो धारि बन्दा।",
+      "दया धर्मु सत् कर्मु करे तूं मानुषु जनमु सुधारि बन्दा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Amrit Vele Nind Maan Jaagi Sik Saan Ram Sambhar Banda"
+    ],
+    [
+      "Ram Bhajan Lai Aaen Hitire Kar Bhagitia Ji Kar Banda",
+      "Mat Garbh Mein Bachan Kayui Jo Parij So Ikrar Banda"
+    ],
+    [
+      "Bhog Vishay Je Ras Mein Rijhi Gaphil Thi Na Guzar Banda",
+      "Ram Naam Jo Sumran Kar Tu Hardam Thi Hushiyar Banda"
+    ],
+    [
+      "Bhagvat Jo Bhau Dharij Dil Mein Dadhi Thai Sarkar Banda",
+      "Paap Puny Jo Lekho Thindui Sahib Je Daribar Banda"
+    ],
+    [
+      "Kahe Teun Thi Mahil Anjan Bhi Dhyan Dhania Jo Dhar Banda",
+      "Daya Dharm Sat Karm Kare Tu Manush Janam Sudhar Banda"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-raamkali",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 8,
+  "bhajanNumber": 8,
+  "pageNumber": 4,
+  "pageLabel": "4",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 4",
+  "updatedAt": "2026-12-21"
+}

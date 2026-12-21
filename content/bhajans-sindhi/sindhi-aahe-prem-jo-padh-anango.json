@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-aahe-prem-jo-padh-anango",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-aahe-prem-jo-padh-anango",
+  "categoryId": "sindhi-raag-kanso",
+  "categoryName": "रागु कंसो",
+  "romanCategoryName": "Raag Kanso",
+  "title": "आहे प्रेम जो पंधु अणांगो",
+  "romanTitle": "Aahe Prem Jo Padh Anango",
+  "firstLine": "आहे प्रेम जो पंधु अणांगो",
+  "heading": "।। रागु कंसो भजनु ।। 18 ।। 445 ।।",
+  "tek": [
+    "आहे प्रेम जो पंधु अणांगो ।",
+    "ही दुख्यो लंघणु आहि लांघो"
+  ],
+  "romanTek": [
+    "Aahe Prem Jo Padh Anango",
+    "Hi Dukhyo Langhan Aahi Langho"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जेको सखित्यूं सूर सहाए, हले ततीअ थधीअ में काहे,",
+        "सभु लाहे सिर जो सांगो ॥"
+      ],
+      "romanLines": [
+        "Jeko Sakhityun Sur Sahae, Hale Tatia Thadhia Mein Kahe,",
+        "Sab Laahe Sir Jo Sango"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सो पारि पवे हिन तड़ खां, जो कीन डिजे कंहिं अड़ खां,",
+        "गलि पाए गिला जो घांघो"
+      ],
+      "romanLines": [
+        "So Paar Pave Hin Tar Khaan, Jo Kin Dije Kahin Ar Khaan,",
+        "Gal Paaye Gila Jo Ghangho"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ही प्रेमु न सस्तो जाणिजि, कटे कंधु कुल्हनि खां आणिजि,",
+        "ही मुल्ह खां आहि महांगो"
+      ],
+      "romanLines": [
+        "Hi Prem Na Sasto Janij, Kate Kadh Kulhan Khaan Anij,",
+        "Hi Mulh Khaan Aahi Mahango"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सोई पाए, जो लोक लजाऊ लाहे,",
+        "ही सौदो नांहिं सहांगो"
+      ],
+      "romanLines": [
+        "Kahe Teu Soi Paaye, Jo Lok Lajau Laahe,",
+        "Hi Saudo Nanhin Sahango"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आहे प्रेम जो पंधु अणांगो ।",
+      "ही दुख्यो लंघणु आहि लांघो"
+    ],
+    [
+      "जेको सखित्यूं सूर सहाए, हले ततीअ थधीअ में काहे,",
+      "सभु लाहे सिर जो सांगो ॥"
+    ],
+    [
+      "सो पारि पवे हिन तड़ खां, जो कीन डिजे कंहिं अड़ खां,",
+      "गलि पाए गिला जो घांघो"
+    ],
+    [
+      "ही प्रेमु न सस्तो जाणिजि, कटे कंधु कुल्हनि खां आणिजि,",
+      "ही मुल्ह खां आहि महांगो"
+    ],
+    [
+      "कहे टेऊँ सोई पाए, जो लोक लजाऊ लाहे,",
+      "ही सौदो नांहिं सहांगो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aahe Prem Jo Padh Anango",
+      "Hi Dukhyo Langhan Aahi Langho"
+    ],
+    [
+      "Jeko Sakhityun Sur Sahae, Hale Tatia Thadhia Mein Kahe,",
+      "Sab Laahe Sir Jo Sango"
+    ],
+    [
+      "So Paar Pave Hin Tar Khaan, Jo Kin Dije Kahin Ar Khaan,",
+      "Gal Paaye Gila Jo Ghangho"
+    ],
+    [
+      "Hi Prem Na Sasto Janij, Kate Kadh Kulhan Khaan Anij,",
+      "Hi Mulh Khaan Aahi Mahango"
+    ],
+    [
+      "Kahe Teu Soi Paaye, Jo Lok Lajau Laahe,",
+      "Hi Saudo Nanhin Sahango"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kanso",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 18,
+  "overallOrder": 445,
+  "bhajanNumber": 445,
+  "pageNumber": 247,
+  "pageLabel": "247",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 247",
+  "updatedAt": "2026-12-21"
+}

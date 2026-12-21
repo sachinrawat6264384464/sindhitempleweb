@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-sachi-mauj-andar-mein-aahe-dise-munhun-marhia-ko-paaye",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sachi-mauj-andar-mein-aahe-dise-munhun-marhia-ko-paaye",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "सची मौज अन्दर में आहे, दिसे मुंहुँ मढ़ीअ को पाए",
+  "romanTitle": "Sachi Mauj Andar Mein Aahe, Dise Munhun Marhia Ko Paaye",
+  "firstLine": "सची मौज अन्दर में आहे, दिसे मुंहुँ मढ़ीअ को पाए",
+  "heading": "।। रागु पहाड़ी भजनु ।। 45 ।। 490 ।।",
+  "tek": [
+    "सची मौज अन्दर में आहे, दिसे मुंहुँ मढ़ीअ को पाए"
+  ],
+  "romanTek": [
+    "Sachi Mauj Andar Mein Aahe, Dise Munhun Marhia Ko Paaye"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जिनि पाण में झाती पाती, तिनि अलखु कयो इसिबाती।",
+        "तंहिं रमिज़ में रूह रलाए ॥"
+      ],
+      "romanLines": [
+        "Jan Paan Mein Jhati Pati, Tin Alakh Kayo Isibati",
+        "Tahin Ramiz Mein Ruh Ralae"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "करे तनु मनु जो कुरिबानी, पसे पिर जी सो पेशानी ।",
+        "हिति कांयर जो कमु नाहे"
+      ],
+      "romanLines": [
+        "Kre Tan Man Jo Kuribani, Pase Pir Ji So Peshani",
+        "Hit Kanyar Jo Kam Naahe"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जो बेसिर थी हिति ईदो, सो मस्तु मौज में थींदो ।",
+        "सभु लोक लजाऊँ लाहे"
+      ],
+      "romanLines": [
+        "Jo Besir Thi Hit Ido, So Mast Mauj Mein Thindo",
+        "Sab Lok Lajaun Laahe"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "केई टेऊँ थ्या मतिवाला । पी मौज बहर जा प्याला ।",
+        "तन मन जो भासु भुलाए"
+      ],
+      "romanLines": [
+        "Krei Teun Thya Mativala | Pi Moj Bahar Ja Pyala",
+        "Tan Man Jo Bhas Bhulae"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सची मौज अन्दर में आहे, दिसे मुंहुँ मढ़ीअ को पाए"
+    ],
+    [
+      "जिनि पाण में झाती पाती, तिनि अलखु कयो इसिबाती।",
+      "तंहिं रमिज़ में रूह रलाए ॥"
+    ],
+    [
+      "करे तनु मनु जो कुरिबानी, पसे पिर जी सो पेशानी ।",
+      "हिति कांयर जो कमु नाहे"
+    ],
+    [
+      "जो बेसिर थी हिति ईदो, सो मस्तु मौज में थींदो ।",
+      "सभु लोक लजाऊँ लाहे"
+    ],
+    [
+      "केई टेऊँ थ्या मतिवाला । पी मौज बहर जा प्याला ।",
+      "तन मन जो भासु भुलाए"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sachi Mauj Andar Mein Aahe, Dise Munhun Marhia Ko Paaye"
+    ],
+    [
+      "Jan Paan Mein Jhati Pati, Tin Alakh Kayo Isibati",
+      "Tahin Ramiz Mein Ruh Ralae"
+    ],
+    [
+      "Kre Tan Man Jo Kuribani, Pase Pir Ji So Peshani",
+      "Hit Kanyar Jo Kam Naahe"
+    ],
+    [
+      "Jo Besir Thi Hit Ido, So Mast Mauj Mein Thindo",
+      "Sab Lok Lajaun Laahe"
+    ],
+    [
+      "Krei Teun Thya Mativala | Pi Moj Bahar Ja Pyala",
+      "Tan Man Jo Bhas Bhulae"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 45,
+  "overallOrder": 490,
+  "bhajanNumber": 490,
+  "pageNumber": 271,
+  "pageLabel": "271",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 271",
+  "updatedAt": "2026-12-21"
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-jo-prem-prabhu-saan-paaye-tahin-bhakt-khe-ko-na-satae",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jo-prem-prabhu-saan-paaye-tahin-bhakt-khe-ko-na-satae",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "जो प्रेमु प्रभूअ सां पाए, तंहिं भक्त खे को न सताए",
+  "romanTitle": "Jo Prem Prabhu Saan Paaye, Tahin Bhakt Khe Ko Na Satae",
+  "firstLine": "जो प्रेमु प्रभूअ सां पाए, तंहिं भक्त खे को न सताए",
+  "heading": "।। रागु पहाड़ी भजनु ।। 47 ।। 492 ।।",
+  "tek": [
+    "जो प्रेमु प्रभूअ सां पाए, तंहिं भक्त खे को न सताए"
+  ],
+  "romanTek": [
+    "Jo Prem Prabhu Saan Paaye, Tahin Bhakt Khe Ko Na Satae"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हीअ मुहिणी आहे माया, जँहिं जग जा जीव भुलाया ।",
+        "पर भयितनि खे न भुलाए"
+      ],
+      "romanLines": [
+        "Hia Muhini Aahe Maya, Janh Jag Ja Jiv Bhulaya",
+        "Par Bhagitan Khe Na Bhulae"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मनु कपटी आहे कारो, जंहिं जगतु मुंझायो सारो ।",
+        "पर भयितनि खे न मुंझाए"
+      ],
+      "romanLines": [
+        "Man Kapti Aahe Karo, Janhin Jagat Munjhayo Saro",
+        "Par Bhagitan Khe Na Munjhae"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जमुकालु कठिनु दुखदाई, जंहिं सारी सृष्टि कंबाई ।",
+        "पर भयितनि खे न कंबाए"
+      ],
+      "romanLines": [
+        "Jamukal Kathin Dukhdai, Jahin Sari Srishti Kambai",
+        "Par Bhagitan Khe Na Kambae"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ; जे हितु चाहियो,मनु भणिवत साणु मिलायो।",
+        "सुख पायो हरि खे ध्याए"
+      ],
+      "romanLines": [
+        "Kahe Teun Je Hit Chahiyoman Bhagivat Saan Milayo",
+        "Sukh Payo Hari Khe Dhyae"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जो प्रेमु प्रभूअ सां पाए, तंहिं भक्त खे को न सताए"
+    ],
+    [
+      "हीअ मुहिणी आहे माया, जँहिं जग जा जीव भुलाया ।",
+      "पर भयितनि खे न भुलाए"
+    ],
+    [
+      "मनु कपटी आहे कारो, जंहिं जगतु मुंझायो सारो ।",
+      "पर भयितनि खे न मुंझाए"
+    ],
+    [
+      "जमुकालु कठिनु दुखदाई, जंहिं सारी सृष्टि कंबाई ।",
+      "पर भयितनि खे न कंबाए"
+    ],
+    [
+      "कहे टेऊँ; जे हितु चाहियो,मनु भणिवत साणु मिलायो।",
+      "सुख पायो हरि खे ध्याए"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jo Prem Prabhu Saan Paaye, Tahin Bhakt Khe Ko Na Satae"
+    ],
+    [
+      "Hia Muhini Aahe Maya, Janh Jag Ja Jiv Bhulaya",
+      "Par Bhagitan Khe Na Bhulae"
+    ],
+    [
+      "Man Kapti Aahe Karo, Janhin Jagat Munjhayo Saro",
+      "Par Bhagitan Khe Na Munjhae"
+    ],
+    [
+      "Jamukal Kathin Dukhdai, Jahin Sari Srishti Kambai",
+      "Par Bhagitan Khe Na Kambae"
+    ],
+    [
+      "Kahe Teun Je Hit Chahiyoman Bhagivat Saan Milayo",
+      "Sukh Payo Hari Khe Dhyae"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 47,
+  "overallOrder": 492,
+  "bhajanNumber": 492,
+  "pageNumber": 272,
+  "pageLabel": "272",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 272",
+  "updatedAt": "2026-12-21"
+}

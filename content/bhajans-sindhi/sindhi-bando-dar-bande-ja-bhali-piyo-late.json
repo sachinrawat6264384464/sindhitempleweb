@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-bando-dar-bande-ja-bhali-piyo-late",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-bando-dar-bande-ja-bhali-piyo-late",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "बन्दो दर बन्दे जा भली पियो लटे",
+  "romanTitle": "Bando Dar Bande Ja Bhali Piyo Late",
+  "firstLine": "बन्दो दर बन्दे जा भली पियो लटे",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 20 ।। 552 ।।",
+  "tek": [
+    "बन्दो दर बन्दे जा भली पियो लटे।",
+    "लटे छा कंदो दर प्रभू जे पटे"
+  ],
+  "romanTek": [
+    "Bando Dar Bande Ja Bhali Piyo Late",
+    "Late Chha Kado Dar Prabhu Je Pate"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रहे रामु राज़ी बन्दो छा कंदो,",
+        "मटे मुंहुं न मालिकु मटे भलि बन्दो"
+      ],
+      "romanLines": [
+        "Rahe Ram Razi Bando Chha Kando,",
+        "Mate Munhun Na Malik Mate Bhal Bando"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "छठे घरु फिटाए बन्दो जे खणी,",
+        "सघे केरू डाहे अदे जे धणी"
+      ],
+      "romanLines": [
+        "Chhade Ghar Phitae Bando Je Khani,",
+        "Saghe Ker Dahe Ade Je Dhani"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ बढ़ तूं शरणि राम जी ।",
+        "छदे आश मन मां ख़लिक आम जी"
+      ],
+      "romanLines": [
+        "Kahe Teun Vadh Tu Sharan Ram Ji",
+        "Chhade Ash Man Maan Khalik Am Ji"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बन्दो दर बन्दे जा भली पियो लटे।",
+      "लटे छा कंदो दर प्रभू जे पटे"
+    ],
+    [
+      "रहे रामु राज़ी बन्दो छा कंदो,",
+      "मटे मुंहुं न मालिकु मटे भलि बन्दो"
+    ],
+    [
+      "छठे घरु फिटाए बन्दो जे खणी,",
+      "सघे केरू डाहे अदे जे धणी"
+    ],
+    [
+      "कहे टेऊँ बढ़ तूं शरणि राम जी ।",
+      "छदे आश मन मां ख़लिक आम जी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Bando Dar Bande Ja Bhali Piyo Late",
+      "Late Chha Kado Dar Prabhu Je Pate"
+    ],
+    [
+      "Rahe Ram Razi Bando Chha Kando,",
+      "Mate Munhun Na Malik Mate Bhal Bando"
+    ],
+    [
+      "Chhade Ghar Phitae Bando Je Khani,",
+      "Saghe Ker Dahe Ade Je Dhani"
+    ],
+    [
+      "Kahe Teun Vadh Tu Sharan Ram Ji",
+      "Chhade Ash Man Maan Khalik Am Ji"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 20,
+  "overallOrder": 552,
+  "bhajanNumber": 552,
+  "pageNumber": 306,
+  "pageLabel": "306",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 306",
+  "updatedAt": "2026-12-21"
+}

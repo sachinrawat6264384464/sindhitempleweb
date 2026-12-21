@@ -1,0 +1,139 @@
+{
+  "id": "sindhi-jot-jaghai-jot-jagai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jot-jaghai-jot-jagai",
+  "categoryId": "sindhi-raag-maalkanso",
+  "categoryName": "रागु मालकंसो",
+  "romanCategoryName": "Raag Maalkanso",
+  "title": "जोति जणाइ जोति जगाइ",
+  "romanTitle": "Jot Jaghai Jot Jagai",
+  "firstLine": "जोति जणाइ जोति जगाइ",
+  "heading": "।। रागु मालकंसो भजनु ।। 5 ।। 401 ।।",
+  "tek": [
+    "जोति जणाइ जोति जगाइ।",
+    "हिरदे में ज्ञान जी जोति जग़ाइ"
+  ],
+  "romanTek": [
+    "Jot Jaghai Jot Jagai",
+    "Hirde Mein Gyaan Ji Jot Jagai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जन्म जन्म अविद्या अन्धियारे, दुखी कयो तोखे आ प्यारे ।",
+        "हाणे लगी सत्गुर जे लारे, ज्ञानु वठी अज्ञानु नसाइ"
+      ],
+      "romanLines": [
+        "Janm Janm Avidya Andhiyare, Dukhi Kayo Tokhe Aa Pyare",
+        "Hane Lagi Satgur Je Lare, Gyaan Vathi Agyan Nasai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ऋषिनि मुनिनि हीअ जोति जगाई, वृति विवेक विज्ञान लगाई।",
+        "मन जी भेद शभ्रान्ति मिटाई, तूं भी भेद श्रान्ति मिटाइ"
+      ],
+      "romanLines": [
+        "Rishini Munin Hia Jot Jagai, Vrit Vivek Vigyan Lagai",
+        "Man Ji Bhed Bhrant Mitai, Tu Bhi Bhed Bhrant Mitai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ज्ञान बिना ना थे रोशिनाई, मोह सन्दी ना मिटे ऊंदाही।",
+        "संतनि वेदनि साख सुणाई, वटिविवेक जी जीअ में जलाइ"
+      ],
+      "romanLines": [
+        "Gyaan Bina Na The Roshinai, Moh Sandi Na Mite Undahi",
+        "Santan Vedan Sakh Sunai, Vat Vivek Ji Jia Mein Jalai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "ज्ञान बिना ना मुक्ती थींदें, जूणि जन्म में हर हर ईंदें ।",
+        "पाप पुण्य जा हिसाब दींदें,कहे टेऊँ हीअ जाल्हि हण्डाइ"
+      ],
+      "romanLines": [
+        "Gyaan Bina Na Mukti Thinde, Jun Janm Mein Har Har Iden",
+        "Paap Puny Ja Hisab Dindekhe Teun Hia Galh Handai"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "डक"
+      ],
+      "romanLines": [
+        "Dak"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जोति जणाइ जोति जगाइ।",
+      "हिरदे में ज्ञान जी जोति जग़ाइ"
+    ],
+    [
+      "जन्म जन्म अविद्या अन्धियारे, दुखी कयो तोखे आ प्यारे ।",
+      "हाणे लगी सत्गुर जे लारे, ज्ञानु वठी अज्ञानु नसाइ"
+    ],
+    [
+      "ऋषिनि मुनिनि हीअ जोति जगाई, वृति विवेक विज्ञान लगाई।",
+      "मन जी भेद शभ्रान्ति मिटाई, तूं भी भेद श्रान्ति मिटाइ"
+    ],
+    [
+      "ज्ञान बिना ना थे रोशिनाई, मोह सन्दी ना मिटे ऊंदाही।",
+      "संतनि वेदनि साख सुणाई, वटिविवेक जी जीअ में जलाइ"
+    ],
+    [
+      "ज्ञान बिना ना मुक्ती थींदें, जूणि जन्म में हर हर ईंदें ।",
+      "पाप पुण्य जा हिसाब दींदें,कहे टेऊँ हीअ जाल्हि हण्डाइ"
+    ],
+    [
+      "डक"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jot Jaghai Jot Jagai",
+      "Hirde Mein Gyaan Ji Jot Jagai"
+    ],
+    [
+      "Janm Janm Avidya Andhiyare, Dukhi Kayo Tokhe Aa Pyare",
+      "Hane Lagi Satgur Je Lare, Gyaan Vathi Agyan Nasai"
+    ],
+    [
+      "Rishini Munin Hia Jot Jagai, Vrit Vivek Vigyan Lagai",
+      "Man Ji Bhed Bhrant Mitai, Tu Bhi Bhed Bhrant Mitai"
+    ],
+    [
+      "Gyaan Bina Na The Roshinai, Moh Sandi Na Mite Undahi",
+      "Santan Vedan Sakh Sunai, Vat Vivek Ji Jia Mein Jalai"
+    ],
+    [
+      "Gyaan Bina Na Mukti Thinde, Jun Janm Mein Har Har Iden",
+      "Paap Puny Ja Hisab Dindekhe Teun Hia Galh Handai"
+    ],
+    [
+      "Dak"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-maalkanso",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 401,
+  "bhajanNumber": 401,
+  "pageNumber": 223,
+  "pageLabel": "223",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 223",
+  "updatedAt": "2026-12-21"
+}

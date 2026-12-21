@@ -1,0 +1,89 @@
+{
+  "id": "sindhi-santan-sang-mahan-pato-mu-bhag-bhale-saan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santan-sang-mahan-pato-mu-bhag-bhale-saan",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "संतनि संगु महानु, पातो मूं भार भले सां",
+  "romanTitle": "Santan Sang Mahan, Pato Mu Bhag Bhale Saan",
+  "firstLine": "संतनि संगु महानु, पातो मूं भार भले सां",
+  "heading": "।। रागु पहाड़ी भजनु ।। 2 ।। 447 ।।",
+  "tek": [
+    "संतनि संगु महानु, पातो मूं भार भले सां"
+  ],
+  "romanTek": [
+    "Santan Sang Mahan, Pato Mu Bhag Bhale Saan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "संतनि पंहिंजो भालु भलाए, दिनों दर्शनु दानु"
+      ],
+      "romanLines": [
+        "Santan Pahinjo Bhal Bhalae, Dinon Darshan Dan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "भावु भगति संतोषु सबूरी, प्रेमु दिनो प्रधानु"
+      ],
+      "romanLines": [
+        "Bhav Bhaghat Santosh Saburi, Prem Dino Pradhan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ जिनि कृपा धारे, कयड़ो कुलु कल्यानु"
+      ],
+      "romanLines": [
+        "Kahe Teun Jin Kripa Dhare, Kayro Kul Kalyan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संतनि संगु महानु, पातो मूं भार भले सां"
+    ],
+    [
+      "संतनि पंहिंजो भालु भलाए, दिनों दर्शनु दानु"
+    ],
+    [
+      "भावु भगति संतोषु सबूरी, प्रेमु दिनो प्रधानु"
+    ],
+    [
+      "कहे टेऊँ जिनि कृपा धारे, कयड़ो कुलु कल्यानु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santan Sang Mahan, Pato Mu Bhag Bhale Saan"
+    ],
+    [
+      "Santan Pahinjo Bhal Bhalae, Dinon Darshan Dan"
+    ],
+    [
+      "Bhav Bhaghat Santosh Saburi, Prem Dino Pradhan"
+    ],
+    [
+      "Kahe Teun Jin Kripa Dhare, Kayro Kul Kalyan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 447,
+  "bhajanNumber": 447,
+  "pageNumber": 248,
+  "pageLabel": "248",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 248",
+  "updatedAt": "2026-12-21"
+}

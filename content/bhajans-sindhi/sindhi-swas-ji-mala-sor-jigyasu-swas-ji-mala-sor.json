@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-swas-ji-mala-sor-jigyasu-swas-ji-mala-sor",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-swas-ji-mala-sor-jigyasu-swas-ji-mala-sor",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "स्वास जी माला सोरि जिज्ञासू, स्वास जी माला सोरि",
+  "romanTitle": "Swas Ji Mala Sor Jigyasu, Swas Ji Mala Sor",
+  "firstLine": "स्वास जी माला सोरि जिज्ञासू, स्वास जी माला सोरि",
+  "heading": "।। रागु आसा भजनु ।। 24 ।। 56 ।।",
+  "tek": [
+    "स्वास जी माला सोरि जिज्ञासू, स्वास जी माला सोरि"
+  ],
+  "romanTek": [
+    "Swas Ji Mala Sor Jigyasu, Swas Ji Mala Sor"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "स्वास जी माला सोरि सवेलो, आसणु मारे वेहु अकेलो।",
+        "मन मोहन सां करि तूँ मेलो, ओर उन्हीअ सां ओरि"
+      ],
+      "romanLines": [
+        "Swas Ji Mala Sor Savelo, Asan Mare Veh Akelo",
+        "Man Mohan Saan Kar Tun Melo, Or Unhia Saan Or"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "स्वास जी बोली सही सुझाणिजि, अठई पहर अन्दर में आणिजि।",
+        "मौज मिली तूं तँहिंसां माणिजि, चेतनु थी सा चोरि"
+      ],
+      "romanLines": [
+        "Swas Ji Boli Sahi Sunjanij, Athi Pahar Andar Mein Anij",
+        "Mauj Mili Tu Tanhinsan Manij, Chetan Thi Saan Chor"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "स्वासनि रूपी शुक्ती आहे, शुक्तीअ में हिकु मोती आहे।",
+        "मोतीअ में जा ज्योती आहे, ज्योतीअ सां जीउ जोड़ि"
+      ],
+      "romanLines": [
+        "Svasan Rupi Shukti Aahe, Shuktia Mein Hik Moti Aahe",
+        "Motia Mein Ja Jyoti Aahe, Jyotia Saan Jiu Jor"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "स्वास जी माला फ़िरे सदाई, कंहिं कंहिं गुरूमुख सोझी पाई।",
+        "कहे टेऊँ जंहिं सुरिति समाई, तनु मनु तंहिंतां घोरि"
+      ],
+      "romanLines": [
+        "Swas Ji Mala Phire Sadai, Kahin Kahin Gurumukh Sojhi Pai",
+        "Kahe Teun Janhin Surti Samai, Tan Man Tanhitan Ghor"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "स्वास जी माला सोरि जिज्ञासू, स्वास जी माला सोरि"
+    ],
+    [
+      "स्वास जी माला सोरि सवेलो, आसणु मारे वेहु अकेलो।",
+      "मन मोहन सां करि तूँ मेलो, ओर उन्हीअ सां ओरि"
+    ],
+    [
+      "स्वास जी बोली सही सुझाणिजि, अठई पहर अन्दर में आणिजि।",
+      "मौज मिली तूं तँहिंसां माणिजि, चेतनु थी सा चोरि"
+    ],
+    [
+      "स्वासनि रूपी शुक्ती आहे, शुक्तीअ में हिकु मोती आहे।",
+      "मोतीअ में जा ज्योती आहे, ज्योतीअ सां जीउ जोड़ि"
+    ],
+    [
+      "स्वास जी माला फ़िरे सदाई, कंहिं कंहिं गुरूमुख सोझी पाई।",
+      "कहे टेऊँ जंहिं सुरिति समाई, तनु मनु तंहिंतां घोरि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Swas Ji Mala Sor Jigyasu, Swas Ji Mala Sor"
+    ],
+    [
+      "Swas Ji Mala Sor Savelo, Asan Mare Veh Akelo",
+      "Man Mohan Saan Kar Tun Melo, Or Unhia Saan Or"
+    ],
+    [
+      "Swas Ji Boli Sahi Sunjanij, Athi Pahar Andar Mein Anij",
+      "Mauj Mili Tu Tanhinsan Manij, Chetan Thi Saan Chor"
+    ],
+    [
+      "Svasan Rupi Shukti Aahe, Shuktia Mein Hik Moti Aahe",
+      "Motia Mein Ja Jyoti Aahe, Jyotia Saan Jiu Jor"
+    ],
+    [
+      "Swas Ji Mala Phire Sadai, Kahin Kahin Gurumukh Sojhi Pai",
+      "Kahe Teun Janhin Surti Samai, Tan Man Tanhitan Ghor"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 24,
+  "overallOrder": 56,
+  "bhajanNumber": 56,
+  "pageNumber": 30,
+  "pageLabel": "30",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 30",
+  "updatedAt": "2026-12-21"
+}

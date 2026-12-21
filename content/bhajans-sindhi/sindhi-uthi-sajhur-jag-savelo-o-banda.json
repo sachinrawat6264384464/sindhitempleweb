@@ -1,0 +1,140 @@
+{
+  "id": "sindhi-uthi-sajhur-jag-savelo-o-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-uthi-sajhur-jag-savelo-o-banda",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "उथी साझुरि जागु सवेलो, ओ बन्दा",
+  "romanTitle": "Uthi Sajhur Jag Savelo, O Banda",
+  "firstLine": "उथी साझुरि जागु सवेलो, ओ बन्दा",
+  "heading": "।। रागु तिलंगु भजनु ।। 53 ।। 334 ।।",
+  "tek": [
+    "उथी साझुरि जागु सवेलो, ओ बन्दा,",
+    "अथी राम जपण जो वेलो"
+  ],
+  "romanTek": [
+    "Uthi Sajhur Jag Savelo, O Banda,",
+    "Athi Ram Japan Jo Velo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "अडिड़ो वक््तु वरी ना मिलंदुड छो थो हथौं विज्माईं ।",
+        "भोग रसनि में भोरा भुलिजी पोड़ मतां पछुताई ।",
+        "करि मानुषु जन्मु सुहेलो"
+      ],
+      "romanLines": [
+        "Ahiro Vakt Vari Na Milandui Chho Tho Hatho Vinjai",
+        "Bhog Rasan Mein Bhora Bhuliji Poi Matan Pachhutai",
+        "Kar Manush Janm Suhelo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कूड़ कपट ऐं कुबिध्या सां थो मूर्ख माया जोड़ीं।",
+        "सत्गुर संतनि ईश्वर खां तूं छो थो मुंहंड़ो मोड़ीं ।",
+        "हले साणु न तोसां अधेलो"
+      ],
+      "romanLines": [
+        "Kur Kapat Ain Kubidhya Saan Tho Murkh Maya Jorin",
+        "Satgur Santan Ishwar Khaan Tu Chho Tho Munhanro Morin",
+        "Hale Saan Na Tosan Adhelo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "थोरे जीअण खातिर जग में छो थो पाप कमाई ।",
+        "पापनि जो फलु दुखु थी दाढो सोचे दिसु मन माहीं ।",
+        "हितां वेंदें रुअंदो अकेलो"
+      ],
+      "romanLines": [
+        "Thore Jian Khatir Jag Mein Chho Tho Paap Kamai",
+        "Papan Jo Phal Dukh Thi Dadho Soche Dis Man Mahin",
+        "Hitan Vede Ruando Akelo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "लोक बिन्हीं में सुखु जे चाहीं करि प्रभूअ खे प्यारो ।",
+        "कहे टेऊँ मनु पंहिंजो मारे पाइजि मोक्ष द्वारो ।",
+        "मन मोहन सां करि मेलो"
+      ],
+      "romanLines": [
+        "Lok Binhin Mein Sukh Je Chahin Kar Prabhu Khe Pyaro",
+        "Kahe Teun Man Pahinjo Mare Paaij Moksh Dvaro",
+        "Man Mohan Saan Kar Melo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "उथी साझुरि जागु सवेलो, ओ बन्दा,",
+      "अथी राम जपण जो वेलो"
+    ],
+    [
+      "अडिड़ो वक््तु वरी ना मिलंदुड छो थो हथौं विज्माईं ।",
+      "भोग रसनि में भोरा भुलिजी पोड़ मतां पछुताई ।",
+      "करि मानुषु जन्मु सुहेलो"
+    ],
+    [
+      "कूड़ कपट ऐं कुबिध्या सां थो मूर्ख माया जोड़ीं।",
+      "सत्गुर संतनि ईश्वर खां तूं छो थो मुंहंड़ो मोड़ीं ।",
+      "हले साणु न तोसां अधेलो"
+    ],
+    [
+      "थोरे जीअण खातिर जग में छो थो पाप कमाई ।",
+      "पापनि जो फलु दुखु थी दाढो सोचे दिसु मन माहीं ।",
+      "हितां वेंदें रुअंदो अकेलो"
+    ],
+    [
+      "लोक बिन्हीं में सुखु जे चाहीं करि प्रभूअ खे प्यारो ।",
+      "कहे टेऊँ मनु पंहिंजो मारे पाइजि मोक्ष द्वारो ।",
+      "मन मोहन सां करि मेलो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Uthi Sajhur Jag Savelo, O Banda,",
+      "Athi Ram Japan Jo Velo"
+    ],
+    [
+      "Ahiro Vakt Vari Na Milandui Chho Tho Hatho Vinjai",
+      "Bhog Rasan Mein Bhora Bhuliji Poi Matan Pachhutai",
+      "Kar Manush Janm Suhelo"
+    ],
+    [
+      "Kur Kapat Ain Kubidhya Saan Tho Murkh Maya Jorin",
+      "Satgur Santan Ishwar Khaan Tu Chho Tho Munhanro Morin",
+      "Hale Saan Na Tosan Adhelo"
+    ],
+    [
+      "Thore Jian Khatir Jag Mein Chho Tho Paap Kamai",
+      "Papan Jo Phal Dukh Thi Dadho Soche Dis Man Mahin",
+      "Hitan Vede Ruando Akelo"
+    ],
+    [
+      "Lok Binhin Mein Sukh Je Chahin Kar Prabhu Khe Pyaro",
+      "Kahe Teun Man Pahinjo Mare Paaij Moksh Dvaro",
+      "Man Mohan Saan Kar Melo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 53,
+  "overallOrder": 334,
+  "bhajanNumber": 334,
+  "pageNumber": 186,
+  "pageLabel": "186",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 186",
+  "updatedAt": "2026-12-21"
+}
