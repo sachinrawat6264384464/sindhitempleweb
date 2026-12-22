@@ -503,8 +503,8 @@ def make_bhajan_record(
         slug = f"{base_slug}-{overall_num}"
     used_slugs.add(slug)
 
-    dev_lyrics = ([dev_tek] if dev_tek else []) + dev_verses
-    rom_lyrics = ([rom_tek] if rom_tek else []) + rom_verses
+    dev_lyrics = dev_verses
+    rom_lyrics = rom_verses
 
     verses_objs = []
     for i, v_lines in enumerate(dev_verses, start=1):

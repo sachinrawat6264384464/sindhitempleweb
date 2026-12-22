@@ -19,10 +19,17 @@ export default function HomeLyricsPreview({ bhajans }: HomeLyricsPreviewProps) {
 
   const handleCopy = async () => {
     if (!selectedBhajan) return;
-    const text =
+    const stanzas =
       activeScript === "hindi"
-        ? selectedBhajan.lyrics.map((st) => st.join("\n")).join("\n\n")
-        : selectedBhajan.romanLyrics.map((st) => st.join("\n")).join("\n\n");
+        ? [
+            ...(selectedBhajan.tek?.length ? [selectedBhajan.tek] : []),
+            ...selectedBhajan.lyrics,
+          ]
+        : [
+            ...(selectedBhajan.romanTek?.length ? [selectedBhajan.romanTek] : []),
+            ...selectedBhajan.romanLyrics,
+          ];
+    const text = stanzas.map((st) => st.join("\n")).join("\n\n");
 
     try {
       await navigator.clipboard.writeText(
@@ -173,69 +180,89 @@ export default function HomeLyricsPreview({ bhajans }: HomeLyricsPreviewProps) {
           {/* Actual Verses / Stanzas */}
           <div className="space-y-6 max-w-2xl">
             {activeScript === "hindi" ? (
-              selectedBhajan.lyrics.map((stanza, sIdx) => (
-                <div
-                  key={sIdx}
-                  className={`p-4 sm:p-5 rounded-xl border shadow-2xs font-serif ${
-                    sIdx === 0
-                      ? "bg-amber-50/80 border-amber-200"
-                      : "bg-white/80 border-stone-200/70"
-                  }`}
-                  lang="hi"
-                >
-                  <div className="text-[11px] font-sans font-bold uppercase tracking-wider mb-2">
-                    {sIdx === 0 ? (
+              <>
+                {selectedBhajan.tek && selectedBhajan.tek.length > 0 && (
+                  <div
+                    className="p-4 sm:p-5 rounded-xl border shadow-2xs font-serif bg-amber-50/80 border-amber-200"
+                    lang="hi"
+                  >
+                    <div className="text-[11px] font-sans font-bold uppercase tracking-wider mb-2">
                       <span className="inline-flex items-center px-2.5 py-0.5 rounded-md bg-amber-200 text-amber-950">
                         टेक (Tek)
                       </span>
-                    ) : (
-                      <span className="text-amber-800">पद {sIdx}</span>
-                    )}
+                    </div>
+                    {selectedBhajan.tek.map((line, lIdx) => (
+                      <p
+                        key={lIdx}
+                        className="text-base sm:text-lg leading-relaxed devanagari-text mb-1 font-semibold text-amber-950"
+                      >
+                        {line}
+                      </p>
+                    ))}
                   </div>
-                  {stanza.map((line, lIdx) => (
-                    <p
-                      key={lIdx}
-                      className={`text-base sm:text-lg leading-relaxed devanagari-text mb-1 ${
-                        sIdx === 0 ? "font-semibold text-amber-950" : "text-stone-900"
-                      }`}
-                    >
-                      {line}
-                    </p>
-                  ))}
-                </div>
-              ))
+                )}
+                {selectedBhajan.lyrics.map((stanza, sIdx) => (
+                  <div
+                    key={sIdx}
+                    className="p-4 sm:p-5 rounded-xl border shadow-2xs font-serif bg-white/80 border-stone-200/70"
+                    lang="hi"
+                  >
+                    <div className="text-[11px] font-sans font-bold uppercase tracking-wider mb-2">
+                      <span className="text-amber-800">पद {sIdx + 1}</span>
+                    </div>
+                    {stanza.map((line, lIdx) => (
+                      <p
+                        key={lIdx}
+                        className="text-base sm:text-lg leading-relaxed devanagari-text mb-1 text-stone-900"
+                      >
+                        {line}
+                      </p>
+                    ))}
+                  </div>
+                ))}
+              </>
             ) : (
-              selectedBhajan.romanLyrics.map((stanza, sIdx) => (
-                <div
-                  key={sIdx}
-                  className={`p-4 sm:p-5 rounded-xl border shadow-2xs font-serif ${
-                    sIdx === 0
-                      ? "bg-amber-50/80 border-amber-200"
-                      : "bg-white/80 border-stone-200/70"
-                  }`}
-                  lang="en-IN"
-                >
-                  <div className="text-[11px] font-sans font-bold uppercase tracking-wider mb-2">
-                    {sIdx === 0 ? (
+              <>
+                {selectedBhajan.romanTek && selectedBhajan.romanTek.length > 0 && (
+                  <div
+                    className="p-4 sm:p-5 rounded-xl border shadow-2xs font-serif bg-amber-50/80 border-amber-200"
+                    lang="en-IN"
+                  >
+                    <div className="text-[11px] font-sans font-bold uppercase tracking-wider mb-2">
                       <span className="inline-flex items-center px-2.5 py-0.5 rounded-md bg-amber-200 text-amber-950">
                         Tek (Refrain)
                       </span>
-                    ) : (
-                      <span className="text-amber-800">Verse {sIdx}</span>
-                    )}
+                    </div>
+                    {selectedBhajan.romanTek.map((line, lIdx) => (
+                      <p
+                        key={lIdx}
+                        className="text-base sm:text-lg leading-relaxed mb-1 font-semibold text-amber-950"
+                      >
+                        {line}
+                      </p>
+                    ))}
                   </div>
-                  {stanza.map((line, lIdx) => (
-                    <p
-                      key={lIdx}
-                      className={`text-base sm:text-lg leading-relaxed mb-1 ${
-                        sIdx === 0 ? "font-semibold text-amber-950" : "text-stone-800"
-                      }`}
-                    >
-                      {line}
-                    </p>
-                  ))}
-                </div>
-              ))
+                )}
+                {selectedBhajan.romanLyrics.map((stanza, sIdx) => (
+                  <div
+                    key={sIdx}
+                    className="p-4 sm:p-5 rounded-xl border shadow-2xs font-serif bg-white/80 border-stone-200/70"
+                    lang="en-IN"
+                  >
+                    <div className="text-[11px] font-sans font-bold uppercase tracking-wider mb-2">
+                      <span className="text-amber-800">Verse {sIdx + 1}</span>
+                    </div>
+                    {stanza.map((line, lIdx) => (
+                      <p
+                        key={lIdx}
+                        className="text-base sm:text-lg leading-relaxed mb-1 text-stone-800"
+                      >
+                        {line}
+                      </p>
+                    ))}
+                  </div>
+                ))}
+              </>
             )}
           </div>
 

@@ -128,10 +128,14 @@ async function migrateSindhiBook() {
       const slice = bhajans.slice(i, i + CHUNK);
 
       const fullLyricsArr = slice.map((b) =>
-        (b.lyrics || []).map((st) => st.join("\n")).join("\n\n")
+        [...(b.tek?.length ? [b.tek] : []), ...(b.lyrics || [])]
+          .map((st) => st.join("\n"))
+          .join("\n\n")
       );
       const fullRomanArr = slice.map((b) =>
-        (b.romanLyrics || []).map((st) => st.join("\n")).join("\n\n")
+        [...(b.romanTek?.length ? [b.romanTek] : []), ...(b.romanLyrics || [])]
+          .map((st) => st.join("\n"))
+          .join("\n\n")
       );
       const phoneticArr = slice.map((b, idx) => {
         const rawCombined = `${b.title} ${b.romanTitle} ${fullRomanArr[idx]} ${devanagariToPhonetic(fullLyricsArr[idx])}`;
