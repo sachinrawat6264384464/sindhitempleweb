@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-sacho-dhyan-dharan-khape-dil-sachia-saan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sacho-dhyan-dharan-khape-dil-sachia-saan",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "सचो ध्यानु धारणु खपे दिलि सचीअ सां",
+  "romanTitle": "Sacho Dhyan Dharan Khape Dil Sachia Saan",
+  "firstLine": "सचो ध्यानु धारणु खपे दिलि सचीअ सां",
+  "heading": "।। रागु भैरवी भजनु ।। 21 ।। 166 ।।",
+  "tek": [
+    "सचो ध्यानु धारणु खपे दिलि सचीअ सां",
+    "प्रभूअ खे पुकारणु खपे दिलि सचीअ सां"
+  ],
+  "romanTek": [
+    "Sacho Dhyan Dharan Khape Dil Sachia Saan",
+    "Prabhu Khe Pukaran Khape Dil Sachia Saan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कयुड़ कौलु जोई जपींदुसि हरीअ खे",
+        "पिरणु सोई पारणु खपे दिलि सचीअ सां"
+      ],
+      "romanLines": [
+        "Kayui Kaul Joi Japindus Hari Khe",
+        "Piran Soi Paran Khape Dil Sachia Saan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "वठी ओट सत्युर सचनि सत्पुरुषनि जी",
+        "सदा मन खे मारणु खपे दिलि सचीअ सां"
+      ],
+      "romanLines": [
+        "Vathi Ot Satgur Sachan Satpurushan Ji",
+        "Sada Man Khe Maran Khape Dil Sachia Saan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "ब्रह्म जीव विच में जो पड़िदो पियो आ",
+        "उहो पड़िदो टारणु खपे दिलि सचीअ सां"
+      ],
+      "romanLines": [
+        "Brahm Jiv Vich Mein Jo Parido Piyo Aa",
+        "Uho Parido Taran Khape Dil Sachia Saan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ तोमें जो साक्षी रहे थो",
+        "तंहींखे निहारणु खपे दिलि सचीअ सां"
+      ],
+      "romanLines": [
+        "Kahe Teun Tomen Jo Sakshi Rahe Tho",
+        "Tanhinkhe Niharan Khape Dil Sachia Saan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सचो ध्यानु धारणु खपे दिलि सचीअ सां",
+      "प्रभूअ खे पुकारणु खपे दिलि सचीअ सां"
+    ],
+    [
+      "कयुड़ कौलु जोई जपींदुसि हरीअ खे",
+      "पिरणु सोई पारणु खपे दिलि सचीअ सां"
+    ],
+    [
+      "वठी ओट सत्युर सचनि सत्पुरुषनि जी",
+      "सदा मन खे मारणु खपे दिलि सचीअ सां"
+    ],
+    [
+      "ब्रह्म जीव विच में जो पड़िदो पियो आ",
+      "उहो पड़िदो टारणु खपे दिलि सचीअ सां"
+    ],
+    [
+      "कहे टेऊँ तोमें जो साक्षी रहे थो",
+      "तंहींखे निहारणु खपे दिलि सचीअ सां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sacho Dhyan Dharan Khape Dil Sachia Saan",
+      "Prabhu Khe Pukaran Khape Dil Sachia Saan"
+    ],
+    [
+      "Kayui Kaul Joi Japindus Hari Khe",
+      "Piran Soi Paran Khape Dil Sachia Saan"
+    ],
+    [
+      "Vathi Ot Satgur Sachan Satpurushan Ji",
+      "Sada Man Khe Maran Khape Dil Sachia Saan"
+    ],
+    [
+      "Brahm Jiv Vich Mein Jo Parido Piyo Aa",
+      "Uho Parido Taran Khape Dil Sachia Saan"
+    ],
+    [
+      "Kahe Teun Tomen Jo Sakshi Rahe Tho",
+      "Tanhinkhe Niharan Khape Dil Sachia Saan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 21,
+  "overallOrder": 166,
+  "bhajanNumber": 166,
+  "pageNumber": 92,
+  "pageLabel": "92",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 92",
+  "updatedAt": "2026-12-22"
+}

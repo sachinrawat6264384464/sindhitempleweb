@@ -10,7 +10,7 @@
   "firstLine": "जद्हिं पख्री वजे परदेसि, छठे ही देसु प्रान अधारो",
   "heading": "।। रागु पीलो भजनु ।। 12 ।। 572 ।।",
   "tek": [
-    "जद्हिं पख्री वजे परदेसि, छठे ही देसु प्रान अधारो ।",
+    "जद्हिं पख्री वजे परदेसि, छठे ही देसु प्रान अधारो",
     "तदहिं पित्िरो थे बेकारो"
   ],
   "romanTek": [
@@ -36,7 +36,7 @@
         "जदर्हि पंछी खाली करे वजे थो सारो"
       ],
       "romanLines": [
-        "Hi Pinjiro Pakhia Jo Mandar Aa, Hi Sada Unhia Saan Sundar Aa,",
+        "Di Pinjiro Pakhia Jo Mandar Aa, Hi Sada Unhia Saan Sundar Aa,",
         "Jadah Panchhi Khali Kare Vanje Tho Saro"
       ]
     },
@@ -65,7 +65,7 @@
   ],
   "lyrics": [
     [
-      "जद्हिं पख्री वजे परदेसि, छठे ही देसु प्रान अधारो ।",
+      "जद्हिं पख्री वजे परदेसि, छठे ही देसु प्रान अधारो",
       "तदहिं पित्िरो थे बेकारो"
     ],
     [
@@ -95,7 +95,7 @@
       "Jad Panchhi Hin Pinjire Khaan Kare Kinaro"
     ],
     [
-      "Hi Pinjiro Pakhia Jo Mandar Aa, Hi Sada Unhia Saan Sundar Aa,",
+      "Di Pinjiro Pakhia Jo Mandar Aa, Hi Sada Unhia Saan Sundar Aa,",
       "Jadah Panchhi Khali Kare Vanje Tho Saro"
     ],
     [
@@ -107,9 +107,7 @@
       "Jadah Ser Kare Pinjre Maan Vanje Piyaro"
     ]
   ],
-  "alternateSpellings": [
-    "Di Pinjiro Pakhia Jo Mandar Aa, Hi Sada Unhia Saan Sundar Aa,"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-pilo",
     "sindhi-edition",
@@ -122,5 +120,5 @@
   "pageLabel": "315",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 315",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

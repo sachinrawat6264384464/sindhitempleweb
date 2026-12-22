@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-jag-mein-ahiro-aahe-koi-munsan-ram-milae",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jag-mein-ahiro-aahe-koi-munsan-ram-milae",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "जग में अहिड़ो आहे कोई मूंसां रामु मिलाए",
+  "romanTitle": "Jag Mein Ahiro Aahe Koi Munsan Ram Milae",
+  "firstLine": "जग में अहिड़ो आहे कोई मूंसां रामु मिलाए",
+  "heading": "।। रागु भैरवी भजनु ।। 17 ।। 162 ।।",
+  "tek": [
+    "जग में अहिड़ो आहे कोई मूंसां रामु मिलाए"
+  ],
+  "romanTek": [
+    "Jag Mein Ahiro Aahe Koi Munsan Ram Milae"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गंगा जमुना काशी जोल्यमि, जोल्यमि मथुरा ठाहे",
+        "रामु उते भी कीनकी मिलियो, हाणि व्मां किथि काहे"
+      ],
+      "romanLines": [
+        "Ganga Jamuna Kashi Golyam, Golyam Mathura Thahe",
+        "Ram Ute Bhi Kinki Miliyo, Han Vanjan Kith Kahe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "राम बिना ही नेण निमाणा, रूअनि नीरु वहाए",
+        "साइत साल बराबरि गुज़िरे, प्यास लगी मूं आहे"
+      ],
+      "romanLines": [
+        "Ram Bina Hi Nen Nimana, Ruan Nir Vahae",
+        "Sait Sal Barabar Guzire, Pyas Lagi Mu Aahe"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "परम प्यारे प्रभूअ जो मूं, जेको दरसु कराए",
+        "तनु मनु धनु दियां भेट तंहींखे, ममिता मोह मिटाए"
+      ],
+      "romanLines": [
+        "Param Pyare Prabhu Jo Mu, Jeko Daras Karae",
+        "Tan Man Dhan Diyan Bhet Tanhinkhe, Mamita Moh Mitaye"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "राम बिना मां कीनकी रहदुसि, हितिड़े मुंहिंजो छाहे",
+        "कहे टेऊँ भलि लोकु निन््दे मूं, परिवाह कंहिंजी नाहे"
+      ],
+      "romanLines": [
+        "Ram Bina Maan Kinki Rahandus, Hitire Muhinjo Chhahe",
+        "Kahe Teun Bhal Lok Ninde Mu, Parivah Kanhiji Naahe"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जग में अहिड़ो आहे कोई मूंसां रामु मिलाए"
+    ],
+    [
+      "गंगा जमुना काशी जोल्यमि, जोल्यमि मथुरा ठाहे",
+      "रामु उते भी कीनकी मिलियो, हाणि व्मां किथि काहे"
+    ],
+    [
+      "राम बिना ही नेण निमाणा, रूअनि नीरु वहाए",
+      "साइत साल बराबरि गुज़िरे, प्यास लगी मूं आहे"
+    ],
+    [
+      "परम प्यारे प्रभूअ जो मूं, जेको दरसु कराए",
+      "तनु मनु धनु दियां भेट तंहींखे, ममिता मोह मिटाए"
+    ],
+    [
+      "राम बिना मां कीनकी रहदुसि, हितिड़े मुंहिंजो छाहे",
+      "कहे टेऊँ भलि लोकु निन््दे मूं, परिवाह कंहिंजी नाहे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jag Mein Ahiro Aahe Koi Munsan Ram Milae"
+    ],
+    [
+      "Ganga Jamuna Kashi Golyam, Golyam Mathura Thahe",
+      "Ram Ute Bhi Kinki Miliyo, Han Vanjan Kith Kahe"
+    ],
+    [
+      "Ram Bina Hi Nen Nimana, Ruan Nir Vahae",
+      "Sait Sal Barabar Guzire, Pyas Lagi Mu Aahe"
+    ],
+    [
+      "Param Pyare Prabhu Jo Mu, Jeko Daras Karae",
+      "Tan Man Dhan Diyan Bhet Tanhinkhe, Mamita Moh Mitaye"
+    ],
+    [
+      "Ram Bina Maan Kinki Rahandus, Hitire Muhinjo Chhahe",
+      "Kahe Teun Bhal Lok Ninde Mu, Parivah Kanhiji Naahe"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 17,
+  "overallOrder": 162,
+  "bhajanNumber": 162,
+  "pageNumber": 90,
+  "pageLabel": "90",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 90",
+  "updatedAt": "2026-12-22"
+}

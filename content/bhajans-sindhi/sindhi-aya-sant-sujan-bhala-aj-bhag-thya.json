@@ -41,12 +41,11 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जन",
         "भणितीअ वारो भेषु दिनाऊँ, पंहिंजे मंडल साणु गदियाऊं,",
         "कयड़ा कुलु कल्यान"
       ],
       "romanLines": [
-        "Jan Varo Bhesh Dinau, Pahinje Madal Saan Gadiyau,",
+        "Bhagitia Varo Bhesh Dinau, Pahinje Madal Saan Gadiyau,",
         "Kayra Kul Kalyan"
       ]
     },
@@ -86,7 +85,6 @@
       "मिलिया से महिरवान"
     ],
     [
-      "जन",
       "भणितीअ वारो भेषु दिनाऊँ, पंहिंजे मंडल साणु गदियाऊं,",
       "कयड़ा कुलु कल्यान"
     ],
@@ -112,7 +110,7 @@
       "Miliya Se Mahirvan"
     ],
     [
-      "Jan Varo Bhesh Dinau, Pahinje Madal Saan Gadiyau,",
+      "Bhagitia Varo Bhesh Dinau, Pahinje Madal Saan Gadiyau,",
       "Kayra Kul Kalyan"
     ],
     [
@@ -124,9 +122,7 @@
       "Dhariyan Tininjo Dhyan"
     ]
   ],
-  "alternateSpellings": [
-    "Bhagitia Varo Bhesh Dinau, Pahinje Madal Saan Gadiyau,"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-saarang",
     "sindhi-edition",
@@ -139,5 +135,5 @@
   "pageLabel": "230",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 230",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

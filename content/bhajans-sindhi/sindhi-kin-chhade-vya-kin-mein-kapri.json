@@ -21,8 +21,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "हिकिड़ी कीन कबूलु कयाऊँ, बीअ कीन खे धारिनि कीन ॥!॥",
-        "कीन जी बाणी हरिदमु बोलिनि, कीन जो वचनु उचारिनि कीन"
+        "हिकिड़ी कीन कबूलु कयाऊँ, बीअ कीन खे धारिनि कीन ॥!"
       ],
       "romanLines": [
         "Hikiri Kin Kabul Kayaun, Bia Kin Khe Dharin Kin"
@@ -31,7 +30,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "कीन जो आनन्दु रोजु वठनि था, कीन जे सुख खे सारिनि कीन"
+        "कीन जी बाणी हरिदमु बोलिनि, कीन जो वचनु उचारिनि कीन"
       ],
       "romanLines": [
         "Kin Ji Bani Hardam Bolin, Kin Jo Vachan Ucharin Kin"
@@ -40,7 +39,7 @@
     {
       "verseNumber": 3,
       "lines": [
-        "कीन वारनि खे यादि करिनि से, कीन वारनि संभारिनि कीन"
+        "कीन जो आनन्दु रोजु वठनि था, कीन जे सुख खे सारिनि कीन"
       ],
       "romanLines": [
         "Kin Jo Anand Roj Vathan Tha, Kin Je Sukh Khe Sarin Kin"
@@ -49,10 +48,19 @@
     {
       "verseNumber": 4,
       "lines": [
-        "कहे ठेऊँ थ्या कीन में गुमु से, कीन जो ख्यालु उथारिनि कीन"
+        "कीन वारनि खे यादि करिनि से, कीन वारनि संभारिनि कीन"
       ],
       "romanLines": [
         "Kin Varan Khe Yad Karin Se, Kin Varan Sambharin Kin"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहे ठेऊँ थ्या कीन में गुमु से, कीन जो ख्यालु उथारिनि कीन"
+      ],
+      "romanLines": [
+        "Kahe Teun Thya Kin Mein Gum Se, Kin Jo Khyal Utharin Kin"
       ]
     }
   ],
@@ -62,7 +70,9 @@
       "कीन अन्दरि था घारिनि कीन"
     ],
     [
-      "हिकिड़ी कीन कबूलु कयाऊँ, बीअ कीन खे धारिनि कीन ॥!॥",
+      "हिकिड़ी कीन कबूलु कयाऊँ, बीअ कीन खे धारिनि कीन ॥!"
+    ],
+    [
       "कीन जी बाणी हरिदमु बोलिनि, कीन जो वचनु उचारिनि कीन"
     ],
     [
@@ -91,11 +101,12 @@
     ],
     [
       "Kin Varan Khe Yad Karin Se, Kin Varan Sambharin Kin"
+    ],
+    [
+      "Kahe Teun Thya Kin Mein Gum Se, Kin Jo Khyal Utharin Kin"
     ]
   ],
-  "alternateSpellings": [
-    "Kahe Teun Thya Kin Mein Gum Se, Kin Jo Khyal Utharin Kin"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kaamol",
     "sindhi-edition",
@@ -108,5 +119,5 @@
   "pageLabel": "232",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 232",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

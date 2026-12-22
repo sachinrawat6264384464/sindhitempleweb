@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-he-banda-bhagivan-saan-jiu-jod-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-he-banda-bhagivan-saan-jiu-jod-tu",
+  "categoryId": "sindhi-raag-tori",
+  "categoryName": "रागु तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "हे बन्दा भगिवान सां जीउ जोड़ि तूं",
+  "romanTitle": "He Banda Bhagivan Saan Jiu Jod Tu",
+  "firstLine": "हे बन्दा भगिवान सां जीउ जोड़ि तूं",
+  "heading": "।। रागु तोड़ी भजनु ।। 4 ।। 140 ।।",
+  "tek": [
+    "हे बन्दा भगिवान सां जीउ जोड़ि तूं",
+    "मोह माया ममत खां मुंहँ मोड़ि तूं"
+  ],
+  "romanTek": [
+    "He Banda Bhagivan Saan Jiu Jod Tu",
+    "Moh Maya Mamat Khaan Munhun Mor Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कुटम्बु सारो कण्डनि जो बनु जाणु ही,",
+        "बुद्धि वस्त्र तिनिसां मिली ना टोड़ि तूं"
+      ],
+      "romanLines": [
+        "Kutamb Saro Kandan Jo Ban Jan Hi,",
+        "Buddhi Vastr Tinisan Mili Na Tor Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "वक्तु विषयुनि में विञ्ाइजि ना फ़सी,",
+        "ख्यालु पंहिंजो हरि भजन में खोड़ि तूं"
+      ],
+      "romanLines": [
+        "Vakt Vishyun Mein Vinjaij Na Fasi,",
+        "Khyal Pahinjo Hari Bhajan Mein Khor Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "चार दींहँ आंहीं मुसाफ़िरू जगत में,",
+        "समुझ धारे हढ़ हुअण जो छोड़ि तूं"
+      ],
+      "romanLines": [
+        "Char Dinhan Anhin Musafir Jagat Mein,",
+        "Samujh Dhare Hath Huan Jo Chhor Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ समरु अग जो करि कठो,",
+        "प्रीति प्रभूअ सां निभाइजि तोड़ि तूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Samar Agh Jo Kar Katho,",
+        "Priti Prabhu Saan Nibhaij Tor Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हे बन्दा भगिवान सां जीउ जोड़ि तूं",
+      "मोह माया ममत खां मुंहँ मोड़ि तूं"
+    ],
+    [
+      "कुटम्बु सारो कण्डनि जो बनु जाणु ही,",
+      "बुद्धि वस्त्र तिनिसां मिली ना टोड़ि तूं"
+    ],
+    [
+      "वक्तु विषयुनि में विञ्ाइजि ना फ़सी,",
+      "ख्यालु पंहिंजो हरि भजन में खोड़ि तूं"
+    ],
+    [
+      "चार दींहँ आंहीं मुसाफ़िरू जगत में,",
+      "समुझ धारे हढ़ हुअण जो छोड़ि तूं"
+    ],
+    [
+      "कहे टेऊँ समरु अग जो करि कठो,",
+      "प्रीति प्रभूअ सां निभाइजि तोड़ि तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "He Banda Bhagivan Saan Jiu Jod Tu",
+      "Moh Maya Mamat Khaan Munhun Mor Tu"
+    ],
+    [
+      "Kutamb Saro Kandan Jo Ban Jan Hi,",
+      "Buddhi Vastr Tinisan Mili Na Tor Tu"
+    ],
+    [
+      "Vakt Vishyun Mein Vinjaij Na Fasi,",
+      "Khyal Pahinjo Hari Bhajan Mein Khor Tu"
+    ],
+    [
+      "Char Dinhan Anhin Musafir Jagat Mein,",
+      "Samujh Dhare Hath Huan Jo Chhor Tu"
+    ],
+    [
+      "Kahe Teun Samar Agh Jo Kar Katho,",
+      "Priti Prabhu Saan Nibhaij Tor Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tori",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 140,
+  "bhajanNumber": 140,
+  "pageNumber": 77,
+  "pageLabel": "77",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 77",
+  "updatedAt": "2026-12-22"
+}

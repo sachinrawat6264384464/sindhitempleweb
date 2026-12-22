@@ -23,12 +23,12 @@
       "lines": [
         "सड़ी सोज़ सिक में थियो दर्द सूरी,",
         "मतो मचु मन में बरे जीअं खूरी,",
-        "दवा दूरि करियो लगे कोन फीणो ॥"
+        "दवा दूरि करियो लगे कोन फीणो"
       ],
       "romanLines": [
-        "Sari Teun Aahiyan Asul Maan Agyani,",
-        "Diyo Gyaan Dipak Gurudev Gyani",
-        "Bharam Jo Andar Maan Andhero Mitayo"
+        "Sari Soz Sik Mein Thiyo Dard Suri,",
+        "Mato Mach Man Mein Bare Jian Khuri,",
+        "Dava Door Kariyo Lage Kon Phino"
       ]
     },
     {
@@ -39,21 +39,22 @@
         "पढ़े केरु पोथ्यूं दे थी बाहि भीणो"
       ],
       "romanLines": [
-        "Dai Raag Prabhati Bhajan || 5"
+        "Dai Jam Jogi Pur Viya Piyare,",
+        "Ruan Roz Tan Laai Nenen Nihare,",
+        "Parhe Ker Pothyu De Thi Bah Bhino"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "डी",
         "जड़ तनि जोगिनि जे सुतलु जीउ जणायो,",
         "सदा सार तनिजे तनु हीउ तयायो,",
-        "लगो मँडु मनखे सुणी साज़ु सुहिणो 3"
+        "लगो मँडु मनखे सुणी साज़ु सुहिणो"
       ],
       "romanLines": [
-        "Di Soz Sik Mein Thiyo Dard Suri,",
-        "Mato Mach Man Mein Bare Jian Khuri,",
-        "Dava Door Kariyo Lage Kon Phino"
+        "Jar Tan Jogin Je Sutal Jiu Jagayo,",
+        "Sada Sar Tanije Tan Hiu Tagayo,",
+        "Lago Mand Mankhe Suni Saj Suhino"
       ]
     },
     {
@@ -64,9 +65,9 @@
         "जनीजे मिलण लड़ थियो जीउ झीणो"
       ],
       "romanLines": [
-        "Teun Jam Jogi Pur Viya Piyare,",
-        "Ruan Roz Tan Laai Nenen Nihare,",
-        "Parhe Ker Pothyu De Thi Bah Bhino"
+        "Teun Lok Tei Sojhiyam Sabhei,",
+        "Milan Shal Muia Khe Sacha Sant Sei,",
+        "Janije Milan Lai Thiyo Jiu Jhino"
       ]
     }
   ],
@@ -78,7 +79,7 @@
     [
       "सड़ी सोज़ सिक में थियो दर्द सूरी,",
       "मतो मचु मन में बरे जीअं खूरी,",
-      "दवा दूरि करियो लगे कोन फीणो ॥"
+      "दवा दूरि करियो लगे कोन फीणो"
     ],
     [
       "दई जामु जोणी पुरि विया पियारे,",
@@ -86,10 +87,9 @@
       "पढ़े केरु पोथ्यूं दे थी बाहि भीणो"
     ],
     [
-      "डी",
       "जड़ तनि जोगिनि जे सुतलु जीउ जणायो,",
       "सदा सार तनिजे तनु हीउ तयायो,",
-      "लगो मँडु मनखे सुणी साज़ु सुहिणो 3"
+      "लगो मँडु मनखे सुणी साज़ु सुहिणो"
     ],
     [
       "टेऊँ लोक टेई सोझियमि सभेई,",
@@ -103,36 +103,27 @@
       "Viya Se Vatan De Dai Dukh Bino"
     ],
     [
-      "Sari Teun Aahiyan Asul Maan Agyani,",
-      "Diyo Gyaan Dipak Gurudev Gyani",
-      "Bharam Jo Andar Maan Andhero Mitayo"
-    ],
-    [
-      "Dai Raag Prabhati Bhajan || 5"
-    ],
-    [
-      "Di Soz Sik Mein Thiyo Dard Suri,",
+      "Sari Soz Sik Mein Thiyo Dard Suri,",
       "Mato Mach Man Mein Bare Jian Khuri,",
       "Dava Door Kariyo Lage Kon Phino"
     ],
     [
-      "Teun Jam Jogi Pur Viya Piyare,",
+      "Dai Jam Jogi Pur Viya Piyare,",
       "Ruan Roz Tan Laai Nenen Nihare,",
       "Parhe Ker Pothyu De Thi Bah Bhino"
+    ],
+    [
+      "Jar Tan Jogin Je Sutal Jiu Jagayo,",
+      "Sada Sar Tanije Tan Hiu Tagayo,",
+      "Lago Mand Mankhe Suni Saj Suhino"
+    ],
+    [
+      "Teun Lok Tei Sojhiyam Sabhei,",
+      "Milan Shal Muia Khe Sacha Sant Sei,",
+      "Janije Milan Lai Thiyo Jiu Jhino"
     ]
   ],
-  "alternateSpellings": [
-    "Kahe Teun Aahiyan Asul Maan Agyani,",
-    "|| Raag Prabhati Bhajan || 5",
-    "Sari Soz Sik Mein Thiyo Dard Suri,",
-    "Dai Jam Jogi Pur Viya Piyare,",
-    "Jar Tan Jogin Je Sutal Jiu Jagayo,",
-    "Sada Sar Tanije Tan Hiu Tagayo,",
-    "Lago Mand Mankhe Suni Saj Suhino",
-    "Teun Lok Tei Sojhiyam Sabhei,",
-    "Milan Shal Muia Khe Sacha Sant Sei,",
-    "Janije Milan Lai Thiyo Jiu Jhino"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-prabhaati",
     "sindhi-edition",
@@ -145,5 +136,5 @@
   "pageLabel": "11",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 11",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

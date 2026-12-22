@@ -21,8 +21,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "चौरासी लख जूणिनि में तो निंड में वक््तु गुज़ारियो।",
-        "मानुषु चोलो पाए भी तो मूर्ख नाहिं विचारियो ।",
+        "चौरासी लख जूणिनि में तो निंड में वक््तु गुज़ारियो",
+        "मानुषु चोलो पाए भी तो मूर्ख नाहिं विचारियो",
         "हाणे जपि रामु रामु, करे शुभु कामु कामु,",
         "जनमु सुधारि तूं"
       ],
@@ -36,54 +36,46 @@
     {
       "verseNumber": 2,
       "lines": [
-        "अविद्या निंड मां जेके जागनि रही रखुदीअ खां खाली ।",
-        "श्वास श्वास में सुमरे साहिबु माणिनि मौ ज निराली।",
+        "अविद्या निंड मां जेके जागनि रही रखुदीअ खां खाली",
+        "श्वास श्वास में सुमरे साहिबु माणिनि मौ ज निराली",
         "रही तिनि पासि पासि, कारिजु करि रासि रासि,",
         "भरम निवारि तूं"
       ],
       "romanLines": [
         "Avidya Nid Maan Jeke Jagan Rahi Khudia Khaan Khali",
         "Shvas Shvas Mein Sumre Sahib Manin Mauj Nirali",
-        "Rahi Tin Pas Pas, Karij Kar Ras Ras,"
+        "Rahi Tin Pas Pas, Karij Kar Ras Ras,",
+        "Bharam Nivar Tu"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "अविद्या निंड मां जागनि जेई आहिनि से वदभाणी ।",
-        "परमेश्वर खे पाइनि सेई रही जज़त खां त्यायी ।",
+        "अविद्या निंड मां जागनि जेई आहिनि से वदभाणी",
+        "परमेश्वर खे पाइनि सेई रही जज़त खां त्यायी",
         "तूं भी करि सार सार, अथी इहा वार वार,",
         "ध्यानु मनि धारि तूं"
       ],
       "romanLines": [
-        "Avidyaa Nind Maan Jaagni Jei Aahini Se Vadbhaani.",
-        "Parmeshvar Khe Paaini Sei Rahi Jazat Khaan Tyaayi.",
-        "Tu Bhi Kari Saar Saar, Athi Ihaa Vaar Vaar,",
-        "Dhyaanu Mani Dhaari Tu"
+        "Avidya Nid Maan Jagan Jei Aahin Se Badbhagi",
+        "Parmeshvar Khe Pain Sei Rahi Jagat Khaan Tyagri",
+        "Tu Bhi Kar Sar Sar, Athi Iha Var Var,",
+        "Dhyan Man Dhar Tu"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ जे जाग़णु चाहीं शरनि गुरूअ जे वद्मु तूं ।",
-        "श्रद्धा ऐं विश्वासु रखी मनि आज्ञा तंहिंजी मग्मु तूं।",
+        "कहे टेऊँ जे जाग़णु चाहीं शरनि गुरूअ जे वद्मु तूं",
+        "श्रद्धा ऐं विश्वासु रखी मनि आज्ञा तंहिंजी मग्मु तूं",
         "जपे गुर नामु नामु, पाइ सुख धामु धामु,",
-        "दुखड़ा टारि तूं 4"
+        "दुखड़ा टारि तूं"
       ],
       "romanLines": [
-        "Kahe Teun Je Jaaghnu Chaahin Sharni Guru Je Vadmu Tu.",
-        "Shraddhaa Ain Vishvaasu Rakhi Mani Aajnyaa Tanhinji Magmu Tu.",
-        "Jape Gur Naamu Naamu, Paai Sukh Dhaamu Dhaamu,",
-        "Dukhraa Taari Tu 4"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "डक"
-      ],
-      "romanLines": [
-        "Dak"
+        "Kahe Teun Je Jagan Chahin Sharan Gurua Je Vaj Tu",
+        "Shraddha Ain Vishvas Rakhi Man Agya Tanhiji Maj Tu",
+        "Jape Gur Naam Naam, Paai Sukh Dham Dham,",
+        "Dukhra Tar Tu"
       ]
     }
   ],
@@ -93,31 +85,28 @@
       "राम खे संभारि तूं"
     ],
     [
-      "चौरासी लख जूणिनि में तो निंड में वक््तु गुज़ारियो।",
-      "मानुषु चोलो पाए भी तो मूर्ख नाहिं विचारियो ।",
+      "चौरासी लख जूणिनि में तो निंड में वक््तु गुज़ारियो",
+      "मानुषु चोलो पाए भी तो मूर्ख नाहिं विचारियो",
       "हाणे जपि रामु रामु, करे शुभु कामु कामु,",
       "जनमु सुधारि तूं"
     ],
     [
-      "अविद्या निंड मां जेके जागनि रही रखुदीअ खां खाली ।",
-      "श्वास श्वास में सुमरे साहिबु माणिनि मौ ज निराली।",
+      "अविद्या निंड मां जेके जागनि रही रखुदीअ खां खाली",
+      "श्वास श्वास में सुमरे साहिबु माणिनि मौ ज निराली",
       "रही तिनि पासि पासि, कारिजु करि रासि रासि,",
       "भरम निवारि तूं"
     ],
     [
-      "अविद्या निंड मां जागनि जेई आहिनि से वदभाणी ।",
-      "परमेश्वर खे पाइनि सेई रही जज़त खां त्यायी ।",
+      "अविद्या निंड मां जागनि जेई आहिनि से वदभाणी",
+      "परमेश्वर खे पाइनि सेई रही जज़त खां त्यायी",
       "तूं भी करि सार सार, अथी इहा वार वार,",
       "ध्यानु मनि धारि तूं"
     ],
     [
-      "कहे टेऊँ जे जाग़णु चाहीं शरनि गुरूअ जे वद्मु तूं ।",
-      "श्रद्धा ऐं विश्वासु रखी मनि आज्ञा तंहिंजी मग्मु तूं।",
+      "कहे टेऊँ जे जाग़णु चाहीं शरनि गुरूअ जे वद्मु तूं",
+      "श्रद्धा ऐं विश्वासु रखी मनि आज्ञा तंहिंजी मग्मु तूं",
       "जपे गुर नामु नामु, पाइ सुख धामु धामु,",
-      "दुखड़ा टारि तूं 4"
-    ],
-    [
-      "डक"
+      "दुखड़ा टारि तूं"
     ]
   ],
   "romanLyrics": [
@@ -134,22 +123,20 @@
     [
       "Avidya Nid Maan Jeke Jagan Rahi Khudia Khaan Khali",
       "Shvas Shvas Mein Sumre Sahib Manin Mauj Nirali",
-      "Rahi Tin Pas Pas, Karij Kar Ras Ras,"
+      "Rahi Tin Pas Pas, Karij Kar Ras Ras,",
+      "Bharam Nivar Tu"
     ],
     [
-      "Avidyaa Nind Maan Jaagni Jei Aahini Se Vadbhaani.",
-      "Parmeshvar Khe Paaini Sei Rahi Jazat Khaan Tyaayi.",
-      "Tu Bhi Kari Saar Saar, Athi Ihaa Vaar Vaar,",
-      "Dhyaanu Mani Dhaari Tu"
+      "Avidya Nid Maan Jagan Jei Aahin Se Badbhagi",
+      "Parmeshvar Khe Pain Sei Rahi Jagat Khaan Tyagri",
+      "Tu Bhi Kar Sar Sar, Athi Iha Var Var,",
+      "Dhyan Man Dhar Tu"
     ],
     [
-      "Kahe Teun Je Jaaghnu Chaahin Sharni Guru Je Vadmu Tu.",
-      "Shraddhaa Ain Vishvaasu Rakhi Mani Aajnyaa Tanhinji Magmu Tu.",
-      "Jape Gur Naamu Naamu, Paai Sukh Dhaamu Dhaamu,",
-      "Dukhraa Taari Tu 4"
-    ],
-    [
-      "Dak"
+      "Kahe Teun Je Jagan Chahin Sharan Gurua Je Vaj Tu",
+      "Shraddha Ain Vishvas Rakhi Man Agya Tanhiji Maj Tu",
+      "Jape Gur Naam Naam, Paai Sukh Dham Dham,",
+      "Dukhra Tar Tu"
     ]
   ],
   "alternateSpellings": [],
@@ -165,5 +152,5 @@
   "pageLabel": "229",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 229",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-manush-tan-mein-tokhe-pyara-bhajan-hari-jo-karino-aa",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-manush-tan-mein-tokhe-pyara-bhajan-hari-jo-karino-aa",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "मानुष तन में तोखे प्यारा भज़नु हरीअ जो करिणो आ",
+  "romanTitle": "Manush Tan Mein Tokhe Pyara Bhajan Hari Jo Karino Aa",
+  "firstLine": "मानुष तन में तोखे प्यारा भज़नु हरीअ जो करिणो आ",
+  "heading": "।। रागु भैरवी भजनु ।। 19 ।। 164 ।।",
+  "tek": [
+    "मानुष तन में तोखे प्यारा भज़नु हरीअ जो करिणो आ",
+    "निसदिनु नामु जपे सत्गुर जो ध्यानु हरीअ जो धरिणो आ । [टिक"
+  ],
+  "romanTek": [
+    "Manush Tan Mein Tokhe Pyara Bhajan Hari Jo Karino Aa",
+    "Nisdin Naam Jape Satgur Jo Dhyan Hari Jo Dharino Aa"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "आशा तृष्णा चिन्ता त्याग तापनि टिनि खे हरिणो आ",
+        "पंज विकार करे वसि पंहिंजे मन दुश्मन सां लड़िणो आ"
+      ],
+      "romanLines": [
+        "Asha Trishna Chinta Tyage Tapan Tin Khe Harino Aa",
+        "Panj Vikar Kare Vas Pahinje Man Dushman Saan Larino Aa"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कूड़ कपट खोटनि कर्मनि मां तुंहिंजो कुझु ना वरिणो आ",
+        "भोग विषय खां रोके इन्द्रियूं भाव सां हिरिदो भरिणो आ"
+      ],
+      "romanLines": [
+        "Kur Kapat Khotan Karman Maan Tuhinjo Kujh Na Varino Aa",
+        "Bhog Vishay Khaan Roke Indriyun Bhav Saan Hirido Bharino Aa"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ हु हुअणु हटाए जीअरे जग में मरिणो आ",
+        "सेव करे सत्गुर संतनि जी भव सागर मां तरिणो आ"
+      ],
+      "romanLines": [
+        "Kahe Teun Hath Huan Hatae Jiare Jag Mein Marino Aa",
+        "Sev Kare Satgur Santan Ji Bhav Sagar Maan Tarino Aa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मानुष तन में तोखे प्यारा भज़नु हरीअ जो करिणो आ",
+      "निसदिनु नामु जपे सत्गुर जो ध्यानु हरीअ जो धरिणो आ । [टिक"
+    ],
+    [
+      "आशा तृष्णा चिन्ता त्याग तापनि टिनि खे हरिणो आ",
+      "पंज विकार करे वसि पंहिंजे मन दुश्मन सां लड़िणो आ"
+    ],
+    [
+      "कूड़ कपट खोटनि कर्मनि मां तुंहिंजो कुझु ना वरिणो आ",
+      "भोग विषय खां रोके इन्द्रियूं भाव सां हिरिदो भरिणो आ"
+    ],
+    [
+      "कहे टेऊँ हु हुअणु हटाए जीअरे जग में मरिणो आ",
+      "सेव करे सत्गुर संतनि जी भव सागर मां तरिणो आ"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Manush Tan Mein Tokhe Pyara Bhajan Hari Jo Karino Aa",
+      "Nisdin Naam Jape Satgur Jo Dhyan Hari Jo Dharino Aa"
+    ],
+    [
+      "Asha Trishna Chinta Tyage Tapan Tin Khe Harino Aa",
+      "Panj Vikar Kare Vas Pahinje Man Dushman Saan Larino Aa"
+    ],
+    [
+      "Kur Kapat Khotan Karman Maan Tuhinjo Kujh Na Varino Aa",
+      "Bhog Vishay Khaan Roke Indriyun Bhav Saan Hirido Bharino Aa"
+    ],
+    [
+      "Kahe Teun Hath Huan Hatae Jiare Jag Mein Marino Aa",
+      "Sev Kare Satgur Santan Ji Bhav Sagar Maan Tarino Aa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 19,
+  "overallOrder": 164,
+  "bhajanNumber": 164,
+  "pageNumber": 91,
+  "pageLabel": "91",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 91",
+  "updatedAt": "2026-12-22"
+}

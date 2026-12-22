@@ -19,8 +19,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "जिनि पाण में झाती पाती, तिनि अलखु कयो इसिबाती।",
-        "तंहिं रमिज़ में रूह रलाए ॥"
+        "जिनि पाण में झाती पाती, तिनि अलखु कयो इसिबाती",
+        "तंहिं रमिज़ में रूह रलाए"
       ],
       "romanLines": [
         "Jan Paan Mein Jhati Pati, Tin Alakh Kayo Isibati",
@@ -30,7 +30,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "करे तनु मनु जो कुरिबानी, पसे पिर जी सो पेशानी ।",
+        "करे तनु मनु जो कुरिबानी, पसे पिर जी सो पेशानी",
         "हिति कांयर जो कमु नाहे"
       ],
       "romanLines": [
@@ -41,18 +41,18 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जो बेसिर थी हिति ईदो, सो मस्तु मौज में थींदो ।",
+        "जो बेसिर थी हिति ईदो, सो मस्तु मौज में थींदो",
         "सभु लोक लजाऊँ लाहे"
       ],
       "romanLines": [
-        "Jo Besir Thi Hit Ido, So Mast Mauj Mein Thindo",
+        "No Besir Thi Hit Ido, So Mast Mauj Mein Thindo",
         "Sab Lok Lajaun Laahe"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "केई टेऊँ थ्या मतिवाला । पी मौज बहर जा प्याला ।",
+        "केई टेऊँ थ्या मतिवाला । पी मौज बहर जा प्याला",
         "तन मन जो भासु भुलाए"
       ],
       "romanLines": [
@@ -66,19 +66,19 @@
       "सची मौज अन्दर में आहे, दिसे मुंहुँ मढ़ीअ को पाए"
     ],
     [
-      "जिनि पाण में झाती पाती, तिनि अलखु कयो इसिबाती।",
-      "तंहिं रमिज़ में रूह रलाए ॥"
+      "जिनि पाण में झाती पाती, तिनि अलखु कयो इसिबाती",
+      "तंहिं रमिज़ में रूह रलाए"
     ],
     [
-      "करे तनु मनु जो कुरिबानी, पसे पिर जी सो पेशानी ।",
+      "करे तनु मनु जो कुरिबानी, पसे पिर जी सो पेशानी",
       "हिति कांयर जो कमु नाहे"
     ],
     [
-      "जो बेसिर थी हिति ईदो, सो मस्तु मौज में थींदो ।",
+      "जो बेसिर थी हिति ईदो, सो मस्तु मौज में थींदो",
       "सभु लोक लजाऊँ लाहे"
     ],
     [
-      "केई टेऊँ थ्या मतिवाला । पी मौज बहर जा प्याला ।",
+      "केई टेऊँ थ्या मतिवाला । पी मौज बहर जा प्याला",
       "तन मन जो भासु भुलाए"
     ]
   ],
@@ -95,7 +95,7 @@
       "Hit Kanyar Jo Kam Naahe"
     ],
     [
-      "Jo Besir Thi Hit Ido, So Mast Mauj Mein Thindo",
+      "No Besir Thi Hit Ido, So Mast Mauj Mein Thindo",
       "Sab Lok Lajaun Laahe"
     ],
     [
@@ -103,9 +103,7 @@
       "Tan Man Jo Bhas Bhulae"
     ]
   ],
-  "alternateSpellings": [
-    "No Besir Thi Hit Ido, So Mast Mauj Mein Thindo"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-pahaari",
     "sindhi-edition",
@@ -118,5 +116,5 @@
   "pageLabel": "271",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 271",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

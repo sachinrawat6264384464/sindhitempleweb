@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-sang-sadhan-jo-sut-mu-payo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-sang-sadhan-jo-sut-mu-payo",
+  "categoryId": "sindhi-raag-dhanaashri",
+  "categoryName": "रागु धनाश्री",
+  "romanCategoryName": "Raag Dhanaashri",
+  "title": "संगु साधनि जो सुतड़ि मूं पायो",
+  "romanTitle": "Sang Sadhan Jo Sut Mu Payo",
+  "firstLine": "संगु साधनि जो सुतड़ि मूं पायो",
+  "heading": "।। रागु धनाश्री भजनु ।। 4 ।। 130 ।।",
+  "tek": [
+    "संगु साधनि जो सुतड़ि मूं पायो,",
+    "जणगु दिढ़मि त जंजालु जेदियूं"
+  ],
+  "romanTek": [
+    "Sang Sadhan Jo Sut Mu Payo,",
+    "Jag Dithum Ta Janjaal Jediyun"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जीव जणगत जा लुढ़नि लहवारा,संत तारू तरनि ओभारा,",
+        "खाकी संदनि ख्याल जेदियूं"
+      ],
+      "romanLines": [
+        "Jiv Jaghat Ja Lurhan Lahvarasant Taru Taran Obhara,",
+        "Khaki Sandan Khyal Jediyun"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जग इन्हीअ खे जिनि आहे जातो, मनुष्य जन्म खे तिनीं सुव्मातो,",
+        "थिया लाइूती लाल जेदियूं"
+      ],
+      "romanLines": [
+        "Jag Inhia Khe Jin Aahe Jato, Manushy Janm Khe Tinin Sunjato,",
+        "Thiya Lahuti Lal Jediyun"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "आवत जावत जीव सभेई, जिनि जप्यो हरि अमरु सेई,",
+        "कोन्हे तिनि भव कालु जेदियूं"
+      ],
+      "romanLines": [
+        "Avat Javat Jiv Sabhei, Jin Japyo Hari Amar Sei,",
+        "Konhe Tin Bhav Kaal Jediyun"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कर जोड़ि अरिदासा, से न विसिरनि स्वासऊँ स्वासा,",
+        "आइहिनि जे रख्िपाल जेदियूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Jor Aridasa, Se Na Visiran Svasun Svasa,",
+        "Aahin Je Rakhipal Jediyun"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संगु साधनि जो सुतड़ि मूं पायो,",
+      "जणगु दिढ़मि त जंजालु जेदियूं"
+    ],
+    [
+      "जीव जणगत जा लुढ़नि लहवारा,संत तारू तरनि ओभारा,",
+      "खाकी संदनि ख्याल जेदियूं"
+    ],
+    [
+      "जग इन्हीअ खे जिनि आहे जातो, मनुष्य जन्म खे तिनीं सुव्मातो,",
+      "थिया लाइूती लाल जेदियूं"
+    ],
+    [
+      "आवत जावत जीव सभेई, जिनि जप्यो हरि अमरु सेई,",
+      "कोन्हे तिनि भव कालु जेदियूं"
+    ],
+    [
+      "कहे टेऊँ कर जोड़ि अरिदासा, से न विसिरनि स्वासऊँ स्वासा,",
+      "आइहिनि जे रख्िपाल जेदियूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Sang Sadhan Jo Sut Mu Payo,",
+      "Jag Dithum Ta Janjaal Jediyun"
+    ],
+    [
+      "Jiv Jaghat Ja Lurhan Lahvarasant Taru Taran Obhara,",
+      "Khaki Sandan Khyal Jediyun"
+    ],
+    [
+      "Jag Inhia Khe Jin Aahe Jato, Manushy Janm Khe Tinin Sunjato,",
+      "Thiya Lahuti Lal Jediyun"
+    ],
+    [
+      "Avat Javat Jiv Sabhei, Jin Japyo Hari Amar Sei,",
+      "Konhe Tin Bhav Kaal Jediyun"
+    ],
+    [
+      "Kahe Teun Kar Jor Aridasa, Se Na Visiran Svasun Svasa,",
+      "Aahin Je Rakhipal Jediyun"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-dhanaashri",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 4,
+  "overallOrder": 130,
+  "bhajanNumber": 130,
+  "pageNumber": 72,
+  "pageLabel": "72",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 72",
+  "updatedAt": "2026-12-22"
+}

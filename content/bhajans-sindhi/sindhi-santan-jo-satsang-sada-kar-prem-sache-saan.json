@@ -41,23 +41,23 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जननी",
         "संतनि जो संगु अविद्या टारे, हृदे अनभै जोती बारे,",
         "भरम करे सभु भंगु"
       ],
       "romanLines": [
-        "Janni Jo Sag Avidya Tare, Hride Anbhe Joti Bare,"
+        "Satan Jo Sag Avidya Tare, Hride Anbhe Joti Bare,",
+        "Bharam Kare Sab Bhang"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
         "टेऊँ तारे संगु संतनि जो, प्यालो पियारे राम भजन जो,",
-        "चाढ़े आतम रंगु 4"
+        "चाढ़े आतम रंगु"
       ],
       "romanLines": [
-        "Teun Taare Sangu Santni Jo, Pyaalo Piyaare Raam Bhajan Jo,",
-        "Chaarhe Aatam Rangu 4"
+        "Teun Tare Sang Santan Jo, Pyalo Piyare Ram Bhajan Jo,",
+        "Charhe Aatam Rang"
       ]
     }
   ],
@@ -74,13 +74,12 @@
       "आनन्दु दिए अभंगु"
     ],
     [
-      "जननी",
       "संतनि जो संगु अविद्या टारे, हृदे अनभै जोती बारे,",
       "भरम करे सभु भंगु"
     ],
     [
       "टेऊँ तारे संगु संतनि जो, प्यालो पियारे राम भजन जो,",
-      "चाढ़े आतम रंगु 4"
+      "चाढ़े आतम रंगु"
     ]
   ],
   "romanLyrics": [
@@ -96,16 +95,15 @@
       "Anand Die Abhag"
     ],
     [
-      "Janni Jo Sag Avidya Tare, Hride Anbhe Joti Bare,"
+      "Satan Jo Sag Avidya Tare, Hride Anbhe Joti Bare,",
+      "Bharam Kare Sab Bhang"
     ],
     [
-      "Teun Taare Sangu Santni Jo, Pyaalo Piyaare Raam Bhajan Jo,",
-      "Chaarhe Aatam Rangu 4"
+      "Teun Tare Sang Santan Jo, Pyalo Piyare Ram Bhajan Jo,",
+      "Charhe Aatam Rang"
     ]
   ],
-  "alternateSpellings": [
-    "Satan Jo Sag Avidya Tare, Hride Anbhe Joti Bare,"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-pahaari",
     "sindhi-edition",
@@ -118,5 +116,5 @@
   "pageLabel": "248",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 248",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

@@ -47,13 +47,12 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जननी",
         "मिटाइजि ममिता तूं मन मां, कढी छठि तमिना तूं तन मां ।.",
         "ब्रह्म जो चिन्तनु करि हरिवार,",
         "भुलाए छदि जग जो जिनिसारु"
       ],
       "romanLines": [
-        "Janni Mamta Tu Man Ma, Kadha Chhad Tamna Tu Tan Ma",
+        "Matadaj Mamta Tu Man Ma, Kadha Chhad Tamna Tu Tan Ma",
         "Brahm Jo Chintan Kar Harivar,",
         "Bhulae Chhad Jag Jo Jinisar"
       ]
@@ -61,7 +60,7 @@
     {
       "verseNumber": 4,
       "lines": [
-        "चवे सचु टेऊँ थो तोखे, भजन सां पाणु वठिजि मोखे ।",
+        "चवे सचु टेऊँ थो तोखे, भजन सां पाणु वठिजि मोखे",
         "भजन बिनु जीवनु आ बेकार,",
         "सुमरि तूं साखी सिरजणहारू"
       ],
@@ -88,13 +87,12 @@
       "करे संजु संतनि जो खणु सारू"
     ],
     [
-      "जननी",
       "मिटाइजि ममिता तूं मन मां, कढी छठि तमिना तूं तन मां ।.",
       "ब्रह्म जो चिन्तनु करि हरिवार,",
       "भुलाए छदि जग जो जिनिसारु"
     ],
     [
-      "चवे सचु टेऊँ थो तोखे, भजन सां पाणु वठिजि मोखे ।",
+      "चवे सचु टेऊँ थो तोखे, भजन सां पाणु वठिजि मोखे",
       "भजन बिनु जीवनु आ बेकार,",
       "सुमरि तूं साखी सिरजणहारू"
     ]
@@ -115,7 +113,7 @@
       "Kare Sang Santan Jo Khan Sar"
     ],
     [
-      "Janni Mamta Tu Man Ma, Kadha Chhad Tamna Tu Tan Ma",
+      "Matadaj Mamta Tu Man Ma, Kadha Chhad Tamna Tu Tan Ma",
       "Brahm Jo Chintan Kar Harivar,",
       "Bhulae Chhad Jag Jo Jinisar"
     ],
@@ -125,9 +123,7 @@
       "Sumar Tu Sakhi Sirjanhar"
     ]
   ],
-  "alternateSpellings": [
-    "Matadaj Mamta Tu Man Ma, Kadha Chhad Tamna Tu Tan Ma"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-tilang",
     "sindhi-edition",
@@ -140,5 +136,5 @@
   "pageLabel": "180",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 180",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

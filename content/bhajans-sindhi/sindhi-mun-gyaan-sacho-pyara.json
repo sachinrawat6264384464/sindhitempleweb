@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-mun-gyaan-sacho-pyara",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-mun-gyaan-sacho-pyara",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "सुणु ज्ञानु सचो प्यारा",
+  "romanTitle": "Mun Gyaan Sacho Pyara",
+  "firstLine": "सुणु ज्ञानु सचो प्यारा",
+  "heading": "।। रागु पहाड़ी भजनु ।। 30 ।। 475 ।।",
+  "tek": [
+    "सुणु ज्ञानु सचो प्यारा",
+    "तूं ब्रह्म रूपु आहीं, भजन भेद श्रम सारा"
+  ],
+  "romanTek": [
+    "Mun Gyaan Sacho Pyara",
+    "Tu Brahm Roop Aahin, Bhaj Bhed Bhram Sara"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हीअ देही तूं नाहीं",
+        "हिन तन खां न्यारो तूं, नितु अजरु अमरु आहीं"
+      ],
+      "romanLines": [
+        "Dia Dehi Tu Nahi",
+        "Hin Tan Khaan Nyaro Tu, Nit Ajar Amar Aahin"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मन इन्द्रियुनि खां त परे",
+        "सुख रूपु अखण्डु तूंहीं, दिसु अन्तरि ध्यानु धरे"
+      ],
+      "romanLines": [
+        "Pan Indriyun Khaan Ta Pare",
+        "Sukh Roop Akhand Tunhin, Dis Antar Dhyan Dhare"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बुद्धि प्राणु न जाणे तो",
+        "तूं जाणी थो तिनिखे, इएं वेदु वखाणे थो"
+      ],
+      "romanLines": [
+        "Puddh Pran Na Jane To",
+        "Tu Jaani Tho Tinikhe, Ien Ved Vakhane Tho"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कठि भोलो",
+        "ख़ुदि शाहु सचो तूंहीं, छो गाफ़िल थे गोलो"
+      ],
+      "romanLines": [
+        "Kahe Teun Kat Bholo",
+        "Khud Shah Sacho Tunhin, Chho Gaphil The Golo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सुणु ज्ञानु सचो प्यारा",
+      "तूं ब्रह्म रूपु आहीं, भजन भेद श्रम सारा"
+    ],
+    [
+      "हीअ देही तूं नाहीं",
+      "हिन तन खां न्यारो तूं, नितु अजरु अमरु आहीं"
+    ],
+    [
+      "मन इन्द्रियुनि खां त परे",
+      "सुख रूपु अखण्डु तूंहीं, दिसु अन्तरि ध्यानु धरे"
+    ],
+    [
+      "बुद्धि प्राणु न जाणे तो",
+      "तूं जाणी थो तिनिखे, इएं वेदु वखाणे थो"
+    ],
+    [
+      "कहे टेऊँ कठि भोलो",
+      "ख़ुदि शाहु सचो तूंहीं, छो गाफ़िल थे गोलो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Mun Gyaan Sacho Pyara",
+      "Tu Brahm Roop Aahin, Bhaj Bhed Bhram Sara"
+    ],
+    [
+      "Dia Dehi Tu Nahi",
+      "Hin Tan Khaan Nyaro Tu, Nit Ajar Amar Aahin"
+    ],
+    [
+      "Pan Indriyun Khaan Ta Pare",
+      "Sukh Roop Akhand Tunhin, Dis Antar Dhyan Dhare"
+    ],
+    [
+      "Puddh Pran Na Jane To",
+      "Tu Jaani Tho Tinikhe, Ien Ved Vakhane Tho"
+    ],
+    [
+      "Kahe Teun Kat Bholo",
+      "Khud Shah Sacho Tunhin, Chho Gaphil The Golo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 30,
+  "overallOrder": 475,
+  "bhajanNumber": 475,
+  "pageNumber": 263,
+  "pageLabel": "263",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 263",
+  "updatedAt": "2026-12-22"
+}

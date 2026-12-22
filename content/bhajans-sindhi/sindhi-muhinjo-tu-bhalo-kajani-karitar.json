@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-muhinjo-tu-bhalo-kajani-karitar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-muhinjo-tu-bhalo-kajani-karitar",
+  "categoryId": "sindhi-raag-tori",
+  "categoryName": "रागु तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "मुंहिंजो तूं भलो कजांडइ करितार",
+  "romanTitle": "Muhinjo Tu Bhalo Kajani Karitar",
+  "firstLine": "मुंहिंजो तूं भलो कजांडइ करितार",
+  "heading": "।। रागु तोड़ी भजनु ।। 2 ।। 138 ।।",
+  "tek": [
+    "मुंहिंजो तूं भलो कजांडइ करितार",
+    "दोहनि मुंहिंजनि दे ना दिसिजांइ पंहिंजो बिरिदु संभारि"
+  ],
+  "romanTek": [
+    "Muhinjo Tu Bhalo Kajani Karitar",
+    "Dohan Munhijan De Na Disijani Pahinjo Birid Sambhar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ग्रंथनि जेके अवगुण चयड़ा से सभु मूं त मंझारि",
+        "खोले छा मां चई बुधायां जाणी जाणणहार"
+      ],
+      "romanLines": [
+        "Granthan Jeke Avgun Chayra Se Sab Mu Ta Manjhar",
+        "Khole Chha Maan Chai Budhayan Jaani Jannahar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पापनि पंहिंजनि खे त दिसी मां रूआं थो हरिवारि",
+        "अणियां अलाए छा कंदा मूं आहे दरू दातार"
+      ],
+      "romanLines": [
+        "Papan Panhijan Khe Ta Disi Maan Ruan Tho Harivar",
+        "Agiyan Alae Chha Kanda Mu Aahe Dar Datar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "राति विञ्यायम सुम्हँँदे निंड में दींहु वियो वहिंवार",
+        "उमिरि अजाई मुंहिंजी वेई चडी कयमि ना कारि"
+      ],
+      "romanLines": [
+        "Rat Vinjnjayam Sumhande Nid Mein Dinhun Viyo Vahinvar",
+        "Umir Ajai Muhinji Vei Changi Kayam Na Kar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कर जोड़ि पुकारे दया करियो दातार",
+        "जीअं वणई तीअं बेड़ो मुरहिंजो भवसागर मां तारि"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Jor Pukare Daya Kariyo Datar",
+        "Jian Vani Tian Bero Muhinjo Bhavsagar Maan Tar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मुंहिंजो तूं भलो कजांडइ करितार",
+      "दोहनि मुंहिंजनि दे ना दिसिजांइ पंहिंजो बिरिदु संभारि"
+    ],
+    [
+      "ग्रंथनि जेके अवगुण चयड़ा से सभु मूं त मंझारि",
+      "खोले छा मां चई बुधायां जाणी जाणणहार"
+    ],
+    [
+      "पापनि पंहिंजनि खे त दिसी मां रूआं थो हरिवारि",
+      "अणियां अलाए छा कंदा मूं आहे दरू दातार"
+    ],
+    [
+      "राति विञ्यायम सुम्हँँदे निंड में दींहु वियो वहिंवार",
+      "उमिरि अजाई मुंहिंजी वेई चडी कयमि ना कारि"
+    ],
+    [
+      "कहे टेऊँ कर जोड़ि पुकारे दया करियो दातार",
+      "जीअं वणई तीअं बेड़ो मुरहिंजो भवसागर मां तारि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Muhinjo Tu Bhalo Kajani Karitar",
+      "Dohan Munhijan De Na Disijani Pahinjo Birid Sambhar"
+    ],
+    [
+      "Granthan Jeke Avgun Chayra Se Sab Mu Ta Manjhar",
+      "Khole Chha Maan Chai Budhayan Jaani Jannahar"
+    ],
+    [
+      "Papan Panhijan Khe Ta Disi Maan Ruan Tho Harivar",
+      "Agiyan Alae Chha Kanda Mu Aahe Dar Datar"
+    ],
+    [
+      "Rat Vinjnjayam Sumhande Nid Mein Dinhun Viyo Vahinvar",
+      "Umir Ajai Muhinji Vei Changi Kayam Na Kar"
+    ],
+    [
+      "Kahe Teun Kar Jor Pukare Daya Kariyo Datar",
+      "Jian Vani Tian Bero Muhinjo Bhavsagar Maan Tar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tori",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 2,
+  "overallOrder": 138,
+  "bhajanNumber": 138,
+  "pageNumber": 76,
+  "pageLabel": "76",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 76",
+  "updatedAt": "2026-12-22"
+}

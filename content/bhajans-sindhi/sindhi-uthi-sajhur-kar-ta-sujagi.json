@@ -1,0 +1,121 @@
+{
+  "id": "sindhi-uthi-sajhur-kar-ta-sujagi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-uthi-sajhur-kar-ta-sujagi",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "उथी साझुरि करि त सुजायी",
+  "romanTitle": "Uthi Sajhur Kar Ta Sujagi",
+  "firstLine": "उथी साझुरि करि त सुजायी",
+  "heading": "।। रागु भैरवी भजनु ।। 53 ।। 198 ।।",
+  "tek": [
+    "उथी साझुरि करि त सुजायी",
+    "छदि निंड घणी, करि यादि धणी,",
+    "माणि मुहिबत वारे माण खे"
+  ],
+  "romanTek": [
+    "Uthi Sajhur Kar Ta Sujagi",
+    "Chhad Nid Ghani, Kar Yad Dhani,",
+    "Man Muhibat Vare Mag Khe"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "तो त दींहु विञ्ायो घुमंदे, सारी राति विञ्ञायड सुम्हंदे",
+        "रखी पाणु अन्दरि कूड़ो माणु अन्दरि,",
+        "तो खोयो पंहिंजे भाग खे"
+      ],
+      "romanLines": [
+        "To Ta Dinhun Vinjayo Ghumande, Sari Rat Vinjnjayi Sumhade",
+        "Rakhi Paan Andar Kuro Man Andar,",
+        "To Khoyo Panhtije Bhag Khe"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हीअ उमिरि वज्मे थी वहदी, कंदें कोशशि कीनकी रहदी",
+        "दिसु ध्यानु धरे मनि सोचु करे,",
+        "कीअं झाणींदें हिन झाग़ खे"
+      ],
+      "romanLines": [
+        "Hia Umir Vanje Thi Vahdi, Kande Koshash Kinki Rahandi",
+        "Dis Dhyan Dhare Man Soch Kare,",
+        "Kian Jhaginde Hin Jhag Khe"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "छदि अविद्या निंड अभाणयी, कहे टेऊँ हरि जपि जाणी",
+        "शुभ महिल अथी करि टहिल उथी,",
+        "तूं माणिजि सचे सुहाग खे"
+      ],
+      "romanLines": [
+        "Chhad Avidya Nid Abhagi, Kahe Teun Hari Jap Jaagi",
+        "Shubh Mahil Athi Kar Tahil Uthi,",
+        "Tu Manij Sache Suhag Khe"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "उथी साझुरि करि त सुजायी",
+      "छदि निंड घणी, करि यादि धणी,",
+      "माणि मुहिबत वारे माण खे"
+    ],
+    [
+      "तो त दींहु विञ्ायो घुमंदे, सारी राति विञ्ञायड सुम्हंदे",
+      "रखी पाणु अन्दरि कूड़ो माणु अन्दरि,",
+      "तो खोयो पंहिंजे भाग खे"
+    ],
+    [
+      "हीअ उमिरि वज्मे थी वहदी, कंदें कोशशि कीनकी रहदी",
+      "दिसु ध्यानु धरे मनि सोचु करे,",
+      "कीअं झाणींदें हिन झाग़ खे"
+    ],
+    [
+      "छदि अविद्या निंड अभाणयी, कहे टेऊँ हरि जपि जाणी",
+      "शुभ महिल अथी करि टहिल उथी,",
+      "तूं माणिजि सचे सुहाग खे"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Uthi Sajhur Kar Ta Sujagi",
+      "Chhad Nid Ghani, Kar Yad Dhani,",
+      "Man Muhibat Vare Mag Khe"
+    ],
+    [
+      "To Ta Dinhun Vinjayo Ghumande, Sari Rat Vinjnjayi Sumhade",
+      "Rakhi Paan Andar Kuro Man Andar,",
+      "To Khoyo Panhtije Bhag Khe"
+    ],
+    [
+      "Hia Umir Vanje Thi Vahdi, Kande Koshash Kinki Rahandi",
+      "Dis Dhyan Dhare Man Soch Kare,",
+      "Kian Jhaginde Hin Jhag Khe"
+    ],
+    [
+      "Chhad Avidya Nid Abhagi, Kahe Teun Hari Jap Jaagi",
+      "Shubh Mahil Athi Kar Tahil Uthi,",
+      "Tu Manij Sache Suhag Khe"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 53,
+  "overallOrder": 198,
+  "bhajanNumber": 198,
+  "pageNumber": 110,
+  "pageLabel": "110",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 110",
+  "updatedAt": "2026-12-22"
+}

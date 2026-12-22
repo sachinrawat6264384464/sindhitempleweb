@@ -19,7 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "तन में ना हरिज़ु रहे को, मन में ना मरिज़ु रहे को।",
+        "तन में ना हरिज़ु रहे को, मन में ना मरिज़ु रहे को",
         "सिर ते ना करिज़ु रहे को, दसु दे आराम जो"
       ],
       "romanLines": [
@@ -30,18 +30,18 @@
     {
       "verseNumber": 2,
       "lines": [
-        "दुरिमति खे नासु कयां मां, गुरमति में वासु कयां मां।",
+        "दुरिमति खे नासु कयां मां, गुरमति में वासु कयां मां",
         "स्वासनि सां रोज़ु कयां मां, सुमरनु सुखधाम जो"
       ],
       "romanLines": [
-        "Durimti Khe Nas Kayan Maan, Gurmat Mein Vas Kayan Maan",
+        "Irimat Khe Nas Kayan Maan, Gurmat Mein Vas Kayan Maan",
         "Svasan Saan Roj Kayan Maan, Sumran Sukhdham Jo"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "संतनि जो संगु दे मूं, राम संदो रंगु दे मूं । त",
+        "संतनि जो संगु दे मूं, राम संदो रंगु दे मूं",
         "मन में उमंगु दे मूं, दर्शनु थिए राम जो"
       ],
       "romanLines": [
@@ -52,7 +52,7 @@
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेडँ: ध्यानु दे मूं, आतम जो ज्ञानु दे मूं ।",
+        "कहे टेडँ: ध्यानु दे मूं, आतम जो ज्ञानु दे मूं",
         "विवेकु विज्ञानु दे मूं, निर्भय निज जाम जो"
       ],
       "romanLines": [
@@ -66,19 +66,19 @@
       "सत्युर दे दानु मूंखे पंहिंजे तूं नाम जो"
     ],
     [
-      "तन में ना हरिज़ु रहे को, मन में ना मरिज़ु रहे को।",
+      "तन में ना हरिज़ु रहे को, मन में ना मरिज़ु रहे को",
       "सिर ते ना करिज़ु रहे को, दसु दे आराम जो"
     ],
     [
-      "दुरिमति खे नासु कयां मां, गुरमति में वासु कयां मां।",
+      "दुरिमति खे नासु कयां मां, गुरमति में वासु कयां मां",
       "स्वासनि सां रोज़ु कयां मां, सुमरनु सुखधाम जो"
     ],
     [
-      "संतनि जो संगु दे मूं, राम संदो रंगु दे मूं । त",
+      "संतनि जो संगु दे मूं, राम संदो रंगु दे मूं",
       "मन में उमंगु दे मूं, दर्शनु थिए राम जो"
     ],
     [
-      "कहे टेडँ: ध्यानु दे मूं, आतम जो ज्ञानु दे मूं ।",
+      "कहे टेडँ: ध्यानु दे मूं, आतम जो ज्ञानु दे मूं",
       "विवेकु विज्ञानु दे मूं, निर्भय निज जाम जो"
     ]
   ],
@@ -91,7 +91,7 @@
       "Sir Te Na Karij Rahe Ko, Das De Aram Jo"
     ],
     [
-      "Durimti Khe Nas Kayan Maan, Gurmat Mein Vas Kayan Maan",
+      "Irimat Khe Nas Kayan Maan, Gurmat Mein Vas Kayan Maan",
       "Svasan Saan Roj Kayan Maan, Sumran Sukhdham Jo"
     ],
     [
@@ -103,9 +103,7 @@
       "Vivek Vigyan De Mu, Nirbhay Nij Gam Jo"
     ]
   ],
-  "alternateSpellings": [
-    "Irimat Khe Nas Kayan Maan, Gurmat Mein Vas Kayan Maan"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-aasaa",
     "sindhi-edition",
@@ -118,5 +116,5 @@
   "pageLabel": "23",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 23",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

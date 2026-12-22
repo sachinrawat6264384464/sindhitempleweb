@@ -10,10 +10,8 @@
   "firstLine": "पवनि था यादि से सभखे, रख्यो जिनि प्रेम भणिवत सां",
   "heading": "।। रागु सोरठि भजनु ।। 7 ।। 378 ।।",
   "tek": [
-    "पवनि था यादि से सभखे, रख्यो जिनि प्रेम भणिवत सां ।",
-    "अमरुू तिनिजो रहियो नालो,हल्या जे नितु हलीमत सां॥टिक॥",
-    "विज्माए पाणु जिनि पंहिंजो कई सेवा यतीमनि जी ।",
-    "मिठा मालिक कया सेई, रहिया जे जय में मरिवत सां"
+    "पवनि था यादि से सभखे, रख्यो जिनि प्रेम भणिवत सां",
+    "अमरुू तिनिजो रहियो नालो,हल्या जे नितु हलीमत सां॥टिक"
   ],
   "romanTek": [
     "Pavan Tha Yad Se Sabhkhe, Rakhyo Jin Prem Bhajivat Saan",
@@ -23,55 +21,68 @@
     {
       "verseNumber": 1,
       "lines": [
-        "दिसी दुखु कीनकी दरिया कुसण वेले न जे कुरिक्या ।",
-        "रोए थी खलिक नितु तिनि लड़, दिना जिनि शिर शहादत सां"
+        "विज्माए पाणु जिनि पंहिंजो कई सेवा यतीमनि जी",
+        "मिठा मालिक कया सेई, रहिया जे जय में मरिवत सां"
       ],
       "romanLines": [
-        "Disi Paan Jin Pahinjo Kai Seva Yatiman Ji",
+        "Vinjnjae Paan Jin Pahinjo Kai Seva Yatiman Ji",
         "Mitha Malik Kaya Sei, Rahiya Je Jag Mein Marivat Saan"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "सचाई सादगी सुन्दरू रखी जिनि पाण वटि पूरी ।",
-        "वण्या सभखे जणत में से, हल्या जे जणि किनायत सां"
+        "दिसी दुखु कीनकी दरिया कुसण वेले न जे कुरिक्या",
+        "रोए थी खलिक नितु तिनि लड़, दिना जिनि शिर शहादत सां"
       ],
       "romanLines": [
-        "Sachaai Dukh Kinki Dariya Kusan Vele Na Je Kurikya",
+        "Disi Dukh Kinki Dariya Kusan Vele Na Je Kurikya",
         "Roe Thi Khalik Nit Tin Lad, Dina Jin Shir Shahadat Saan"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "सची सिक प्रीति ऐं श्रद्धा रखी जिनि गुरूअ में पूरी।",
-        "कहे टेऊँ उड्े धनु धनु, रहिया जे जरि सदाकत सां 4"
+        "सचाई सादगी सुन्दरू रखी जिनि पाण वटि पूरी",
+        "वण्या सभखे जणत में से, हल्या जे जणि किनायत सां"
       ],
       "romanLines": [
         "Sachai Sadgi Sundar Rakhi Jin Paan Vat Puri",
         "Banya Sabhkhe Jagat Mein Se, Halya Je Jag Kinayat Saan"
       ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सची सिक प्रीति ऐं श्रद्धा रखी जिनि गुरूअ में पूरी",
+        "कहे टेऊँ उड्े धनु धनु, रहिया जे जरि सदाकत सां"
+      ],
+      "romanLines": [
+        "Sachi Sik Priti Ain Shraddha Rakhi Jin Gurua Mein Puri",
+        "Kahe Teun Uhe Dhan Dhan, Rahiya Je Jag Sadakat Saan"
+      ]
     }
   ],
   "lyrics": [
     [
-      "पवनि था यादि से सभखे, रख्यो जिनि प्रेम भणिवत सां ।",
-      "अमरुू तिनिजो रहियो नालो,हल्या जे नितु हलीमत सां॥टिक॥",
-      "विज्माए पाणु जिनि पंहिंजो कई सेवा यतीमनि जी ।",
+      "पवनि था यादि से सभखे, रख्यो जिनि प्रेम भणिवत सां",
+      "अमरुू तिनिजो रहियो नालो,हल्या जे नितु हलीमत सां॥टिक"
+    ],
+    [
+      "विज्माए पाणु जिनि पंहिंजो कई सेवा यतीमनि जी",
       "मिठा मालिक कया सेई, रहिया जे जय में मरिवत सां"
     ],
     [
-      "दिसी दुखु कीनकी दरिया कुसण वेले न जे कुरिक्या ।",
+      "दिसी दुखु कीनकी दरिया कुसण वेले न जे कुरिक्या",
       "रोए थी खलिक नितु तिनि लड़, दिना जिनि शिर शहादत सां"
     ],
     [
-      "सचाई सादगी सुन्दरू रखी जिनि पाण वटि पूरी ।",
+      "सचाई सादगी सुन्दरू रखी जिनि पाण वटि पूरी",
       "वण्या सभखे जणत में से, हल्या जे जणि किनायत सां"
     ],
     [
-      "सची सिक प्रीति ऐं श्रद्धा रखी जिनि गुरूअ में पूरी।",
-      "कहे टेऊँ उड्े धनु धनु, रहिया जे जरि सदाकत सां 4"
+      "सची सिक प्रीति ऐं श्रद्धा रखी जिनि गुरूअ में पूरी",
+      "कहे टेऊँ उड्े धनु धनु, रहिया जे जरि सदाकत सां"
     ]
   ],
   "romanLyrics": [
@@ -80,24 +91,23 @@
       "Amar Tinijo Rahyo Nalohalya Je Nit Halimat Saan"
     ],
     [
-      "Disi Paan Jin Pahinjo Kai Seva Yatiman Ji",
+      "Vinjnjae Paan Jin Pahinjo Kai Seva Yatiman Ji",
       "Mitha Malik Kaya Sei, Rahiya Je Jag Mein Marivat Saan"
     ],
     [
-      "Sachaai Dukh Kinki Dariya Kusan Vele Na Je Kurikya",
+      "Disi Dukh Kinki Dariya Kusan Vele Na Je Kurikya",
       "Roe Thi Khalik Nit Tin Lad, Dina Jin Shir Shahadat Saan"
     ],
     [
       "Sachai Sadgi Sundar Rakhi Jin Paan Vat Puri",
       "Banya Sabhkhe Jagat Mein Se, Halya Je Jag Kinayat Saan"
+    ],
+    [
+      "Sachi Sik Priti Ain Shraddha Rakhi Jin Gurua Mein Puri",
+      "Kahe Teun Uhe Dhan Dhan, Rahiya Je Jag Sadakat Saan"
     ]
   ],
-  "alternateSpellings": [
-    "Vinjnjae Paan Jin Pahinjo Kai Seva Yatiman Ji",
-    "Disi Dukh Kinki Dariya Kusan Vele Na Je Kurikya",
-    "Sachi Sik Priti Ain Shraddha Rakhi Jin Gurua Mein Puri",
-    "Kahe Teun Uhe Dhan Dhan, Rahiya Je Jag Sadakat Saan"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-sorath",
     "sindhi-edition",
@@ -110,5 +120,5 @@
   "pageLabel": "210",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 210",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

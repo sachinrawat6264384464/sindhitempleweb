@@ -10,7 +10,9 @@
   "firstLine": "भगितनि खे भगिवानु अची नितु पंहिंजो पाणु पसाए थो",
   "heading": "।। रागु रामकली भजनु ।। 12 ।। 16 ।।",
   "tek": [
-    "भगितनि खे भगिवानु अची नितु पंहिंजो पाणु पसाए थो"
+    "भगितनि खे भगिवानु अची नितु पंहिंजो पाणु पसाए थो",
+    "ज़ाति पाति कंहिंजी न निहारे, रूपु रंगु ना चाहे थो",
+    "प्रेम वारनि ते प्रसनु थी हरि, पेर तनी वटि पाए थो"
   ],
   "romanTek": [
     "Bhagitan Khe Bhagwan Achi Nit Pahinjo Paan Pasae Tho || Thek |",
@@ -21,66 +23,53 @@
     {
       "verseNumber": 1,
       "lines": [
-        "ज़ाति पाति कंहिंजी न निहारे, रूपु रंगु ना चाहे थो।",
-        "प्रेम वारनि ते प्रसनु थी हरि, पेर तनी वटि पाए थो"
+        "निणगुंण मां थी सिगुंणु प्रभू, नाना रूप बणाए थो",
+        "भीड़ दिसी भगितनि ते भारी, तनिखे तुरितु बचाए थो"
       ],
       "romanLines": [
-        "Zaati Maan Thi Sirgun Prabhu, Nana Roop Banae Tho",
+        "Nirgun Maan Thi Sirgun Prabhu, Nana Roop Banae Tho",
         "Bhir Disi Bhagitan Te Bhari, Tanikhe Turit Bachae Tho"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "निणगुंण मां थी सिगुंणु प्रभू, नाना रूप बणाए थो।",
-        "भीड़ दिसी भगितनि ते भारी, तनिखे तुरितु बचाए थो"
+        "भयितनि जो हरि सेवकु बणिजी, सेवा टहल कमाए थो",
+        "पहिजो मानु घटाए भी सो, भयितनि मानु वधाए थो"
       ],
       "romanLines": [
-        "Ningunn Jo Hari Sevak Baniji, Seva Tahal Kamae Tho",
+        "Bhagitan Jo Hari Sevak Baniji, Seva Tahal Kamae Tho",
         "Pahinjo Man Ghatae Bhi So, Bhagitan Man Vadhae Tho"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "भयितनि जो हरि सेवकु बणिजी, सेवा टहल कमाए थो।",
-        "पहिजो मानु घटाए भी सो, भयितनि मानु वधाए थो"
+        "भगत वशलु भगिवानु कदर्हि भी, भणितनि खे न भुलाए थो",
+        "कहे ठेऊँ नितु भगितनि जो जसु, गोबिंदु मुख सां जाए थो"
       ],
       "romanLines": [
         "Bhagat Vashal Bhagwan Kad Bhi, Bhagitan Khe Na Bhulae Tho",
         "Kahe Theu Nit Bhagitan Jo Jas, Gobind Mukh Saan Gae Tho"
       ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "भगत वशलु भगिवानु कदर्हि भी, भणितनि खे न भुलाए थो।",
-        "कहे ठेऊँ नितु भगितनि जो जसु, गोबिंदु मुख सां जाए थो"
-      ],
-      "romanLines": [
-        "Bhagat Vashlu Bhagivaanu Kadarhi Bhi, Bhanitni Khe Na Bhulaae Tho.",
-        "Kahe Theun Nitu Bhagitni Jo Jasu, Gobindu Mukh Saan Jaae Tho"
-      ]
     }
   ],
   "lyrics": [
     [
-      "भगितनि खे भगिवानु अची नितु पंहिंजो पाणु पसाए थो"
-    ],
-    [
-      "ज़ाति पाति कंहिंजी न निहारे, रूपु रंगु ना चाहे थो।",
+      "भगितनि खे भगिवानु अची नितु पंहिंजो पाणु पसाए थो",
+      "ज़ाति पाति कंहिंजी न निहारे, रूपु रंगु ना चाहे थो",
       "प्रेम वारनि ते प्रसनु थी हरि, पेर तनी वटि पाए थो"
     ],
     [
-      "निणगुंण मां थी सिगुंणु प्रभू, नाना रूप बणाए थो।",
+      "निणगुंण मां थी सिगुंणु प्रभू, नाना रूप बणाए थो",
       "भीड़ दिसी भगितनि ते भारी, तनिखे तुरितु बचाए थो"
     ],
     [
-      "भयितनि जो हरि सेवकु बणिजी, सेवा टहल कमाए थो।",
+      "भयितनि जो हरि सेवकु बणिजी, सेवा टहल कमाए थो",
       "पहिजो मानु घटाए भी सो, भयितनि मानु वधाए थो"
     ],
     [
-      "भगत वशलु भगिवानु कदर्हि भी, भणितनि खे न भुलाए थो।",
+      "भगत वशलु भगिवानु कदर्हि भी, भणितनि खे न भुलाए थो",
       "कहे ठेऊँ नितु भगितनि जो जसु, गोबिंदु मुख सां जाए थो"
     ]
   ],
@@ -91,26 +80,19 @@
       "Prem Varan Te Prasan Thi Hari, Per Tani Vat Paaye Tho"
     ],
     [
-      "Zaati Maan Thi Sirgun Prabhu, Nana Roop Banae Tho",
+      "Nirgun Maan Thi Sirgun Prabhu, Nana Roop Banae Tho",
       "Bhir Disi Bhagitan Te Bhari, Tanikhe Turit Bachae Tho"
     ],
     [
-      "Ningunn Jo Hari Sevak Baniji, Seva Tahal Kamae Tho",
+      "Bhagitan Jo Hari Sevak Baniji, Seva Tahal Kamae Tho",
       "Pahinjo Man Ghatae Bhi So, Bhagitan Man Vadhae Tho"
     ],
     [
       "Bhagat Vashal Bhagwan Kad Bhi, Bhagitan Khe Na Bhulae Tho",
       "Kahe Theu Nit Bhagitan Jo Jas, Gobind Mukh Saan Gae Tho"
-    ],
-    [
-      "Bhagat Vashlu Bhagivaanu Kadarhi Bhi, Bhanitni Khe Na Bhulaae Tho.",
-      "Kahe Theun Nitu Bhagitni Jo Jasu, Gobindu Mukh Saan Jaae Tho"
     ]
   ],
-  "alternateSpellings": [
-    "Nirgun Maan Thi Sirgun Prabhu, Nana Roop Banae Tho",
-    "Bhagitan Jo Hari Sevak Baniji, Seva Tahal Kamae Tho"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-raamkali",
     "sindhi-edition",
@@ -123,5 +105,5 @@
   "pageLabel": "8",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 8",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

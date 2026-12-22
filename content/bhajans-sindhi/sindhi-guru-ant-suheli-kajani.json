@@ -10,7 +10,7 @@
   "firstLine": "गुरू अन्ति सुहेली कजांइ",
   "heading": "।। रागु पहाड़ी भजनु ।। 31 ।। 476 ।।",
   "tek": [
-    "गुरू अन्ति सुहेली कजांइ ।",
+    "गुरू अन्ति सुहेली कजांइ",
     "हिन भारी भवजल में, तूं नामु जहाज़ु दिजांइ"
   ],
   "romanTek": [
@@ -21,7 +21,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "दिसी कुननि सन्दा कड़िका ।",
+        "दिसी कुननि सन्दा कड़िका",
         "मच्छ मांगर ऐं वागु, दिलि खाए थी धड़िका"
       ],
       "romanLines": [
@@ -32,18 +32,18 @@
     {
       "verseNumber": 2,
       "lines": [
-        "मां शरणि तुंहिंजे आद्ियां ।",
+        "मां शरणि तुंहिंजे आद्ियां",
         "करि पारि गुरू पल में, थो चरिननि सिरु नायां"
       ],
       "romanLines": [
-        "Maan Sharan Tunhije Aahiyan",
+        "Paran Sharan Tunhije Aahiyan",
         "Kar Paar Guru Pal Mein, Tho Charinan Sir Nayan"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "आइियां नीचु निमाणो मां ।",
+        "आइियां नीचु निमाणो मां",
         "करि कृपा गुर मूंते, आहियां ऐबनि हाणो मां"
       ],
       "romanLines": [
@@ -54,47 +54,35 @@
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ कर जोड़े ।",
+        "कहे टेऊँ कर जोड़े",
         "करि मुक्ति मूंखे स्वामी, सभु जग बन्धन टोड़े"
       ],
       "romanLines": [
         "Kahe Teun Kar Jore",
         "Kar Mukti Mukhe Svami, Sab Jag Bandhan Tore"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "जननी"
-      ],
-      "romanLines": [
-        "Janni"
-      ]
     }
   ],
   "lyrics": [
     [
-      "गुरू अन्ति सुहेली कजांइ ।",
+      "गुरू अन्ति सुहेली कजांइ",
       "हिन भारी भवजल में, तूं नामु जहाज़ु दिजांइ"
     ],
     [
-      "दिसी कुननि सन्दा कड़िका ।",
+      "दिसी कुननि सन्दा कड़िका",
       "मच्छ मांगर ऐं वागु, दिलि खाए थी धड़िका"
     ],
     [
-      "मां शरणि तुंहिंजे आद्ियां ।",
+      "मां शरणि तुंहिंजे आद्ियां",
       "करि पारि गुरू पल में, थो चरिननि सिरु नायां"
     ],
     [
-      "आइियां नीचु निमाणो मां ।",
+      "आइियां नीचु निमाणो मां",
       "करि कृपा गुर मूंते, आहियां ऐबनि हाणो मां"
     ],
     [
-      "कहे टेऊँ कर जोड़े ।",
+      "कहे टेऊँ कर जोड़े",
       "करि मुक्ति मूंखे स्वामी, सभु जग बन्धन टोड़े"
-    ],
-    [
-      "जननी"
     ]
   ],
   "romanLyrics": [
@@ -107,7 +95,7 @@
       "Machchh Mangar Ain Vagu, Dil Khae Thi Dharika"
     ],
     [
-      "Maan Sharan Tunhije Aahiyan",
+      "Paran Sharan Tunhije Aahiyan",
       "Kar Paar Guru Pal Mein, Tho Charinan Sir Nayan"
     ],
     [
@@ -117,14 +105,9 @@
     [
       "Kahe Teun Kar Jore",
       "Kar Mukti Mukhe Svami, Sab Jag Bandhan Tore"
-    ],
-    [
-      "Janni"
     ]
   ],
-  "alternateSpellings": [
-    "Paran Sharan Tunhije Aahiyan"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-pahaari",
     "sindhi-edition",
@@ -137,5 +120,5 @@
   "pageLabel": "263",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 263",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

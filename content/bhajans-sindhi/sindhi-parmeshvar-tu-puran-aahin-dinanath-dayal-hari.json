@@ -19,44 +19,45 @@
     {
       "verseNumber": 1,
       "lines": [
-        "अँगु अँगु मुंहिंजो ऐबनि भरियो कहिड़ो करियां हालु हरी।",
-        "मूं पापीअ खे पावनु करियो जम जो काटे जालु हरी ॥"
+        "अँगु अँगु मुंहिंजो ऐबनि भरियो कहिड़ो करियां हालु हरी",
+        "मूं पापीअ खे पावनु करियो जम जो काटे जालु हरी"
       ],
       "romanLines": [
-        "Angu Priti Prabhu Ji Aahe, Kahe Teun Ja Tor Nibhae",
-        "Hin Lok Parlok Manjhara"
+        "Ang Ang Muhinjo Aiban Bhariyo Kahiro Kariyan Hal Hari",
+        "Mu Papia Khe Pavan Kariyo Jam Jo Kate Jal Hari"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "जपु तपु संयमु कोन कयो मूं ब्रतु न नेमु विशालु हरी।",
+        "जपु तपु संयमु कोन कयो मूं ब्रतु न नेमु विशालु हरी",
         "करमहीण ते कृपा करियो जाणी पंहिंजो बालु हरी"
       ],
       "romanLines": [
-        "Japu Raag Raamkali Bhajan || 1"
+        "Jap Tap Sanyam Kon Kayo Mu Vrat Na Nem Vishal Hari",
+        "Karmahin Te Kripa Kariyo Jaani Pahinjo Bal Hari"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "जुज जुग में जिअँ निज भक्तनि जी पैज रख्यड रस्रिपाल हरी।",
+        "जुज जुग में जिअँ निज भक्तनि जी पैज रख्यड रस्रिपाल हरी",
         "मुहिंजी भी तिअँ लाज बचाए नंगु पालिजि नंगपाल हरी"
       ],
       "romanLines": [
-        "Juj Ang Muhinjo Aiban Bhariyo Kahiro Kariyan Hal Hari",
-        "Mu Papia Khe Pavan Kariyo Jam Jo Kate Jal Hari"
+        "Jug Jug Mein Jian Nij Bhaktan Ji Pej Rakhyai Rakhipal Hari",
+        "Munhiji Bhi Tian Laj Bachae Nang Palij Nangapal Hari"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ ही अरिज़ु अघायो करुणासिन्धु कृपाल हरी।",
+        "कहे टेऊँ ही अरिज़ु अघायो करुणासिन्धु कृपाल हरी",
         "ज्ञानु गरीबी ज्ञाता देई मूंखे कयो निहालु हरी"
       ],
       "romanLines": [
-        "Kahe Tap Sanyam Kon Kayo Mu Vrat Na Nem Vishal Hari",
-        "Karmahin Te Kripa Kariyo Jaani Pahinjo Bal Hari"
+        "Kahe Teun Hi Arij Aghayo Karunasindh Kripal Hari",
+        "Gyaan Garibi Gyata Dei Munkhe Kayo Nihal Hari"
       ]
     }
   ],
@@ -65,19 +66,19 @@
       "परमेश्वर तूं पूरनु आहीं दीनानाथ दयालु हरी"
     ],
     [
-      "अँगु अँगु मुंहिंजो ऐबनि भरियो कहिड़ो करियां हालु हरी।",
-      "मूं पापीअ खे पावनु करियो जम जो काटे जालु हरी ॥"
+      "अँगु अँगु मुंहिंजो ऐबनि भरियो कहिड़ो करियां हालु हरी",
+      "मूं पापीअ खे पावनु करियो जम जो काटे जालु हरी"
     ],
     [
-      "जपु तपु संयमु कोन कयो मूं ब्रतु न नेमु विशालु हरी।",
+      "जपु तपु संयमु कोन कयो मूं ब्रतु न नेमु विशालु हरी",
       "करमहीण ते कृपा करियो जाणी पंहिंजो बालु हरी"
     ],
     [
-      "जुज जुग में जिअँ निज भक्तनि जी पैज रख्यड रस्रिपाल हरी।",
+      "जुज जुग में जिअँ निज भक्तनि जी पैज रख्यड रस्रिपाल हरी",
       "मुहिंजी भी तिअँ लाज बचाए नंगु पालिजि नंगपाल हरी"
     ],
     [
-      "कहे टेऊँ ही अरिज़ु अघायो करुणासिन्धु कृपाल हरी।",
+      "कहे टेऊँ ही अरिज़ु अघायो करुणासिन्धु कृपाल हरी",
       "ज्ञानु गरीबी ज्ञाता देई मूंखे कयो निहालु हरी"
     ]
   ],
@@ -86,31 +87,23 @@
       "Parmeshvar Tu Puran Aahin Dinanath Dayal Hari"
     ],
     [
-      "Angu Priti Prabhu Ji Aahe, Kahe Teun Ja Tor Nibhae",
-      "Hin Lok Parlok Manjhara"
-    ],
-    [
-      "Japu Raag Raamkali Bhajan || 1"
-    ],
-    [
-      "Juj Ang Muhinjo Aiban Bhariyo Kahiro Kariyan Hal Hari",
+      "Ang Ang Muhinjo Aiban Bhariyo Kahiro Kariyan Hal Hari",
       "Mu Papia Khe Pavan Kariyo Jam Jo Kate Jal Hari"
     ],
     [
-      "Kahe Tap Sanyam Kon Kayo Mu Vrat Na Nem Vishal Hari",
+      "Jap Tap Sanyam Kon Kayo Mu Vrat Na Nem Vishal Hari",
       "Karmahin Te Kripa Kariyo Jaani Pahinjo Bal Hari"
+    ],
+    [
+      "Jug Jug Mein Jian Nij Bhaktan Ji Pej Rakhyai Rakhipal Hari",
+      "Munhiji Bhi Tian Laj Bachae Nang Palij Nangapal Hari"
+    ],
+    [
+      "Kahe Teun Hi Arij Aghayo Karunasindh Kripal Hari",
+      "Gyaan Garibi Gyata Dei Munkhe Kayo Nihal Hari"
     ]
   ],
-  "alternateSpellings": [
-    "Sachchi Priti Prabhu Ji Aahe, Kahe Teun Ja Tor Nibhae",
-    "|| Raag Raamkali Bhajan || 1",
-    "Ang Ang Muhinjo Aiban Bhariyo Kahiro Kariyan Hal Hari",
-    "Jap Tap Sanyam Kon Kayo Mu Vrat Na Nem Vishal Hari",
-    "Jug Jug Mein Jian Nij Bhaktan Ji Pej Rakhyai Rakhipal Hari",
-    "Munhiji Bhi Tian Laj Bachae Nang Palij Nangapal Hari",
-    "Kahe Teun Hi Arij Aghayo Karunasindh Kripal Hari",
-    "Gyaan Garibi Gyata Dei Munkhe Kayo Nihal Hari"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-raamkali",
     "sindhi-edition",
@@ -119,9 +112,9 @@
   "displayOrder": 1,
   "overallOrder": 5,
   "bhajanNumber": 5,
-  "pageNumber": 2,
-  "pageLabel": "2",
+  "pageNumber": 3,
+  "pageLabel": "3",
   "isDemo": false,
-  "source": "Shri Amarapur Vaani (Sindhi) — Page 2",
-  "updatedAt": "2026-12-21"
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 3",
+  "updatedAt": "2026-12-22"
 }

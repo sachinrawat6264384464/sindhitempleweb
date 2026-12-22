@@ -20,10 +20,11 @@
       "verseNumber": 1,
       "lines": [
         "करम जगत में आहिनि जेई, सत्संग जे सम नांहिनि सेई,",
-        "भरम करे सभु भंगु ॥"
+        "भरम करे सभु भंगु"
       ],
       "romanLines": [
-        "Kram Jaghat Mein Aahin Jei, Satsang Je Sam Nanhin Sei,"
+        "Kram Jaghat Mein Aahin Jei, Satsang Je Sam Nanhin Sei,",
+        "Bharam Kare Sab Bhag"
       ]
     },
     {
@@ -33,8 +34,8 @@
         "करे कीट मां भूंगु"
       ],
       "romanLines": [
-        "Karam Diyni Phalu Vakt Pujaanaa, Satsangu De Phalu Turitu Siyaanaa,",
-        "Kare Kit Maan Bhungu"
+        "Kram Diyan Phal Vakt Pujana, Satsang De Phal Turit Siyana,",
+        "Kare Kit Maan Bhrig"
       ]
     },
     {
@@ -44,28 +45,19 @@
         "चाढ़े आतम रंगु"
       ],
       "romanLines": [
-        "Karam Karan Men Aa Kathinaai, Satsangu Saulo Aa Sukhdaai,",
-        "Chaarhe Aatam Rangu"
+        "Kram Karan Mein Aa Kathinai, Satsang Saulo Aa Sukhdai,",
+        "Charhe Aatam Rang"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
         "सत्संग जी हिक घड़ी अमुलु आ,कहे टेऊँ ना तंहिंजो मुलु आ,",
-        "मेटे मस्तक अंगु 4"
+        "मेटे मस्तक अंगु"
       ],
       "romanLines": [
-        "Satsang Ji Hik Ghari Amulu Aa,Kahe Teun Naa Tanhinjo Mulu Aa,",
-        "Mete Mastak Angu 4"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "डक"
-      ],
-      "romanLines": [
-        "Dak"
+        "Satsang Ji Hik Ghari Amul Akhe Teun Na Tanthijo Mul Aa,",
+        "Mete Mastak Ang"
       ]
     }
   ],
@@ -75,7 +67,7 @@
     ],
     [
       "करम जगत में आहिनि जेई, सत्संग जे सम नांहिनि सेई,",
-      "भरम करे सभु भंगु ॥"
+      "भरम करे सभु भंगु"
     ],
     [
       "करम दियनि फलु वक्त पुजाणा, सत्संगु दे फलु तुरितु सियाणा,",
@@ -87,10 +79,7 @@
     ],
     [
       "सत्संग जी हिक घड़ी अमुलु आ,कहे टेऊँ ना तंहिंजो मुलु आ,",
-      "मेटे मस्तक अंगु 4"
-    ],
-    [
-      "डक"
+      "मेटे मस्तक अंगु"
     ]
   ],
   "romanLyrics": [
@@ -98,22 +87,20 @@
       "Sadhan Jo Satsang Sajan Kar Sik Saan"
     ],
     [
-      "Kram Jaghat Mein Aahin Jei, Satsang Je Sam Nanhin Sei,"
+      "Kram Jaghat Mein Aahin Jei, Satsang Je Sam Nanhin Sei,",
+      "Bharam Kare Sab Bhag"
     ],
     [
-      "Karam Diyni Phalu Vakt Pujaanaa, Satsangu De Phalu Turitu Siyaanaa,",
-      "Kare Kit Maan Bhungu"
+      "Kram Diyan Phal Vakt Pujana, Satsang De Phal Turit Siyana,",
+      "Kare Kit Maan Bhrig"
     ],
     [
-      "Karam Karan Men Aa Kathinaai, Satsangu Saulo Aa Sukhdaai,",
-      "Chaarhe Aatam Rangu"
+      "Kram Karan Mein Aa Kathinai, Satsang Saulo Aa Sukhdai,",
+      "Charhe Aatam Rang"
     ],
     [
-      "Satsang Ji Hik Ghari Amulu Aa,Kahe Teun Naa Tanhinjo Mulu Aa,",
-      "Mete Mastak Angu 4"
-    ],
-    [
-      "Dak"
+      "Satsang Ji Hik Ghari Amul Akhe Teun Na Tanthijo Mul Aa,",
+      "Mete Mastak Ang"
     ]
   ],
   "alternateSpellings": [],
@@ -129,5 +116,5 @@
   "pageLabel": "225",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 225",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

@@ -226,6 +226,16 @@ async function migrateSindhiBook() {
       );
     }
 
+    // Clean any obsolete Sindhi slugs from earlier imports (Book 1 Hindi stays 100% untouched)
+    const validSindhiIds = bhajans.map((b) => b.id);
+    const delRes = await client.query(
+      `DELETE FROM bhajans WHERE book_id = $1 AND NOT (id = ANY($2::text[]))`,
+      [bookId, validSindhiIds]
+    );
+    if (delRes.rowCount > 0) {
+      console.log(`Removed ${delRes.rowCount} obsolete/shifted Sindhi bhajan rows before clean sync.`);
+    }
+
     await client.query("COMMIT");
 
     const counts = await client.query(

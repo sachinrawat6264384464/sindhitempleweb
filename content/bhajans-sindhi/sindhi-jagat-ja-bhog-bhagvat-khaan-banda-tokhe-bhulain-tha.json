@@ -19,7 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "दिसण में थी मिठी मारत्री, दुखी थींदें चखे चाखी ।",
+        "दिसण में थी मिठी मारत्री, दुखी थींदें चखे चाखी",
         "समुझ रखु तूं बणी साखी, जिगिर खे से जलाइनि था"
       ],
       "romanLines": [
@@ -30,7 +30,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "कुटम्बु कुलु सुत बंधू नारी, तिनीसां तूं न रखु यारी ।",
+        "कुटम्बु कुलु सुत बंधू नारी, तिनीसां तूं न रखु यारी",
         "विझी तो प्यार जी जारी, फंदक वांगे फ़साइनि था"
       ],
       "romanLines": [
@@ -41,32 +41,23 @@
     {
       "verseNumber": 3,
       "lines": [
-        "इझा तो अन्ति सिरि आई,धर्मु दिलि सां न कयुड़ पाई।",
+        "इझा तो अन्ति सिरि आई,धर्मु दिलि सां न कयुड़ पाई",
         "खणी हलंदड हितां काई, लंबनि जी लाति लाइनि था"
       ],
       "romanLines": [
-        "Ijhaa To Ant Sir Aidharm Dil Saan Na Kayui Pai",
+        "Jha To Ant Sir Aidharm Dil Saan Na Kayui Pai",
         "Vrani Halandai Hitan Kai, Lamban Ji Lat Lain Tha"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "गुरनि जे द्वारि थी गोली, कहे टेऊँ झले झोली ।",
+        "गुरनि जे द्वारि थी गोली, कहे टेऊँ झले झोली",
         "मिठी तिनिजी बुधिजि बोली, भरम भोला मिटाइनि था"
       ],
       "romanLines": [
-        "Gurni Je Dvar Thi Goli, Kahe Teun Jhale Jholi",
+        "Juran Je Dvar Thi Goli, Kahe Teun Jhale Jholi",
         "Mithi Tiniji Budhij Boli, Bharam Bhola Mitain Tha"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "डक"
-      ],
-      "romanLines": [
-        "Dak"
       ]
     }
   ],
@@ -75,23 +66,20 @@
       "जणत जा भोग भगिवत खां,बन्दा तोखे भुलाइनि था"
     ],
     [
-      "दिसण में थी मिठी मारत्री, दुखी थींदें चखे चाखी ।",
+      "दिसण में थी मिठी मारत्री, दुखी थींदें चखे चाखी",
       "समुझ रखु तूं बणी साखी, जिगिर खे से जलाइनि था"
     ],
     [
-      "कुटम्बु कुलु सुत बंधू नारी, तिनीसां तूं न रखु यारी ।",
+      "कुटम्बु कुलु सुत बंधू नारी, तिनीसां तूं न रखु यारी",
       "विझी तो प्यार जी जारी, फंदक वांगे फ़साइनि था"
     ],
     [
-      "इझा तो अन्ति सिरि आई,धर्मु दिलि सां न कयुड़ पाई।",
+      "इझा तो अन्ति सिरि आई,धर्मु दिलि सां न कयुड़ पाई",
       "खणी हलंदड हितां काई, लंबनि जी लाति लाइनि था"
     ],
     [
-      "गुरनि जे द्वारि थी गोली, कहे टेऊँ झले झोली ।",
+      "गुरनि जे द्वारि थी गोली, कहे टेऊँ झले झोली",
       "मिठी तिनिजी बुधिजि बोली, भरम भोला मिटाइनि था"
-    ],
-    [
-      "डक"
     ]
   ],
   "romanLyrics": [
@@ -107,21 +95,15 @@
       "Vijhi To Pyar Ji Jari, Phandak Vange Fasain Tha"
     ],
     [
-      "Ijhaa To Ant Sir Aidharm Dil Saan Na Kayui Pai",
+      "Jha To Ant Sir Aidharm Dil Saan Na Kayui Pai",
       "Vrani Halandai Hitan Kai, Lamban Ji Lat Lain Tha"
     ],
     [
-      "Gurni Je Dvar Thi Goli, Kahe Teun Jhale Jholi",
+      "Juran Je Dvar Thi Goli, Kahe Teun Jhale Jholi",
       "Mithi Tiniji Budhij Boli, Bharam Bhola Mitain Tha"
-    ],
-    [
-      "Dak"
     ]
   ],
-  "alternateSpellings": [
-    "Jha To Ant Sir Aidharm Dil Saan Na Kayui Pai",
-    "Juran Je Dvar Thi Goli, Kahe Teun Jhale Jholi"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kanso",
     "sindhi-edition",
@@ -134,5 +116,5 @@
   "pageLabel": "239",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 239",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

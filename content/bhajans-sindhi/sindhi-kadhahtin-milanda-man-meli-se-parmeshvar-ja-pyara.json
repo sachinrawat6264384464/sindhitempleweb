@@ -10,7 +10,7 @@
   "firstLine": "कदहिं मिलंदा मन मेली से परमेश्वर जा प्यारा",
   "heading": "।। रागु भैरवी भजनु ।। 60 ।। 205 ।।",
   "tek": [
-    "कदहिं मिलंदा मन मेली से परमेश्वर जा प्यारा।",
+    "कदहिं मिलंदा मन मेली से परमेश्वर जा प्यारा",
     "मन घुरिया मन मुंहिंणा जे हनि मुंह में मणिया वारा"
   ],
   "romanTek": [
@@ -22,12 +22,12 @@
       "verseNumber": 1,
       "lines": [
         "ज्ञानवान ऐं ध्यानवान जे दयावान उपकारी,",
-        "आतम इस्थिति अन्तरयमी निष्कामी निरधारी ।",
+        "आतम इस्थिति अन्तरयमी निष्कामी निरधारी",
         "परम विवेकी एकाएकी समदृष्टी गुणकारी,",
-        "ब्रह्म नेष्ठी ब्रह्म श्रोन्नी पूरणु भजन भण्डारा ॥"
+        "ब्रह्म नेष्ठी ब्रह्म श्रोन्नी पूरणु भजन भण्डारा"
       ],
       "romanLines": [
-        "Jnyaanvaan Ain Dhyanvan Je Dayavan Upkari,",
+        "Gyanvan Ain Dhyanvan Je Dayavan Upkari,",
         "Aatam Isthit Antaryami Nishkami Nirdhari",
         "Param Viveki Ekaeki Samdrishti Gunkari,",
         "Brahm Neshthi Brahm Shrotni Puran Bhajan Bhandara"
@@ -37,13 +37,9 @@
       "verseNumber": 2,
       "lines": [
         "गाम गाम ऐं गलीअ गलीअ में संतनि खे मूं शोल्यो,",
-        "झंग झरनि ऐं थरनि बरनि में दूर में मूं दोलयो ।",
+        "झंग झरनि ऐं थरनि बरनि में दूर में मूं दोलयो",
         "राति दींह एं ततीअ थधीअ में फ़िकिरु रखी मूं फोल्यो,,",
-        "बिया सभु मिलिया पर न मिल्या जे दिलि खे ठारणहारा 2",
-        "गंगा यमुना धाम दिठा मूं सतई पुरियूं निहारियूं,",
-        "मन्दिर मढ़ियूं एँ दिठमि शिवाला देवनि जूं दरबारियूं ।",
-        "बेख मण्डल ऐं पंथ दिठा मूं संत सभाऊँ: सारियूं,",
-        "बिया त दिठमि पर से न दिठमि जे दरिद मिटाइनि सारा"
+        "बिया सभु मिलिया पर न मिल्या जे दिलि खे ठारणहारा"
       ],
       "romanLines": [
         "Gam Gam Ain Galia Galia Mein Santan Khe Mu Golyo,",
@@ -55,13 +51,13 @@
     {
       "verseNumber": 3,
       "lines": [
-        "कहे टेऊँ हरि अन्तर्यामी मुंहिंजी सुणु अरिदासा,",
-        "लोक टिन्हीं जो राजु न घुरिजे नांहिं मान जी आसा।",
-        "ऋद्धि सिद्धि कीन घुरां थो आ हिक संत दरस जी प्यासा,",
-        "महिर करे से मेलिजि मूंसां साधू संत सचारा"
+        "गंगा यमुना धाम दिठा मूं सतई पुरियूं निहारियूं,",
+        "मन्दिर मढ़ियूं एँ दिठमि शिवाला देवनि जूं दरबारियूं",
+        "बेख मण्डल ऐं पंथ दिठा मूं संत सभाऊँ: सारियूं,",
+        "बिया त दिठमि पर से न दिठमि जे दरिद मिटाइनि सारा"
       ],
       "romanLines": [
-        "Kahe Yamuna Dham Ditha Mu Sati Puriyun Nihariyun,",
+        "Ganga Yamuna Dham Ditha Mu Sati Puriyun Nihariyun,",
         "Mandir Madhiyun Ain Ditham Shivala Devan Jun Darbariyun",
         "Bekh Mandal Ain Panth Dhitha Mu Sant Sabhaun Sariyun,",
         "Biya Ta Ditham Par Se Na Ditham Je Darid Mitain Sara"
@@ -70,10 +66,13 @@
     {
       "verseNumber": 4,
       "lines": [
-        "जन"
+        "कहे टेऊँ हरि अन्तर्यामी मुंहिंजी सुणु अरिदासा,",
+        "लोक टिन्हीं जो राजु न घुरिजे नांहिं मान जी आसा",
+        "ऋद्धि सिद्धि कीन घुरां थो आ हिक संत दरस जी प्यासा,",
+        "महिर करे से मेलिजि मूंसां साधू संत सचारा"
       ],
       "romanLines": [
-        "Jan Teun Hari Antaryami Muhinji Sun Aridasa,",
+        "Kahe Teun Hari Antaryami Muhinji Sun Aridasa,",
         "Lok Tinhin Jo Raj Na Ghurije Nanhin Man Ji Aasa",
         "Kriddh Siddhi Kin Ghuran Tho Aa Hik Sant Daras Ji Pyasa,",
         "Mahir Kare Se Melij Munsan Sadhu Sant Sachara"
@@ -82,33 +81,32 @@
   ],
   "lyrics": [
     [
-      "कदहिं मिलंदा मन मेली से परमेश्वर जा प्यारा।",
+      "कदहिं मिलंदा मन मेली से परमेश्वर जा प्यारा",
       "मन घुरिया मन मुंहिंणा जे हनि मुंह में मणिया वारा"
     ],
     [
       "ज्ञानवान ऐं ध्यानवान जे दयावान उपकारी,",
-      "आतम इस्थिति अन्तरयमी निष्कामी निरधारी ।",
+      "आतम इस्थिति अन्तरयमी निष्कामी निरधारी",
       "परम विवेकी एकाएकी समदृष्टी गुणकारी,",
-      "ब्रह्म नेष्ठी ब्रह्म श्रोन्नी पूरणु भजन भण्डारा ॥"
+      "ब्रह्म नेष्ठी ब्रह्म श्रोन्नी पूरणु भजन भण्डारा"
     ],
     [
       "गाम गाम ऐं गलीअ गलीअ में संतनि खे मूं शोल्यो,",
-      "झंग झरनि ऐं थरनि बरनि में दूर में मूं दोलयो ।",
+      "झंग झरनि ऐं थरनि बरनि में दूर में मूं दोलयो",
       "राति दींह एं ततीअ थधीअ में फ़िकिरु रखी मूं फोल्यो,,",
-      "बिया सभु मिलिया पर न मिल्या जे दिलि खे ठारणहारा 2",
+      "बिया सभु मिलिया पर न मिल्या जे दिलि खे ठारणहारा"
+    ],
+    [
       "गंगा यमुना धाम दिठा मूं सतई पुरियूं निहारियूं,",
-      "मन्दिर मढ़ियूं एँ दिठमि शिवाला देवनि जूं दरबारियूं ।",
+      "मन्दिर मढ़ियूं एँ दिठमि शिवाला देवनि जूं दरबारियूं",
       "बेख मण्डल ऐं पंथ दिठा मूं संत सभाऊँ: सारियूं,",
       "बिया त दिठमि पर से न दिठमि जे दरिद मिटाइनि सारा"
     ],
     [
       "कहे टेऊँ हरि अन्तर्यामी मुंहिंजी सुणु अरिदासा,",
-      "लोक टिन्हीं जो राजु न घुरिजे नांहिं मान जी आसा।",
+      "लोक टिन्हीं जो राजु न घुरिजे नांहिं मान जी आसा",
       "ऋद्धि सिद्धि कीन घुरां थो आ हिक संत दरस जी प्यासा,",
       "महिर करे से मेलिजि मूंसां साधू संत सचारा"
-    ],
-    [
-      "जन"
     ]
   ],
   "romanLyrics": [
@@ -117,7 +115,7 @@
       "Man Ghuriya Man Munhina Je Han Ma Mein Maniya Vara"
     ],
     [
-      "Jnyaanvaan Ain Dhyanvan Je Dayavan Upkari,",
+      "Gyanvan Ain Dhyanvan Je Dayavan Upkari,",
       "Aatam Isthit Antaryami Nishkami Nirdhari",
       "Param Viveki Ekaeki Samdrishti Gunkari,",
       "Brahm Neshthi Brahm Shrotni Puran Bhajan Bhandara"
@@ -129,23 +127,19 @@
       "Biya Sab Miliya Par Na Milya Je Dil Khe Tharnahara"
     ],
     [
-      "Kahe Yamuna Dham Ditha Mu Sati Puriyun Nihariyun,",
+      "Ganga Yamuna Dham Ditha Mu Sati Puriyun Nihariyun,",
       "Mandir Madhiyun Ain Ditham Shivala Devan Jun Darbariyun",
       "Bekh Mandal Ain Panth Dhitha Mu Sant Sabhaun Sariyun,",
       "Biya Ta Ditham Par Se Na Ditham Je Darid Mitain Sara"
     ],
     [
-      "Jan Teun Hari Antaryami Muhinji Sun Aridasa,",
+      "Kahe Teun Hari Antaryami Muhinji Sun Aridasa,",
       "Lok Tinhin Jo Raj Na Ghurije Nanhin Man Ji Aasa",
       "Kriddh Siddhi Kin Ghuran Tho Aa Hik Sant Daras Ji Pyasa,",
       "Mahir Kare Se Melij Munsan Sadhu Sant Sachara"
     ]
   ],
-  "alternateSpellings": [
-    "Gyanvan Ain Dhyanvan Je Dayavan Upkari,",
-    "Ganga Yamuna Dham Ditha Mu Sati Puriyun Nihariyun,",
-    "Kahe Teun Hari Antaryami Muhinji Sun Aridasa,"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-bhairvi",
     "sindhi-edition",
@@ -158,5 +152,5 @@
   "pageLabel": "114",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 114",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

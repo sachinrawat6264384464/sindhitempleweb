@@ -19,10 +19,10 @@
     {
       "verseNumber": 1,
       "lines": [
-        "लोकनि जा लागापा लाहे, ख्यालु खशम में खोड़िजि तूं॥"
+        "लोकनि जा लागापा लाहे, ख्यालु खशम में खोड़िजि तूं"
       ],
       "romanLines": [
-        "Lokni Ja Lagapa Laahe, Khyal Khasham Mein Khorij Tu"
+        "Nokan Ja Lagapa Laahe, Khyal Khasham Mein Khorij Tu"
       ]
     },
     {
@@ -40,7 +40,7 @@
         "वेढ़े वर्क दुनियां जा सभई, जीउ जानिब सां जोड़िजि तूं"
       ],
       "romanLines": [
-        "Verhe Vark Duniya Ja Sabhi, Jiu Janib Saan Jorij Tu"
+        "Tredhe Vark Duniya Ja Sabhi, Jiu Janib Saan Jorij Tu"
       ]
     },
     {
@@ -58,7 +58,7 @@
       "पहिंजे पाण सुनाणण खातरि,माया खां मुंह मोड़िजि तूं"
     ],
     [
-      "लोकनि जा लागापा लाहे, ख्यालु खशम में खोड़िजि तूं॥"
+      "लोकनि जा लागापा लाहे, ख्यालु खशम में खोड़िजि तूं"
     ],
     [
       "सभ में हिकिड़ो साजनु जाणी,बियाई मन जी बोड़िजि तूं"
@@ -75,22 +75,19 @@
       "Pahinje Paan Suaanan Khatrimaya Khaan Munhun Morij Tu"
     ],
     [
-      "Lokni Ja Lagapa Laahe, Khyal Khasham Mein Khorij Tu"
+      "Nokan Ja Lagapa Laahe, Khyal Khasham Mein Khorij Tu"
     ],
     [
       "Sab Mein Hikiro Sajan Janibiyai Man Ji Borij Tu"
     ],
     [
-      "Verhe Vark Duniya Ja Sabhi, Jiu Janib Saan Jorij Tu"
+      "Tredhe Vark Duniya Ja Sabhi, Jiu Janib Saan Jorij Tu"
     ],
     [
       "Ainal Hak Jo Mare Naro, Teun Bandhan Torij Tu"
     ]
   ],
-  "alternateSpellings": [
-    "Nokan Ja Lagapa Laahe, Khyal Khasham Mein Khorij Tu",
-    "Tredhe Vark Duniya Ja Sabhi, Jiu Janib Saan Jorij Tu"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-tilang",
     "sindhi-edition",
@@ -103,5 +100,5 @@
   "pageLabel": "179",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 179",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

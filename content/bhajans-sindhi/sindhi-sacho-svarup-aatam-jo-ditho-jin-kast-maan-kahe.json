@@ -5,13 +5,13 @@
   "categoryId": "sindhi-raag-bhairvi",
   "categoryName": "रागु भैरवी",
   "romanCategoryName": "Raag Bhairvi",
-  "title": "छदे तूं आश दुनियां जी, जपे बढ़ रामु सुखदाई",
+  "title": "सचो स्वरूपु आतम जो दिठो जिनि कस्त मां काहे",
   "romanTitle": "Sacho Svarup Aatam Jo Ditho Jin Kast Maan Kahe",
-  "firstLine": "छदे तूं आश दुनियां जी, जपे बढ़ रामु सुखदाई",
+  "firstLine": "सचो स्वरूपु आतम जो दिठो जिनि कस्त मां काहे",
   "heading": "।। रागु भैरवी भजनु ।। 40 ।। 185 ।।",
   "tek": [
-    "छदे तूं आश दुनियां जी, जपे बढ़ रामु सुखदाई ।",
-    "करे शुभ कर्म जगतर में, सफ़लु करि जनमु तूं भाई"
+    "सचो स्वरूपु आतम जो दिठो जिनि कस्त मां काहे",
+    "लिकनि था कीन की जणग में तिनींजे मुंहि मणियां आहे"
   ],
   "romanTek": [
     "Sacho Svarup Aatam Jo Ditho Jin Kast Maan Kahe",
@@ -21,53 +21,68 @@
     {
       "verseNumber": 1,
       "lines": [
-        "चवीं थो तूं दुनियां मुं्हिजी, अथी सा कानका तुंहिंजी।",
-        "अन्ति में थे नथी कंहिंजी, खणे ना साणु को पाई"
+        "जणत खां से रहनि न्यारा, सचा सालिक सुमति वारा",
+        "सदा सच जा चलनि चारा, ठगीअ जा डौल सभु डाहे"
       ],
       "romanLines": [
-        "Chavin Khaan Se Rahan Nyara, Sacha Salik Sumti Vara",
+        "Jaghat Khaan Se Rahan Nyara, Sacha Salik Sumti Vara",
         "Sada Sach Ja Chalan Chara, Thania Ja Dol Sab Dahe"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "दुनिया जे वास्ते बन्दा, करीं छो थो करम गंदा ।",
-        "मंदनि कर्मनि संदो मंदा, अथी फलु नरिकु दुखदाई"
+        "जगतु जूठो जिनीं जातो, सचो हितु हरीअ सां लातो",
+        "निभाइनि नींह जो नातो, तिनींखे आस बी नांहे"
       ],
       "romanLines": [
-        "Duniyaa Jutho Jinin Jato, Sacho Hit Hari Saan Lato",
+        "Jagat Jutho Jinin Jato, Sacho Hit Hari Saan Lato",
         "Nibhain Ninh Jo Nato, Tininkhe As Bi Nanhe"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "कहे टेऊँ करे अरिपनु, सचे गुरदेव खे तनु मनु।",
-        "वठी हरिनामु करि सुमरनु, विसारे जग़त जी वाई"
+        "शब्द सां सुरिति जिनि लाती, पाए नितु पाण में झाती",
+        "कयो तिनि पाणु इस्बाती, खुदीअ जो पढ़ मथां लाहे"
       ],
       "romanLines": [
-        "Kahe Saan Surti Jin Lati, Paaye Nit Paan Mein Jhati",
+        "Shabd Saan Surti Jin Lati, Paaye Nit Paan Mein Jhati",
         "Kayo Tin Paan Isbati, Khudia Jo Padh Mathan Laahe"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ मिलनि सेई, संभारियां राति दींह पेई",
+        "धोई तिनि जा चरण बेई, पियां मां चाह सां चाहे"
+      ],
+      "romanLines": [
+        "Kahe Teun Milan Sei, Sambhariyan Rat Dinhan Pei",
+        "Dhoi Tin Ja Charan Bei, Piyan Maan Chah Saan Chahe"
       ]
     }
   ],
   "lyrics": [
     [
-      "छदे तूं आश दुनियां जी, जपे बढ़ रामु सुखदाई ।",
-      "करे शुभ कर्म जगतर में, सफ़लु करि जनमु तूं भाई"
+      "सचो स्वरूपु आतम जो दिठो जिनि कस्त मां काहे",
+      "लिकनि था कीन की जणग में तिनींजे मुंहि मणियां आहे"
     ],
     [
-      "चवीं थो तूं दुनियां मुं्हिजी, अथी सा कानका तुंहिंजी।",
-      "अन्ति में थे नथी कंहिंजी, खणे ना साणु को पाई"
+      "जणत खां से रहनि न्यारा, सचा सालिक सुमति वारा",
+      "सदा सच जा चलनि चारा, ठगीअ जा डौल सभु डाहे"
     ],
     [
-      "दुनिया जे वास्ते बन्दा, करीं छो थो करम गंदा ।",
-      "मंदनि कर्मनि संदो मंदा, अथी फलु नरिकु दुखदाई"
+      "जगतु जूठो जिनीं जातो, सचो हितु हरीअ सां लातो",
+      "निभाइनि नींह जो नातो, तिनींखे आस बी नांहे"
     ],
     [
-      "कहे टेऊँ करे अरिपनु, सचे गुरदेव खे तनु मनु।",
-      "वठी हरिनामु करि सुमरनु, विसारे जग़त जी वाई"
+      "शब्द सां सुरिति जिनि लाती, पाए नितु पाण में झाती",
+      "कयो तिनि पाणु इस्बाती, खुदीअ जो पढ़ मथां लाहे"
+    ],
+    [
+      "कहे टेऊँ मिलनि सेई, संभारियां राति दींह पेई",
+      "धोई तिनि जा चरण बेई, पियां मां चाह सां चाहे"
     ]
   ],
   "romanLyrics": [
@@ -76,25 +91,23 @@
       "Likan Tha Kin Ki Jag Mein Tininje Munhin Maniyan Aahe"
     ],
     [
-      "Chavin Khaan Se Rahan Nyara, Sacha Salik Sumti Vara",
+      "Jaghat Khaan Se Rahan Nyara, Sacha Salik Sumti Vara",
       "Sada Sach Ja Chalan Chara, Thania Ja Dol Sab Dahe"
     ],
     [
-      "Duniyaa Jutho Jinin Jato, Sacho Hit Hari Saan Lato",
+      "Jagat Jutho Jinin Jato, Sacho Hit Hari Saan Lato",
       "Nibhain Ninh Jo Nato, Tininkhe As Bi Nanhe"
     ],
     [
-      "Kahe Saan Surti Jin Lati, Paaye Nit Paan Mein Jhati",
+      "Shabd Saan Surti Jin Lati, Paaye Nit Paan Mein Jhati",
       "Kayo Tin Paan Isbati, Khudia Jo Padh Mathan Laahe"
+    ],
+    [
+      "Kahe Teun Milan Sei, Sambhariyan Rat Dinhan Pei",
+      "Dhoi Tin Ja Charan Bei, Piyan Maan Chah Saan Chahe"
     ]
   ],
-  "alternateSpellings": [
-    "Jaghat Khaan Se Rahan Nyara, Sacha Salik Sumti Vara",
-    "Jagat Jutho Jinin Jato, Sacho Hit Hari Saan Lato",
-    "Shabd Saan Surti Jin Lati, Paaye Nit Paan Mein Jhati",
-    "Kahe Teun Milan Sei, Sambhariyan Rat Dinhan Pei",
-    "Dhoi Tin Ja Charan Bei, Piyan Maan Chah Saan Chahe"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-bhairvi",
     "sindhi-edition",
@@ -107,5 +120,5 @@
   "pageLabel": "101",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 101",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

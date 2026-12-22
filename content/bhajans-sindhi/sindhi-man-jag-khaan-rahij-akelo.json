@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-man-jag-khaan-rahij-akelo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-jag-khaan-rahij-akelo",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "मन जण खां रहिजि अकेलो",
+  "romanTitle": "Man Jag Khaan Rahij Akelo",
+  "firstLine": "मन जण खां रहिजि अकेलो",
+  "heading": "।। रागु भैरवी भजनु ।। 22 ।। 167 ।।",
+  "tek": [
+    "मन जण खां रहिजि अकेलो",
+    "थी राम जपण जो वेलो"
+  ],
+  "romanTek": [
+    "Man Jag Khaan Rahij Akelo",
+    "Thi Ram Japan Jo Velo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रही एकान्ति में शब्द कमाए, गुर मूरत में ध्यानु लगाए",
+        "करि पंहिंजो वक््तु सुहेलो"
+      ],
+      "romanLines": [
+        "Rahi Ekant Mein Shabd Kamae, Gur Murat Mein Dhyan Lagae",
+        "Kar Pahijo Vakt Suhelo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "संत अकेला सदा रहनि था, जोल्हे आतमु लालु लहनि था",
+        "तिनि संतनि जो थीउ चेलो"
+      ],
+      "romanLines": [
+        "Sant Akela Sada Rahan Tha, Golhe Aatam Lal Lahan Tha",
+        "Tin Santan Jo Thiu Chelo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ गुर ज्ञानु पिराए, भेद श्रांत्यूं भरम भुलाए",
+        "करि जीव ब्रह्म जो मेलो"
+      ],
+      "romanLines": [
+        "Kahe Teun Gur Gyaan Pirae, Bhed Bhrantyu Bharam Bhulae",
+        "Kar Jiv Brahm Jo Melo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मन जण खां रहिजि अकेलो",
+      "थी राम जपण जो वेलो"
+    ],
+    [
+      "रही एकान्ति में शब्द कमाए, गुर मूरत में ध्यानु लगाए",
+      "करि पंहिंजो वक््तु सुहेलो"
+    ],
+    [
+      "संत अकेला सदा रहनि था, जोल्हे आतमु लालु लहनि था",
+      "तिनि संतनि जो थीउ चेलो"
+    ],
+    [
+      "कहे टेऊँ गुर ज्ञानु पिराए, भेद श्रांत्यूं भरम भुलाए",
+      "करि जीव ब्रह्म जो मेलो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Jag Khaan Rahij Akelo",
+      "Thi Ram Japan Jo Velo"
+    ],
+    [
+      "Rahi Ekant Mein Shabd Kamae, Gur Murat Mein Dhyan Lagae",
+      "Kar Pahijo Vakt Suhelo"
+    ],
+    [
+      "Sant Akela Sada Rahan Tha, Golhe Aatam Lal Lahan Tha",
+      "Tin Santan Jo Thiu Chelo"
+    ],
+    [
+      "Kahe Teun Gur Gyaan Pirae, Bhed Bhrantyu Bharam Bhulae",
+      "Kar Jiv Brahm Jo Melo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 22,
+  "overallOrder": 167,
+  "bhajanNumber": 167,
+  "pageNumber": 92,
+  "pageLabel": "92",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 92",
+  "updatedAt": "2026-12-22"
+}

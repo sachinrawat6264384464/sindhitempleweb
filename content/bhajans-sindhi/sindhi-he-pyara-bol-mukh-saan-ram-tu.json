@@ -5,13 +5,13 @@
   "categoryId": "sindhi-raag-tori",
   "categoryName": "रागु तोड़ी",
   "romanCategoryName": "Raag Tori",
-  "title": "हे बन्दा भगिवान सां जीउ जोड़ि तूं",
+  "title": "हे प्यारा बोलि मुख सां रामु तूं",
   "romanTitle": "He Pyara Bol Mukh Saan Ram Tu",
-  "firstLine": "हे बन्दा भगिवान सां जीउ जोड़ि तूं",
+  "firstLine": "हे प्यारा बोलि मुख सां रामु तूं",
   "heading": "।। रागु तोड़ी भजनु ।। 5 ।। 141 ।।",
   "tek": [
-    "हे बन्दा भगिवान सां जीउ जोड़ि तूं ।",
-    "मोह माया ममत खां मुंहँ मोड़ि तूं"
+    "हे प्यारा बोलि मुख सां रामु तूं",
+    "राम सुमरण जो सदा करि कामु तूं"
   ],
   "romanTek": [
     "He Pyara Bol Mukh Saan Ram Tu",
@@ -21,67 +21,68 @@
     {
       "verseNumber": 1,
       "lines": [
-        "कुटम्बु सारो कण्डनि जो बनु जाणु ही,",
-        "बुद्धि वस्त्र तिनिसां मिली ना टोड़ि तूं"
+        "राम मूरत दिसु अख्युनि सां सुख भरी",
+        "मन मन्दर में धारि सुन्दर श्यामु तूं"
       ],
       "romanLines": [
-        "Kutambu Murat Dis Akhyun Saan Sukh Bhari",
+        "Ram Murat Dis Akhyun Saan Sukh Bhari",
         "Man Mandar Mein Dhar Sundar Shyam Tu"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "वक्तु विषयुनि में विञ्ाइजि ना फ़सी,",
-        "ख्यालु पंहिंजो हरि भजन में खोड़ि तूं"
+        "राम खे रखिवारु पंहिंजो करि सदा",
+        "रामु सुमरे पाइ नितु आरामु तूं"
       ],
       "romanLines": [
-        "Vaktu Khe Rakhivar Pahijo Kar Sada",
+        "Ram Khe Rakhivar Pahijo Kar Sada",
         "Ram Sumre Paai Nit Aram Tu"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "चार दींहँ आंहीं मुसाफ़िरू जगत में,",
-        "समुझ धारे हढ़ हुअण जो छोड़ि तूं"
+        "रामु औषधि दुखनि जी संसार में",
+        "राम अमृत जो भरे पीउ जामु तूं"
       ],
       "romanLines": [
-        "Chaar Aushadh Dukhan Ji Sansar Mein"
+        "Ram Aushadh Dukhan Ji Sansar Mein",
+        "Ram Amrit Jo Bhare Piu Jam Tu"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ समरु अग जो करि कठो,",
-        "प्रीति प्रभूअ सां निभाइजि तोड़ि तूं"
+        "कहे टेऊँ राम सां मनु मेलि तूं",
+        "रामु सुमरे पाइ मुक्ती धामु तूं"
       ],
       "romanLines": [
-        "Kahe Teun Samru Ag Jo Kari Katho,",
-        "Priti Prabhu Saan Nibhaaiji Tori Tu"
+        "Kahe Teun Ram Saan Man Mel Tu",
+        "Ram Sumre Paai Mukti Dham Tu"
       ]
     }
   ],
   "lyrics": [
     [
-      "हे बन्दा भगिवान सां जीउ जोड़ि तूं ।",
-      "मोह माया ममत खां मुंहँ मोड़ि तूं"
+      "हे प्यारा बोलि मुख सां रामु तूं",
+      "राम सुमरण जो सदा करि कामु तूं"
     ],
     [
-      "कुटम्बु सारो कण्डनि जो बनु जाणु ही,",
-      "बुद्धि वस्त्र तिनिसां मिली ना टोड़ि तूं"
+      "राम मूरत दिसु अख्युनि सां सुख भरी",
+      "मन मन्दर में धारि सुन्दर श्यामु तूं"
     ],
     [
-      "वक्तु विषयुनि में विञ्ाइजि ना फ़सी,",
-      "ख्यालु पंहिंजो हरि भजन में खोड़ि तूं"
+      "राम खे रखिवारु पंहिंजो करि सदा",
+      "रामु सुमरे पाइ नितु आरामु तूं"
     ],
     [
-      "चार दींहँ आंहीं मुसाफ़िरू जगत में,",
-      "समुझ धारे हढ़ हुअण जो छोड़ि तूं"
+      "रामु औषधि दुखनि जी संसार में",
+      "राम अमृत जो भरे पीउ जामु तूं"
     ],
     [
-      "कहे टेऊँ समरु अग जो करि कठो,",
-      "प्रीति प्रभूअ सां निभाइजि तोड़ि तूं"
+      "कहे टेऊँ राम सां मनु मेलि तूं",
+      "रामु सुमरे पाइ मुक्ती धामु तूं"
     ]
   ],
   "romanLyrics": [
@@ -90,26 +91,23 @@
       "Ram Sumran Jo Sada Kar Kam Tu"
     ],
     [
-      "Kutambu Murat Dis Akhyun Saan Sukh Bhari",
+      "Ram Murat Dis Akhyun Saan Sukh Bhari",
       "Man Mandar Mein Dhar Sundar Shyam Tu"
     ],
     [
-      "Vaktu Khe Rakhivar Pahijo Kar Sada",
+      "Ram Khe Rakhivar Pahijo Kar Sada",
       "Ram Sumre Paai Nit Aram Tu"
     ],
     [
-      "Chaar Aushadh Dukhan Ji Sansar Mein"
+      "Ram Aushadh Dukhan Ji Sansar Mein",
+      "Ram Amrit Jo Bhare Piu Jam Tu"
     ],
     [
-      "Kahe Teun Samru Ag Jo Kari Katho,",
-      "Priti Prabhu Saan Nibhaaiji Tori Tu"
+      "Kahe Teun Ram Saan Man Mel Tu",
+      "Ram Sumre Paai Mukti Dham Tu"
     ]
   ],
-  "alternateSpellings": [
-    "Ram Murat Dis Akhyun Saan Sukh Bhari",
-    "Ram Khe Rakhivar Pahijo Kar Sada",
-    "Ram Aushadh Dukhan Ji Sansar Mein"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-tori",
     "sindhi-edition",
@@ -122,5 +120,5 @@
   "pageLabel": "78",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 78",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

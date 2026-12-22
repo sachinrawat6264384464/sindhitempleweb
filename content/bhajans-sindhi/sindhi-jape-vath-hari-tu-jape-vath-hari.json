@@ -10,7 +10,7 @@
   "firstLine": "जपे बढ़ हरी तूं जपे वढ़ हरी",
   "heading": "।। रागु लोड़ाऊ भजनु ।। 15 ।। 547 ।।",
   "tek": [
-    "जपे बढ़ हरी तूं जपे वढ़ हरी ।",
+    "जपे बढ़ हरी तूं जपे वढ़ हरी",
     "सदा सिक सचीअ सां जपे वढु हरी"
   ],
   "romanTek": [
@@ -21,66 +21,67 @@
     {
       "verseNumber": 1,
       "lines": [
-        "उमिरि हीअ अजाई विव्माए न छदि।",
+        "उमिरि हीअ अजाई विव्माए न छदि",
         "रखी पाप जी सिर मथां तूं भरी"
       ],
       "romanLines": [
-        "Umir Hia Ajai Vinjaye Na Chhad"
+        "Umir Hia Ajai Vinjaye Na Chhad",
+        "Rakhi Paap Ji Sir Mathan Tu Bhari"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "समो हीउ सारो सुम्हीं ना विव्याइ ।",
+        "समो हीउ सारो सुम्हीं ना विव्याइ",
         "उथी हरि जपे वब्मिजि भवसिन्धु तरी"
       ],
       "romanLines": [
-        "Samo Hiu Saaro Sumhin Naa Vivyaai.",
-        "Uthi Hari Jape Vabmiji Bhavsindhu Tari"
+        "Samo Hiu Saro Sumhin Na Vinjai",
+        "Uthi Hari Jape Vanjij Bhavsindh Tari"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "कढी मोह माया जो मन मां मिठा ।",
+        "कढी मोह माया जो मन मां मिठा",
         "सदा हरि जपिजि ना भुलाइजि घड़ी"
       ],
       "romanLines": [
-        "Kadhi Moh Maayaa Jo Man Maan Mithaa.",
-        "Sadaa Hari Japiji Naa Bhulaaiji Ghari"
+        "Kadhi Moh Maya Jo Man Maan Mitha",
+        "Sada Hari Japij Na Bhulaij Ghari"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "बिना हरि भजन हीउ जनमु ना जंवाइ।",
+        "बिना हरि भजन हीउ जनमु ना जंवाइ",
         "टेऊँ मनुषु तनु ही न मिलंदुड वरी"
       ],
       "romanLines": [
-        "Binaa Hari Bhajan Hiu Janmu Naa Janvaai.",
-        "Teun Manushu Tanu Hi Na Milandud Vari"
+        "Bina Hari Bhajan Hiu Janam Na Ganvai",
+        "Teun Manush Tan Hi Na Milandui Vari"
       ]
     }
   ],
   "lyrics": [
     [
-      "जपे बढ़ हरी तूं जपे वढ़ हरी ।",
+      "जपे बढ़ हरी तूं जपे वढ़ हरी",
       "सदा सिक सचीअ सां जपे वढु हरी"
     ],
     [
-      "उमिरि हीअ अजाई विव्माए न छदि।",
+      "उमिरि हीअ अजाई विव्माए न छदि",
       "रखी पाप जी सिर मथां तूं भरी"
     ],
     [
-      "समो हीउ सारो सुम्हीं ना विव्याइ ।",
+      "समो हीउ सारो सुम्हीं ना विव्याइ",
       "उथी हरि जपे वब्मिजि भवसिन्धु तरी"
     ],
     [
-      "कढी मोह माया जो मन मां मिठा ।",
+      "कढी मोह माया जो मन मां मिठा",
       "सदा हरि जपिजि ना भुलाइजि घड़ी"
     ],
     [
-      "बिना हरि भजन हीउ जनमु ना जंवाइ।",
+      "बिना हरि भजन हीउ जनमु ना जंवाइ",
       "टेऊँ मनुषु तनु ही न मिलंदुड वरी"
     ]
   ],
@@ -90,19 +91,20 @@
       "Sada Sik Sachi A Saan Jape Vadh Hari"
     ],
     [
-      "Umir Hia Ajai Vinjaye Na Chhad"
+      "Umir Hia Ajai Vinjaye Na Chhad",
+      "Rakhi Paap Ji Sir Mathan Tu Bhari"
     ],
     [
-      "Samo Hiu Saaro Sumhin Naa Vivyaai.",
-      "Uthi Hari Jape Vabmiji Bhavsindhu Tari"
+      "Samo Hiu Saro Sumhin Na Vinjai",
+      "Uthi Hari Jape Vanjij Bhavsindh Tari"
     ],
     [
-      "Kadhi Moh Maayaa Jo Man Maan Mithaa.",
-      "Sadaa Hari Japiji Naa Bhulaaiji Ghari"
+      "Kadhi Moh Maya Jo Man Maan Mitha",
+      "Sada Hari Japij Na Bhulaij Ghari"
     ],
     [
-      "Binaa Hari Bhajan Hiu Janmu Naa Janvaai.",
-      "Teun Manushu Tanu Hi Na Milandud Vari"
+      "Bina Hari Bhajan Hiu Janam Na Ganvai",
+      "Teun Manush Tan Hi Na Milandui Vari"
     ]
   ],
   "alternateSpellings": [],
@@ -118,5 +120,5 @@
   "pageLabel": "304",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 304",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

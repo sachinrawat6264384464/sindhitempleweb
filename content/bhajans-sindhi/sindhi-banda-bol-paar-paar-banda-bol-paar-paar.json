@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-banda-bol-paar-paar-banda-bol-paar-paar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-banda-bol-paar-paar-banda-bol-paar-paar",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "बन्दा बोल पारि पारि, बन्दा बोल पारि पारि",
+  "romanTitle": "Banda Bol Paar Paar, Banda Bol Paar Paar",
+  "firstLine": "बन्दा बोल पारि पारि, बन्दा बोल पारि पारि",
+  "heading": "।। रागु भैरवी भजनु ।। 6 ।। 151 ।।",
+  "tek": [
+    "बन्दा बोल पारि पारि, बन्दा बोल पारि पारि,",
+    "मानुषु जनमु पाए हथां तूं न हारि हारि"
+  ],
+  "romanTek": [
+    "Banda Bol Paar Paar, Banda Bol Paar Paar,",
+    "Manush Janam Paaye Hathan Tu Na Har Har"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "बालापनु पंहिंजो रांदि में रुलायो तो,",
+        "चडनि कमनि जी कयड़ कान कारि कारि"
+      ],
+      "romanLines": [
+        "Balapan Pahinjo Rand Mein Rulayo To,",
+        "Changan Kaman Ji Kayi Kan Kar Kar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जोभनु समूरो विषय में विव्मायो तो,",
+        "कयड़ पाप केई हदे हठु धारि धारि"
+      ],
+      "romanLines": [
+        "Jobhan Samuro Vishay Mein Vinjayo To,",
+        "Kayi Paap Kei Hride Hath Dhar Dhar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "बुढ़ापे में मूरख मोह खे वधायो तो,",
+        "दुखनि में दीनु थी रूनुड अख्यें ज़ारि ज़ारि"
+      ],
+      "romanLines": [
+        "Budhape Mein Murakh Moh Khe Vadhayo To,",
+        "Dukhan Mein Din Thi Runui Akhye Zar Zar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ गुर बिनु उमिरि विव्यायड सारी,",
+        "चोरासी चकर में वेंदें तूं वारि वारि"
+      ],
+      "romanLines": [
+        "Kahe Teun Gur Bin Umir Vinjayi Sari,",
+        "Chorasi Chakar Mein Vede Tu Var Var"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बन्दा बोल पारि पारि, बन्दा बोल पारि पारि,",
+      "मानुषु जनमु पाए हथां तूं न हारि हारि"
+    ],
+    [
+      "बालापनु पंहिंजो रांदि में रुलायो तो,",
+      "चडनि कमनि जी कयड़ कान कारि कारि"
+    ],
+    [
+      "जोभनु समूरो विषय में विव्मायो तो,",
+      "कयड़ पाप केई हदे हठु धारि धारि"
+    ],
+    [
+      "बुढ़ापे में मूरख मोह खे वधायो तो,",
+      "दुखनि में दीनु थी रूनुड अख्यें ज़ारि ज़ारि"
+    ],
+    [
+      "कहे टेऊँ गुर बिनु उमिरि विव्यायड सारी,",
+      "चोरासी चकर में वेंदें तूं वारि वारि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Banda Bol Paar Paar, Banda Bol Paar Paar,",
+      "Manush Janam Paaye Hathan Tu Na Har Har"
+    ],
+    [
+      "Balapan Pahinjo Rand Mein Rulayo To,",
+      "Changan Kaman Ji Kayi Kan Kar Kar"
+    ],
+    [
+      "Jobhan Samuro Vishay Mein Vinjayo To,",
+      "Kayi Paap Kei Hride Hath Dhar Dhar"
+    ],
+    [
+      "Budhape Mein Murakh Moh Khe Vadhayo To,",
+      "Dukhan Mein Din Thi Runui Akhye Zar Zar"
+    ],
+    [
+      "Kahe Teun Gur Bin Umir Vinjayi Sari,",
+      "Chorasi Chakar Mein Vede Tu Var Var"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 151,
+  "bhajanNumber": 151,
+  "pageNumber": 83,
+  "pageLabel": "83",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 83",
+  "updatedAt": "2026-12-22"
+}

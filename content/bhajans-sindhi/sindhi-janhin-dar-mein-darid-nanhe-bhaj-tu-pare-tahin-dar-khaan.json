@@ -10,7 +10,7 @@
   "firstLine": "जंहिं दर में दरिदु नांहे भजु तूं परे तंहिं दर खां",
   "heading": "।। रागु तिलंगु भजनु ।। 3 ।। 284 ।।",
   "tek": [
-    "जंहिं दर में दरिदु नांहे भजु तूं परे तंहिं दर खां ।",
+    "जंहिं दर में दरिदु नांहे भजु तूं परे तंहिं दर खां",
     "बेरामु हुजे ज्ञानी गोशो कजांइ तंहिं घर खां"
   ],
   "romanTek": [
@@ -21,8 +21,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "कलिकालु कठिनु आयो, बेखि्रनि जगतु भुलायो ।",
-        "पंहिंजो जनमु रुलायो, से धार थिया त धुरि खां ॥"
+        "कलिकालु कठिनु आयो, बेखि्रनि जगतु भुलायो",
+        "पंहिंजो जनमु रुलायो, से धार थिया त धुरि खां"
       ],
       "romanLines": [
         "Kalikal Kathin Ayo, Bekhin Jaghat Bhulayo",
@@ -32,7 +32,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "सेवा कई न गुर जी, ताकी खुली न घर जी ।",
+        "सेवा कई न गुर जी, ताकी खुली न घर जी",
         "पूजा करे पत्थर जी, बेमुखु थिया त हरि खां"
       ],
       "romanLines": [
@@ -43,20 +43,18 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जनम",
-        "जुर ज्ञानु जिनि पिरायो, सचु साफु तिनि सुणायो ।",
+        "जुर ज्ञानु जिनि पिरायो, सचु साफु तिनि सुणायो",
         "जणु पाखण्डिनि नचायो, मनमुखु थी ईश्वर खां"
       ],
       "romanLines": [
-        "Janam",
-        "Jur Jnyaanu Jini Piraayo, Sachu Saaphu Tini Sunaayo.",
-        "Janu Paakhandini Nachaayo, Manmukhu Thi Ishvar Khaan"
+        "Jur Jnyaanu Jini Piraayo, Sachu Saaphu Tini Sunaayo",
+        "Jag Pakhandin Nachayo, Manmukh Thi Ishwar Khaan"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "टेऊँ लजाऊँ टदोड़े, बन्धन सभेई छोड़े ।",
+        "टेऊँ लजाऊँ टदोड़े, बन्धन सभेई छोड़े",
         "मज़हब खां मुंहु मोड़े, भजु बेख पंथ भर खां"
       ],
       "romanLines": [
@@ -67,24 +65,23 @@
   ],
   "lyrics": [
     [
-      "जंहिं दर में दरिदु नांहे भजु तूं परे तंहिं दर खां ।",
+      "जंहिं दर में दरिदु नांहे भजु तूं परे तंहिं दर खां",
       "बेरामु हुजे ज्ञानी गोशो कजांइ तंहिं घर खां"
     ],
     [
-      "कलिकालु कठिनु आयो, बेखि्रनि जगतु भुलायो ।",
-      "पंहिंजो जनमु रुलायो, से धार थिया त धुरि खां ॥"
+      "कलिकालु कठिनु आयो, बेखि्रनि जगतु भुलायो",
+      "पंहिंजो जनमु रुलायो, से धार थिया त धुरि खां"
     ],
     [
-      "सेवा कई न गुर जी, ताकी खुली न घर जी ।",
+      "सेवा कई न गुर जी, ताकी खुली न घर जी",
       "पूजा करे पत्थर जी, बेमुखु थिया त हरि खां"
     ],
     [
-      "जनम",
-      "जुर ज्ञानु जिनि पिरायो, सचु साफु तिनि सुणायो ।",
+      "जुर ज्ञानु जिनि पिरायो, सचु साफु तिनि सुणायो",
       "जणु पाखण्डिनि नचायो, मनमुखु थी ईश्वर खां"
     ],
     [
-      "टेऊँ लजाऊँ टदोड़े, बन्धन सभेई छोड़े ।",
+      "टेऊँ लजाऊँ टदोड़े, बन्धन सभेई छोड़े",
       "मज़हब खां मुंहु मोड़े, भजु बेख पंथ भर खां"
     ]
   ],
@@ -102,9 +99,8 @@
       "Puja Kare Patthar Ji, Bemukh Thiya Ta Hari Khaan"
     ],
     [
-      "Janam",
-      "Jur Jnyaanu Jini Piraayo, Sachu Saaphu Tini Sunaayo.",
-      "Janu Paakhandini Nachaayo, Manmukhu Thi Ishvar Khaan"
+      "Jur Jnyaanu Jini Piraayo, Sachu Saaphu Tini Sunaayo",
+      "Jag Pakhandin Nachayo, Manmukh Thi Ishwar Khaan"
     ],
     [
       "Teu Lajaun Tore, Bandhan Sabhei Chhore",
@@ -112,8 +108,7 @@
     ]
   ],
   "alternateSpellings": [
-    "Jur Gyaan Jan | Paraya, Sach Saph [Tan Sunaya",
-    "Jag Pakhandin Nachayo, Manmukh Thi Ishwar Khaan"
+    "Jur Gyaan Jan | Paraya, Sach Saph [Tan Sunaya"
   ],
   "tags": [
     "raag-tilang",
@@ -127,5 +122,5 @@
   "pageLabel": "160",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 160",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

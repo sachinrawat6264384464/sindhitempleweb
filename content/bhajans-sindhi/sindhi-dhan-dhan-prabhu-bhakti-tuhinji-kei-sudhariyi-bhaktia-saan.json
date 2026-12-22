@@ -19,8 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "भक्ती तोखे परम पियारी, शबरी उबारियड़ भक्तीअ सां ॥",
-        "भक्तीअ ते थी प्रभू राज़ी, कुबुड़ी संवारियड भक्तीअ सां"
+        "भक्ती तोखे परम पियारी, शबरी उबारियड़ भक्तीअ सां"
       ],
       "romanLines": [
         "Bhakti Tokhe Param Piyari, Shabri Ubariyi Bhaktia Saan"
@@ -29,7 +28,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "भक्ती तुंहिंजी सभ खां ऊंची, करिमा तारियड भक्तीअ सां"
+        "भक्तीअ ते थी प्रभू राज़ी, कुबुड़ी संवारियड भक्तीअ सां"
       ],
       "romanLines": [
         "Bhaktia Te Thi Prabhu Razi, Kubri Sanvariyi Bhaktia Saan"
@@ -38,10 +37,19 @@
     {
       "verseNumber": 3,
       "lines": [
-        "कहे टेऊँ हरि भक्त वछलु तूं, अधम उधारियड भक्तीअ सां 4"
+        "भक्ती तुंहिंजी सभ खां ऊंची, करिमा तारियड भक्तीअ सां"
       ],
       "romanLines": [
-        "Kahe Tunhiji Sab Khaan Unchi, Karima Tariyi Bhaktia Saan"
+        "Bhakti Tunhiji Sab Khaan Unchi, Karima Tariyi Bhaktia Saan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ हरि भक्त वछलु तूं, अधम उधारियड भक्तीअ सां"
+      ],
+      "romanLines": [
+        "Kahe Teun Hari Bhakt Vachhal Tu, Adham Udhariyi Bhaktia Saan"
       ]
     }
   ],
@@ -50,14 +58,16 @@
       "धनु धनु प्रभू भक्ती तुंहिंजी, केई सुधारियड भक्तीअ सां"
     ],
     [
-      "भक्ती तोखे परम पियारी, शबरी उबारियड़ भक्तीअ सां ॥",
+      "भक्ती तोखे परम पियारी, शबरी उबारियड़ भक्तीअ सां"
+    ],
+    [
       "भक्तीअ ते थी प्रभू राज़ी, कुबुड़ी संवारियड भक्तीअ सां"
     ],
     [
       "भक्ती तुंहिंजी सभ खां ऊंची, करिमा तारियड भक्तीअ सां"
     ],
     [
-      "कहे टेऊँ हरि भक्त वछलु तूं, अधम उधारियड भक्तीअ सां 4"
+      "कहे टेऊँ हरि भक्त वछलु तूं, अधम उधारियड भक्तीअ सां"
     ]
   ],
   "romanLyrics": [
@@ -71,13 +81,13 @@
       "Bhaktia Te Thi Prabhu Razi, Kubri Sanvariyi Bhaktia Saan"
     ],
     [
-      "Kahe Tunhiji Sab Khaan Unchi, Karima Tariyi Bhaktia Saan"
+      "Bhakti Tunhiji Sab Khaan Unchi, Karima Tariyi Bhaktia Saan"
+    ],
+    [
+      "Kahe Teun Hari Bhakt Vachhal Tu, Adham Udhariyi Bhaktia Saan"
     ]
   ],
-  "alternateSpellings": [
-    "Bhakti Tunhiji Sab Khaan Unchi, Karima Tariyi Bhaktia Saan",
-    "Kahe Teun Hari Bhakt Vachhal Tu, Adham Udhariyi Bhaktia Saan"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-loraau",
     "sindhi-edition",
@@ -90,5 +100,5 @@
   "pageLabel": "308",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 308",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

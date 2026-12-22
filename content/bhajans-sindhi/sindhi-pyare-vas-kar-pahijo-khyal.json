@@ -21,12 +21,14 @@
     {
       "verseNumber": 1,
       "lines": [
-        "ख्याल पंहिंजे खे ख्याल सां रोके, मन जी सुधारिजि चालि।",
-        "गुर मन्त्र सां सुरिति मिलाए,जन्मु मरणु कटि जालु ॥"
+        "ख्याल पंहिंजे खे ख्याल सां रोके, मन जी सुधारिजि चालि",
+        "गुर मन्त्र सां सुरिति मिलाए,जन्मु मरणु कटि जालु",
+        "ख्यालु बिगाड़े ख्यालु सुधारे, ख्यालु करे खुशिहालु",
+        "ख्यालु ई बोड़े ख्यालु ई तारे, ख्यालु कटे भव कालु"
       ],
       "romanLines": [
         "Khyal Pahinje Khe Khyal Saan Roke, Man Ji Sudharij Chal",
-        "Gur Mantr Saan Surti Milaejanm Maran Kat Jal || 11",
+        "Gur Mantr Saan Surti Milaejanm Maran Kat Jal",
         "Khyal Bigare Khyal Sudhare, Khyal Kare Khushihal",
         "Khyal Hi Bore Khyal Hi Tare, Khyal Kate Bhav Kaal"
       ]
@@ -34,8 +36,8 @@
     {
       "verseNumber": 2,
       "lines": [
-        "ख्यालु बिगाड़े ख्यालु सुधारे, ख्यालु करे खुशिहालु।",
-        "ख्यालु ई बोड़े ख्यालु ई तारे, ख्यालु कटे भव कालु"
+        "ख्यालु मुक्तु आ ख्यालु बन्धनु आ, ख्यालु ई आहि जंजालु",
+        "ख्यालु ई जोड़े ख्यालु विछो ड़े, ख्यालु करे थो निहालु"
       ],
       "romanLines": [
         "Khyal Mukt Aa Khyal Bandhan Aa, Khyal Hi Aahi Janjaal",
@@ -45,23 +47,12 @@
     {
       "verseNumber": 3,
       "lines": [
-        "ख्यालु मुक्तु आ ख्यालु बन्धनु आ, ख्यालु ई आहि जंजालु।",
-        "ख्यालु ई जोड़े ख्यालु विछो ड़े, ख्यालु करे थो निहालु"
+        "कहे टेऊँ रखु ख्यालु पवीत्रु, थिएं लालनि जो लालु",
+        "ख्यालु खुदीअ जो कढी अन्दर मां,पाइजि पुरुषु अकालु"
       ],
       "romanLines": [
         "Kahe Teun Rakh Khyal Pavitr, Thiye Lalan Jo Lal",
         "Khyal Khudia Jo Kadhi Andar Manpaij Purush Akaal"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "कहे टेऊँ रखु ख्यालु पवीत्रु, थिएं लालनि जो लालु।",
-        "ख्यालु खुदीअ जो कढी अन्दर मां,पाइजि पुरुषु अकालु"
-      ],
-      "romanLines": [
-        "Kahe Teun Rakhu Khyaalu Pavitru, Thien Laalni Jo Laalu.",
-        "Khyaalu Khudi Jo Kadhi Andar Maan,Paaiji Purushu Akaalu"
       ]
     }
   ],
@@ -71,19 +62,17 @@
       "ख्याल रोकण सां खांवंदु मिलंदुडड दाता दीन दयालु"
     ],
     [
-      "ख्याल पंहिंजे खे ख्याल सां रोके, मन जी सुधारिजि चालि।",
-      "गुर मन्त्र सां सुरिति मिलाए,जन्मु मरणु कटि जालु ॥"
-    ],
-    [
-      "ख्यालु बिगाड़े ख्यालु सुधारे, ख्यालु करे खुशिहालु।",
+      "ख्याल पंहिंजे खे ख्याल सां रोके, मन जी सुधारिजि चालि",
+      "गुर मन्त्र सां सुरिति मिलाए,जन्मु मरणु कटि जालु",
+      "ख्यालु बिगाड़े ख्यालु सुधारे, ख्यालु करे खुशिहालु",
       "ख्यालु ई बोड़े ख्यालु ई तारे, ख्यालु कटे भव कालु"
     ],
     [
-      "ख्यालु मुक्तु आ ख्यालु बन्धनु आ, ख्यालु ई आहि जंजालु।",
+      "ख्यालु मुक्तु आ ख्यालु बन्धनु आ, ख्यालु ई आहि जंजालु",
       "ख्यालु ई जोड़े ख्यालु विछो ड़े, ख्यालु करे थो निहालु"
     ],
     [
-      "कहे टेऊँ रखु ख्यालु पवीत्रु, थिएं लालनि जो लालु।",
+      "कहे टेऊँ रखु ख्यालु पवीत्रु, थिएं लालनि जो लालु",
       "ख्यालु खुदीअ जो कढी अन्दर मां,पाइजि पुरुषु अकालु"
     ]
   ],
@@ -94,7 +83,7 @@
     ],
     [
       "Khyal Pahinje Khe Khyal Saan Roke, Man Ji Sudharij Chal",
-      "Gur Mantr Saan Surti Milaejanm Maran Kat Jal || 11",
+      "Gur Mantr Saan Surti Milaejanm Maran Kat Jal",
       "Khyal Bigare Khyal Sudhare, Khyal Kare Khushihal",
       "Khyal Hi Bore Khyal Hi Tare, Khyal Kate Bhav Kaal"
     ],
@@ -105,10 +94,6 @@
     [
       "Kahe Teun Rakh Khyal Pavitr, Thiye Lalan Jo Lal",
       "Khyal Khudia Jo Kadhi Andar Manpaij Purush Akaal"
-    ],
-    [
-      "Kahe Teun Rakhu Khyaalu Pavitru, Thien Laalni Jo Laalu.",
-      "Khyaalu Khudi Jo Kadhi Andar Maan,Paaiji Purushu Akaalu"
     ]
   ],
   "alternateSpellings": [],
@@ -124,5 +109,5 @@
   "pageLabel": "28",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 28",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

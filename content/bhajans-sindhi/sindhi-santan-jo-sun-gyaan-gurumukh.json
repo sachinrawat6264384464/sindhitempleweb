@@ -1,0 +1,123 @@
+{
+  "id": "sindhi-santan-jo-sun-gyaan-gurumukh",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santan-jo-sun-gyaan-gurumukh",
+  "categoryId": "sindhi-raag-dhanaashri",
+  "categoryName": "रागु धनाश्री",
+  "romanCategoryName": "Raag Dhanaashri",
+  "title": "सन्तनि जो सुणु ज्ञानु गुरुमुख",
+  "romanTitle": "Santan Jo Sun Gyaan Gurumukh",
+  "firstLine": "सन्तनि जो सुणु ज्ञानु गुरुमुख",
+  "heading": "।। रागु धनाश्री भजनु ।। 10 ।। 136 ।।",
+  "tek": [
+    "सन्तनि जो सुणु ज्ञानु गुरुमुख,",
+    "महिल इहा थई ज्ञान पाइण जी"
+  ],
+  "romanTek": [
+    "Santan Jo Sun Gyaan Gurumukh,",
+    "Mahil Iha Thai Gyaan Pain Ji"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भागनि सां घरि आया तुहिंजे, सालिक सन्त सुजान"
+      ],
+      "romanLines": [
+        "Bhagan Saan Ghar Aya Tuhinje, Salik Sant Sujan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "वब्णण पुजाणां मुश्किलि मिलंदड, ज्ञानी से जुणिवान"
+      ],
+      "romanLines": [
+        "Vanjan Pujanan Mushkil Milandai, Gyani Se Gunivan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "श्रद्धा धारे पुछु तूं तिनिखां, कीअं मिले भणिवानु"
+      ],
+      "romanLines": [
+        "Shraddha Dhare Puchh Tu Tinikhan, Kian Mile Bhagwan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सन्त सुणाइनि जेकी तोखे, तंहिंजो धरि तूं ध्यानु"
+      ],
+      "romanLines": [
+        "Sant Sunain Jeki Tokhe, Tanhijo Dhar Tu Dhyan"
+      ]
+    },
+    {
+      "verseNumber": 5,
+      "lines": [
+        "कहे टेऊँ सा रहति रही तूं, पंहिंजो करि कल्यानु"
+      ],
+      "romanLines": [
+        "Kahe Teun Saan Rahat Rahi Tu, Pahinjo Kar Kalyan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सन्तनि जो सुणु ज्ञानु गुरुमुख,",
+      "महिल इहा थई ज्ञान पाइण जी"
+    ],
+    [
+      "भागनि सां घरि आया तुहिंजे, सालिक सन्त सुजान"
+    ],
+    [
+      "वब्णण पुजाणां मुश्किलि मिलंदड, ज्ञानी से जुणिवान"
+    ],
+    [
+      "श्रद्धा धारे पुछु तूं तिनिखां, कीअं मिले भणिवानु"
+    ],
+    [
+      "सन्त सुणाइनि जेकी तोखे, तंहिंजो धरि तूं ध्यानु"
+    ],
+    [
+      "कहे टेऊँ सा रहति रही तूं, पंहिंजो करि कल्यानु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santan Jo Sun Gyaan Gurumukh,",
+      "Mahil Iha Thai Gyaan Pain Ji"
+    ],
+    [
+      "Bhagan Saan Ghar Aya Tuhinje, Salik Sant Sujan"
+    ],
+    [
+      "Vanjan Pujanan Mushkil Milandai, Gyani Se Gunivan"
+    ],
+    [
+      "Shraddha Dhare Puchh Tu Tinikhan, Kian Mile Bhagwan"
+    ],
+    [
+      "Sant Sunain Jeki Tokhe, Tanhijo Dhar Tu Dhyan"
+    ],
+    [
+      "Kahe Teun Saan Rahat Rahi Tu, Pahinjo Kar Kalyan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-dhanaashri",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 10,
+  "overallOrder": 136,
+  "bhajanNumber": 136,
+  "pageNumber": 75,
+  "pageLabel": "75",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 75",
+  "updatedAt": "2026-12-22"
+}

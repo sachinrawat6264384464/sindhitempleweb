@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-de-juru-tu-tar-bero-tar-maan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-de-juru-tu-tar-bero-tar-maan",
+  "categoryId": "sindhi-raag-tori",
+  "categoryName": "रागु तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "हे गुरू तूं तारि बेड़ो तार मां",
+  "romanTitle": "De Juru Tu Tar Bero Tar Maan",
+  "firstLine": "हे गुरू तूं तारि बेड़ो तार मां",
+  "heading": "।। रागु तोड़ी भजनु ।। 7 ।। 143 ।।",
+  "tek": [
+    "हे गुरू तूं तारि बेड़ो तार मां",
+    "दानु दाता थो मंगां दरिबारि मां"
+  ],
+  "romanTek": [
+    "De Juru Tu Tar Bero Tar Maan",
+    "Dan Data Tho Mangan Daribar Maan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "थो व्मां वहदो तिखीअ हिन सीर में,",
+        "बाझ पंहिजीअ सां बचाइजि धार मां"
+      ],
+      "romanLines": [
+        "Thro Vanjan Vahando Tikhia Hin Sir Mein,",
+        "Bajh Panhijia Saan Bachaij Dhar Maan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सत् करमु ऐं धरमु ना को मूं कयो,",
+        "महिर करि मालिक वन्मां जिअं पारि मां"
+      ],
+      "romanLines": [
+        "Sat Karam Ain Dharam Na Ko Mu Kayo,",
+        "Mahir Kar Malik Vanjan Jiyan Paar Maan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दोह मुंहिंजनि दे न दिसु दातार तूं,",
+        "बखि्शि बदियूं पाप कयमि अपारु मां"
+      ],
+      "romanLines": [
+        "Doh Munhijan De Na Dis Datar Tu,",
+        "Bakhish Badiyun Paap Kayam Apar Maan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ आश पूरी करि इहा,",
+        "शल छुटां मां सेघु हिन संसार मां"
+      ],
+      "romanLines": [
+        "Kahe Teun Ash Puri Kar Iha,",
+        "Shal Chhutan Maan Segh Hin Sansar Maan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हे गुरू तूं तारि बेड़ो तार मां",
+      "दानु दाता थो मंगां दरिबारि मां"
+    ],
+    [
+      "थो व्मां वहदो तिखीअ हिन सीर में,",
+      "बाझ पंहिजीअ सां बचाइजि धार मां"
+    ],
+    [
+      "सत् करमु ऐं धरमु ना को मूं कयो,",
+      "महिर करि मालिक वन्मां जिअं पारि मां"
+    ],
+    [
+      "दोह मुंहिंजनि दे न दिसु दातार तूं,",
+      "बखि्शि बदियूं पाप कयमि अपारु मां"
+    ],
+    [
+      "कहे टेऊँ आश पूरी करि इहा,",
+      "शल छुटां मां सेघु हिन संसार मां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "De Juru Tu Tar Bero Tar Maan",
+      "Dan Data Tho Mangan Daribar Maan"
+    ],
+    [
+      "Thro Vanjan Vahando Tikhia Hin Sir Mein,",
+      "Bajh Panhijia Saan Bachaij Dhar Maan"
+    ],
+    [
+      "Sat Karam Ain Dharam Na Ko Mu Kayo,",
+      "Mahir Kar Malik Vanjan Jiyan Paar Maan"
+    ],
+    [
+      "Doh Munhijan De Na Dis Datar Tu,",
+      "Bakhish Badiyun Paap Kayam Apar Maan"
+    ],
+    [
+      "Kahe Teun Ash Puri Kar Iha,",
+      "Shal Chhutan Maan Segh Hin Sansar Maan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tori",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 7,
+  "overallOrder": 143,
+  "bhajanNumber": 143,
+  "pageNumber": 79,
+  "pageLabel": "79",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 79",
+  "updatedAt": "2026-12-22"
+}

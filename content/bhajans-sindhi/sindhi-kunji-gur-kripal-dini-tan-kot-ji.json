@@ -59,15 +59,6 @@
         "Kahe Teun Mu Khole Talo, Pato Aatam Lal Ujalo,",
         "Chhuta Jam Janjaal"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "जन"
-      ],
-      "romanLines": [
-        "Jan"
-      ]
     }
   ],
   "lyrics": [
@@ -89,9 +80,6 @@
     [
       "कहे टेऊँ मूं खोले तालो, पातो आतमु लालु उजालो,",
       "छुटा जम जंजाल"
-    ],
-    [
-      "जन"
     ]
   ],
   "romanLyrics": [
@@ -113,9 +101,6 @@
     [
       "Kahe Teun Mu Khole Talo, Pato Aatam Lal Ujalo,",
       "Chhuta Jam Janjaal"
-    ],
-    [
-      "Jan"
     ]
   ],
   "alternateSpellings": [],
@@ -131,5 +116,5 @@
   "pageLabel": "226",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 226",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

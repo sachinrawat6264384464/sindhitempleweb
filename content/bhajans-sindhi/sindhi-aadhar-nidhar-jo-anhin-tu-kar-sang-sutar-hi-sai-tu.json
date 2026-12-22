@@ -19,10 +19,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "थी तोखे हालु सुणायां मां, नितु ऐबनि वारी आइ्डियां मां ।",
-        "बधी बाहूं बई बख्शायां मां, सभु मुंहिंजा पाप मिटाई तूं ॥ ॥",
-        "खणी नेण रूआं थी रात्यूं मां, करे बिरिह संदियूं के बात्यूं मां।",
-        "पायां दरि दरि तो लाइ झात्यूं मां,शल पंहिंजो पाणु पसाईं तूं"
+        "थी तोखे हालु सुणायां मां, नितु ऐबनि वारी आइ्डियां मां",
+        "बधी बाहूं बई बख्शायां मां, सभु मुंहिंजा पाप मिटाई तूं"
       ],
       "romanLines": [
         "Thi Tokhe Hal Sunayan Maan, Nit Aiban Vari Aahiyan Maan",
@@ -32,23 +30,34 @@
     {
       "verseNumber": 2,
       "lines": [
-        "दे सत्युर सच जी सारी मूं, चढ़े बिरिह संदी त बहारी मूं ।",
-        "दे भगिती पंहिंजी प्यारी मूं, भवसागरू पारि तराई तूं"
+        "खणी नेण रूआं थी रात्यूं मां, करे बिरिह संदियूं के बात्यूं मां",
+        "पायां दरि दरि तो लाइ झात्यूं मां,शल पंहिंजो पाणु पसाईं तूं"
       ],
       "romanLines": [
-        "De Nen Ruan Thi Ratyun Maan, Kare Birih Sandiyun Ke Batyun Maan",
+        "Khani Nen Ruan Thi Ratyun Maan, Kare Birih Sandiyun Ke Batyun Maan",
         "Payan Dar Dar To Laai Jhatyun Manshal Pahinjo Paan Pasai Tu"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "कहे टेऊँ सत्युर दानु मंगां, नितु चरन कमल जो ध्यानु मंगां।",
+        "दे सत्युर सच जी सारी मूं, चढ़े बिरिह संदी त बहारी मूं",
+        "दे भगिती पंहिंजी प्यारी मूं, भवसागरू पारि तराई तूं"
+      ],
+      "romanLines": [
+        "De Satgur Sach Ji Sari Mu, Charhe Birih Sandi Ta Bahari Mu",
+        "De Bhagiti Pahinji Pyari Mu, Bhavsagar Paar Tarai Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सत्युर दानु मंगां, नितु चरन कमल जो ध्यानु मंगां",
         "निजु ज्ञानु वैरागु विज्ञानु मंगां, उर अनभै जोति जगाई तूं"
       ],
       "romanLines": [
-        "Kahe Satgur Sach Ji Sari Mu, Charhe Birih Sandi Ta Bahari Mu",
-        "De Bhagiti Pahinji Pyari Mu, Bhavsagar Paar Tarai Tu"
+        "Kahe Teun Satgur Dan Mangan, Nit Charan Kamal Jo Dhyan Mangan",
+        "Nij Gyaan Vairag Vigyan Mangan, Ur Anbhe Jot Jagai Tu"
       ]
     }
   ],
@@ -57,17 +66,19 @@
       "आधारु निधरि जो आंीं तूं, करि सांगु सुतड़ि ही साईं तूं"
     ],
     [
-      "थी तोखे हालु सुणायां मां, नितु ऐबनि वारी आइ्डियां मां ।",
-      "बधी बाहूं बई बख्शायां मां, सभु मुंहिंजा पाप मिटाई तूं ॥ ॥",
-      "खणी नेण रूआं थी रात्यूं मां, करे बिरिह संदियूं के बात्यूं मां।",
+      "थी तोखे हालु सुणायां मां, नितु ऐबनि वारी आइ्डियां मां",
+      "बधी बाहूं बई बख्शायां मां, सभु मुंहिंजा पाप मिटाई तूं"
+    ],
+    [
+      "खणी नेण रूआं थी रात्यूं मां, करे बिरिह संदियूं के बात्यूं मां",
       "पायां दरि दरि तो लाइ झात्यूं मां,शल पंहिंजो पाणु पसाईं तूं"
     ],
     [
-      "दे सत्युर सच जी सारी मूं, चढ़े बिरिह संदी त बहारी मूं ।",
+      "दे सत्युर सच जी सारी मूं, चढ़े बिरिह संदी त बहारी मूं",
       "दे भगिती पंहिंजी प्यारी मूं, भवसागरू पारि तराई तूं"
     ],
     [
-      "कहे टेऊँ सत्युर दानु मंगां, नितु चरन कमल जो ध्यानु मंगां।",
+      "कहे टेऊँ सत्युर दानु मंगां, नितु चरन कमल जो ध्यानु मंगां",
       "निजु ज्ञानु वैरागु विज्ञानु मंगां, उर अनभै जोति जगाई तूं"
     ]
   ],
@@ -80,20 +91,19 @@
       "Bridhi Bahu Bai Bakhshayan Maan, Sab Munhinja Paap Mitai Tu"
     ],
     [
-      "De Nen Ruan Thi Ratyun Maan, Kare Birih Sandiyun Ke Batyun Maan",
+      "Khani Nen Ruan Thi Ratyun Maan, Kare Birih Sandiyun Ke Batyun Maan",
       "Payan Dar Dar To Laai Jhatyun Manshal Pahinjo Paan Pasai Tu"
     ],
     [
-      "Kahe Satgur Sach Ji Sari Mu, Charhe Birih Sandi Ta Bahari Mu",
+      "De Satgur Sach Ji Sari Mu, Charhe Birih Sandi Ta Bahari Mu",
       "De Bhagiti Pahinji Pyari Mu, Bhavsagar Paar Tarai Tu"
+    ],
+    [
+      "Kahe Teun Satgur Dan Mangan, Nit Charan Kamal Jo Dhyan Mangan",
+      "Nij Gyaan Vairag Vigyan Mangan, Ur Anbhe Jot Jagai Tu"
     ]
   ],
-  "alternateSpellings": [
-    "Khani Nen Ruan Thi Ratyun Maan, Kare Birih Sandiyun Ke Batyun Maan",
-    "De Satgur Sach Ji Sari Mu, Charhe Birih Sandi Ta Bahari Mu",
-    "Kahe Teun Satgur Dan Mangan, Nit Charan Kamal Jo Dhyan Mangan",
-    "Nij Gyaan Vairag Vigyan Mangan, Ur Anbhe Jot Jagai Tu"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kohiyaari",
     "sindhi-edition",
@@ -106,5 +116,5 @@
   "pageLabel": "201",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 201",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

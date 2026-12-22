@@ -10,10 +10,7 @@
   "firstLine": "दासु गुरू तुंहिंजो आहियां, ओ सत्युर तुंहिंजो आहियां ।टिक",
   "heading": "।। रागु आसा भजनु ।। 38 ।। 70 ।।",
   "tek": [
-    "दासु गुरू तुंहिंजो आहियां, ओ सत्युर तुंहिंजो आहियां ।टिक॥",
-    "कर्मु न शुभु मूं कयड़ो, पापनि मे जीवनु वियड़ो।",
-    "हालु निमाणो थियड़ो, तुंहिंजे मां शरण पियड़ो।",
-    "बदियूं सभु बख़िशायां"
+    "दासु गुरू तुंहिंजो आहियां, ओ सत्युर तुंहिंजो आहियां ।टिक"
   ],
   "romanTek": [
     "Das Guru Tuhinjo Aahiyan, O Satgur Tuhinjo Aahiyan"
@@ -22,43 +19,60 @@
     {
       "verseNumber": 1,
       "lines": [
-        "पहिंजो तूं नयु सुन्नाणी, सत्गुर थी मूंसां साणी।",
-        "बोले तूं आतम बाणी, पापनि जी करि त पुजाणी ।",
-        "पांदु रिचीअ में पायां"
+        "कर्मु न शुभु मूं कयड़ो, पापनि मे जीवनु वियड़ो",
+        "हालु निमाणो थियड़ो, तुंहिंजे मां शरण पियड़ो",
+        "बदियूं सभु बख़िशायां"
       ],
       "romanLines": [
-        "Pahinjo Aahe Antaryami, Par Upkari Nit Nishkami",
-        "Dar Ayan Dokhin Ja Sabhi Dukhra Tare Tho"
+        "Karm Na Shubh Mu Kayro, Papan Me Jivan Viyro",
+        "Hal Nimano Thiyro, Tunhije Maan Sharan Piyro",
+        "Badiyun Sab Barishayan"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "टेऊँ कर जोड़ि पुकारे, आयुसि मां तुहिंजे द्वारे।",
-        "कृपा जो हथिड़ो धारे, तारि मंझां बढ़ तूं तारे।",
+        "पहिंजो तूं नयु सुन्नाणी, सत्गुर थी मूंसां साणी",
+        "बोले तूं आतम बाणी, पापनि जी करि त पुजाणी",
+        "पांदु रिचीअ में पायां"
+      ],
+      "romanLines": [
+        "Panhiijo Tu Nang Sunjaani, Satgur Thi Munsan Sani",
+        "Bole Tu Aatam Bani, Papan Ji Kar Ta Pujani",
+        "Pand Gichia Mein Payan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "टेऊँ कर जोड़ि पुकारे, आयुसि मां तुहिंजे द्वारे",
+        "कृपा जो हथिड़ो धारे, तारि मंझां बढ़ तूं तारे",
         "चरननि में सिरु नायां"
       ],
       "romanLines": [
-        "Teun Gyani Aatam Dhyani, Gyaan Gunan Ji Aahe Khani",
-        "Vedan Shastran Ain Anubhav Ja Vachan Uchare Tho"
+        "Teun Kar Jor Pukare, Ayus Maan Tunhije Dvare",
+        "Kripa Jo Hathiro Dhare, Tar Manjhan Barh Tu Tare",
+        "Charnan Mein Sir Nayan"
       ]
     }
   ],
   "lyrics": [
     [
-      "दासु गुरू तुंहिंजो आहियां, ओ सत्युर तुंहिंजो आहियां ।टिक॥",
-      "कर्मु न शुभु मूं कयड़ो, पापनि मे जीवनु वियड़ो।",
-      "हालु निमाणो थियड़ो, तुंहिंजे मां शरण पियड़ो।",
+      "दासु गुरू तुंहिंजो आहियां, ओ सत्युर तुंहिंजो आहियां ।टिक"
+    ],
+    [
+      "कर्मु न शुभु मूं कयड़ो, पापनि मे जीवनु वियड़ो",
+      "हालु निमाणो थियड़ो, तुंहिंजे मां शरण पियड़ो",
       "बदियूं सभु बख़िशायां"
     ],
     [
-      "पहिंजो तूं नयु सुन्नाणी, सत्गुर थी मूंसां साणी।",
-      "बोले तूं आतम बाणी, पापनि जी करि त पुजाणी ।",
+      "पहिंजो तूं नयु सुन्नाणी, सत्गुर थी मूंसां साणी",
+      "बोले तूं आतम बाणी, पापनि जी करि त पुजाणी",
       "पांदु रिचीअ में पायां"
     ],
     [
-      "टेऊँ कर जोड़ि पुकारे, आयुसि मां तुहिंजे द्वारे।",
-      "कृपा जो हथिड़ो धारे, तारि मंझां बढ़ तूं तारे।",
+      "टेऊँ कर जोड़ि पुकारे, आयुसि मां तुहिंजे द्वारे",
+      "कृपा जो हथिड़ो धारे, तारि मंझां बढ़ तूं तारे",
       "चरननि में सिरु नायां"
     ]
   ],
@@ -67,32 +81,22 @@
       "Das Guru Tuhinjo Aahiyan, O Satgur Tuhinjo Aahiyan"
     ],
     [
-      "Pahinjo Aahe Antaryami, Par Upkari Nit Nishkami",
-      "Dar Ayan Dokhin Ja Sabhi Dukhra Tare Tho"
+      "Karm Na Shubh Mu Kayro, Papan Me Jivan Viyro",
+      "Hal Nimano Thiyro, Tunhije Maan Sharan Piyro",
+      "Badiyun Sab Barishayan"
     ],
     [
-      "Teun Gyani Aatam Dhyani, Gyaan Gunan Ji Aahe Khani",
-      "Vedan Shastran Ain Anubhav Ja Vachan Uchare Tho"
+      "Panhiijo Tu Nang Sunjaani, Satgur Thi Munsan Sani",
+      "Bole Tu Aatam Bani, Papan Ji Kar Ta Pujani",
+      "Pand Gichia Mein Payan"
+    ],
+    [
+      "Teun Kar Jor Pukare, Ayus Maan Tunhije Dvare",
+      "Kripa Jo Hathiro Dhare, Tar Manjhan Barh Tu Tare",
+      "Charnan Mein Sir Nayan"
     ]
   ],
-  "alternateSpellings": [
-    "Satguru Aahe Antaryami, Par Upkari Nit Nishkami",
-    "Satguru Gyani Aatam Dhyani, Gyaan Gunan Ji Aahe Khani",
-    "Satgur Ji Jo Tahal Kare Tho, Tanhinjo Nit Bhandar Bhare Tho",
-    "Mahir Maya Saan Tatal Sabhin Jo Tan Man Thare Tho",
-    "Kahe Teun Guru Din Dayalu, Premiyun Jo Nit Aa Rakhpalu",
-    "Brahm Gyaan Dai Jam Raja Jo Lekho Vare Tho",
-    "|| Raag Asha Bhajan || 38",
-    "Karm Na Shubh Mu Kayro, Papan Me Jivan Viyro",
-    "Hal Nimano Thiyro, Tunhije Maan Sharan Piyro",
-    "Badiyun Sab Barishayan",
-    "Panhiijo Tu Nang Sunjaani, Satgur Thi Munsan Sani",
-    "Bole Tu Aatam Bani, Papan Ji Kar Ta Pujani",
-    "Pand Gichia Mein Payan",
-    "Teun Kar Jor Pukare, Ayus Maan Tunhije Dvare",
-    "Kripa Jo Hathiro Dhare, Tar Manjhan Barh Tu Tare",
-    "Charnan Mein Sir Nayan"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-aasaa",
     "sindhi-edition",
@@ -101,9 +105,9 @@
   "displayOrder": 38,
   "overallOrder": 70,
   "bhajanNumber": 70,
-  "pageNumber": 37,
-  "pageLabel": "37",
+  "pageNumber": 38,
+  "pageLabel": "38",
   "isDemo": false,
-  "source": "Shri Amarapur Vaani (Sindhi) — Page 37",
-  "updatedAt": "2026-12-21"
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 38",
+  "updatedAt": "2026-12-22"
 }

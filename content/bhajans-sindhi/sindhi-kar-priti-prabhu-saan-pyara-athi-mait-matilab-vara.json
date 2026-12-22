@@ -19,7 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "सुख में सभिको तुंहिंजो आहे, दुख में कोई कंहिंजो नाहे।",
+        "सुख में सभिको तुंहिंजो आहे, दुख में कोई कंहिंजो नाहे",
         "कनि आख्िरि सभई किनारा"
       ],
       "romanLines": [
@@ -30,33 +30,34 @@
     {
       "verseNumber": 2,
       "lines": [
-        "घर जी नारि लगे जा प्यारी, सा बि औरब्रीअ में थे न्यारी।",
-        "भजे भूतु जाणी भर्तारा 2"
+        "घर जी नारि लगे जा प्यारी, सा बि औरब्रीअ में थे न्यारी",
+        "भजे भूतु जाणी भर्तारा"
       ],
       "romanLines": [
-        "Ghar Ji Nar Lage Ja Pyari, Saan Ba Aukhia Mein The Nyari"
+        "Ghar Ji Nar Lage Ja Pyari, Saan Ba Aukhia Mein The Nyari",
+        "Bhaje Bhut Jaani Bhartara"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "भाउर भाइटिया सँजी न थींदा, लम्बा पंहिंजा प्यारा दींदा।",
+        "भाउर भाइटिया सँजी न थींदा, लम्बा पंहिंजा प्यारा दींदा",
         "दे अन्ति में को न आधारा"
       ],
       "romanLines": [
-        "Bhaaur Bhaaitiyaa Sanji Na Thindaa, Lambaa Panhinjaa Pyaaraa Dindaa.",
-        "De Anti Men Ko Na Aadhaaraa"
+        "Bhaur Bhaitiya Sanji Na Thinda, Lamba Pahija Pyara Dinda",
+        "De Ant Mein Ko Na Adhara"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "सच्ची प्रीति प्रभूअ जी आहे, कहे टेऊँ जा तोड़ि निभाए।",
+        "सच्ची प्रीति प्रभूअ जी आहे, कहे टेऊँ जा तोड़ि निभाए",
         "हिन लोक परलोक मंझारा"
       ],
       "romanLines": [
-        "Sachchi Priti Prabhu Ji Aahe, Kahe Teun Jaa Tori Nibhaae.",
-        "Hin Lok Parlok Manjhaaraa"
+        "Sachchi Priti Prabhu Ji Aahe, Kahe Teun Ja Tor Nibhae",
+        "Hin Lok Parlok Manjhara"
       ]
     }
   ],
@@ -65,19 +66,19 @@
       "करि प्रीति प्रभूअ सां प्यारा, अथी माइट मतिलब वारा"
     ],
     [
-      "सुख में सभिको तुंहिंजो आहे, दुख में कोई कंहिंजो नाहे।",
+      "सुख में सभिको तुंहिंजो आहे, दुख में कोई कंहिंजो नाहे",
       "कनि आख्िरि सभई किनारा"
     ],
     [
-      "घर जी नारि लगे जा प्यारी, सा बि औरब्रीअ में थे न्यारी।",
-      "भजे भूतु जाणी भर्तारा 2"
+      "घर जी नारि लगे जा प्यारी, सा बि औरब्रीअ में थे न्यारी",
+      "भजे भूतु जाणी भर्तारा"
     ],
     [
-      "भाउर भाइटिया सँजी न थींदा, लम्बा पंहिंजा प्यारा दींदा।",
+      "भाउर भाइटिया सँजी न थींदा, लम्बा पंहिंजा प्यारा दींदा",
       "दे अन्ति में को न आधारा"
     ],
     [
-      "सच्ची प्रीति प्रभूअ जी आहे, कहे टेऊँ जा तोड़ि निभाए।",
+      "सच्ची प्रीति प्रभूअ जी आहे, कहे टेऊँ जा तोड़ि निभाए",
       "हिन लोक परलोक मंझारा"
     ]
   ],
@@ -90,15 +91,16 @@
       "Kan Arkhir Sabhi Kinara"
     ],
     [
-      "Ghar Ji Nar Lage Ja Pyari, Saan Ba Aukhia Mein The Nyari"
+      "Ghar Ji Nar Lage Ja Pyari, Saan Ba Aukhia Mein The Nyari",
+      "Bhaje Bhut Jaani Bhartara"
     ],
     [
-      "Bhaaur Bhaaitiyaa Sanji Na Thindaa, Lambaa Panhinjaa Pyaaraa Dindaa.",
-      "De Anti Men Ko Na Aadhaaraa"
+      "Bhaur Bhaitiya Sanji Na Thinda, Lamba Pahija Pyara Dinda",
+      "De Ant Mein Ko Na Adhara"
     ],
     [
-      "Sachchi Priti Prabhu Ji Aahe, Kahe Teun Jaa Tori Nibhaae.",
-      "Hin Lok Parlok Manjhaaraa"
+      "Sachchi Priti Prabhu Ji Aahe, Kahe Teun Ja Tor Nibhae",
+      "Hin Lok Parlok Manjhara"
     ]
   ],
   "alternateSpellings": [],
@@ -114,5 +116,5 @@
   "pageLabel": "2",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 2",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

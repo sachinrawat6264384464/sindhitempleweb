@@ -22,9 +22,7 @@
       "verseNumber": 1,
       "lines": [
         "हिकु मानु मिटाए ज़ाती, बियो अन्दरि पाए झाती",
-        "टियों पाणु करे इसिबाती ,चोथों दम ते कदमु उठाए जेदियूं ॥",
-        "हिकु ऐब न कंहिंजा खोले, बियो बिल्कुलु थोड़ो बोले।",
-        "टियों रस में रूह न रोले,चोथों विरिष्ठ वैरागु वसाए जेदियूं"
+        "टियों पाणु करे इसिबाती ,चोथों दम ते कदमु उठाए जेदियूं"
       ],
       "romanLines": [
         "Hik Man Mitaye Zati, Biyo Andar Paaye Jhati",
@@ -34,8 +32,8 @@
     {
       "verseNumber": 2,
       "lines": [
-        "हिकु बाहि बिरिह जी बारे, बियो रोई राति गुज़ारे ।",
-        "टियों पलि पत्लि पिरीं पुकारे, चोथों नेणें निंड फिटाए जेदियूं"
+        "हिकु ऐब न कंहिंजा खोले, बियो बिल्कुलु थोड़ो बोले",
+        "टियों रस में रूह न रोले,चोथों विरिष्ठ वैरागु वसाए जेदियूं"
       ],
       "romanLines": [
         "Hik Aib Na Kanhinja Khole, Biyo Bilkul Thoro Bole",
@@ -45,12 +43,23 @@
     {
       "verseNumber": 3,
       "lines": [
-        "डिकु लोक लायापा लाहे, बियो मन मां द्वेतु मिटाए ।",
+        "हिकु बाहि बिरिह जी बारे, बियो रोई राति गुज़ारे",
+        "टियों पलि पत्लि पिरीं पुकारे, चोथों नेणें निंड फिटाए जेदियूं"
+      ],
+      "romanLines": [
+        "Hik Bah Birih Ji Bare, Biyo Roi Rat Guzare",
+        "Tiyon Pal Pal Pirin Pukare, Chothon Nene Nid Phitae Jediyu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "डिकु लोक लायापा लाहे, बियो मन मां द्वेतु मिटाए",
         "टियों टेऊँ विकार हटाए, चोथों लाए नींहूँ निभाए जेदियूं"
       ],
       "romanLines": [
-        "Diku Bah Birih Ji Bare, Biyo Roi Rat Guzare",
-        "Tiyon Pal Pal Pirin Pukare, Chothon Nene Nid Phitae Jediyu"
+        "Hik Lok Lagapa Laahe, Biyo Man Maan Det Mitaye",
+        "Tiyon Teun Vikar Hatae, Chothon Lae Ninhun Nibhae Jediyun"
       ]
     }
   ],
@@ -61,16 +70,18 @@
     ],
     [
       "हिकु मानु मिटाए ज़ाती, बियो अन्दरि पाए झाती",
-      "टियों पाणु करे इसिबाती ,चोथों दम ते कदमु उठाए जेदियूं ॥",
-      "हिकु ऐब न कंहिंजा खोले, बियो बिल्कुलु थोड़ो बोले।",
+      "टियों पाणु करे इसिबाती ,चोथों दम ते कदमु उठाए जेदियूं"
+    ],
+    [
+      "हिकु ऐब न कंहिंजा खोले, बियो बिल्कुलु थोड़ो बोले",
       "टियों रस में रूह न रोले,चोथों विरिष्ठ वैरागु वसाए जेदियूं"
     ],
     [
-      "हिकु बाहि बिरिह जी बारे, बियो रोई राति गुज़ारे ।",
+      "हिकु बाहि बिरिह जी बारे, बियो रोई राति गुज़ारे",
       "टियों पलि पत्लि पिरीं पुकारे, चोथों नेणें निंड फिटाए जेदियूं"
     ],
     [
-      "डिकु लोक लायापा लाहे, बियो मन मां द्वेतु मिटाए ।",
+      "डिकु लोक लायापा लाहे, बियो मन मां द्वेतु मिटाए",
       "टियों टेऊँ विकार हटाए, चोथों लाए नींहूँ निभाए जेदियूं"
     ]
   ],
@@ -88,15 +99,15 @@
       "Tiyon Ras Mein Ruh Na Rolechortho Virih Vairag Vasae Jediyun"
     ],
     [
-      "Diku Bah Birih Ji Bare, Biyo Roi Rat Guzare",
+      "Hik Bah Birih Ji Bare, Biyo Roi Rat Guzare",
       "Tiyon Pal Pal Pirin Pukare, Chothon Nene Nid Phitae Jediyu"
+    ],
+    [
+      "Hik Lok Lagapa Laahe, Biyo Man Maan Det Mitaye",
+      "Tiyon Teun Vikar Hatae, Chothon Lae Ninhun Nibhae Jediyun"
     ]
   ],
-  "alternateSpellings": [
-    "Hik Bah Birih Ji Bare, Biyo Roi Rat Guzare",
-    "Hik Lok Lagapa Laahe, Biyo Man Maan Det Mitaye",
-    "Tiyon Teun Vikar Hatae, Chothon Lae Ninhun Nibhae Jediyun"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kalyaan",
     "sindhi-edition",
@@ -109,5 +120,5 @@
   "pageLabel": "237",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 237",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

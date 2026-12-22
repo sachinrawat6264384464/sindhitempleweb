@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-ayal-adesin-ji-aahiyan-golan-ji-maan-goli",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ayal-adesin-ji-aahiyan-golan-ji-maan-goli",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "आयलि आदेसिनि जी आहियां गोलनि जी मां गोली",
+  "romanTitle": "Ayal Adesin Ji Aahiyan Golan Ji Maan Goli",
+  "firstLine": "आयलि आदेसिनि जी आहियां गोलनि जी मां गोली",
+  "heading": "।। रागु भैरवी भजनु ।। 16 ।। 161 ।।",
+  "tek": [
+    "आयलि आदेसिनि जी आहियां गोलनि जी मां गोली"
+  ],
+  "romanTek": [
+    "Ayal Adesin Ji Aahiyan Golan Ji Maan Goli"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जमंदे सां जिनि खणी खुशीअ सां दिनी प्रेम जी लोली",
+        "नंढिड़े खां मूं नींडड़ो लातो दिसी तिनींजी टोली"
+      ],
+      "romanLines": [
+        "Jamande Saan Jin Khani Khushi A Saan Dini Prem Ji Loli",
+        "Nandhire Khaan Mu Ninharo Lato Disi Tininji Toli"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मुहिबत वारो मींहूं वसाए विया पुसाए चोली",
+        "मुंहिंजो मनु मस्तानु करे व्या मिठिड़ी बोले बोली"
+      ],
+      "romanLines": [
+        "Muhibat Varo Minhun Vasae Viya Pusae Choli",
+        "Muhinjo Man Mastan Kare Vya Mithiri Bole Boli"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पति पत्लि पूर पवनि था तिनिजा जिएं समुंडु दे छोली",
+        "जोगिनि जे त जुदाईअ मुंहिंजी जिदुड़ी आहे रोली"
+      ],
+      "romanLines": [
+        "Pat Pal Pur Pavan Tha Tinija Jien Samund De Chholi",
+        "Jogin Je Ta Judaia Munhiji Jiduri Aahe Roli"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सूरनि मंझि छठे व्या मूंखे दई दुखनि जी लोली",
+        "कहे टेऊँ से कदहीं मिलंदा आहियां जिनिजी जोली"
+      ],
+      "romanLines": [
+        "Suran Manjh Chhade Vya Munkhe Dai Dukhan Ji Loli",
+        "Kahe Teun Se Kahin Milanda Aahiyan Jiniji Goli"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आयलि आदेसिनि जी आहियां गोलनि जी मां गोली"
+    ],
+    [
+      "जमंदे सां जिनि खणी खुशीअ सां दिनी प्रेम जी लोली",
+      "नंढिड़े खां मूं नींडड़ो लातो दिसी तिनींजी टोली"
+    ],
+    [
+      "मुहिबत वारो मींहूं वसाए विया पुसाए चोली",
+      "मुंहिंजो मनु मस्तानु करे व्या मिठिड़ी बोले बोली"
+    ],
+    [
+      "पति पत्लि पूर पवनि था तिनिजा जिएं समुंडु दे छोली",
+      "जोगिनि जे त जुदाईअ मुंहिंजी जिदुड़ी आहे रोली"
+    ],
+    [
+      "सूरनि मंझि छठे व्या मूंखे दई दुखनि जी लोली",
+      "कहे टेऊँ से कदहीं मिलंदा आहियां जिनिजी जोली"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ayal Adesin Ji Aahiyan Golan Ji Maan Goli"
+    ],
+    [
+      "Jamande Saan Jin Khani Khushi A Saan Dini Prem Ji Loli",
+      "Nandhire Khaan Mu Ninharo Lato Disi Tininji Toli"
+    ],
+    [
+      "Muhibat Varo Minhun Vasae Viya Pusae Choli",
+      "Muhinjo Man Mastan Kare Vya Mithiri Bole Boli"
+    ],
+    [
+      "Pat Pal Pur Pavan Tha Tinija Jien Samund De Chholi",
+      "Jogin Je Ta Judaia Munhiji Jiduri Aahe Roli"
+    ],
+    [
+      "Suran Manjh Chhade Vya Munkhe Dai Dukhan Ji Loli",
+      "Kahe Teun Se Kahin Milanda Aahiyan Jiniji Goli"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 16,
+  "overallOrder": 161,
+  "bhajanNumber": 161,
+  "pageNumber": 89,
+  "pageLabel": "89",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 89",
+  "updatedAt": "2026-12-22"
+}

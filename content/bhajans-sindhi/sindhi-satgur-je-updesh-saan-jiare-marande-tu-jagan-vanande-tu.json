@@ -19,8 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "मरण वारनि जो मानु थी, कुल्हे चढ़ेंदें तूं ॥ ॥",
-        "सांगो छदे सिर साह जो, ब्रह्म बणदें तूं"
+        "मरण वारनि जो मानु थी, कुल्हे चढ़ेंदें तूं"
       ],
       "romanLines": [
         "Maran Varan Jo Man Thi, Kulhe Chadhunden Tu"
@@ -29,19 +28,28 @@
     {
       "verseNumber": 2,
       "lines": [
-        "लादावा जे देश दे, पेरू खणंदें तूं"
+        "सांगो छदे सिर साह जो, ब्रह्म बणदें तूं"
       ],
       "romanLines": [
-        "Laadaavaa Chhade Sir Sah Jo, Brahm Banande Tu"
+        "Sango Chhade Sir Sah Jo, Brahm Banande Tu"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
+        "लादावा जे देश दे, पेरू खणंदें तूं"
+      ],
+      "romanLines": [
+        "Ladava Je Desh De, Peru Khanande Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
         "कहे टेऊँ संसार खां, पारि तरदें तूं"
       ],
       "romanLines": [
-        "Kahe Je Desh De, Peru Khanande Tu"
+        "Kahe Teun Sansar Khaan, Paar Tarande Tu"
       ]
     }
   ],
@@ -50,7 +58,9 @@
       "सत्गुर जे उपदेश सां, जीअरे मरदें तूं, जयि व्णंदें तूं"
     ],
     [
-      "मरण वारनि जो मानु थी, कुल्हे चढ़ेंदें तूं ॥ ॥",
+      "मरण वारनि जो मानु थी, कुल्हे चढ़ेंदें तूं"
+    ],
+    [
       "सांगो छदे सिर साह जो, ब्रह्म बणदें तूं"
     ],
     [
@@ -68,17 +78,16 @@
       "Maran Varan Jo Man Thi, Kulhe Chadhunden Tu"
     ],
     [
-      "Laadaavaa Chhade Sir Sah Jo, Brahm Banande Tu"
+      "Sango Chhade Sir Sah Jo, Brahm Banande Tu"
     ],
     [
-      "Kahe Je Desh De, Peru Khanande Tu"
+      "Ladava Je Desh De, Peru Khanande Tu"
+    ],
+    [
+      "Kahe Teun Sansar Khaan, Paar Tarande Tu"
     ]
   ],
-  "alternateSpellings": [
-    "Sango Chhade Sir Sah Jo, Brahm Banande Tu",
-    "Ladava Je Desh De, Peru Khanande Tu",
-    "Kahe Teun Sansar Khaan, Paar Tarande Tu"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kohiyaari",
     "sindhi-edition",
@@ -91,5 +100,5 @@
   "pageLabel": "207",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 207",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

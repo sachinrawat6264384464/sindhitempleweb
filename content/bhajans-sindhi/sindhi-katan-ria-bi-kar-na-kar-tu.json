@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-katan-ria-bi-kar-na-kar-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-katan-ria-bi-kar-na-kar-tu",
+  "categoryId": "sindhi-raag-dhanaashri",
+  "categoryName": "रागु धनाश्री",
+  "romanCategoryName": "Raag Dhanaashri",
+  "title": "कतण रीअ बी कारि न करि तूं",
+  "romanTitle": "Katan Ria Bi Kar Na Kar Tu",
+  "firstLine": "कतण रीअ बी कारि न करि तूं",
+  "heading": "।। रागु धनाश्री भजनु ।। 8 ।। 134 ।।",
+  "tek": [
+    "कतण रीअ बी कारि न करि तूं,",
+    "उथी औैट सां ओरि सखी री"
+  ],
+  "romanTek": [
+    "Katan Ria Bi Kar Na Kar Tu,",
+    "Uthi Jhat Saan Or Sakhi Ri"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कारि कतण जी करि तूं हरिदमु,",
+        "मुहिबत मकिड़ी मोड़ि सखी री"
+      ],
+      "romanLines": [
+        "Kar Katan Ji Kar Tu Hardam,",
+        "Muhibat Makiri Mor Sakhi Ri"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मुंहु मूननि में पलि पति पाए,",
+        "दाढ़ी बधु तूं दोरि सखी री"
+      ],
+      "romanLines": [
+        "Munhun Munan Mein Pal Pal Paaye,",
+        "Dadhi Badh Tu Dor Sakhi Ri"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "अठई पहर आतण वेही,",
+        "चित सां चरिखो चोरि सखी री"
+      ],
+      "romanLines": [
+        "Athi Pahar Atan Vehi,",
+        "Chit Saan Charikho Chor Sakhi Ri"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ जुयिति सिखी सत्गुर खां,",
+        "स्वास स्वास सां सोरि सखी री"
+      ],
+      "romanLines": [
+        "Teun Jugrit Sikhi Satgur Khaan,",
+        "Swas Swas Saan Sor Sakhi Ri"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "कतण रीअ बी कारि न करि तूं,",
+      "उथी औैट सां ओरि सखी री"
+    ],
+    [
+      "कारि कतण जी करि तूं हरिदमु,",
+      "मुहिबत मकिड़ी मोड़ि सखी री"
+    ],
+    [
+      "मुंहु मूननि में पलि पति पाए,",
+      "दाढ़ी बधु तूं दोरि सखी री"
+    ],
+    [
+      "अठई पहर आतण वेही,",
+      "चित सां चरिखो चोरि सखी री"
+    ],
+    [
+      "टेऊँ जुयिति सिखी सत्गुर खां,",
+      "स्वास स्वास सां सोरि सखी री"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Katan Ria Bi Kar Na Kar Tu,",
+      "Uthi Jhat Saan Or Sakhi Ri"
+    ],
+    [
+      "Kar Katan Ji Kar Tu Hardam,",
+      "Muhibat Makiri Mor Sakhi Ri"
+    ],
+    [
+      "Munhun Munan Mein Pal Pal Paaye,",
+      "Dadhi Badh Tu Dor Sakhi Ri"
+    ],
+    [
+      "Athi Pahar Atan Vehi,",
+      "Chit Saan Charikho Chor Sakhi Ri"
+    ],
+    [
+      "Teun Jugrit Sikhi Satgur Khaan,",
+      "Swas Swas Saan Sor Sakhi Ri"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-dhanaashri",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 8,
+  "overallOrder": 134,
+  "bhajanNumber": 134,
+  "pageNumber": 74,
+  "pageLabel": "74",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 74",
+  "updatedAt": "2026-12-22"
+}

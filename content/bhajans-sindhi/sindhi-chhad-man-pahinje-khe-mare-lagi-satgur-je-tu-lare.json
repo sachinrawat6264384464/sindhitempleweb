@@ -19,7 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "बांदर जिअं मनु चंचलु आहे, तंहिंजो रोकणु मुश्किलु आहे।",
+        "बांदर जिअं मनु चंचलु आहे, तंहिंजो रोकणु मुश्किलु आहे",
         "णुर पूरे खां अटिकल पाए, करि विवेक सां वसि प्यारे"
       ],
       "romanLines": [
@@ -30,18 +30,18 @@
     {
       "verseNumber": 2,
       "lines": [
-        "घोड़े जिअं मनु परिबलु आहे, ध्यानु रखी चढ़ तंहिंते ठाहे।",
+        "घोड़े जिअं मनु परिबलु आहे, ध्यानु रखी चढ़ तंहिंते ठाहे",
         "शब्द लग़ाम सां वठिजि वराए, चलु चेतन जे तूं चारे"
       ],
       "romanLines": [
-        "Ghore Jiyan Man Paribal Aahe, Dhyan Rakhi Charh Tanhinte Thahe",
+        "Thore Jiyan Man Paribal Aahe, Dhyan Rakhi Charh Tanhinte Thahe",
         "Shabd Lagam Saan Vathij Varae, Chal Chetan Je Tu Chare"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "भूत जीअं मनु हरदमु डोड़े, दुखी कया जंहिं जीव किरोड़ें।",
+        "भूत जीअं मनु हरदमु डोड़े, दुखी कया जंहिं जीव किरोड़ें",
         "गुर मन्तर जो लकिड़ो खोड़े, तंहिंते लाहे चाढ़े"
       ],
       "romanLines": [
@@ -52,21 +52,12 @@
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ मनु मारे जोई, तुरितु तरे भवसागरू सोई ।",
+        "कहे टेऊँ मनु मारे जोई, तुरितु तरे भवसागरू सोई",
         "मन मारे बिनु तरे न कोई, इए वेदु पुरानु पुकारे"
       ],
       "romanLines": [
         "Kahe Teun Man Mare Joi, Turit Tare Bhavsagar Soi",
         "Man Mare Bin Tare Na Koi, Ie Ved Puran Pukare"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "लि"
-      ],
-      "romanLines": [
-        "Li"
       ]
     }
   ],
@@ -75,23 +66,20 @@
       "छदि मन पंहिंजे खे मारे । लगी सत्गुर जे तूं लारे"
     ],
     [
-      "बांदर जिअं मनु चंचलु आहे, तंहिंजो रोकणु मुश्किलु आहे।",
+      "बांदर जिअं मनु चंचलु आहे, तंहिंजो रोकणु मुश्किलु आहे",
       "णुर पूरे खां अटिकल पाए, करि विवेक सां वसि प्यारे"
     ],
     [
-      "घोड़े जिअं मनु परिबलु आहे, ध्यानु रखी चढ़ तंहिंते ठाहे।",
+      "घोड़े जिअं मनु परिबलु आहे, ध्यानु रखी चढ़ तंहिंते ठाहे",
       "शब्द लग़ाम सां वठिजि वराए, चलु चेतन जे तूं चारे"
     ],
     [
-      "भूत जीअं मनु हरदमु डोड़े, दुखी कया जंहिं जीव किरोड़ें।",
+      "भूत जीअं मनु हरदमु डोड़े, दुखी कया जंहिं जीव किरोड़ें",
       "गुर मन्तर जो लकिड़ो खोड़े, तंहिंते लाहे चाढ़े"
     ],
     [
-      "कहे टेऊँ मनु मारे जोई, तुरितु तरे भवसागरू सोई ।",
+      "कहे टेऊँ मनु मारे जोई, तुरितु तरे भवसागरू सोई",
       "मन मारे बिनु तरे न कोई, इए वेदु पुरानु पुकारे"
-    ],
-    [
-      "लि"
     ]
   ],
   "romanLyrics": [
@@ -103,7 +91,7 @@
       "Jur Pure Khaan Atikal Paaye, Kar Vivek Saan Vas Pyare"
     ],
     [
-      "Ghore Jiyan Man Paribal Aahe, Dhyan Rakhi Charh Tanhinte Thahe",
+      "Thore Jiyan Man Paribal Aahe, Dhyan Rakhi Charh Tanhinte Thahe",
       "Shabd Lagam Saan Vathij Varae, Chal Chetan Je Tu Chare"
     ],
     [
@@ -113,14 +101,9 @@
     [
       "Kahe Teun Man Mare Joi, Turit Tare Bhavsagar Soi",
       "Man Mare Bin Tare Na Koi, Ie Ved Puran Pukare"
-    ],
-    [
-      "Li"
     ]
   ],
-  "alternateSpellings": [
-    "Thore Jiyan Man Paribal Aahe, Dhyan Rakhi Charh Tanhinte Thahe"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-tilang",
     "sindhi-edition",
@@ -133,5 +116,5 @@
   "pageLabel": "183",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 183",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

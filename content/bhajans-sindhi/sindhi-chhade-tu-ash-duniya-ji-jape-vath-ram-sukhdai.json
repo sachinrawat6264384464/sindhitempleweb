@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-chhade-tu-ash-duniya-ji-jape-vath-ram-sukhdai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-chhade-tu-ash-duniya-ji-jape-vath-ram-sukhdai",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "छदे तूं आश दुनियां जी, जपे बढ़ रामु सुखदाई",
+  "romanTitle": "Chhade Tu Ash Duniya Ji, Jape Vath Ram Sukhdai",
+  "firstLine": "छदे तूं आश दुनियां जी, जपे बढ़ रामु सुखदाई",
+  "heading": "।। रागु भैरवी भजनु ।। 39 ।। 184 ।।",
+  "tek": [
+    "छदे तूं आश दुनियां जी, जपे बढ़ रामु सुखदाई",
+    "करे शुभ कर्म जगतर में, सफ़लु करि जनमु तूं भाई"
+  ],
+  "romanTek": [
+    "Chhade Tu Ash Duniya Ji, Jape Vath Ram Sukhdai",
+    "Kare Shubh Karm Jagtar Mein, Safal Kar Janam Tu Bhai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "चवीं थो तूं दुनियां मुं्हिजी, अथी सा कानका तुंहिंजी",
+        "अन्ति में थे नथी कंहिंजी, खणे ना साणु को पाई"
+      ],
+      "romanLines": [
+        "Chavin Tho Tu Duniya Munhiji, Athi Saan Kanka Tuhinji",
+        "Ant Mein The Nathi Kanhiji, Khane Na Saan Ko Pai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "दुनिया जे वास्ते बन्दा, करीं छो थो करम गंदा",
+        "मंदनि कर्मनि संदो मंदा, अथी फलु नरिकु दुखदाई"
+      ],
+      "romanLines": [
+        "Duniya Je Vaste Banda, Karin Chho Tho Karam Ganda",
+        "Mandan Karman Sando Manda, Athi Phal Narik Dukhdai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ करे अरिपनु, सचे गुरदेव खे तनु मनु",
+        "वठी हरिनामु करि सुमरनु, विसारे जग़त जी वाई"
+      ],
+      "romanLines": [
+        "Kahe Teun Kare Aripan, Sache Gurdev Khe Tan Man",
+        "Bathi Harinam Kar Sumran, Visare Jagat Ji Vai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "छदे तूं आश दुनियां जी, जपे बढ़ रामु सुखदाई",
+      "करे शुभ कर्म जगतर में, सफ़लु करि जनमु तूं भाई"
+    ],
+    [
+      "चवीं थो तूं दुनियां मुं्हिजी, अथी सा कानका तुंहिंजी",
+      "अन्ति में थे नथी कंहिंजी, खणे ना साणु को पाई"
+    ],
+    [
+      "दुनिया जे वास्ते बन्दा, करीं छो थो करम गंदा",
+      "मंदनि कर्मनि संदो मंदा, अथी फलु नरिकु दुखदाई"
+    ],
+    [
+      "कहे टेऊँ करे अरिपनु, सचे गुरदेव खे तनु मनु",
+      "वठी हरिनामु करि सुमरनु, विसारे जग़त जी वाई"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Chhade Tu Ash Duniya Ji, Jape Vath Ram Sukhdai",
+      "Kare Shubh Karm Jagtar Mein, Safal Kar Janam Tu Bhai"
+    ],
+    [
+      "Chavin Tho Tu Duniya Munhiji, Athi Saan Kanka Tuhinji",
+      "Ant Mein The Nathi Kanhiji, Khane Na Saan Ko Pai"
+    ],
+    [
+      "Duniya Je Vaste Banda, Karin Chho Tho Karam Ganda",
+      "Mandan Karman Sando Manda, Athi Phal Narik Dukhdai"
+    ],
+    [
+      "Kahe Teun Kare Aripan, Sache Gurdev Khe Tan Man",
+      "Bathi Harinam Kar Sumran, Visare Jagat Ji Vai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 39,
+  "overallOrder": 184,
+  "bhajanNumber": 184,
+  "pageNumber": 101,
+  "pageLabel": "101",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 101",
+  "updatedAt": "2026-12-22"
+}

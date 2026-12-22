@@ -10,7 +10,7 @@
   "firstLine": "सत्णुर पारि उतारि",
   "heading": "।। रागु कल्याणु भजनु ।। 1 ।। 419 ।।",
   "tek": [
-    "सत्णुर पारि उतारि।",
+    "सत्णुर पारि उतारि",
     "आंउ पेई आहियां नदीअ किनारे"
   ],
   "romanTek": [
@@ -21,7 +21,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "बेड़ी दरियाह में दके दिहाड़ी गुरू ।",
+        "बेड़ी दरियाह में दके दिहाड़ी गुरू",
         "तार मंझां तूं तारि"
       ],
       "romanLines": [
@@ -32,68 +32,57 @@
     {
       "verseNumber": 2,
       "lines": [
-        "वखरुू विधुमि घणो अवणुण वारो गुरू ।",
+        "वखरुू विधुमि घणो अवणुण वारो गुरू",
         "सही सघे ना भारू"
       ],
       "romanLines": [
-        "Vakhar Vidhum Ghano Avgun Varo Guru"
+        "Vakhar Vidhum Ghano Avgun Varo Guru",
+        "Sahi Saghe Na Bhar"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "वाअ विकारनि जा वधणु न दियनि गुरू ।",
+        "वाअ विकारनि जा वधणु न दियनि गुरू",
         "विघ्न अची सभु वारि"
       ],
       "romanLines": [
-        "Vaa Vikaarni Jaa Vadhnu Na Diyni Guru.",
-        "Vighn Achi Sabhu Vaari"
+        "Vaa Vikaran Ja Vadhan Na Diyan Guru",
+        "Vighn Achi Sab Var"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ करियो कृपा मूंते गुरू ।",
+        "कहे टेऊँ करियो कृपा मूंते गुरू",
         "आइड्ियां तो आधारि"
       ],
       "romanLines": [
-        "Kahe Teun Kariyo Kripaa Munte Guru.",
-        "Aaidiyaan To Aadhaari"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "डक"
-      ],
-      "romanLines": [
-        "Dak"
+        "Kahe Teun Kariyo Kripa Mute Guru",
+        "Adhiyan To Aadhar"
       ]
     }
   ],
   "lyrics": [
     [
-      "सत्णुर पारि उतारि।",
+      "सत्णुर पारि उतारि",
       "आंउ पेई आहियां नदीअ किनारे"
     ],
     [
-      "बेड़ी दरियाह में दके दिहाड़ी गुरू ।",
+      "बेड़ी दरियाह में दके दिहाड़ी गुरू",
       "तार मंझां तूं तारि"
     ],
     [
-      "वखरुू विधुमि घणो अवणुण वारो गुरू ।",
+      "वखरुू विधुमि घणो अवणुण वारो गुरू",
       "सही सघे ना भारू"
     ],
     [
-      "वाअ विकारनि जा वधणु न दियनि गुरू ।",
+      "वाअ विकारनि जा वधणु न दियनि गुरू",
       "विघ्न अची सभु वारि"
     ],
     [
-      "कहे टेऊँ करियो कृपा मूंते गुरू ।",
+      "कहे टेऊँ करियो कृपा मूंते गुरू",
       "आइड्ियां तो आधारि"
-    ],
-    [
-      "डक"
     ]
   ],
   "romanLyrics": [
@@ -106,18 +95,16 @@
       "Tar Manjhan Tu Tar"
     ],
     [
-      "Vakhar Vidhum Ghano Avgun Varo Guru"
+      "Vakhar Vidhum Ghano Avgun Varo Guru",
+      "Sahi Saghe Na Bhar"
     ],
     [
-      "Vaa Vikaarni Jaa Vadhnu Na Diyni Guru.",
-      "Vighn Achi Sabhu Vaari"
+      "Vaa Vikaran Ja Vadhan Na Diyan Guru",
+      "Vighn Achi Sab Var"
     ],
     [
-      "Kahe Teun Kariyo Kripaa Munte Guru.",
-      "Aaidiyaan To Aadhaari"
-    ],
-    [
-      "Dak"
+      "Kahe Teun Kariyo Kripa Mute Guru",
+      "Adhiyan To Aadhar"
     ]
   ],
   "alternateSpellings": [],
@@ -133,5 +120,5 @@
   "pageLabel": "233",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 233",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

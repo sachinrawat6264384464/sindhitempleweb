@@ -19,10 +19,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "नकी धनु मालु थो चाहियां, नकी घरू बालु थो चाहियां ।",
-        "सिर्फ शुद्धि ख्यालु थो चाहियां, दया धारे दियो मूंखे ॥ ॥",
-        "नकी मूं मान जी आसा, नकी सुख शान जी आसा ।",
-        "आ भगिती दान जी आसा, दया धारे दियो मूंखे"
+        "नकी धनु मालु थो चाहियां, नकी घरू बालु थो चाहियां",
+        "सिर्फ शुद्धि ख्यालु थो चाहियां, दया धारे दियो मूंखे"
       ],
       "romanLines": [
         "Naki Dhan Mal Tho Chahiyan, Naki Ghar Bal Tho Chahiyan",
@@ -32,8 +30,8 @@
     {
       "verseNumber": 2,
       "lines": [
-        "नकी तऋद्धि सिद्धि खपे माया, नकी नवनिद्धि सुन्दर काया।",
-        "खपे शुद्धि बुद्धि धर्मु दाया, दया धारे दियो मूंखे"
+        "नकी मूं मान जी आसा, नकी सुख शान जी आसा",
+        "आ भगिती दान जी आसा, दया धारे दियो मूंखे"
       ],
       "romanLines": [
         "Naki Mu Man Ji Aasa, Naki Sukh Shan Ji Aasa",
@@ -43,21 +41,22 @@
     {
       "verseNumber": 3,
       "lines": [
-        "कहे टेऊँ ज्ञानु आतम जो, सचो मनि ध्यानु आतम जो।",
-        "अमीरसु पानु आतम जो, दया धारे दियो मूंखे"
+        "नकी तऋद्धि सिद्धि खपे माया, नकी नवनिद्धि सुन्दर काया",
+        "खपे शुद्धि बुद्धि धर्मु दाया, दया धारे दियो मूंखे"
       ],
       "romanLines": [
-        "Kahe Riddh Siddhi Khape Maya, Naki Navniddh Sundar Kaya",
+        "Naki Riddh Siddhi Khape Maya, Naki Navniddh Sundar Kaya",
         "Khape Shuddh Buddhi Dharm Daya, Daya Dhare Diyo Munkhe"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "जननी"
+        "कहे टेऊँ ज्ञानु आतम जो, सचो मनि ध्यानु आतम जो",
+        "अमीरसु पानु आतम जो, दया धारे दियो मूंखे"
       ],
       "romanLines": [
-        "Janni Teun Gyaan Aatam Jo, Sacho Man Dhyan Aatam Jo",
+        "Kahe Teun Gyaan Aatam Jo, Sacho Man Dhyan Aatam Jo",
         "Amiras Pan Aatam Jo, Daya Dhare Diyo Munkhe"
       ]
     }
@@ -67,21 +66,20 @@
       "सचा सत्गुर सची भगिती, दया धारे दियो मूंखे"
     ],
     [
-      "नकी धनु मालु थो चाहियां, नकी घरू बालु थो चाहियां ।",
-      "सिर्फ शुद्धि ख्यालु थो चाहियां, दया धारे दियो मूंखे ॥ ॥",
-      "नकी मूं मान जी आसा, नकी सुख शान जी आसा ।",
+      "नकी धनु मालु थो चाहियां, नकी घरू बालु थो चाहियां",
+      "सिर्फ शुद्धि ख्यालु थो चाहियां, दया धारे दियो मूंखे"
+    ],
+    [
+      "नकी मूं मान जी आसा, नकी सुख शान जी आसा",
       "आ भगिती दान जी आसा, दया धारे दियो मूंखे"
     ],
     [
-      "नकी तऋद्धि सिद्धि खपे माया, नकी नवनिद्धि सुन्दर काया।",
+      "नकी तऋद्धि सिद्धि खपे माया, नकी नवनिद्धि सुन्दर काया",
       "खपे शुद्धि बुद्धि धर्मु दाया, दया धारे दियो मूंखे"
     ],
     [
-      "कहे टेऊँ ज्ञानु आतम जो, सचो मनि ध्यानु आतम जो।",
+      "कहे टेऊँ ज्ञानु आतम जो, सचो मनि ध्यानु आतम जो",
       "अमीरसु पानु आतम जो, दया धारे दियो मूंखे"
-    ],
-    [
-      "जननी"
     ]
   ],
   "romanLyrics": [
@@ -97,18 +95,15 @@
       "Aa Bhagiti Dan Ji Aasa, Daya Dhare Diyo Munkhe"
     ],
     [
-      "Kahe Riddh Siddhi Khape Maya, Naki Navniddh Sundar Kaya",
+      "Naki Riddh Siddhi Khape Maya, Naki Navniddh Sundar Kaya",
       "Khape Shuddh Buddhi Dharm Daya, Daya Dhare Diyo Munkhe"
     ],
     [
-      "Janni Teun Gyaan Aatam Jo, Sacho Man Dhyan Aatam Jo",
+      "Kahe Teun Gyaan Aatam Jo, Sacho Man Dhyan Aatam Jo",
       "Amiras Pan Aatam Jo, Daya Dhare Diyo Munkhe"
     ]
   ],
-  "alternateSpellings": [
-    "Naki Riddh Siddhi Khape Maya, Naki Navniddh Sundar Kaya",
-    "Kahe Teun Gyaan Aatam Jo, Sacho Man Dhyan Aatam Jo"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kalyaan",
     "sindhi-edition",
@@ -121,5 +116,5 @@
   "pageLabel": "234",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 234",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

@@ -20,7 +20,7 @@
       "verseNumber": 1,
       "lines": [
         "सन्तनि जो चितु निर्मलु आहे, भार भरियो को दर्शनु पाए,",
-        "जाइनि हरिदमु होली ॥"
+        "जाइनि हरिदमु होली"
       ],
       "romanLines": [
         "Santan Jo Chit Nirmal Aahe, Bhag Bhariyo Ko Darshan Paaye,",
@@ -59,15 +59,6 @@
         "Sant Sachan Ji Sundar Mandali, Kahe Teun Aa Papan Khadli,",
         "Lal Ratal Than Choli"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "डा"
-      ],
-      "romanLines": [
-        "Daa"
-      ]
     }
   ],
   "lyrics": [
@@ -76,7 +67,7 @@
     ],
     [
       "सन्तनि जो चितु निर्मलु आहे, भार भरियो को दर्शनु पाए,",
-      "जाइनि हरिदमु होली ॥"
+      "जाइनि हरिदमु होली"
     ],
     [
       "संतनि जे आ मुंह में मणियां, गुण उन्हनि जा कड़िड़ा जणियां,",
@@ -89,9 +80,6 @@
     [
       "संत सचनि जी सुन्दरु मंडली, कहे टेऊँ आ पापनि रखंडली,",
       "लाल रतल थनि चोली"
-    ],
-    [
-      "डा"
     ]
   ],
   "romanLyrics": [
@@ -113,9 +101,6 @@
     [
       "Sant Sachan Ji Sundar Mandali, Kahe Teun Aa Papan Khadli,",
       "Lal Ratal Than Choli"
-    ],
-    [
-      "Daa"
     ]
   ],
   "alternateSpellings": [],
@@ -131,5 +116,5 @@
   "pageLabel": "26",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 26",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

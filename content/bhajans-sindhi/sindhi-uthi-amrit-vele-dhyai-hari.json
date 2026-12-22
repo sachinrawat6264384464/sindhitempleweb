@@ -10,7 +10,7 @@
   "firstLine": "उथी अमृत वेले ध्याइ हरी",
   "heading": "।। रागु पहाड़ी भजनु ।। 20 ।। 465 ।।",
   "tek": [
-    "उथी अमृत वेले ध्याइ हरी।",
+    "उथी अमृत वेले ध्याइ हरी",
     "हीअ मानुष देहि न मिलंदड़ वरी"
   ],
   "romanTek": [
@@ -21,7 +21,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "जो अमृत वेले रामु रटे, थो तंहिंजे मन जो रोरु हटे ।",
+        "जो अमृत वेले रामु रटे, थो तंहिंजे मन जो रोरु हटे",
         "तूं भी रामु रटे वढु कष्ट कटे, लाहि सिर तां पापनि जी त भरी"
       ],
       "romanLines": [
@@ -32,7 +32,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "जो भजनु हरीअ जो भुलाए थो, मनु माया साणु मिलाए थो।",
+        "जो भजनु हरीअ जो भुलाए थो, मनु माया साणु मिलाए थो",
         "सो जनम मरण खे पाए थो, ऐं सुखु न लहे थो कदर्हि ज़री"
       ],
       "romanLines": [
@@ -43,7 +43,7 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जे जुवानीअ में न ध्याईदें, तूं पीरीअ में पछुताईंदें ।",
+        "जे जुवानीअ में न ध्याईदें, तूं पीरीअ में पछुताईंदें",
         "ही लोकु परलोकु लजाईदें,ईहा संत चवनि था गाल्हि खरी"
       ],
       "romanLines": [
@@ -54,34 +54,34 @@
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ हरिगुण जाए बढ़, गुर चरननि सां चितु लाए बढ़ ।",
+        "कहे टेऊँ हरिगुण जाए बढ़, गुर चरननि सां चितु लाए बढ़",
         "ही जीवनु सफलु बणाए वढ़, भव सागर खां वब्मु तुरितु तरी"
       ],
       "romanLines": [
-        "Kahe Teun Harigun Jaae Barh, Gur Charnani Saan Chitu Laae Barh.",
-        "Hi Jivnu Saphlu Banaae Varh, Bhav Saagar Khaan Vabmu Turitu Tari"
+        "Kahe Teun Harigun Gae Vadh, Gur Charnan Saan Chit Lae Vadh",
+        "Hi Jivan Saphal Banae Vadh, Bhav Sagar Khaan Vanj Turit Tari"
       ]
     }
   ],
   "lyrics": [
     [
-      "उथी अमृत वेले ध्याइ हरी।",
+      "उथी अमृत वेले ध्याइ हरी",
       "हीअ मानुष देहि न मिलंदड़ वरी"
     ],
     [
-      "जो अमृत वेले रामु रटे, थो तंहिंजे मन जो रोरु हटे ।",
+      "जो अमृत वेले रामु रटे, थो तंहिंजे मन जो रोरु हटे",
       "तूं भी रामु रटे वढु कष्ट कटे, लाहि सिर तां पापनि जी त भरी"
     ],
     [
-      "जो भजनु हरीअ जो भुलाए थो, मनु माया साणु मिलाए थो।",
+      "जो भजनु हरीअ जो भुलाए थो, मनु माया साणु मिलाए थो",
       "सो जनम मरण खे पाए थो, ऐं सुखु न लहे थो कदर्हि ज़री"
     ],
     [
-      "जे जुवानीअ में न ध्याईदें, तूं पीरीअ में पछुताईंदें ।",
+      "जे जुवानीअ में न ध्याईदें, तूं पीरीअ में पछुताईंदें",
       "ही लोकु परलोकु लजाईदें,ईहा संत चवनि था गाल्हि खरी"
     ],
     [
-      "कहे टेऊँ हरिगुण जाए बढ़, गुर चरननि सां चितु लाए बढ़ ।",
+      "कहे टेऊँ हरिगुण जाए बढ़, गुर चरननि सां चितु लाए बढ़",
       "ही जीवनु सफलु बणाए वढ़, भव सागर खां वब्मु तुरितु तरी"
     ]
   ],
@@ -103,14 +103,11 @@
       "Hi Lak Parlok Lajaideiha Sant Chavan Tha Galh Khari"
     ],
     [
-      "Kahe Teun Harigun Jaae Barh, Gur Charnani Saan Chitu Laae Barh.",
-      "Hi Jivnu Saphlu Banaae Varh, Bhav Saagar Khaan Vabmu Turitu Tari"
+      "Kahe Teun Harigun Gae Vadh, Gur Charnan Saan Chit Lae Vadh",
+      "Hi Jivan Saphal Banae Vadh, Bhav Sagar Khaan Vanj Turit Tari"
     ]
   ],
-  "alternateSpellings": [
-    "Kahe Teun Harigun Gae Vadh, Gur Charnan Saan Chit Lae Vadh",
-    "Hi Jivan Saphal Banae Vadh, Bhav Sagar Khaan Vanj Turit Tari || 41"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-pahaari",
     "sindhi-edition",
@@ -123,5 +120,5 @@
   "pageLabel": "257",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 257",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

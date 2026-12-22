@@ -10,7 +10,7 @@
   "firstLine": "सत्युर जे द्वारे हलु प्रेम सां प्यारे",
   "heading": "।। रागु तिलंगु भजनु ।। 55 ।। 336 ।।",
   "tek": [
-    "सत्युर जे द्वारे हलु प्रेम सां प्यारे ।",
+    "सत्युर जे द्वारे हलु प्रेम सां प्यारे",
     "श्रद्धा सां करे सेवा व जनमु सुधारे"
   ],
   "romanTek": [
@@ -21,18 +21,18 @@
     {
       "verseNumber": 1,
       "lines": [
-        "गुरूदेवु कृपालू, अथी दीन दयालू ।",
+        "गुरूदेवु कृपालू, अथी दीन दयालू",
         "जो शरणि में अचे थो तंहिं तारि मां तारे"
       ],
       "romanLines": [
-        "Gurudevu Kripalu, Athi Din Dayalu",
+        "Jurudev Kripalu, Athi Din Dayalu",
         "Jo Sharan Mein Ache Tho Tahin Tar Maan Tare"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "सत्णुर जी मिठी बाणी, अमृत जी आहि खाणी ।",
+        "सत्णुर जी मिठी बाणी, अमृत जी आहि खाणी",
         "पढ़ भाव ऐं भगति सां संसनि खे निवारे"
       ],
       "romanLines": [
@@ -43,7 +43,7 @@
     {
       "verseNumber": 3,
       "lines": [
-        "सत्णुर जो सुन्दरु दर्शनु, तनु मनु थो करे प्रसन्न ।",
+        "सत्णुर जो सुन्दरु दर्शनु, तनु मनु थो करे प्रसन्न",
         "दुख दर्द सभु मिटाए जो ध्यान खे धारे"
       ],
       "romanLines": [
@@ -54,47 +54,35 @@
     {
       "verseNumber": 4,
       "lines": [
-        "सत्युर में प्रेमु पूरो, कहे टेऊँ रखु समूरो ।",
-        "पाइ मोक्ष पदु प्यारा सत्युर जे सहारे 4"
+        "सत्युर में प्रेमु पूरो, कहे टेऊँ रखु समूरो",
+        "पाइ मोक्ष पदु प्यारा सत्युर जे सहारे"
       ],
       "romanLines": [
         "Satgur Mein Prem Puro, Kahe Teun Rakh Samuro",
         "Paai Moksh Pad Pyara Satgur Je Sahare"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "जन"
-      ],
-      "romanLines": [
-        "Jan"
-      ]
     }
   ],
   "lyrics": [
     [
-      "सत्युर जे द्वारे हलु प्रेम सां प्यारे ।",
+      "सत्युर जे द्वारे हलु प्रेम सां प्यारे",
       "श्रद्धा सां करे सेवा व जनमु सुधारे"
     ],
     [
-      "गुरूदेवु कृपालू, अथी दीन दयालू ।",
+      "गुरूदेवु कृपालू, अथी दीन दयालू",
       "जो शरणि में अचे थो तंहिं तारि मां तारे"
     ],
     [
-      "सत्णुर जी मिठी बाणी, अमृत जी आहि खाणी ।",
+      "सत्णुर जी मिठी बाणी, अमृत जी आहि खाणी",
       "पढ़ भाव ऐं भगति सां संसनि खे निवारे"
     ],
     [
-      "सत्णुर जो सुन्दरु दर्शनु, तनु मनु थो करे प्रसन्न ।",
+      "सत्णुर जो सुन्दरु दर्शनु, तनु मनु थो करे प्रसन्न",
       "दुख दर्द सभु मिटाए जो ध्यान खे धारे"
     ],
     [
-      "सत्युर में प्रेमु पूरो, कहे टेऊँ रखु समूरो ।",
-      "पाइ मोक्ष पदु प्यारा सत्युर जे सहारे 4"
-    ],
-    [
-      "जन"
+      "सत्युर में प्रेमु पूरो, कहे टेऊँ रखु समूरो",
+      "पाइ मोक्ष पदु प्यारा सत्युर जे सहारे"
     ]
   ],
   "romanLyrics": [
@@ -103,7 +91,7 @@
       "Shraddha Saan Kare Seva Vath Janam Sudhare"
     ],
     [
-      "Gurudevu Kripalu, Athi Din Dayalu",
+      "Jurudev Kripalu, Athi Din Dayalu",
       "Jo Sharan Mein Ache Tho Tahin Tar Maan Tare"
     ],
     [
@@ -117,14 +105,9 @@
     [
       "Satgur Mein Prem Puro, Kahe Teun Rakh Samuro",
       "Paai Moksh Pad Pyara Satgur Je Sahare"
-    ],
-    [
-      "Jan"
     ]
   ],
-  "alternateSpellings": [
-    "Jurudev Kripalu, Athi Din Dayalu"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-tilang",
     "sindhi-edition",
@@ -137,5 +120,5 @@
   "pageLabel": "187",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 187",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

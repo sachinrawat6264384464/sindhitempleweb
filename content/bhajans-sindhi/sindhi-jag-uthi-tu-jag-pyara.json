@@ -10,7 +10,7 @@
   "firstLine": "जाणु उथी तूं जारु प्यारा",
   "heading": "।। रागु तिलंगु भजनु ।। 30 ।। 311 ।।",
   "tek": [
-    "जाणु उथी तूं जारु प्यारा ।",
+    "जाणु उथी तूं जारु प्यारा",
     "माणि तूं पंहिंजो मारु प्यारा"
   ],
   "romanTek": [
@@ -21,7 +21,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "विषय विकारनि खे बन्दा छदि। ख्याल मंदा छठि, कर्म गंदा छदि ।",
+        "विषय विकारनि खे बन्दा छदि। ख्याल मंदा छठि, कर्म गंदा छदि",
         "धारि विवेकु वैरारु प्यारा"
       ],
       "romanLines": [
@@ -32,7 +32,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "हिति आए तूं वणिजु विहाइण। सचु कमाइण, धर्मु वधाइण।",
+        "हिति आए तूं वणिजु विहाइण। सचु कमाइण, धर्मु वधाइण",
         "राह सचीअ में लारु प्यारा"
       ],
       "romanLines": [
@@ -43,58 +43,46 @@
     {
       "verseNumber": 3,
       "lines": [
-        "ही जो दिसीं थो जग़त निज़ारो। थींदो सारो, कूचु पसारो।",
+        "ही जो दिसीं थो जग़त निज़ारो। थींदो सारो, कूचु पसारो",
         "जिअं जुलनि जो बागु प्यारा"
       ],
       "romanLines": [
-        "Hi Jo Disi Tho Jagat Nizaro | Thindo Saro, Kuch Pasaro",
+        "Di Jo Disi Tho Jagat Nizaro | Thindo Saro, Kuch Pasaro",
         "Jiyan Gulan Jo Baj Pyara"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ छदि निंड निभागी। ऱाफ़िल जाणी, करे सुजाणी।",
+        "कहे टेऊँ छदि निंड निभागी। ऱाफ़िल जाणी, करे सुजाणी",
         "खोलिजि पंहिंजो भारु प्यारा"
       ],
       "romanLines": [
         "Kahe Teun Chhad Nid Nibhagi | Ghafil Jaagi, Kare Sujagi",
         "Kholij Pahinjo Bhag Pyara"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "डक"
-      ],
-      "romanLines": [
-        "Dak"
-      ]
     }
   ],
   "lyrics": [
     [
-      "जाणु उथी तूं जारु प्यारा ।",
+      "जाणु उथी तूं जारु प्यारा",
       "माणि तूं पंहिंजो मारु प्यारा"
     ],
     [
-      "विषय विकारनि खे बन्दा छदि। ख्याल मंदा छठि, कर्म गंदा छदि ।",
+      "विषय विकारनि खे बन्दा छदि। ख्याल मंदा छठि, कर्म गंदा छदि",
       "धारि विवेकु वैरारु प्यारा"
     ],
     [
-      "हिति आए तूं वणिजु विहाइण। सचु कमाइण, धर्मु वधाइण।",
+      "हिति आए तूं वणिजु विहाइण। सचु कमाइण, धर्मु वधाइण",
       "राह सचीअ में लारु प्यारा"
     ],
     [
-      "ही जो दिसीं थो जग़त निज़ारो। थींदो सारो, कूचु पसारो।",
+      "ही जो दिसीं थो जग़त निज़ारो। थींदो सारो, कूचु पसारो",
       "जिअं जुलनि जो बागु प्यारा"
     ],
     [
-      "कहे टेऊँ छदि निंड निभागी। ऱाफ़िल जाणी, करे सुजाणी।",
+      "कहे टेऊँ छदि निंड निभागी। ऱाफ़िल जाणी, करे सुजाणी",
       "खोलिजि पंहिंजो भारु प्यारा"
-    ],
-    [
-      "डक"
     ]
   ],
   "romanLyrics": [
@@ -111,20 +99,15 @@
       "Rah Sachia Mein Lag Pyara"
     ],
     [
-      "Hi Jo Disi Tho Jagat Nizaro | Thindo Saro, Kuch Pasaro",
+      "Di Jo Disi Tho Jagat Nizaro | Thindo Saro, Kuch Pasaro",
       "Jiyan Gulan Jo Baj Pyara"
     ],
     [
       "Kahe Teun Chhad Nid Nibhagi | Ghafil Jaagi, Kare Sujagi",
       "Kholij Pahinjo Bhag Pyara"
-    ],
-    [
-      "Dak"
     ]
   ],
-  "alternateSpellings": [
-    "Di Jo Disi Tho Jagat Nizaro | Thindo Saro, Kuch Pasaro"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-tilang",
     "sindhi-edition",
@@ -137,5 +120,5 @@
   "pageLabel": "175",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 175",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

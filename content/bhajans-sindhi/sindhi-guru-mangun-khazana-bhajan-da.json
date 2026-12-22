@@ -1,0 +1,140 @@
+{
+  "id": "sindhi-guru-mangun-khazana-bhajan-da",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-guru-mangun-khazana-bhajan-da",
+  "categoryId": "sindhi-raag-aasaa",
+  "categoryName": "रागु आसा",
+  "romanCategoryName": "Raag Aasaa",
+  "title": "जुरु मांगूं खज़ाना भजन दा",
+  "romanTitle": "Guru Mangun Khazana Bhajan Da",
+  "firstLine": "जुरु मांगूं खज़ाना भजन दा",
+  "heading": "।। रागु आसा भजनु ।। 1 ।। 33 ।।",
+  "tek": [
+    "जुरु मांगूं खज़ाना भजन दा,",
+    "हीउ नंगु निभाइ निधरि दा"
+  ],
+  "romanTek": [
+    "Guru Mangun Khazana Bhajan Da,",
+    "Hiu Nang Nibhai Nidhar Da"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "आशवंदी गुरु तो दरि आई,",
+        "सूरनि मूं लड़ सेज विछाई,",
+        "दारूदे को दरिद दा"
+      ],
+      "romanLines": [
+        "Ashvandi Guru To Dar Ai,",
+        "Suran Mu Lai Sej Vichhai,",
+        "Daru De Ko Darid Da"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सतिणुरु तो दरि कयां नीज़ारी,",
+        "मुंहिंजे मन जी मेटि मूंझारी,",
+        "खोलि अन्दर दा पड़िदा"
+      ],
+      "romanLines": [
+        "Satigur To Dar Kayan Nizari,",
+        "Muhinje Man Ji Met Munjhari,",
+        "Khol Andar Da Parida"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "पाइ पलउ मां पति पति पुकारियां,",
+        "हर हर तोतां तनु मनु वारियां,",
+        "हाथु घुमाइ मिहर दा"
+      ],
+      "romanLines": [
+        "Paai Paldau Maan Pal Pal Pukariyan,",
+        "Har Har Totan Tan Man Variyan,",
+        "Hath Ghumai Mihar Da"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ कर जोड़ अर्दासा,",
+        "कृपा करे गुरु करि प्रकाशा,",
+        "शीतलु करि मूं हिरदा"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Jor Ardasa,",
+        "Kripa Kare Guru Kar Prakasha,",
+        "Shital Kar Mu Hirda"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जुरु मांगूं खज़ाना भजन दा,",
+      "हीउ नंगु निभाइ निधरि दा"
+    ],
+    [
+      "आशवंदी गुरु तो दरि आई,",
+      "सूरनि मूं लड़ सेज विछाई,",
+      "दारूदे को दरिद दा"
+    ],
+    [
+      "सतिणुरु तो दरि कयां नीज़ारी,",
+      "मुंहिंजे मन जी मेटि मूंझारी,",
+      "खोलि अन्दर दा पड़िदा"
+    ],
+    [
+      "पाइ पलउ मां पति पति पुकारियां,",
+      "हर हर तोतां तनु मनु वारियां,",
+      "हाथु घुमाइ मिहर दा"
+    ],
+    [
+      "कहे टेऊँ कर जोड़ अर्दासा,",
+      "कृपा करे गुरु करि प्रकाशा,",
+      "शीतलु करि मूं हिरदा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Guru Mangun Khazana Bhajan Da,",
+      "Hiu Nang Nibhai Nidhar Da"
+    ],
+    [
+      "Ashvandi Guru To Dar Ai,",
+      "Suran Mu Lai Sej Vichhai,",
+      "Daru De Ko Darid Da"
+    ],
+    [
+      "Satigur To Dar Kayan Nizari,",
+      "Muhinje Man Ji Met Munjhari,",
+      "Khol Andar Da Parida"
+    ],
+    [
+      "Paai Paldau Maan Pal Pal Pukariyan,",
+      "Har Har Totan Tan Man Variyan,",
+      "Hath Ghumai Mihar Da"
+    ],
+    [
+      "Kahe Teun Kar Jor Ardasa,",
+      "Kripa Kare Guru Kar Prakasha,",
+      "Shital Kar Mu Hirda"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-aasaa",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 33,
+  "bhajanNumber": 33,
+  "pageNumber": 18,
+  "pageLabel": "18",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 18",
+  "updatedAt": "2026-12-22"
+}

@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-paar-vanjan-munkhe-aahi-zaruri",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-paar-vanjan-munkhe-aahi-zaruri",
+  "categoryId": "sindhi-raag-dhanaashri",
+  "categoryName": "रागु धनाश्री",
+  "romanCategoryName": "Raag Dhanaashri",
+  "title": "पारि व्णु मूंखे आहि ज़रूरी",
+  "romanTitle": "Paar Vanjan Munkhe Aahi Zaruri",
+  "firstLine": "पारि व्णु मूंखे आहि ज़रूरी",
+  "heading": "।। रागु धनाश्री भजनु ।। 1 ।। 127 ।।",
+  "tek": [
+    "पारि व्णु मूंखे आहि ज़रूरी",
+    "विषयूं वाहुड़ वाटुनि ते आहिनि घणां"
+  ],
+  "romanTek": [
+    "Paar Vanjan Munkhe Aahi Zaruri",
+    "Bishyun Vahur Vatun Te Aahin Ghanan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "हिकिड़ा मच्छ बिया कच्छ, टियों वागू था विढ़नि",
+        "चोथों कुन कड़िकनि, पंजों लहिरियूं लालण जूं वेठी गणियां"
+      ],
+      "romanLines": [
+        "Hikira Machchh Biya Kachchh, Tiyon Vagu Tha Vidhn",
+        "Chothon Kun Karikan, Panjon Lahiriyun Lalan Jun Vethi Ganiyan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हिकिड़ो कामु बियो क्रोधु, टियों लोभु थो लुभाए",
+        "चोथीं चिन्ता थी चुकाए, पंजो भव इन्हीअ में पेई भुणां"
+      ],
+      "romanLines": [
+        "Hikiro Kam Biyo Krodh, Tiyon Lobh Tho Lubhae",
+        "Chothin Chinta Thi Chukae, Panjo Bhav Inhia Mein Pei Bhunan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "हिकिड़ी राति बी ताति, टीं मडां थी दाति",
+        "चोथीं थिए प्रभाति, पंजों सद सजण जा पेई सुणां"
+      ],
+      "romanLines": [
+        "Hikiri Rat Bi Tat, Tin Mangan Thi Dat",
+        "Chothin Thiye Prabhat, Panjon Sad Sajan Ja Pei Sunan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "हिकिड़ो मोह बी ममिता, टियों टेऊँ लजा टेई",
+        "चोथों पन््ध पुछां पेई, पंजों वर पंहिंजे खे शाल व्णां"
+      ],
+      "romanLines": [
+        "Hikiro Moh Bi Mamita, Tiyon Teun Laja Tei",
+        "Chothon Pandh Puchhan Pei, Panjon Var Pahinje Khe Shal Vanan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पारि व्णु मूंखे आहि ज़रूरी",
+      "विषयूं वाहुड़ वाटुनि ते आहिनि घणां"
+    ],
+    [
+      "हिकिड़ा मच्छ बिया कच्छ, टियों वागू था विढ़नि",
+      "चोथों कुन कड़िकनि, पंजों लहिरियूं लालण जूं वेठी गणियां"
+    ],
+    [
+      "हिकिड़ो कामु बियो क्रोधु, टियों लोभु थो लुभाए",
+      "चोथीं चिन्ता थी चुकाए, पंजो भव इन्हीअ में पेई भुणां"
+    ],
+    [
+      "हिकिड़ी राति बी ताति, टीं मडां थी दाति",
+      "चोथीं थिए प्रभाति, पंजों सद सजण जा पेई सुणां"
+    ],
+    [
+      "हिकिड़ो मोह बी ममिता, टियों टेऊँ लजा टेई",
+      "चोथों पन््ध पुछां पेई, पंजों वर पंहिंजे खे शाल व्णां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Paar Vanjan Munkhe Aahi Zaruri",
+      "Bishyun Vahur Vatun Te Aahin Ghanan"
+    ],
+    [
+      "Hikira Machchh Biya Kachchh, Tiyon Vagu Tha Vidhn",
+      "Chothon Kun Karikan, Panjon Lahiriyun Lalan Jun Vethi Ganiyan"
+    ],
+    [
+      "Hikiro Kam Biyo Krodh, Tiyon Lobh Tho Lubhae",
+      "Chothin Chinta Thi Chukae, Panjo Bhav Inhia Mein Pei Bhunan"
+    ],
+    [
+      "Hikiri Rat Bi Tat, Tin Mangan Thi Dat",
+      "Chothin Thiye Prabhat, Panjon Sad Sajan Ja Pei Sunan"
+    ],
+    [
+      "Hikiro Moh Bi Mamita, Tiyon Teun Laja Tei",
+      "Chothon Pandh Puchhan Pei, Panjon Var Pahinje Khe Shal Vanan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-dhanaashri",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 127,
+  "bhajanNumber": 127,
+  "pageNumber": 71,
+  "pageLabel": "71",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 71",
+  "updatedAt": "2026-12-22"
+}

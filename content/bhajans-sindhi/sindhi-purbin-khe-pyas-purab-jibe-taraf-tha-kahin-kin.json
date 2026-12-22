@@ -19,8 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "पूरब जा से पंध पुछाइनि,आस पूरब जी लाहिनि कीन ॥",
-        "पूरब तरफ़ि वञ्ननि से पुरदा,पुठिते कदमु हटाइनि कीन"
+        "पूरब जा से पंध पुछाइनि,आस पूरब जी लाहिनि कीन"
       ],
       "romanLines": [
         "Purab Ja Se Pandh Puchhainias Purab Ji Lahin Kin"
@@ -29,7 +28,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "पूरब जी कनि वीर वदाई, वाई बी वरिनाइनि कीन"
+        "पूरब तरफ़ि वञ्ननि से पुरदा,पुठिते कदमु हटाइनि कीन"
       ],
       "romanLines": [
         "Purab Taraf Vanjan Se Purdaputhite Kadam Hatain Kin"
@@ -38,19 +37,19 @@
     {
       "verseNumber": 3,
       "lines": [
-        "कहे टेऊँ कनि यादि पूरब खे,पूरबु देसु भुलाइनि कीन"
+        "पूरब जी कनि वीर वदाई, वाई बी वरिनाइनि कीन"
       ],
       "romanLines": [
-        "Kahe Ji Kan Vir Vadai, Vai Bi Varinain Kin"
+        "Purab Ji Kan Vir Vadai, Vai Bi Varinain Kin"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "डा"
+        "कहे टेऊँ कनि यादि पूरब खे,पूरबु देसु भुलाइनि कीन"
       ],
       "romanLines": [
-        "Daa Teun Kan Yad Purab Khepurab Des Bhulain Kin"
+        "Kahe Teun Kan Yad Purab Khepurab Des Bhulain Kin"
       ]
     }
   ],
@@ -59,7 +58,9 @@
       "पूरबिनि खे प्यास पूरब जी,बे तरफ़ि था काहिनि कीन"
     ],
     [
-      "पूरब जा से पंध पुछाइनि,आस पूरब जी लाहिनि कीन ॥",
+      "पूरब जा से पंध पुछाइनि,आस पूरब जी लाहिनि कीन"
+    ],
+    [
       "पूरब तरफ़ि वञ्ननि से पुरदा,पुठिते कदमु हटाइनि कीन"
     ],
     [
@@ -67,9 +68,6 @@
     ],
     [
       "कहे टेऊँ कनि यादि पूरब खे,पूरबु देसु भुलाइनि कीन"
-    ],
-    [
-      "डा"
     ]
   ],
   "romanLyrics": [
@@ -83,16 +81,13 @@
       "Purab Taraf Vanjan Se Purdaputhite Kadam Hatain Kin"
     ],
     [
-      "Kahe Ji Kan Vir Vadai, Vai Bi Varinain Kin"
+      "Purab Ji Kan Vir Vadai, Vai Bi Varinain Kin"
     ],
     [
-      "Daa Teun Kan Yad Purab Khepurab Des Bhulain Kin"
+      "Kahe Teun Kan Yad Purab Khepurab Des Bhulain Kin"
     ]
   ],
-  "alternateSpellings": [
-    "Purab Ji Kan Vir Vadai, Vai Bi Varinain Kin",
-    "Kahe Teun Kan Yad Purab Khepurab Des Bhulain Kin"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kaamol",
     "sindhi-edition",
@@ -105,5 +100,5 @@
   "pageLabel": "231",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 231",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

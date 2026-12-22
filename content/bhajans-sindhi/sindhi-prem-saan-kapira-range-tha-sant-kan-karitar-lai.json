@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-prem-saan-kapira-range-tha-sant-kan-karitar-lai",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-prem-saan-kapira-range-tha-sant-kan-karitar-lai",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "प्रेम सां कपिड़ा रडे था संत कनि करितार लड़",
+  "romanTitle": "Prem Saan Kapira Range Tha Sant Kan Karitar Lai",
+  "firstLine": "प्रेम सां कपिड़ा रडे था संत कनि करितार लड़",
+  "heading": "।। रागु भैरवी भजनु ।। 33 ।। 178 ।।",
+  "tek": [
+    "प्रेम सां कपिड़ा रडे था संत कनि करितार लड़",
+    "आम लोकनि रखे न आहे शौंकु सिरिजणहार लड़"
+  ],
+  "romanTek": [
+    "Prem Saan Kapira Range Tha Sant Kan Karitar Lai",
+    "Am Lokan Khe Na Aahe Shaunk Sirijnahar Lai"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "खल्क माया थी कमाए शान सुख सींगार लड़",
+        "सन्त माया खे छदिनि था प्रियनि जे हिक प्यार लड़"
+      ],
+      "romanLines": [
+        "Khalk Maya Thi Kamae Shan Sukh Singar Lai",
+        "Sant Maya Khe Chhaddhin Tha Priyan Je Hik Pyar Lai"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "खल्क ममिता थी करे परिवार ऐं घरबार लड़",
+        "मोहु कूड़े कुटम्ब जो साधू छदिनि सुख सार लड़"
+      ],
+      "romanLines": [
+        "Khalk Mamita Thi Kare Parivar Ain Gharbar Lai",
+        "Moh Kure Kutamb Jo Sadhu Chhadin Sukh Sar Lai"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "खल्क सारी थी जिए तकरार ऐं व्हिवार लड़",
+        "सन्त जीअनि हरि भजन ऐं राम जे दीदार लड़"
+      ],
+      "romanLines": [
+        "Khalk Sari Thi Jie Takrar Ain Vahinvar Lai",
+        "Sant Jian Hari Bhajan Ain Ram Je Didar Lai"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सैर कनि था सन्त पर उपकार लड़",
+        "भेषु पाए जोशु साधिनि ब्रह्म जे वीचार लड़"
+      ],
+      "romanLines": [
+        "Kahe Teun Ser Kan Tha Sant Par Upkar Lai",
+        "Bhesh Paaye Jog Sadhin Brahm Je Vichar Lai"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्रेम सां कपिड़ा रडे था संत कनि करितार लड़",
+      "आम लोकनि रखे न आहे शौंकु सिरिजणहार लड़"
+    ],
+    [
+      "खल्क माया थी कमाए शान सुख सींगार लड़",
+      "सन्त माया खे छदिनि था प्रियनि जे हिक प्यार लड़"
+    ],
+    [
+      "खल्क ममिता थी करे परिवार ऐं घरबार लड़",
+      "मोहु कूड़े कुटम्ब जो साधू छदिनि सुख सार लड़"
+    ],
+    [
+      "खल्क सारी थी जिए तकरार ऐं व्हिवार लड़",
+      "सन्त जीअनि हरि भजन ऐं राम जे दीदार लड़"
+    ],
+    [
+      "कहे टेऊँ सैर कनि था सन्त पर उपकार लड़",
+      "भेषु पाए जोशु साधिनि ब्रह्म जे वीचार लड़"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Prem Saan Kapira Range Tha Sant Kan Karitar Lai",
+      "Am Lokan Khe Na Aahe Shaunk Sirijnahar Lai"
+    ],
+    [
+      "Khalk Maya Thi Kamae Shan Sukh Singar Lai",
+      "Sant Maya Khe Chhaddhin Tha Priyan Je Hik Pyar Lai"
+    ],
+    [
+      "Khalk Mamita Thi Kare Parivar Ain Gharbar Lai",
+      "Moh Kure Kutamb Jo Sadhu Chhadin Sukh Sar Lai"
+    ],
+    [
+      "Khalk Sari Thi Jie Takrar Ain Vahinvar Lai",
+      "Sant Jian Hari Bhajan Ain Ram Je Didar Lai"
+    ],
+    [
+      "Kahe Teun Ser Kan Tha Sant Par Upkar Lai",
+      "Bhesh Paaye Jog Sadhin Brahm Je Vichar Lai"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 33,
+  "overallOrder": 178,
+  "bhajanNumber": 178,
+  "pageNumber": 98,
+  "pageLabel": "98",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 98",
+  "updatedAt": "2026-12-22"
+}

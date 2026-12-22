@@ -19,12 +19,14 @@
     {
       "verseNumber": 1,
       "lines": [
-        "फुरिना मन जा भूत अथेई, दियनि दुखनि जा दाय बनदा।",
-        "रोहि रुलाइनि भ्रम भुलाइनि, तिनिखे तुरित त्यारु बन्दा"
+        "फुरिना मन जा भूत अथेई, दियनि दुखनि जा दाय बनदा",
+        "रोहि रुलाइनि भ्रम भुलाइनि, तिनिखे तुरित त्यारु बन्दा",
+        "फुरननि जहिड़ा ज़हरी जण में, नाहिनि बिया के नांग बन्दा",
+        "ग़फ़िलत निंड में दँगु हणनि से, सुरिती करि त सुजारु बन्दा"
       ],
       "romanLines": [
         "Phurina Man Ja Bhut Athei, Diyan Dukhan Ja Dag Banda",
-        "Roh Rulain Bhram Bhulain, Tinikhe Turit Tyag Banda || 1",
+        "Roh Rulain Bhram Bhulain, Tinikhe Turit Tyag Banda",
         "Phurnan Jahira Zahri Jagh Mein, Nahin Biya Ke Nang Banda",
         "Ghaflat Nind Mein Dang Hanan Se, Suriti Kar Ta Sujag Banda"
       ]
@@ -32,34 +34,23 @@
     {
       "verseNumber": 2,
       "lines": [
-        "फुरननि जहिड़ा ज़हरी जण में, नाहिनि बिया के नांग बन्दा।",
-        "ग़फ़िलत निंड में दँगु हणनि से, सुरिती करि त सुजारु बन्दा"
+        "जंहिं साधन सां फुरिना मिटिजनि, तंहिं में हरिदमु लारगु बनदा",
+        "भाव भक्ति एं ज्ञान ध्यान सां, माणिजि पैंहिंजो मारु बन्दा"
       ],
       "romanLines": [
-        "Phurnani Sadhan Saan Phurina Mitijan, Tahin Mein Hardam Lag Banda",
+        "Janhin Sadhan Saan Phurina Mitijan, Tahin Mein Hardam Lag Banda",
         "Bhav Bhakti Ain Gyaan Dhyan Saan, Manij Panhijo Mag Banda"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "जंहिं साधन सां फुरिना मिटिजनि, तंहिं में हरिदमु लारगु बनदा।",
-        "भाव भक्ति एं ज्ञान ध्यान सां, माणिजि पैंहिंजो मारु बन्दा"
-      ],
-      "romanLines": [
-        "Janhin Teun Sab Phurina Mete, Guru Charne Anurag Banda",
-        "Swas Swas Hari Naam Jape Tu, Paai Sachcho Ta Suhag Banda"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "कहे टेऊँ सभु फुरिना मेटे, गुरू चरने अनुरारु बन्दा।",
+        "कहे टेऊँ सभु फुरिना मेटे, गुरू चरने अनुरारु बन्दा",
         "स्वास स्वास हरि नामु जपे तूं, पाइ सच्चो त सुहारु बन्दा"
       ],
       "romanLines": [
-        "Kahe Teun Sabhu Phurinaa Mete, Guru Charne Anuraaru Bandaa.",
-        "Svaas Svaas Hari Naamu Jape Tu, Paai Sachcho Ta Suhaaru Bandaa"
+        "Kahe Teun Sab Phurina Mete, Guru Charne Anurag Banda",
+        "Swas Swas Hari Naam Jape Tu, Paai Sachcho Ta Suhag Banda"
       ]
     }
   ],
@@ -68,19 +59,17 @@
       "मनु फुरिननि खां फ़ारिकु करि तूं, धारे नितु वैरारु बन्दा"
     ],
     [
-      "फुरिना मन जा भूत अथेई, दियनि दुखनि जा दाय बनदा।",
-      "रोहि रुलाइनि भ्रम भुलाइनि, तिनिखे तुरित त्यारु बन्दा"
-    ],
-    [
-      "फुरननि जहिड़ा ज़हरी जण में, नाहिनि बिया के नांग बन्दा।",
+      "फुरिना मन जा भूत अथेई, दियनि दुखनि जा दाय बनदा",
+      "रोहि रुलाइनि भ्रम भुलाइनि, तिनिखे तुरित त्यारु बन्दा",
+      "फुरननि जहिड़ा ज़हरी जण में, नाहिनि बिया के नांग बन्दा",
       "ग़फ़िलत निंड में दँगु हणनि से, सुरिती करि त सुजारु बन्दा"
     ],
     [
-      "जंहिं साधन सां फुरिना मिटिजनि, तंहिं में हरिदमु लारगु बनदा।",
+      "जंहिं साधन सां फुरिना मिटिजनि, तंहिं में हरिदमु लारगु बनदा",
       "भाव भक्ति एं ज्ञान ध्यान सां, माणिजि पैंहिंजो मारु बन्दा"
     ],
     [
-      "कहे टेऊँ सभु फुरिना मेटे, गुरू चरने अनुरारु बन्दा।",
+      "कहे टेऊँ सभु फुरिना मेटे, गुरू चरने अनुरारु बन्दा",
       "स्वास स्वास हरि नामु जपे तूं, पाइ सच्चो त सुहारु बन्दा"
     ]
   ],
@@ -90,27 +79,20 @@
     ],
     [
       "Phurina Man Ja Bhut Athei, Diyan Dukhan Ja Dag Banda",
-      "Roh Rulain Bhram Bhulain, Tinikhe Turit Tyag Banda || 1",
+      "Roh Rulain Bhram Bhulain, Tinikhe Turit Tyag Banda",
       "Phurnan Jahira Zahri Jagh Mein, Nahin Biya Ke Nang Banda",
       "Ghaflat Nind Mein Dang Hanan Se, Suriti Kar Ta Sujag Banda"
     ],
     [
-      "Phurnani Sadhan Saan Phurina Mitijan, Tahin Mein Hardam Lag Banda",
+      "Janhin Sadhan Saan Phurina Mitijan, Tahin Mein Hardam Lag Banda",
       "Bhav Bhakti Ain Gyaan Dhyan Saan, Manij Panhijo Mag Banda"
     ],
     [
-      "Janhin Teun Sab Phurina Mete, Guru Charne Anurag Banda",
+      "Kahe Teun Sab Phurina Mete, Guru Charne Anurag Banda",
       "Swas Swas Hari Naam Jape Tu, Paai Sachcho Ta Suhag Banda"
-    ],
-    [
-      "Kahe Teun Sabhu Phurinaa Mete, Guru Charne Anuraaru Bandaa.",
-      "Svaas Svaas Hari Naamu Jape Tu, Paai Sachcho Ta Suhaaru Bandaa"
     ]
   ],
-  "alternateSpellings": [
-    "Janhin Sadhan Saan Phurina Mitijan, Tahin Mein Hardam Lag Banda",
-    "Kahe Teun Sab Phurina Mete, Guru Charne Anurag Banda"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-prabhaati",
     "sindhi-edition",
@@ -123,5 +105,5 @@
   "pageLabel": "14",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 14",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

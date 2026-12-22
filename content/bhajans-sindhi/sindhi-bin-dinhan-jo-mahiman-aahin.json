@@ -10,7 +10,7 @@
   "firstLine": "बिनि दींहनि जो महिमानु आहीं",
   "heading": "।। रागु भैरवी भजनु ।। 107 ।। 252 ।।",
   "tek": [
-    "बिनि दींहनि जो महिमानु आहीं ।",
+    "बिनि दींहनि जो महिमानु आहीं",
     "छा लाइ एदो पियो सामानु ठाहीं"
   ],
   "romanTek": [
@@ -21,8 +21,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "जरु धर्मशाल सम जाणिजि तूं ।",
-        "तंहिंमें ताण न एदी ताणिजि तूं ।",
+        "जरु धर्मशाल सम जाणिजि तूं",
+        "तंहिंमें ताण न एदी ताणिजि तूं",
         "रखु समुझ सची इन्सानु आहीं"
       ],
       "romanLines": [
@@ -34,13 +34,12 @@
     {
       "verseNumber": 2,
       "lines": [
-        "जन",
-        "संगि जग जा पदार्थ नां चलन्दा ।",
-        "हितां खाली हथें सभु विया हलन्दा ।",
+        "संगि जग जा पदार्थ नां चलन्दा",
+        "हितां खाली हथें सभु विया हलन्दा",
         "जाणी वाणी छो थियो नादानु आहीं"
       ],
       "romanLines": [
-        "Jan Jag Ja Padath Na Chalanda",
+        "Sag Jag Ja Padath Na Chalanda",
         "Hitan Khali Hathe Sab Viya Halanda",
         "Jaani Vani Chho Thiyo Nadan Aahin"
       ]
@@ -48,12 +47,12 @@
     {
       "verseNumber": 3,
       "lines": [
-        "हीअ देहि बि आख्विरि खाकि थींदी ।",
-        "परिलोक अन्दरि नां कमि ईदी ।",
+        "हीअ देहि बि आख्विरि खाकि थींदी",
+        "परिलोक अन्दरि नां कमि ईदी",
         "छो तंहिंते थियो मस्तानु आहीं"
       ],
       "romanLines": [
-        "Hi Deh Ba Arkhir Khak Thindi",
+        "Dia Deh Ba Arkhir Khak Thindi",
         "Parilok Andar Naan Kam Idi",
         "Chho Tanhinte Thiyo Mastan Aahin"
       ]
@@ -61,8 +60,8 @@
     {
       "verseNumber": 4,
       "lines": [
-        "हिते रहिणो तोखे नाहे सदा ।",
-        "खणु सच जो समर तूं ठाहे बन्दा ।",
+        "हिते रहिणो तोखे नाहे सदा",
+        "खणु सच जो समर तूं ठाहे बन्दा",
         "कहे टेऊँ जे कल्यानु चाहीं"
       ],
       "romanLines": [
@@ -74,28 +73,27 @@
   ],
   "lyrics": [
     [
-      "बिनि दींहनि जो महिमानु आहीं ।",
+      "बिनि दींहनि जो महिमानु आहीं",
       "छा लाइ एदो पियो सामानु ठाहीं"
     ],
     [
-      "जरु धर्मशाल सम जाणिजि तूं ।",
-      "तंहिंमें ताण न एदी ताणिजि तूं ।",
+      "जरु धर्मशाल सम जाणिजि तूं",
+      "तंहिंमें ताण न एदी ताणिजि तूं",
       "रखु समुझ सची इन्सानु आहीं"
     ],
     [
-      "जन",
-      "संगि जग जा पदार्थ नां चलन्दा ।",
-      "हितां खाली हथें सभु विया हलन्दा ।",
+      "संगि जग जा पदार्थ नां चलन्दा",
+      "हितां खाली हथें सभु विया हलन्दा",
       "जाणी वाणी छो थियो नादानु आहीं"
     ],
     [
-      "हीअ देहि बि आख्विरि खाकि थींदी ।",
-      "परिलोक अन्दरि नां कमि ईदी ।",
+      "हीअ देहि बि आख्विरि खाकि थींदी",
+      "परिलोक अन्दरि नां कमि ईदी",
       "छो तंहिंते थियो मस्तानु आहीं"
     ],
     [
-      "हिते रहिणो तोखे नाहे सदा ।",
-      "खणु सच जो समर तूं ठाहे बन्दा ।",
+      "हिते रहिणो तोखे नाहे सदा",
+      "खणु सच जो समर तूं ठाहे बन्दा",
       "कहे टेऊँ जे कल्यानु चाहीं"
     ]
   ],
@@ -110,12 +108,12 @@
       "Rakh Samujh Sachi Insaan Aahin"
     ],
     [
-      "Jan Jag Ja Padath Na Chalanda",
+      "Sag Jag Ja Padath Na Chalanda",
       "Hitan Khali Hathe Sab Viya Halanda",
       "Jaani Vani Chho Thiyo Nadan Aahin"
     ],
     [
-      "Hi Deh Ba Arkhir Khak Thindi",
+      "Dia Deh Ba Arkhir Khak Thindi",
       "Parilok Andar Naan Kam Idi",
       "Chho Tanhinte Thiyo Mastan Aahin"
     ],
@@ -125,10 +123,7 @@
       "Kahe Teun Je Kalyan Chahin"
     ]
   ],
-  "alternateSpellings": [
-    "Sag Jag Ja Padath Na Chalanda",
-    "Dia Deh Ba Arkhir Khak Thindi"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-bhairvi",
     "sindhi-edition",
@@ -141,5 +136,5 @@
   "pageLabel": "142",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 142",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

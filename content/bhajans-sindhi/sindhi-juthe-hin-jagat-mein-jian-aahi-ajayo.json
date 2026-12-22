@@ -10,7 +10,7 @@
   "firstLine": "जूठे हिन जगत में जीअणु आहि अजायो",
   "heading": "।। रागु प्रभाती भजनु ।। 4 ।। 20 ।।",
   "tek": [
-    "जूठे हिन जगत में जीअणु आहि अजायो।",
+    "जूठे हिन जगत में जीअणु आहि अजायो",
     "करे महिर मालिक जनमु करि सजायो"
   ],
   "romanTek": [
@@ -22,59 +22,60 @@
       "verseNumber": 1,
       "lines": [
         "विषयुनि खां न कदहीं प्रभू पाणु पलियुमि,",
-        "दई बोधु बियनि खे सदा थे त झलियुमि।",
+        "दई बोधु बियनि खे सदा थे त झलियुमि",
         "इन्हीअ रीति सारो वक्तु मूं विञ्ञायो"
       ],
       "romanLines": [
         "Vishyun Khaan Na Kadhin Prabhu Paan Paliyum,",
-        "Dai Bodh Biyan Khe Sada The Ta Jhaliyum"
+        "Dai Bodh Biyan Khe Sada The Ta Jhaliyum",
+        "Inhia Riti Saro Vakt Mu Vinjnjayo"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
         "रसनि में लगी मां दुखी दीन थियड़सि,",
-        "निबलु थी निमाणी अची पेशि पियड़सि।",
+        "निबलु थी निमाणी अची पेशि पियड़सि",
         "करे बाझ पैँहिंजी दुखनि खां बचायो"
       ],
       "romanLines": [
-        "Rasni Men Lagi Maan Dukhi Din Thiyrasi,",
-        "Niblu Thi Nimaani Achi Peshi Piyrasi.",
-        "Kare Baajh Painhinji Dukhni Khaan Bachaayo"
+        "Rasan Mein Lagi Maan Dukhi Din Thiyras,",
+        "Nibal Thi Nimani Achi Pesh Piyras",
+        "Kare Bajh Panhiji Dukhan Khaan Bachayo"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
         "कहे टेऊँ आहियां असुलु मां अज्ञानी,",
-        "दियो ज्ञान दीपकु जुरूदेव ज्ञानी।",
+        "दियो ज्ञान दीपकु जुरूदेव ज्ञानी",
         "भरम जो अन्दर मां अँधेरो मिटायो"
       ],
       "romanLines": [
-        "Kahe Teun Aahiyaan Asulu Maan Ajnyaani,",
-        "Diyo Gyaan Dipku Jurudev Jnyaani.",
-        "Bharam Jo Andar Maan Andhero Mitaayo"
+        "Kahe Teun Aahiyan Asul Maan Agyani,",
+        "Diyo Gyaan Dipak Gurudev Gyani",
+        "Bharam Jo Andar Maan Andhero Mitayo"
       ]
     }
   ],
   "lyrics": [
     [
-      "जूठे हिन जगत में जीअणु आहि अजायो।",
+      "जूठे हिन जगत में जीअणु आहि अजायो",
       "करे महिर मालिक जनमु करि सजायो"
     ],
     [
       "विषयुनि खां न कदहीं प्रभू पाणु पलियुमि,",
-      "दई बोधु बियनि खे सदा थे त झलियुमि।",
+      "दई बोधु बियनि खे सदा थे त झलियुमि",
       "इन्हीअ रीति सारो वक्तु मूं विञ्ञायो"
     ],
     [
       "रसनि में लगी मां दुखी दीन थियड़सि,",
-      "निबलु थी निमाणी अची पेशि पियड़सि।",
+      "निबलु थी निमाणी अची पेशि पियड़सि",
       "करे बाझ पैँहिंजी दुखनि खां बचायो"
     ],
     [
       "कहे टेऊँ आहियां असुलु मां अज्ञानी,",
-      "दियो ज्ञान दीपकु जुरूदेव ज्ञानी।",
+      "दियो ज्ञान दीपकु जुरूदेव ज्ञानी",
       "भरम जो अन्दर मां अँधेरो मिटायो"
     ]
   ],
@@ -85,17 +86,18 @@
     ],
     [
       "Vishyun Khaan Na Kadhin Prabhu Paan Paliyum,",
-      "Dai Bodh Biyan Khe Sada The Ta Jhaliyum"
+      "Dai Bodh Biyan Khe Sada The Ta Jhaliyum",
+      "Inhia Riti Saro Vakt Mu Vinjnjayo"
     ],
     [
-      "Rasni Men Lagi Maan Dukhi Din Thiyrasi,",
-      "Niblu Thi Nimaani Achi Peshi Piyrasi.",
-      "Kare Baajh Painhinji Dukhni Khaan Bachaayo"
+      "Rasan Mein Lagi Maan Dukhi Din Thiyras,",
+      "Nibal Thi Nimani Achi Pesh Piyras",
+      "Kare Bajh Panhiji Dukhan Khaan Bachayo"
     ],
     [
-      "Kahe Teun Aahiyaan Asulu Maan Ajnyaani,",
-      "Diyo Gyaan Dipku Jurudev Jnyaani.",
-      "Bharam Jo Andar Maan Andhero Mitaayo"
+      "Kahe Teun Aahiyan Asul Maan Agyani,",
+      "Diyo Gyaan Dipak Gurudev Gyani",
+      "Bharam Jo Andar Maan Andhero Mitayo"
     ]
   ],
   "alternateSpellings": [],
@@ -111,5 +113,5 @@
   "pageLabel": "11",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 11",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

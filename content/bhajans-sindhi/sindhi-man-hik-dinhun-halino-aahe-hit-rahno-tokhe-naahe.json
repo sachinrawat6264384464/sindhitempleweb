@@ -19,7 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "ही जजतु मुसाफ़िरखानो, नेठि थींदें हितां रवानो ।",
+        "ही जजतु मुसाफ़िरखानो, नेठि थींदें हितां रवानो",
         "छदि ममिता मोह मिटाए"
       ],
       "romanLines": [
@@ -30,34 +30,34 @@
     {
       "verseNumber": 2,
       "lines": [
-        "जननी",
-        "मिल्यो मनुषु जन्मु थी सुहिणो, सभ देवनि जे मन मुहिणो।",
+        "मिल्यो मनुषु जन्मु थी सुहिणो, सभ देवनि जे मन मुहिणो",
         "सो व्यर्थ छठदि न विव्माए"
       ],
       "romanLines": [
-        "Janni Manush Janm Thi Suhino, Sab Devan Je Man Muhino"
+        "Milyo Manush Janm Thi Suhino, Sab Devan Je Man Muhino",
+        "So Vyarth Chhad Na Vinjaye"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "हथि ईदुड़ ना हीउ वेलो, करि मालिक सां तूं मेलो ।",
+        "हथि ईदुड़ ना हीउ वेलो, करि मालिक सां तूं मेलो",
         "छदि ख्याल ख़ुदीअ जा लाहे"
       ],
       "romanLines": [
-        "Hathi Idur Naa Hiu Velo, Kari Maalik Saan Tu Melo.",
-        "Chhadi Khyaal Khudi Jaa Laahe"
+        "Hath Idui Na Hiu Velo, Kar Malik Saan Tu Melo",
+        "Chhad Khyal Khudia Ja Laahe"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "दिलि साध संगति सां लाइजि, कहे टेऊँ हरिगुन जाइजि।",
+        "दिलि साध संगति सां लाइजि, कहे टेऊँ हरिगुन जाइजि",
         "सभु डोल दुनिया जा डाहे"
       ],
       "romanLines": [
-        "Dili Saadh Sangti Saan Laaiji, Kahe Teun Harigun Jaaiji.",
-        "Sabhu Dol Duniyaa Jaa Daahe"
+        "Dil Sadh Sangat Saan Laij, Kahe Teun Harigun Gaij",
+        "Sab Dol Duniya Ja Dahe"
       ]
     }
   ],
@@ -66,20 +66,19 @@
       "मन हिक दींडहुं हलिणो आहे, हिति रहणो तोखे नाहे"
     ],
     [
-      "ही जजतु मुसाफ़िरखानो, नेठि थींदें हितां रवानो ।",
+      "ही जजतु मुसाफ़िरखानो, नेठि थींदें हितां रवानो",
       "छदि ममिता मोह मिटाए"
     ],
     [
-      "जननी",
-      "मिल्यो मनुषु जन्मु थी सुहिणो, सभ देवनि जे मन मुहिणो।",
+      "मिल्यो मनुषु जन्मु थी सुहिणो, सभ देवनि जे मन मुहिणो",
       "सो व्यर्थ छठदि न विव्माए"
     ],
     [
-      "हथि ईदुड़ ना हीउ वेलो, करि मालिक सां तूं मेलो ।",
+      "हथि ईदुड़ ना हीउ वेलो, करि मालिक सां तूं मेलो",
       "छदि ख्याल ख़ुदीअ जा लाहे"
     ],
     [
-      "दिलि साध संगति सां लाइजि, कहे टेऊँ हरिगुन जाइजि।",
+      "दिलि साध संगति सां लाइजि, कहे टेऊँ हरिगुन जाइजि",
       "सभु डोल दुनिया जा डाहे"
     ]
   ],
@@ -92,20 +91,19 @@
       "Chhad Mamita Moh Mitaye"
     ],
     [
-      "Janni Manush Janm Thi Suhino, Sab Devan Je Man Muhino"
+      "Milyo Manush Janm Thi Suhino, Sab Devan Je Man Muhino",
+      "So Vyarth Chhad Na Vinjaye"
     ],
     [
-      "Hathi Idur Naa Hiu Velo, Kari Maalik Saan Tu Melo.",
-      "Chhadi Khyaal Khudi Jaa Laahe"
+      "Hath Idui Na Hiu Velo, Kar Malik Saan Tu Melo",
+      "Chhad Khyal Khudia Ja Laahe"
     ],
     [
-      "Dili Saadh Sangti Saan Laaiji, Kahe Teun Harigun Jaaiji.",
-      "Sabhu Dol Duniyaa Jaa Daahe"
+      "Dil Sadh Sangat Saan Laij, Kahe Teun Harigun Gaij",
+      "Sab Dol Duniya Ja Dahe"
     ]
   ],
-  "alternateSpellings": [
-    "Milyo Manush Janm Thi Suhino, Sab Devan Je Man Muhino"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-pahaari",
     "sindhi-edition",
@@ -118,5 +116,5 @@
   "pageLabel": "272",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 272",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

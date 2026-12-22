@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-jagat-mein-sant-puran-se-nazar-saan-nihal-kan-jei",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jagat-mein-sant-puran-se-nazar-saan-nihal-kan-jei",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "जगत में सन्त पूरण से, नज़र सां निहालु कनि जेई",
+  "romanTitle": "Jagat Mein Sant Puran Se, Nazar Saan Nihal Kan Jei",
+  "firstLine": "जगत में सन्त पूरण से, नज़र सां निहालु कनि जेई",
+  "heading": "।। रागु भैरवी भजनु ।। 38 ।। 183 ।।",
+  "tek": [
+    "जगत में सन्त पूरण से, नज़र सां निहालु कनि जेई",
+    "सुधारिनि जीव जगतर जा, सची सुन्दरू शिक्षा देई"
+  ],
+  "romanTek": [
+    "Jagat Mein Sant Puran Se, Nazar Saan Nihal Kan Jei",
+    "Sudharin Jiv Jagtar Ja, Sachi Sundaru Shiksha Dei"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "पकी जिनि प्रीति आ पाती, सची लिंव राम सां लाती",
+        "सुनाणी असुल जी ज़ाती, ब्रह्म स्वरूपु थिया सेई"
+      ],
+      "romanLines": [
+        "Paki Jin Priti Aa Pati, Sachi Liv Ram Saan Lati",
+        "Sunjani Asul Ji Zati, Brahm Svarup Thiya Sei"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "बिरिह जो मचु मचाइनि था, पतंग जीअं तनु पचाइनि था",
+        "हरीअ जे रंगि रचाइनि था, मिटाइनि ताप था टेई"
+      ],
+      "romanLines": [
+        "Birih Jo Mach Machain Tha, Patang Jian Tan Pachain Tha",
+        "Hari Je Rang Rachain Tha, Mitain Taap Tha Tei"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ जदर्हिं मिलंदा, खुश्युनि जा दर तद्हिं खुलन्दा",
+        "बसन्त जिअं अंग सभु फुलंदा, मिटी वेंदा दर्द केई"
+      ],
+      "romanLines": [
+        "Kahe Teun Jad Milanda, Khushyun Ja Dar Tadah Khulanda",
+        "Basant Jiyan Ang Sab Phulanda, Miti Veda Dard Kei"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जगत में सन्त पूरण से, नज़र सां निहालु कनि जेई",
+      "सुधारिनि जीव जगतर जा, सची सुन्दरू शिक्षा देई"
+    ],
+    [
+      "पकी जिनि प्रीति आ पाती, सची लिंव राम सां लाती",
+      "सुनाणी असुल जी ज़ाती, ब्रह्म स्वरूपु थिया सेई"
+    ],
+    [
+      "बिरिह जो मचु मचाइनि था, पतंग जीअं तनु पचाइनि था",
+      "हरीअ जे रंगि रचाइनि था, मिटाइनि ताप था टेई"
+    ],
+    [
+      "कहे टेऊँ जदर्हिं मिलंदा, खुश्युनि जा दर तद्हिं खुलन्दा",
+      "बसन्त जिअं अंग सभु फुलंदा, मिटी वेंदा दर्द केई"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jagat Mein Sant Puran Se, Nazar Saan Nihal Kan Jei",
+      "Sudharin Jiv Jagtar Ja, Sachi Sundaru Shiksha Dei"
+    ],
+    [
+      "Paki Jin Priti Aa Pati, Sachi Liv Ram Saan Lati",
+      "Sunjani Asul Ji Zati, Brahm Svarup Thiya Sei"
+    ],
+    [
+      "Birih Jo Mach Machain Tha, Patang Jian Tan Pachain Tha",
+      "Hari Je Rang Rachain Tha, Mitain Taap Tha Tei"
+    ],
+    [
+      "Kahe Teun Jad Milanda, Khushyun Ja Dar Tadah Khulanda",
+      "Basant Jiyan Ang Sab Phulanda, Miti Veda Dard Kei"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 38,
+  "overallOrder": 183,
+  "bhajanNumber": 183,
+  "pageNumber": 100,
+  "pageLabel": "100",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 100",
+  "updatedAt": "2026-12-22"
+}

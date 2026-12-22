@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-nanhin-sukhelo-muhibat-marg-purijhi-per-ta-paai-banda",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-nanhin-sukhelo-muhibat-marg-purijhi-per-ta-paai-banda",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "नांहिं सुखेलो मुहिबत मार्ु, पुरिझी पेरु त पाइ बन्दा",
+  "romanTitle": "Nanhin Sukhelo Muhibat Marg, Purijhi Per Ta Paai Banda",
+  "firstLine": "नांहिं सुखेलो मुहिबत मार्ु, पुरिझी पेरु त पाइ बन्दा",
+  "heading": "।। रागु भैरवी भजनु ।। 12 ।। 157 ।।",
+  "tek": [
+    "नांहिं सुखेलो मुहिबत मार्ु, पुरिझी पेरु त पाइ बन्दा"
+  ],
+  "romanTek": [
+    "Nanhin Sukhelo Muhibat Marg, Purijhi Per Ta Paai Banda"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "वाट कठिनु आ प्रेम पंथ जी, नां कायर जी जाइ बंदा",
+        "हिन मार्ग में जीअरे मरिणो, करिणो सीसु फ़िदाइ बंदा"
+      ],
+      "romanLines": [
+        "Trat Kathin Aa Prem Panth Ji, Naan Kayar Ji Jai Banda",
+        "Hin Marg Mein Jiare Marino, Karino Sis Phidai Banda"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "पहिले नींहुं लग़ाइजि समुझी, पोइ न तूं पछुताइ बन्दा",
+        "नींहू लगाइणु तोड़ि निभाइणु,वीरनि जो कमु आहि बन्दा"
+      ],
+      "romanLines": [
+        "Pahile Ninhun Lagaij Samujhi, Poi Na Tu Pachhutai Banda",
+        "Ninh Lagain Tor Nibhainuviran Jo Kam Aahi Banda"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "राह इश्क में रत जूं नंदियूं, समुझी विख त वधाइ बन्दा",
+        "टेऊँ जे थी प्यास पसण जी, तां सिर सांगो लाहि बन्दा"
+      ],
+      "romanLines": [
+        "Rah Ishq Mein Rat Jun Nandiyun, Samujhi Vikh Ta Vadhai Banda",
+        "Theu Je Thi Pyas Pasan Ji, Taan Sir Sango Lah Banda"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "नांहिं सुखेलो मुहिबत मार्ु, पुरिझी पेरु त पाइ बन्दा"
+    ],
+    [
+      "वाट कठिनु आ प्रेम पंथ जी, नां कायर जी जाइ बंदा",
+      "हिन मार्ग में जीअरे मरिणो, करिणो सीसु फ़िदाइ बंदा"
+    ],
+    [
+      "पहिले नींहुं लग़ाइजि समुझी, पोइ न तूं पछुताइ बन्दा",
+      "नींहू लगाइणु तोड़ि निभाइणु,वीरनि जो कमु आहि बन्दा"
+    ],
+    [
+      "राह इश्क में रत जूं नंदियूं, समुझी विख त वधाइ बन्दा",
+      "टेऊँ जे थी प्यास पसण जी, तां सिर सांगो लाहि बन्दा"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Nanhin Sukhelo Muhibat Marg, Purijhi Per Ta Paai Banda"
+    ],
+    [
+      "Trat Kathin Aa Prem Panth Ji, Naan Kayar Ji Jai Banda",
+      "Hin Marg Mein Jiare Marino, Karino Sis Phidai Banda"
+    ],
+    [
+      "Pahile Ninhun Lagaij Samujhi, Poi Na Tu Pachhutai Banda",
+      "Ninh Lagain Tor Nibhainuviran Jo Kam Aahi Banda"
+    ],
+    [
+      "Rah Ishq Mein Rat Jun Nandiyun, Samujhi Vikh Ta Vadhai Banda",
+      "Theu Je Thi Pyas Pasan Ji, Taan Sir Sango Lah Banda"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 12,
+  "overallOrder": 157,
+  "bhajanNumber": 157,
+  "pageNumber": 87,
+  "pageLabel": "87",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 87",
+  "updatedAt": "2026-12-22"
+}

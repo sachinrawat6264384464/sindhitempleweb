@@ -39,7 +39,7 @@ async function main() {
     "/categories/raag-bhairav",
     "/categories/sindhi-raag-bhairav",
     "/bhajans/guru-dayal-pratipal-prabhu-paar-taaro",
-    "/bhajans/sindhi-he-dayal-guru-gopal-pratipal-tu-dhani",
+    "/bhajans/sindhi-om-dayal-guru-gopal-pratipal-tu-dhani",
     "/about",
   ]) {
     const res = await fetch(`${BASE}${route}`);

@@ -23,7 +23,8 @@
         "हाणे पाणु संभारि"
       ],
       "romanLines": [
-        "Zafilat Tokhe Jiu Banayo, Brahm Bhav Khaan Aahi Bhulayo,"
+        "Gaphilat Tokhe Jiu Banayo, Brahm Bhav Khaan Aahi Bhulayo,",
+        "Hane Paan Sambhar"
       ]
     },
     {
@@ -33,8 +34,8 @@
         "वेही नितु वीचारि"
       ],
       "romanLines": [
-        "Filat Nind Maan Akhiriyun Khole,Aatam Raam Khe Ladth Tu Gole,",
-        "Vehi Nitu Vichaari"
+        "Gashfilat Nid Maan Akhiryun Kholeatam Ram Khe Lah Tu Gole,",
+        "Vehi Nit Vichar"
       ]
     },
     {
@@ -44,8 +45,8 @@
         "बाहिरि कीन निहारि"
       ],
       "romanLines": [
-        "Gobindu Tunhinje Ghar Men Aahe, Gur Gam Saan Disu Jhaati Paae,",
-        "Baahiri Kin Nihaari"
+        "Jobind Tunhije Ghar Mein Aahe, Gur Gam Saan Dis Jhati Paaye,",
+        "Bahir Kin Nihar"
       ]
     },
     {
@@ -55,8 +56,8 @@
         "भोला भरम निवारि"
       ],
       "romanLines": [
-        "Kahe Teun Tu Paanu Pachhaaniji, Saakshi Chetnu Sahi Sunyaaniji,",
-        "Bholaa Bharam Nivaari"
+        "Kahe Teun Tu Paan Pachhanij, Sakshi Chetan Sahi Sunjanij,",
+        "Bhola Bharam Nivar"
       ]
     }
   ],
@@ -86,24 +87,23 @@
       "Manra Ghaflat Mein Na Guzar"
     ],
     [
-      "Zafilat Tokhe Jiu Banayo, Brahm Bhav Khaan Aahi Bhulayo,"
+      "Gaphilat Tokhe Jiu Banayo, Brahm Bhav Khaan Aahi Bhulayo,",
+      "Hane Paan Sambhar"
     ],
     [
-      "Filat Nind Maan Akhiriyun Khole,Aatam Raam Khe Ladth Tu Gole,",
-      "Vehi Nitu Vichaari"
+      "Gashfilat Nid Maan Akhiryun Kholeatam Ram Khe Lah Tu Gole,",
+      "Vehi Nit Vichar"
     ],
     [
-      "Gobindu Tunhinje Ghar Men Aahe, Gur Gam Saan Disu Jhaati Paae,",
-      "Baahiri Kin Nihaari"
+      "Jobind Tunhije Ghar Mein Aahe, Gur Gam Saan Dis Jhati Paaye,",
+      "Bahir Kin Nihar"
     ],
     [
-      "Kahe Teun Tu Paanu Pachhaaniji, Saakshi Chetnu Sahi Sunyaaniji,",
-      "Bholaa Bharam Nivaari"
+      "Kahe Teun Tu Paan Pachhanij, Sakshi Chetan Sahi Sunjanij,",
+      "Bhola Bharam Nivar"
     ]
   ],
-  "alternateSpellings": [
-    "Gaphilat Tokhe Jiu Banayo, Brahm Bhav Khaan Aahi Bhulayo,"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-aasaa",
     "sindhi-edition",
@@ -116,5 +116,5 @@
   "pageLabel": "37",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 37",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

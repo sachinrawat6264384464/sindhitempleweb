@@ -10,7 +10,7 @@
   "firstLine": "हे मन ओम जो करि तूं जापु",
   "heading": "।। रागु तिलंगु भजनु ।। 66 ।। 347 ।।",
   "tek": [
-    "हे मन ओम जो करि तूं जापु ।",
+    "हे मन ओम जो करि तूं जापु",
     "ओम नाम जे जाप जपण सा, हरि सां थ्ये मेलापु"
   ],
   "romanTek": [
@@ -21,7 +21,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "ओम नाम जी महिमा भारी, ओम अन्दरि आ शक्ती सारी।",
+        "ओम नाम जी महिमा भारी, ओम अन्दरि आ शक्ती सारी",
         "जंहिंजी तोर न माप"
       ],
       "romanLines": [
@@ -32,7 +32,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "जाग्रत स्वप्न सुषोपति तुरिया, ओम अन्दरि थी चारों पुरिया।",
+        "जाग्रत स्वप्न सुषोपति तुरिया, ओम अन्दरि थी चारों पुरिया",
         "सभ में समायलु आपु"
       ],
       "romanLines": [
@@ -43,58 +43,46 @@
     {
       "verseNumber": 3,
       "lines": [
-        "औओमु वेद जो मन्तरू आहे, तंहिंसां सुरती छठिजि मिलाए।",
+        "औओमु वेद जो मन्तरू आहे, तंहिंसां सुरती छठिजि मिलाए",
         "मिटी वब्मनि सन्ताप"
       ],
       "romanLines": [
-        "Auomu Ved Jo Mantar Aahe, Tanhinsan Surti Chhadij Milae",
+        "Om Ved Jo Mantar Aahe, Tanhinsan Surti Chhadij Milae",
         "Miti Vanjan Santap"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "उथंदे विहदे ओमु उचारिजि, कहे टेऊँ हिकु दमु न विसारिजि।",
+        "उथंदे विहदे ओमु उचारिजि, कहे टेऊँ हिकु दमु न विसारिजि",
         "लगे न कोई पापु"
       ],
       "romanLines": [
         "Uthande Vihde Om Ucharij, Kahe Teun Hik Dam Na Visarij",
         "Lage Na Koi Paap"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "डा"
-      ],
-      "romanLines": [
-        "Daa"
-      ]
     }
   ],
   "lyrics": [
     [
-      "हे मन ओम जो करि तूं जापु ।",
+      "हे मन ओम जो करि तूं जापु",
       "ओम नाम जे जाप जपण सा, हरि सां थ्ये मेलापु"
     ],
     [
-      "ओम नाम जी महिमा भारी, ओम अन्दरि आ शक्ती सारी।",
+      "ओम नाम जी महिमा भारी, ओम अन्दरि आ शक्ती सारी",
       "जंहिंजी तोर न माप"
     ],
     [
-      "जाग्रत स्वप्न सुषोपति तुरिया, ओम अन्दरि थी चारों पुरिया।",
+      "जाग्रत स्वप्न सुषोपति तुरिया, ओम अन्दरि थी चारों पुरिया",
       "सभ में समायलु आपु"
     ],
     [
-      "औओमु वेद जो मन्तरू आहे, तंहिंसां सुरती छठिजि मिलाए।",
+      "औओमु वेद जो मन्तरू आहे, तंहिंसां सुरती छठिजि मिलाए",
       "मिटी वब्मनि सन्ताप"
     ],
     [
-      "उथंदे विहदे ओमु उचारिजि, कहे टेऊँ हिकु दमु न विसारिजि।",
+      "उथंदे विहदे ओमु उचारिजि, कहे टेऊँ हिकु दमु न विसारिजि",
       "लगे न कोई पापु"
-    ],
-    [
-      "डा"
     ]
   ],
   "romanLyrics": [
@@ -111,20 +99,15 @@
       "Sab Mein Samayal Ap"
     ],
     [
-      "Auomu Ved Jo Mantar Aahe, Tanhinsan Surti Chhadij Milae",
+      "Om Ved Jo Mantar Aahe, Tanhinsan Surti Chhadij Milae",
       "Miti Vanjan Santap"
     ],
     [
       "Uthande Vihde Om Ucharij, Kahe Teun Hik Dam Na Visarij",
       "Lage Na Koi Paap"
-    ],
-    [
-      "Daa"
     ]
   ],
-  "alternateSpellings": [
-    "Om Ved Jo Mantar Aahe, Tanhinsan Surti Chhadij Milae"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-tilang",
     "sindhi-edition",
@@ -137,5 +120,5 @@
   "pageLabel": "193",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 193",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

@@ -5,13 +5,13 @@
   "categoryId": "sindhi-raag-dhanaashri",
   "categoryName": "रागु धनाश्री",
   "romanCategoryName": "Raag Dhanaashri",
-  "title": "पापी पुरूषनि जो संगु त्याणे",
+  "title": "पतन पतन नामु जपे प्रभूअ जो",
   "romanTitle": "Pal Pal Naam Jape Prabhu Jo",
-  "firstLine": "पापी पुरूषनि जो संगु त्याणे",
+  "firstLine": "पतन पतन नामु जपे प्रभूअ जो",
   "heading": "।। रागु धनाश्री भजनु ।। 7 ।। 133 ।।",
   "tek": [
-    "पापी पुरूषनि जो संगु त्याणे,",
-    "सत्पुरुषनि जो करि सतिसंगु तूं"
+    "पतन पतन नामु जपे प्रभूअ जो,",
+    "मानुष देही सफ़ली करि तूं"
   ],
   "romanTek": [
     "Pal Pal Naam Jape Prabhu Jo,",
@@ -21,8 +21,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "संगु संतनि जो आ सुखदाई, तिनिजे संग में रहिजि सदाईं,",
-        "महिर मया नितु तिनिखां मंगु तूं"
+        "सिक समुझ विश्वासु वधाए, हिरिदे में वैरागु वसाए,",
+        "जुरमुख वब्नु सत्युर जे दरि तूं"
       ],
       "romanLines": [
         "Sik Samujh Vishvas Vadhae, Hiride Mein Vairan Basae,",
@@ -32,56 +32,57 @@
     {
       "verseNumber": 2,
       "lines": [
-        "वेद पुराणनि जी सुणु वाणी, पाइजि ज्ञान गुणनि जी रत्राणी,",
-        "धारि धर्म जो दिलि में अंगु तूं"
+        "जूठी प्रीति जगत जी जाणिजि, संतनि जे संग में सुखु माणिजि,",
+        "छदे कुटम्ब कूड़े जी भरि तूं"
       ],
       "romanLines": [
-        "Ved Priti Jagat Ji Janij, Santan Je Sang Mein Sukh Manij,"
+        "Juthi Priti Jagat Ji Janij, Santan Je Sang Mein Sukh Manij,",
+        "Chhade Kutamb Kure Ji Bhar Tu"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "मन मन्दर जी करि तूं सफ़ाई, दिलि मां दुरिमति कढी दुआई,",
-        "साड़ि विकारनि जो झरु झंगु तूं"
+        "सत्गुर सां तूं प्रीती पाइजि, नातो तंहिंसां तोड़ि निभाइजि,",
+        "पेरुू न पोइते प्यारा धरि तूं"
       ],
       "romanLines": [
-        "Man Mandar Ji Kari Tu Safaai, Dili Maan Durimti Kadhi Duaai,",
-        "Saari Vikaarni Jo Jharu Jhangu Tu"
+        "Satgur Saan Tu Priti Paaij, Nato Tanhinsan Tor Nibhaij,",
+        "Per Na Poite Pyara Dhar Tu"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ सिरु गुर खे देई, शब्दु वठी सो सुमरि संझेई,",
-        "चाढ़िजि राम नाम जो रंगु तूं"
+        "कहे टेऊँ जग बंधन टोड़े, गुर मन्तर में मन खे जोड़े,",
+        "घारिजि आदी आतम घरि तूं"
       ],
       "romanLines": [
-        "Kahe Teun Siru Gur Khe Dei, Shabdu Vathi So Sumri Sanjhei,",
-        "Chaarhiji Raam Naam Jo Rangu Tu"
+        "Kahe Teun Jag Bandhan Tore, Gur Mantar Mein Man Khe Jore,",
+        "Gharij Adi Aatam Ghar Tu"
       ]
     }
   ],
   "lyrics": [
     [
-      "पापी पुरूषनि जो संगु त्याणे,",
-      "सत्पुरुषनि जो करि सतिसंगु तूं"
+      "पतन पतन नामु जपे प्रभूअ जो,",
+      "मानुष देही सफ़ली करि तूं"
     ],
     [
-      "संगु संतनि जो आ सुखदाई, तिनिजे संग में रहिजि सदाईं,",
-      "महिर मया नितु तिनिखां मंगु तूं"
+      "सिक समुझ विश्वासु वधाए, हिरिदे में वैरागु वसाए,",
+      "जुरमुख वब्नु सत्युर जे दरि तूं"
     ],
     [
-      "वेद पुराणनि जी सुणु वाणी, पाइजि ज्ञान गुणनि जी रत्राणी,",
-      "धारि धर्म जो दिलि में अंगु तूं"
+      "जूठी प्रीति जगत जी जाणिजि, संतनि जे संग में सुखु माणिजि,",
+      "छदे कुटम्ब कूड़े जी भरि तूं"
     ],
     [
-      "मन मन्दर जी करि तूं सफ़ाई, दिलि मां दुरिमति कढी दुआई,",
-      "साड़ि विकारनि जो झरु झंगु तूं"
+      "सत्गुर सां तूं प्रीती पाइजि, नातो तंहिंसां तोड़ि निभाइजि,",
+      "पेरुू न पोइते प्यारा धरि तूं"
     ],
     [
-      "कहे टेऊँ सिरु गुर खे देई, शब्दु वठी सो सुमरि संझेई,",
-      "चाढ़िजि राम नाम जो रंगु तूं"
+      "कहे टेऊँ जग बंधन टोड़े, गुर मन्तर में मन खे जोड़े,",
+      "घारिजि आदी आतम घरि तूं"
     ]
   ],
   "romanLyrics": [
@@ -94,20 +95,19 @@
       "Gurmukh Vanj Satgur Je Dar Tu"
     ],
     [
-      "Ved Priti Jagat Ji Janij, Santan Je Sang Mein Sukh Manij,"
+      "Juthi Priti Jagat Ji Janij, Santan Je Sang Mein Sukh Manij,",
+      "Chhade Kutamb Kure Ji Bhar Tu"
     ],
     [
-      "Man Mandar Ji Kari Tu Safaai, Dili Maan Durimti Kadhi Duaai,",
-      "Saari Vikaarni Jo Jharu Jhangu Tu"
+      "Satgur Saan Tu Priti Paaij, Nato Tanhinsan Tor Nibhaij,",
+      "Per Na Poite Pyara Dhar Tu"
     ],
     [
-      "Kahe Teun Siru Gur Khe Dei, Shabdu Vathi So Sumri Sanjhei,",
-      "Chaarhiji Raam Naam Jo Rangu Tu"
+      "Kahe Teun Jag Bandhan Tore, Gur Mantar Mein Man Khe Jore,",
+      "Gharij Adi Aatam Ghar Tu"
     ]
   ],
-  "alternateSpellings": [
-    "Juthi Priti Jagat Ji Janij, Santan Je Sang Mein Sukh Manij,"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-dhanaashri",
     "sindhi-edition",
@@ -120,5 +120,5 @@
   "pageLabel": "74",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 74",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

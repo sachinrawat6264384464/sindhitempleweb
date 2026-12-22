@@ -21,8 +21,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "बाझ करे बान्हीअ ते वियड़ा, प्रेम पियालो पियारे अमां ॥",
-        "चंगु चोरे चितु चरियो करे विया, मेख मुहिबत जी मारे अमां"
+        "बाझ करे बान्हीअ ते वियड़ा, प्रेम पियालो पियारे अमां"
       ],
       "romanLines": [
         "Bajh Kare Banhia Te Viyra, Prem Piyalo Piyare Aman"
@@ -31,19 +30,28 @@
     {
       "verseNumber": 2,
       "lines": [
-        "पति पति पंध पुछां मां तिनिजा, दे दसु विया कंहिं पाड़े अमां"
+        "चंगु चोरे चितु चरियो करे विया, मेख मुहिबत जी मारे अमां"
       ],
       "romanLines": [
-        "Pati Chore Chit Chariyo Kare Viya, Mekh Muhibat Ji Mare Aman"
+        "Chang Chore Chit Chariyo Kare Viya, Mekh Muhibat Ji Mare Aman"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
+        "पति पति पंध पुछां मां तिनिजा, दे दसु विया कंहिं पाड़े अमां"
+      ],
+      "romanLines": [
+        "Pal Pal Pandh Puchhan Maan Tinija, De Das Viya Kanh Pare Aman"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
         "कहे ठेऊँ से जोगी वियड़ा, मुअल दिलि त जियारे अमां"
       ],
       "romanLines": [
-        "Kahe Pal Pandh Puchhan Maan Tinija, De Das Viya Kanh Pare Aman"
+        "Kahe Teun Se Jogi Viyra, Mual Dil Ta Jiyare Aman"
       ]
     }
   ],
@@ -53,7 +61,9 @@
       "लूंअ लूंअ तिनिखे सारे अमां"
     ],
     [
-      "बाझ करे बान्हीअ ते वियड़ा, प्रेम पियालो पियारे अमां ॥",
+      "बाझ करे बान्हीअ ते वियड़ा, प्रेम पियालो पियारे अमां"
+    ],
+    [
       "चंगु चोरे चितु चरियो करे विया, मेख मुहिबत जी मारे अमां"
     ],
     [
@@ -72,17 +82,16 @@
       "Bajh Kare Banhia Te Viyra, Prem Piyalo Piyare Aman"
     ],
     [
-      "Pati Chore Chit Chariyo Kare Viya, Mekh Muhibat Ji Mare Aman"
+      "Chang Chore Chit Chariyo Kare Viya, Mekh Muhibat Ji Mare Aman"
     ],
     [
-      "Kahe Pal Pandh Puchhan Maan Tinija, De Das Viya Kanh Pare Aman"
+      "Pal Pal Pandh Puchhan Maan Tinija, De Das Viya Kanh Pare Aman"
+    ],
+    [
+      "Kahe Teun Se Jogi Viyra, Mual Dil Ta Jiyare Aman"
     ]
   ],
-  "alternateSpellings": [
-    "Chang Chore Chit Chariyo Kare Viya, Mekh Muhibat Ji Mare Aman",
-    "Pal Pal Pandh Puchhan Maan Tinija, De Das Viya Kanh Pare Aman",
-    "Kahe Teun Se Jogi Viyra, Mual Dil Ta Jiyare Aman"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-loraau",
     "sindhi-edition",
@@ -95,5 +104,5 @@
   "pageLabel": "308",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 308",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

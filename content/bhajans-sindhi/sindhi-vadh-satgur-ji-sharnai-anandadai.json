@@ -59,15 +59,6 @@
         "Kahe Teun Tu Kar Na Paso, Gur Sharinia Mein Kar Nit Vaso,",
         "Kar Manush Deh Sajai"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "जन"
-      ],
-      "romanLines": [
-        "Jan"
-      ]
     }
   ],
   "lyrics": [
@@ -89,9 +80,6 @@
     [
       "कहे टेऊँ तूं करि ना पासो, गुर शरिणीअ में करि नितु वासो,",
       "करि मानुष देहि सजाई"
-    ],
-    [
-      "जन"
     ]
   ],
   "romanLyrics": [
@@ -113,9 +101,6 @@
     [
       "Kahe Teun Tu Kar Na Paso, Gur Sharinia Mein Kar Nit Vaso,",
       "Kar Manush Deh Sajai"
-    ],
-    [
-      "Jan"
     ]
   ],
   "alternateSpellings": [],
@@ -131,5 +116,5 @@
   "pageLabel": "264",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 264",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

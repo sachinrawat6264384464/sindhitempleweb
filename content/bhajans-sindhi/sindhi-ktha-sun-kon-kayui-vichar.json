@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-ktha-sun-kon-kayui-vichar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ktha-sun-kon-kayui-vichar",
+  "categoryId": "sindhi-raag-tori",
+  "categoryName": "रागु तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "कथा सुनि कोन कयुड़ वीचारू",
+  "romanTitle": "Ktha Sun Kon Kayui Vichar",
+  "firstLine": "कथा सुनि कोन कयुड़ वीचारू",
+  "heading": "।। रागु तोड़ी भजनु ।। 1 ।। 137 ।।",
+  "tek": [
+    "कथा सुनि कोन कयुड़ वीचारू,",
+    "ऊजल देही ईएँ जंवायड़ बिना भजन करितार"
+  ],
+  "romanTek": [
+    "Ktha Sun Kon Kayui Vichar,",
+    "Ujal Dehi Ien Ganvayi Bina Bhajan Karitar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कथा हरीअ जी आहे जग में, सभ कर्मनि खां सारू",
+        "सुणी सुणी नां समुझ पिरायड, जनमु कयुड़ बेकारू"
+      ],
+      "romanLines": [
+        "Kratha Hari Ji Aahe Jag Mein, Sab Karman Khaan Sar",
+        "Suni Suni Naan Samujh Pirayi, Janam Kayui Bekar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मोह ममतु मतिसरुू ना छदियुड, कामु क्रोधु अहंकारु",
+        "करण लगें नितु पचर पराई, तांते तोहि धिकारु"
+      ],
+      "romanLines": [
+        "Moh Mamat Matisar Na Chhadiyui, Kam Krodh Ahankar",
+        "Karan Lagen Nit Pachar Parai, Tante Toh Dhikar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "वणिजारो थी जंहिं लड़ आएँ, सो न कयुड़ वापारु",
+        "धरमराइ उति कीन छददींदुइ, पूरो कंदुइड आचार"
+      ],
+      "romanLines": [
+        "Vanijaro Thi Janhin Lai Aen, So Na Kayui Vapar",
+        "Dharmarai Ut Kin Chhadindui, Puro Kandui Acharu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "मन जी मसु करि सुरिती लेखणि, थीउ तूं लिखणेहारू",
+        "कहे टेऊँ लिखु रामु नामु उर, पाई मोक्ष द्वारू"
+      ],
+      "romanLines": [
+        "Man Ji Mas Kar Suriti Lekhan, Thiu Tu Likhnehar",
+        "Kahe Teun Likh Ram Naam Ur, Pai Moksh Dvar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "कथा सुनि कोन कयुड़ वीचारू,",
+      "ऊजल देही ईएँ जंवायड़ बिना भजन करितार"
+    ],
+    [
+      "कथा हरीअ जी आहे जग में, सभ कर्मनि खां सारू",
+      "सुणी सुणी नां समुझ पिरायड, जनमु कयुड़ बेकारू"
+    ],
+    [
+      "मोह ममतु मतिसरुू ना छदियुड, कामु क्रोधु अहंकारु",
+      "करण लगें नितु पचर पराई, तांते तोहि धिकारु"
+    ],
+    [
+      "वणिजारो थी जंहिं लड़ आएँ, सो न कयुड़ वापारु",
+      "धरमराइ उति कीन छददींदुइ, पूरो कंदुइड आचार"
+    ],
+    [
+      "मन जी मसु करि सुरिती लेखणि, थीउ तूं लिखणेहारू",
+      "कहे टेऊँ लिखु रामु नामु उर, पाई मोक्ष द्वारू"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ktha Sun Kon Kayui Vichar,",
+      "Ujal Dehi Ien Ganvayi Bina Bhajan Karitar"
+    ],
+    [
+      "Kratha Hari Ji Aahe Jag Mein, Sab Karman Khaan Sar",
+      "Suni Suni Naan Samujh Pirayi, Janam Kayui Bekar"
+    ],
+    [
+      "Moh Mamat Matisar Na Chhadiyui, Kam Krodh Ahankar",
+      "Karan Lagen Nit Pachar Parai, Tante Toh Dhikar"
+    ],
+    [
+      "Vanijaro Thi Janhin Lai Aen, So Na Kayui Vapar",
+      "Dharmarai Ut Kin Chhadindui, Puro Kandui Acharu"
+    ],
+    [
+      "Man Ji Mas Kar Suriti Lekhan, Thiu Tu Likhnehar",
+      "Kahe Teun Likh Ram Naam Ur, Pai Moksh Dvar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tori",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 1,
+  "overallOrder": 137,
+  "bhajanNumber": 137,
+  "pageNumber": 75,
+  "pageLabel": "75",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 75",
+  "updatedAt": "2026-12-22"
+}

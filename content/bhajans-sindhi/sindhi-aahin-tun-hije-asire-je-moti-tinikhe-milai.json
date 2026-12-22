@@ -49,7 +49,7 @@
         "टेऊँ टुबी दियनि जे सागर में, तिनिखे लाल लभाईं"
       ],
       "romanLines": [
-        "Teun Tubi Diyan Je Sagar Mein, Tinikhe Lal Labhai"
+        "Reun Tubi Diyan Je Sagar Mein, Tinikhe Lal Labhai"
       ]
     }
   ],
@@ -84,12 +84,10 @@
       "Sambhiri Aya Je Sagar Te, Tinikhe Paar Pujai"
     ],
     [
-      "Teun Tubi Diyan Je Sagar Mein, Tinikhe Lal Labhai"
+      "Reun Tubi Diyan Je Sagar Mein, Tinikhe Lal Labhai"
     ]
   ],
-  "alternateSpellings": [
-    "Reun Tubi Diyan Je Sagar Mein, Tinikhe Lal Labhai"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kaamol",
     "sindhi-edition",
@@ -102,5 +100,5 @@
   "pageLabel": "231",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 231",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

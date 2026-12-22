@@ -10,7 +10,7 @@
   "firstLine": "आहे प्रेम जो पंधु अणांगो",
   "heading": "।। रागु कंसो भजनु ।। 18 ।। 445 ।।",
   "tek": [
-    "आहे प्रेम जो पंधु अणांगो ।",
+    "आहे प्रेम जो पंधु अणांगो",
     "ही दुख्यो लंघणु आहि लांघो"
   ],
   "romanTek": [
@@ -22,7 +22,7 @@
       "verseNumber": 1,
       "lines": [
         "जेको सखित्यूं सूर सहाए, हले ततीअ थधीअ में काहे,",
-        "सभु लाहे सिर जो सांगो ॥"
+        "सभु लाहे सिर जो सांगो"
       ],
       "romanLines": [
         "Jeko Sakhityun Sur Sahae, Hale Tatia Thadhia Mein Kahe,",
@@ -47,7 +47,7 @@
         "ही मुल्ह खां आहि महांगो"
       ],
       "romanLines": [
-        "Hi Prem Na Sasto Janij, Kate Kadh Kulhan Khaan Anij,",
+        "Di Prem Na Sasto Janij, Kate Kadh Kulhan Khaan Anij,",
         "Hi Mulh Khaan Aahi Mahango"
       ]
     },
@@ -65,12 +65,12 @@
   ],
   "lyrics": [
     [
-      "आहे प्रेम जो पंधु अणांगो ।",
+      "आहे प्रेम जो पंधु अणांगो",
       "ही दुख्यो लंघणु आहि लांघो"
     ],
     [
       "जेको सखित्यूं सूर सहाए, हले ततीअ थधीअ में काहे,",
-      "सभु लाहे सिर जो सांगो ॥"
+      "सभु लाहे सिर जो सांगो"
     ],
     [
       "सो पारि पवे हिन तड़ खां, जो कीन डिजे कंहिं अड़ खां,",
@@ -99,7 +99,7 @@
       "Gal Paaye Gila Jo Ghangho"
     ],
     [
-      "Hi Prem Na Sasto Janij, Kate Kadh Kulhan Khaan Anij,",
+      "Di Prem Na Sasto Janij, Kate Kadh Kulhan Khaan Anij,",
       "Hi Mulh Khaan Aahi Mahango"
     ],
     [
@@ -107,9 +107,7 @@
       "Hi Saudo Nanhin Sahango"
     ]
   ],
-  "alternateSpellings": [
-    "Di Prem Na Sasto Janij, Kate Kadh Kulhan Khaan Anij,"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kanso",
     "sindhi-edition",
@@ -122,5 +120,5 @@
   "pageLabel": "247",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 247",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

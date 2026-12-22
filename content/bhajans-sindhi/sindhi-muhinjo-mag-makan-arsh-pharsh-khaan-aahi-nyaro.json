@@ -19,7 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "अनभै सरूपु आहे जोई, प्रघट ज्ञानु विज्ञानु ।",
+        "अनभै सरूपु आहे जोई, प्रघट ज्ञानु विज्ञानु",
         "सही कयो मूं सिर में सारो"
       ],
       "romanLines": [
@@ -30,7 +30,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "बियाईअ जी जिति बोली नांढे, आहे हिकु भणिवानु।",
+        "बियाईअ जी जिति बोली नांढे, आहे हिकु भणिवानु",
         "नामु रूपु सभु जगत पसारो"
       ],
       "romanLines": [
@@ -41,22 +41,23 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जीव ब्रह्म जो भेदु न जाते, हिकु चेतनु प्रधानु ।",
+        "जीव ब्रह्म जो भेदु न जाते, हिकु चेतनु प्रधानु",
         "नांहिं भरम अज्ञान अंधारो"
       ],
       "romanLines": [
-        "Jiv Brahm Jo Bhed Na Jate, Hik Chetan Pradhan"
+        "Jiv Brahm Jo Bhed Na Jate, Hik Chetan Pradhan",
+        "Nanhin Bharam Agyan Andharo"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे ठेऊँ जिति सिजु चंडु नांहे,साखी आहि सुजानु।",
-        "अन्दरि बाहिरि जंहिंजो उजारो 4"
+        "कहे ठेऊँ जिति सिजु चंडु नांहे,साखी आहि सुजानु",
+        "अन्दरि बाहिरि जंहिंजो उजारो"
       ],
       "romanLines": [
-        "Kahe Theun Jiti Siju Chandu Naanhe,Saakhi Aahi Sujaanu.",
-        "Andari Baahiri Janhinjo Ujaaro 4"
+        "Kahe Teun Jit Sij Char Naahe, Sakhi Aahi Sujan",
+        "Andar Bahir Janhijo Ujaro"
       ]
     }
   ],
@@ -65,20 +66,20 @@
       "मुहिंजो मारु मकानु, अर्श फर्श खां आहि न्यारो"
     ],
     [
-      "अनभै सरूपु आहे जोई, प्रघट ज्ञानु विज्ञानु ।",
+      "अनभै सरूपु आहे जोई, प्रघट ज्ञानु विज्ञानु",
       "सही कयो मूं सिर में सारो"
     ],
     [
-      "बियाईअ जी जिति बोली नांढे, आहे हिकु भणिवानु।",
+      "बियाईअ जी जिति बोली नांढे, आहे हिकु भणिवानु",
       "नामु रूपु सभु जगत पसारो"
     ],
     [
-      "जीव ब्रह्म जो भेदु न जाते, हिकु चेतनु प्रधानु ।",
+      "जीव ब्रह्म जो भेदु न जाते, हिकु चेतनु प्रधानु",
       "नांहिं भरम अज्ञान अंधारो"
     ],
     [
-      "कहे ठेऊँ जिति सिजु चंडु नांहे,साखी आहि सुजानु।",
-      "अन्दरि बाहिरि जंहिंजो उजारो 4"
+      "कहे ठेऊँ जिति सिजु चंडु नांहे,साखी आहि सुजानु",
+      "अन्दरि बाहिरि जंहिंजो उजारो"
     ]
   ],
   "romanLyrics": [
@@ -94,11 +95,12 @@
       "Naam Roop Sab Jagat Pasaro"
     ],
     [
-      "Jiv Brahm Jo Bhed Na Jate, Hik Chetan Pradhan"
+      "Jiv Brahm Jo Bhed Na Jate, Hik Chetan Pradhan",
+      "Nanhin Bharam Agyan Andharo"
     ],
     [
-      "Kahe Theun Jiti Siju Chandu Naanhe,Saakhi Aahi Sujaanu.",
-      "Andari Baahiri Janhinjo Ujaaro 4"
+      "Kahe Teun Jit Sij Char Naahe, Sakhi Aahi Sujan",
+      "Andar Bahir Janhijo Ujaro"
     ]
   ],
   "alternateSpellings": [],
@@ -114,5 +116,5 @@
   "pageLabel": "169",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 169",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

@@ -19,8 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "प्रेमु दिसी प्रेमियुनि जो , प्यालो पीअंदो आ, न छदींदो आ॥",
-        "हरहंधि हरि हरिदास खे, सदु दींदो आ, न छदींदो आ"
+        "प्रेमु दिसी प्रेमियुनि जो , प्यालो पीअंदो आ, न छदींदो आ"
       ],
       "romanLines": [
         "Prem Disi Premiyun Jo, Pyalo Piando Aa, Na Chhadindo Aa"
@@ -29,19 +28,28 @@
     {
       "verseNumber": 2,
       "lines": [
-        "दुख सुख में दासनि सां, संगि थींदो आ,न छदींदो आ"
+        "हरहंधि हरि हरिदास खे, सदु दींदो आ, न छदींदो आ"
       ],
       "romanLines": [
-        "Dukh Hari Haridas Khe, Sad Dindo Aa, Na Chhadindo Aa"
+        "Harhadh Hari Haridas Khe, Sad Dindo Aa, Na Chhadindo Aa"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
+        "दुख सुख में दासनि सां, संगि थींदो आ,न छदींदो आ"
+      ],
+      "romanLines": [
+        "Dukh Sukh Mein Dasan Saan, Sang Thindo An Chhadindo Aa"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
         "कहे टेऊँ नेहिनि खे, नालि नींदो आ, न छदींदो आ"
       ],
       "romanLines": [
-        "Kahe Sukh Mein Dasan Saan, Sang Thindo An Chhadindo Aa"
+        "Kahe Teun Nehin Khe, Nal Nindo Aa, Na Chhadindo Aa"
       ]
     }
   ],
@@ -50,7 +58,9 @@
       "भगत वछलु भयितनि जे,घरि ईदो आ, न छदींदो आ"
     ],
     [
-      "प्रेमु दिसी प्रेमियुनि जो , प्यालो पीअंदो आ, न छदींदो आ॥",
+      "प्रेमु दिसी प्रेमियुनि जो , प्यालो पीअंदो आ, न छदींदो आ"
+    ],
+    [
       "हरहंधि हरि हरिदास खे, सदु दींदो आ, न छदींदो आ"
     ],
     [
@@ -68,17 +78,16 @@
       "Prem Disi Premiyun Jo, Pyalo Piando Aa, Na Chhadindo Aa"
     ],
     [
-      "Dukh Hari Haridas Khe, Sad Dindo Aa, Na Chhadindo Aa"
+      "Harhadh Hari Haridas Khe, Sad Dindo Aa, Na Chhadindo Aa"
     ],
     [
-      "Kahe Sukh Mein Dasan Saan, Sang Thindo An Chhadindo Aa"
+      "Dukh Sukh Mein Dasan Saan, Sang Thindo An Chhadindo Aa"
+    ],
+    [
+      "Kahe Teun Nehin Khe, Nal Nindo Aa, Na Chhadindo Aa"
     ]
   ],
-  "alternateSpellings": [
-    "Harhadh Hari Haridas Khe, Sad Dindo Aa, Na Chhadindo Aa",
-    "Dukh Sukh Mein Dasan Saan, Sang Thindo An Chhadindo Aa",
-    "Kahe Teun Nehin Khe, Nal Nindo Aa, Na Chhadindo Aa"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kohiyaari",
     "sindhi-edition",
@@ -91,5 +100,5 @@
   "pageLabel": "205",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 205",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

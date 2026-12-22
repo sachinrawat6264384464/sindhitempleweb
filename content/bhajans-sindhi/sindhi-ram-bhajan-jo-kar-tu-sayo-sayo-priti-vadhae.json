@@ -20,11 +20,8 @@
       "verseNumber": 1,
       "lines": [
         "अहिड़ो वेलो हथि ना ईदुड,",
-        "राम भजन सां सभु सुखु थींदुड ।",
-        "स्वासनि खे नितु करि त सजायो, सजायो हरिगुन जाए ।॥॥",
-        "राम भजन में पूरणु सुखु थी,",
-        "हरिदमु जापु जपिजि जुरमुखु थी।",
-        "संत सचनि जो मझ्नु तूं रायो, रायो हिएं हंडाए"
+        "राम भजन सां सभु सुखु थींदुड",
+        "स्वासनि खे नितु करि त सजायो, सजायो हरिगुन जाए"
       ],
       "romanLines": [
         "Ahiro Velo Hath Na Idui,",
@@ -35,14 +32,27 @@
     {
       "verseNumber": 2,
       "lines": [
-        "कहे टेऊँ नितु सुमरनु करि तूं ।",
-        "ध्यानु हरीअ जो दिलि में धरि तूं ।",
-        "भजन बिना छदि कीन अजायो, अजायो जनमु विव्याए 3"
+        "राम भजन में पूरणु सुखु थी,",
+        "हरिदमु जापु जपिजि जुरमुखु थी",
+        "संत सचनि जो मझ्नु तूं रायो, रायो हिएं हंडाए"
       ],
       "romanLines": [
-        "Kahe Bhajan Mein Puran Sukh Thi,",
+        "Ram Bhajan Mein Puran Sukh Thi,",
         "Hardam Jap Japij Gurmukh Thi",
         "Sant Sachan Jo Manjj Tu Rayo, Rayo Hien Handae"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ नितु सुमरनु करि तूं",
+        "ध्यानु हरीअ जो दिलि में धरि तूं",
+        "भजन बिना छदि कीन अजायो, अजायो जनमु विव्याए"
+      ],
+      "romanLines": [
+        "Kahe Teun Nit Sumran Kar Tu",
+        "Dhyan Hari Jo Dil Mein Dhar Tu",
+        "Bhajan Bina Chhad Kin Ajayo, Ajayo Janam Vinjaye"
       ]
     }
   ],
@@ -52,16 +62,18 @@
     ],
     [
       "अहिड़ो वेलो हथि ना ईदुड,",
-      "राम भजन सां सभु सुखु थींदुड ।",
-      "स्वासनि खे नितु करि त सजायो, सजायो हरिगुन जाए ।॥॥",
+      "राम भजन सां सभु सुखु थींदुड",
+      "स्वासनि खे नितु करि त सजायो, सजायो हरिगुन जाए"
+    ],
+    [
       "राम भजन में पूरणु सुखु थी,",
-      "हरिदमु जापु जपिजि जुरमुखु थी।",
+      "हरिदमु जापु जपिजि जुरमुखु थी",
       "संत सचनि जो मझ्नु तूं रायो, रायो हिएं हंडाए"
     ],
     [
-      "कहे टेऊँ नितु सुमरनु करि तूं ।",
-      "ध्यानु हरीअ जो दिलि में धरि तूं ।",
-      "भजन बिना छदि कीन अजायो, अजायो जनमु विव्याए 3"
+      "कहे टेऊँ नितु सुमरनु करि तूं",
+      "ध्यानु हरीअ जो दिलि में धरि तूं",
+      "भजन बिना छदि कीन अजायो, अजायो जनमु विव्याए"
     ]
   ],
   "romanLyrics": [
@@ -74,17 +86,17 @@
       "Svasan Khe Nit Kar Ta Sajayo, Sajayo Harigun Gae"
     ],
     [
-      "Kahe Bhajan Mein Puran Sukh Thi,",
+      "Ram Bhajan Mein Puran Sukh Thi,",
       "Hardam Jap Japij Gurmukh Thi",
       "Sant Sachan Jo Manjj Tu Rayo, Rayo Hien Handae"
+    ],
+    [
+      "Kahe Teun Nit Sumran Kar Tu",
+      "Dhyan Hari Jo Dil Mein Dhar Tu",
+      "Bhajan Bina Chhad Kin Ajayo, Ajayo Janam Vinjaye"
     ]
   ],
-  "alternateSpellings": [
-    "Ram Bhajan Mein Puran Sukh Thi,",
-    "Kahe Teun Nit Sumran Kar Tu",
-    "Dhyan Hari Jo Dil Mein Dhar Tu",
-    "Bhajan Bina Chhad Kin Ajayo, Ajayo Janam Vinjaye"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-pahaari",
     "sindhi-edition",
@@ -97,5 +109,5 @@
   "pageLabel": "280",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 280",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

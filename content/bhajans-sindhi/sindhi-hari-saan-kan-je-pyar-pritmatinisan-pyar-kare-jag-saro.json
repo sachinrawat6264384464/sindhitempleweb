@@ -10,9 +10,7 @@
   "firstLine": "हरि सां कनि जे प्यारु प्रीतम,तिनिसां प्यारू करे जगु सारो ॥टेका",
   "heading": "।। रागु जोगु भजनु ।। 34 ।। 639 ।।",
   "tek": [
-    "हरि सां कनि जे प्यारु प्रीतम,तिनिसां प्यारू करे जगु सारो ॥टेका।",
-    "भरगिवत खे जे जीवन भुलाइनि, तिनिखे रासियूं ग्रह रुलाइनि।",
-    "सुखु दे तिनि दींडुवारु प्रीतम, यादि जिनीखे प्रभू प्यारो"
+    "हरि सां कनि जे प्यारु प्रीतम,तिनिसां प्यारू करे जगु सारो ॥टेका"
   ],
   "romanTek": [
     "Hari Saan Kan Je Pyar Pritmatinisan Pyar Kare Jag Saro"
@@ -21,54 +19,67 @@
     {
       "verseNumber": 1,
       "lines": [
-        "मालिक खां जिनि मति आ फेरी, तिनिजा वण टिण भी थियनि वेरी ।",
-        "सुखु दे तिनि वणिकार प्रीतम,यादि जिनीखे जग आधारो"
+        "भरगिवत खे जे जीवन भुलाइनि, तिनिखे रासियूं ग्रह रुलाइनि",
+        "सुखु दे तिनि दींडुवारु प्रीतम, यादि जिनीखे प्रभू प्यारो"
       ],
       "romanLines": [
-        "Maalik Khe Je Jivan Bhulain, Tinikhe Rasiyun Grah Rulain",
+        "Bhagivat Khe Je Jivan Bhulain, Tinikhe Rasiyun Grah Rulain",
         "Sukh De Tin Dinhuvar Pritam, Yad Jinikhe Prabhu Pyaro"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "भूत प्रेत भय दियनि तिनीखे, रामु यादि ना आहि जिनीखे ।",
-        "भूतु थे तिनि सुखकारु प्रीतम,यादि जिनीखे अलखु अपारो"
+        "मालिक खां जिनि मति आ फेरी, तिनिजा वण टिण भी थियनि वेरी",
+        "सुखु दे तिनि वणिकार प्रीतम,यादि जिनीखे जग आधारो"
       ],
       "romanLines": [
-        "Bhut Khaan Jin Mati Aa Pheri, Tinija Van Tin Bhi Thiyan Veri",
+        "Malik Khaan Jin Mati Aa Pheri, Tinija Van Tin Bhi Thiyan Veri",
         "Sukh De Tin Vanikar Pritmayad Jinikhe Jag Adharo"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "कहे टेऊँ जे प्रभू ध्याइनि, तिनिखे सभु जग जीव मनाइनि ।",
-        "देव वञझनि बलिहारु प्रीतम,तिनिजो जिति किथि थे जयकारो 4"
+        "भूत प्रेत भय दियनि तिनीखे, रामु यादि ना आहि जिनीखे",
+        "भूतु थे तिनि सुखकारु प्रीतम,यादि जिनीखे अलखु अपारो"
       ],
       "romanLines": [
-        "Kahe Pret Bhay Diyan Tinikhe, Ram Yad Na Aahi Jinikhe",
+        "Bhut Pret Bhay Diyan Tinikhe, Ram Yad Na Aahi Jinikhe",
         "Bhut The Tin Sukhkar Pritmayad Jinikhe Alakh Aparo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जे प्रभू ध्याइनि, तिनिखे सभु जग जीव मनाइनि",
+        "देव वञझनि बलिहारु प्रीतम,तिनिजो जिति किथि थे जयकारो"
+      ],
+      "romanLines": [
+        "Kahe Teun Je Prabhu Dhyain, Tinikhe Sab Jag Jiv Manain",
+        "Dev Vanjan Balihar Pritmatinijo Jit Kith The Jaykaro"
       ]
     }
   ],
   "lyrics": [
     [
-      "हरि सां कनि जे प्यारु प्रीतम,तिनिसां प्यारू करे जगु सारो ॥टेका।",
-      "भरगिवत खे जे जीवन भुलाइनि, तिनिखे रासियूं ग्रह रुलाइनि।",
+      "हरि सां कनि जे प्यारु प्रीतम,तिनिसां प्यारू करे जगु सारो ॥टेका"
+    ],
+    [
+      "भरगिवत खे जे जीवन भुलाइनि, तिनिखे रासियूं ग्रह रुलाइनि",
       "सुखु दे तिनि दींडुवारु प्रीतम, यादि जिनीखे प्रभू प्यारो"
     ],
     [
-      "मालिक खां जिनि मति आ फेरी, तिनिजा वण टिण भी थियनि वेरी ।",
+      "मालिक खां जिनि मति आ फेरी, तिनिजा वण टिण भी थियनि वेरी",
       "सुखु दे तिनि वणिकार प्रीतम,यादि जिनीखे जग आधारो"
     ],
     [
-      "भूत प्रेत भय दियनि तिनीखे, रामु यादि ना आहि जिनीखे ।",
+      "भूत प्रेत भय दियनि तिनीखे, रामु यादि ना आहि जिनीखे",
       "भूतु थे तिनि सुखकारु प्रीतम,यादि जिनीखे अलखु अपारो"
     ],
     [
-      "कहे टेऊँ जे प्रभू ध्याइनि, तिनिखे सभु जग जीव मनाइनि ।",
-      "देव वञझनि बलिहारु प्रीतम,तिनिजो जिति किथि थे जयकारो 4"
+      "कहे टेऊँ जे प्रभू ध्याइनि, तिनिखे सभु जग जीव मनाइनि",
+      "देव वञझनि बलिहारु प्रीतम,तिनिजो जिति किथि थे जयकारो"
     ]
   ],
   "romanLyrics": [
@@ -76,25 +87,23 @@
       "Hari Saan Kan Je Pyar Pritmatinisan Pyar Kare Jag Saro"
     ],
     [
-      "Maalik Khe Je Jivan Bhulain, Tinikhe Rasiyun Grah Rulain",
+      "Bhagivat Khe Je Jivan Bhulain, Tinikhe Rasiyun Grah Rulain",
       "Sukh De Tin Dinhuvar Pritam, Yad Jinikhe Prabhu Pyaro"
     ],
     [
-      "Bhut Khaan Jin Mati Aa Pheri, Tinija Van Tin Bhi Thiyan Veri",
+      "Malik Khaan Jin Mati Aa Pheri, Tinija Van Tin Bhi Thiyan Veri",
       "Sukh De Tin Vanikar Pritmayad Jinikhe Jag Adharo"
     ],
     [
-      "Kahe Pret Bhay Diyan Tinikhe, Ram Yad Na Aahi Jinikhe",
+      "Bhut Pret Bhay Diyan Tinikhe, Ram Yad Na Aahi Jinikhe",
       "Bhut The Tin Sukhkar Pritmayad Jinikhe Alakh Aparo"
+    ],
+    [
+      "Kahe Teun Je Prabhu Dhyain, Tinikhe Sab Jag Jiv Manain",
+      "Dev Vanjan Balihar Pritmatinijo Jit Kith The Jaykaro"
     ]
   ],
-  "alternateSpellings": [
-    "Bhagivat Khe Je Jivan Bhulain, Tinikhe Rasiyun Grah Rulain",
-    "Malik Khaan Jin Mati Aa Pheri, Tinija Van Tin Bhi Thiyan Veri",
-    "Bhut Pret Bhay Diyan Tinikhe, Ram Yad Na Aahi Jinikhe",
-    "Kahe Teun Je Prabhu Dhyain, Tinikhe Sab Jag Jiv Manain",
-    "Dev Vanjan Balihar Pritmatinijo Jit Kith The Jaykaro"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-jog",
     "sindhi-edition",
@@ -107,5 +116,5 @@
   "pageLabel": "354",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 354",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

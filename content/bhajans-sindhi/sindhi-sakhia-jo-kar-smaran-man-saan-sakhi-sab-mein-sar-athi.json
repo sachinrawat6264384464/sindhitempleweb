@@ -19,8 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "नाम रूप प्रपंच सजे जो, साखी हिकु आधारुू अथी ॥",
-        "चोरासी लख जूणिनि अन्दरि, साखीअ जो चिमिकारु अथी"
+        "नाम रूप प्रपंच सजे जो, साखी हिकु आधारुू अथी"
       ],
       "romanLines": [
         "Naam Roop Prapanch Saje Jo, Sakhi Hik Aadhar Athi"
@@ -29,37 +28,37 @@
     {
       "verseNumber": 2,
       "lines": [
-        "टिन कालनि टिन वस्थाउनि जो, साखी जाणणहारू अथी"
+        "चोरासी लख जूणिनि अन्दरि, साखीअ जो चिमिकारु अथी"
       ],
       "romanLines": [
-        "Tin Lakh Junin Andar, Sakhia Jo Chimikar Athi"
+        "Chorasi Lakh Junin Andar, Sakhia Jo Chimikar Athi"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "मां अक्षर जी माना असुली, साखी सिरजणहारु अथी"
+        "टिन कालनि टिन वस्थाउनि जो, साखी जाणणहारू अथी"
       ],
       "romanLines": [
-        "Maan Kalan Tin Vasthaun Jo, Sakhi Jannahar Athi"
+        "Tin Kalan Tin Vasthaun Jo, Sakhi Jannahar Athi"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ सो साखी तुंहिंजो, आदी रूपु अपारू अथी"
+        "मां अक्षर जी माना असुली, साखी सिरजणहारु अथी"
       ],
       "romanLines": [
-        "Kahe Akshar Ji Mana Asuli, Sakhi Sirjanhar Athi"
+        "Maan Akshar Ji Mana Asuli, Sakhi Sirjanhar Athi"
       ]
     },
     {
       "verseNumber": 5,
       "lines": [
-        "जन"
+        "कहे टेऊँ सो साखी तुंहिंजो, आदी रूपु अपारू अथी"
       ],
       "romanLines": [
-        "Jan Teun So Sakhi Tuhinjo, Adi Roop Apar Athi"
+        "Kahe Teun So Sakhi Tuhinjo, Adi Roop Apar Athi"
       ]
     }
   ],
@@ -68,7 +67,9 @@
       "सारब्रीअ जो करि स्मरणु मन सां, साखी सभ में सारु अथी"
     ],
     [
-      "नाम रूप प्रपंच सजे जो, साखी हिकु आधारुू अथी ॥",
+      "नाम रूप प्रपंच सजे जो, साखी हिकु आधारुू अथी"
+    ],
+    [
       "चोरासी लख जूणिनि अन्दरि, साखीअ जो चिमिकारु अथी"
     ],
     [
@@ -79,9 +80,6 @@
     ],
     [
       "कहे टेऊँ सो साखी तुंहिंजो, आदी रूपु अपारू अथी"
-    ],
-    [
-      "जन"
     ]
   ],
   "romanLyrics": [
@@ -92,24 +90,19 @@
       "Naam Roop Prapanch Saje Jo, Sakhi Hik Aadhar Athi"
     ],
     [
-      "Tin Lakh Junin Andar, Sakhia Jo Chimikar Athi"
+      "Chorasi Lakh Junin Andar, Sakhia Jo Chimikar Athi"
     ],
     [
-      "Maan Kalan Tin Vasthaun Jo, Sakhi Jannahar Athi"
+      "Tin Kalan Tin Vasthaun Jo, Sakhi Jannahar Athi"
     ],
     [
-      "Kahe Akshar Ji Mana Asuli, Sakhi Sirjanhar Athi"
+      "Maan Akshar Ji Mana Asuli, Sakhi Sirjanhar Athi"
     ],
     [
-      "Jan Teun So Sakhi Tuhinjo, Adi Roop Apar Athi"
+      "Kahe Teun So Sakhi Tuhinjo, Adi Roop Apar Athi"
     ]
   ],
-  "alternateSpellings": [
-    "Chorasi Lakh Junin Andar, Sakhia Jo Chimikar Athi",
-    "Tin Kalan Tin Vasthaun Jo, Sakhi Jannahar Athi",
-    "Maan Akshar Ji Mana Asuli, Sakhi Sirjanhar Athi",
-    "Kahe Teun So Sakhi Tuhinjo, Adi Roop Apar Athi"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-tilang",
     "sindhi-edition",
@@ -122,5 +115,5 @@
   "pageLabel": "192",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 192",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

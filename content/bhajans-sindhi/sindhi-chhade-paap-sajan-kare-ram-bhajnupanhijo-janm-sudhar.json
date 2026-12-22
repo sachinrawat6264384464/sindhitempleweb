@@ -19,8 +19,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "बुरो पापनि जो आख्व्रिरि परिणामु थी।",
-        "हिति दुखु दरिदु अरियां नरिक धामु थी।",
+        "बुरो पापनि जो आख्व्रिरि परिणामु थी",
+        "हिति दुखु दरिदु अरियां नरिक धामु थी",
         "इहो ध्यानु धरे, पुण्य कर्म करे, पंहिंजो जनमु सुधारि"
       ],
       "romanLines": [
@@ -32,13 +32,12 @@
     {
       "verseNumber": 2,
       "lines": [
-        "डा",
-        "रखु दिलि में दया ऐं धर्मु धारि तूं ।",
-        "छदे कूड़ कपटु सच जी करि कारि तूं ।",
+        "रखु दिलि में दया ऐं धर्मु धारि तूं",
+        "छदे कूड़ कपटु सच जी करि कारि तूं",
         "मन मां ग़ैरु कढी,विरोधु वैरु कढी,पंहिंजो जन्मु सुधारि"
       ],
       "romanLines": [
-        "Daa Dil Mein Daya Ain Dharm Dhar Tu",
+        "Rakh Dil Mein Daya Ain Dharm Dhar Tu",
         "Chhade Kur Kapadh Sach Ji Kar Kar Tu",
         "Man Maan Jashair Kadhivirodh Vair Kadhipanhijo Janm Sudhar"
       ]
@@ -46,8 +45,8 @@
     {
       "verseNumber": 3,
       "lines": [
-        "करे सत्संगु सेवा सां चित्तु लाइ तूं ।",
-        "कहे टेऊँ हरीअ साणु हितु लाइ तूं ।",
+        "करे सत्संगु सेवा सां चित्तु लाइ तूं",
+        "कहे टेऊँ हरीअ साणु हितु लाइ तूं",
         "हरि भगतु बणी, वठी कृपा कणी, पंहिंजो जन्मु सुधारि"
       ],
       "romanLines": [
@@ -62,19 +61,18 @@
       "छठे पाप सजन, करे राम भजनु,पंहिंजो जन्मु सुधारि"
     ],
     [
-      "बुरो पापनि जो आख्व्रिरि परिणामु थी।",
-      "हिति दुखु दरिदु अरियां नरिक धामु थी।",
+      "बुरो पापनि जो आख्व्रिरि परिणामु थी",
+      "हिति दुखु दरिदु अरियां नरिक धामु थी",
       "इहो ध्यानु धरे, पुण्य कर्म करे, पंहिंजो जनमु सुधारि"
     ],
     [
-      "डा",
-      "रखु दिलि में दया ऐं धर्मु धारि तूं ।",
-      "छदे कूड़ कपटु सच जी करि कारि तूं ।",
+      "रखु दिलि में दया ऐं धर्मु धारि तूं",
+      "छदे कूड़ कपटु सच जी करि कारि तूं",
       "मन मां ग़ैरु कढी,विरोधु वैरु कढी,पंहिंजो जन्मु सुधारि"
     ],
     [
-      "करे सत्संगु सेवा सां चित्तु लाइ तूं ।",
-      "कहे टेऊँ हरीअ साणु हितु लाइ तूं ।",
+      "करे सत्संगु सेवा सां चित्तु लाइ तूं",
+      "कहे टेऊँ हरीअ साणु हितु लाइ तूं",
       "हरि भगतु बणी, वठी कृपा कणी, पंहिंजो जन्मु सुधारि"
     ]
   ],
@@ -88,7 +86,7 @@
       "Iho Dhyan Dhare, Puny Karm Kare, Pahijo Janm Sudhar"
     ],
     [
-      "Daa Dil Mein Daya Ain Dharm Dhar Tu",
+      "Rakh Dil Mein Daya Ain Dharm Dhar Tu",
       "Chhade Kur Kapadh Sach Ji Kar Kar Tu",
       "Man Maan Jashair Kadhivirodh Vair Kadhipanhijo Janm Sudhar"
     ],
@@ -98,9 +96,7 @@
       "Hari Bhaghat Bani, Vathi Kripa Kani, Pahinjo Janm Sudhar"
     ]
   ],
-  "alternateSpellings": [
-    "Rakh Dil Mein Daya Ain Dharm Dhar Tu"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-pahaari",
     "sindhi-edition",
@@ -113,5 +109,5 @@
   "pageLabel": "293",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 293",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

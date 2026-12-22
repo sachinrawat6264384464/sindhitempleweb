@@ -1,0 +1,93 @@
+{
+  "id": "sindhi-jijal-jar-ta-hani-viya-jogi-vethi-virih-vasayan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jijal-jar-ta-hani-viya-jogi-vethi-virih-vasayan",
+  "categoryId": "sindhi-raag-kohiyaari",
+  "categoryName": "रागु कोह्यारी",
+  "romanCategoryName": "Raag Kohiyaari",
+  "title": "जीजलि जड़ त हणी विया जोगी, वेठी विरिह्ठु वसायां",
+  "romanTitle": "Jijal Jar Ta Hani Viya Jogi, Vethi Virih Vasayan",
+  "firstLine": "जीजलि जड़ त हणी विया जोगी, वेठी विरिह्ठु वसायां",
+  "heading": "।। रागु कोह्यारी भजनु ।। 11 ।। 364 ।।",
+  "tek": [
+    "जीजलि जड़ त हणी विया जोगी, वेठी विरिह्ठु वसायां,",
+    "पंध पुछायां"
+  ],
+  "romanTek": [
+    "Jijal Jar Ta Hani Viya Jogi, Vethi Virih Vasayan,",
+    "Pandh Puchhayan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जोगिनि बिनु मूं कीन सरे थी, दर्शनु तिनिजो चाहियां"
+      ],
+      "romanLines": [
+        "Jogin Bin Mu Kin Sare Thi, Darshan Tinijo Chahiyan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "आहि उकीर अंदर में तिनिजी, पति पत्नि पूर पचायां"
+      ],
+      "romanLines": [
+        "Aahi Ukir Andar Mein Tiniji, Pal Pal Pur Pachayan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ से मिलंदा कदहीं, प्यासी जिनिजी आहियां"
+      ],
+      "romanLines": [
+        "Kahe Teun Se Milanda Kadhin, Pyasi Jiniji Aahiyan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जीजलि जड़ त हणी विया जोगी, वेठी विरिह्ठु वसायां,",
+      "पंध पुछायां"
+    ],
+    [
+      "जोगिनि बिनु मूं कीन सरे थी, दर्शनु तिनिजो चाहियां"
+    ],
+    [
+      "आहि उकीर अंदर में तिनिजी, पति पत्नि पूर पचायां"
+    ],
+    [
+      "कहे टेऊँ से मिलंदा कदहीं, प्यासी जिनिजी आहियां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jijal Jar Ta Hani Viya Jogi, Vethi Virih Vasayan,",
+      "Pandh Puchhayan"
+    ],
+    [
+      "Jogin Bin Mu Kin Sare Thi, Darshan Tinijo Chahiyan"
+    ],
+    [
+      "Aahi Ukir Andar Mein Tiniji, Pal Pal Pur Pachayan"
+    ],
+    [
+      "Kahe Teun Se Milanda Kadhin, Pyasi Jiniji Aahiyan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-kohiyaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 11,
+  "overallOrder": 364,
+  "bhajanNumber": 364,
+  "pageNumber": 204,
+  "pageLabel": "204",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 204",
+  "updatedAt": "2026-12-22"
+}

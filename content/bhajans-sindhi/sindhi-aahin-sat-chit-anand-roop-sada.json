@@ -10,7 +10,7 @@
   "firstLine": "आहीं सत् चित् आनन्द रूपु सदा",
   "heading": "।। रागु पहाड़ी भजनु ।। 19 ।। 464 ।।",
   "tek": [
-    "आहीं सत् चित् आनन्द रूपु सदा ।",
+    "आहीं सत् चित् आनन्द रूपु सदा",
     "तूं आतम रूपु अनूपु सदा"
   ],
   "romanTek": [
@@ -21,10 +21,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "ही फुरिननि जो संसारू अथी, ऐं जूठो जग जिनिसारू अथी।",
-        "सभु कल्पित मय वर्हिवारू अथी,तूं साखी रूपु सरूपु सदा ॥",
-        "सत् ब्रह्म मां ओम् उचारू थियो, सो कर्ता वपु करितारू थियो।",
-        "तंहिं माया जो विस्तार कयो, सो तूंहीं आदि अरूपु सदा"
+        "ही फुरिननि जो संसारू अथी, ऐं जूठो जग जिनिसारू अथी",
+        "सभु कल्पित मय वर्हिवारू अथी,तूं साखी रूपु सरूपु सदा"
       ],
       "romanLines": [
         "Hi Phurinan Jo Sansar Athi, Ain Jutho Jag Jinisar Athi",
@@ -34,42 +32,42 @@
     {
       "verseNumber": 2,
       "lines": [
-        "फिरि माया मां महतत्त्व बण्या, महतत्त्वनि मां टे गुण त थिया।",
-        "थिया टिनि मां सोरह अश बिया, तूं ठेऊँतिनि में अणूपु सदा"
+        "सत् ब्रह्म मां ओम् उचारू थियो, सो कर्ता वपु करितारू थियो",
+        "तंहिं माया जो विस्तार कयो, सो तूंहीं आदि अरूपु सदा"
       ],
       "romanLines": [
-        "Phiri Brahm Maan Om Uchar Thiyo, So Karta Vap Karitar Thiyo",
+        "Sat Brahm Maan Om Uchar Thiyo, So Karta Vap Karitar Thiyo",
         "Tahin Maya Jo Vistar Kayo, So Tunhin Adi Arup Sada"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "जन"
+        "फिरि माया मां महतत्त्व बण्या, महतत्त्वनि मां टे गुण त थिया",
+        "थिया टिनि मां सोरह अश बिया, तूं ठेऊँतिनि में अणूपु सदा"
       ],
       "romanLines": [
-        "Jan Maya Maan Mahtattv Banya, Mahtattvan Maan Te Gun Ta Thiya",
+        "Phir Maya Maan Mahtattv Banya, Mahtattvan Maan Te Gun Ta Thiya",
         "Thiya Tin Maan Sorah Ansh Biya, Tu Teun Tin Mein Anup Sada"
       ]
     }
   ],
   "lyrics": [
     [
-      "आहीं सत् चित् आनन्द रूपु सदा ।",
+      "आहीं सत् चित् आनन्द रूपु सदा",
       "तूं आतम रूपु अनूपु सदा"
     ],
     [
-      "ही फुरिननि जो संसारू अथी, ऐं जूठो जग जिनिसारू अथी।",
-      "सभु कल्पित मय वर्हिवारू अथी,तूं साखी रूपु सरूपु सदा ॥",
-      "सत् ब्रह्म मां ओम् उचारू थियो, सो कर्ता वपु करितारू थियो।",
+      "ही फुरिननि जो संसारू अथी, ऐं जूठो जग जिनिसारू अथी",
+      "सभु कल्पित मय वर्हिवारू अथी,तूं साखी रूपु सरूपु सदा"
+    ],
+    [
+      "सत् ब्रह्म मां ओम् उचारू थियो, सो कर्ता वपु करितारू थियो",
       "तंहिं माया जो विस्तार कयो, सो तूंहीं आदि अरूपु सदा"
     ],
     [
-      "फिरि माया मां महतत्त्व बण्या, महतत्त्वनि मां टे गुण त थिया।",
+      "फिरि माया मां महतत्त्व बण्या, महतत्त्वनि मां टे गुण त थिया",
       "थिया टिनि मां सोरह अश बिया, तूं ठेऊँतिनि में अणूपु सदा"
-    ],
-    [
-      "जन"
     ]
   ],
   "romanLyrics": [
@@ -82,18 +80,15 @@
       "Sab Kalpit May Vhivar Athi Tu Sakhi Roop Sarup Sada"
     ],
     [
-      "Phiri Brahm Maan Om Uchar Thiyo, So Karta Vap Karitar Thiyo",
+      "Sat Brahm Maan Om Uchar Thiyo, So Karta Vap Karitar Thiyo",
       "Tahin Maya Jo Vistar Kayo, So Tunhin Adi Arup Sada"
     ],
     [
-      "Jan Maya Maan Mahtattv Banya, Mahtattvan Maan Te Gun Ta Thiya",
+      "Phir Maya Maan Mahtattv Banya, Mahtattvan Maan Te Gun Ta Thiya",
       "Thiya Tin Maan Sorah Ansh Biya, Tu Teun Tin Mein Anup Sada"
     ]
   ],
-  "alternateSpellings": [
-    "Sat Brahm Maan Om Uchar Thiyo, So Karta Vap Karitar Thiyo",
-    "Phir Maya Maan Mahtattv Banya, Mahtattvan Maan Te Gun Ta Thiya"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-pahaari",
     "sindhi-edition",
@@ -106,5 +101,5 @@
   "pageLabel": "256",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 256",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

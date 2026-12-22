@@ -21,10 +21,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "अंशु जीव खे पंहिंजो जाणी, साहिब थीउ तूं तंहिंसां साणी।",
-        "दिसे न जिअं को जम जो त्रासु, अमरापुरि में सुखी गुज़ारे ॥",
-        "दोह जीव में दिसी दयालू, थधिके न छदिजांड हे कृपालू ।",
-        "दोष करे कुलु तंहिंजा नासु, रखिजांइ पंहिंजे शरनि मुरारे"
+        "अंशु जीव खे पंहिंजो जाणी, साहिब थीउ तूं तंहिंसां साणी",
+        "दिसे न जिअं को जम जो त्रासु, अमरापुरि में सुखी गुज़ारे"
       ],
       "romanLines": [
         "Ansh Jiv Khe Pahinjo Jaani, Sahib Thiu Tu Tanhatisan Sani",
@@ -34,23 +32,34 @@
     {
       "verseNumber": 2,
       "lines": [
-        "जीवु असुल खां वस्तू तुंहिंजी, दावा तंहिंमें ना बे कंहिंजी ।",
-        "जीव जो मालिकु तूंहीं ख़ासु, चवनि इरएँ था पुरान पुकारे"
+        "दोह जीव में दिसी दयालू, थधिके न छदिजांड हे कृपालू",
+        "दोष करे कुलु तंहिंजा नासु, रखिजांइ पंहिंजे शरनि मुरारे"
       ],
       "romanLines": [
-        "Jivu Jiv Mein Disi Dayalu, Dhike Na Chhadijani He Kripalu",
+        "Doh Jiv Mein Disi Dayalu, Dhike Na Chhadijani He Kripalu",
         "Dosh Kare Kul Tanhija Nas, Rakhijani Pahinje Sharan Murare"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "हुई असां वटि तुहिंजी अमानत, आई थई सा तोदे सलामत।",
+        "जीवु असुल खां वस्तू तुंहिंजी, दावा तंहिंमें ना बे कंहिंजी",
+        "जीव जो मालिकु तूंहीं ख़ासु, चवनि इरएँ था पुरान पुकारे"
+      ],
+      "romanLines": [
+        "Jiv Asul Khaan Vastu Tuhinji, Dava Tanhimmen Na Be Kanhiji",
+        "Jiv Jo Malik Tunhin Khas, Chavan Ien Tha Puran Pukare"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "हुई असां वटि तुहिंजी अमानत, आई थई सा तोदे सलामत",
         "कहे टेऊँ काटे जम फास, मेले छदि तंहिं पाण मंझारे"
       ],
       "romanLines": [
-        "Hui Asul Khaan Vastu Tuhinji, Dava Tanhimmen Na Be Kanhiji",
-        "Jiv Jo Malik Tunhin Khas, Chavan Ien Tha Puran Pukare"
+        "Hui Asan Vat Tunhiji Amanat, Ai Thai Saan Tode Salamat",
+        "Kahe Teun Kate Jam Phas, Mele Chhad Tahin Paan Manjhare"
       ]
     }
   ],
@@ -60,17 +69,19 @@
       "आई थई प्रभू रखिजि संभारे"
     ],
     [
-      "अंशु जीव खे पंहिंजो जाणी, साहिब थीउ तूं तंहिंसां साणी।",
-      "दिसे न जिअं को जम जो त्रासु, अमरापुरि में सुखी गुज़ारे ॥",
-      "दोह जीव में दिसी दयालू, थधिके न छदिजांड हे कृपालू ।",
+      "अंशु जीव खे पंहिंजो जाणी, साहिब थीउ तूं तंहिंसां साणी",
+      "दिसे न जिअं को जम जो त्रासु, अमरापुरि में सुखी गुज़ारे"
+    ],
+    [
+      "दोह जीव में दिसी दयालू, थधिके न छदिजांड हे कृपालू",
       "दोष करे कुलु तंहिंजा नासु, रखिजांइ पंहिंजे शरनि मुरारे"
     ],
     [
-      "जीवु असुल खां वस्तू तुंहिंजी, दावा तंहिंमें ना बे कंहिंजी ।",
+      "जीवु असुल खां वस्तू तुंहिंजी, दावा तंहिंमें ना बे कंहिंजी",
       "जीव जो मालिकु तूंहीं ख़ासु, चवनि इरएँ था पुरान पुकारे"
     ],
     [
-      "हुई असां वटि तुहिंजी अमानत, आई थई सा तोदे सलामत।",
+      "हुई असां वटि तुहिंजी अमानत, आई थई सा तोदे सलामत",
       "कहे टेऊँ काटे जम फास, मेले छदि तंहिं पाण मंझारे"
     ]
   ],
@@ -84,20 +95,19 @@
       "Dise Na Jiyan Ko Jam Jo Tras, Amrapur Mein Sukhi Guzare"
     ],
     [
-      "Jivu Jiv Mein Disi Dayalu, Dhike Na Chhadijani He Kripalu",
+      "Doh Jiv Mein Disi Dayalu, Dhike Na Chhadijani He Kripalu",
       "Dosh Kare Kul Tanhija Nas, Rakhijani Pahinje Sharan Murare"
     ],
     [
-      "Hui Asul Khaan Vastu Tuhinji, Dava Tanhimmen Na Be Kanhiji",
+      "Jiv Asul Khaan Vastu Tuhinji, Dava Tanhimmen Na Be Kanhiji",
       "Jiv Jo Malik Tunhin Khas, Chavan Ien Tha Puran Pukare"
+    ],
+    [
+      "Hui Asan Vat Tunhiji Amanat, Ai Thai Saan Tode Salamat",
+      "Kahe Teun Kate Jam Phas, Mele Chhad Tahin Paan Manjhare"
     ]
   ],
-  "alternateSpellings": [
-    "Doh Jiv Mein Disi Dayalu, Dhike Na Chhadijani He Kripalu",
-    "Jiv Asul Khaan Vastu Tuhinji, Dava Tanhimmen Na Be Kanhiji",
-    "Hui Asan Vat Tunhiji Amanat, Ai Thai Saan Tode Salamat",
-    "Kahe Teun Kate Jam Phas, Mele Chhad Tahin Paan Manjhare"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-jog",
     "sindhi-edition",
@@ -110,5 +120,5 @@
   "pageLabel": "351",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 351",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

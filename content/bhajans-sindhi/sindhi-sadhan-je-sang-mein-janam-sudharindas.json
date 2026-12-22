@@ -5,13 +5,13 @@
   "categoryId": "sindhi-raag-bhairvi",
   "categoryName": "रागु भैरवी",
   "romanCategoryName": "Raag Bhairvi",
-  "title": "सत्णुर प्रेम जो प्यालो पियारियो",
+  "title": "साधनि जे संग में जनमु सुधारींदसि",
   "romanTitle": "Sadhan Je Sang Mein Janam Sudharindas",
-  "firstLine": "सत्णुर प्रेम जो प्यालो पियारियो",
+  "firstLine": "साधनि जे संग में जनमु सुधारींदसि",
   "heading": "।। रागु भैरवी भजनु ।। 3 ।। 148 ।।",
   "tek": [
-    "सत्णुर प्रेम जो प्यालो पियारियो,",
-    "प्यालो पियारे तनु मनु ठारियो"
+    "साधनि जे संग में जनमु सुधारींदसि",
+    "तिनिजा वचन सुणी भरम निवारींदसि"
   ],
   "romanTek": [
     "Sadhan Je Sang Mein Janam Sudharindas",
@@ -21,68 +21,68 @@
     {
       "verseNumber": 1,
       "lines": [
-        "सत्युर सेवा टहिल कराए, धन जोभन जो मानु मिटाए,",
-        "मैलु उतारे मन खे उजारियो"
+        "अक्यारथु लोभारथु विश्षेपु विसारींदसि",
+        "परमारथु यथारथु वचन उचारींदसि"
       ],
       "romanLines": [
-        "Satyur Lobharbhath Vikshep Visarindas",
+        "Akyarath Lobharbhath Vikshep Visarindas",
         "Parmarath Yatharath Vachan Ucharindas"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "सत्गुर आतम ध्यानु धराए, स्वासनि सां सत् शब्दु जपाए,",
-        "विक्षेपु निवारे चित खरे संवारियो"
+        "दीनिता द्वेषिता ममिता खे मारींदसि",
+        "शीलता विशेषता मन में विहारींदसि"
       ],
       "romanLines": [
-        "Satgur Dveshita Mamita Khe Marindas",
+        "Dinita Dveshita Mamita Khe Marindas",
         "Shilta Visheshta Man Mein Viharindas"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "सत्गुर आतम ज्ञानु सुणाए, भेद भरम सभु वहम विव्माए,",
-        "अविद्या टारे बुधि खे सुधारियो"
+        "परमति दुरिमति जड़मति जारींदसि",
+        "जुरमति हरिमति ज्ञाता में जुज़ारींदसि"
       ],
       "romanLines": [
-        "Satgur Durimti Jadmat Jarindas",
+        "Parmat Durimti Jadmat Jarindas",
         "Gurmat Harimat Gyata Mein Guzarindas"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "टेऊँ गुर सम बियो उपकारी, कोन दिठो मूं जग़त मंजझारी,",
-        "जंहिं भवु तारे जनमु निवारियो"
+        "सि्रिम्या रारीबिता कहे टेऊँ; धारींदसि",
+        "धरे ध्यानु वठी ज्ञानु लेखो जम वारींदसि"
       ],
       "romanLines": [
-        "Teun Gharibita Kahe Teun Dharindas",
+        "Khramya Gharibita Kahe Teun Dharindas",
         "Dhare Dhyan Vathi Gyaan Lekho Jam Varindas"
       ]
     }
   ],
   "lyrics": [
     [
-      "सत्णुर प्रेम जो प्यालो पियारियो,",
-      "प्यालो पियारे तनु मनु ठारियो"
+      "साधनि जे संग में जनमु सुधारींदसि",
+      "तिनिजा वचन सुणी भरम निवारींदसि"
     ],
     [
-      "सत्युर सेवा टहिल कराए, धन जोभन जो मानु मिटाए,",
-      "मैलु उतारे मन खे उजारियो"
+      "अक्यारथु लोभारथु विश्षेपु विसारींदसि",
+      "परमारथु यथारथु वचन उचारींदसि"
     ],
     [
-      "सत्गुर आतम ध्यानु धराए, स्वासनि सां सत् शब्दु जपाए,",
-      "विक्षेपु निवारे चित खरे संवारियो"
+      "दीनिता द्वेषिता ममिता खे मारींदसि",
+      "शीलता विशेषता मन में विहारींदसि"
     ],
     [
-      "सत्गुर आतम ज्ञानु सुणाए, भेद भरम सभु वहम विव्माए,",
-      "अविद्या टारे बुधि खे सुधारियो"
+      "परमति दुरिमति जड़मति जारींदसि",
+      "जुरमति हरिमति ज्ञाता में जुज़ारींदसि"
     ],
     [
-      "टेऊँ गुर सम बियो उपकारी, कोन दिठो मूं जग़त मंजझारी,",
-      "जंहिं भवु तारे जनमु निवारियो"
+      "सि्रिम्या रारीबिता कहे टेऊँ; धारींदसि",
+      "धरे ध्यानु वठी ज्ञानु लेखो जम वारींदसि"
     ]
   ],
   "romanLyrics": [
@@ -91,28 +91,23 @@
       "Tinija Vachan Suni Bharam Nivarindas"
     ],
     [
-      "Satyur Lobharbhath Vikshep Visarindas",
+      "Akyarath Lobharbhath Vikshep Visarindas",
       "Parmarath Yatharath Vachan Ucharindas"
     ],
     [
-      "Satgur Dveshita Mamita Khe Marindas",
+      "Dinita Dveshita Mamita Khe Marindas",
       "Shilta Visheshta Man Mein Viharindas"
     ],
     [
-      "Satgur Durimti Jadmat Jarindas",
+      "Parmat Durimti Jadmat Jarindas",
       "Gurmat Harimat Gyata Mein Guzarindas"
     ],
     [
-      "Teun Gharibita Kahe Teun Dharindas",
+      "Khramya Gharibita Kahe Teun Dharindas",
       "Dhare Dhyan Vathi Gyaan Lekho Jam Varindas"
     ]
   ],
-  "alternateSpellings": [
-    "Akyarath Lobharbhath Vikshep Visarindas",
-    "Dinita Dveshita Mamita Khe Marindas",
-    "Parmat Durimti Jadmat Jarindas",
-    "Khramya Gharibita Kahe Teun Dharindas"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-bhairvi",
     "sindhi-edition",
@@ -125,5 +120,5 @@
   "pageLabel": "81",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 81",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

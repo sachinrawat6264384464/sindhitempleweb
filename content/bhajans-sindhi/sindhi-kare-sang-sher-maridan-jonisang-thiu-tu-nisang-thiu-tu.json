@@ -19,8 +19,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "जगत जा ख्याल सभु लाहे, दिसिजि करितार खे काहे ।",
-        "सचो संदिरो बधी ठाहे,निसंगु थीउ तूं निसंगु थीउ तूं ॥"
+        "जगत जा ख्याल सभु लाहे, दिसिजि करितार खे काहे",
+        "सचो संदिरो बधी ठाहे,निसंगु थीउ तूं निसंगु थीउ तूं"
       ],
       "romanLines": [
         "Jagat Ja Khyal Sab Laahe, Disij Karitar Khe Kahe",
@@ -30,18 +30,18 @@
     {
       "verseNumber": 2,
       "lines": [
-        "णिला जो गलि विझी घांघो, छठदिजि संसार जो सांगो ।",
+        "णिला जो गलि विझी घांघो, छठदिजि संसार जो सांगो",
         "लजाउनि जो लंघे लांघो, निसंगु थीउ तूं निसंगु थीउ तूं"
       ],
       "romanLines": [
-        "Nilaa Jo Gal Vijhi Ghangho, Chhadij Sansar Jo Sango",
+        "Gila Jo Gal Vijhi Ghangho, Chhadij Sansar Jo Sango",
         "Lajaun Jo Langhe Langho, Nisang Thiu Tu Nisang Thiu Tu"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "मिटाए मोह जी जारी, वसाए विरिह जी वारी।",
+        "मिटाए मोह जी जारी, वसाए विरिह जी वारी",
         "खटी संसार मां सारी, निसंगु थीउ तूं निसंगु थीउ तूं"
       ],
       "romanLines": [
@@ -59,15 +59,6 @@
         "Kahe Teun Chalij Charo, Sachan Santan Guran Varo,",
         "Hakikat Jo Hani Naro, Nisang Thiu Tu Nisang Thiu Tu"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "जननी"
-      ],
-      "romanLines": [
-        "Janni"
-      ]
     }
   ],
   "lyrics": [
@@ -75,23 +66,20 @@
       "करे संगु शेर मड़िदनि जो,निसंगु थीउ तूं निसंगु थीउ तूं"
     ],
     [
-      "जगत जा ख्याल सभु लाहे, दिसिजि करितार खे काहे ।",
-      "सचो संदिरो बधी ठाहे,निसंगु थीउ तूं निसंगु थीउ तूं ॥"
+      "जगत जा ख्याल सभु लाहे, दिसिजि करितार खे काहे",
+      "सचो संदिरो बधी ठाहे,निसंगु थीउ तूं निसंगु थीउ तूं"
     ],
     [
-      "णिला जो गलि विझी घांघो, छठदिजि संसार जो सांगो ।",
+      "णिला जो गलि विझी घांघो, छठदिजि संसार जो सांगो",
       "लजाउनि जो लंघे लांघो, निसंगु थीउ तूं निसंगु थीउ तूं"
     ],
     [
-      "मिटाए मोह जी जारी, वसाए विरिह जी वारी।",
+      "मिटाए मोह जी जारी, वसाए विरिह जी वारी",
       "खटी संसार मां सारी, निसंगु थीउ तूं निसंगु थीउ तूं"
     ],
     [
       "कहे टेऊँ चलिजि चारो, सचनि संतनि गुरनि वारो,",
       "हकीकत जो हणी नारो, निसंगु थीउ तूं निसंगु थीउ तूं"
-    ],
-    [
-      "जननी"
     ]
   ],
   "romanLyrics": [
@@ -103,7 +91,7 @@
       "Sacho Sandiro Badhi Thahenisang Thiu Tu Nisang Thiu Tu"
     ],
     [
-      "Nilaa Jo Gal Vijhi Ghangho, Chhadij Sansar Jo Sango",
+      "Gila Jo Gal Vijhi Ghangho, Chhadij Sansar Jo Sango",
       "Lajaun Jo Langhe Langho, Nisang Thiu Tu Nisang Thiu Tu"
     ],
     [
@@ -113,14 +101,9 @@
     [
       "Kahe Teun Chalij Charo, Sachan Santan Guran Varo,",
       "Hakikat Jo Hani Naro, Nisang Thiu Tu Nisang Thiu Tu"
-    ],
-    [
-      "Janni"
     ]
   ],
-  "alternateSpellings": [
-    "Gila Jo Gal Vijhi Ghangho, Chhadij Sansar Jo Sango"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kanso",
     "sindhi-edition",
@@ -133,5 +116,5 @@
   "pageLabel": "242",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 242",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

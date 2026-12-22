@@ -21,18 +21,18 @@
     {
       "verseNumber": 1,
       "lines": [
-        "बोलणु कीन अजायो करि, कैँंहिंजो चितु न रंजायो करि ।",
+        "बोलणु कीन अजायो करि, कैँंहिंजो चितु न रंजायो करि",
         "पैंहिंजो वचनु सजायो करि, जैहिंमां थे अहिलादु बन्दा"
       ],
       "romanLines": [
-        "Bolnu Kin Ajayo Kar, Kanhijo Chit Na Ranjayo Kar",
+        "Grolan Kin Ajayo Kar, Kanhijo Chit Na Ranjayo Kar",
         "Panhijo Vachan Sajayo Kar, Janhimman The Ahilad Banda"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "मिठिड़ी बोलिजि बाणी तूं, सच जी साफु कहाणी तूं ।",
+        "मिठिड़ी बोलिजि बाणी तूं, सच जी साफु कहाणी तूं",
         "प्रेम सन्दो पीउ पाणी तूं, जँहिंमां थीं आबादु बन्दा"
       ],
       "romanLines": [
@@ -43,32 +43,23 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जे चरएँ राज़ी रामु थे, अन्दर में आरामु थे ।",
+        "जे चरएँ राज़ी रामु थे, अन्दर में आरामु थे",
         "हिति हुति आदरु जामु थे, छदि तूं वादु विवादु बन्दा"
       ],
       "romanLines": [
-        "Je Chaen Razi Ram The, Andar Mein Aram The",
+        "Ne Chaen Razi Ram The, Andar Mein Aram The",
         "Hit Hut Adar Jam The, Chhad Tu Vad Vivad Banda"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "हीउ तां बोलु अमोलु थी, जँहिंजो ना कुछ मोलु थी ।",
+        "हीउ तां बोलु अमोलु थी, जँहिंजो ना कुछ मोलु थी",
         "टेऊँ समुझु अतोलु थी, सो ना करि बरिबादु बन्दा"
       ],
       "romanLines": [
-        "Hiu Taan Bol Amol Thi, Janhinjo Na Kuchh Mol Thi",
+        "Diu Taan Bol Amol Thi, Janhinjo Na Kuchh Mol Thi",
         "Teun Samujh Atol Thi, So Na Kar Baribad Banda"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "जननी"
-      ],
-      "romanLines": [
-        "Janni"
       ]
     }
   ],
@@ -78,23 +69,20 @@
       "जंहिमां थ्ये दिलि शादु बन्दा"
     ],
     [
-      "बोलणु कीन अजायो करि, कैँंहिंजो चितु न रंजायो करि ।",
+      "बोलणु कीन अजायो करि, कैँंहिंजो चितु न रंजायो करि",
       "पैंहिंजो वचनु सजायो करि, जैहिंमां थे अहिलादु बन्दा"
     ],
     [
-      "मिठिड़ी बोलिजि बाणी तूं, सच जी साफु कहाणी तूं ।",
+      "मिठिड़ी बोलिजि बाणी तूं, सच जी साफु कहाणी तूं",
       "प्रेम सन्दो पीउ पाणी तूं, जँहिंमां थीं आबादु बन्दा"
     ],
     [
-      "जे चरएँ राज़ी रामु थे, अन्दर में आरामु थे ।",
+      "जे चरएँ राज़ी रामु थे, अन्दर में आरामु थे",
       "हिति हुति आदरु जामु थे, छदि तूं वादु विवादु बन्दा"
     ],
     [
-      "हीउ तां बोलु अमोलु थी, जँहिंजो ना कुछ मोलु थी ।",
+      "हीउ तां बोलु अमोलु थी, जँहिंजो ना कुछ मोलु थी",
       "टेऊँ समुझु अतोलु थी, सो ना करि बरिबादु बन्दा"
-    ],
-    [
-      "जननी"
     ]
   ],
   "romanLyrics": [
@@ -103,7 +91,7 @@
       "Janhiman Thye Dil Shad Banda"
     ],
     [
-      "Bolnu Kin Ajayo Kar, Kanhijo Chit Na Ranjayo Kar",
+      "Grolan Kin Ajayo Kar, Kanhijo Chit Na Ranjayo Kar",
       "Panhijo Vachan Sajayo Kar, Janhimman The Ahilad Banda"
     ],
     [
@@ -111,22 +99,15 @@
       "Prem Sando Piu Pani Tu, Janhimman Thi Abad Banda"
     ],
     [
-      "Je Chaen Razi Ram The, Andar Mein Aram The",
+      "Ne Chaen Razi Ram The, Andar Mein Aram The",
       "Hit Hut Adar Jam The, Chhad Tu Vad Vivad Banda"
     ],
     [
-      "Hiu Taan Bol Amol Thi, Janhinjo Na Kuchh Mol Thi",
+      "Diu Taan Bol Amol Thi, Janhinjo Na Kuchh Mol Thi",
       "Teun Samujh Atol Thi, So Na Kar Baribad Banda"
-    ],
-    [
-      "Janni"
     ]
   ],
-  "alternateSpellings": [
-    "Grolan Kin Ajayo Kar, Kanhijo Chit Na Ranjayo Kar",
-    "Ne Chaen Razi Ram The, Andar Mein Aram The",
-    "Diu Taan Bol Amol Thi, Janhinjo Na Kuchh Mol Thi"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-pahaari",
     "sindhi-edition",
@@ -139,5 +120,5 @@
   "pageLabel": "287",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 287",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

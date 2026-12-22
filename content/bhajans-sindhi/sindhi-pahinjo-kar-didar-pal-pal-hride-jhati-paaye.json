@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-pahinjo-kar-didar-pal-pal-hride-jhati-paaye",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-pahinjo-kar-didar-pal-pal-hride-jhati-paaye",
+  "categoryId": "sindhi-raag-tilang",
+  "categoryName": "रागु तिलंगु",
+  "romanCategoryName": "Raag Tilang",
+  "title": "पंहिंजो करि दीदारू, पति पत्नि हदे झाती पाए",
+  "romanTitle": "Pahinjo Kar Didar, Pal Pal Hride Jhati Paaye",
+  "firstLine": "पंहिंजो करि दीदारू, पति पत्नि हदे झाती पाए",
+  "heading": "।। रागु तिलंगु भजनु ।। 18 ।। 299 ।।",
+  "tek": [
+    "पंहिंजो करि दीदारू, पति पत्नि हदे झाती पाए"
+  ],
+  "romanTek": [
+    "Pahinjo Kar Didar, Pal Pal Hride Jhati Paaye"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "वनहन अकरब खां थी वेझो, विथी न आहे वारू",
+        "पाण खे पसु तूं पाणु विद्ञाए"
+      ],
+      "romanLines": [
+        "Vanhan Akrab Khaan Thi Vejho, Vithi Na Aahe Var",
+        "Paan Khe Pas Tu Paan Vinjnjae"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सूरत बसरी मलिकी हकीकरि,ज़ातीअ सां इज़िहारु",
+        "रूही ज़िकिर सां रमिज़ रलाए"
+      ],
+      "romanLines": [
+        "Surat Basri Maliki Hakikrizatia Saan Izihar",
+        "Ruhi Zikir Saan Ramiz Ralae"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जो मालिकु आ सभ घट मांहीं, जग जो सिरजणहारु",
+        "तंहिंसां रह तूं ख्यालु मिलाए"
+      ],
+      "romanLines": [
+        "Jo Malik Aa Sab Ghat Manhin, Jag Jo Sirjanhar",
+        "Tanhhisan Rah Tu Khyal Milae"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ टूबी देई वहिदत में, कढ़ तूं ग़ैरु गुबारु",
+        "अइनलहक जो नादु वजाए"
+      ],
+      "romanLines": [
+        "Teun Tubi Dei Vahidat Mein, Kadh Tu Shair Gubar",
+        "Ainlahak Jo Nad Vajae"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "पंहिंजो करि दीदारू, पति पत्नि हदे झाती पाए"
+    ],
+    [
+      "वनहन अकरब खां थी वेझो, विथी न आहे वारू",
+      "पाण खे पसु तूं पाणु विद्ञाए"
+    ],
+    [
+      "सूरत बसरी मलिकी हकीकरि,ज़ातीअ सां इज़िहारु",
+      "रूही ज़िकिर सां रमिज़ रलाए"
+    ],
+    [
+      "जो मालिकु आ सभ घट मांहीं, जग जो सिरजणहारु",
+      "तंहिंसां रह तूं ख्यालु मिलाए"
+    ],
+    [
+      "टेऊँ टूबी देई वहिदत में, कढ़ तूं ग़ैरु गुबारु",
+      "अइनलहक जो नादु वजाए"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Pahinjo Kar Didar, Pal Pal Hride Jhati Paaye"
+    ],
+    [
+      "Vanhan Akrab Khaan Thi Vejho, Vithi Na Aahe Var",
+      "Paan Khe Pas Tu Paan Vinjnjae"
+    ],
+    [
+      "Surat Basri Maliki Hakikrizatia Saan Izihar",
+      "Ruhi Zikir Saan Ramiz Ralae"
+    ],
+    [
+      "Jo Malik Aa Sab Ghat Manhin, Jag Jo Sirjanhar",
+      "Tanhhisan Rah Tu Khyal Milae"
+    ],
+    [
+      "Teun Tubi Dei Vahidat Mein, Kadh Tu Shair Gubar",
+      "Ainlahak Jo Nad Vajae"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tilang",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 18,
+  "overallOrder": 299,
+  "bhajanNumber": 299,
+  "pageNumber": 169,
+  "pageLabel": "169",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 169",
+  "updatedAt": "2026-12-22"
+}

@@ -19,30 +19,29 @@
     {
       "verseNumber": 1,
       "lines": [
-        "जदर्हिं गर्भ में अति दुखु पायो, तदर्हि हरीअ खे तो लीलायो ।",
-        "दाढे दुखनि मां रोई ॥"
+        "जदर्हिं गर्भ में अति दुखु पायो, तदर्हि हरीअ खे तो लीलायो",
+        "दाढे दुखनि मां रोई"
       ],
       "romanLines": [
-        "Jadarhin Garbh Mein Ati Dukh Payo, Tadah Hari Khe To Lilayo",
+        "Nadhin Garbh Mein Ati Dukh Payo, Tadah Hari Khe To Lilayo",
         "Dadhe Dukhan Maan Roi"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "डक",
-        "वचनु विसारणु वाजिबु नाहे, आखिर प्रभूअ सां कमु आहे। प",
+        "वचनु विसारणु वाजिबु नाहे, आखिर प्रभूअ सां कमु आहे",
         "यादि कजांइ तूं ओई"
       ],
       "romanLines": [
-        "Dak | Vasaran Vajib Naahe, Akhar Prabhu Saan Kam Aahe",
+        "Vachan | Vasaran Vajib Naahe, Akhar Prabhu Saan Kam Aahe",
         "Yad Kajani Tu Oi"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "कुल कुठम्ब में दिलि न फसाइजि, कहे ठेऊँ सचु वाणिजु विहाइजि।",
+        "कुल कुठम्ब में दिलि न फसाइजि, कहे ठेऊँ सचु वाणिजु विहाइजि",
         "अन्ति संगी थ्ये जोई"
       ],
       "romanLines": [
@@ -56,16 +55,15 @@
       "पाड़िजि पंहिंजो सोई, कयुड जो कौलु प्रभूअ सां"
     ],
     [
-      "जदर्हिं गर्भ में अति दुखु पायो, तदर्हि हरीअ खे तो लीलायो ।",
-      "दाढे दुखनि मां रोई ॥"
+      "जदर्हिं गर्भ में अति दुखु पायो, तदर्हि हरीअ खे तो लीलायो",
+      "दाढे दुखनि मां रोई"
     ],
     [
-      "डक",
-      "वचनु विसारणु वाजिबु नाहे, आखिर प्रभूअ सां कमु आहे। प",
+      "वचनु विसारणु वाजिबु नाहे, आखिर प्रभूअ सां कमु आहे",
       "यादि कजांइ तूं ओई"
     ],
     [
-      "कुल कुठम्ब में दिलि न फसाइजि, कहे ठेऊँ सचु वाणिजु विहाइजि।",
+      "कुल कुठम्ब में दिलि न फसाइजि, कहे ठेऊँ सचु वाणिजु विहाइजि",
       "अन्ति संगी थ्ये जोई"
     ]
   ],
@@ -74,11 +72,11 @@
       "Parij Pahinjo Soi, Kayui Jo Kaul Prabhu Saan"
     ],
     [
-      "Jadarhin Garbh Mein Ati Dukh Payo, Tadah Hari Khe To Lilayo",
+      "Nadhin Garbh Mein Ati Dukh Payo, Tadah Hari Khe To Lilayo",
       "Dadhe Dukhan Maan Roi"
     ],
     [
-      "Dak | Vasaran Vajib Naahe, Akhar Prabhu Saan Kam Aahe",
+      "Vachan | Vasaran Vajib Naahe, Akhar Prabhu Saan Kam Aahe",
       "Yad Kajani Tu Oi"
     ],
     [
@@ -86,10 +84,7 @@
       "Ant Sangi Thye Joi"
     ]
   ],
-  "alternateSpellings": [
-    "Nadhin Garbh Mein Ati Dukh Payo, Tadah Hari Khe To Lilayo",
-    "Vachan | Vasaran Vajib Naahe, Akhar Prabhu Saan Kam Aahe"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-pahaari",
     "sindhi-edition",
@@ -102,5 +97,5 @@
   "pageLabel": "295",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 295",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

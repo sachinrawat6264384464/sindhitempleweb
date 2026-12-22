@@ -20,10 +20,10 @@
       "verseNumber": 1,
       "lines": [
         "मोह जहिड़ी नां बी बीमारी, दुखी कया जंहिं सभु नर नारी,",
-        "मोह जो मरिज़ु नसायो ॥"
+        "मोह जो मरिज़ु नसायो"
       ],
       "romanLines": [
-        "Moh Jahiri Naan Bi Bimari, Dukhi Kaya Janhin Sab Nar Nari,",
+        "Poh Jahiri Naan Bi Bimari, Dukhi Kaya Janhin Sab Nar Nari,",
         "Moh Jo Marij Nasayo"
       ]
     },
@@ -34,7 +34,7 @@
         "तंहिंखां पाणु बचायो"
       ],
       "romanLines": [
-        "Moh Jahiro Byo Dushman Naahe, Janm Janm Mein Tho Bhatikae,",
+        "Poh Jahiro Byo Dushman Naahe, Janm Janm Mein Tho Bhatikae,",
         "Tanhikhan Paan Bachayo"
       ]
     },
@@ -56,7 +56,7 @@
         "मोह जे जड़ खे जलायो"
       ],
       "romanLines": [
-        "Moh Ji Udah Andho Banae, Kahe Teun Sudh Buddhi Ta Vinjaye,",
+        "Poh Ji Udah Andho Banae, Kahe Teun Sudh Buddhi Ta Vinjaye,",
         "Moh Je Jar Khe Jalayo"
       ]
     }
@@ -67,7 +67,7 @@
     ],
     [
       "मोह जहिड़ी नां बी बीमारी, दुखी कया जंहिं सभु नर नारी,",
-      "मोह जो मरिज़ु नसायो ॥"
+      "मोह जो मरिज़ु नसायो"
     ],
     [
       "मोह जड़िड़ो ब्यो दुश्मनु नाहे, जन्म जन्म में थो भटिकाए,",
@@ -87,11 +87,11 @@
       "Man Jo Moh Mitayo, Gurua Khaan Gyaan Bathi"
     ],
     [
-      "Moh Jahiri Naan Bi Bimari, Dukhi Kaya Janhin Sab Nar Nari,",
+      "Poh Jahiri Naan Bi Bimari, Dukhi Kaya Janhin Sab Nar Nari,",
       "Moh Jo Marij Nasayo"
     ],
     [
-      "Moh Jahiro Byo Dushman Naahe, Janm Janm Mein Tho Bhatikae,",
+      "Poh Jahiro Byo Dushman Naahe, Janm Janm Mein Tho Bhatikae,",
       "Tanhikhan Paan Bachayo"
     ],
     [
@@ -99,15 +99,11 @@
       "Moh Jo Patal Hatayo"
     ],
     [
-      "Moh Ji Udah Andho Banae, Kahe Teun Sudh Buddhi Ta Vinjaye,",
+      "Poh Ji Udah Andho Banae, Kahe Teun Sudh Buddhi Ta Vinjaye,",
       "Moh Je Jar Khe Jalayo"
     ]
   ],
-  "alternateSpellings": [
-    "Poh Jahiri Naan Bi Bimari, Dukhi Kaya Janhin Sab Nar Nari,",
-    "Poh Jahiro Byo Dushman Naahe, Janm Janm Mein Tho Bhatikae,",
-    "Poh Ji Udah Andho Banae, Kahe Teun Sudh Buddhi Ta Vinjaye,"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-bhairvi",
     "sindhi-edition",
@@ -120,5 +116,5 @@
   "pageLabel": "119",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 119",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

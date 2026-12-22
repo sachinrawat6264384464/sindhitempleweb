@@ -19,7 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "सैलानी थी सैरु करण लड़ सभिको आयो आहि।",
+        "सैलानी थी सैरु करण लड़ सभिको आयो आहि",
         "मंज़िल काटे असुली घर दे नेठि हले इन्सानु"
       ],
       "romanLines": [
@@ -30,7 +30,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "कुटम्बु कबीलो भाई बन्धू साणु हले ना को ।",
+        "कुटम्बु कबीलो भाई बन्धू साणु हले ना को",
         "माल खज़ाना समुझु सभेई सुपने जो सामानु"
       ],
       "romanLines": [
@@ -41,21 +41,12 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जगत मुसाफिरखाने में तूं मोह न रखु कंहिंसां ।",
+        "जगत मुसाफिरखाने में तूं मोह न रखु कंहिंसां",
         "कहे टेऊँ सत्युर जे संग में करि पंहिंजो कल्यानु"
       ],
       "romanLines": [
-        "Jagat Musaphirkhane Mein Tu Moh Na Rakh Kahtisa",
+        "Nagat Musaphirkhane Mein Tu Moh Na Rakh Kahtisa",
         "Kahe Teun Satgur Je Sang Mein Kar Pahinjo Kalyan"
-      ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "डक"
-      ],
-      "romanLines": [
-        "Dak"
       ]
     }
   ],
@@ -64,19 +55,16 @@
       "आहे आहे हिति हरिको प्यारा दम पल जो महिमानु"
     ],
     [
-      "सैलानी थी सैरु करण लड़ सभिको आयो आहि।",
+      "सैलानी थी सैरु करण लड़ सभिको आयो आहि",
       "मंज़िल काटे असुली घर दे नेठि हले इन्सानु"
     ],
     [
-      "कुटम्बु कबीलो भाई बन्धू साणु हले ना को ।",
+      "कुटम्बु कबीलो भाई बन्धू साणु हले ना को",
       "माल खज़ाना समुझु सभेई सुपने जो सामानु"
     ],
     [
-      "जगत मुसाफिरखाने में तूं मोह न रखु कंहिंसां ।",
+      "जगत मुसाफिरखाने में तूं मोह न रखु कंहिंसां",
       "कहे टेऊँ सत्युर जे संग में करि पंहिंजो कल्यानु"
-    ],
-    [
-      "डक"
     ]
   ],
   "romanLyrics": [
@@ -92,16 +80,11 @@
       "Mal Khazana Samujh Sabhei Supne Jo Saman"
     ],
     [
-      "Jagat Musaphirkhane Mein Tu Moh Na Rakh Kahtisa",
+      "Nagat Musaphirkhane Mein Tu Moh Na Rakh Kahtisa",
       "Kahe Teun Satgur Je Sang Mein Kar Pahinjo Kalyan"
-    ],
-    [
-      "Dak"
     ]
   ],
-  "alternateSpellings": [
-    "Nagat Musaphirkhane Mein Tu Moh Na Rakh Kahtisa"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-bhairvi",
     "sindhi-edition",
@@ -114,5 +97,5 @@
   "pageLabel": "127",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 127",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

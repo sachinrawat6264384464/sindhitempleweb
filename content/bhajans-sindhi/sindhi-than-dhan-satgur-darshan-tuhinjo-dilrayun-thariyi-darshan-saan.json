@@ -1,0 +1,104 @@
+{
+  "id": "sindhi-than-dhan-satgur-darshan-tuhinjo-dilrayun-thariyi-darshan-saan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-than-dhan-satgur-darshan-tuhinjo-dilrayun-thariyi-darshan-saan",
+  "categoryId": "sindhi-raag-loraau",
+  "categoryName": "रागु लोड़ाऊ",
+  "romanCategoryName": "Raag Loraau",
+  "title": "धनु धनु सत्युर दर्शनु तुंहिंजो, दिलड़ियूं ठारियड दर्शन सां",
+  "romanTitle": "Than Dhan Satgur Darshan Tuhinjo, Dilrayun Thariyi Darshan Saan",
+  "firstLine": "धनु धनु सत्युर दर्शनु तुंहिंजो, दिलड़ियूं ठारियड दर्शन सां",
+  "heading": "।। रागु लोड़ाऊ भजनु ।। 23 ।। 555 ।।",
+  "tek": [
+    "धनु धनु सत्युर दर्शनु तुंहिंजो, दिलड़ियूं ठारियड दर्शन सां"
+  ],
+  "romanTek": [
+    "Than Dhan Satgur Darshan Tuhinjo, Dilrayun Thariyi Darshan Saan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "प्रेम्युनि ते निज कृपा धारे, अमृतु प्यारियुड़ दर्शन सां"
+      ],
+      "romanLines": [
+        "Premyun Te Nij Kripa Dhare, Amrit Pyariyui Darshan Saan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "केई कामी क्रोधी कपटी, तुरितु उधारियुड दर्शन सां"
+      ],
+      "romanLines": [
+        "Krei Kami Krodhi Kapti, Turit Udhariyui Darshan Saan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "खुश्युनि संदा दरिवाज़ा खोले, दुखड़ा टारियड दर्शन सां"
+      ],
+      "romanLines": [
+        "Khushyun Sanda Darivaza Khole, Dukhra Tariyi Darshan Saan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ: गुर प्रेमिनि जा सभु, काज संवारियइ दर्शन सां"
+      ],
+      "romanLines": [
+        "Kahe Teun Gur Premin Ja Sab, Kaj Sanvariyi Darshan Saan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "धनु धनु सत्युर दर्शनु तुंहिंजो, दिलड़ियूं ठारियड दर्शन सां"
+    ],
+    [
+      "प्रेम्युनि ते निज कृपा धारे, अमृतु प्यारियुड़ दर्शन सां"
+    ],
+    [
+      "केई कामी क्रोधी कपटी, तुरितु उधारियुड दर्शन सां"
+    ],
+    [
+      "खुश्युनि संदा दरिवाज़ा खोले, दुखड़ा टारियड दर्शन सां"
+    ],
+    [
+      "कहे टेऊँ: गुर प्रेमिनि जा सभु, काज संवारियइ दर्शन सां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Than Dhan Satgur Darshan Tuhinjo, Dilrayun Thariyi Darshan Saan"
+    ],
+    [
+      "Premyun Te Nij Kripa Dhare, Amrit Pyariyui Darshan Saan"
+    ],
+    [
+      "Krei Kami Krodhi Kapti, Turit Udhariyui Darshan Saan"
+    ],
+    [
+      "Khushyun Sanda Darivaza Khole, Dukhra Tariyi Darshan Saan"
+    ],
+    [
+      "Kahe Teun Gur Premin Ja Sab, Kaj Sanvariyi Darshan Saan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-loraau",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 23,
+  "overallOrder": 555,
+  "bhajanNumber": 555,
+  "pageNumber": 307,
+  "pageLabel": "307",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 307",
+  "updatedAt": "2026-12-22"
+}

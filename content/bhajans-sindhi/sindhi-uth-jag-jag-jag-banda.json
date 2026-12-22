@@ -21,10 +21,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "अमृत वेले रही निरालो, पीउ तूं प्रीतम प्रेम प्यालो।",
-        "नाम जपण में थी मतिवालो,तृष्णा जो करि त्यागु बन्दा ॥ ॥",
-        "अमृत वेले छोड़ि उपाधी, सहिज स्वरूप में लाइ समाधी। त",
-        "आतम जो सुखु पाइ अनादी, तांमें करि अनुरारु बन्दा"
+        "अमृत वेले रही निरालो, पीउ तूं प्रीतम प्रेम प्यालो",
+        "नाम जपण में थी मतिवालो,तृष्णा जो करि त्यागु बन्दा"
       ],
       "romanLines": [
         "Amrit Vele Rahi Niralo, Piu Tu Pritam Prem Pyalo",
@@ -34,8 +32,8 @@
     {
       "verseNumber": 2,
       "lines": [
-        "अमृत वेला आहि अजाइबु, स्वास स्वास में सुमरिजि साहिबु।",
-        "पूरे गुर खे करि तूं राहिबु, माणि सच्चो त सुहारु बन्दा"
+        "अमृत वेले छोड़ि उपाधी, सहिज स्वरूप में लाइ समाधी",
+        "आतम जो सुखु पाइ अनादी, तांमें करि अनुरारु बन्दा"
       ],
       "romanLines": [
         "Amrit Vele Chhor Upadhi, Sahij Svarup Mein Laai Samadhi",
@@ -45,12 +43,23 @@
     {
       "verseNumber": 3,
       "lines": [
-        "कहे टेऊँ दिसु अखिड़ियूं खोले, अन्दरि वेठो केरू थो बोले।",
+        "अमृत वेला आहि अजाइबु, स्वास स्वास में सुमरिजि साहिबु",
+        "पूरे गुर खे करि तूं राहिबु, माणि सच्चो त सुहारु बन्दा"
+      ],
+      "romanLines": [
+        "Amrit Vela Aahi Ajaib, Swas Swas Mein Sumrij Sahib",
+        "Pure Gur Khe Kar Tu Rahib, Man Sachcho Ta Suhag Banda"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ दिसु अखिड़ियूं खोले, अन्दरि वेठो केरू थो बोले",
         "लाल उन्हीअ खे लड्ठ तूं योले,जरा खां करे विरारु बन्दा"
       ],
       "romanLines": [
-        "Kahe Vela Aahi Ajaib, Swas Swas Mein Sumrij Sahib",
-        "Pure Gur Khe Kar Tu Rahib, Man Sachcho Ta Suhag Banda"
+        "Kahe Teun Dis Akhiriyun Khole, Andar Vetho Ker Tho Bole",
+        "Lal Unhia Khe Lah Tu Golejag Khaan Kare Virag Banda"
       ]
     }
   ],
@@ -60,17 +69,19 @@
       "अमृत वेले नामु जपे तूं खोलिजि पंहिंजो भारु बन्दा"
     ],
     [
-      "अमृत वेले रही निरालो, पीउ तूं प्रीतम प्रेम प्यालो।",
-      "नाम जपण में थी मतिवालो,तृष्णा जो करि त्यागु बन्दा ॥ ॥",
-      "अमृत वेले छोड़ि उपाधी, सहिज स्वरूप में लाइ समाधी। त",
+      "अमृत वेले रही निरालो, पीउ तूं प्रीतम प्रेम प्यालो",
+      "नाम जपण में थी मतिवालो,तृष्णा जो करि त्यागु बन्दा"
+    ],
+    [
+      "अमृत वेले छोड़ि उपाधी, सहिज स्वरूप में लाइ समाधी",
       "आतम जो सुखु पाइ अनादी, तांमें करि अनुरारु बन्दा"
     ],
     [
-      "अमृत वेला आहि अजाइबु, स्वास स्वास में सुमरिजि साहिबु।",
+      "अमृत वेला आहि अजाइबु, स्वास स्वास में सुमरिजि साहिबु",
       "पूरे गुर खे करि तूं राहिबु, माणि सच्चो त सुहारु बन्दा"
     ],
     [
-      "कहे टेऊँ दिसु अखिड़ियूं खोले, अन्दरि वेठो केरू थो बोले।",
+      "कहे टेऊँ दिसु अखिड़ियूं खोले, अन्दरि वेठो केरू थो बोले",
       "लाल उन्हीअ खे लड्ठ तूं योले,जरा खां करे विरारु बन्दा"
     ]
   ],
@@ -88,15 +99,15 @@
       "Aatam Jo Sukh Paai Anadi, Tammen Kar Anurag Banda"
     ],
     [
-      "Kahe Vela Aahi Ajaib, Swas Swas Mein Sumrij Sahib",
+      "Amrit Vela Aahi Ajaib, Swas Swas Mein Sumrij Sahib",
       "Pure Gur Khe Kar Tu Rahib, Man Sachcho Ta Suhag Banda"
+    ],
+    [
+      "Kahe Teun Dis Akhiriyun Khole, Andar Vetho Ker Tho Bole",
+      "Lal Unhia Khe Lah Tu Golejag Khaan Kare Virag Banda"
     ]
   ],
-  "alternateSpellings": [
-    "Amrit Vela Aahi Ajaib, Swas Swas Mein Sumrij Sahib",
-    "Kahe Teun Dis Akhiriyun Khole, Andar Vetho Ker Tho Bole",
-    "Lal Unhia Khe Lah Tu Golejag Khaan Kare Virag Banda"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-aasaa",
     "sindhi-edition",
@@ -109,5 +120,5 @@
   "pageLabel": "33",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 33",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-jogi-jia-mein-jadu-hani-vya",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jogi-jia-mein-jadu-hani-vya",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "जोगी जीओअ में जादू हणी व्या",
+  "romanTitle": "Jogi Jia Mein Jadu Hani Vya",
+  "firstLine": "जोगी जीओअ में जादू हणी व्या",
+  "heading": "।। रागु भैरवी भजनु ।। 51 ।। 196 ।।",
+  "tek": [
+    "जोगी जीओअ में जादू हणी व्या,",
+    "मुरलियूं वजाए ख्याल खणी व्या"
+  ],
+  "romanTek": [
+    "Jogi Jia Mein Jadu Hani Vya,",
+    "Murliyun Vajae Khyal Khani Vya"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जोग्युनि धारां कीन सरे थी, लूंव लूंव तिनिखे यादि करे थी",
+        "सिक जी मूंखे देई कणी व्या"
+      ],
+      "romanLines": [
+        "Jogyun Dharan Kin Sare Thi, Lunv Lunv Tinikhe Yad Kare Thi",
+        "Sik Ji Munkhe Dei Kani Vya"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जोय्युनि लड़ मां थी जोग्याणी, बुधंदसि तिनिजी अनभै बाणी",
+        "वचन तिनींजा मूंखे वणी व्या"
+      ],
+      "romanLines": [
+        "Jogyun Lad Maan Thi Jogyani, Budhandas Tiniji Anbhe Bani",
+        "Vachan Tininja Mukhe Vani Vya"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जोगी वियड़ा जीउ जीआरे, प्रेम प्यालो पाण पियारे",
+        "नींह जा नाता तिनिसां बणी व्या"
+      ],
+      "romanLines": [
+        "Jogi Viyra Jiu Jiare, Prem Pyalo Paan Piyare",
+        "Ninh Ja Nata Tinisan Bani Vya"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ से जड़ व्या लाए, वतनु तिनींजो दिसंदसि काहे",
+        "मुहिबत वारी देई मणी व्या"
+      ],
+      "romanLines": [
+        "Kahe Teun Se Jar Vya Lae, Vatan Tininjo Disandas Kahe",
+        "Muhibat Vari Dei Mani Vya"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जोगी जीओअ में जादू हणी व्या,",
+      "मुरलियूं वजाए ख्याल खणी व्या"
+    ],
+    [
+      "जोग्युनि धारां कीन सरे थी, लूंव लूंव तिनिखे यादि करे थी",
+      "सिक जी मूंखे देई कणी व्या"
+    ],
+    [
+      "जोय्युनि लड़ मां थी जोग्याणी, बुधंदसि तिनिजी अनभै बाणी",
+      "वचन तिनींजा मूंखे वणी व्या"
+    ],
+    [
+      "जोगी वियड़ा जीउ जीआरे, प्रेम प्यालो पाण पियारे",
+      "नींह जा नाता तिनिसां बणी व्या"
+    ],
+    [
+      "कहे टेऊँ से जड़ व्या लाए, वतनु तिनींजो दिसंदसि काहे",
+      "मुहिबत वारी देई मणी व्या"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jogi Jia Mein Jadu Hani Vya,",
+      "Murliyun Vajae Khyal Khani Vya"
+    ],
+    [
+      "Jogyun Dharan Kin Sare Thi, Lunv Lunv Tinikhe Yad Kare Thi",
+      "Sik Ji Munkhe Dei Kani Vya"
+    ],
+    [
+      "Jogyun Lad Maan Thi Jogyani, Budhandas Tiniji Anbhe Bani",
+      "Vachan Tininja Mukhe Vani Vya"
+    ],
+    [
+      "Jogi Viyra Jiu Jiare, Prem Pyalo Paan Piyare",
+      "Ninh Ja Nata Tinisan Bani Vya"
+    ],
+    [
+      "Kahe Teun Se Jar Vya Lae, Vatan Tininjo Disandas Kahe",
+      "Muhibat Vari Dei Mani Vya"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 51,
+  "overallOrder": 196,
+  "bhajanNumber": 196,
+  "pageNumber": 109,
+  "pageLabel": "109",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 109",
+  "updatedAt": "2026-12-22"
+}

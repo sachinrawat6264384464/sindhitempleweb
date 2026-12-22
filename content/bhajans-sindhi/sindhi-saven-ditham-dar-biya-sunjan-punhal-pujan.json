@@ -1,0 +1,140 @@
+{
+  "id": "sindhi-saven-ditham-dar-biya-sunjan-punhal-pujan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-saven-ditham-dar-biya-sunjan-punhal-pujan",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "सवें दिठमि दर बिया सुना, पुन्हल पुव्मां",
+  "romanTitle": "Saven Ditham Dar Biya Sunjan, Punhal Pujan",
+  "firstLine": "सवें दिठमि दर बिया सुना, पुन्हल पुव्मां",
+  "heading": "।। रागु भैरवी भजनु ।। 5 ।। 150 ।।",
+  "tek": [
+    "सवें दिठमि दर बिया सुना, पुन्हल पुव्मां,",
+    "आएऊँ: पंहिंजे वर दे थी वां"
+  ],
+  "romanTek": [
+    "Saven Ditham Dar Biya Sunjan, Punhal Pujan,",
+    "Aun Panhije Var De Thi Vanjan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "झंगु जबलु मां जोले, थकिजी पेई आह्ियां,",
+        "वाट वेंदनि खां त पुछां,",
+        "अन्दरि लुछां, सजण अथियां सिरू थी सजां"
+      ],
+      "romanLines": [
+        "Jhang Jabal Maan Gole, Thakiji Pei Aahiyan,",
+        "Vat Vendan Khaan Ta Puchhan,",
+        "Andar Luchhan, Sajan Agiyan Sir Thi Sanjan"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सडु त पुन्हल सां मुंहिंजो, सिज चंड खां अर हुयड़ो ,",
+        "हाणे हिति कीन टिका,",
+        "सिक में सिकां, पंध करिणा पिया त अज्मां"
+      ],
+      "romanLines": [
+        "Sang Ta Punhal Saan Muhinjo, Sij Chand Khaan Ag Huyro,",
+        "Hane Hit Kin Tikan,",
+        "Sik Mein Sikan, Pandh Karina Piya Ta Anjan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "रत में रडींदसि रोई, कपिड़ा पंहिंजा सारा,",
+        "जेसीं पिर सां न मिलां,",
+        "जी में जलां, बाहि बिरह बदनु भुव्नां"
+      ],
+      "romanLines": [
+        "Rat Mein Rangindas Roi, Kapira Pahija Sara,",
+        "Jesin Pir Saan Na Milan,",
+        "Jia Mein Jalan, Bah Birah Badan Bhunjan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "टेऊँ टया सभु टोड़े, लोक लजाऊँ लाहे,",
+        "काहे केचिनि त दिसां,",
+        "पुन्हलु पसां, आऊँ उन्हीअ खे थी मन्मां"
+      ],
+      "romanLines": [
+        "Teun Taga Sab Tore, Lok Lajaun Laahe,",
+        "Kahe Kechin Ta Disan,",
+        "Punhal Pasan, Aun Unhia Khe Thi Manjan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सवें दिठमि दर बिया सुना, पुन्हल पुव्मां,",
+      "आएऊँ: पंहिंजे वर दे थी वां"
+    ],
+    [
+      "झंगु जबलु मां जोले, थकिजी पेई आह्ियां,",
+      "वाट वेंदनि खां त पुछां,",
+      "अन्दरि लुछां, सजण अथियां सिरू थी सजां"
+    ],
+    [
+      "सडु त पुन्हल सां मुंहिंजो, सिज चंड खां अर हुयड़ो ,",
+      "हाणे हिति कीन टिका,",
+      "सिक में सिकां, पंध करिणा पिया त अज्मां"
+    ],
+    [
+      "रत में रडींदसि रोई, कपिड़ा पंहिंजा सारा,",
+      "जेसीं पिर सां न मिलां,",
+      "जी में जलां, बाहि बिरह बदनु भुव्नां"
+    ],
+    [
+      "टेऊँ टया सभु टोड़े, लोक लजाऊँ लाहे,",
+      "काहे केचिनि त दिसां,",
+      "पुन्हलु पसां, आऊँ उन्हीअ खे थी मन्मां"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Saven Ditham Dar Biya Sunjan, Punhal Pujan,",
+      "Aun Panhije Var De Thi Vanjan"
+    ],
+    [
+      "Jhang Jabal Maan Gole, Thakiji Pei Aahiyan,",
+      "Vat Vendan Khaan Ta Puchhan,",
+      "Andar Luchhan, Sajan Agiyan Sir Thi Sanjan"
+    ],
+    [
+      "Sang Ta Punhal Saan Muhinjo, Sij Chand Khaan Ag Huyro,",
+      "Hane Hit Kin Tikan,",
+      "Sik Mein Sikan, Pandh Karina Piya Ta Anjan"
+    ],
+    [
+      "Rat Mein Rangindas Roi, Kapira Pahija Sara,",
+      "Jesin Pir Saan Na Milan,",
+      "Jia Mein Jalan, Bah Birah Badan Bhunjan"
+    ],
+    [
+      "Teun Taga Sab Tore, Lok Lajaun Laahe,",
+      "Kahe Kechin Ta Disan,",
+      "Punhal Pasan, Aun Unhia Khe Thi Manjan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 5,
+  "overallOrder": 150,
+  "bhajanNumber": 150,
+  "pageNumber": 82,
+  "pageLabel": "82",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 82",
+  "updatedAt": "2026-12-22"
+}

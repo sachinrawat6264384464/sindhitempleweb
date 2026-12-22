@@ -5,13 +5,13 @@
   "categoryId": "sindhi-raag-bhairvi",
   "categoryName": "रागु भैरवी",
   "romanCategoryName": "Raag Bhairvi",
-  "title": "सत्णुरूअ जे शब्द जो नितु जो करे अभ्यासु थो",
+  "title": "सत्यगुरूअ जे ज्ञान खे जुरमुख सुणी मनि धारि तूं",
   "romanTitle": "Satgurua Je Gyaan Khe Gurmukh Suni Man Dhar Tu",
-  "firstLine": "सत्णुरूअ जे शब्द जो नितु जो करे अभ्यासु थो",
+  "firstLine": "सत्यगुरूअ जे ज्ञान खे जुरमुख सुणी मनि धारि तूं",
   "heading": "।। रागु भैरवी भजनु ।। 28 ।। 173 ।।",
   "tek": [
-    "सत्णुरूअ जे शब्द जो नितु जो करे अभ्यासु थो ।",
-    "सो परमु आनन्दु पाए करे फुरिना नासु थो"
+    "सत्यगुरूअ जे ज्ञान खे जुरमुख सुणी मनि धारि तूं",
+    "मननु निदिध्यासनु करे ही मनुषु जनमु सुधारि तूं"
   ],
   "romanTek": [
     "Satgurua Je Gyaan Khe Gurmukh Suni Man Dhar Tu",
@@ -21,79 +21,68 @@
     {
       "verseNumber": 1,
       "lines": [
-        "रूपु सत्गुर देव जो जंहिंजे अख्युनि अन्दरि रहे ।",
-        "सो दिसी सभ में जुरूअ खे थे सभिनि जो दासु थो"
+        "कामिना बिन शुभ करम करि जीति मन मस्तान खे",
+        "टहिल संतनि जी करे नितु मैलु मन जी टारि तूं"
       ],
       "romanLines": [
-        "Rupu Bin Shubh Karam Kar Jit Man Mastan Khe",
+        "Kamina Bin Shubh Karam Kar Jit Man Mastan Khe",
         "Tahil Santan Ji Kare Nit Mail Man Ji Tar Tu"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "जो मिलाए सुरिति पंहिंजी थो जुरूअ जे शब्द सां ।",
-        "पापु तंहिंजे मन अंदरि कदहीं करे नां वासु थो"
+        "लोभ लालचि मोह मत्सर पाप खां पासो करे",
+        "धर्म धीरज सील संजम सां अन्दरू सींगारि तूं"
       ],
       "romanLines": [
-        "Jo Lalach Moh Matsar Paap Khaan Paso Kare",
+        "Lobh Lalach Moh Matsar Paap Khaan Paso Kare",
         "Dharm Dhiraj Sil Sanjam Saan Andar Singar Tu"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "जो लगाए शब्द जे वीचार में विरिती सदा"
+        "चाह चिन्ता खे चुकाए ध्यानु धरि गुरदेव जो",
+        "जापु सो5हम् जो जपे नितु राणु द्वेषु निवारि तूं"
       ],
       "romanLines": [
-        "Jo Chinta Khe Chukae Dhyan Dhar Gurdev Jo",
+        "Chah Chinta Khe Chukae Dhyan Dhar Gurdev Jo",
         "Jap Soham Jo Jape Nit Raag Dvesh Nivar Tu"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "सो सुव्ाणी पाणखे तन जो छठढे अध्यासु थो"
+        "कहे ठेऊँ क्रोधु त्यारो शान्ति मन में रखु सदा",
+        "जणगत खां जीअरे छुटी शिष्य पाइ मुक्ती द्वार तूं"
       ],
       "romanLines": [
-        "So Teun Krodh Tyane Shanti Man Mein Rakh Sada",
+        "Kahe Teun Krodh Tyane Shanti Man Mein Rakh Sada",
         "Jagat Khaan Jiare Chhuti Shishy Paai Mukti Dvar Tu"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "कहे टेऊँ जुयिति सां जो शब्द जो सुमरणु करे ।",
-        "सो रही निरभै निसंगु काटे कर्म जी फास थो"
-      ],
-      "romanLines": [
-        "Kahe Teun Juyiti Saan Jo Shabd Jo Sumranu Kare.",
-        "So Rahi Nirbhai Nisangu Kaate Karm Ji Phaas Tho"
       ]
     }
   ],
   "lyrics": [
     [
-      "सत्णुरूअ जे शब्द जो नितु जो करे अभ्यासु थो ।",
-      "सो परमु आनन्दु पाए करे फुरिना नासु थो"
+      "सत्यगुरूअ जे ज्ञान खे जुरमुख सुणी मनि धारि तूं",
+      "मननु निदिध्यासनु करे ही मनुषु जनमु सुधारि तूं"
     ],
     [
-      "रूपु सत्गुर देव जो जंहिंजे अख्युनि अन्दरि रहे ।",
-      "सो दिसी सभ में जुरूअ खे थे सभिनि जो दासु थो"
+      "कामिना बिन शुभ करम करि जीति मन मस्तान खे",
+      "टहिल संतनि जी करे नितु मैलु मन जी टारि तूं"
     ],
     [
-      "जो मिलाए सुरिति पंहिंजी थो जुरूअ जे शब्द सां ।",
-      "पापु तंहिंजे मन अंदरि कदहीं करे नां वासु थो"
+      "लोभ लालचि मोह मत्सर पाप खां पासो करे",
+      "धर्म धीरज सील संजम सां अन्दरू सींगारि तूं"
     ],
     [
-      "जो लगाए शब्द जे वीचार में विरिती सदा"
+      "चाह चिन्ता खे चुकाए ध्यानु धरि गुरदेव जो",
+      "जापु सो5हम् जो जपे नितु राणु द्वेषु निवारि तूं"
     ],
     [
-      "सो सुव्ाणी पाणखे तन जो छठढे अध्यासु थो"
-    ],
-    [
-      "कहे टेऊँ जुयिति सां जो शब्द जो सुमरणु करे ।",
-      "सो रही निरभै निसंगु काटे कर्म जी फास थो"
+      "कहे ठेऊँ क्रोधु त्यारो शान्ति मन में रखु सदा",
+      "जणगत खां जीअरे छुटी शिष्य पाइ मुक्ती द्वार तूं"
     ]
   ],
   "romanLyrics": [
@@ -102,32 +91,23 @@
       "Manan Nididhyasan Kare Hi Manush Janam Sudhar Tu"
     ],
     [
-      "Rupu Bin Shubh Karam Kar Jit Man Mastan Khe",
+      "Kamina Bin Shubh Karam Kar Jit Man Mastan Khe",
       "Tahil Santan Ji Kare Nit Mail Man Ji Tar Tu"
     ],
     [
-      "Jo Lalach Moh Matsar Paap Khaan Paso Kare",
+      "Lobh Lalach Moh Matsar Paap Khaan Paso Kare",
       "Dharm Dhiraj Sil Sanjam Saan Andar Singar Tu"
     ],
     [
-      "Jo Chinta Khe Chukae Dhyan Dhar Gurdev Jo",
+      "Chah Chinta Khe Chukae Dhyan Dhar Gurdev Jo",
       "Jap Soham Jo Jape Nit Raag Dvesh Nivar Tu"
     ],
     [
-      "So Teun Krodh Tyane Shanti Man Mein Rakh Sada",
+      "Kahe Teun Krodh Tyane Shanti Man Mein Rakh Sada",
       "Jagat Khaan Jiare Chhuti Shishy Paai Mukti Dvar Tu"
-    ],
-    [
-      "Kahe Teun Juyiti Saan Jo Shabd Jo Sumranu Kare.",
-      "So Rahi Nirbhai Nisangu Kaate Karm Ji Phaas Tho"
     ]
   ],
-  "alternateSpellings": [
-    "Kamina Bin Shubh Karam Kar Jit Man Mastan Khe",
-    "Lobh Lalach Moh Matsar Paap Khaan Paso Kare",
-    "Chah Chinta Khe Chukae Dhyan Dhar Gurdev Jo",
-    "Kahe Teun Krodh Tyane Shanti Man Mein Rakh Sada"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-bhairvi",
     "sindhi-edition",
@@ -140,5 +120,5 @@
   "pageLabel": "95",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 95",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

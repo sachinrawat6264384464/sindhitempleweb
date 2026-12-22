@@ -19,10 +19,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "भलि कहिरी कूकां शेर करे, ऐं भारी सिर ते मेरु किरे ।",
-        "पर वारू विंगो तंहिं केरु करे,जंहिं नामु करे त निवाज़ी थो ॥",
-        "जंहिंते रामु सचो थो छांव करे, तंहिं वाउ तती ना तावु करे ।",
-        "ना शस्तरु कोई घावु करे, जो करे अलख दरि आज़ी थो"
+        "भलि कहिरी कूकां शेर करे, ऐं भारी सिर ते मेरु किरे",
+        "पर वारू विंगो तंहिं केरु करे,जंहिं नामु करे त निवाज़ी थो"
       ],
       "romanLines": [
         "Bhal Kahiri Kukan Sher Kare, Ain Bhari Sir Te Mer Kire",
@@ -32,21 +30,22 @@
     {
       "verseNumber": 2,
       "lines": [
-        "कहे टेऊँ बली करितारु आहे, बियो निबलु सजो संसारु आहे।",
-        "वरितो हरि जो जंहिं आधारु आहे, सो कीन कढे मोथाजी थो"
+        "जंहिंते रामु सचो थो छांव करे, तंहिं वाउ तती ना तावु करे",
+        "ना शस्तरु कोई घावु करे, जो करे अलख दरि आज़ी थो"
       ],
       "romanLines": [
-        "Kahe Ram Sacho Tho Chhamb Kare, Tahin Vau Tati Na Tav Kare",
+        "Janhinte Ram Sacho Tho Chhamb Kare, Tahin Vau Tati Na Tav Kare",
         "Na Shastar Koi Ghav Kare, Jo Kare Alakh Dar Azi Tho"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "डक"
+        "कहे टेऊँ बली करितारु आहे, बियो निबलु सजो संसारु आहे",
+        "वरितो हरि जो जंहिं आधारु आहे, सो कीन कढे मोथाजी थो"
       ],
       "romanLines": [
-        "Dak Teun Bali Karitar Aahe, Biyo Nibal Sajo Sansar Aahe",
+        "Kahe Teun Bali Karitar Aahe, Biyo Nibal Sajo Sansar Aahe",
         "Varito Hari Jo Jah Aadhar Aahe, So Kin Kae Mothaji Tho"
       ]
     }
@@ -56,17 +55,16 @@
       "रहे रामु जहींते राज़ी थो। खटे जगत मझां सो बाज़ी थो"
     ],
     [
-      "भलि कहिरी कूकां शेर करे, ऐं भारी सिर ते मेरु किरे ।",
-      "पर वारू विंगो तंहिं केरु करे,जंहिं नामु करे त निवाज़ी थो ॥",
-      "जंहिंते रामु सचो थो छांव करे, तंहिं वाउ तती ना तावु करे ।",
+      "भलि कहिरी कूकां शेर करे, ऐं भारी सिर ते मेरु किरे",
+      "पर वारू विंगो तंहिं केरु करे,जंहिं नामु करे त निवाज़ी थो"
+    ],
+    [
+      "जंहिंते रामु सचो थो छांव करे, तंहिं वाउ तती ना तावु करे",
       "ना शस्तरु कोई घावु करे, जो करे अलख दरि आज़ी थो"
     ],
     [
-      "कहे टेऊँ बली करितारु आहे, बियो निबलु सजो संसारु आहे।",
+      "कहे टेऊँ बली करितारु आहे, बियो निबलु सजो संसारु आहे",
       "वरितो हरि जो जंहिं आधारु आहे, सो कीन कढे मोथाजी थो"
-    ],
-    [
-      "डक"
     ]
   ],
   "romanLyrics": [
@@ -78,18 +76,15 @@
       "Par Var Vigo Tahin Ker Karejanhin Naam Kare Ta Nivazi Tho"
     ],
     [
-      "Kahe Ram Sacho Tho Chhamb Kare, Tahin Vau Tati Na Tav Kare",
+      "Janhinte Ram Sacho Tho Chhamb Kare, Tahin Vau Tati Na Tav Kare",
       "Na Shastar Koi Ghav Kare, Jo Kare Alakh Dar Azi Tho"
     ],
     [
-      "Dak Teun Bali Karitar Aahe, Biyo Nibal Sajo Sansar Aahe",
+      "Kahe Teun Bali Karitar Aahe, Biyo Nibal Sajo Sansar Aahe",
       "Varito Hari Jo Jah Aadhar Aahe, So Kin Kae Mothaji Tho"
     ]
   ],
-  "alternateSpellings": [
-    "Janhinte Ram Sacho Tho Chhamb Kare, Tahin Vau Tati Na Tav Kare",
-    "Kahe Teun Bali Karitar Aahe, Biyo Nibal Sajo Sansar Aahe"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-pahaari",
     "sindhi-edition",
@@ -102,5 +97,5 @@
   "pageLabel": "253",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 253",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

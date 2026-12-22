@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-he-jigyasu-jit-man-khe-hia-rakhi-nit-riti-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-he-jigyasu-jit-man-khe-hia-rakhi-nit-riti-tu",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "हे जिज्ञासू जीति मन खे हीअ रखी नितु रीति तूं",
+  "romanTitle": "He Jigyasu Jit Man Khe Hia Rakhi Nit Riti Tu",
+  "firstLine": "हे जिज्ञासू जीति मन खे हीअ रखी नितु रीति तूं",
+  "heading": "।। रागु भैरवी भजनु ।। 25 ।। 170 ।।",
+  "tek": [
+    "हे जिज्ञासू जीति मन खे हीअ रखी नितु रीति तूं",
+    "संत सत्युर जे संगति सां पाइ पुख्ती प्रीति तूं"
+  ],
+  "romanTek": [
+    "He Jigyasu Jit Man Khe Hia Rakhi Nit Riti Tu",
+    "Sant Satgur Je Sangat Saan Paai Pukhti Priti Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "भोग जण जा रोज आहिनि खुश्युनि जे पुठियां रामी",
+        "त्यागु तिनिजो करि हमेशां जाइ जोबिन्द जीत तूं"
+      ],
+      "romanLines": [
+        "Bhog Jagh Ja Rog Aahin Khushyun Je Puthiyan Rami",
+        "Tyan Tinijo Kar Hamesha Gai Gobind Git Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ध्यानु सत्गुर देव जो तूं धारि हिरिदे में सदा",
+        "फ़िकिर फुरिना सभु हटाए रह सदा सुरिजीतु तूं"
+      ],
+      "romanLines": [
+        "Dhyan Satgur Dev Jo Tu Dhar Hiride Mein Sada",
+        "Fikir Phurina Sab Hatae Rah Sada Surijit Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सत्युरनि जे शब्द जो नितु स्वास सां सुमरनु करे",
+        "विरिति सत्युर जे वचन में छदि मिलाए मीत तूं"
+      ],
+      "romanLines": [
+        "Satguran Je Shabd Jo Nit Swas Saan Sumran Kare",
+        "Virit Satgur Je Vachan Mein Chhad Milae Mit Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जोगु एऐं वैरागु बेई धारि अंत:करण में",
+        "कहे टेऊँ हिन रहति सां पाइ मन ते जीत तूं"
+      ],
+      "romanLines": [
+        "Jog Ain Vairag Bei Dhar Antahkaran Mein",
+        "Kahe Teun Hin Rahat Saan Paai Man Te Jit Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हे जिज्ञासू जीति मन खे हीअ रखी नितु रीति तूं",
+      "संत सत्युर जे संगति सां पाइ पुख्ती प्रीति तूं"
+    ],
+    [
+      "भोग जण जा रोज आहिनि खुश्युनि जे पुठियां रामी",
+      "त्यागु तिनिजो करि हमेशां जाइ जोबिन्द जीत तूं"
+    ],
+    [
+      "ध्यानु सत्गुर देव जो तूं धारि हिरिदे में सदा",
+      "फ़िकिर फुरिना सभु हटाए रह सदा सुरिजीतु तूं"
+    ],
+    [
+      "सत्युरनि जे शब्द जो नितु स्वास सां सुमरनु करे",
+      "विरिति सत्युर जे वचन में छदि मिलाए मीत तूं"
+    ],
+    [
+      "जोगु एऐं वैरागु बेई धारि अंत:करण में",
+      "कहे टेऊँ हिन रहति सां पाइ मन ते जीत तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "He Jigyasu Jit Man Khe Hia Rakhi Nit Riti Tu",
+      "Sant Satgur Je Sangat Saan Paai Pukhti Priti Tu"
+    ],
+    [
+      "Bhog Jagh Ja Rog Aahin Khushyun Je Puthiyan Rami",
+      "Tyan Tinijo Kar Hamesha Gai Gobind Git Tu"
+    ],
+    [
+      "Dhyan Satgur Dev Jo Tu Dhar Hiride Mein Sada",
+      "Fikir Phurina Sab Hatae Rah Sada Surijit Tu"
+    ],
+    [
+      "Satguran Je Shabd Jo Nit Swas Saan Sumran Kare",
+      "Virit Satgur Je Vachan Mein Chhad Milae Mit Tu"
+    ],
+    [
+      "Jog Ain Vairag Bei Dhar Antahkaran Mein",
+      "Kahe Teun Hin Rahat Saan Paai Man Te Jit Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 25,
+  "overallOrder": 170,
+  "bhajanNumber": 170,
+  "pageNumber": 94,
+  "pageLabel": "94",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 94",
+  "updatedAt": "2026-12-22"
+}

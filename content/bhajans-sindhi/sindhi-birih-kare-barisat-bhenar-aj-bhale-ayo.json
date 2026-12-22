@@ -19,9 +19,9 @@
     {
       "verseNumber": 1,
       "lines": [
-        "पांच तत्त्व गुण तीन मिलाए, तंहिंमें वेठो पाणु छिपाए ।",
+        "पांच तत्त्व गुण तीन मिलाए, तंहिंमें वेठो पाणु छिपाए",
         "चिट रखी चौधार, बुधी युफ़ितार,",
-        "नेणनि नींहुं दाढो लायो ॥"
+        "नेणनि नींहुं दाढो लायो"
       ],
       "romanLines": [
         "Pranch Tattv Gun Tin Milae, Tanhtimmen Vetho Paan Chhipae",
@@ -32,7 +32,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "सुरंदा सारग्यूं ताऊस चौतारा, चंग उपंग मृदंग दंबूरा ।",
+        "सुरंदा सारग्यूं ताऊस चौतारा, चंग उपंग मृदंग दंबूरा",
         "सिरमण्डल सतार, सुणी धुनि तार,",
         "घुमां हरि गुण जायो"
       ],
@@ -45,12 +45,12 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जोग जुणिति गति गुरमति लाई,सुरति निरति मति मूं समुझाई।",
+        "जोग जुणिति गति गुरमति लाई,सुरति निरति मति मूं समुझाई",
         "सत् शब्द जो हारु, सोइहम् निरधारू,",
         "पिरींअ मुंहिंजे गलि पायो"
       ],
       "romanLines": [
-        "Jog Jugit Gati Gurmat Laisurat Nirat Mati Mu Samujhai",
+        "Nog Jugit Gati Gurmat Laisurat Nirat Mati Mu Samujhai",
         "Sat Shabd Jo Har, Soham Nirdhar,",
         "Pirina Muhinje La Payo"
       ]
@@ -58,7 +58,7 @@
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ कर जोड़ि अरिदासा, कृपा करे गुर कया प्रकासा ।",
+        "कहे टेऊँ कर जोड़ि अरिदासा, कृपा करे गुर कया प्रकासा",
         "सदा बसन्त बहार, चन्दन हुबिकार,",
         "सुजंधि मुंहिंजे सिरि लायो"
       ],
@@ -67,15 +67,6 @@
         "Sada Basant Bahar, Chandan Hubikar,",
         "Sugandh Muhinje Sir Layo"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "जन"
-      ],
-      "romanLines": [
-        "Jan"
-      ]
     }
   ],
   "lyrics": [
@@ -83,27 +74,24 @@
       "बिरिह्ठु करे बरिसाति, भेनरू अजु भले आयो"
     ],
     [
-      "पांच तत्त्व गुण तीन मिलाए, तंहिंमें वेठो पाणु छिपाए ।",
+      "पांच तत्त्व गुण तीन मिलाए, तंहिंमें वेठो पाणु छिपाए",
       "चिट रखी चौधार, बुधी युफ़ितार,",
-      "नेणनि नींहुं दाढो लायो ॥"
+      "नेणनि नींहुं दाढो लायो"
     ],
     [
-      "सुरंदा सारग्यूं ताऊस चौतारा, चंग उपंग मृदंग दंबूरा ।",
+      "सुरंदा सारग्यूं ताऊस चौतारा, चंग उपंग मृदंग दंबूरा",
       "सिरमण्डल सतार, सुणी धुनि तार,",
       "घुमां हरि गुण जायो"
     ],
     [
-      "जोग जुणिति गति गुरमति लाई,सुरति निरति मति मूं समुझाई।",
+      "जोग जुणिति गति गुरमति लाई,सुरति निरति मति मूं समुझाई",
       "सत् शब्द जो हारु, सोइहम् निरधारू,",
       "पिरींअ मुंहिंजे गलि पायो"
     ],
     [
-      "कहे टेऊँ कर जोड़ि अरिदासा, कृपा करे गुर कया प्रकासा ।",
+      "कहे टेऊँ कर जोड़ि अरिदासा, कृपा करे गुर कया प्रकासा",
       "सदा बसन्त बहार, चन्दन हुबिकार,",
       "सुजंधि मुंहिंजे सिरि लायो"
-    ],
-    [
-      "जन"
     ]
   ],
   "romanLyrics": [
@@ -121,7 +109,7 @@
       "Ghuman Hari Gun Gayo"
     ],
     [
-      "Jog Jugit Gati Gurmat Laisurat Nirat Mati Mu Samujhai",
+      "Nog Jugit Gati Gurmat Laisurat Nirat Mati Mu Samujhai",
       "Sat Shabd Jo Har, Soham Nirdhar,",
       "Pirina Muhinje La Payo"
     ],
@@ -129,14 +117,9 @@
       "Kahe Teun Kar Jor Aridasa, Kripa Kare Gur Kaya Prakasa",
       "Sada Basant Bahar, Chandan Hubikar,",
       "Sugandh Muhinje Sir Layo"
-    ],
-    [
-      "Jan"
     ]
   ],
-  "alternateSpellings": [
-    "Nog Jugit Gati Gurmat Laisurat Nirat Mati Mu Samujhai"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-sorath",
     "sindhi-edition",
@@ -149,5 +132,5 @@
   "pageLabel": "207",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 207",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

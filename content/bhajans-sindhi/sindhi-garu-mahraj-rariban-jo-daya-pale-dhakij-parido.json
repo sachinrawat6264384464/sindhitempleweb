@@ -10,7 +10,7 @@
   "firstLine": "गुरू महराज ऱरीबनि जो दया पाले ढकिजि पढड़िदो",
   "heading": "।। रागु कंसो भजनु ।। 11 ।। 438 ।।",
   "tek": [
-    "गुरू महराज ऱरीबनि जो दया पाले ढकिजि पढड़िदो ।",
+    "गुरू महराज ऱरीबनि जो दया पाले ढकिजि पढड़िदो",
     "नज़र धारे निमाणनि जो, दया पाले ढकिजि पड़िदो"
   ],
   "romanTek": [
@@ -21,7 +21,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "कया मूं पाप अति भारी, उमिरि व्यरथु वई सारी ।",
+        "कया मूं पाप अति भारी, उमिरि व्यरथु वई सारी",
         "विझी चादर शरम वारी, दया पाले ढकिजि पड़िदो"
       ],
       "romanLines": [
@@ -32,7 +32,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "शरनि पालकु प्रणु तुंहिंजो, कजांड पूरो बिरदु पंहिंजो।",
+        "शरनि पालकु प्रणु तुंहिंजो, कजांड पूरो बिरदु पंहिंजो",
         "सचा सत्णुर अची मुंहिंजो, दया पाले ढकिजि पड़िदो"
       ],
       "romanLines": [
@@ -43,58 +43,46 @@
     {
       "verseNumber": 3,
       "lines": [
-        "छदे साथी सभई सांई, पियुसि तुंहिंजे शरनि मांहीं ।",
+        "छदे साथी सभई सांई, पियुसि तुंहिंजे शरनि मांहीं",
         "ढकणु गुरदेव तूं आंहीं, दया पाले ढकिजि पड़िदो"
       ],
       "romanLines": [
-        "Chhade Sathi Sabhi Sani, Piyus Tunhije Sharan Manhin",
+        "Ude Sathi Sabhi Sani, Piyus Tunhije Sharan Manhin",
         "Dhakan Gurdev Tu Anhin, Daya Pale Dhakij Parido"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कठिनु टेऊँ समों आहे, वसीलो तो बिना नाहे ।",
+        "कठिनु टेऊँ समों आहे, वसीलो तो बिना नाहे",
         "गुरू दुख दर्द सभु लाहे, दया पाले ढकिजि पड़िदो"
       ],
       "romanLines": [
         "Kthin Teun Samon Aahe, Vasilo To Bina Naahe",
         "Guru Dukh Dard Sab Laahe, Daya Pale Dhakij Parido"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "टनीद"
-      ],
-      "romanLines": [
-        "Tanid"
-      ]
     }
   ],
   "lyrics": [
     [
-      "गुरू महराज ऱरीबनि जो दया पाले ढकिजि पढड़िदो ।",
+      "गुरू महराज ऱरीबनि जो दया पाले ढकिजि पढड़िदो",
       "नज़र धारे निमाणनि जो, दया पाले ढकिजि पड़िदो"
     ],
     [
-      "कया मूं पाप अति भारी, उमिरि व्यरथु वई सारी ।",
+      "कया मूं पाप अति भारी, उमिरि व्यरथु वई सारी",
       "विझी चादर शरम वारी, दया पाले ढकिजि पड़िदो"
     ],
     [
-      "शरनि पालकु प्रणु तुंहिंजो, कजांड पूरो बिरदु पंहिंजो।",
+      "शरनि पालकु प्रणु तुंहिंजो, कजांड पूरो बिरदु पंहिंजो",
       "सचा सत्णुर अची मुंहिंजो, दया पाले ढकिजि पड़िदो"
     ],
     [
-      "छदे साथी सभई सांई, पियुसि तुंहिंजे शरनि मांहीं ।",
+      "छदे साथी सभई सांई, पियुसि तुंहिंजे शरनि मांहीं",
       "ढकणु गुरदेव तूं आंहीं, दया पाले ढकिजि पड़िदो"
     ],
     [
-      "कठिनु टेऊँ समों आहे, वसीलो तो बिना नाहे ।",
+      "कठिनु टेऊँ समों आहे, वसीलो तो बिना नाहे",
       "गुरू दुख दर्द सभु लाहे, दया पाले ढकिजि पड़िदो"
-    ],
-    [
-      "टनीद"
     ]
   ],
   "romanLyrics": [
@@ -111,20 +99,15 @@
       "Sacha Satgur Achi Muhinjo, Daya Pale Dhakij Parido"
     ],
     [
-      "Chhade Sathi Sabhi Sani, Piyus Tunhije Sharan Manhin",
+      "Ude Sathi Sabhi Sani, Piyus Tunhije Sharan Manhin",
       "Dhakan Gurdev Tu Anhin, Daya Pale Dhakij Parido"
     ],
     [
       "Kthin Teun Samon Aahe, Vasilo To Bina Naahe",
       "Guru Dukh Dard Sab Laahe, Daya Pale Dhakij Parido"
-    ],
-    [
-      "Tanid"
     ]
   ],
-  "alternateSpellings": [
-    "Ude Sathi Sabhi Sani, Piyus Tunhije Sharan Manhin"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kanso",
     "sindhi-edition",
@@ -137,5 +120,5 @@
   "pageLabel": "243",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 243",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

@@ -10,7 +10,7 @@
   "firstLine": "सत्गुर जी वठी शरणि कयो स्वासु सजायो",
   "heading": "।। रागु भैरवी भजनु ।। 71 ।। 216 ।।",
   "tek": [
-    "सत्गुर जी वठी शरणि कयो स्वासु सजायो।",
+    "सत्गुर जी वठी शरणि कयो स्वासु सजायो",
     "पापनि में पही कीन कयो वकक््तु अजायो"
   ],
   "romanTek": [
@@ -52,7 +52,7 @@
         "तंहिं लोक ऐं परलोक अन्दरि पाणु लजायो"
       ],
       "romanLines": [
-        "Jurdev Bina Manush Kadhin Sukh Na Lahe Tho,",
+        "Gurdev Bina Manush Kadhin Sukh Na Lahe Tho,",
         "Kahe Teun Sada Bhar Thi Jagtar Mein Rahe Tho,",
         "Tahin Lok Ain Parlok Andar Paan Lajayo"
       ]
@@ -60,7 +60,7 @@
   ],
   "lyrics": [
     [
-      "सत्गुर जी वठी शरणि कयो स्वासु सजायो।",
+      "सत्गुर जी वठी शरणि कयो स्वासु सजायो",
       "पापनि में पही कीन कयो वकक््तु अजायो"
     ],
     [
@@ -95,14 +95,12 @@
       "Sab Sansa Vaham Sare Bhed Bharam Bhajayo"
     ],
     [
-      "Jurdev Bina Manush Kadhin Sukh Na Lahe Tho,",
+      "Gurdev Bina Manush Kadhin Sukh Na Lahe Tho,",
       "Kahe Teun Sada Bhar Thi Jagtar Mein Rahe Tho,",
       "Tahin Lok Ain Parlok Andar Paan Lajayo"
     ]
   ],
-  "alternateSpellings": [
-    "Gurdev Bina Manush Kadhin Sukh Na Lahe Tho,"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-bhairvi",
     "sindhi-edition",
@@ -115,5 +113,5 @@
   "pageLabel": "122",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 122",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

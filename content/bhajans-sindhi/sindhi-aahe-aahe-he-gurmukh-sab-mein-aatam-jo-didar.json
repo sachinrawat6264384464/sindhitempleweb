@@ -19,11 +19,11 @@
     {
       "verseNumber": 1,
       "lines": [
-        "बार बग़ीचा दरिख़तत बूटा थुड़ लामा पन दार।",
+        "बार बग़ीचा दरिख़तत बूटा थुड़ लामा पन दार",
         "रण रंग जे हर फूलनि में आ आतम जो हुबिकारु"
       ],
       "romanLines": [
-        "Baar Bazicha Darikhat Buta Thur Lama Pan Dar",
+        "Traa Bazicha Darikhat Buta Thur Lama Pan Dar",
         "Rag Rang Je Har Phulan Mein Aa Aatam Jo Hubikar"
       ]
     },
@@ -34,14 +34,14 @@
         "तरहिं तरहिं जे स्वादनि में आ आतम जो रसु सारु"
       ],
       "romanLines": [
-        "Maakhi Misiri Shakar Mithai Khat Ras Bhojan Char",
+        "Pakhi Misiri Shakar Mithai Khat Ras Bhojan Char",
         "Tarhin Tarah Je Svadan Mein Aa Aatam Jo Ras Sar"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "बत्यूं बिजिल्यूं सिजु चंड तारा दीपक अग्नि अपारू ।",
+        "बत्यूं बिजिल्यूं सिजु चंड तारा दीपक अग्नि अपारू",
         "भांति भांति जे जोत्युनि में आ आतम जो चिमिकारु"
       ],
       "romanLines": [
@@ -52,8 +52,8 @@
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ रंग कुदरत जा जे बेहदि बेशूमार ।",
-        "किसिम किसिम जे खेलनि में आ आतम जो इसरारू 4"
+        "कहे टेऊँ रंग कुदरत जा जे बेहदि बेशूमार",
+        "किसिम किसिम जे खेलनि में आ आतम जो इसरारू"
       ],
       "romanLines": [
         "Kahe Teun Rang Kudrat Ja Je Behad Beshumar",
@@ -66,7 +66,7 @@
       "आहे आहे हे जुरमुख सभ में आतम जो दीदारु"
     ],
     [
-      "बार बग़ीचा दरिख़तत बूटा थुड़ लामा पन दार।",
+      "बार बग़ीचा दरिख़तत बूटा थुड़ लामा पन दार",
       "रण रंग जे हर फूलनि में आ आतम जो हुबिकारु"
     ],
     [
@@ -74,12 +74,12 @@
       "तरहिं तरहिं जे स्वादनि में आ आतम जो रसु सारु"
     ],
     [
-      "बत्यूं बिजिल्यूं सिजु चंड तारा दीपक अग्नि अपारू ।",
+      "बत्यूं बिजिल्यूं सिजु चंड तारा दीपक अग्नि अपारू",
       "भांति भांति जे जोत्युनि में आ आतम जो चिमिकारु"
     ],
     [
-      "कहे टेऊँ रंग कुदरत जा जे बेहदि बेशूमार ।",
-      "किसिम किसिम जे खेलनि में आ आतम जो इसरारू 4"
+      "कहे टेऊँ रंग कुदरत जा जे बेहदि बेशूमार",
+      "किसिम किसिम जे खेलनि में आ आतम जो इसरारू"
     ]
   ],
   "romanLyrics": [
@@ -87,11 +87,11 @@
       "Aahe Aahe He Gurmukh Sab Mein Aatam Jo Didar"
     ],
     [
-      "Baar Bazicha Darikhat Buta Thur Lama Pan Dar",
+      "Traa Bazicha Darikhat Buta Thur Lama Pan Dar",
       "Rag Rang Je Har Phulan Mein Aa Aatam Jo Hubikar"
     ],
     [
-      "Maakhi Misiri Shakar Mithai Khat Ras Bhojan Char",
+      "Pakhi Misiri Shakar Mithai Khat Ras Bhojan Char",
       "Tarhin Tarah Je Svadan Mein Aa Aatam Jo Ras Sar"
     ],
     [
@@ -103,10 +103,7 @@
       "Kisim Kisim Je Khelan Mein Aa Aatam Jo Israr"
     ]
   ],
-  "alternateSpellings": [
-    "Traa Bazicha Darikhat Buta Thur Lama Pan Dar",
-    "Pakhi Misiri Shakar Mithai Khat Ras Bhojan Char"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-bhairvi",
     "sindhi-edition",
@@ -119,5 +116,5 @@
   "pageLabel": "129",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 129",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

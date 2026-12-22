@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-jagat-mein-dhan-dhan-se-jan-jan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-jagat-mein-dhan-dhan-se-jan-jan",
+  "categoryId": "sindhi-raag-tori",
+  "categoryName": "रागु तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "जणत में धनु धनु से जन जानु",
+  "romanTitle": "Jagat Mein Dhan Dhan Se Jan Jan",
+  "firstLine": "जणत में धनु धनु से जन जानु",
+  "heading": "।। रागु तोड़ी भजनु ।। 3 ।। 139 ।।",
+  "tek": [
+    "जणत में धनु धनु से जन जानु,",
+    "माया मोह मिटाए हरि सां प्रेमु रखनि प्रधानु"
+  ],
+  "romanTek": [
+    "Jagat Mein Dhan Dhan Se Jan Jan,",
+    "Maya Moh Mitaye Hari Saan Prem Rakhan Pradhan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गंगा जमुना सरस्वतीअ में कनि था जे इस्नानु",
+        "ब्रह्मचर्य खे पाले निशदिन पढ़नि वेद पुरान"
+      ],
+      "romanLines": [
+        "Jaga Jamuna Sarasvatia Mein Kan Tha Je Isnan",
+        "Brahmachary Khe Pale Nishdin Parhan Ved Puran"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "मात पिता संतनि जो कनि जे श्रद्धा सां सनमानु",
+        "मानु बड़ाई पाए जग में रहनि सदा निरमानु"
+      ],
+      "romanLines": [
+        "Mat Pita Santan Jo Kan Je Shraddha Saan Sanman",
+        "Man Barai Paaye Jag Mein Rahan Sada Nirman"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "तनु मनु धनु स्वदेश धर्म तां कनि था जे कुरिबानु",
+        "मन इद्रियुनि खे जीते निशदिन सुमरिनि श्री भणिवानु"
+      ],
+      "romanLines": [
+        "Tan Man Dhan Svadesh Dharm Taan Kan Tha Je Kuriban",
+        "Man Indriyun Khe Jite Nishdin Sumrin Shri Bhagwan"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ जे रहनि कमल जिअं पाए आतमज्ञानु",
+        "ब्रह्मानन्द जो रसु पी पी जे मस्तु रहनि मस्तान"
+      ],
+      "romanLines": [
+        "Kahe Teun Je Rahan Kamal Jiyan Paaye Atmagyan",
+        "Brahmanand Jo Ras Pi Pi Je Mast Rahan Mastan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "जणत में धनु धनु से जन जानु,",
+      "माया मोह मिटाए हरि सां प्रेमु रखनि प्रधानु"
+    ],
+    [
+      "गंगा जमुना सरस्वतीअ में कनि था जे इस्नानु",
+      "ब्रह्मचर्य खे पाले निशदिन पढ़नि वेद पुरान"
+    ],
+    [
+      "मात पिता संतनि जो कनि जे श्रद्धा सां सनमानु",
+      "मानु बड़ाई पाए जग में रहनि सदा निरमानु"
+    ],
+    [
+      "तनु मनु धनु स्वदेश धर्म तां कनि था जे कुरिबानु",
+      "मन इद्रियुनि खे जीते निशदिन सुमरिनि श्री भणिवानु"
+    ],
+    [
+      "कहे टेऊँ जे रहनि कमल जिअं पाए आतमज्ञानु",
+      "ब्रह्मानन्द जो रसु पी पी जे मस्तु रहनि मस्तान"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Jagat Mein Dhan Dhan Se Jan Jan,",
+      "Maya Moh Mitaye Hari Saan Prem Rakhan Pradhan"
+    ],
+    [
+      "Jaga Jamuna Sarasvatia Mein Kan Tha Je Isnan",
+      "Brahmachary Khe Pale Nishdin Parhan Ved Puran"
+    ],
+    [
+      "Mat Pita Santan Jo Kan Je Shraddha Saan Sanman",
+      "Man Barai Paaye Jag Mein Rahan Sada Nirman"
+    ],
+    [
+      "Tan Man Dhan Svadesh Dharm Taan Kan Tha Je Kuriban",
+      "Man Indriyun Khe Jite Nishdin Sumrin Shri Bhagwan"
+    ],
+    [
+      "Kahe Teun Je Rahan Kamal Jiyan Paaye Atmagyan",
+      "Brahmanand Jo Ras Pi Pi Je Mast Rahan Mastan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tori",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 139,
+  "bhajanNumber": 139,
+  "pageNumber": 76,
+  "pageLabel": "76",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 76",
+  "updatedAt": "2026-12-22"
+}

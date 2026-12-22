@@ -10,7 +10,7 @@
   "firstLine": "जेको जनु भणिवत जी भय करे",
   "heading": "।। रागु तिलंगु भजनु ।। 27 ।। 308 ।।",
   "tek": [
-    "जेको जनु भणिवत जी भय करे ।",
+    "जेको जनु भणिवत जी भय करे",
     "भवसागर खां बेड़ो तंहिंजो पल में पारि तरे"
   ],
   "romanTek": [
@@ -21,7 +21,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "भगणिवत भय जो मन में धारे, सो जनु जग में सुख सां घारे।",
+        "भगणिवत भय जो मन में धारे, सो जनु जग में सुख सां घारे",
         "कंहिंखां कीन दरे"
       ],
       "romanLines": [
@@ -32,7 +32,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "भय वारो नरू अभय रहे थो, भय बिनु नरू सभु सूर सहे थो।",
+        "भय वारो नरू अभय रहे थो, भय बिनु नरू सभु सूर सहे थो",
         "हर हर जन्मे मरे"
       ],
       "romanLines": [
@@ -43,44 +43,45 @@
     {
       "verseNumber": 3,
       "lines": [
-        "भय वारो नरू खता न खाए, भय बिनु केई पाप कमाए ।",
+        "भय वारो नरू खता न खाए, भय बिनु केई पाप कमाए",
         "लेखो जम जो भरे"
       ],
       "romanLines": [
-        "Bhay Varo Nar Khata Na Khae, Bhay Bin Kei Paap Kamae"
+        "Bhay Varo Nar Khata Na Khae, Bhay Bin Kei Paap Kamae",
+        "Lekho Jam Jo Bhare"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ रखु भयता मन में, हाज़ुरु जाणी हरि घर बन में ।",
+        "कहे टेऊँ रखु भयता मन में, हाज़ुरु जाणी हरि घर बन में",
         "भय खां थीउ ना परे"
       ],
       "romanLines": [
-        "Kahe Teun Rakhu Bhaytaa Man Men, Haazuru Jaani Hari Ghar Ban Men.",
-        "Bhay Khaan Thiu Naa Pare"
+        "Kahe Teun Rakh Bhayta Man Mein, Hajur Jaani Hari Ghar Ban Mein",
+        "Bhay Khaan Thiu Na Pare"
       ]
     }
   ],
   "lyrics": [
     [
-      "जेको जनु भणिवत जी भय करे ।",
+      "जेको जनु भणिवत जी भय करे",
       "भवसागर खां बेड़ो तंहिंजो पल में पारि तरे"
     ],
     [
-      "भगणिवत भय जो मन में धारे, सो जनु जग में सुख सां घारे।",
+      "भगणिवत भय जो मन में धारे, सो जनु जग में सुख सां घारे",
       "कंहिंखां कीन दरे"
     ],
     [
-      "भय वारो नरू अभय रहे थो, भय बिनु नरू सभु सूर सहे थो।",
+      "भय वारो नरू अभय रहे थो, भय बिनु नरू सभु सूर सहे थो",
       "हर हर जन्मे मरे"
     ],
     [
-      "भय वारो नरू खता न खाए, भय बिनु केई पाप कमाए ।",
+      "भय वारो नरू खता न खाए, भय बिनु केई पाप कमाए",
       "लेखो जम जो भरे"
     ],
     [
-      "कहे टेऊँ रखु भयता मन में, हाज़ुरु जाणी हरि घर बन में ।",
+      "कहे टेऊँ रखु भयता मन में, हाज़ुरु जाणी हरि घर बन में",
       "भय खां थीउ ना परे"
     ]
   ],
@@ -98,11 +99,12 @@
       "Har Har Janme Mare"
     ],
     [
-      "Bhay Varo Nar Khata Na Khae, Bhay Bin Kei Paap Kamae"
+      "Bhay Varo Nar Khata Na Khae, Bhay Bin Kei Paap Kamae",
+      "Lekho Jam Jo Bhare"
     ],
     [
-      "Kahe Teun Rakhu Bhaytaa Man Men, Haazuru Jaani Hari Ghar Ban Men.",
-      "Bhay Khaan Thiu Naa Pare"
+      "Kahe Teun Rakh Bhayta Man Mein, Hajur Jaani Hari Ghar Ban Mein",
+      "Bhay Khaan Thiu Na Pare"
     ]
   ],
   "alternateSpellings": [],
@@ -118,5 +120,5 @@
   "pageLabel": "174",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 174",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

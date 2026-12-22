@@ -10,7 +10,7 @@
   "firstLine": "साझुरि जाणी करे सुजाणी छदि तूं निंड निभाणी",
   "heading": "।। रागु आसा भजनु ।। 51 ।। 83 ।।",
   "tek": [
-    "साझुरि जाणी करे सुजाणी छदि तूं निंड निभाणी।",
+    "साझुरि जाणी करे सुजाणी छदि तूं निंड निभाणी",
     "मानुषु जनमु सफ़लु करि पैहिंजो रामु जपे वदभायी"
   ],
   "romanTek": [
@@ -21,8 +21,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "ससुईअ निंड में पुन्हलु विञ्मायो, विरिह विछोड़े जीउ जलायो।",
-        "करे हुश्यारी तुरितु तियारी, तालिब थीउ त्याजी ॥"
+        "ससुईअ निंड में पुन्हलु विञ्मायो, विरिह विछोड़े जीउ जलायो",
+        "करे हुश्यारी तुरितु तियारी, तालिब थीउ त्याजी"
       ],
       "romanLines": [
         "Sasuia Nid Mein Punhal Vinjaayo, Virih Vichhore Jiu Jalayo",
@@ -32,18 +32,18 @@
     {
       "verseNumber": 2,
       "lines": [
-        "ऱफ़िलत केई राफ़्ति कयड़ा, दुनियां दरियाह में वही से वयड़ा।",
+        "ऱफ़िलत केई राफ़्ति कयड़ा, दुनियां दरियाह में वही से वयड़ा",
         "जोता खाई उमिरि अजाई, करि ना जीव अभाजी"
       ],
       "romanLines": [
-        "Filat Kei Gaphil Kayra, Duniya Dariyah Mein Vahi Se Vayra",
+        "Ghaflat Kei Gaphil Kayra, Duniya Dariyah Mein Vahi Se Vayra",
         "Gota Khai Umir Ajai, Kar Na Jiv Abhagi"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "अविद्या निंड कई छदिया निहोड़े, कहे टेऊँ जग बूँधन जोड़े।",
+        "अविद्या निंड कई छदिया निहोड़े, कहे टेऊँ जग बूँधन जोड़े",
         "निंड फिटाए मोह मिटाए, वीरू बणिजि वैराणी"
       ],
       "romanLines": [
@@ -54,19 +54,19 @@
   ],
   "lyrics": [
     [
-      "साझुरि जाणी करे सुजाणी छदि तूं निंड निभाणी।",
+      "साझुरि जाणी करे सुजाणी छदि तूं निंड निभाणी",
       "मानुषु जनमु सफ़लु करि पैहिंजो रामु जपे वदभायी"
     ],
     [
-      "ससुईअ निंड में पुन्हलु विञ्मायो, विरिह विछोड़े जीउ जलायो।",
-      "करे हुश्यारी तुरितु तियारी, तालिब थीउ त्याजी ॥"
+      "ससुईअ निंड में पुन्हलु विञ्मायो, विरिह विछोड़े जीउ जलायो",
+      "करे हुश्यारी तुरितु तियारी, तालिब थीउ त्याजी"
     ],
     [
-      "ऱफ़िलत केई राफ़्ति कयड़ा, दुनियां दरियाह में वही से वयड़ा।",
+      "ऱफ़िलत केई राफ़्ति कयड़ा, दुनियां दरियाह में वही से वयड़ा",
       "जोता खाई उमिरि अजाई, करि ना जीव अभाजी"
     ],
     [
-      "अविद्या निंड कई छदिया निहोड़े, कहे टेऊँ जग बूँधन जोड़े।",
+      "अविद्या निंड कई छदिया निहोड़े, कहे टेऊँ जग बूँधन जोड़े",
       "निंड फिटाए मोह मिटाए, वीरू बणिजि वैराणी"
     ]
   ],
@@ -80,7 +80,7 @@
       "Kare Hushyari Turit Tiyari, Talib Thiu Tyagi"
     ],
     [
-      "Filat Kei Gaphil Kayra, Duniya Dariyah Mein Vahi Se Vayra",
+      "Ghaflat Kei Gaphil Kayra, Duniya Dariyah Mein Vahi Se Vayra",
       "Gota Khai Umir Ajai, Kar Na Jiv Abhagi"
     ],
     [
@@ -88,9 +88,7 @@
       "Nind Phitae Moh Mitaye, Vir Banij Vairagi"
     ]
   ],
-  "alternateSpellings": [
-    "Ghaflat Kei Gaphil Kayra, Duniya Dariyah Mein Vahi Se Vayra"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-aasaa",
     "sindhi-edition",
@@ -103,5 +101,5 @@
   "pageLabel": "46",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 46",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

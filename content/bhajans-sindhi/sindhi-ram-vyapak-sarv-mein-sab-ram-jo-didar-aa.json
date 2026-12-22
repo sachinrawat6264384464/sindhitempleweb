@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-ram-vyapak-sarv-mein-sab-ram-jo-didar-aa",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ram-vyapak-sarv-mein-sab-ram-jo-didar-aa",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "रामु व्यापकु सर्व में सभु राम जो दीदारू आ",
+  "romanTitle": "Ram Vyapak Sarv Mein Sab Ram Jo Didar Aa",
+  "firstLine": "रामु व्यापकु सर्व में सभु राम जो दीदारू आ",
+  "heading": "।। रागु भैरवी भजनु ।। 30 ।। 175 ।।",
+  "tek": [
+    "रामु व्यापकु सर्व में सभु राम जो दीदारू आ",
+    "रामु सभ रंग में रम्यो सभु राम जो जिन्सारु आ"
+  ],
+  "romanTek": [
+    "Ram Vyapak Sarv Mein Sab Ram Jo Didar Aa",
+    "Ram Sab Rang Mein Ramyo Sab Ram Jo Jinsar Aa"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रामु सूरिजु अग्नि तारा रामु चन्द्र चारु आ",
+        "राम जी आ जोति सभमें राम जो चिमिकारु आ"
+      ],
+      "romanLines": [
+        "Ram Surij Agn Tara Ram Chandr Char Aa",
+        "Ram Ji Aa Jot Sabhmen Ram Jo Chimikar Aa"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "रामु राजा रामु प्रजा रामु पालनहारु आ",
+        "रामु मंगतो थी मंगे थो रामु ही दातारु आ"
+      ],
+      "romanLines": [
+        "Ram Raja Ram Praja Ram Palnahar Aa",
+        "Ram Mangato Thi Mange Tho Ram Hi Dataru Aa"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "रामु अन्दरि रामु बाहरि रामु ही चौधारि आ",
+        "रामु जल में रामु थल में राम जो विस्तारु आ"
+      ],
+      "romanLines": [
+        "Ram Andar Ram Bahar Ram Hi Chaudhar Aa",
+        "Ram Jal Mein Ram Thal Mein Ram Jo Vistaru Aa"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ सजुनु निर्गुनु रामु ही निर्धारू आ",
+        "रामु ही सभु रांदि आहे रामु खेलणहारू आ"
+      ],
+      "romanLines": [
+        "Kahe Teun Sagun Nirgun Ram Hi Nirdhar Aa",
+        "Ram Hi Sab Rand Aahe Ram Khelnahar Aa"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "रामु व्यापकु सर्व में सभु राम जो दीदारू आ",
+      "रामु सभ रंग में रम्यो सभु राम जो जिन्सारु आ"
+    ],
+    [
+      "रामु सूरिजु अग्नि तारा रामु चन्द्र चारु आ",
+      "राम जी आ जोति सभमें राम जो चिमिकारु आ"
+    ],
+    [
+      "रामु राजा रामु प्रजा रामु पालनहारु आ",
+      "रामु मंगतो थी मंगे थो रामु ही दातारु आ"
+    ],
+    [
+      "रामु अन्दरि रामु बाहरि रामु ही चौधारि आ",
+      "रामु जल में रामु थल में राम जो विस्तारु आ"
+    ],
+    [
+      "कहे टेऊँ सजुनु निर्गुनु रामु ही निर्धारू आ",
+      "रामु ही सभु रांदि आहे रामु खेलणहारू आ"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ram Vyapak Sarv Mein Sab Ram Jo Didar Aa",
+      "Ram Sab Rang Mein Ramyo Sab Ram Jo Jinsar Aa"
+    ],
+    [
+      "Ram Surij Agn Tara Ram Chandr Char Aa",
+      "Ram Ji Aa Jot Sabhmen Ram Jo Chimikar Aa"
+    ],
+    [
+      "Ram Raja Ram Praja Ram Palnahar Aa",
+      "Ram Mangato Thi Mange Tho Ram Hi Dataru Aa"
+    ],
+    [
+      "Ram Andar Ram Bahar Ram Hi Chaudhar Aa",
+      "Ram Jal Mein Ram Thal Mein Ram Jo Vistaru Aa"
+    ],
+    [
+      "Kahe Teun Sagun Nirgun Ram Hi Nirdhar Aa",
+      "Ram Hi Sab Rand Aahe Ram Khelnahar Aa"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 30,
+  "overallOrder": 175,
+  "bhajanNumber": 175,
+  "pageNumber": 96,
+  "pageLabel": "96",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 96",
+  "updatedAt": "2026-12-22"
+}

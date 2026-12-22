@@ -19,10 +19,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "पंजई इन्द्रियूं वस में करि तूं, अनहद धुनि में वृती धरि तूं।",
-        "सत्गुर जो सति शब्दु सुमरि तूं, मौज उन्हीअ में मस्तु रही॥",
-        "साज़ु वजाए सुरिति लगाए, बिरह अज्नि में जिसिमु जलाए।",
-        "हृदे अंदरि जोति जाए, पंहिंजो दिसु तूं पाणु पही"
+        "पंजई इन्द्रियूं वस में करि तूं, अनहद धुनि में वृती धरि तूं",
+        "सत्गुर जो सति शब्दु सुमरि तूं, मौज उन्हीअ में मस्तु रही"
       ],
       "romanLines": [
         "Panjai Indriyun Vas Mein Kar Tu, Anhad Dhun Mein Vriti Dhar Tu",
@@ -32,12 +30,23 @@
     {
       "verseNumber": 2,
       "lines": [
-        "आतमु लालु अमोलकु आहे, कहे टेऊँ तँहिं कीमत नाहे।",
+        "साज़ु वजाए सुरिति लगाए, बिरह अज्नि में जिसिमु जलाए",
+        "हृदे अंदरि जोति जाए, पंहिंजो दिसु तूं पाणु पही"
+      ],
+      "romanLines": [
+        "Saz Vajae Surti Lagae, Birah Agn Mein Jisim Jalae",
+        "Hride Andar Jot Jagae, Pahinjo Dis Tu Paan Pahi"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "आतमु लालु अमोलकु आहे, कहे टेऊँ तँहिं कीमत नाहे",
         "भाग भरियो को तँहिखे पाए, समुझ जुरुनि जी करे सही"
       ],
       "romanLines": [
-        "Aatmu Vajae Surti Lagae, Birah Agn Mein Jisim Jalae",
-        "Hride Andar Jot Jagae, Pahinjo Dis Tu Paan Pahi"
+        "Aatam Lal Amolak Aahe, Kahe Teun Tanhin Kimat Naahe",
+        "Bhag Bhariyo Ko Tanhikhe Paaye, Samujh Gurun Ji Kare Sahi"
       ]
     }
   ],
@@ -46,13 +55,15 @@
       "सुमरनु करि प्रभाति भई, वढ़ हीरा माणिक लाल लही"
     ],
     [
-      "पंजई इन्द्रियूं वस में करि तूं, अनहद धुनि में वृती धरि तूं।",
-      "सत्गुर जो सति शब्दु सुमरि तूं, मौज उन्हीअ में मस्तु रही॥",
-      "साज़ु वजाए सुरिति लगाए, बिरह अज्नि में जिसिमु जलाए।",
+      "पंजई इन्द्रियूं वस में करि तूं, अनहद धुनि में वृती धरि तूं",
+      "सत्गुर जो सति शब्दु सुमरि तूं, मौज उन्हीअ में मस्तु रही"
+    ],
+    [
+      "साज़ु वजाए सुरिति लगाए, बिरह अज्नि में जिसिमु जलाए",
       "हृदे अंदरि जोति जाए, पंहिंजो दिसु तूं पाणु पही"
     ],
     [
-      "आतमु लालु अमोलकु आहे, कहे टेऊँ तँहिं कीमत नाहे।",
+      "आतमु लालु अमोलकु आहे, कहे टेऊँ तँहिं कीमत नाहे",
       "भाग भरियो को तँहिखे पाए, समुझ जुरुनि जी करे सही"
     ]
   ],
@@ -65,15 +76,15 @@
       "Satgur Jo Sat Shabd Sumar Tu, Mauj Unhia Mein Mast Rahi"
     ],
     [
-      "Aatmu Vajae Surti Lagae, Birah Agn Mein Jisim Jalae",
+      "Saz Vajae Surti Lagae, Birah Agn Mein Jisim Jalae",
       "Hride Andar Jot Jagae, Pahinjo Dis Tu Paan Pahi"
+    ],
+    [
+      "Aatam Lal Amolak Aahe, Kahe Teun Tanhin Kimat Naahe",
+      "Bhag Bhariyo Ko Tanhikhe Paaye, Samujh Gurun Ji Kare Sahi"
     ]
   ],
-  "alternateSpellings": [
-    "Saz Vajae Surti Lagae, Birah Agn Mein Jisim Jalae",
-    "Aatam Lal Amolak Aahe, Kahe Teun Tanhin Kimat Naahe",
-    "Bhag Bhariyo Ko Tanhikhe Paaye, Samujh Gurun Ji Kare Sahi"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-prabhaati",
     "sindhi-edition",
@@ -86,5 +97,5 @@
   "pageLabel": "14",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 14",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

@@ -10,11 +10,7 @@
   "firstLine": "जिति किथि तूं भरिवानु आहीं,तो बिनु काई जाइ न खाली ॥टेका",
   "heading": "।। रागु जोगु भजनु ।। 30 ।। 635 ।।",
   "tek": [
-    "जिति किथि तूं भरिवानु आहीं,तो बिनु काई जाइ न खाली ॥टेका।",
-    "बलवारनि में तूं बलु आडीं, छलवारनि में तूं छलु आहीं ।",
-    "मानिनि में तूं मानु आहीं, चालिनि में शुभ तुंहिंजी चाली ॥",
-    "रसवारनि में रसु आहिं तूंहीं, जसवारनि में जसु आईि तूंहीं ।",
-    "प्राणिनि में तूं प्रानु आहीं, खुश्युनि में आ तुंहिंजी खुशाली"
+    "जिति किथि तूं भरिवानु आहीं,तो बिनु काई जाइ न खाली ॥टेका"
   ],
   "romanTek": [
     "Jit Kith Tu Bhagwan Ahinto Bin Kai Jai Na Khali"
@@ -23,40 +19,66 @@
     {
       "verseNumber": 1,
       "lines": [
-        "गुनवारनि में आहीं गुनु तूं, पुनवारनि में आहीं पुनु तूं ।",
-        "ज्ञानिनि में तूं ज्ञानु आहीं, लालनि में आ तुंहिंजी लाली"
+        "बलवारनि में तूं बलु आडीं, छलवारनि में तूं छलु आहीं",
+        "मानिनि में तूं मानु आहीं, चालिनि में शुभ तुंहिंजी चाली"
       ],
       "romanLines": [
-        "Gunvaarni Mein Tu Bal Aahin, Chhalvaran Mein Tu Chhal Aahin",
+        "Balvaran Mein Tu Bal Aahin, Chhalvaran Mein Tu Chhal Aahin",
         "Manin Mein Tu Man Aahin, Chalin Mein Shubh Tuhinji Chali"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "नाम रूप मय सभ जग अन्दरि, कहे टेऊँ तूं आहीं ईश्वर ।",
+        "रसवारनि में रसु आहिं तूंहीं, जसवारनि में जसु आईि तूंहीं",
+        "प्राणिनि में तूं प्रानु आहीं, खुश्युनि में आ तुंहिंजी खुशाली"
+      ],
+      "romanLines": [
+        "Rasvaran Mein Ras Aahi Tunhin, Jasvaran Mein Jas Aahi Tunhin",
+        "Pranin Mein Tu Pran Aahin, Khushyun Mein Aa Tunhiji Khushali"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "गुनवारनि में आहीं गुनु तूं, पुनवारनि में आहीं पुनु तूं",
+        "ज्ञानिनि में तूं ज्ञानु आहीं, लालनि में आ तुंहिंजी लाली"
+      ],
+      "romanLines": [
+        "Gunvaran Mein Aahin Gun Tu, Punvaran Mein Aahin Pun Tu",
+        "Gyanin Mein Tu Gyaan Aahin, Lalan Mein Aa Tunhiji Lali"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "नाम रूप मय सभ जग अन्दरि, कहे टेऊँ तूं आहीं ईश्वर",
         "विवेकनि में विज्ञानु आहीं,ज्योतिनि में आ तुंहिंजी उजाली"
       ],
       "romanLines": [
-        "Naam Mein Ras Aahi Tunhin, Jasvaran Mein Jas Aahi Tunhin",
-        "Pranin Mein Tu Pran Aahin, Khushyun Mein Aa Tunhiji Khushali"
+        "Naam Roop May Sab Jag Andar, Kahe Teun Tu Aahin Ishwar",
+        "Vivekan Mein Vigyan Aahin Jyotin Mein Aa Tunhiji Ujali"
       ]
     }
   ],
   "lyrics": [
     [
-      "जिति किथि तूं भरिवानु आहीं,तो बिनु काई जाइ न खाली ॥टेका।",
-      "बलवारनि में तूं बलु आडीं, छलवारनि में तूं छलु आहीं ।",
-      "मानिनि में तूं मानु आहीं, चालिनि में शुभ तुंहिंजी चाली ॥",
-      "रसवारनि में रसु आहिं तूंहीं, जसवारनि में जसु आईि तूंहीं ।",
+      "जिति किथि तूं भरिवानु आहीं,तो बिनु काई जाइ न खाली ॥टेका"
+    ],
+    [
+      "बलवारनि में तूं बलु आडीं, छलवारनि में तूं छलु आहीं",
+      "मानिनि में तूं मानु आहीं, चालिनि में शुभ तुंहिंजी चाली"
+    ],
+    [
+      "रसवारनि में रसु आहिं तूंहीं, जसवारनि में जसु आईि तूंहीं",
       "प्राणिनि में तूं प्रानु आहीं, खुश्युनि में आ तुंहिंजी खुशाली"
     ],
     [
-      "गुनवारनि में आहीं गुनु तूं, पुनवारनि में आहीं पुनु तूं ।",
+      "गुनवारनि में आहीं गुनु तूं, पुनवारनि में आहीं पुनु तूं",
       "ज्ञानिनि में तूं ज्ञानु आहीं, लालनि में आ तुंहिंजी लाली"
     ],
     [
-      "नाम रूप मय सभ जग अन्दरि, कहे टेऊँ तूं आहीं ईश्वर ।",
+      "नाम रूप मय सभ जग अन्दरि, कहे टेऊँ तूं आहीं ईश्वर",
       "विवेकनि में विज्ञानु आहीं,ज्योतिनि में आ तुंहिंजी उजाली"
     ]
   ],
@@ -65,22 +87,23 @@
       "Jit Kith Tu Bhagwan Ahinto Bin Kai Jai Na Khali"
     ],
     [
-      "Gunvaarni Mein Tu Bal Aahin, Chhalvaran Mein Tu Chhal Aahin",
+      "Balvaran Mein Tu Bal Aahin, Chhalvaran Mein Tu Chhal Aahin",
       "Manin Mein Tu Man Aahin, Chalin Mein Shubh Tuhinji Chali"
     ],
     [
-      "Naam Mein Ras Aahi Tunhin, Jasvaran Mein Jas Aahi Tunhin",
+      "Rasvaran Mein Ras Aahi Tunhin, Jasvaran Mein Jas Aahi Tunhin",
       "Pranin Mein Tu Pran Aahin, Khushyun Mein Aa Tunhiji Khushali"
+    ],
+    [
+      "Gunvaran Mein Aahin Gun Tu, Punvaran Mein Aahin Pun Tu",
+      "Gyanin Mein Tu Gyaan Aahin, Lalan Mein Aa Tunhiji Lali"
+    ],
+    [
+      "Naam Roop May Sab Jag Andar, Kahe Teun Tu Aahin Ishwar",
+      "Vivekan Mein Vigyan Aahin Jyotin Mein Aa Tunhiji Ujali"
     ]
   ],
-  "alternateSpellings": [
-    "Balvaran Mein Tu Bal Aahin, Chhalvaran Mein Tu Chhal Aahin",
-    "Rasvaran Mein Ras Aahi Tunhin, Jasvaran Mein Jas Aahi Tunhin",
-    "Gunvaran Mein Aahin Gun Tu, Punvaran Mein Aahin Pun Tu",
-    "Gyanin Mein Tu Gyaan Aahin, Lalan Mein Aa Tunhiji Lali",
-    "Naam Roop May Sab Jag Andar, Kahe Teun Tu Aahin Ishwar",
-    "Vivekan Mein Vigyan Aahin Jyotin Mein Aa Tunhiji Ujali"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-jog",
     "sindhi-edition",
@@ -93,5 +116,5 @@
   "pageLabel": "352",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 352",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

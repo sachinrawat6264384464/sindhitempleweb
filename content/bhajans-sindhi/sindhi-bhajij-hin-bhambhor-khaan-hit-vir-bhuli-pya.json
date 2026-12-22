@@ -5,13 +5,13 @@
   "categoryId": "sindhi-raag-bhairvi",
   "categoryName": "रागु भैरवी",
   "romanCategoryName": "Raag Bhairvi",
-  "title": "बदि नियत बन्दा, कनि सन्त निन्दा",
+  "title": "भजिजि हिन भंभोर खां हिति वीर भुली प्या",
   "romanTitle": "Bhajij Hin Bhambhor Khaan Hit Vir Bhuli Pya",
-  "firstLine": "बदि नियत बन्दा, कनि सन्त निन्दा",
+  "firstLine": "भजिजि हिन भंभोर खां हिति वीर भुली प्या",
   "heading": "।। रागु भैरवी भजनु ।। 10 ।। 155 ।।",
   "tek": [
-    "बदि नियत बन्दा, कनि सन्त निन्दा ।",
-    "से जनम जनम जा दुख सहंदा"
+    "भजिजि हिन भंभोर खां हिति वीर भुली प्या",
+    "दाइणि हिन देह अन्दरि केई ग़रकु कया"
   ],
   "romanTek": [
     "Bhajij Hin Bhambhor Khaan Hit Vir Bhuli Pya",
@@ -21,9 +21,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "चवनि सभिनि खे पाखंडी आहिनि, पाण जहिड़ो ना कहिंखे भांइनि।",
-        "साधनि सां था शोरु मचाइनि,",
-        "छितनि कुतनि जिअं पिया लड़ंदा ॥"
+        "कलू काल करे हाणि बुरा हाल थ्या",
+        "मर्मु वियो शर्मु वियो करम धरम व्या"
       ],
       "romanLines": [
         "Kalu Kaal Kare Han Bura Hal Thya",
@@ -33,92 +32,57 @@
     {
       "verseNumber": 2,
       "lines": [
-        "ज्ञान जुणनि खे मूंढ न जाणनि, सच ऐं कूड़ खे कीन सुनाणनि।",
-        "पहिंजे पाण खे से न पछाणनि,",
-        "अन्दर अरख्युनि खां आहिनि अंधा"
+        "मांसु खाइनि सुरा पियनि कान कनि दया",
+        "पाप ठरियूं कीन छदिनि घुमनि था गया"
       ],
       "romanLines": [
-        "Gyaan Khain Sura Piyan Kan Kan Daya",
+        "Mans Khain Sura Piyan Kan Kan Daya",
         "Paap Thagiyun Kin Chhadin Ghuman Tha Gaya"
       ]
     },
     {
       "verseNumber": 3,
       "lines": [
-        "मेंहिं खुदि कारी आहे सारी, चवे गांड खे हलु पुछ कारी।",
-        "निन््दक नर तिअं आहिनि अनारी,",
-        "भूण्डनि जिअं अवणुण खणंदा"
+        "कथा सुणनि पाठ पढ़नि रहति नां रहिया",
+        "कूड़ कपटु तरिक गिला करनि बेहया"
       ],
       "romanLines": [
-        "Menhin Sunan Path Parhan Rahat Naan Rahiya",
+        "Katha Sunan Path Parhan Rahat Naan Rahiya",
         "Kur Kapat Tarik Gila Karan Behya"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "संतनि खे दिसी कीन सहनि था, चडनि कमनि में विघ्न विझनि था।",
-        "दैतनि वांगे चालि चलनि था,ईईर्षा साड़े से सड़दा"
+        "कहे टेऊँ लोक टेई विषय मंझि वहिया",
+        "सेई बचिया जिनिते कई गुरनि आ मया"
       ],
       "romanLines": [
-        "Santni Teun Lok Tei Vishay Manjh Vahiya",
+        "Kahe Teun Lok Tei Vishay Manjh Vahiya",
         "Sei Bachiya Jinite Kai Guran Aa Maya"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "कहे टेऊँ से वाद विवादी, आहिनि असुली वदा विखादी।",
-        "जिते वञननि उति करनि उपाधी,",
-        "ज़ाति कुठम्ब में वेरु विझंदा"
-      ],
-      "romanLines": [
-        "Kahe Teun Se Vaad Vivaadi, Aahini Asuli Vadaa Vikhaadi.",
-        "Jite Vanynani Uti Karni Upaadhi,",
-        "Zaati Kuthamb Men Veru Vijhandaa"
-      ]
-    },
-    {
-      "verseNumber": 6,
-      "lines": [
-        "डी"
-      ],
-      "romanLines": [
-        "Di"
       ]
     }
   ],
   "lyrics": [
     [
-      "बदि नियत बन्दा, कनि सन्त निन्दा ।",
-      "से जनम जनम जा दुख सहंदा"
+      "भजिजि हिन भंभोर खां हिति वीर भुली प्या",
+      "दाइणि हिन देह अन्दरि केई ग़रकु कया"
     ],
     [
-      "चवनि सभिनि खे पाखंडी आहिनि, पाण जहिड़ो ना कहिंखे भांइनि।",
-      "साधनि सां था शोरु मचाइनि,",
-      "छितनि कुतनि जिअं पिया लड़ंदा ॥"
+      "कलू काल करे हाणि बुरा हाल थ्या",
+      "मर्मु वियो शर्मु वियो करम धरम व्या"
     ],
     [
-      "ज्ञान जुणनि खे मूंढ न जाणनि, सच ऐं कूड़ खे कीन सुनाणनि।",
-      "पहिंजे पाण खे से न पछाणनि,",
-      "अन्दर अरख्युनि खां आहिनि अंधा"
+      "मांसु खाइनि सुरा पियनि कान कनि दया",
+      "पाप ठरियूं कीन छदिनि घुमनि था गया"
     ],
     [
-      "मेंहिं खुदि कारी आहे सारी, चवे गांड खे हलु पुछ कारी।",
-      "निन््दक नर तिअं आहिनि अनारी,",
-      "भूण्डनि जिअं अवणुण खणंदा"
+      "कथा सुणनि पाठ पढ़नि रहति नां रहिया",
+      "कूड़ कपटु तरिक गिला करनि बेहया"
     ],
     [
-      "संतनि खे दिसी कीन सहनि था, चडनि कमनि में विघ्न विझनि था।",
-      "दैतनि वांगे चालि चलनि था,ईईर्षा साड़े से सड़दा"
-    ],
-    [
-      "कहे टेऊँ से वाद विवादी, आहिनि असुली वदा विखादी।",
-      "जिते वञननि उति करनि उपाधी,",
-      "ज़ाति कुठम्ब में वेरु विझंदा"
-    ],
-    [
-      "डी"
+      "कहे टेऊँ लोक टेई विषय मंझि वहिया",
+      "सेई बचिया जिनिते कई गुरनि आ मया"
     ]
   ],
   "romanLyrics": [
@@ -131,31 +95,19 @@
       "Marm Viyo Sharm Viyo Karam Dharam Vya"
     ],
     [
-      "Gyaan Khain Sura Piyan Kan Kan Daya",
+      "Mans Khain Sura Piyan Kan Kan Daya",
       "Paap Thagiyun Kin Chhadin Ghuman Tha Gaya"
     ],
     [
-      "Menhin Sunan Path Parhan Rahat Naan Rahiya",
+      "Katha Sunan Path Parhan Rahat Naan Rahiya",
       "Kur Kapat Tarik Gila Karan Behya"
     ],
     [
-      "Santni Teun Lok Tei Vishay Manjh Vahiya",
+      "Kahe Teun Lok Tei Vishay Manjh Vahiya",
       "Sei Bachiya Jinite Kai Guran Aa Maya"
-    ],
-    [
-      "Kahe Teun Se Vaad Vivaadi, Aahini Asuli Vadaa Vikhaadi.",
-      "Jite Vanynani Uti Karni Upaadhi,",
-      "Zaati Kuthamb Men Veru Vijhandaa"
-    ],
-    [
-      "Di"
     ]
   ],
-  "alternateSpellings": [
-    "Mans Khain Sura Piyan Kan Kan Daya",
-    "Katha Sunan Path Parhan Rahat Naan Rahiya",
-    "Kahe Teun Lok Tei Vishay Manjh Vahiya"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-bhairvi",
     "sindhi-edition",
@@ -168,5 +120,5 @@
   "pageLabel": "86",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 86",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

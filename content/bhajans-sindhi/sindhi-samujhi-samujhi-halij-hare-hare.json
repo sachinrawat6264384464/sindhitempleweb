@@ -61,15 +61,6 @@
         "Kahe Teun Satgur Je Agiyan,",
         "Sir Dei Matan Kandh Kadhaen"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "जन"
-      ],
-      "romanLines": [
-        "Jan"
-      ]
     }
   ],
   "lyrics": [
@@ -92,9 +83,6 @@
     [
       "कहे टेऊँ सत्गुर जे अणियां,",
       "सिर देई मतां कंधु कढाएं"
-    ],
-    [
-      "जन"
     ]
   ],
   "romanLyrics": [
@@ -117,9 +105,6 @@
     [
       "Kahe Teun Satgur Je Agiyan,",
       "Sir Dei Matan Kandh Kadhaen"
-    ],
-    [
-      "Jan"
     ]
   ],
   "alternateSpellings": [],
@@ -135,5 +120,5 @@
   "pageLabel": "201",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 201",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

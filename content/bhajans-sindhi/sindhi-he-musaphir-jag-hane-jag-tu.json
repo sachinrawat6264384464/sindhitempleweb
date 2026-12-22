@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-he-musaphir-jag-hane-jag-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-he-musaphir-jag-hane-jag-tu",
+  "categoryId": "sindhi-raag-tori",
+  "categoryName": "रागु तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "हे मुसाफ़िर जारु हाणे जागु तूं",
+  "romanTitle": "He Musaphir Jag Hane Jag Tu",
+  "firstLine": "हे मुसाफ़िर जारु हाणे जागु तूं",
+  "heading": "।। रागु तोड़ी भजनु ।। 6 ।। 142 ।।",
+  "tek": [
+    "हे मुसाफ़िर जारु हाणे जागु तूं",
+    "जाणु दुनिया में न पंहिंजो मारु तूं"
+  ],
+  "romanTek": [
+    "He Musaphir Jag Hane Jag Tu",
+    "Jan Duniya Mein Na Panhatijo Mag Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "राति सारी तो गुज़ारी निंड में,",
+        "छदे ऱाफ़िलत हरि भजन में लागु तूं"
+      ],
+      "romanLines": [
+        "Rat Sari To Guzari Nind Mein,",
+        "Chhade Ghaflat Hari Bhajan Mein Lag Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जगत जे जिनिसार में नां रहु भुली,",
+        "जूठ जाणी करि तंहींजो त्यारु तूं"
+      ],
+      "romanLines": [
+        "Jagat Je Jinisar Mein Naan Rah Bhuli,",
+        "Juth Jaani Kar Tanhinjo Tyag Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "वाटवाइ्ू वाट ते ना वेह्ठु तूं,",
+        "काम आदी ठगनि खां उथु भारु तूं"
+      ],
+      "romanLines": [
+        "Vatvahu Vat Te Na Veh Tu,",
+        "Kam Adi Thagan Khaan Uth Bhag Tu"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ हरि जपण जी महिल थी,",
+        "मिली सत्यगुर साणु माणि सुह्दारु तूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Hari Japan Ji Mahil Thi,",
+        "Mili Satgur Saan Man Suhag Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हे मुसाफ़िर जारु हाणे जागु तूं",
+      "जाणु दुनिया में न पंहिंजो मारु तूं"
+    ],
+    [
+      "राति सारी तो गुज़ारी निंड में,",
+      "छदे ऱाफ़िलत हरि भजन में लागु तूं"
+    ],
+    [
+      "जगत जे जिनिसार में नां रहु भुली,",
+      "जूठ जाणी करि तंहींजो त्यारु तूं"
+    ],
+    [
+      "वाटवाइ्ू वाट ते ना वेह्ठु तूं,",
+      "काम आदी ठगनि खां उथु भारु तूं"
+    ],
+    [
+      "कहे टेऊँ हरि जपण जी महिल थी,",
+      "मिली सत्यगुर साणु माणि सुह्दारु तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "He Musaphir Jag Hane Jag Tu",
+      "Jan Duniya Mein Na Panhatijo Mag Tu"
+    ],
+    [
+      "Rat Sari To Guzari Nind Mein,",
+      "Chhade Ghaflat Hari Bhajan Mein Lag Tu"
+    ],
+    [
+      "Jagat Je Jinisar Mein Naan Rah Bhuli,",
+      "Juth Jaani Kar Tanhinjo Tyag Tu"
+    ],
+    [
+      "Vatvahu Vat Te Na Veh Tu,",
+      "Kam Adi Thagan Khaan Uth Bhag Tu"
+    ],
+    [
+      "Kahe Teun Hari Japan Ji Mahil Thi,",
+      "Mili Satgur Saan Man Suhag Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tori",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 6,
+  "overallOrder": 142,
+  "bhajanNumber": 142,
+  "pageNumber": 78,
+  "pageLabel": "78",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 78",
+  "updatedAt": "2026-12-22"
+}

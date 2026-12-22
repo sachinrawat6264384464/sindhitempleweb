@@ -139,12 +139,12 @@ await test("Multi-book Sindhi + Hindi Search: Sindhi Devanagari, Sindhi Hinglish
 
   const pdfHinglishLine = await executeIntelligentSearch({ query: "Shatar Tu Bhavtar", limit: 5, skipAnalytics: true });
   assert.ok(pdfHinglishLine.total >= 1, `Expected >=1 result for Shatar Tu Bhavtar`);
-  assert.equal(pdfHinglishLine.results[0].slug, "sindhi-he-dayal-guru-gopal-pratipal-tu-dhani");
+  assert.equal(pdfHinglishLine.results[0].slug, "sindhi-om-dayal-guru-gopal-pratipal-tu-dhani");
   assert.equal(pdfHinglishLine.results[0].pageNumber, 1);
 
   const pdfHinglishWord = await executeIntelligentSearch({ query: "Shatar", limit: 5, skipAnalytics: true });
   assert.ok(pdfHinglishWord.total >= 1, `Expected >=1 result for Shatar`);
-  assert.equal(pdfHinglishWord.results[0].slug, "sindhi-he-dayal-guru-gopal-pratipal-tu-dhani");
+  assert.equal(pdfHinglishWord.results[0].slug, "sindhi-om-dayal-guru-gopal-pratipal-tu-dhani");
 
   const scopedSindhi = await executeIntelligentSearch({
     query: "dhani",

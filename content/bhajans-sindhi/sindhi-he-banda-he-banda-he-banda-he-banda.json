@@ -19,8 +19,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "न तो जनमु पाए शुभु कर्मु कयो ।",
-        "न तो धन मंझां कुछ धर्मु कयो ।",
+        "न तो जनमु पाए शुभु कर्मु कयो",
+        "न तो धन मंझां कुछ धर्मु कयो",
         "न तो पाप कर्म खां शर्मु कयो"
       ],
       "romanLines": [
@@ -32,8 +32,8 @@
     {
       "verseNumber": 2,
       "lines": [
-        "न तो नामु हरीअ जो यादि कयो ।",
-        "न तो दुखियनि जो चितु शादि कयो ।",
+        "न तो नामु हरीअ जो यादि कयो",
+        "न तो दुखियनि जो चितु शादि कयो",
         "न तो मन दुश्मन खे मादु कयो"
       ],
       "romanLines": [
@@ -46,25 +46,26 @@
       "verseNumber": 3,
       "lines": [
         "न तो माया खां मनु दूरि कयो",
-        "न तो चिन्ता खे चकचूरू कयो ।",
+        "न तो चिन्ता खे चकचूरू कयो",
         "न तो भाउ हदे भरिपूरू कयो"
       ],
       "romanLines": [
         "Na To Maya Khaan Man Door Kayo",
-        "Na To Chinta Khe Chakchur Kayo"
+        "Na To Chinta Khe Chakchur Kayo",
+        "Na To Bhau Hride Bharipur Kayo"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "न तो कहे टेऊँ उपकारू कयो ।",
-        "न तो सच संदो वर्हिवारू कयो ।",
+        "न तो कहे टेऊँ उपकारू कयो",
+        "न तो सच संदो वर्हिवारू कयो",
         "न तो राज़ी सत्कर्तारु कयो"
       ],
       "romanLines": [
-        "Na To Kahe Teun Upkaaru Kayo.",
-        "Na To Sach Sando Varhivaaru Kayo.",
-        "Na To Raazi Satkartaaru Kayo"
+        "Na To Kahe Teun Upkar Kayo",
+        "Na To Sach Sando Vahinvar Kayo",
+        "Na To Razi Satkartar Kayo"
       ]
     }
   ],
@@ -73,23 +74,23 @@
       "हे बन्दा हे बन्दा हे बन्दा हे बन्दा"
     ],
     [
-      "न तो जनमु पाए शुभु कर्मु कयो ।",
-      "न तो धन मंझां कुछ धर्मु कयो ।",
+      "न तो जनमु पाए शुभु कर्मु कयो",
+      "न तो धन मंझां कुछ धर्मु कयो",
       "न तो पाप कर्म खां शर्मु कयो"
     ],
     [
-      "न तो नामु हरीअ जो यादि कयो ।",
-      "न तो दुखियनि जो चितु शादि कयो ।",
+      "न तो नामु हरीअ जो यादि कयो",
+      "न तो दुखियनि जो चितु शादि कयो",
       "न तो मन दुश्मन खे मादु कयो"
     ],
     [
       "न तो माया खां मनु दूरि कयो",
-      "न तो चिन्ता खे चकचूरू कयो ।",
+      "न तो चिन्ता खे चकचूरू कयो",
       "न तो भाउ हदे भरिपूरू कयो"
     ],
     [
-      "न तो कहे टेऊँ उपकारू कयो ।",
-      "न तो सच संदो वर्हिवारू कयो ।",
+      "न तो कहे टेऊँ उपकारू कयो",
+      "न तो सच संदो वर्हिवारू कयो",
       "न तो राज़ी सत्कर्तारु कयो"
     ]
   ],
@@ -109,12 +110,13 @@
     ],
     [
       "Na To Maya Khaan Man Door Kayo",
-      "Na To Chinta Khe Chakchur Kayo"
+      "Na To Chinta Khe Chakchur Kayo",
+      "Na To Bhau Hride Bharipur Kayo"
     ],
     [
-      "Na To Kahe Teun Upkaaru Kayo.",
-      "Na To Sach Sando Varhivaaru Kayo.",
-      "Na To Raazi Satkartaaru Kayo"
+      "Na To Kahe Teun Upkar Kayo",
+      "Na To Sach Sando Vahinvar Kayo",
+      "Na To Razi Satkartar Kayo"
     ]
   ],
   "alternateSpellings": [],
@@ -130,5 +132,5 @@
   "pageLabel": "330",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 330",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

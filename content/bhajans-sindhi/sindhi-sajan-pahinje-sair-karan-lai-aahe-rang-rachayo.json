@@ -10,7 +10,7 @@
   "firstLine": "साजन पंहिंजे सैर करण लड़, आहे रंगु रचायो",
   "heading": "।। रागु कोह्यारी भजनु ।। 10 ।। 363 ।।",
   "tek": [
-    "साजन पंहिंजे सैर करण लड़, आहे रंगु रचायो ।",
+    "साजन पंहिंजे सैर करण लड़, आहे रंगु रचायो",
     "बाणु बणायो"
   ],
   "romanTek": [
@@ -21,7 +21,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "खालिक खे थी खुवाश खलिक जी, खलिके खेलु रिब्रलायो।",
+        "खालिक खे थी खुवाश खलिक जी, खलिके खेलु रिब्रलायो",
         "पाणु छिपायो"
       ],
       "romanLines": [
@@ -32,12 +32,11 @@
     {
       "verseNumber": 2,
       "lines": [
-        "डक",
-        "बाज़ीगर जिअं बाज़ी लाए, पुतिल्युनि नाचु नचायो ।",
+        "बाज़ीगर जिअं बाज़ी लाए, पुतिल्युनि नाचु नचायो",
         "रूह रिझायो"
       ],
       "romanLines": [
-        "Dak Jiyan Bazi Lae, Putilyun Nach Nachayo",
+        "Bazigar Jiyan Bazi Lae, Putilyun Nach Nachayo",
         "Ruh Rijhayo"
       ]
     },
@@ -48,33 +47,33 @@
         "भरमु भुलायो"
       ],
       "romanLines": [
-        "Panhi Svami Sevak Thiyro, Panhi Paan Lakhayo"
+        "Panhi Svami Sevak Thiyro, Panhi Paan Lakhayo",
+        "Bharam Bhulayo"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ गुरु कृपा सां मूं, सभ घटि दर्शनु पायो ।",
+        "कहे टेऊँ गुरु कृपा सां मूं, सभ घटि दर्शनु पायो",
         "दर्द मिटायो"
       ],
       "romanLines": [
-        "Kahe Teun Guru Kripaa Saan Mun, Sabh Ghati Darshanu Paayo.",
-        "Dard Mitaayo"
+        "Kahe Teun Guru Kripa Saan Mu, Sab Ghat Darshan Payo",
+        "Dard Mitayo"
       ]
     }
   ],
   "lyrics": [
     [
-      "साजन पंहिंजे सैर करण लड़, आहे रंगु रचायो ।",
+      "साजन पंहिंजे सैर करण लड़, आहे रंगु रचायो",
       "बाणु बणायो"
     ],
     [
-      "खालिक खे थी खुवाश खलिक जी, खलिके खेलु रिब्रलायो।",
+      "खालिक खे थी खुवाश खलिक जी, खलिके खेलु रिब्रलायो",
       "पाणु छिपायो"
     ],
     [
-      "डक",
-      "बाज़ीगर जिअं बाज़ी लाए, पुतिल्युनि नाचु नचायो ।",
+      "बाज़ीगर जिअं बाज़ी लाए, पुतिल्युनि नाचु नचायो",
       "रूह रिझायो"
     ],
     [
@@ -82,7 +81,7 @@
       "भरमु भुलायो"
     ],
     [
-      "कहे टेऊँ गुरु कृपा सां मूं, सभ घटि दर्शनु पायो ।",
+      "कहे टेऊँ गुरु कृपा सां मूं, सभ घटि दर्शनु पायो",
       "दर्द मिटायो"
     ]
   ],
@@ -96,20 +95,19 @@
       "Paan Chhipayo"
     ],
     [
-      "Dak Jiyan Bazi Lae, Putilyun Nach Nachayo",
+      "Bazigar Jiyan Bazi Lae, Putilyun Nach Nachayo",
       "Ruh Rijhayo"
     ],
     [
-      "Panhi Svami Sevak Thiyro, Panhi Paan Lakhayo"
+      "Panhi Svami Sevak Thiyro, Panhi Paan Lakhayo",
+      "Bharam Bhulayo"
     ],
     [
-      "Kahe Teun Guru Kripaa Saan Mun, Sabh Ghati Darshanu Paayo.",
-      "Dard Mitaayo"
+      "Kahe Teun Guru Kripa Saan Mu, Sab Ghat Darshan Payo",
+      "Dard Mitayo"
     ]
   ],
-  "alternateSpellings": [
-    "Bazigar Jiyan Bazi Lae, Putilyun Nach Nachayo"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kohiyaari",
     "sindhi-edition",
@@ -122,5 +120,5 @@
   "pageLabel": "203",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 203",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

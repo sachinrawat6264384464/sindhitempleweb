@@ -19,18 +19,18 @@
     {
       "verseNumber": 1,
       "lines": [
-        "हरनाकसु थी ज़ुलिमु कमायो, भगत पहिलाज खे तोई सतायो।",
+        "हरनाकसु थी ज़ुलिमु कमायो, भगत पहिलाज खे तोई सतायो",
         "नरसिंह थी फिरि तंँहिंखे बचायो, दैतनि पाड़ पटाईं"
       ],
       "romanLines": [
-        "Harnaaksu Thi Julim Kamayo, Bhagat Pahilaj Khe Toi Satayo",
+        "Darnakas Thi Julim Kamayo, Bhagat Pahilaj Khe Toi Satayo",
         "Narsinh Thi Phir Tanhinkhe Bachayo, Daitan Par Patai"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "रावणु बणिजी नीति बिगाड़ी, रामु बणी मरियाद सुधारी।",
+        "रावणु बणिजी नीति बिगाड़ी, रामु बणी मरियाद सुधारी",
         "देवनि भयितनि लाज संवारी, रावण सीसु कटाई"
       ],
       "romanLines": [
@@ -41,7 +41,7 @@
     {
       "verseNumber": 3,
       "lines": [
-        "कंसु बणीं तो पाप कमाया, दुर्योधनु थी वेर वधाया।",
+        "कंसु बणीं तो पाप कमाया, दुर्योधनु थी वेर वधाया",
         "कृष्णु थी कुलु दैत खपाया, गोपिनि रासि रचाई"
       ],
       "romanLines": [
@@ -52,7 +52,7 @@
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ सत्गुर समुझायो, सभ घट में तूँ आहहि समायो।",
+        "कहे टेऊँ सत्गुर समुझायो, सभ घट में तूँ आहहि समायो",
         "राम हले कुलु तुंहिंजो रायो, मारीं तूंहीं जियाईं"
       ],
       "romanLines": [
@@ -66,19 +66,19 @@
       "सभु पाण करीं ऐं कराईं, पोड़ प्रभू छो पाणु छिपाई"
     ],
     [
-      "हरनाकसु थी ज़ुलिमु कमायो, भगत पहिलाज खे तोई सतायो।",
+      "हरनाकसु थी ज़ुलिमु कमायो, भगत पहिलाज खे तोई सतायो",
       "नरसिंह थी फिरि तंँहिंखे बचायो, दैतनि पाड़ पटाईं"
     ],
     [
-      "रावणु बणिजी नीति बिगाड़ी, रामु बणी मरियाद सुधारी।",
+      "रावणु बणिजी नीति बिगाड़ी, रामु बणी मरियाद सुधारी",
       "देवनि भयितनि लाज संवारी, रावण सीसु कटाई"
     ],
     [
-      "कंसु बणीं तो पाप कमाया, दुर्योधनु थी वेर वधाया।",
+      "कंसु बणीं तो पाप कमाया, दुर्योधनु थी वेर वधाया",
       "कृष्णु थी कुलु दैत खपाया, गोपिनि रासि रचाई"
     ],
     [
-      "कहे टेऊँ सत्गुर समुझायो, सभ घट में तूँ आहहि समायो।",
+      "कहे टेऊँ सत्गुर समुझायो, सभ घट में तूँ आहहि समायो",
       "राम हले कुलु तुंहिंजो रायो, मारीं तूंहीं जियाईं"
     ]
   ],
@@ -87,7 +87,7 @@
       "Sab Paan Karin Ain Karai, Poi Prabhu Chho Paan Chhipai"
     ],
     [
-      "Harnaaksu Thi Julim Kamayo, Bhagat Pahilaj Khe Toi Satayo",
+      "Darnakas Thi Julim Kamayo, Bhagat Pahilaj Khe Toi Satayo",
       "Narsinh Thi Phir Tanhinkhe Bachayo, Daitan Par Patai"
     ],
     [
@@ -103,9 +103,7 @@
       "Ram Hale Kul Tuhinjo Rayo, Marin Tunhin Jiyai"
     ]
   ],
-  "alternateSpellings": [
-    "Darnakas Thi Julim Kamayo, Bhagat Pahilaj Khe Toi Satayo"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-aasaa",
     "sindhi-edition",
@@ -118,5 +116,5 @@
   "pageLabel": "19",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 19",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

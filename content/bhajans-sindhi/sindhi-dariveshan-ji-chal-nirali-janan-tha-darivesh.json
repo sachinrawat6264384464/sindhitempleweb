@@ -1,0 +1,120 @@
+{
+  "id": "sindhi-dariveshan-ji-chal-nirali-janan-tha-darivesh",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-dariveshan-ji-chal-nirali-janan-tha-darivesh",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "दरिवेशनि जी चालि निराली जाणनि था दरिवेश",
+  "romanTitle": "Dariveshan Ji Chal Nirali Janan Tha Darivesh",
+  "firstLine": "दरिवेशनि जी चालि निराली जाणनि था दरिवेश",
+  "heading": "।। रागु भैरवी भजनु ।। 15 ।। 160 ।।",
+  "tek": [
+    "दरिवेशनि जी चालि निराली जाणनि था दरिवेश"
+  ],
+  "romanTek": [
+    "Dariveshan Ji Chal Nirali Janan Tha Darivesh"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "कदहहिं घुमनि से खफ़िनी पाए कदर्हिं शहाणे वेस",
+        "कदहीं कारा कपिड़ा पाइनि कदहीं लाल लिबेस"
+      ],
+      "romanLines": [
+        "Kadah Ghuman Se Khafini Paaye Kadh Shahane Ves",
+        "Kadhin Kara Kapira Pain Kadhin Lal Libes"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "कदहीं सिर ते छन्नु झुलाइनि कद्हिं भभूती भेष",
+        "कदर्हि मुण्डाइनि सिर खे साजन कद्हि रखाइनि केश"
+      ],
+      "romanLines": [
+        "Kadhin Sir Te Chhatann Jhulain Kadhahtin Bhabhuti Bhesh",
+        "Kadhin Mundain Sir Khe Sajan Kah Rakhain Kesh"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कदर्हि रहनि था अन्दरि गुफ़ा जे कदर्हि घुमनि प्रदेश",
+        "कद्हिं माठि जी मौज वठनि था कदहिं करिनि उपदेश"
+      ],
+      "romanLines": [
+        "Kadhin Rahan Tha Andar Gufa Je Kadhin Ghuman Pradesh",
+        "Kad Math Ji Mauj Vathan Tha Kad Karin Updesh"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ हर हाल रहनि था मस्तौं मस्तु हमेश",
+        "लोक लजाऊँ लाहे कनि था प्रभूअ में प्रवेश"
+      ],
+      "romanLines": [
+        "Kahe Teun Har Hal Rahan Tha Maston Mast Hamesh",
+        "Lok Lajaun Laahe Kan Tha Prabhu Mein Pravesh"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "दरिवेशनि जी चालि निराली जाणनि था दरिवेश"
+    ],
+    [
+      "कदहहिं घुमनि से खफ़िनी पाए कदर्हिं शहाणे वेस",
+      "कदहीं कारा कपिड़ा पाइनि कदहीं लाल लिबेस"
+    ],
+    [
+      "कदहीं सिर ते छन्नु झुलाइनि कद्हिं भभूती भेष",
+      "कदर्हि मुण्डाइनि सिर खे साजन कद्हि रखाइनि केश"
+    ],
+    [
+      "कदर्हि रहनि था अन्दरि गुफ़ा जे कदर्हि घुमनि प्रदेश",
+      "कद्हिं माठि जी मौज वठनि था कदहिं करिनि उपदेश"
+    ],
+    [
+      "कहे टेऊँ हर हाल रहनि था मस्तौं मस्तु हमेश",
+      "लोक लजाऊँ लाहे कनि था प्रभूअ में प्रवेश"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Dariveshan Ji Chal Nirali Janan Tha Darivesh"
+    ],
+    [
+      "Kadah Ghuman Se Khafini Paaye Kadh Shahane Ves",
+      "Kadhin Kara Kapira Pain Kadhin Lal Libes"
+    ],
+    [
+      "Kadhin Sir Te Chhatann Jhulain Kadhahtin Bhabhuti Bhesh",
+      "Kadhin Mundain Sir Khe Sajan Kah Rakhain Kesh"
+    ],
+    [
+      "Kadhin Rahan Tha Andar Gufa Je Kadhin Ghuman Pradesh",
+      "Kad Math Ji Mauj Vathan Tha Kad Karin Updesh"
+    ],
+    [
+      "Kahe Teun Har Hal Rahan Tha Maston Mast Hamesh",
+      "Lok Lajaun Laahe Kan Tha Prabhu Mein Pravesh"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 15,
+  "overallOrder": 160,
+  "bhajanNumber": 160,
+  "pageNumber": 89,
+  "pageLabel": "89",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 89",
+  "updatedAt": "2026-12-22"
+}

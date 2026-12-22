@@ -19,18 +19,18 @@
     {
       "verseNumber": 1,
       "lines": [
-        "गुर दर्शन सा ताप मिटनि था, जनम जनम जा पाप घटनि था।",
+        "गुर दर्शन सा ताप मिटनि था, जनम जनम जा पाप घटनि था",
         "जम जा कहिरी दूत हटनि था, रोज़ु कयो दीदारू"
       ],
       "romanLines": [
-        "Gur Darshan Saan Taap Mitan Tha, Janam Janam Ja Paap Ghatan Tha",
+        "Jur Darshan Saan Taap Mitan Tha, Janam Janam Ja Paap Ghatan Tha",
         "Jam Ja Kahiri Dut Hatan Tha, Roj Kayo Didar"
       ]
     },
     {
       "verseNumber": 2,
       "lines": [
-        "पूरे गुर जो वचनु धरे जो, तंहिंजो संसो भरमु टरे थो।",
+        "पूरे गुर जो वचनु धरे जो, तंहिंजो संसो भरमु टरे थो",
         "नरक अग्नि में कीन सड़े थो, कयो वचन वीचारु"
       ],
       "romanLines": [
@@ -41,7 +41,7 @@
     {
       "verseNumber": 3,
       "lines": [
-        "पूरे गुर जो संगु करे जो, राम संदो तंहिं रंगु चढ़े थो।",
+        "पूरे गुर जो संगु करे जो, राम संदो तंहिं रंगु चढ़े थो",
         "तारे कुलु पिणु पाण तरे सो, संगु कयो सुखकारु"
       ],
       "romanLines": [
@@ -52,7 +52,7 @@
     {
       "verseNumber": 4,
       "lines": [
-        "पूरे गुर में श्रद्धा धारियो , कहे टेऊँ निजु जनमु सुधारियो।",
+        "पूरे गुर में श्रद्धा धारियो , कहे टेऊँ निजु जनमु सुधारियो",
         "धरमराइ जो लेखो वारियो, सिदिकु रखी सद्वार"
       ],
       "romanLines": [
@@ -66,19 +66,19 @@
       "पूरे गुर जे द्वार हलो सभु पूरे गुर जे द्वार"
     ],
     [
-      "गुर दर्शन सा ताप मिटनि था, जनम जनम जा पाप घटनि था।",
+      "गुर दर्शन सा ताप मिटनि था, जनम जनम जा पाप घटनि था",
       "जम जा कहिरी दूत हटनि था, रोज़ु कयो दीदारू"
     ],
     [
-      "पूरे गुर जो वचनु धरे जो, तंहिंजो संसो भरमु टरे थो।",
+      "पूरे गुर जो वचनु धरे जो, तंहिंजो संसो भरमु टरे थो",
       "नरक अग्नि में कीन सड़े थो, कयो वचन वीचारु"
     ],
     [
-      "पूरे गुर जो संगु करे जो, राम संदो तंहिं रंगु चढ़े थो।",
+      "पूरे गुर जो संगु करे जो, राम संदो तंहिं रंगु चढ़े थो",
       "तारे कुलु पिणु पाण तरे सो, संगु कयो सुखकारु"
     ],
     [
-      "पूरे गुर में श्रद्धा धारियो , कहे टेऊँ निजु जनमु सुधारियो।",
+      "पूरे गुर में श्रद्धा धारियो , कहे टेऊँ निजु जनमु सुधारियो",
       "धरमराइ जो लेखो वारियो, सिदिकु रखी सद्वार"
     ]
   ],
@@ -87,7 +87,7 @@
       "Pure Gur Je Dvar Halo Sab Pure Gur Je Dvar"
     ],
     [
-      "Gur Darshan Saan Taap Mitan Tha, Janam Janam Ja Paap Ghatan Tha",
+      "Jur Darshan Saan Taap Mitan Tha, Janam Janam Ja Paap Ghatan Tha",
       "Jam Ja Kahiri Dut Hatan Tha, Roj Kayo Didar"
     ],
     [
@@ -103,9 +103,7 @@
       "Dharmarai Jo Lekho Variyo, Sidik Rakhi Sadvar"
     ]
   ],
-  "alternateSpellings": [
-    "Jur Darshan Saan Taap Mitan Tha, Janam Janam Ja Paap Ghatan Tha"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-aasaa",
     "sindhi-edition",
@@ -118,5 +116,5 @@
   "pageLabel": "31",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 31",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

@@ -19,8 +19,8 @@
     {
       "verseNumber": 1,
       "lines": [
-        "मिलण लड़ मूं गुरू ढूंढियो, मिलयो सत्युरु चडो चूंडियो।",
-        "जहीं मस्तानु मनु मूण्डियो, बिरिह जी बाहि बारियां थो ॥"
+        "मिलण लड़ मूं गुरू ढूंढियो, मिलयो सत्युरु चडो चूंडियो",
+        "जहीं मस्तानु मनु मूण्डियो, बिरिह जी बाहि बारियां थो"
       ],
       "romanLines": [
         "Milan Lai Mu Guru Dhundhiyo, Milyo Satguru Chango Chundiyo",
@@ -30,7 +30,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "अची सद थी करे सूरी, बरे दिलि में दर्द खूरी ।",
+        "अची सद थी करे सूरी, बरे दिलि में दर्द खूरी",
         "रखी दिलि प्रियनि सां पूरी, लिखे जो लेखु पारियां थो"
       ],
       "romanLines": [
@@ -41,14 +41,23 @@
     {
       "verseNumber": 3,
       "lines": [
-        "बिरिह जी बाहि गुर बारी, गिला तदहीं सहां सारी ।",
-        "अथमि तन में तलिब तारी, अरब्युनि मां आबु हारियां थो 3",
-        "कहे टेऊँ व्या टदोड़े, बंधन संसार जा छोड़े ।",
-        "विषय खां पाण खे मोड़े, गुरूअ सां गदु गुज़ारियां थो"
+        "बिरिह जी बाहि गुर बारी, गिला तदहीं सहां सारी",
+        "अथमि तन में तलिब तारी, अरब्युनि मां आबु हारियां थो"
       ],
       "romanLines": [
         "Birih Ji Bah Gur Bari, Gila Tadhin Sahan Sari",
         "Atham Tan Mein Talib Tari, Akhyun Maan Ab Hariyan Tho"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ व्या टदोड़े, बंधन संसार जा छोड़े",
+        "विषय खां पाण खे मोड़े, गुरूअ सां गदु गुज़ारियां थो"
+      ],
+      "romanLines": [
+        "Kahe Teun Taga Tore, Bandhan Sansar Ja Chhore",
+        "Vishay Khaan Paan Khe More, Gurua Saan Gad Guzariyan Tho"
       ]
     }
   ],
@@ -57,17 +66,19 @@
       "मतां माता झलीं मूंखे, प्रभूअ लड़ मां पुकारियां थो"
     ],
     [
-      "मिलण लड़ मूं गुरू ढूंढियो, मिलयो सत्युरु चडो चूंडियो।",
-      "जहीं मस्तानु मनु मूण्डियो, बिरिह जी बाहि बारियां थो ॥"
+      "मिलण लड़ मूं गुरू ढूंढियो, मिलयो सत्युरु चडो चूंडियो",
+      "जहीं मस्तानु मनु मूण्डियो, बिरिह जी बाहि बारियां थो"
     ],
     [
-      "अची सद थी करे सूरी, बरे दिलि में दर्द खूरी ।",
+      "अची सद थी करे सूरी, बरे दिलि में दर्द खूरी",
       "रखी दिलि प्रियनि सां पूरी, लिखे जो लेखु पारियां थो"
     ],
     [
-      "बिरिह जी बाहि गुर बारी, गिला तदहीं सहां सारी ।",
-      "अथमि तन में तलिब तारी, अरब्युनि मां आबु हारियां थो 3",
-      "कहे टेऊँ व्या टदोड़े, बंधन संसार जा छोड़े ।",
+      "बिरिह जी बाहि गुर बारी, गिला तदहीं सहां सारी",
+      "अथमि तन में तलिब तारी, अरब्युनि मां आबु हारियां थो"
+    ],
+    [
+      "कहे टेऊँ व्या टदोड़े, बंधन संसार जा छोड़े",
       "विषय खां पाण खे मोड़े, गुरूअ सां गदु गुज़ारियां थो"
     ]
   ],
@@ -86,12 +97,13 @@
     [
       "Birih Ji Bah Gur Bari, Gila Tadhin Sahan Sari",
       "Atham Tan Mein Talib Tari, Akhyun Maan Ab Hariyan Tho"
+    ],
+    [
+      "Kahe Teun Taga Tore, Bandhan Sansar Ja Chhore",
+      "Vishay Khaan Paan Khe More, Gurua Saan Gad Guzariyan Tho"
     ]
   ],
-  "alternateSpellings": [
-    "Kahe Teun Taga Tore, Bandhan Sansar Ja Chhore",
-    "Vishay Khaan Paan Khe More, Gurua Saan Gad Guzariyan Tho"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-kanso",
     "sindhi-edition",
@@ -104,5 +116,5 @@
   "pageLabel": "239",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 239",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

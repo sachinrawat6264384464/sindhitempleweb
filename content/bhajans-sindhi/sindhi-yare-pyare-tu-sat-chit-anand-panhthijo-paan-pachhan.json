@@ -1,0 +1,101 @@
+{
+  "id": "sindhi-yare-pyare-tu-sat-chit-anand-panhthijo-paan-pachhan",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-yare-pyare-tu-sat-chit-anand-panhthijo-paan-pachhan",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "प्यारे प्यारे तूं सत् चित् आनन्दु पंहिंजो पाणु पछाणि",
+  "romanTitle": "Yare Pyare Tu Sat Chit Anand Panhthijo Paan Pachhan",
+  "firstLine": "प्यारे प्यारे तूं सत् चित् आनन्दु पंहिंजो पाणु पछाणि",
+  "heading": "।। रागु भैरवी भजनु ।। 78 ।। 223 ।।",
+  "tek": [
+    "प्यारे प्यारे तूं सत् चित् आनन्दु पंहिंजो पाणु पछाणि"
+  ],
+  "romanTek": [
+    "Yare Pyare Tu Sat Chit Anand Panhthijo Paan Pachhan"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "ब्रह्मरूपु तूं ब्रह्म मां आएं ब्रह्म में थींदें लीनु",
+        "पहिंजो पाणु सुव्ञाणी जग में मौज़ सची तूं माणि"
+      ],
+      "romanLines": [
+        "Brahmarup Tu Brahm Maan Aaen Brahm Mein Thinde Lin",
+        "Pahinjo Paan Sunjjhani Jag Mein Mauz Sachi Tu Man"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "ब्रह्म सिन्धु मां लहिरि जगतु थी फैलि रहियो चौधारि",
+        "सो सभु तूंहीं बणियो आहीं लीलां पंहिंजी जाणु"
+      ],
+      "romanLines": [
+        "Brahm Sindhu Maan Lahir Jagat Thi Phel Rahyo Chodhar",
+        "So Sab Tunhin Baniyo Aahin Lilan Pahiji Jan"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "कहे टेऊँ तूं हरि रंगु थी थो पाणही खेलें खेल",
+        "पाणही हुकुमु हलाई सभते पाण कढीं थो काणि"
+      ],
+      "romanLines": [
+        "Kahe Teun Tu Hari Rag Thi Tho Panhi Khele Khel",
+        "Panhi Hukum Halai Sabhte Paan Kadhin Tho Kan"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "प्यारे प्यारे तूं सत् चित् आनन्दु पंहिंजो पाणु पछाणि"
+    ],
+    [
+      "ब्रह्मरूपु तूं ब्रह्म मां आएं ब्रह्म में थींदें लीनु",
+      "पहिंजो पाणु सुव्ञाणी जग में मौज़ सची तूं माणि"
+    ],
+    [
+      "ब्रह्म सिन्धु मां लहिरि जगतु थी फैलि रहियो चौधारि",
+      "सो सभु तूंहीं बणियो आहीं लीलां पंहिंजी जाणु"
+    ],
+    [
+      "कहे टेऊँ तूं हरि रंगु थी थो पाणही खेलें खेल",
+      "पाणही हुकुमु हलाई सभते पाण कढीं थो काणि"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Yare Pyare Tu Sat Chit Anand Panhthijo Paan Pachhan"
+    ],
+    [
+      "Brahmarup Tu Brahm Maan Aaen Brahm Mein Thinde Lin",
+      "Pahinjo Paan Sunjjhani Jag Mein Mauz Sachi Tu Man"
+    ],
+    [
+      "Brahm Sindhu Maan Lahir Jagat Thi Phel Rahyo Chodhar",
+      "So Sab Tunhin Baniyo Aahin Lilan Pahiji Jan"
+    ],
+    [
+      "Kahe Teun Tu Hari Rag Thi Tho Panhi Khele Khel",
+      "Panhi Hukum Halai Sabhte Paan Kadhin Tho Kan"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 78,
+  "overallOrder": 223,
+  "bhajanNumber": 223,
+  "pageNumber": 125,
+  "pageLabel": "125",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 125",
+  "updatedAt": "2026-12-22"
+}

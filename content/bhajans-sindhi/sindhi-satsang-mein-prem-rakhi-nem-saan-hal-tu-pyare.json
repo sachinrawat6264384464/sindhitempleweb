@@ -20,7 +20,7 @@
       "verseNumber": 1,
       "lines": [
         "गंगा गया जोदावरी जोमती हरिद्वार,",
-        "सिंधू सरियू सरस्वती काशी ऐँं केदार ।",
+        "सिंधू सरियू सरस्वती काशी ऐँं केदार",
         "तीर्थ सभई रहनि जिते संत उदारे"
       ],
       "romanLines": [
@@ -33,7 +33,7 @@
       "verseNumber": 2,
       "lines": [
         "मोक्ष द्वार चारि समु संतोषु ऐं वीचारू,",
-        "चोथों सत्संगु आहि सभिनि जो आधारु ।",
+        "चोथों सत्संगु आहि सभिनि जो आधारु",
         "सत्संगु करे पाइ परम मोक्ष द्वारे"
       ],
       "romanLines": [
@@ -45,13 +45,12 @@
     {
       "verseNumber": 3,
       "lines": [
-        "करन",
         "बेपरिवाही कीरिती हरि दर्शनु शान्ति,",
-        "ढूंढि ढूंढि मिली सत्संग में कटि श्रान्ति ।",
+        "ढूंढि ढूंढि मिली सत्संग में कटि श्रान्ति",
         "कहे टेऊँ सत्संगु सभु कष्ट निवारे"
       ],
       "romanLines": [
-        "Karan Viriti Hari Darshan Shanti,",
+        "Breprivahi Viriti Hari Darshan Shanti,",
         "Dhundh Dhundh Mili Satsang Mein Kat Bhrant",
         "Kahe Teun Satsang Sab Kasht Nivare"
       ]
@@ -63,18 +62,17 @@
     ],
     [
       "गंगा गया जोदावरी जोमती हरिद्वार,",
-      "सिंधू सरियू सरस्वती काशी ऐँं केदार ।",
+      "सिंधू सरियू सरस्वती काशी ऐँं केदार",
       "तीर्थ सभई रहनि जिते संत उदारे"
     ],
     [
       "मोक्ष द्वार चारि समु संतोषु ऐं वीचारू,",
-      "चोथों सत्संगु आहि सभिनि जो आधारु ।",
+      "चोथों सत्संगु आहि सभिनि जो आधारु",
       "सत्संगु करे पाइ परम मोक्ष द्वारे"
     ],
     [
-      "करन",
       "बेपरिवाही कीरिती हरि दर्शनु शान्ति,",
-      "ढूंढि ढूंढि मिली सत्संग में कटि श्रान्ति ।",
+      "ढूंढि ढूंढि मिली सत्संग में कटि श्रान्ति",
       "कहे टेऊँ सत्संगु सभु कष्ट निवारे"
     ]
   ],
@@ -93,14 +91,12 @@
       "Satsang Kare Paai Param Moksh Dvare"
     ],
     [
-      "Karan Viriti Hari Darshan Shanti,",
+      "Breprivahi Viriti Hari Darshan Shanti,",
       "Dhundh Dhundh Mili Satsang Mein Kat Bhrant",
       "Kahe Teun Satsang Sab Kasht Nivare"
     ]
   ],
-  "alternateSpellings": [
-    "Breprivahi Viriti Hari Darshan Shanti,"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-bhairvi",
     "sindhi-edition",
@@ -113,5 +109,5 @@
   "pageLabel": "136",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 136",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

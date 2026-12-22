@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-satnam-sakshi-nirdhar-prem-saan-japyo-japyo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-satnam-sakshi-nirdhar-prem-saan-japyo-japyo",
+  "categoryId": "sindhi-raag-pilo",
+  "categoryName": "रागु पीलो",
+  "romanCategoryName": "Raag Pilo",
+  "title": "सत्नाम साक्षी निर्धारु, प्रेम सां जप्यो जप्यो",
+  "romanTitle": "Satnam Sakshi Nirdhar, Prem Saan Japyo Japyo",
+  "firstLine": "सत्नाम साक्षी निर्धारु, प्रेम सां जप्यो जप्यो",
+  "heading": "।। रागु पीलो भजनु ।। 27 ।। 587 ।।",
+  "tek": [
+    "सत्नाम साक्षी निर्धारु, प्रेम सां जप्यो जप्यो",
+    "जो सभिनि जो आधार, प्रेम सां जप्यो जप्यो"
+  ],
+  "romanTek": [
+    "Satnam Sakshi Nirdhar, Prem Saan Japyo Japyo",
+    "Jo Sabhin Jo Adharu, Prem Saan Japyo Japyo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सत् नालो जंहिंजो आहे, जो नासु थियण जो नाहे",
+        "सभ वेदनि जो ततु सारु, प्रेम सां जप्यो जप्यो"
+      ],
+      "romanLines": [
+        "Sat Nalo Janhijo Aahe, Jo Nas Thiyan Jo Naahe",
+        "Sab Vedan Jo Tat Saru, Prem Saan Japyo Japyo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "जो साक्षी सर्व निवासी, आ चेतनु स्वय प्रकाशी",
+        "सभ घट जो जाणणहारु, प्रेम सां जप्यो जप्यो"
+      ],
+      "romanLines": [
+        "Ja Saksha Sav | Navasia, Aa Chatan Svay Prakasha",
+        "Sab Ghat Jo Jannahar, Prem Saan Japyo Japyo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जो सत्नाम साक्षी जपींदो, सो निश्चे मुक्ती थींदो",
+        "कहे टेऊँ सुखनि भण्डारू, प्रेम सां जप्यो जप्यो"
+      ],
+      "romanLines": [
+        "Jo Satnam Sakshi Japindo, So Nishche Mukti Thindo",
+        "Kahe Teun Sukhan Bhandar, Prem Saan Japyo Japyo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "सत्नाम साक्षी निर्धारु, प्रेम सां जप्यो जप्यो",
+      "जो सभिनि जो आधार, प्रेम सां जप्यो जप्यो"
+    ],
+    [
+      "सत् नालो जंहिंजो आहे, जो नासु थियण जो नाहे",
+      "सभ वेदनि जो ततु सारु, प्रेम सां जप्यो जप्यो"
+    ],
+    [
+      "जो साक्षी सर्व निवासी, आ चेतनु स्वय प्रकाशी",
+      "सभ घट जो जाणणहारु, प्रेम सां जप्यो जप्यो"
+    ],
+    [
+      "जो सत्नाम साक्षी जपींदो, सो निश्चे मुक्ती थींदो",
+      "कहे टेऊँ सुखनि भण्डारू, प्रेम सां जप्यो जप्यो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Satnam Sakshi Nirdhar, Prem Saan Japyo Japyo",
+      "Jo Sabhin Jo Adharu, Prem Saan Japyo Japyo"
+    ],
+    [
+      "Sat Nalo Janhijo Aahe, Jo Nas Thiyan Jo Naahe",
+      "Sab Vedan Jo Tat Saru, Prem Saan Japyo Japyo"
+    ],
+    [
+      "Ja Saksha Sav | Navasia, Aa Chatan Svay Prakasha",
+      "Sab Ghat Jo Jannahar, Prem Saan Japyo Japyo"
+    ],
+    [
+      "Jo Satnam Sakshi Japindo, So Nishche Mukti Thindo",
+      "Kahe Teun Sukhan Bhandar, Prem Saan Japyo Japyo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pilo",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 27,
+  "overallOrder": 587,
+  "bhajanNumber": 587,
+  "pageNumber": 323,
+  "pageLabel": "323",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 323",
+  "updatedAt": "2026-12-22"
+}

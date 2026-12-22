@@ -19,7 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "तुंहिंजे मां शरणि आह्नियां, तुंहिंजा मां चरण थियायां।",
+        "तुंहिंजे मां शरणि आह्नियां, तुंहिंजा मां चरण थियायां",
         "बियो ना आधारु भांयां, तुंहिंजे बिन ओट खां"
       ],
       "romanLines": [
@@ -30,7 +30,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "नाम संदे बेड़े चाढ़े, सागर मां पारि उकारे ।",
+        "नाम संदे बेड़े चाढ़े, सागर मां पारि उकारे",
         "सतिणुर कढ़ कृपा धारे, कर्मनि जे कोट खां"
       ],
       "romanLines": [
@@ -41,19 +41,18 @@
     {
       "verseNumber": 3,
       "lines": [
-        "लि",
-        "आतम जो बोधु बुधाए, संसा ऐं भरम मिटाए।",
+        "आतम जो बोधु बुधाए, संसा ऐं भरम मिटाए",
         "बढ़ तूं गुरूदेव बचाए, पापनि जे पोट खां"
       ],
       "romanLines": [
-        "Li Jo Bodh Budhae, Sansa Ain Bharam Mitaye",
+        "Aatam Jo Bodh Budhae, Sansa Ain Bharam Mitaye",
         "Badh Tu Gurudev Bachae, Papan Je Pot Khaan"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "कहे टेऊँ नंगु निभाइजि, मुंहिंजी तूं लाज बचाइजि।",
+        "कहे टेऊँ नंगु निभाइजि, मुंहिंजी तूं लाज बचाइजि",
         "शाहनि जा शाह छदाइजि, खुदीअ जे खोट खां"
       ],
       "romanLines": [
@@ -67,20 +66,19 @@
       "गुरू तूं बचाइ मूंखे भारी जम चोट खां"
     ],
     [
-      "तुंहिंजे मां शरणि आह्नियां, तुंहिंजा मां चरण थियायां।",
+      "तुंहिंजे मां शरणि आह्नियां, तुंहिंजा मां चरण थियायां",
       "बियो ना आधारु भांयां, तुंहिंजे बिन ओट खां"
     ],
     [
-      "नाम संदे बेड़े चाढ़े, सागर मां पारि उकारे ।",
+      "नाम संदे बेड़े चाढ़े, सागर मां पारि उकारे",
       "सतिणुर कढ़ कृपा धारे, कर्मनि जे कोट खां"
     ],
     [
-      "लि",
-      "आतम जो बोधु बुधाए, संसा ऐं भरम मिटाए।",
+      "आतम जो बोधु बुधाए, संसा ऐं भरम मिटाए",
       "बढ़ तूं गुरूदेव बचाए, पापनि जे पोट खां"
     ],
     [
-      "कहे टेऊँ नंगु निभाइजि, मुंहिंजी तूं लाज बचाइजि।",
+      "कहे टेऊँ नंगु निभाइजि, मुंहिंजी तूं लाज बचाइजि",
       "शाहनि जा शाह छदाइजि, खुदीअ जे खोट खां"
     ]
   ],
@@ -97,7 +95,7 @@
       "Satigur Kadh Kripa Dhare, Karman Je Kot Khaan"
     ],
     [
-      "Li Jo Bodh Budhae, Sansa Ain Bharam Mitaye",
+      "Aatam Jo Bodh Budhae, Sansa Ain Bharam Mitaye",
       "Badh Tu Gurudev Bachae, Papan Je Pot Khaan"
     ],
     [
@@ -105,9 +103,7 @@
       "Shahan Ja Shah Chhadaij, Khudia Je Khot Khaan"
     ]
   ],
-  "alternateSpellings": [
-    "Aatam Jo Bodh Budhae, Sansa Ain Bharam Mitaye"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-aasaa",
     "sindhi-edition",
@@ -120,5 +116,5 @@
   "pageLabel": "22",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 22",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

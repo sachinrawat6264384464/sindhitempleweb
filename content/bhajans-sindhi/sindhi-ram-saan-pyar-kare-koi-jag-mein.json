@@ -54,15 +54,6 @@
         "Kahe Teun Ke Ke Kan Pyar Ram Saan,",
         "Ram Rang Lago Janhije Rag Rag Mein"
       ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "क्रम"
-      ],
-      "romanLines": [
-        "Kram"
-      ]
     }
   ],
   "lyrics": [
@@ -83,9 +74,6 @@
       "वाम सां प्यारु कनि के प्यारू धाम सां,",
       "कहे टेऊँ के के कनि प्यारू राम सा,",
       "राम रंगु लगो जंहिंजे रण रण में"
-    ],
-    [
-      "क्रम"
     ]
   ],
   "romanLyrics": [
@@ -106,9 +94,6 @@
       "Vam Saan Pyar Kan Ke Pyar Dham Saan,",
       "Kahe Teun Ke Ke Kan Pyar Ram Saan,",
       "Ram Rang Lago Janhije Rag Rag Mein"
-    ],
-    [
-      "Kram"
     ]
   ],
   "alternateSpellings": [],
@@ -124,5 +109,5 @@
   "pageLabel": "21",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 21",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

@@ -69,15 +69,6 @@
         "Nazar Saan Taninja Kai Kaj Kayra,",
         "Rakhij Laj Muhinji Sajan Tu Sadai"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "जन"
-      ],
-      "romanLines": [
-        "Jan"
-      ]
     }
   ],
   "lyrics": [
@@ -104,9 +95,6 @@
       "कहे टेऊँ जेके शरनि तोहि पियड़ा,",
       "नज़र सां तनींजा कई काज कयड़ा,",
       "रखिजि लाज मुंहिंजी सजण तूं सदाई"
-    ],
-    [
-      "जन"
     ]
   ],
   "romanLyrics": [
@@ -133,9 +121,6 @@
       "Kahe Teun Jeke Sharan Toh Piyra,",
       "Nazar Saan Taninja Kai Kaj Kayra,",
       "Rakhij Laj Muhinji Sajan Tu Sadai"
-    ],
-    [
-      "Jan"
     ]
   ],
   "alternateSpellings": [],
@@ -151,5 +136,5 @@
   "pageLabel": "10",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 10",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

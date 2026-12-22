@@ -1,0 +1,104 @@
+{
+  "id": "sindhi-ban-gurun-jo-lago-janhin-bhari-sai-tabib-puchhae-jediyun",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ban-gurun-jo-lago-janhin-bhari-sai-tabib-puchhae-jediyun",
+  "categoryId": "sindhi-raag-dhanaashri",
+  "categoryName": "रागु धनाश्री",
+  "romanCategoryName": "Raag Dhanaashri",
+  "title": "बाणु गुरुनि जो लगो जँहिं भारी, साई तबीब पुछाए जेदियूं",
+  "romanTitle": "Ban Gurun Jo Lago Janhin Bhari, Sai Tabib Puchhae Jediyun",
+  "firstLine": "बाणु गुरुनि जो लगो जँहिं भारी, साई तबीब पुछाए जेदियूं",
+  "heading": "।। रागु धनाश्री भजनु ।। 3 ।। 129 ।।",
+  "tek": [
+    "बाणु गुरुनि जो लगो जँहिं भारी, साई तबीब पुछाए जेदियूं"
+  ],
+  "romanTek": [
+    "Ban Gurun Jo Lago Janhin Bhari, Sai Tabib Puchhae Jediyun"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "आगि इश्क जी जंहिंजे अन्दर में, साई जीउ जलाए जेदियूं"
+      ],
+      "romanLines": [
+        "Ag Ishq Ji Janhinje Andar Mein, Sai Jiu Jalae Jediyun"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अठई पहर उथनि जंहिं उधिमा, सा न पलंग पणगु पाए जेदियूं"
+      ],
+      "romanLines": [
+        "Athi Pahar Uthan Jahin Udhima, Saan Na Palang Pag Paaye Jediyu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दमि दमि दूंहं दुखनि जंहिं दिलि में, साई पूर पचाए जेदियूं"
+      ],
+      "romanLines": [
+        "Dam Dam Drinh Dukhan Janhin Dil Mein, Sai Pur Pachae Jediyun"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे ठेऊँ जा कुठल कुर्ब जी, सा रोई राति विहाए जेदियूं"
+      ],
+      "romanLines": [
+        "Kahe Teun Ja Kuthal Kurb Ji, Saan Roi Rat Vihae Jediyun"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बाणु गुरुनि जो लगो जँहिं भारी, साई तबीब पुछाए जेदियूं"
+    ],
+    [
+      "आगि इश्क जी जंहिंजे अन्दर में, साई जीउ जलाए जेदियूं"
+    ],
+    [
+      "अठई पहर उथनि जंहिं उधिमा, सा न पलंग पणगु पाए जेदियूं"
+    ],
+    [
+      "दमि दमि दूंहं दुखनि जंहिं दिलि में, साई पूर पचाए जेदियूं"
+    ],
+    [
+      "कहे ठेऊँ जा कुठल कुर्ब जी, सा रोई राति विहाए जेदियूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ban Gurun Jo Lago Janhin Bhari, Sai Tabib Puchhae Jediyun"
+    ],
+    [
+      "Ag Ishq Ji Janhinje Andar Mein, Sai Jiu Jalae Jediyun"
+    ],
+    [
+      "Athi Pahar Uthan Jahin Udhima, Saan Na Palang Pag Paaye Jediyu"
+    ],
+    [
+      "Dam Dam Drinh Dukhan Janhin Dil Mein, Sai Pur Pachae Jediyun"
+    ],
+    [
+      "Kahe Teun Ja Kuthal Kurb Ji, Saan Roi Rat Vihae Jediyun"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-dhanaashri",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 3,
+  "overallOrder": 129,
+  "bhajanNumber": 129,
+  "pageNumber": 72,
+  "pageLabel": "72",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 72",
+  "updatedAt": "2026-12-22"
+}

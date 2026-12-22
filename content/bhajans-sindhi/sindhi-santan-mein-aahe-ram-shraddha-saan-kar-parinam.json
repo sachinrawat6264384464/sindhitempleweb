@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-santan-mein-aahe-ram-shraddha-saan-kar-parinam",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-santan-mein-aahe-ram-shraddha-saan-kar-parinam",
+  "categoryId": "sindhi-raag-tori",
+  "categoryName": "रागु तोड़ी",
+  "romanCategoryName": "Raag Tori",
+  "title": "संतनि में आहे रामु, श्रद्धा सां करि परिनामु",
+  "romanTitle": "Santan Mein Aahe Ram, Shraddha Saan Kar Parinam",
+  "firstLine": "संतनि में आहे रामु, श्रद्धा सां करि परिनामु",
+  "heading": "।। रागु तोड़ी भजनु ।। 9 ।। 145 ।।",
+  "tek": [
+    "संतनि में आहे रामु, श्रद्धा सां करि परिनामु",
+    "सेवा करे पाइ सो सुखधामु"
+  ],
+  "romanTek": [
+    "Santan Mein Aahe Ram, Shraddha Saan Kar Parinam",
+    "Seva Kare Paai So Sukhdham"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "सन्त जो दर्शनु हरि जो दर्शनु, दर्शन सां थे तनु मनु परिसनु,",
+        "सन्त सगुण थी सुन्दरु श्यामु"
+      ],
+      "romanLines": [
+        "Sant Jo Darshan Hari Jo Darshan, Darshan Saan The Tan Man Parisan,",
+        "Sant Sagun Thi Sundar Shyam"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सन्त जी बाणी हरि जी बाणी, जिनि धारी तिनि मुक्ती माणी,",
+        "पुरि करे प्रेम जो दियनि था जामु"
+      ],
+      "romanLines": [
+        "Sant Ji Bani Hari Ji Bani, Jin Dhari Tin Mukti Mani,",
+        "Pur Kare Prem Jo Diyan Tha Jam"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सन्त जी सेवा हरि जी सेवा, जिनि कई तिनिये मिलिया मेवा,",
+        "रहनि सदा से था निष्कामु"
+      ],
+      "romanLines": [
+        "Sant Ji Seva Hari Ji Seva, Jin Kai Tinikhe Miliya Meva,",
+        "Rahan Sada Se Tha Nishkam"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "सन्त जी दाया हरि जी दाया,महिर सां जिनि दुख दरिद मिटाया,",
+        "कहे टेऊँ कनि पूरणु कामु"
+      ],
+      "romanLines": [
+        "Sant Ji Daya Hari Ji Dayamhir Saan Jin Dukh Darid Mitaya,",
+        "Kahe Teun Kan Puran Kam"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "संतनि में आहे रामु, श्रद्धा सां करि परिनामु",
+      "सेवा करे पाइ सो सुखधामु"
+    ],
+    [
+      "सन्त जो दर्शनु हरि जो दर्शनु, दर्शन सां थे तनु मनु परिसनु,",
+      "सन्त सगुण थी सुन्दरु श्यामु"
+    ],
+    [
+      "सन्त जी बाणी हरि जी बाणी, जिनि धारी तिनि मुक्ती माणी,",
+      "पुरि करे प्रेम जो दियनि था जामु"
+    ],
+    [
+      "सन्त जी सेवा हरि जी सेवा, जिनि कई तिनिये मिलिया मेवा,",
+      "रहनि सदा से था निष्कामु"
+    ],
+    [
+      "सन्त जी दाया हरि जी दाया,महिर सां जिनि दुख दरिद मिटाया,",
+      "कहे टेऊँ कनि पूरणु कामु"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Santan Mein Aahe Ram, Shraddha Saan Kar Parinam",
+      "Seva Kare Paai So Sukhdham"
+    ],
+    [
+      "Sant Jo Darshan Hari Jo Darshan, Darshan Saan The Tan Man Parisan,",
+      "Sant Sagun Thi Sundar Shyam"
+    ],
+    [
+      "Sant Ji Bani Hari Ji Bani, Jin Dhari Tin Mukti Mani,",
+      "Pur Kare Prem Jo Diyan Tha Jam"
+    ],
+    [
+      "Sant Ji Seva Hari Ji Seva, Jin Kai Tinikhe Miliya Meva,",
+      "Rahan Sada Se Tha Nishkam"
+    ],
+    [
+      "Sant Ji Daya Hari Ji Dayamhir Saan Jin Dukh Darid Mitaya,",
+      "Kahe Teun Kan Puran Kam"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-tori",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 9,
+  "overallOrder": 145,
+  "bhajanNumber": 145,
+  "pageNumber": 80,
+  "pageLabel": "80",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 80",
+  "updatedAt": "2026-12-22"
+}

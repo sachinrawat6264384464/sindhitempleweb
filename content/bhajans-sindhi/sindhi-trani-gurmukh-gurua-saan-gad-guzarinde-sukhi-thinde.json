@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-trani-gurmukh-gurua-saan-gad-guzarinde-sukhi-thinde",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-trani-gurmukh-gurua-saan-gad-guzarinde-sukhi-thinde",
+  "categoryId": "sindhi-raag-khambhaat",
+  "categoryName": "रागु खंभातु",
+  "romanCategoryName": "Raag Khambhaat",
+  "title": "बणी गुरमुखु गुरूअ सां गदु गुज़ारींदें सुखी थींदें",
+  "romanTitle": "Trani Gurmukh Gurua Saan Gad Guzarinde Sukhi Thinde",
+  "firstLine": "बणी गुरमुखु गुरूअ सां गदु गुज़ारींदें सुखी थींदें",
+  "heading": "।। रागु खंभातु भजनु ।। 11 ।। 392 ।।",
+  "tek": [
+    "बणी गुरमुखु गुरूअ सां गदु गुज़ारींदें सुखी थींदें",
+    "वठी सत् शब्दु सत्णुर खां उचारींदें सुखी थींदें"
+  ],
+  "romanTek": [
+    "Trani Gurmukh Gurua Saan Gad Guzarinde Sukhi Thinde",
+    "Vathi Sat Shabd Satgur Khaan Ucharinde Sukhi Thinde"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "गुरूअ जो शब्दु मनि धारे, चपल चित खे करे निषिचलु",
+        "सभिनि में रूपु सत्युर जो निहारींदें सुखी थींदें"
+      ],
+      "romanLines": [
+        "Jurua Jo Shabd Man Dhare, Chapal Chit Khe Kare Nihichal",
+        "Sabhin Mein Roop Satgur Jo Niharinde Sukhi Thinde"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "छदे ऱफ़िलत उथी जाणी, जपे भणिवान जो नालो",
+        "मुअल दिलि नाम सुमिरन सां जियारींदें सुखी थींदें"
+      ],
+      "romanLines": [
+        "Chhade Gafilat Uthi Jaagi, Jape Bhagivan Jo Nalo",
+        "Mual Dil Naam Sumiran Saan Jiyarinde Sukhi Thinden"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "टई पड़िदा हटाए छठि, कर्म निज ज्ञान भक्तीअ सां",
+        "धरे देवी जुणनि खे दिलि उजारींदें सुखी थींदें"
+      ],
+      "romanLines": [
+        "Uri Parida Hatae Chhad, Karm Nij Gyaan Bhaktia Saan",
+        "Dhare Devi Gunan Khe Dil Ujarinde Sukhi Thinde"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ लखे आतमु, ब्रह्म में थी सदा इस्थिति",
+        "भरम भोला सभी श्रांत्यूं निवारींदें सुखी थींदें"
+      ],
+      "romanLines": [
+        "Kahe Teun Lakhe Aatam, Brahm Mein Thi Sada Isthit",
+        "Bharam Bhola Sabhi Bhrantyun Nivarinde Sukhi Thinde"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "बणी गुरमुखु गुरूअ सां गदु गुज़ारींदें सुखी थींदें",
+      "वठी सत् शब्दु सत्णुर खां उचारींदें सुखी थींदें"
+    ],
+    [
+      "गुरूअ जो शब्दु मनि धारे, चपल चित खे करे निषिचलु",
+      "सभिनि में रूपु सत्युर जो निहारींदें सुखी थींदें"
+    ],
+    [
+      "छदे ऱफ़िलत उथी जाणी, जपे भणिवान जो नालो",
+      "मुअल दिलि नाम सुमिरन सां जियारींदें सुखी थींदें"
+    ],
+    [
+      "टई पड़िदा हटाए छठि, कर्म निज ज्ञान भक्तीअ सां",
+      "धरे देवी जुणनि खे दिलि उजारींदें सुखी थींदें"
+    ],
+    [
+      "कहे टेऊँ लखे आतमु, ब्रह्म में थी सदा इस्थिति",
+      "भरम भोला सभी श्रांत्यूं निवारींदें सुखी थींदें"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Trani Gurmukh Gurua Saan Gad Guzarinde Sukhi Thinde",
+      "Vathi Sat Shabd Satgur Khaan Ucharinde Sukhi Thinde"
+    ],
+    [
+      "Jurua Jo Shabd Man Dhare, Chapal Chit Khe Kare Nihichal",
+      "Sabhin Mein Roop Satgur Jo Niharinde Sukhi Thinde"
+    ],
+    [
+      "Chhade Gafilat Uthi Jaagi, Jape Bhagivan Jo Nalo",
+      "Mual Dil Naam Sumiran Saan Jiyarinde Sukhi Thinden"
+    ],
+    [
+      "Uri Parida Hatae Chhad, Karm Nij Gyaan Bhaktia Saan",
+      "Dhare Devi Gunan Khe Dil Ujarinde Sukhi Thinde"
+    ],
+    [
+      "Kahe Teun Lakhe Aatam, Brahm Mein Thi Sada Isthit",
+      "Bharam Bhola Sabhi Bhrantyun Nivarinde Sukhi Thinde"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-khambhaat",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 11,
+  "overallOrder": 392,
+  "bhajanNumber": 392,
+  "pageNumber": 217,
+  "pageLabel": "217",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 217",
+  "updatedAt": "2026-12-22"
+}

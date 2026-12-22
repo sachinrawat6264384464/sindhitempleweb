@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-re-man-prabhu-saan-kar-pyar",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-re-man-prabhu-saan-kar-pyar",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "रे मन प्रभूअ सां करि प्यारू",
+  "romanTitle": "Re Man Prabhu Saan Kar Pyar",
+  "firstLine": "रे मन प्रभूअ सां करि प्यारू",
+  "heading": "।। रागु भैरवी भजनु ।। 47 ।। 192 ।।",
+  "tek": [
+    "रे मन प्रभूअ सां करि प्यारू",
+    "पहिंजो मानुषु जनमु सुधारि"
+  ],
+  "romanTek": [
+    "Re Man Prabhu Saan Kar Pyar",
+    "Pahinjo Manush Janam Sudhar"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "माया मोह ममत खे त्याग हरिदमु थीउ हुशियारू",
+        "साध संगति हरि भगति करण में तुरितऊं थीउ तियारू"
+      ],
+      "romanLines": [
+        "Pamaya Moh Mamat Khe Tyage Hardam Thiu Hushiyar",
+        "Sadh Sangat Hari Bhagat Karan Mein Turitu Thiu Tiyar"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "नांगो आएं नांगो वेंदें मन में करि वीचारु",
+        "कोदी हिक भी खणंदें नां छो मेड़ें लाख हज़ार"
+      ],
+      "romanLines": [
+        "Nango Aaen Nango Venden Man Mein Kar Vichar",
+        "Krodi Hik Bhi Khananden Naan Chho Mere Lakh Hazar"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "जूठी काया जूठी माया जूठो सभु संसारु",
+        "मतिलब जा सभु संगी साथी मतिलब जो परिवारू"
+      ],
+      "romanLines": [
+        "Juthi Kaya Juthi Maya Jutho Sab Sansar",
+        "Pratilab Ja Sab Sangi Sathi Matilab Jo Parivar"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ करि प्रीति प्रभूअ सां छदे जगत वहिंवारू",
+        "हिति हुति तोसां संगी थींदो सोई सति करितारू"
+      ],
+      "romanLines": [
+        "Kahe Teun Kar Priti Prabhu Saan Chhade Jagat Vahinvar",
+        "Hit Hut Tosan Sangi Thindo Soi Sat Karitar"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "रे मन प्रभूअ सां करि प्यारू",
+      "पहिंजो मानुषु जनमु सुधारि"
+    ],
+    [
+      "माया मोह ममत खे त्याग हरिदमु थीउ हुशियारू",
+      "साध संगति हरि भगति करण में तुरितऊं थीउ तियारू"
+    ],
+    [
+      "नांगो आएं नांगो वेंदें मन में करि वीचारु",
+      "कोदी हिक भी खणंदें नां छो मेड़ें लाख हज़ार"
+    ],
+    [
+      "जूठी काया जूठी माया जूठो सभु संसारु",
+      "मतिलब जा सभु संगी साथी मतिलब जो परिवारू"
+    ],
+    [
+      "कहे टेऊँ करि प्रीति प्रभूअ सां छदे जगत वहिंवारू",
+      "हिति हुति तोसां संगी थींदो सोई सति करितारू"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Re Man Prabhu Saan Kar Pyar",
+      "Pahinjo Manush Janam Sudhar"
+    ],
+    [
+      "Pamaya Moh Mamat Khe Tyage Hardam Thiu Hushiyar",
+      "Sadh Sangat Hari Bhagat Karan Mein Turitu Thiu Tiyar"
+    ],
+    [
+      "Nango Aaen Nango Venden Man Mein Kar Vichar",
+      "Krodi Hik Bhi Khananden Naan Chho Mere Lakh Hazar"
+    ],
+    [
+      "Juthi Kaya Juthi Maya Jutho Sab Sansar",
+      "Pratilab Ja Sab Sangi Sathi Matilab Jo Parivar"
+    ],
+    [
+      "Kahe Teun Kar Priti Prabhu Saan Chhade Jagat Vahinvar",
+      "Hit Hut Tosan Sangi Thindo Soi Sat Karitar"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 47,
+  "overallOrder": 192,
+  "bhajanNumber": 192,
+  "pageNumber": 107,
+  "pageLabel": "107",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 107",
+  "updatedAt": "2026-12-22"
+}

@@ -19,7 +19,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "सत्युर दरि थी दांहीं, पयसि तिनीजे पांहीं ।",
+        "सत्युर दरि थी दांहीं, पयसि तिनीजे पांहीं",
         "तुरितु झली तिनि बांहीं, नेण छठियाऊं त पटे"
       ],
       "romanLines": [
@@ -30,7 +30,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "कौल अगे जे कयड़ा, ओदा अची से थियड़ा।",
+        "कौल अगे जे कयड़ा, ओदा अची से थियड़ा",
         "पारणु मूंखे पियड़ा, सिर तदहीं दिनुमि सटे"
       ],
       "romanLines": [
@@ -41,19 +41,18 @@
     {
       "verseNumber": 3,
       "lines": [
-        "जन",
-        "इश्क भुनी कई अबली, हुनर भुली विया नकुली।",
-        "झलिबसि कंहिंजे न झली, फट वियो फटियल जा फटे 3"
+        "इश्क भुनी कई अबली, हुनर भुली विया नकुली",
+        "झलिबसि कंहिंजे न झली, फट वियो फटियल जा फटे"
       ],
       "romanLines": [
-        "Jan Bhuja Kad Abla, Hunar Bhula | Vaya Nakulia",
+        "Dashk Bhuja Kad Abla, Hunar Bhula | Vaya Nakulia",
         "Jhalibas Kanhije Na Jhali, Phat Viyo Phatiyal Ja Phate"
       ]
     },
     {
       "verseNumber": 4,
       "lines": [
-        "टेऊँ छिनी जग नातो, नींहुं गुरनि सां लातो ।",
+        "टेऊँ छिनी जग नातो, नींहुं गुरनि सां लातो",
         "रोआं थी दींह रातो, झटिको दई दिलि विया झटे"
       ],
       "romanLines": [
@@ -67,20 +66,19 @@
       "संगु सरत्यूं थियो सत्युर सां, कर्मु लिख्यो केरु मटे"
     ],
     [
-      "सत्युर दरि थी दांहीं, पयसि तिनीजे पांहीं ।",
+      "सत्युर दरि थी दांहीं, पयसि तिनीजे पांहीं",
       "तुरितु झली तिनि बांहीं, नेण छठियाऊं त पटे"
     ],
     [
-      "कौल अगे जे कयड़ा, ओदा अची से थियड़ा।",
+      "कौल अगे जे कयड़ा, ओदा अची से थियड़ा",
       "पारणु मूंखे पियड़ा, सिर तदहीं दिनुमि सटे"
     ],
     [
-      "जन",
-      "इश्क भुनी कई अबली, हुनर भुली विया नकुली।",
-      "झलिबसि कंहिंजे न झली, फट वियो फटियल जा फटे 3"
+      "इश्क भुनी कई अबली, हुनर भुली विया नकुली",
+      "झलिबसि कंहिंजे न झली, फट वियो फटियल जा फटे"
     ],
     [
-      "टेऊँ छिनी जग नातो, नींहुं गुरनि सां लातो ।",
+      "टेऊँ छिनी जग नातो, नींहुं गुरनि सां लातो",
       "रोआं थी दींह रातो, झटिको दई दिलि विया झटे"
     ]
   ],
@@ -97,7 +95,7 @@
       "Paran Mukhe Piyra, Sir Tadhin Dinum Sate"
     ],
     [
-      "Jan Bhuja Kad Abla, Hunar Bhula | Vaya Nakulia",
+      "Dashk Bhuja Kad Abla, Hunar Bhula | Vaya Nakulia",
       "Jhalibas Kanhije Na Jhali, Phat Viyo Phatiyal Ja Phate"
     ],
     [
@@ -105,9 +103,7 @@
       "Roan Thi Dinh Rato, Jhatiko Dai Dil Viya Jhate"
     ]
   ],
-  "alternateSpellings": [
-    "Dashk Bhuja Kad Abla, Hunar Bhula | Vaya Nakulia"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-loraau",
     "sindhi-edition",
@@ -120,5 +116,5 @@
   "pageLabel": "296",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 296",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

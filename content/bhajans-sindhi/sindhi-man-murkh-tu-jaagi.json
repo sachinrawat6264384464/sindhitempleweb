@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-man-murkh-tu-jaagi",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-man-murkh-tu-jaagi",
+  "categoryId": "sindhi-raag-pahaari",
+  "categoryName": "रागु पहाड़ी",
+  "romanCategoryName": "Raag Pahaari",
+  "title": "मन मूर्ख तूं जाणी",
+  "romanTitle": "Man Murkh Tu Jaagi",
+  "firstLine": "मन मूर्ख तूं जाणी",
+  "heading": "।। रागु पहाड़ी भजनु ।। 25 ।। 470 ।।",
+  "tek": [
+    "मन मूर्ख तूं जाणी",
+    "ही जनमु सजायो करि, गुर चरननि में लायी"
+  ],
+  "romanTek": [
+    "Man Murkh Tu Jaagi",
+    "Hi Janam Sajayo Kar, Gur Charnan Mein Lagi"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "दई इन्द्रियुनि खे तालो",
+        "रही संतनि जे संग में, पीउ प्रेम संदो प्यालो"
+      ],
+      "romanLines": [
+        "Dai Indatriyun Khe Talo",
+        "Rahi Santan Je Sang Mein, Piu Prem Sando Pyalo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "हीअ मिथ्या थी माया",
+        "छदि बांवरु थिरि न रहे, जीअं दरिखत जी छाया"
+      ],
+      "romanLines": [
+        "Hia Mithya Thi Maya",
+        "Chhad Banvar Thir Na Rahe, Jian Darikhat Ji Chhaya"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "सिरि कालु बीठो आहे",
+        "रखु दावा ना दम जी, व अग लड़ कुछ ठाहे"
+      ],
+      "romanLines": [
+        "Sir Kaal Bitho Aahe",
+        "Rakh Dava Na Dam Ji, Vath Ag Lai Kuchh Thahe"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "जणु सुपने जिअं जाणी",
+        "कहे टेऊँ छदि तंहि, जपि रामु नामु प्राणी"
+      ],
+      "romanLines": [
+        "Jag Supne Jiyan Jaani",
+        "Kahe Teun Chhad Tahin, Jap Ram Naam Prani"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "मन मूर्ख तूं जाणी",
+      "ही जनमु सजायो करि, गुर चरननि में लायी"
+    ],
+    [
+      "दई इन्द्रियुनि खे तालो",
+      "रही संतनि जे संग में, पीउ प्रेम संदो प्यालो"
+    ],
+    [
+      "हीअ मिथ्या थी माया",
+      "छदि बांवरु थिरि न रहे, जीअं दरिखत जी छाया"
+    ],
+    [
+      "सिरि कालु बीठो आहे",
+      "रखु दावा ना दम जी, व अग लड़ कुछ ठाहे"
+    ],
+    [
+      "जणु सुपने जिअं जाणी",
+      "कहे टेऊँ छदि तंहि, जपि रामु नामु प्राणी"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Man Murkh Tu Jaagi",
+      "Hi Janam Sajayo Kar, Gur Charnan Mein Lagi"
+    ],
+    [
+      "Dai Indatriyun Khe Talo",
+      "Rahi Santan Je Sang Mein, Piu Prem Sando Pyalo"
+    ],
+    [
+      "Hia Mithya Thi Maya",
+      "Chhad Banvar Thir Na Rahe, Jian Darikhat Ji Chhaya"
+    ],
+    [
+      "Sir Kaal Bitho Aahe",
+      "Rakh Dava Na Dam Ji, Vath Ag Lai Kuchh Thahe"
+    ],
+    [
+      "Jag Supne Jiyan Jaani",
+      "Kahe Teun Chhad Tahin, Jap Ram Naam Prani"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-pahaari",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 25,
+  "overallOrder": 470,
+  "bhajanNumber": 470,
+  "pageNumber": 260,
+  "pageLabel": "260",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 260",
+  "updatedAt": "2026-12-22"
+}

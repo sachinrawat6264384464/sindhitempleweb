@@ -1,0 +1,105 @@
+{
+  "id": "sindhi-ri-munkhe-hardam-sacho-gyaan-de-tu",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-ri-munkhe-hardam-sacho-gyaan-de-tu",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "हरी मूंखे हरिव्मु सचो ज्ञानु दे तूं",
+  "romanTitle": "Ri Munkhe Hardam Sacho Gyaan De Tu",
+  "firstLine": "हरी मूंखे हरिव्मु सचो ज्ञानु दे तूं",
+  "heading": "।। रागु भैरवी भजनु ।। 20 ।। 165 ।।",
+  "tek": [
+    "हरी मूंखे हरिव्मु सचो ज्ञानु दे तूं",
+    "सचीअ शांति वारो सदा ध्यानु दे तूं"
+  ],
+  "romanTek": [
+    "Ri Munkhe Hardam Sacho Gyaan De Tu",
+    "Sachia Shanti Varo Sada Dhyan De Tu"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "रहे ताति तन में सदाई तन्हांजी",
+        "सचे प्रेम वारो सो परवानु दे तूं"
+      ],
+      "romanLines": [
+        "Rahe Tat Tan Mein Sadai Tavhanji",
+        "Sache Prem Varo So Parvan De Tu"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "सरे कीन साइत बिनां नाम तुंहिंजे",
+        "हरी नामु पंहिंजो त प्रधानु दे तूं"
+      ],
+      "romanLines": [
+        "Sare Kin Sait Bina Naam Tunhije",
+        "Hari Naam Pahinjo Ta Pradhan De Tu"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "दिसां प्रभू तुंहिंजो अख्युनि साणु दर्शनु",
+        "कहे टेऊँ मूंखे दरसु दानु दे तूं"
+      ],
+      "romanLines": [
+        "Disan Prabhu Tuhinjo Akhyun Saan Darshan",
+        "Kahe Teun Munkhe Daras Dan De Tu"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "हरी मूंखे हरिव्मु सचो ज्ञानु दे तूं",
+      "सचीअ शांति वारो सदा ध्यानु दे तूं"
+    ],
+    [
+      "रहे ताति तन में सदाई तन्हांजी",
+      "सचे प्रेम वारो सो परवानु दे तूं"
+    ],
+    [
+      "सरे कीन साइत बिनां नाम तुंहिंजे",
+      "हरी नामु पंहिंजो त प्रधानु दे तूं"
+    ],
+    [
+      "दिसां प्रभू तुंहिंजो अख्युनि साणु दर्शनु",
+      "कहे टेऊँ मूंखे दरसु दानु दे तूं"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Ri Munkhe Hardam Sacho Gyaan De Tu",
+      "Sachia Shanti Varo Sada Dhyan De Tu"
+    ],
+    [
+      "Rahe Tat Tan Mein Sadai Tavhanji",
+      "Sache Prem Varo So Parvan De Tu"
+    ],
+    [
+      "Sare Kin Sait Bina Naam Tunhije",
+      "Hari Naam Pahinjo Ta Pradhan De Tu"
+    ],
+    [
+      "Disan Prabhu Tuhinjo Akhyun Saan Darshan",
+      "Kahe Teun Munkhe Daras Dan De Tu"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 20,
+  "overallOrder": 165,
+  "bhajanNumber": 165,
+  "pageNumber": 91,
+  "pageLabel": "91",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 91",
+  "updatedAt": "2026-12-22"
+}

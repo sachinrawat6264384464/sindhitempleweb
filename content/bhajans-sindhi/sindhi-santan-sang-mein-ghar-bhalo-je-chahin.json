@@ -23,7 +23,7 @@
         "दिलि दबुलीअ में धारि"
       ],
       "romanLines": [
-        "Sant Sachan Vachan Khe Saraph Jaani, Vachan Amolak Lal Pachhani,",
+        "Pant Sachan Vachan Khe Saraph Jaani, Vachan Amolak Lal Pachhani,",
         "Dil Dabulia Mein Dhar"
       ]
     },
@@ -45,7 +45,7 @@
         "तनु मनु तिनितां वारि"
       ],
       "romanLines": [
-        "Sant Sipia Sam Jag Mein Ahinimotin Jahira Vachan Sunain,",
+        "Pant Sipia Sam Jag Mein Ahinimotin Jahira Vachan Sunain,",
         "Tan Man Tinitan Var"
       ]
     },
@@ -56,17 +56,8 @@
         "टेऊँ से न विसारि"
       ],
       "romanLines": [
-        "Sant Vachan Bar Bij Barabar, Bij Chandrama Je Han Samsar,",
+        "Pant Vachan Bar Bij Barabar, Bij Chandrama Je Han Samsar,",
         "= Teun Se Na Visar"
-      ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "डा"
-      ],
-      "romanLines": [
-        "Daa"
       ]
     }
   ],
@@ -89,9 +80,6 @@
     [
       "संत वचन बड़ बीज बराबरि, बीज चन्द्रमा जे हनि समसरि,",
       "टेऊँ से न विसारि"
-    ],
-    [
-      "डा"
     ]
   ],
   "romanLyrics": [
@@ -99,7 +87,7 @@
       "Santan Sang Mein Ghar, Bhalo Je Chahin"
     ],
     [
-      "Sant Sachan Vachan Khe Saraph Jaani, Vachan Amolak Lal Pachhani,",
+      "Pant Sachan Vachan Khe Saraph Jaani, Vachan Amolak Lal Pachhani,",
       "Dil Dabulia Mein Dhar"
     ],
     [
@@ -107,22 +95,15 @@
       "Bhanvar Bani Khan Sar"
     ],
     [
-      "Sant Sipia Sam Jag Mein Ahinimotin Jahira Vachan Sunain,",
+      "Pant Sipia Sam Jag Mein Ahinimotin Jahira Vachan Sunain,",
       "Tan Man Tinitan Var"
     ],
     [
-      "Sant Vachan Bar Bij Barabar, Bij Chandrama Je Han Samsar,",
+      "Pant Vachan Bar Bij Barabar, Bij Chandrama Je Han Samsar,",
       "= Teun Se Na Visar"
-    ],
-    [
-      "Daa"
     ]
   ],
-  "alternateSpellings": [
-    "Pant Sachan Vachan Khe Saraph Jaani, Vachan Amolak Lal Pachhani,",
-    "Pant Sipia Sam Jag Mein Ahinimotin Jahira Vachan Sunain,",
-    "Pant Vachan Bar Bij Barabar, Bij Chandrama Je Han Samsar,"
-  ],
+  "alternateSpellings": [],
   "tags": [
     "raag-saarang",
     "sindhi-edition",
@@ -135,5 +116,5 @@
   "pageLabel": "227",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 227",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

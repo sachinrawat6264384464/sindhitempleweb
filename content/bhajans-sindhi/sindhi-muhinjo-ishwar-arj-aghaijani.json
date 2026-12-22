@@ -10,7 +10,7 @@
   "firstLine": "मुंहिंजो ईश्वर अर्जु अघाइजांड",
   "heading": "।। रागु कंसो भजनु ।। 15 ।। 442 ।।",
   "tek": [
-    "मुंहिंजो ईश्वर अर्जु अघाइजांड ।",
+    "मुंहिंजो ईश्वर अर्जु अघाइजांड",
     "पंहिंजे चरन कमल में लगयाइजांइ"
   ],
   "romanTek": [
@@ -61,20 +61,11 @@
         "Kahe Teun Hari Kin Visarij, Hardam Kripa Drishti Dharij,",
         "Bhavsidh Khaan Paar Pujaijani"
       ]
-    },
-    {
-      "verseNumber": 5,
-      "lines": [
-        "डी"
-      ],
-      "romanLines": [
-        "Di"
-      ]
     }
   ],
   "lyrics": [
     [
-      "मुंहिंजो ईश्वर अर्जु अघाइजांड ।",
+      "मुंहिंजो ईश्वर अर्जु अघाइजांड",
       "पंहिंजे चरन कमल में लगयाइजांइ"
     ],
     [
@@ -92,9 +83,6 @@
     [
       "कहे टेऊँ हरि कीन विसारिज, हरिदमु कृपा दृष्टी धारिजि,",
       "भवसिंधु खां पारि पुजाइजांइ"
-    ],
-    [
-      "डी"
     ]
   ],
   "romanLyrics": [
@@ -117,9 +105,6 @@
     [
       "Kahe Teun Hari Kin Visarij, Hardam Kripa Drishti Dharij,",
       "Bhavsidh Khaan Paar Pujaijani"
-    ],
-    [
-      "Di"
     ]
   ],
   "alternateSpellings": [],
@@ -135,5 +120,5 @@
   "pageLabel": "245",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 245",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

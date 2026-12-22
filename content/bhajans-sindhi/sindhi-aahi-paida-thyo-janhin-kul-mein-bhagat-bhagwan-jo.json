@@ -1,0 +1,124 @@
+{
+  "id": "sindhi-aahi-paida-thyo-janhin-kul-mein-bhagat-bhagwan-jo",
+  "bookId": "shri-amarapur-vaani-sindhi",
+  "slug": "sindhi-aahi-paida-thyo-janhin-kul-mein-bhagat-bhagwan-jo",
+  "categoryId": "sindhi-raag-bhairvi",
+  "categoryName": "रागु भैरवी",
+  "romanCategoryName": "Raag Bhairvi",
+  "title": "आहि पैदा थ्यो जंहीं कुल में भगतु भगिवान जो",
+  "romanTitle": "Aahi Paida Thyo Janhin Kul Mein Bhagat Bhagwan Jo",
+  "firstLine": "आहि पैदा थ्यो जंहीं कुल में भगतु भगिवान जो",
+  "heading": "।। रागु भैरवी भजनु ।। 31 ।। 176 ।।",
+  "tek": [
+    "आहि पैदा थ्यो जंहीं कुल में भगतु भगिवान जो",
+    "सो सदा आबादु आ कुलु सुपातर संतान जो"
+  ],
+  "romanTek": [
+    "Aahi Paida Thyo Janhin Kul Mein Bhagat Bhagwan Jo",
+    "So Sada Abad Aa Kul Supatar Santan Jo"
+  ],
+  "verses": [
+    {
+      "verseNumber": 1,
+      "lines": [
+        "जो रहे भणिवान जे भयितीअ में भरिपूरु थो",
+        "देश कुल जे सो मथां झंडो झुलाए शान जो"
+      ],
+      "romanLines": [
+        "Jo Rahe Bhaghnivan Je Bhagitia Mein Bharipur Tho",
+        "Desh Kul Je So Mathan Jhando Jhulae Shan Jo"
+      ]
+    },
+    {
+      "verseNumber": 2,
+      "lines": [
+        "अमरु प्यालो प्रेम सां पीतो जंहीं गुरदेव जो",
+        "भाव भणितीअ सां भरे सो हृदो हर इन्सान जो"
+      ],
+      "romanLines": [
+        "Amar Pyalo Prem Saan Pito Janhin Gurdev Jo",
+        "Bhav Bhagritia Saan Bhare So Hrido Har Insan Jo"
+      ]
+    },
+    {
+      "verseNumber": 3,
+      "lines": [
+        "थी वसे जंहिंमें सदा जोती सचे जगदीश जी",
+        "भाल तंहिंजे में रहे चिमिको तंहीं नीशान जो"
+      ],
+      "romanLines": [
+        "Thi Vase Janhimen Sada Joti Sache Jagdish Ji",
+        "Bhal Tanhije Mein Rahe Chimiko Tanhin Nishan Jo"
+      ]
+    },
+    {
+      "verseNumber": 4,
+      "lines": [
+        "कहे टेऊँ ज्ञान जुण वारो लखनि में लालु को",
+        "तंहिं मथां सभुको करे कुरिबानु परहिंजी जानि जो"
+      ],
+      "romanLines": [
+        "Kahe Teun Gyaan Gun Varo Lakhan Mein Lal Ko",
+        "Tahin Mathan Sabhuko Kare Kuriban Pahtiji Jan Jo"
+      ]
+    }
+  ],
+  "lyrics": [
+    [
+      "आहि पैदा थ्यो जंहीं कुल में भगतु भगिवान जो",
+      "सो सदा आबादु आ कुलु सुपातर संतान जो"
+    ],
+    [
+      "जो रहे भणिवान जे भयितीअ में भरिपूरु थो",
+      "देश कुल जे सो मथां झंडो झुलाए शान जो"
+    ],
+    [
+      "अमरु प्यालो प्रेम सां पीतो जंहीं गुरदेव जो",
+      "भाव भणितीअ सां भरे सो हृदो हर इन्सान जो"
+    ],
+    [
+      "थी वसे जंहिंमें सदा जोती सचे जगदीश जी",
+      "भाल तंहिंजे में रहे चिमिको तंहीं नीशान जो"
+    ],
+    [
+      "कहे टेऊँ ज्ञान जुण वारो लखनि में लालु को",
+      "तंहिं मथां सभुको करे कुरिबानु परहिंजी जानि जो"
+    ]
+  ],
+  "romanLyrics": [
+    [
+      "Aahi Paida Thyo Janhin Kul Mein Bhagat Bhagwan Jo",
+      "So Sada Abad Aa Kul Supatar Santan Jo"
+    ],
+    [
+      "Jo Rahe Bhaghnivan Je Bhagitia Mein Bharipur Tho",
+      "Desh Kul Je So Mathan Jhando Jhulae Shan Jo"
+    ],
+    [
+      "Amar Pyalo Prem Saan Pito Janhin Gurdev Jo",
+      "Bhav Bhagritia Saan Bhare So Hrido Har Insan Jo"
+    ],
+    [
+      "Thi Vase Janhimen Sada Joti Sache Jagdish Ji",
+      "Bhal Tanhije Mein Rahe Chimiko Tanhin Nishan Jo"
+    ],
+    [
+      "Kahe Teun Gyaan Gun Varo Lakhan Mein Lal Ko",
+      "Tahin Mathan Sabhuko Kare Kuriban Pahtiji Jan Jo"
+    ]
+  ],
+  "alternateSpellings": [],
+  "tags": [
+    "raag-bhairvi",
+    "sindhi-edition",
+    "amarapur-vaani-sindhi"
+  ],
+  "displayOrder": 31,
+  "overallOrder": 176,
+  "bhajanNumber": 176,
+  "pageNumber": 97,
+  "pageLabel": "97",
+  "isDemo": false,
+  "source": "Shri Amarapur Vaani (Sindhi) — Page 97",
+  "updatedAt": "2026-12-22"
+}

@@ -10,7 +10,7 @@
   "firstLine": "हरहृधि में दिसु रामु सचो तूं, न्यापकु विसु जो धणी धणी",
   "heading": "।। रागु भैरवी भजनु ।। 70 ।। 215 ।।",
   "tek": [
-    "हरहृधि में दिसु रामु सचो तूं, न्यापकु विसु जो धणी धणी।",
+    "हरहृधि में दिसु रामु सचो तूं, न्यापकु विसु जो धणी धणी",
     "सम दृष्टीअ सां साहिब खे तूं प्यारा वेंदे वणी वणी"
   ],
   "romanTek": [
@@ -56,20 +56,11 @@
         "Sab Mein Hik Sania Khe Jaani Seva Saan Hadh Harij,",
         "Inhia Bhav Saan Paaye Vadh Tu Mukti Vari Mani Mani"
       ]
-    },
-    {
-      "verseNumber": 4,
-      "lines": [
-        "जिन"
-      ],
-      "romanLines": [
-        "Jin"
-      ]
     }
   ],
   "lyrics": [
     [
-      "हरहृधि में दिसु रामु सचो तूं, न्यापकु विसु जो धणी धणी।",
+      "हरहृधि में दिसु रामु सचो तूं, न्यापकु विसु जो धणी धणी",
       "सम दृष्टीअ सां साहिब खे तूं प्यारा वेंदे वणी वणी"
     ],
     [
@@ -86,9 +77,6 @@
       "कहे टेऊँ हीअ सुन्दरु शिक्षा मन तूं दिलि में धारिजि,",
       "सभ में हिक सांईअ खे जाणी सेवा सां हढ़ हारिजि,",
       "इन्हीअ भाव सां पाए वु तूं मुक्तीअ वारी मणी मणी"
-    ],
-    [
-      "जिन"
     ]
   ],
   "romanLyrics": [
@@ -110,9 +98,6 @@
       "Kahe Teun Hia Sundar Shiksha Man Tu Dil Mein Dharij,",
       "Sab Mein Hik Sania Khe Jaani Seva Saan Hadh Harij,",
       "Inhia Bhav Saan Paaye Vadh Tu Mukti Vari Mani Mani"
-    ],
-    [
-      "Jin"
     ]
   ],
   "alternateSpellings": [],
@@ -128,5 +113,5 @@
   "pageLabel": "121",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 121",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }

@@ -10,7 +10,7 @@
   "firstLine": "मूंखे जोगी यादि पवनि",
   "heading": "।। रागु भैरवी भजनु ।। 59 ।। 204 ।।",
   "tek": [
-    "मूंखे जोगी यादि पवनि ।",
+    "मूंखे जोगी यादि पवनि",
     "जिनि नाम जो दानु दिनों, से सामी शाल मिलनि"
   ],
   "romanTek": [
@@ -21,7 +21,7 @@
     {
       "verseNumber": 1,
       "lines": [
-        "जिते जोगिनि कया देरा, उते खूबु मता मेड़ा।",
+        "जिते जोगिनि कया देरा, उते खूबु मता मेड़ा",
         "तिनि जोथिनि धारां से, थ्यूं मढ़ियूं कीन सुहनि"
       ],
       "romanLines": [
@@ -32,7 +32,7 @@
     {
       "verseNumber": 2,
       "lines": [
-        "जिनि जोगिनि जाणायो, हरि रंगु सचो लायो ।",
+        "जिनि जोगिनि जाणायो, हरि रंगु सचो लायो",
         "तिनि संतनि खे सारे, था नेंणें नार वहनि"
       ],
       "romanLines": [
@@ -43,7 +43,7 @@
     {
       "verseNumber": 3,
       "lines": [
-        "करे अनभै जी बोली, दरी दिलि जी जिनि खोली।",
+        "करे अनभै जी बोली, दरी दिलि जी जिनि खोली",
         "तिनि सामिनि जा मूंखे, शल दर्शन सेघु थियनि"
       ],
       "romanLines": [
@@ -54,37 +54,34 @@
     {
       "verseNumber": 4,
       "lines": [
-        "जन",
-        "उठे दींहं कद्हिं थींदा, करे महिर अडणि ईंदा ।",
+        "उठे दींहं कद्हिं थींदा, करे महिर अडणि ईंदा",
         "कहे टेऊँ दरसु दई, शल मूंखे पंहिंजो कनि"
       ],
       "romanLines": [
-        "Jan",
-        "Uthe Dinhan Kadhin Thindaa, Kare Mahir Adni Indaa.",
-        "Kahe Teun Darsu Dai, Shal Munkhe Panhinjo Kani"
+        "Uthe Dinhan Kadhin Thindaa, Kare Mahir Adni Indaa",
+        "Kahe Teun Daras Dai, Shal Munkhe Pahijo Kan"
       ]
     }
   ],
   "lyrics": [
     [
-      "मूंखे जोगी यादि पवनि ।",
+      "मूंखे जोगी यादि पवनि",
       "जिनि नाम जो दानु दिनों, से सामी शाल मिलनि"
     ],
     [
-      "जिते जोगिनि कया देरा, उते खूबु मता मेड़ा।",
+      "जिते जोगिनि कया देरा, उते खूबु मता मेड़ा",
       "तिनि जोथिनि धारां से, थ्यूं मढ़ियूं कीन सुहनि"
     ],
     [
-      "जिनि जोगिनि जाणायो, हरि रंगु सचो लायो ।",
+      "जिनि जोगिनि जाणायो, हरि रंगु सचो लायो",
       "तिनि संतनि खे सारे, था नेंणें नार वहनि"
     ],
     [
-      "करे अनभै जी बोली, दरी दिलि जी जिनि खोली।",
+      "करे अनभै जी बोली, दरी दिलि जी जिनि खोली",
       "तिनि सामिनि जा मूंखे, शल दर्शन सेघु थियनि"
     ],
     [
-      "जन",
-      "उठे दींहं कद्हिं थींदा, करे महिर अडणि ईंदा ।",
+      "उठे दींहं कद्हिं थींदा, करे महिर अडणि ईंदा",
       "कहे टेऊँ दरसु दई, शल मूंखे पंहिंजो कनि"
     ]
   ],
@@ -106,14 +103,12 @@
       "Tin Samin Ja Munkhe, Shal Darshan Segh Thiyan"
     ],
     [
-      "Jan",
-      "Uthe Dinhan Kadhin Thindaa, Kare Mahir Adni Indaa.",
-      "Kahe Teun Darsu Dai, Shal Munkhe Panhinjo Kani"
+      "Uthe Dinhan Kadhin Thindaa, Kare Mahir Adni Indaa",
+      "Kahe Teun Daras Dai, Shal Munkhe Pahijo Kan"
     ]
   ],
   "alternateSpellings": [
-    "39 Dah Kah Nali, Kir Nahar Jada 28",
-    "Kahe Teun Daras Dai, Shal Munkhe Pahijo Kan"
+    "39 Dah Kah Nali, Kir Nahar Jada 28"
   ],
   "tags": [
     "raag-bhairvi",
@@ -127,5 +122,5 @@
   "pageLabel": "113",
   "isDemo": false,
   "source": "Shri Amarapur Vaani (Sindhi) — Page 113",
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }
