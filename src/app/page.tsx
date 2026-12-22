@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { BookOpen, ArrowRight } from "lucide-react";
 import { getAllCategories, getAllBhajans } from "@/lib/content";
 import { SITE_CONFIG, getCanonicalUrl } from "@/lib/config";
@@ -53,27 +52,7 @@ export default async function HomePage() {
       <JsonLd data={websiteSchema} />
 
       {/* Hero Section */}
-      <section className="text-center max-w-4xl mx-auto pt-0 pb-2">
-        <div className="inline-flex items-center gap-3 mb-3 p-1.5 pr-4 rounded-full bg-[#f9d5a6]/35 border border-[#e5be8d] shadow-xs">
-          <div className="relative w-10 h-10 rounded-full overflow-hidden border border-[#e5be8d] bg-white shrink-0">
-            <Image
-              src="/image.png"
-              alt="Shri Amarapur Darbar Official Logo"
-              fill
-              className="object-cover"
-              priority
-            />
-          </div>
-          <div className="text-left">
-            <p className="text-xs font-bold text-[#3b1e06] uppercase tracking-wide">
-              श्री अमरापुर वाणी • Hindi &amp; Sindhi Editions
-            </p>
-            <p className="text-[11px] text-[#5c3714]">
-              सद्गुरु स्वामी तेऊँराम जी महाराज • {allBhajans.length} भजन • {categories.length} राग व खंड
-            </p>
-          </div>
-        </div>
-
+      <section className="text-center max-w-4xl mx-auto pt-2 pb-2">
         <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-stone-900 tracking-tight leading-tight">
           सिंधी भजन लिरिक्स
           <span className="block text-xl sm:text-2xl md:text-3xl font-sans font-medium text-[#7a3e0f] mt-1.5">
