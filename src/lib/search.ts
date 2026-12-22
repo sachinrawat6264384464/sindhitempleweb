@@ -373,6 +373,45 @@ function getPrepared(record: SearchRecord): PreparedRecord {
 }
 
 /**
+ * Pre-warms phonetic & normalized search caches in small async chunks so the first keystroke never blocks typing.
+ */
+export function warmupSearchIndexRecords(records: SearchRecord[]): () => void {
+  if (typeof window === "undefined" || records.length === 0) {
+    return () => {};
+  }
+  let cancelled = false;
+  let idx = 0;
+  const CHUNK_SIZE = 100;
+
+  const scheduleNext = () => {
+    if (cancelled || idx >= records.length) return;
+    const runSlice = () => {
+      if (cancelled) return;
+      const end = Math.min(idx + CHUNK_SIZE, records.length);
+      for (; idx < end; idx++) {
+        if (!preparedCache.has(records[idx])) {
+          getPrepared(records[idx]);
+        }
+      }
+      if (idx < records.length) {
+        scheduleNext();
+      }
+    };
+    const w = window as unknown as { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number };
+    if (typeof w.requestIdleCallback === "function") {
+      w.requestIdleCallback(runSlice, { timeout: 120 });
+    } else {
+      window.setTimeout(runSlice, 8);
+    }
+  };
+
+  scheduleNext();
+  return () => {
+    cancelled = true;
+  };
+}
+
+/**
  * Performs fast, multi-dimensional, cross-script & pronunciation-aware search over bhajans.
  */
 export function filterAndRankBhajans(

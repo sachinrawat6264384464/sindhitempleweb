@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useEffect, useCallback, useRef } from "react";
+import { useState, useMemo, useEffect, useCallback, useRef, useDeferredValue } from "react";
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
 import {
   Search,
@@ -15,7 +15,11 @@ import {
   Sparkles,
 } from "lucide-react";
 import { SearchRecord, Category } from "@/lib/types";
-import { filterAndRankBhajans, FilterState } from "@/lib/search";
+import {
+  filterAndRankBhajans,
+  FilterState,
+  warmupSearchIndexRecords,
+} from "@/lib/search";
 import type {
   AutocompleteSuggestion,
   SearchApiResponse,
@@ -92,11 +96,23 @@ export default function BhajanLibraryClient({
 
   const searchBoxRef = useRef<HTMLDivElement>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const urlSyncTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const lastPushedUrlRef = useRef<string | null>(null);
+  const deferredQuery = useDeferredValue(filters.query);
+
+  // Pre-warm phonetic index asynchronously so typing never freezes
+  useEffect(() => {
+    return warmupSearchIndexRecords(initialRecords);
+  }, [initialRecords]);
 
   // Synchronize state when browser back/forward changes URL search parameters
   useEffect(() => {
+    const currentUrl = `${pathname}${searchParams.toString() ? `?${searchParams.toString()}` : ""}`;
+    if (lastPushedUrlRef.current === currentUrl) {
+      return;
+    }
     setFilters(getInitialFilters());
-  }, [getInitialFilters]);
+  }, [getInitialFilters, pathname, searchParams]);
 
   // Close autocomplete on outside click
   useEffect(() => {
@@ -142,10 +158,27 @@ export default function BhajanLibraryClient({
 
       const queryString = params.toString();
       const newUrl = queryString ? `${pathname}?${queryString}` : pathname;
+      lastPushedUrlRef.current = newUrl;
       router.replace(newUrl, { scroll: false });
     },
     [pathname, router]
   );
+
+  const scheduleUrlSync = useCallback(
+    (newFilters: FilterState & { page: number; noCorrect: boolean }) => {
+      if (urlSyncTimerRef.current) clearTimeout(urlSyncTimerRef.current);
+      urlSyncTimerRef.current = setTimeout(() => {
+        updateUrl(newFilters);
+      }, 350);
+    },
+    [updateUrl]
+  );
+
+  useEffect(() => {
+    return () => {
+      if (urlSyncTimerRef.current) clearTimeout(urlSyncTimerRef.current);
+    };
+  }, []);
 
   const hasTextQuery = filters.query.trim().length > 0;
 
@@ -259,10 +292,12 @@ export default function BhajanLibraryClient({
   const handleQueryChange = (q: string, forceNoCorrect = false) => {
     const next = { ...filters, query: q, page: 1, noCorrect: forceNoCorrect };
     setFilters(next);
-    updateUrl(next);
+    // Debounce Next.js URL update while typing so router navigation never blocks keystrokes
+    scheduleUrlSync(next);
   };
 
   const handleClearQuery = () => {
+    if (urlSyncTimerRef.current) clearTimeout(urlSyncTimerRef.current);
     const next = { ...filters, query: "", page: 1, noCorrect: false };
     setFilters(next);
     updateUrl(next);
@@ -367,12 +402,13 @@ export default function BhajanLibraryClient({
     return map;
   }, [initialRecords]);
 
-  // Local client filtering used when browsing without a query (or as instant fallback before API returns)
-  const localFilteredResults = useMemo(() => {
-    return filterAndRankBhajans(initialRecords, filters);
-  }, [initialRecords, filters]);
+  // Local client filtering used when browsing without a query (or as non-blocking instant fallback)
+  const useServerResults = hasTextQuery && apiResponse !== null && apiResponse.query.trim().toLowerCase() === filters.query.trim().toLowerCase();
 
-  const useServerResults = hasTextQuery && apiResponse !== null;
+  const localFilteredResults = useMemo(() => {
+    if (useServerResults) return [];
+    return filterAndRankBhajans(initialRecords, { ...filters, query: deferredQuery });
+  }, [useServerResults, initialRecords, filters, deferredQuery]);
 
   const totalCount = useServerResults
     ? apiResponse.total
@@ -507,13 +543,19 @@ export default function BhajanLibraryClient({
           {autocompleteOpen &&
             filters.query.trim().length >= 2 &&
             autocompleteItems.length > 0 && (
-              <div className="absolute left-0 right-0 top-full mt-1.5 z-40 bg-white rounded-xl border border-stone-200 shadow-xl overflow-hidden divide-y divide-stone-100">
+              <div
+                onMouseDown={(e) => e.preventDefault()}
+                className="absolute left-0 right-0 top-full mt-1.5 z-40 bg-white rounded-xl border border-stone-200 shadow-xl overflow-hidden divide-y divide-stone-100"
+              >
                 {autocompleteItems.map((ac, idx) => {
                   const active = idx === acActiveIndex;
                   return (
                     <button
                       key={`${ac.type}-${ac.normalized}`}
                       type="button"
+                      onMouseEnter={() => {
+                        if (ac.type === "title" && ac.slug) router.prefetch(`/bhajans/${ac.slug}`);
+                      }}
                       onClick={() => {
                         setAutocompleteOpen(false);
                         setAcActiveIndex(-1);

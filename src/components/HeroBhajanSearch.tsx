@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useRef, useEffect, useCallback } from "react";
+import { useState, useMemo, useRef, useEffect, useCallback, useDeferredValue } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
@@ -14,7 +14,11 @@ import {
   CornerDownLeft,
 } from "lucide-react";
 import { Category, SearchRecord } from "@/lib/types";
-import { filterAndRankBhajans, findMatchingSnippet } from "@/lib/search";
+import {
+  filterAndRankBhajans,
+  findMatchingSnippet,
+  warmupSearchIndexRecords,
+} from "@/lib/search";
 import type {
   AutocompleteSuggestion,
   SearchApiResponse,
@@ -104,6 +108,9 @@ export default function HeroBhajanSearch({
   const [activeIndex, setActiveIndex] = useState<number>(-1);
   const containerRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
+  const isPointerInResultsRef = useRef(false);
+  const pendingDbResponseRef = useRef<SearchApiResponse | null>(null);
+  const deferredQuery = useDeferredValue(query);
 
   // Preload instant index cleanly in background
   useEffect(() => {
@@ -151,14 +158,20 @@ export default function HeroBhajanSearch({
     }));
   }, [localIndex]);
 
+  // Pre-warm search tokenization in idle chunks so typing never lags on first keystroke
+  useEffect(() => {
+    if (localSearchRecords.length === 0) return;
+    return warmupSearchIndexRecords(localSearchRecords);
+  }, [localSearchRecords]);
+
   const visibleCategories = useMemo(() => {
     if (selectedBook === "all") return categories;
     return categories.filter((c) => (c.bookId || HINDI_BOOK_ID) === selectedBook);
   }, [categories, selectedBook]);
 
-  // Sub-5ms local instant results shown immediately while DB RRF & spell-correction sync
+  // Non-blocking deferred local results shown immediately while DB RRF & spell-correction sync
   const instantLocalResults = useMemo(() => {
-    const rawQuery = query.trim();
+    const rawQuery = deferredQuery.trim();
     if (
       (!rawQuery && selectedCategory === "all" && selectedBook === "all") ||
       localSearchRecords.length === 0
@@ -203,7 +216,7 @@ export default function HeroBhajanSearch({
         score,
       })),
     };
-  }, [query, selectedCategory, selectedBook, localSearchRecords]);
+  }, [deferredQuery, selectedCategory, selectedBook, localSearchRecords]);
 
   // Debounced Neon PostgreSQL search + autocomplete enrichment
   useEffect(() => {
@@ -211,6 +224,7 @@ export default function HeroBhajanSearch({
     if (!trimmed && selectedCategory === "all") {
       setAutocompleteItems([]);
       setSearchResponse(null);
+      pendingDbResponseRef.current = null;
       setIsFetchingDb(false);
       return;
     }
@@ -245,7 +259,16 @@ export default function HeroBhajanSearch({
         const [sData, acData] = await Promise.all([searchPromise, acPromise]);
         if (controller.signal.aborted) return;
 
-        if (sData) setSearchResponse(sData as SearchApiResponse);
+        if (sData) {
+          const typed = sData as SearchApiResponse;
+          // Do not unmount/reorder result rows while pointer is hovering/clicking inside dropdown
+          if (isPointerInResultsRef.current) {
+            pendingDbResponseRef.current = typed;
+          } else {
+            pendingDbResponseRef.current = null;
+            setSearchResponse(typed);
+          }
+        }
         if (acData && Array.isArray(acData.suggestions)) {
           setAutocompleteItems(acData.suggestions);
         } else {
@@ -258,7 +281,7 @@ export default function HeroBhajanSearch({
           setIsFetchingDb(false);
         }
       }
-    }, 150);
+    }, 170);
 
     return () => {
       clearTimeout(timer);
@@ -342,6 +365,14 @@ export default function HeroBhajanSearch({
     () => autocompleteItems.filter((a) => a.type !== "title").slice(0, 4),
     [autocompleteItems]
   );
+
+  // Prefetch top visible bhajan routes so clicking navigates instantaneously
+  useEffect(() => {
+    if (!isFocused || displayResults.length === 0) return;
+    for (const item of displayResults.slice(0, 3)) {
+      router.prefetch(`/bhajans/${item.slug}`);
+    }
+  }, [isFocused, displayResults, router]);
 
   const totalNavigable = visibleAutocomplete.length + displayResults.length;
 
@@ -552,6 +583,10 @@ export default function HeroBhajanSearch({
         <div
           className="absolute left-0 right-0 top-full mt-2 z-50 bg-white rounded-2xl border border-[#e5be8d] shadow-2xl overflow-hidden max-h-[75vh] flex flex-col"
           role="listbox"
+          onMouseDown={(e) => {
+            // Keep input focused & prevent blur-race swallowing clicks on dropdown controls
+            e.preventDefault();
+          }}
         >
           {/* Header Bar */}
           <div className="px-3 sm:px-4 py-2 bg-[#f9d5a6]/25 border-b border-[#e5be8d]/60 flex items-center justify-between text-xs shrink-0 gap-2">
@@ -632,7 +667,23 @@ export default function HeroBhajanSearch({
           )}
 
           {/* Results List */}
-          <div className="overflow-y-auto divide-y divide-stone-100 flex-1">
+          <div
+            className="overflow-y-auto divide-y divide-stone-100 flex-1"
+            onPointerEnter={() => {
+              isPointerInResultsRef.current = true;
+            }}
+            onPointerLeave={() => {
+              isPointerInResultsRef.current = false;
+              if (pendingDbResponseRef.current) {
+                const pending = pendingDbResponseRef.current;
+                pendingDbResponseRef.current = null;
+                setSearchResponse(pending);
+              }
+            }}
+            onTouchStart={() => {
+              isPointerInResultsRef.current = true;
+            }}
+          >
             {isFetchingDb && displayResults.length === 0 ? (
               <div className="p-4 space-y-3">
                 {[1, 2, 3].map((i) => (
@@ -647,10 +698,18 @@ export default function HeroBhajanSearch({
                 const navIdx = visibleAutocomplete.length + idx;
                 const isSelected = activeIndex === navIdx;
                 return (
-                  <button
+                  <Link
                     key={bhajan.id}
-                    type="button"
-                    onClick={() => handleSelectBhajan(bhajan.slug, bhajan.id)}
+                    href={`/bhajans/${bhajan.slug}`}
+                    prefetch={true}
+                    onMouseEnter={() => router.prefetch(`/bhajans/${bhajan.slug}`)}
+                    onClick={() => {
+                      isPointerInResultsRef.current = false;
+                      pendingDbResponseRef.current = null;
+                      trackClick(bhajan.id);
+                      setIsFocused(false);
+                      setActiveIndex(-1);
+                    }}
                     className={`w-full p-3 sm:p-4 text-left transition-colors flex items-start justify-between gap-2.5 sm:gap-3 group ${
                       isSelected ? "bg-[#f9d5a6]/30" : "hover:bg-[#f9d5a6]/15"
                     }`}
@@ -694,7 +753,7 @@ export default function HeroBhajanSearch({
                       )}
                       <ArrowRight className="w-4 h-4" />
                     </div>
-                  </button>
+                  </Link>
                 );
               })
             ) : (
